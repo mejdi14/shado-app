@@ -1,0 +1,1605 @@
+{
+  "id": "seagull-2-1",
+  "title": "The lawn at Sorin’s estate",
+  "play": "The Seagull",
+  "author": "Anton Chekhov",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Arkadina",
+    "Dorn",
+    "Masha",
+    "Sorin",
+    "Nina",
+    "Medviedenko",
+    "Shamraeff",
+    "Paulina",
+    "Treplev",
+    "Trigorin"
+  ],
+  "readers": [
+    "Hannah Dowell",
+    "Ruth Golding",
+    "Robert Steiner",
+    "Philippa",
+    "Glenn Simonsen",
+    "Jc Guan",
+    "Ernst Pattynama",
+    "John Eddings",
+    "TriciaG",
+    "mb",
+    "Derrick George"
+  ],
+  "sourceURL": "https://archive.org/download/seagull_0903_librivox/theseagull_2_chekhov_64kb.mp3",
+  "sourceRange": "00:00:17.43–00:27:03.45",
+  "textURL": "https://www.gutenberg.org/ebooks/1754",
+  "duration": 1606.02,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 13.57,
+      "text": "The lawn in front of Sorin’s house. The house stands in the background, on a broad terrace. The lake, brightly reflecting the rays of the sun, lies to the left. There are flower-beds here and there."
+    },
+    {
+      "role": 0,
+      "start": 13.57,
+      "end": 27.06,
+      "text": "It is noon; the day is hot. Arkadina, Dorn, and Masha are sitting on a bench on the lawn, in the shade of an old linden. An open book is lying on Dorn’s knees."
+    },
+    {
+      "role": 0,
+      "start": 27.06,
+      "end": 28.46,
+      "text": "To Masha."
+    },
+    {
+      "role": 1,
+      "start": 28.46,
+      "end": 30.26,
+      "text": "Come, get up."
+    },
+    {
+      "role": 0,
+      "start": 30.26,
+      "end": 31.99,
+      "text": "They both get up."
+    },
+    {
+      "role": 1,
+      "start": 31.99,
+      "end": 41.45,
+      "text": "Stand beside me. You are twenty-two and I am almost twice your age. Tell me, Doctor, which of us is the younger looking?"
+    },
+    {
+      "role": 2,
+      "start": 41.45,
+      "end": 43.56,
+      "text": "You are, of course."
+    },
+    {
+      "role": 1,
+      "start": 43.56,
+      "end": 56.56,
+      "text": "You see! Now why is it? Because I work; my heart and mind are always busy, whereas you never move off the same spot. You don’t live."
+    },
+    {
+      "role": 1,
+      "start": 56.56,
+      "end": 68.15,
+      "text": "It is a maxim of mine never to look into the future. I never admit the thought of old age or death, and just accept what comes to me."
+    },
+    {
+      "role": 3,
+      "start": 68.15,
+      "end": 86.92,
+      "text": "I feel as if I had been in the world a thousand years, and I trail my life behind me like an endless scarf. Often I have no desire to live at all. Of course that is foolish. One ought to pull oneself together and shake off such nonsense."
+    },
+    {
+      "role": 0,
+      "start": 86.92,
+      "end": 86.92,
+      "text": "Sings softly."
+    },
+    {
+      "role": 2,
+      "start": 86.92,
+      "end": 90.95,
+      "text": "“Tell her, oh flowers—”"
+    },
+    {
+      "role": 1,
+      "start": 90.95,
+      "end": 104.1,
+      "text": "And then I keep myself as correct-looking as an Englishman. I am always well-groomed, as the saying is, and carefully dressed, with my hair neatly arranged."
+    },
+    {
+      "role": 1,
+      "start": 104.1,
+      "end": 120.07,
+      "text": "Do you think I should ever permit myself to leave the house half-dressed, with untidy hair? Certainly not! I have kept my looks by never letting myself slump as some women do."
+    },
+    {
+      "role": 0,
+      "start": 120.07,
+      "end": 124.49,
+      "text": "She puts her arms akimbo, and walks up and down on the lawn."
+    },
+    {
+      "role": 1,
+      "start": 124.49,
+      "end": 129.37,
+      "text": "See me, tripping on tiptoe like a fifteen-year-old girl."
+    },
+    {
+      "role": 2,
+      "start": 129.37,
+      "end": 133.57,
+      "text": "I see. Nevertheless, I shall continue my reading."
+    },
+    {
+      "role": 0,
+      "start": 133.57,
+      "end": 135.16,
+      "text": "He takes up his book."
+    },
+    {
+      "role": 2,
+      "start": 135.16,
+      "end": 139.04,
+      "text": "Let me see, we had come to the grain-dealer and the rats."
+    },
+    {
+      "role": 1,
+      "start": 139.04,
+      "end": 142.32,
+      "text": "And the rats. Go on."
+    },
+    {
+      "role": 0,
+      "start": 142.32,
+      "end": 143.81,
+      "text": "She sits down."
+    },
+    {
+      "role": 1,
+      "start": 143.81,
+      "end": 147.06,
+      "text": "No, give me the book, it is my turn to read."
+    },
+    {
+      "role": 0,
+      "start": 147.06,
+      "end": 149.88,
+      "text": "She takes the book and looks for the place."
+    },
+    {
+      "role": 1,
+      "start": 149.88,
+      "end": 153.06,
+      "text": "And the rats. Ah, here it is."
+    },
+    {
+      "role": 0,
+      "start": 153.06,
+      "end": 154.43,
+      "text": "She reads."
+    },
+    {
+      "role": 1,
+      "start": 154.43,
+      "end": 167.78,
+      "text": "“It is as dangerous for society to attract and indulge authors as it is for grain-dealers to raise rats in their granaries. Yet society loves authors."
+    },
+    {
+      "role": 1,
+      "start": 167.78,
+      "end": 184.33,
+      "text": "And so, when a woman has found one whom she wishes to make her own, she lays siege to him by indulging and flattering him.” That may be so in France, but it certainly is not so in Russia."
+    },
+    {
+      "role": 1,
+      "start": 184.33,
+      "end": 199.95,
+      "text": "We do not carry out a programme like that. With us, a woman is usually head over ears in love with an author before she attempts to lay siege to him. You have an example before your eyes, in me and Trigorin."
+    },
+    {
+      "role": 0,
+      "start": 199.95,
+      "end": 207.97,
+      "text": "Sorin comes in leaning on a cane, with Nina beside him. Medviedenko follows, pushing an arm-chair."
+    },
+    {
+      "role": 0,
+      "start": 207.97,
+      "end": 207.97,
+      "text": "In a caressing voice, as if speaking to a child."
+    },
+    {
+      "role": 4,
+      "start": 207.97,
+      "end": 220.01,
+      "text": "So we are happy now, eh? We are enjoying ourselves to-day, are we? Father and stepmother have gone away to Tver, and we are free for three whole days!"
+    },
+    {
+      "role": 0,
+      "start": 220.01,
+      "end": 224.06,
+      "text": "Sits down beside Arkadina, and embraces her."
+    },
+    {
+      "role": 5,
+      "start": 224.06,
+      "end": 228.18,
+      "text": "I am so happy. I belong to you now."
+    },
+    {
+      "role": 0,
+      "start": 228.18,
+      "end": 230.59,
+      "text": "Sits down in his arm-chair."
+    },
+    {
+      "role": 4,
+      "start": 230.59,
+      "end": 233.52,
+      "text": "She looks lovely to-day."
+    },
+    {
+      "role": 1,
+      "start": 233.52,
+      "end": 239.95,
+      "text": "Yes, she has put on her prettiest dress, and looks sweet. That was nice of you."
+    },
+    {
+      "role": 0,
+      "start": 239.95,
+      "end": 241.38,
+      "text": "She kisses Nina."
+    },
+    {
+      "role": 1,
+      "start": 241.38,
+      "end": 247.07,
+      "text": "But we mustn’t praise her too much; we shall spoil her. Where is Trigorin?"
+    },
+    {
+      "role": 5,
+      "start": 247.07,
+      "end": 248.77,
+      "text": "He is fishing off the wharf."
+    },
+    {
+      "role": 1,
+      "start": 248.77,
+      "end": 251.43,
+      "text": "I wonder he isn’t bored."
+    },
+    {
+      "role": 0,
+      "start": 251.43,
+      "end": 254.0,
+      "text": "She begins to read again."
+    },
+    {
+      "role": 5,
+      "start": 254.0,
+      "end": 255.82,
+      "text": "What are you reading?"
+    },
+    {
+      "role": 1,
+      "start": 255.82,
+      "end": 258.31,
+      "text": "“On the Water,” by Maupassant."
+    },
+    {
+      "role": 0,
+      "start": 258.31,
+      "end": 261.41,
+      "text": "She reads a few lines to herself."
+    },
+    {
+      "role": 1,
+      "start": 261.41,
+      "end": 264.98,
+      "text": "But the rest is neither true nor interesting."
+    },
+    {
+      "role": 0,
+      "start": 264.98,
+      "end": 267.01,
+      "text": "She lays down the book."
+    },
+    {
+      "role": 1,
+      "start": 267.01,
+      "end": 281.96,
+      "text": "I am uneasy about my son. Tell me, what is the matter with him? Why is he so dull and depressed lately? He spends all his days on the lake, and I scarcely ever see him any more."
+    },
+    {
+      "role": 3,
+      "start": 281.96,
+      "end": 283.83,
+      "text": "His heart is heavy."
+    },
+    {
+      "role": 0,
+      "start": 283.83,
+      "end": 285.53,
+      "text": "Timidly, to Nina."
+    },
+    {
+      "role": 3,
+      "start": 285.53,
+      "end": 289.19,
+      "text": "Please recite something from his play."
+    },
+    {
+      "role": 0,
+      "start": 289.19,
+      "end": 291.27,
+      "text": "Shrugging her shoulders."
+    },
+    {
+      "role": 5,
+      "start": 291.27,
+      "end": 294.07,
+      "text": "Shall I? Is it so interesting?"
+    },
+    {
+      "role": 0,
+      "start": 294.07,
+      "end": 294.07,
+      "text": "With suppressed rapture."
+    },
+    {
+      "role": 3,
+      "start": 294.07,
+      "end": 306.35,
+      "text": "When he recites, his eyes shine and his face grows pale. His voice is beautiful and sad, and he has the ways of a poet."
+    },
+    {
+      "role": 0,
+      "start": 306.35,
+      "end": 309.22,
+      "text": "Sorin begins to snore."
+    },
+    {
+      "role": 2,
+      "start": 309.22,
+      "end": 311.49,
+      "text": "Pleasant dreams!"
+    },
+    {
+      "role": 1,
+      "start": 311.49,
+      "end": 312.7,
+      "text": "Peter!"
+    },
+    {
+      "role": 4,
+      "start": 312.7,
+      "end": 313.64,
+      "text": "Eh?"
+    },
+    {
+      "role": 1,
+      "start": 313.64,
+      "end": 315.34,
+      "text": "Are you asleep?"
+    },
+    {
+      "role": 4,
+      "start": 315.34,
+      "end": 317.97,
+      "text": "Not a bit of it."
+    },
+    {
+      "role": 0,
+      "start": 317.97,
+      "end": 320.35,
+      "text": "A pause."
+    },
+    {
+      "role": 1,
+      "start": 320.35,
+      "end": 325.09,
+      "text": "You don’t do a thing for your health, brother, but you really ought to."
+    },
+    {
+      "role": 2,
+      "start": 325.09,
+      "end": 329.35,
+      "text": "The idea of doing anything for one’s health at sixty-five!"
+    },
+    {
+      "role": 4,
+      "start": 329.35,
+      "end": 332.11,
+      "text": "One still wants to live at sixty-five."
+    },
+    {
+      "role": 0,
+      "start": 332.11,
+      "end": 332.11,
+      "text": "Crossly."
+    },
+    {
+      "role": 2,
+      "start": 332.11,
+      "end": 335.38,
+      "text": "Ho! Take some camomile tea."
+    },
+    {
+      "role": 1,
+      "start": 335.38,
+      "end": 340.0,
+      "text": "I think a journey to some watering-place would be good for him."
+    },
+    {
+      "role": 2,
+      "start": 340.0,
+      "end": 343.7,
+      "text": "Why, yes; he might go as well as not."
+    },
+    {
+      "role": 1,
+      "start": 343.7,
+      "end": 346.0,
+      "text": "You don’t understand."
+    },
+    {
+      "role": 2,
+      "start": 346.0,
+      "end": 350.31,
+      "text": "There is nothing to understand in this case; it is quite clear."
+    },
+    {
+      "role": 6,
+      "start": 350.31,
+      "end": 352.62,
+      "text": "He ought to give up smoking."
+    },
+    {
+      "role": 4,
+      "start": 352.62,
+      "end": 355.63,
+      "text": "What nonsense!"
+    },
+    {
+      "role": 0,
+      "start": 355.63,
+      "end": 355.63,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 355.63,
+      "end": 371.82,
+      "text": "No, that is not nonsense. Wine and tobacco destroy the individuality. After a cigar or a glass of vodka you are no longer Peter Sorin, but Peter Sorin plus somebody else. Your ego breaks in two: you begin to think of yourself in the third person."
+    },
+    {
+      "role": 4,
+      "start": 371.82,
+      "end": 386.3,
+      "text": "It is easy for you to condemn smoking and drinking; you have known what life is, but what about me? I have served in the Department of Justice for twenty-eight years, but I have never lived, I have never had any experiences."
+    },
+    {
+      "role": 4,
+      "start": 386.3,
+      "end": 397.2,
+      "text": "You are satiated with life, and that is why you have an inclination for philosophy, but I want to live, and that is why I drink my wine for dinner and smoke cigars, and all."
+    },
+    {
+      "role": 2,
+      "start": 397.2,
+      "end": 407.17,
+      "text": "One must take life seriously, and to take a cure at sixty-five and regret that one did not have more pleasure in youth is, forgive my saying so, trifling."
+    },
+    {
+      "role": 3,
+      "start": 407.17,
+      "end": 409.11,
+      "text": "It must be lunch-time."
+    },
+    {
+      "role": 0,
+      "start": 409.11,
+      "end": 412.53,
+      "text": "She walks away languidly, with a dragging step."
+    },
+    {
+      "role": 3,
+      "start": 412.53,
+      "end": 416.16,
+      "text": "My foot has gone to sleep."
+    },
+    {
+      "role": 2,
+      "start": 416.16,
+      "end": 419.42,
+      "text": "She is going to have a couple of drinks before lunch."
+    },
+    {
+      "role": 4,
+      "start": 419.42,
+      "end": 421.83,
+      "text": "The poor soul is unhappy."
+    },
+    {
+      "role": 2,
+      "start": 421.83,
+      "end": 423.94,
+      "text": "That is a trifle, your honour."
+    },
+    {
+      "role": 4,
+      "start": 423.94,
+      "end": 428.2,
+      "text": "You judge her like a man who has obtained all he wants in life."
+    },
+    {
+      "role": 1,
+      "start": 428.2,
+      "end": 441.26,
+      "text": "Oh, what could be duller than this dear tedium of the country? The air is hot and still, nobody does anything but sit and philosophise about life."
+    },
+    {
+      "role": 1,
+      "start": 441.26,
+      "end": 453.25,
+      "text": "It is pleasant, my friends, to sit and listen to you here, but I had rather a thousand times sit alone in the room of a hotel learning a role by heart."
+    },
+    {
+      "role": 0,
+      "start": 453.25,
+      "end": 453.25,
+      "text": "With enthusiasm."
+    },
+    {
+      "role": 5,
+      "start": 453.25,
+      "end": 456.23,
+      "text": "You are quite right. I understand how you feel."
+    },
+    {
+      "role": 4,
+      "start": 456.23,
+      "end": 468.58,
+      "text": "Of course it is pleasanter to live in town. One can sit in one’s library with a telephone at one’s elbow, no one comes in without being first announced by the footman, the streets are full of cabs, and all—"
+    },
+    {
+      "role": 0,
+      "start": 468.58,
+      "end": 468.58,
+      "text": "Sings."
+    },
+    {
+      "role": 2,
+      "start": 468.58,
+      "end": 472.32,
+      "text": "“Tell her, oh flowers—”"
+    },
+    {
+      "role": 0,
+      "start": 472.32,
+      "end": 476.0,
+      "text": "Shamraeff comes in, followed by Paulina."
+    },
+    {
+      "role": 7,
+      "start": 476.0,
+      "end": 479.3,
+      "text": "Here they are. How do you do?"
+    },
+    {
+      "role": 0,
+      "start": 479.3,
+      "end": 482.77,
+      "text": "He kisses Arkadina’s hand and then Nina’s."
+    },
+    {
+      "role": 7,
+      "start": 482.77,
+      "end": 485.75,
+      "text": "I am delighted to see you looking so well."
+    },
+    {
+      "role": 0,
+      "start": 485.75,
+      "end": 486.81,
+      "text": "To Arkadina."
+    },
+    {
+      "role": 7,
+      "start": 486.81,
+      "end": 491.75,
+      "text": "My wife tells me that you mean to go to town with her to-day. Is that so?"
+    },
+    {
+      "role": 1,
+      "start": 491.75,
+      "end": 494.59,
+      "text": "Yes, that is what I had planned to do."
+    },
+    {
+      "role": 7,
+      "start": 494.59,
+      "end": 504.9,
+      "text": "Hm—that is splendid, but how do you intend to get there, madam? We are hauling rye to-day, and all the men are busy. What horses would you take?"
+    },
+    {
+      "role": 1,
+      "start": 504.9,
+      "end": 509.35,
+      "text": "What horses? How do I know what horses we shall have?"
+    },
+    {
+      "role": 4,
+      "start": 509.35,
+      "end": 511.35,
+      "text": "Why, we have the carriage horses."
+    },
+    {
+      "role": 7,
+      "start": 511.35,
+      "end": 528.41,
+      "text": "The carriage horses! And where am I to find the harness for them? This is astonishing! My dear madam, I have the greatest respect for your talents, and would gladly sacrifice ten years of my life for you, but I cannot let you have any horses to-day."
+    },
+    {
+      "role": 1,
+      "start": 528.41,
+      "end": 533.59,
+      "text": "But if I must go to town? What an extraordinary state of affairs!"
+    },
+    {
+      "role": 7,
+      "start": 533.59,
+      "end": 537.23,
+      "text": "You do not know, madam, what it is to run a farm."
+    },
+    {
+      "role": 0,
+      "start": 537.23,
+      "end": 537.23,
+      "text": "In a burst of anger."
+    },
+    {
+      "role": 1,
+      "start": 537.23,
+      "end": 547.86,
+      "text": "That is an old story! Under these circumstances I shall go back to Moscow this very day. Order a carriage for me from the village, or I shall go to the station on foot."
+    },
+    {
+      "role": 0,
+      "start": 547.86,
+      "end": 547.86,
+      "text": "Losing his temper."
+    },
+    {
+      "role": 7,
+      "start": 547.86,
+      "end": 554.76,
+      "text": "Under these circumstances I resign my position. You must find yourself another manager."
+    },
+    {
+      "role": 0,
+      "start": 554.76,
+      "end": 556.22,
+      "text": "He goes out."
+    },
+    {
+      "role": 1,
+      "start": 556.22,
+      "end": 564.17,
+      "text": "It is like this every summer: every summer I am insulted here. I shall never set foot here again."
+    },
+    {
+      "role": 0,
+      "start": 564.17,
+      "end": 576.18,
+      "text": "She goes out to the left, in the direction of the wharf. In a few minutes she is seen entering the house, followed by Trigorin, who carries a bucket and fishing-rod."
+    },
+    {
+      "role": 0,
+      "start": 576.18,
+      "end": 576.18,
+      "text": "Losing his temper."
+    },
+    {
+      "role": 4,
+      "start": 576.18,
+      "end": 583.7,
+      "text": "What the deuce did he mean by his impudence? I want all the horses brought here at once!"
+    },
+    {
+      "role": 0,
+      "start": 583.7,
+      "end": 585.26,
+      "text": "To Paulina."
+    },
+    {
+      "role": 5,
+      "start": 585.26,
+      "end": 597.19,
+      "text": "How could he refuse anything to Madame Arkadina, the famous actress? Is not every wish, every caprice even, of hers, more important than any farm work? This is incredible."
+    },
+    {
+      "role": 0,
+      "start": 597.19,
+      "end": 597.19,
+      "text": "In despair."
+    },
+    {
+      "role": 8,
+      "start": 597.19,
+      "end": 602.42,
+      "text": "What can I do about it? Put yourself in my place and tell me what I can do."
+    },
+    {
+      "role": 0,
+      "start": 602.42,
+      "end": 603.6,
+      "text": "To Nina."
+    },
+    {
+      "role": 4,
+      "start": 603.6,
+      "end": 606.9,
+      "text": "Let us go and find my sister, and all beg her not to go."
+    },
+    {
+      "role": 0,
+      "start": 606.9,
+      "end": 610.21,
+      "text": "He looks in the direction in which Shamraeff went out."
+    },
+    {
+      "role": 4,
+      "start": 610.21,
+      "end": 614.42,
+      "text": "That man is insufferable; a regular tyrant."
+    },
+    {
+      "role": 0,
+      "start": 614.42,
+      "end": 616.69,
+      "text": "Preventing him from getting up."
+    },
+    {
+      "role": 5,
+      "start": 616.69,
+      "end": 619.6,
+      "text": "Sit still, sit still, and let us wheel you."
+    },
+    {
+      "role": 0,
+      "start": 619.6,
+      "end": 623.55,
+      "text": "She and Medviedenko push the chair before them."
+    },
+    {
+      "role": 5,
+      "start": 623.55,
+      "end": 625.83,
+      "text": "This is terrible!"
+    },
+    {
+      "role": 4,
+      "start": 625.83,
+      "end": 632.3,
+      "text": "Yes, yes, it is terrible; but he won’t leave. I shall have a talk with him in a moment."
+    },
+    {
+      "role": 0,
+      "start": 632.3,
+      "end": 636.72,
+      "text": "They go out. Only Dorn and Paulina are left."
+    },
+    {
+      "role": 2,
+      "start": 636.72,
+      "end": 648.91,
+      "text": "How tiresome people are! Your husband deserves to be thrown out of here neck and crop, but it will all end by this old granny Sorin and his sister asking the man’s pardon. See if it doesn’t."
+    },
+    {
+      "role": 8,
+      "start": 648.91,
+      "end": 663.18,
+      "text": "He has sent the carriage horses into the fields too. These misunderstandings occur every day. If you only knew how they excite me! I am ill; see! I am trembling all over! I cannot endure his rough ways."
+    },
+    {
+      "role": 0,
+      "start": 663.18,
+      "end": 663.18,
+      "text": "Imploringly."
+    },
+    {
+      "role": 8,
+      "start": 663.18,
+      "end": 676.22,
+      "text": "Eugene, my darling, my beloved, take me to you. Our time is short; we are no longer young; let us end deception and concealment, even though it is only at the end of our lives."
+    },
+    {
+      "role": 0,
+      "start": 676.22,
+      "end": 676.22,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 676.22,
+      "end": 682.47,
+      "text": "I am fifty-five years old. It is too late now for me to change my ways of living."
+    },
+    {
+      "role": 8,
+      "start": 682.47,
+      "end": 693.77,
+      "text": "I know that you refuse me because there are other women who are near to you, and you cannot take everybody. I understand. Excuse me—I see I am only bothering you."
+    },
+    {
+      "role": 0,
+      "start": 693.77,
+      "end": 697.91,
+      "text": "Nina is seen near the house picking a bunch of flowers."
+    },
+    {
+      "role": 2,
+      "start": 697.91,
+      "end": 700.01,
+      "text": "No, it is all right."
+    },
+    {
+      "role": 8,
+      "start": 700.01,
+      "end": 707.16,
+      "text": "I am tortured by jealousy. Of course you are a doctor and cannot escape from women. I understand."
+    },
+    {
+      "role": 0,
+      "start": 707.16,
+      "end": 710.45,
+      "text": "To Nina, who comes toward him."
+    },
+    {
+      "role": 2,
+      "start": 710.45,
+      "end": 712.37,
+      "text": "How are things in there?"
+    },
+    {
+      "role": 5,
+      "start": 712.37,
+      "end": 716.52,
+      "text": "Madame Arkadina is crying, and Sorin is having an attack of asthma."
+    },
+    {
+      "role": 2,
+      "start": 716.52,
+      "end": 720.28,
+      "text": "Let us go and give them both some camomile tea."
+    },
+    {
+      "role": 0,
+      "start": 720.28,
+      "end": 722.55,
+      "text": "Hands him the bunch of flowers."
+    },
+    {
+      "role": 5,
+      "start": 722.55,
+      "end": 724.52,
+      "text": "Here are some flowers for you."
+    },
+    {
+      "role": 2,
+      "start": 724.52,
+      "end": 725.76,
+      "text": "Thank you."
+    },
+    {
+      "role": 0,
+      "start": 725.76,
+      "end": 728.02,
+      "text": "He goes into the house."
+    },
+    {
+      "role": 0,
+      "start": 728.02,
+      "end": 729.62,
+      "text": "Following him."
+    },
+    {
+      "role": 8,
+      "start": 729.62,
+      "end": 731.23,
+      "text": "What pretty flowers!"
+    },
+    {
+      "role": 0,
+      "start": 731.23,
+      "end": 734.47,
+      "text": "As they reach the house she says in a low voice."
+    },
+    {
+      "role": 8,
+      "start": 734.47,
+      "end": 737.13,
+      "text": "Give me those flowers! Give them to me!"
+    },
+    {
+      "role": 0,
+      "start": 737.13,
+      "end": 746.25,
+      "text": "Dorn hands her the flowers; she tears them to pieces and flings them away. They both go into the house."
+    },
+    {
+      "role": 0,
+      "start": 746.25,
+      "end": 748.09,
+      "text": "Alone."
+    },
+    {
+      "role": 5,
+      "start": 748.09,
+      "end": 757.81,
+      "text": "How strange to see a famous actress weeping, and for such a trifle! Is it not strange, too, that a famous author should sit fishing all day?"
+    },
+    {
+      "role": 5,
+      "start": 757.81,
+      "end": 771.45,
+      "text": "He is the idol of the public, the papers are full of him, his photograph is for sale everywhere, his works have been translated into many foreign languages, and yet he is overjoyed if he catches a couple of minnows."
+    },
+    {
+      "role": 5,
+      "start": 771.45,
+      "end": 792.9,
+      "text": "I always thought famous people were distant and proud; I thought they despised the common crowd which exalts riches and birth, and avenged themselves on it by dazzling it with the inextinguishable honour and glory of their fame. But here I see them weeping and playing cards and flying into passions like everybody else."
+    },
+    {
+      "role": 0,
+      "start": 792.9,
+      "end": 798.48,
+      "text": "Treplev comes in without a hat on, carrying a gun and a dead seagull."
+    },
+    {
+      "role": 9,
+      "start": 798.48,
+      "end": 801.19,
+      "text": "Are you alone here?"
+    },
+    {
+      "role": 5,
+      "start": 801.19,
+      "end": 802.4,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 802.4,
+      "end": 805.47,
+      "text": "Treplev lays the sea-gull at her feet."
+    },
+    {
+      "role": 5,
+      "start": 805.47,
+      "end": 807.92,
+      "text": "What do you mean by this?"
+    },
+    {
+      "role": 9,
+      "start": 807.92,
+      "end": 814.86,
+      "text": "I was base enough to-day to kill this gull. I lay it at your feet."
+    },
+    {
+      "role": 5,
+      "start": 814.86,
+      "end": 817.4,
+      "text": "What is happening to you?"
+    },
+    {
+      "role": 0,
+      "start": 817.4,
+      "end": 821.66,
+      "text": "She picks up the gull and stands looking at it."
+    },
+    {
+      "role": 0,
+      "start": 821.66,
+      "end": 821.66,
+      "text": "After a pause."
+    },
+    {
+      "role": 9,
+      "start": 821.66,
+      "end": 825.6,
+      "text": "So shall I soon end my own life."
+    },
+    {
+      "role": 5,
+      "start": 825.6,
+      "end": 828.63,
+      "text": "You have changed so that I fail to recognise you."
+    },
+    {
+      "role": 9,
+      "start": 828.63,
+      "end": 840.01,
+      "text": "Yes, I have changed since the time when I ceased to recognise you. You have failed me; your look is cold; you do not like to have me near you."
+    },
+    {
+      "role": 5,
+      "start": 840.01,
+      "end": 850.92,
+      "text": "You have grown so irritable lately, and you talk so darkly and symbolically that you must forgive me if I fail to follow you. I am too simple to understand you."
+    },
+    {
+      "role": 9,
+      "start": 850.92,
+      "end": 864.99,
+      "text": "All this began when my play failed so dismally. A woman never can forgive failure. I have burnt the manuscript to the last page. Oh, if you could only fathom my unhappiness!"
+    },
+    {
+      "role": 9,
+      "start": 864.99,
+      "end": 873.71,
+      "text": "Your estrangement is to me terrible, incredible; it is as if I had suddenly waked to find this lake dried up and sunk into the earth."
+    },
+    {
+      "role": 9,
+      "start": 873.71,
+      "end": 886.98,
+      "text": "You say you are too simple to understand me; but, oh, what is there to understand? You disliked my play, you have no faith in my powers, you already think of me as commonplace and worthless, as many are."
+    },
+    {
+      "role": 0,
+      "start": 886.98,
+      "end": 888.82,
+      "text": "Stamping his foot."
+    },
+    {
+      "role": 9,
+      "start": 888.82,
+      "end": 902.1,
+      "text": "How well I can understand your feelings! And that understanding is to me like a dagger in the brain. May it be accursed, together with my stupidity, which sucks my life-blood like a snake!"
+    },
+    {
+      "role": 0,
+      "start": 902.1,
+      "end": 905.79,
+      "text": "He sees Trigorin, who approaches reading a book."
+    },
+    {
+      "role": 9,
+      "start": 905.79,
+      "end": 911.95,
+      "text": "There comes real genius, striding along like another Hamlet, and with a book, too."
+    },
+    {
+      "role": 0,
+      "start": 911.95,
+      "end": 911.95,
+      "text": "Mockingly."
+    },
+    {
+      "role": 9,
+      "start": 911.95,
+      "end": 922.87,
+      "text": "“Words, words, words.” You feel the warmth of that sun already, you smile, your eyes melt and glow liquid in its rays. I shall not disturb you."
+    },
+    {
+      "role": 0,
+      "start": 922.87,
+      "end": 924.73,
+      "text": "He goes out."
+    },
+    {
+      "role": 0,
+      "start": 924.73,
+      "end": 927.29,
+      "text": "Making notes in his book."
+    },
+    {
+      "role": 10,
+      "start": 927.29,
+      "end": 936.77,
+      "text": "Takes snuff and drinks vodka; always wears black dresses; is loved by a schoolteacher—"
+    },
+    {
+      "role": 5,
+      "start": 936.77,
+      "end": 938.5,
+      "text": "How do you do?"
+    },
+    {
+      "role": 10,
+      "start": 938.5,
+      "end": 952.63,
+      "text": "How are you, Miss Nina? Owing to an unforeseen development of circumstances, it seems that we are leaving here today. You and I shall probably never see each other again, and I am sorry for it."
+    },
+    {
+      "role": 10,
+      "start": 952.63,
+      "end": 964.71,
+      "text": "I seldom meet a young and pretty girl now; I can hardly remember how it feels to be nineteen, and the young girls in my books are seldom living characters."
+    },
+    {
+      "role": 10,
+      "start": 964.71,
+      "end": 976.35,
+      "text": "I should like to change places with you, if but for an hour, to look out at the world through your eyes, and so find out what sort of a little person you are."
+    },
+    {
+      "role": 5,
+      "start": 976.35,
+      "end": 979.68,
+      "text": "And I should like to change places with you."
+    },
+    {
+      "role": 10,
+      "start": 979.68,
+      "end": 980.6,
+      "text": "Why?"
+    },
+    {
+      "role": 5,
+      "start": 980.6,
+      "end": 987.6,
+      "text": "To find out how a famous genius feels. What is it like to be famous? What sensations does it give you?"
+    },
+    {
+      "role": 10,
+      "start": 987.6,
+      "end": 993.02,
+      "text": "What sensations? I don’t believe it gives any."
+    },
+    {
+      "role": 0,
+      "start": 993.02,
+      "end": 993.02,
+      "text": "Thoughtfully."
+    },
+    {
+      "role": 10,
+      "start": 993.02,
+      "end": 1001.85,
+      "text": "Either you exaggerate my fame, or else, if it exists, all I can say is that one simply doesn’t feel fame in any way."
+    },
+    {
+      "role": 5,
+      "start": 1001.85,
+      "end": 1005.31,
+      "text": "But when you read about yourself in the papers?"
+    },
+    {
+      "role": 10,
+      "start": 1005.31,
+      "end": 1012.97,
+      "text": "If the critics praise me, I am happy; if they condemn me, I am out of sorts for the next two days."
+    },
+    {
+      "role": 5,
+      "start": 1012.97,
+      "end": 1021.04,
+      "text": "This is a wonderful world. If you only knew how I envy you! Men are born to different destinies."
+    },
+    {
+      "role": 5,
+      "start": 1021.04,
+      "end": 1037.23,
+      "text": "Some dully drag a weary, useless life behind them, lost in the crowd, unhappy, while to one out of a million, as to you, for instance, comes a bright destiny full of interest and meaning. You are lucky."
+    },
+    {
+      "role": 10,
+      "start": 1037.23,
+      "end": 1038.68,
+      "text": "I, lucky?"
+    },
+    {
+      "role": 0,
+      "start": 1038.68,
+      "end": 1042.96,
+      "text": "He shrugs his shoulders."
+    },
+    {
+      "role": 10,
+      "start": 1042.96,
+      "end": 1059.04,
+      "text": "H-m—I hear you talking about fame, and happiness, and bright destinies, and those fine words of yours mean as much to me—forgive my saying so—as sweetmeats do, which I never eat. You are very young, and very kind."
+    },
+    {
+      "role": 5,
+      "start": 1059.04,
+      "end": 1061.51,
+      "text": "Your life is beautiful."
+    },
+    {
+      "role": 10,
+      "start": 1061.51,
+      "end": 1064.41,
+      "text": "I see nothing especially lovely about it."
+    },
+    {
+      "role": 0,
+      "start": 1064.41,
+      "end": 1066.4,
+      "text": "He looks at his watch."
+    },
+    {
+      "role": 10,
+      "start": 1066.4,
+      "end": 1071.18,
+      "text": "Excuse me, I must go at once, and begin writing again. I am in a hurry."
+    },
+    {
+      "role": 0,
+      "start": 1071.18,
+      "end": 1071.18,
+      "text": "He laughs."
+    },
+    {
+      "role": 10,
+      "start": 1071.18,
+      "end": 1085.48,
+      "text": "You have stepped on my pet corn, as they say, and I am getting excited, and a little cross. Let us discuss this bright and beautiful life of mine, though."
+    },
+    {
+      "role": 0,
+      "start": 1085.48,
+      "end": 1089.08,
+      "text": "After a few moments’ thought."
+    },
+    {
+      "role": 10,
+      "start": 1089.08,
+      "end": 1107.68,
+      "text": "Violent obsessions sometimes lay hold of a man: he may, for instance, think day and night of nothing but the moon. I have such a moon. Day and night I am held in the grip of one besetting thought, to write, write, write!"
+    },
+    {
+      "role": 10,
+      "start": 1107.68,
+      "end": 1120.97,
+      "text": "Hardly have I finished one book than something urges me to write another, and then a third, and then a fourth—I write ceaselessly. I am, as it were, on a treadmill. I hurry for ever from one story to another, and can’t help myself."
+    },
+    {
+      "role": 10,
+      "start": 1120.97,
+      "end": 1133.85,
+      "text": "Do you see anything bright and beautiful in that? Oh, it is a wild life! Even now, thrilled as I am by talking to you, I do not forget for an instant that an unfinished story is awaiting me."
+    },
+    {
+      "role": 10,
+      "start": 1133.85,
+      "end": 1146.8,
+      "text": "My eye falls on that cloud there, which has the shape of a grand piano; I instantly make a mental note that I must remember to mention in my story a cloud floating by that looked like a grand piano."
+    },
+    {
+      "role": 10,
+      "start": 1146.8,
+      "end": 1154.17,
+      "text": "I smell heliotrope; I mutter to myself: a sickly smell, the colour worn by widows; I must remember that in writing my next description of a summer evening."
+    },
+    {
+      "role": 10,
+      "start": 1154.17,
+      "end": 1163.99,
+      "text": "I catch an idea in every sentence of yours or of my own, and hasten to lock all these treasures in my literary store-room, thinking that some day they may be useful to me."
+    },
+    {
+      "role": 10,
+      "start": 1163.99,
+      "end": 1176.5,
+      "text": "As soon as I stop working I rush off to the theatre or go fishing, in the hope that I may find oblivion there, but no! Some new subject for a story is sure to come rolling through my brain like an iron cannonball."
+    },
+    {
+      "role": 10,
+      "start": 1176.5,
+      "end": 1188.49,
+      "text": "I hear my desk calling, and have to go back to it and begin to write, write, write, once more. And so it goes for everlasting. I cannot escape myself, though I feel that I am consuming my life."
+    },
+    {
+      "role": 10,
+      "start": 1188.49,
+      "end": 1207.8,
+      "text": "To prepare the honey I feed to unknown crowds, I am doomed to brush the bloom from my dearest flowers, to tear them from their stems, and trample the roots that bore them under foot. Am I not a madman? Should I not be treated by those who know me as one mentally diseased?"
+    },
+    {
+      "role": 10,
+      "start": 1207.8,
+      "end": 1228.36,
+      "text": "Yet it is always the same, same old story, till I begin to think that all this praise and admiration must be a deception, that I am being hoodwinked because they know I am crazy, and I sometimes tremble lest I should be grabbed from behind and whisked off to a lunatic asylum."
+    },
+    {
+      "role": 10,
+      "start": 1228.36,
+      "end": 1247.41,
+      "text": "The best years of my youth were made one continual agony for me by my writing. A young author, especially if at first he does not make a success, feels clumsy, ill-at-ease, and superfluous in the world. His nerves are all on edge and stretched to the point of breaking;"
+    },
+    {
+      "role": 10,
+      "start": 1247.41,
+      "end": 1266.77,
+      "text": "he is irresistibly attracted to literary and artistic people, and hovers about them unknown and unnoticed, fearing to look them bravely in the eye, like a man with a passion for gambling, whose money is all gone. I did not know my readers, but for some reason I imagined they were distrustful and unfriendly;"
+    },
+    {
+      "role": 10,
+      "start": 1266.77,
+      "end": 1281.6,
+      "text": "I was mortally afraid of the public, and when my first play appeared, it seemed to me as if all the dark eyes in the audience were looking at it with enmity, and all the blue ones with cold indifference. Oh, how terrible it was! What agony!"
+    },
+    {
+      "role": 5,
+      "start": 1281.6,
+      "end": 1287.34,
+      "text": "But don’t your inspiration and the act of creation give you moments of lofty happiness?"
+    },
+    {
+      "role": 10,
+      "start": 1287.34,
+      "end": 1307.09,
+      "text": "Yes. Writing is a pleasure to me, and so is reading the proofs, but no sooner does a book leave the press than it becomes odious to me; it is not what I meant it to be; I made a mistake to write it at all; I am provoked and discouraged."
+    },
+    {
+      "role": 10,
+      "start": 1307.09,
+      "end": 1320.98,
+      "text": "Then the public reads it and says: “Yes, it is clever and pretty, but not nearly as good as Tolstoi,” or “It is a lovely thing, but not as good as Turgenieff’s ‘Fathers and Sons,’” and so it will always be."
+    },
+    {
+      "role": 10,
+      "start": 1320.98,
+      "end": 1337.08,
+      "text": "To my dying day I shall hear people say: “Clever and pretty; clever and pretty,” and nothing more; and when I am gone, those that knew me will say as they pass my grave: “Here lies Trigorin, a clever writer, but he was not as good as Turgenieff.”"
+    },
+    {
+      "role": 5,
+      "start": 1337.08,
+      "end": 1345.22,
+      "text": "You must excuse me, but I decline to understand what you are talking about. The fact is, you have been spoilt by your success."
+    },
+    {
+      "role": 10,
+      "start": 1345.22,
+      "end": 1365.02,
+      "text": "What success have I had? I have never pleased myself; as a writer, I do not like myself at all. The trouble is that I am made giddy, as it were, by the fumes of my brain, and often hardly know what I am writing."
+    },
+    {
+      "role": 10,
+      "start": 1365.02,
+      "end": 1381.01,
+      "text": "I love this lake, these trees, the blue heaven; nature’s voice speaks to me and wakes a feeling of passion in my heart, and I am overcome by an uncontrollable desire to write. But I am not only a painter of landscapes, I am a man of the city besides."
+    },
+    {
+      "role": 10,
+      "start": 1381.01,
+      "end": 1392.89,
+      "text": "I love my country, too, and her people; I feel that, as a writer, it is my duty to speak of their sorrows, of their future, also of science, of the rights of man, and so forth."
+    },
+    {
+      "role": 10,
+      "start": 1392.89,
+      "end": 1409.5,
+      "text": "So I write on every subject, and the public hounds me on all sides, sometimes in anger, and I race and dodge like a fox with a pack of hounds on his trail. I see life and knowledge flitting away before me."
+    },
+    {
+      "role": 10,
+      "start": 1409.5,
+      "end": 1424.8,
+      "text": "I am left behind them like a peasant who has missed his train at a station, and finally I come back to the conclusion that all I am fit for is to describe landscapes, and that whatever else I attempt rings abominably false."
+    },
+    {
+      "role": 5,
+      "start": 1424.8,
+      "end": 1435.81,
+      "text": "You work too hard to realise the importance of your writings. What if you are discontented with yourself? To others you appear a great and splendid man."
+    },
+    {
+      "role": 5,
+      "start": 1435.81,
+      "end": 1455.88,
+      "text": "If I were a writer like you I should devote my whole life to the service of the Russian people, knowing at the same time that their welfare depended on their power to rise to the heights I had attained, and the people should send me before them in a chariot of triumph."
+    },
+    {
+      "role": 10,
+      "start": 1455.88,
+      "end": 1461.02,
+      "text": "In a chariot? Do you think I am Agamemnon?"
+    },
+    {
+      "role": 0,
+      "start": 1461.02,
+      "end": 1463.42,
+      "text": "They both smile."
+    },
+    {
+      "role": 5,
+      "start": 1463.42,
+      "end": 1483.36,
+      "text": "For the bliss of being a writer or an actress I could endure want, and disillusionment, and the hatred of my friends, and the pangs of my own dissatisfaction with myself; but I should demand in return fame, real, resounding fame!"
+    },
+    {
+      "role": 0,
+      "start": 1483.36,
+      "end": 1486.31,
+      "text": "She covers her face with her hands."
+    },
+    {
+      "role": 5,
+      "start": 1486.31,
+      "end": 1489.48,
+      "text": "Whew! My head reels!"
+    },
+    {
+      "role": 0,
+      "start": 1489.48,
+      "end": 1491.75,
+      "text": "From inside the house."
+    },
+    {
+      "role": 1,
+      "start": 1491.75,
+      "end": 1494.81,
+      "text": "Boris! Boris!"
+    },
+    {
+      "role": 10,
+      "start": 1494.81,
+      "end": 1503.04,
+      "text": "She is calling me, probably to come and pack, but I don’t want to leave this place."
+    },
+    {
+      "role": 0,
+      "start": 1503.04,
+      "end": 1506.48,
+      "text": "His eyes rest on the lake."
+    },
+    {
+      "role": 10,
+      "start": 1506.48,
+      "end": 1510.6,
+      "text": "What a blessing such beauty is!"
+    },
+    {
+      "role": 5,
+      "start": 1510.6,
+      "end": 1513.81,
+      "text": "Do you see that house there, on the far shore?"
+    },
+    {
+      "role": 10,
+      "start": 1513.81,
+      "end": 1514.92,
+      "text": "Yes."
+    },
+    {
+      "role": 5,
+      "start": 1514.92,
+      "end": 1523.92,
+      "text": "That was my dead mother’s home. I was born there, and have lived all my life beside this lake. I know every little island in it."
+    },
+    {
+      "role": 10,
+      "start": 1523.92,
+      "end": 1527.32,
+      "text": "This is a beautiful place to live."
+    },
+    {
+      "role": 0,
+      "start": 1527.32,
+      "end": 1530.08,
+      "text": "He catches sight of the dead sea-gull."
+    },
+    {
+      "role": 10,
+      "start": 1530.08,
+      "end": 1531.46,
+      "text": "What is that?"
+    },
+    {
+      "role": 5,
+      "start": 1531.46,
+      "end": 1534.4,
+      "text": "A gull. Constantine shot it."
+    },
+    {
+      "role": 10,
+      "start": 1534.4,
+      "end": 1542.66,
+      "text": "What a lovely bird! Really, I can’t bear to go away. Can’t you persuade Irina to stay?"
+    },
+    {
+      "role": 0,
+      "start": 1542.66,
+      "end": 1545.42,
+      "text": "He writes something in his note-book."
+    },
+    {
+      "role": 5,
+      "start": 1545.42,
+      "end": 1546.84,
+      "text": "What are you writing?"
+    },
+    {
+      "role": 10,
+      "start": 1546.84,
+      "end": 1551.4,
+      "text": "Nothing much, only an idea that occurred to me."
+    },
+    {
+      "role": 0,
+      "start": 1551.4,
+      "end": 1553.92,
+      "text": "He puts the book back in his pocket."
+    },
+    {
+      "role": 10,
+      "start": 1553.92,
+      "end": 1564.33,
+      "text": "An idea for a short story. A young girl grows up on the shores of a lake, as you have. She loves the lake as the gulls do, and is as happy and free as they."
+    },
+    {
+      "role": 10,
+      "start": 1564.33,
+      "end": 1574.5,
+      "text": "But a man sees her who chances to come that way, and he destroys her out of idleness, as this gull here has been destroyed."
+    },
+    {
+      "role": 0,
+      "start": 1574.5,
+      "end": 1578.87,
+      "text": "A pause. Arkadina appears at one of the windows."
+    },
+    {
+      "role": 1,
+      "start": 1578.87,
+      "end": 1581.22,
+      "text": "Boris! Where are you?"
+    },
+    {
+      "role": 10,
+      "start": 1581.22,
+      "end": 1583.29,
+      "text": "I am coming this minute."
+    },
+    {
+      "role": 0,
+      "start": 1583.29,
+      "end": 1589.54,
+      "text": "He goes toward the house, looking back at Nina. Arkadina remains at the window."
+    },
+    {
+      "role": 10,
+      "start": 1589.54,
+      "end": 1590.92,
+      "text": "What do you want?"
+    },
+    {
+      "role": 1,
+      "start": 1590.92,
+      "end": 1594.1,
+      "text": "We are not going away, after all."
+    },
+    {
+      "role": 0,
+      "start": 1594.1,
+      "end": 1601.35,
+      "text": "Trigorin goes into the house. Nina comes forward and stands lost in thought."
+    },
+    {
+      "role": 5,
+      "start": 1601.35,
+      "end": 1603.65,
+      "text": "It is a dream!"
+    },
+    {
+      "role": 0,
+      "start": 1603.65,
+      "end": 1606.02,
+      "text": "The curtain falls."
+    }
+  ]
+}
