@@ -1,0 +1,163 @@
+{
+  "id": "merchant-2-5",
+  "title": "Shylock Leaves for Supper",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene V",
+  "roles": [
+    "Narrator",
+    "Shylock",
+    "Launcelot",
+    "Jessica"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "etk",
+    "L. Lambert Lawson",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:17:41.50–00:20:52.80",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 191.3,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.14,
+      "text": "The same. Before Shylock's house. Enter Shylock and Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 8.14,
+      "end": 30.16,
+      "text": "Well, thou shalt see, thy eyes shall be thy judge, The difference of old Shylock and Bassanio:-- What, Jessica!--thou shalt not gormandise, As thou hast done with me:--What, Jessica!-- And sleep and snore, and rend apparel out;-- Why, Jessica, I say!"
+    },
+    {
+      "role": 2,
+      "start": 30.16,
+      "end": 31.56,
+      "text": "Why, Jessica!"
+    },
+    {
+      "role": 1,
+      "start": 31.56,
+      "end": 34.71,
+      "text": "Who bids thee call? I do not bid thee call."
+    },
+    {
+      "role": 2,
+      "start": 34.71,
+      "end": 38.14,
+      "text": "Your worship was wont to tell me that I could do nothing without bidding."
+    },
+    {
+      "role": 0,
+      "start": 38.14,
+      "end": 39.66,
+      "text": "Enter Jessica."
+    },
+    {
+      "role": 3,
+      "start": 39.66,
+      "end": 42.1,
+      "text": "Call you? what is your will?"
+    },
+    {
+      "role": 1,
+      "start": 42.1,
+      "end": 57.14,
+      "text": "I am bid forth to supper, Jessica: There are my keys. But wherefore should I go? I am not bid for love; they flatter me: But yet I'll go in hate, to feed upon The prodigal Christian."
+    },
+    {
+      "role": 1,
+      "start": 57.14,
+      "end": 67.49,
+      "text": "Jessica, my girl, Look to my house. I am right loath to go: There is some ill a-brewing towards my rest, For I did dream of money-bags to-night."
+    },
+    {
+      "role": 2,
+      "start": 67.49,
+      "end": 72.76,
+      "text": "I beseech you, sir, go: my young master doth expect your reproach."
+    },
+    {
+      "role": 1,
+      "start": 72.76,
+      "end": 74.97,
+      "text": "So do I his."
+    },
+    {
+      "role": 2,
+      "start": 74.97,
+      "end": 92.08,
+      "text": "An they have conspired together, I will not say you shall see a masque; but if you do, then it was not for nothing that my nose fell a-bleeding on Black-Monday last at six o'clock i' the morning, falling out that year on Ash-Wednesday was four year, in the afternoon."
+    },
+    {
+      "role": 1,
+      "start": 92.08,
+      "end": 109.56,
+      "text": "What, are there masques? Hear you me, Jessica: Lock up my doors; and when you hear the drum And the vile squealing of the wry-neck'd fife, Clamber not you up to the casements then, Nor thrust your head into the public street To gaze on Christian fools with varnish'd faces,"
+    },
+    {
+      "role": 1,
+      "start": 109.56,
+      "end": 127.88,
+      "text": "But stop my house's ears, I mean my casements: Let not the sound of shallow foppery enter My sober house. By Jacob's staff, I swear, I have no mind of feasting forth to-night: But I will go. Go you before me, sirrah; Say I will come."
+    },
+    {
+      "role": 2,
+      "start": 127.88,
+      "end": 137.16,
+      "text": "I will go before, sir. Mistress, look out at window, for all this, There will come a Christian boy, will be worth a Jewess' eye."
+    },
+    {
+      "role": 0,
+      "start": 137.16,
+      "end": 138.97,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 138.97,
+      "end": 142.96,
+      "text": "What says that fool of Hagar's offspring, ha?"
+    },
+    {
+      "role": 3,
+      "start": 142.96,
+      "end": 146.27,
+      "text": "His words were 'Farewell mistress;' nothing else."
+    },
+    {
+      "role": 1,
+      "start": 146.27,
+      "end": 165.32,
+      "text": "The patch is kind enough, but a huge feeder; Snail-slow in profit, and he sleeps by day More than the wild-cat: drones hive not with me; Therefore I part with him, and part with him To one that would have him help to waste His borrow'd purse."
+    },
+    {
+      "role": 1,
+      "start": 165.32,
+      "end": 179.94,
+      "text": "Well, Jessica, go in; Perhaps I will return immediately: Do as I bid you; shut doors after you: Fast bind, fast find; A proverb never stale in thrifty mind."
+    },
+    {
+      "role": 0,
+      "start": 179.94,
+      "end": 181.07,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 181.07,
+      "end": 189.63,
+      "text": "Farewell; and if my fortune be not crost, I have a father, you a daughter, lost."
+    },
+    {
+      "role": 0,
+      "start": 189.63,
+      "end": 191.3,
+      "text": "Exit."
+    }
+  ]
+}

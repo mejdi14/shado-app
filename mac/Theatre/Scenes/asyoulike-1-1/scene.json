@@ -1,0 +1,419 @@
+{
+  "id": "asyoulike-1-1",
+  "title": "Orlando and His Brother",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Orlando",
+    "Adam",
+    "Oliver",
+    "Dennis",
+    "Charles"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "mb",
+    "Brian Edwards",
+    "Larysa Jaworski",
+    "Annoying Twit",
+    "Leon Mire"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:18.44–00:09:15.64",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 537.2,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.12,
+      "text": "Orchard of Oliver's house. Enter Orlando and Adam."
+    },
+    {
+      "role": 1,
+      "start": 4.12,
+      "end": 18.23,
+      "text": "As I remember, Adam, it was upon this fashion bequeathed me by will but poor a thousand crowns, and, as thou sayest, charged my brother, on his blessing, to breed me well: and there begins my sadness."
+    },
+    {
+      "role": 1,
+      "start": 18.23,
+      "end": 37.22,
+      "text": "My brother Jaques he keeps at school, and report speaks goldenly of his profit: for my part, he keeps me rustically at home, or, to speak more properly, stays me here at home unkept; for call you that keeping for a gentleman of my birth, that differs not from the stalling of an ox?"
+    },
+    {
+      "role": 1,
+      "start": 37.22,
+      "end": 54.71,
+      "text": "His horses are bred better; for, besides that they are fair with their feeding, they are taught their manage, and to that end riders dearly hired: but I, his brother, gain nothing under him but growth; for the which his animals on his dunghills are as much bound to him as I."
+    },
+    {
+      "role": 1,
+      "start": 54.71,
+      "end": 70.74,
+      "text": "Besides this nothing that he so plentifully gives me, the something that nature gave me his countenance seems to take from me: he lets me feed with his hinds, bars me the place of a brother, and, as much as in him lies, mines my gentility with my education."
+    },
+    {
+      "role": 1,
+      "start": 70.74,
+      "end": 85.46,
+      "text": "This is it, Adam, that grieves me; and the spirit of my father, which I think is within me, begins to mutiny against this servitude: I will no longer endure it, though yet I know no wise remedy how to avoid it."
+    },
+    {
+      "role": 2,
+      "start": 85.46,
+      "end": 88.57,
+      "text": "Yonder comes my master, your brother."
+    },
+    {
+      "role": 1,
+      "start": 88.57,
+      "end": 92.63,
+      "text": "Go apart, Adam, and thou shalt hear how he will shake me up."
+    },
+    {
+      "role": 0,
+      "start": 92.63,
+      "end": 94.27,
+      "text": "Enter Oliver."
+    },
+    {
+      "role": 3,
+      "start": 94.27,
+      "end": 96.86,
+      "text": "Now, sir! what make you here?"
+    },
+    {
+      "role": 1,
+      "start": 96.86,
+      "end": 100.26,
+      "text": "Nothing: I am not taught to make any thing."
+    },
+    {
+      "role": 3,
+      "start": 100.26,
+      "end": 102.38,
+      "text": "What mar you then, sir?"
+    },
+    {
+      "role": 1,
+      "start": 102.38,
+      "end": 110.8,
+      "text": "Marry, sir, I am helping you to mar that which God made, a poor unworthy brother of yours, with idleness."
+    },
+    {
+      "role": 3,
+      "start": 110.8,
+      "end": 115.01,
+      "text": "Marry, sir, be better employed, and be naught awhile."
+    },
+    {
+      "role": 1,
+      "start": 115.01,
+      "end": 122.44,
+      "text": "Shall I keep your hogs and eat husks with them? What prodigal portion have I spent, that I should come to such penury?"
+    },
+    {
+      "role": 3,
+      "start": 122.44,
+      "end": 124.66,
+      "text": "Know you where your are, sir?"
+    },
+    {
+      "role": 1,
+      "start": 124.66,
+      "end": 128.82,
+      "text": "O, sir, very well; here in your orchard."
+    },
+    {
+      "role": 3,
+      "start": 128.82,
+      "end": 132.1,
+      "text": "Know you before whom, sir?"
+    },
+    {
+      "role": 1,
+      "start": 132.1,
+      "end": 141.94,
+      "text": "Ay, better than him I am before knows me. I know you are my eldest brother; and, in the gentle condition of blood, you should so know me."
+    },
+    {
+      "role": 1,
+      "start": 141.94,
+      "end": 159.85,
+      "text": "The courtesy of nations allows you my better, in that you are the first-born; but the same tradition takes not away my blood, were there twenty brothers betwixt us: I have as much of my father in me as you; albeit, I confess, your coming before me is nearer to his reverence."
+    },
+    {
+      "role": 3,
+      "start": 159.85,
+      "end": 161.15,
+      "text": "What, boy!"
+    },
+    {
+      "role": 1,
+      "start": 161.15,
+      "end": 164.18,
+      "text": "Come, come, elder brother, you are too young in this."
+    },
+    {
+      "role": 3,
+      "start": 164.18,
+      "end": 166.82,
+      "text": "Wilt thou lay hands on me, villain?"
+    },
+    {
+      "role": 1,
+      "start": 166.82,
+      "end": 176.67,
+      "text": "I am no villain; I am the youngest son of Sir Rowland de Boys; he was my father, and he is thrice a villain that says such a father begot villains."
+    },
+    {
+      "role": 1,
+      "start": 176.67,
+      "end": 186.08,
+      "text": "Wert thou not my brother, I would not take this hand from thy throat till this other had pulled out thy tongue for saying so: thou hast railed on thyself."
+    },
+    {
+      "role": 2,
+      "start": 186.08,
+      "end": 191.28,
+      "text": "Sweet masters, be patient: for your father's remembrance, be at accord."
+    },
+    {
+      "role": 3,
+      "start": 191.28,
+      "end": 193.43,
+      "text": "Let me go, I say."
+    },
+    {
+      "role": 1,
+      "start": 193.43,
+      "end": 209.64,
+      "text": "I will not, till I please: you shall hear me. My father charged you in his will to give me good education: you have trained me like a peasant, obscuring and hiding from me all gentleman-like qualities."
+    },
+    {
+      "role": 1,
+      "start": 209.64,
+      "end": 224.56,
+      "text": "The spirit of my father grows strong in me, and I will no longer endure it: therefore allow me such exercises as may become a gentleman, or give me the poor allottery my father left me by testament; with that I will go buy my fortunes."
+    },
+    {
+      "role": 3,
+      "start": 224.56,
+      "end": 238.99,
+      "text": "And what wilt thou do? beg, when that is spent? Well, sir, get you in: I will not long be troubled with you; you shall have some part of your will: I pray you, leave me."
+    },
+    {
+      "role": 1,
+      "start": 238.99,
+      "end": 242.69,
+      "text": "I will no further offend you than becomes me for my good."
+    },
+    {
+      "role": 3,
+      "start": 242.69,
+      "end": 245.24,
+      "text": "Get you with him, you old dog."
+    },
+    {
+      "role": 2,
+      "start": 245.24,
+      "end": 258.08,
+      "text": "Is 'old dog' my reward? Most true, I have lost my teeth in your service. God be with my old master! he would not have spoke such a word."
+    },
+    {
+      "role": 0,
+      "start": 258.08,
+      "end": 260.98,
+      "text": "Exeunt Orlando and Adam."
+    },
+    {
+      "role": 3,
+      "start": 260.98,
+      "end": 271.06,
+      "text": "Is it even so? begin you to grow upon me? I will physic your rankness, and yet give no thousand crowns neither. Holla, Dennis!"
+    },
+    {
+      "role": 0,
+      "start": 271.06,
+      "end": 272.62,
+      "text": "Enter Dennis."
+    },
+    {
+      "role": 4,
+      "start": 272.62,
+      "end": 274.21,
+      "text": "Calls your worship?"
+    },
+    {
+      "role": 3,
+      "start": 274.21,
+      "end": 278.32,
+      "text": "Was not Charles, the duke's wrestler, here to speak with me?"
+    },
+    {
+      "role": 4,
+      "start": 278.32,
+      "end": 282.41,
+      "text": "So please you, he is here at the door and importunes access to you."
+    },
+    {
+      "role": 3,
+      "start": 282.41,
+      "end": 283.68,
+      "text": "Call him in."
+    },
+    {
+      "role": 0,
+      "start": 283.68,
+      "end": 285.09,
+      "text": "Exit Dennis."
+    },
+    {
+      "role": 3,
+      "start": 285.09,
+      "end": 288.8,
+      "text": "'Twill be a good way; and to-morrow the wrestling is."
+    },
+    {
+      "role": 0,
+      "start": 288.8,
+      "end": 290.43,
+      "text": "Enter Charles."
+    },
+    {
+      "role": 5,
+      "start": 290.43,
+      "end": 292.5,
+      "text": "Good morrow to your worship."
+    },
+    {
+      "role": 3,
+      "start": 292.5,
+      "end": 297.06,
+      "text": "Good Monsieur Charles, what's the new news at the new court?"
+    },
+    {
+      "role": 5,
+      "start": 297.06,
+      "end": 316.28,
+      "text": "There's no news at the court, sir, but the old news: that is, the old duke is banished by his younger brother the new duke; and three or four loving lords have put themselves into voluntary exile with him, whose lands and revenues enrich the new duke; therefore he gives them good leave to wander."
+    },
+    {
+      "role": 3,
+      "start": 316.28,
+      "end": 320.94,
+      "text": "Can you tell if Rosalind, the duke's daughter, be banished with her father?"
+    },
+    {
+      "role": 5,
+      "start": 320.94,
+      "end": 332.74,
+      "text": "O, no; for the duke's daughter, her cousin, so loves her, being ever from their cradles bred together, that she would have followed her exile, or have died to stay behind her."
+    },
+    {
+      "role": 5,
+      "start": 332.74,
+      "end": 340.74,
+      "text": "She is at the court, and no less beloved of her uncle than his own daughter; and never two ladies loved as they do."
+    },
+    {
+      "role": 3,
+      "start": 340.74,
+      "end": 343.24,
+      "text": "Where will the old duke live?"
+    },
+    {
+      "role": 5,
+      "start": 343.24,
+      "end": 359.56,
+      "text": "They say he is already in the forest of Arden, and a many merry men with him; and there they live like the old Robin Hood of England: they say many young gentlemen flock to him every day, and fleet the time carelessly, as they did in the golden world."
+    },
+    {
+      "role": 3,
+      "start": 359.56,
+      "end": 363.44,
+      "text": "What, you wrestle to-morrow before the new duke?"
+    },
+    {
+      "role": 5,
+      "start": 363.44,
+      "end": 377.94,
+      "text": "Marry, do I, sir; and I came to acquaint you with a matter. I am given, sir, secretly to understand that your younger brother Orlando hath a disposition to come in disguised against me to try a fall."
+    },
+    {
+      "role": 5,
+      "start": 377.94,
+      "end": 395.68,
+      "text": "To-morrow, sir, I wrestle for my credit; and he that escapes me without some broken limb shall acquit him well. Your brother is but young and tender; and, for your love, I would be loath to foil him, as I must, for my own honour, if he come in:"
+    },
+    {
+      "role": 5,
+      "start": 395.68,
+      "end": 411.08,
+      "text": "therefore, out of my love to you, I came hither to acquaint you withal, that either you might stay him from his intendment or brook such disgrace well as he shall run into, in that it is a thing of his own search and altogether against my will."
+    },
+    {
+      "role": 3,
+      "start": 411.08,
+      "end": 425.88,
+      "text": "Charles, I thank thee for thy love to me, which thou shalt find I will most kindly requite. I had myself notice of my brother's purpose herein and have by underhand means laboured to dissuade him from it, but he is resolute."
+    },
+    {
+      "role": 3,
+      "start": 425.88,
+      "end": 446.23,
+      "text": "I'll tell thee, Charles: it is the stubbornest young fellow of France, full of ambition, an envious emulator of every man's good parts, a secret and villanous contriver against me his natural brother: therefore use thy discretion; I had as lief thou didst break his neck as his finger."
+    },
+    {
+      "role": 3,
+      "start": 446.23,
+      "end": 466.86,
+      "text": "And thou wert best look to't; for if thou dost him any slight disgrace or if he do not mightily grace himself on thee, he will practise against thee by poison, entrap thee by some treacherous device and never leave thee till he hath ta'en thy life by some indirect means or other;"
+    },
+    {
+      "role": 3,
+      "start": 466.86,
+      "end": 483.92,
+      "text": "for, I assure thee, and almost with tears I speak it, there is not one so young and so villanous this day living. I speak but brotherly of him; but should I anatomize him to thee as he is, I must blush and weep and thou must look pale and wonder."
+    },
+    {
+      "role": 5,
+      "start": 483.92,
+      "end": 497.0,
+      "text": "I am heartily glad I came hither to you. If he come to-morrow, I'll give him his payment: if ever he go alone again, I'll never wrestle for prize more: and so God keep your worship!"
+    },
+    {
+      "role": 3,
+      "start": 497.0,
+      "end": 499.61,
+      "text": "Farewell, good Charles."
+    },
+    {
+      "role": 0,
+      "start": 499.61,
+      "end": 501.33,
+      "text": "Exit Charles."
+    },
+    {
+      "role": 3,
+      "start": 501.33,
+      "end": 517.32,
+      "text": "Now will I stir this gamester: I hope I shall see an end of him; for my soul, yet I know not why, hates nothing more than he. Yet he's gentle, never schooled and yet learned, full of noble device, of all sorts enchantingly beloved,"
+    },
+    {
+      "role": 3,
+      "start": 517.32,
+      "end": 536.16,
+      "text": "and indeed so much in the heart of the world, and especially of my own people, who best know him, that I am altogether misprised: but it shall not be so long; this wrestler shall clear all: nothing remains but that I kindle the boy thither; which now I'll go about."
+    },
+    {
+      "role": 0,
+      "start": 536.16,
+      "end": 537.2,
+      "text": "Exit."
+    }
+  ]
+}

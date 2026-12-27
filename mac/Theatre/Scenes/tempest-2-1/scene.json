@@ -1,0 +1,1113 @@
+{
+  "id": "tempest-2-1",
+  "title": "A Plot against Alonso",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Gonzalo",
+    "Alonso",
+    "Sebastian",
+    "Antonio",
+    "Adrian",
+    "Francisco",
+    "Ariel"
+  ],
+  "readers": [
+    "Great Plains",
+    "Lorelle Anderson",
+    "hefyd",
+    "Nathan Markham",
+    "Jason Mills",
+    "EricJ",
+    "Aaron Elliott",
+    "Karen Savage"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:20.27–00:15:29.00",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 908.73,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.59,
+      "text": "Another part of the island. Enter Alonso, Sebastian, Antonio, Gonzalo, Adrian, Francisco, and others."
+    },
+    {
+      "role": 1,
+      "start": 10.59,
+      "end": 18.38,
+      "text": "Beseech you, sir, be merry; you have cause, So have we all, of joy; for our escape Is much beyond our loss."
+    },
+    {
+      "role": 1,
+      "start": 18.38,
+      "end": 35.71,
+      "text": "Our hint of woe Is common; every day some sailor's wife, The masters of some merchant and the merchant Have just our theme of woe; but for the miracle, I mean our preservation, few in millions Can speak like us: then wisely, good sir, weigh Our sorrow with our comfort."
+    },
+    {
+      "role": 2,
+      "start": 35.71,
+      "end": 37.1,
+      "text": "Prithee, peace."
+    },
+    {
+      "role": 3,
+      "start": 37.1,
+      "end": 39.83,
+      "text": "He receives comfort like cold porridge."
+    },
+    {
+      "role": 4,
+      "start": 39.83,
+      "end": 41.79,
+      "text": "The visitor will not give him o'er so."
+    },
+    {
+      "role": 3,
+      "start": 41.79,
+      "end": 45.99,
+      "text": "Look he's winding up the watch of his wit; by and by it will strike."
+    },
+    {
+      "role": 1,
+      "start": 45.99,
+      "end": 46.72,
+      "text": "Sir,--"
+    },
+    {
+      "role": 3,
+      "start": 46.72,
+      "end": 48.23,
+      "text": "One: tell."
+    },
+    {
+      "role": 1,
+      "start": 48.23,
+      "end": 52.36,
+      "text": "When every grief is entertain'd that's offer'd, Comes to the entertainer--"
+    },
+    {
+      "role": 3,
+      "start": 52.36,
+      "end": 53.25,
+      "text": "A dollar."
+    },
+    {
+      "role": 1,
+      "start": 53.25,
+      "end": 57.27,
+      "text": "Dolour comes to him, indeed: you have spoken truer than you purposed."
+    },
+    {
+      "role": 3,
+      "start": 57.27,
+      "end": 60.05,
+      "text": "You have taken it wiselier than I meant you should."
+    },
+    {
+      "role": 1,
+      "start": 60.05,
+      "end": 61.79,
+      "text": "Therefore, my lord,--"
+    },
+    {
+      "role": 4,
+      "start": 61.79,
+      "end": 64.64,
+      "text": "Fie, what a spendthrift is he of his tongue!"
+    },
+    {
+      "role": 2,
+      "start": 64.64,
+      "end": 66.95,
+      "text": "I prithee, spare."
+    },
+    {
+      "role": 1,
+      "start": 66.95,
+      "end": 70.06,
+      "text": "Well, I have done: but yet,--"
+    },
+    {
+      "role": 3,
+      "start": 70.06,
+      "end": 71.84,
+      "text": "He will be talking."
+    },
+    {
+      "role": 4,
+      "start": 71.84,
+      "end": 75.9,
+      "text": "Which, of he or Adrian, for a good wager, first begins to crow?"
+    },
+    {
+      "role": 3,
+      "start": 75.9,
+      "end": 77.39,
+      "text": "The old cock."
+    },
+    {
+      "role": 4,
+      "start": 77.39,
+      "end": 78.29,
+      "text": "The cockerel."
+    },
+    {
+      "role": 3,
+      "start": 78.29,
+      "end": 80.05,
+      "text": "Done. The wager?"
+    },
+    {
+      "role": 4,
+      "start": 80.05,
+      "end": 80.95,
+      "text": "A laughter."
+    },
+    {
+      "role": 3,
+      "start": 80.95,
+      "end": 81.95,
+      "text": "A match!"
+    },
+    {
+      "role": 5,
+      "start": 81.95,
+      "end": 84.24,
+      "text": "Though this island seem to be desert,--"
+    },
+    {
+      "role": 3,
+      "start": 84.24,
+      "end": 86.38,
+      "text": "Ha, ha, ha! So, you're paid."
+    },
+    {
+      "role": 5,
+      "start": 86.38,
+      "end": 89.62,
+      "text": "Uninhabitable and almost inaccessible,--"
+    },
+    {
+      "role": 3,
+      "start": 89.62,
+      "end": 90.58,
+      "text": "Yet,--"
+    },
+    {
+      "role": 5,
+      "start": 90.58,
+      "end": 91.43,
+      "text": "Yet,--"
+    },
+    {
+      "role": 4,
+      "start": 91.43,
+      "end": 92.71,
+      "text": "He could not miss't."
+    },
+    {
+      "role": 5,
+      "start": 92.71,
+      "end": 96.97,
+      "text": "It must needs be of subtle, tender and delicate temperance."
+    },
+    {
+      "role": 4,
+      "start": 96.97,
+      "end": 99.3,
+      "text": "Temperance was a delicate wench."
+    },
+    {
+      "role": 3,
+      "start": 99.3,
+      "end": 102.16,
+      "text": "Ay, and a subtle; as he most learnedly delivered."
+    },
+    {
+      "role": 5,
+      "start": 102.16,
+      "end": 105.49,
+      "text": "The air breathes upon us here most sweetly."
+    },
+    {
+      "role": 3,
+      "start": 105.49,
+      "end": 107.91,
+      "text": "As if it had lungs and rotten ones."
+    },
+    {
+      "role": 4,
+      "start": 107.91,
+      "end": 110.34,
+      "text": "Or as 'twere perfumed by a fen."
+    },
+    {
+      "role": 1,
+      "start": 110.34,
+      "end": 113.28,
+      "text": "Here is everything advantageous to life."
+    },
+    {
+      "role": 4,
+      "start": 113.28,
+      "end": 115.73,
+      "text": "True; save means to live."
+    },
+    {
+      "role": 3,
+      "start": 115.73,
+      "end": 117.55,
+      "text": "Of that there's none, or little."
+    },
+    {
+      "role": 1,
+      "start": 117.55,
+      "end": 121.13,
+      "text": "How lush and lusty the grass looks! how green!"
+    },
+    {
+      "role": 4,
+      "start": 121.13,
+      "end": 123.61,
+      "text": "The ground indeed is tawny."
+    },
+    {
+      "role": 3,
+      "start": 123.61,
+      "end": 125.29,
+      "text": "With an eye of green in't."
+    },
+    {
+      "role": 4,
+      "start": 125.29,
+      "end": 126.74,
+      "text": "He misses not much."
+    },
+    {
+      "role": 3,
+      "start": 126.74,
+      "end": 129.62,
+      "text": "No; he doth but mistake the truth totally."
+    },
+    {
+      "role": 1,
+      "start": 129.62,
+      "end": 134.22,
+      "text": "But the rarity of it is,--which is indeed almost beyond credit,--"
+    },
+    {
+      "role": 3,
+      "start": 134.22,
+      "end": 136.71,
+      "text": "As many vouched rarities are."
+    },
+    {
+      "role": 1,
+      "start": 136.71,
+      "end": 146.52,
+      "text": "That our garments, being, as they were, drenched in the sea, hold notwithstanding their freshness and glosses, being rather new-dyed than stained with salt water."
+    },
+    {
+      "role": 4,
+      "start": 146.52,
+      "end": 150.31,
+      "text": "If but one of his pockets could speak, would it not say he lies?"
+    },
+    {
+      "role": 3,
+      "start": 150.31,
+      "end": 152.74,
+      "text": "Ay, or very falsely pocket up his report"
+    },
+    {
+      "role": 1,
+      "start": 152.74,
+      "end": 160.99,
+      "text": "Methinks our garments are now as fresh as when we put them on first in Afric, at the marriage of the king's fair daughter Claribel to the King of Tunis."
+    },
+    {
+      "role": 3,
+      "start": 160.99,
+      "end": 164.78,
+      "text": "'Twas a sweet marriage, and we prosper well in our return."
+    },
+    {
+      "role": 5,
+      "start": 164.78,
+      "end": 169.23,
+      "text": "Tunis was never graced before with such a paragon to their queen."
+    },
+    {
+      "role": 1,
+      "start": 169.23,
+      "end": 171.43,
+      "text": "Not since widow Dido's time."
+    },
+    {
+      "role": 4,
+      "start": 171.43,
+      "end": 177.03,
+      "text": "Widow! a pox o' that! How came that widow in? widow Dido!"
+    },
+    {
+      "role": 3,
+      "start": 177.03,
+      "end": 181.57,
+      "text": "What if he had said 'widower AEneas' too? Good Lord, how you take it!"
+    },
+    {
+      "role": 5,
+      "start": 181.57,
+      "end": 187.63,
+      "text": "'Widow Dido' said you? you make me study of that: she was of Carthage, not of Tunis."
+    },
+    {
+      "role": 1,
+      "start": 187.63,
+      "end": 190.15,
+      "text": "This Tunis, sir, was Carthage."
+    },
+    {
+      "role": 5,
+      "start": 190.15,
+      "end": 191.15,
+      "text": "Carthage?"
+    },
+    {
+      "role": 1,
+      "start": 191.15,
+      "end": 193.25,
+      "text": "I assure you, Carthage."
+    },
+    {
+      "role": 3,
+      "start": 193.25,
+      "end": 197.99,
+      "text": "His word is more than the miraculous harp; he hath raised the wall and houses too."
+    },
+    {
+      "role": 4,
+      "start": 197.99,
+      "end": 200.75,
+      "text": "What impossible matter will he make easy next?"
+    },
+    {
+      "role": 3,
+      "start": 200.75,
+      "end": 205.31,
+      "text": "I think he will carry this island home in his pocket and give it his son for an apple."
+    },
+    {
+      "role": 4,
+      "start": 205.31,
+      "end": 209.31,
+      "text": "And, sowing the kernels of it in the sea, bring forth more islands."
+    },
+    {
+      "role": 1,
+      "start": 209.31,
+      "end": 210.33,
+      "text": "Ay."
+    },
+    {
+      "role": 4,
+      "start": 210.33,
+      "end": 211.8,
+      "text": "Why, in good time."
+    },
+    {
+      "role": 1,
+      "start": 211.8,
+      "end": 218.96,
+      "text": "Sir, we were talking that our garments seem now as fresh as when we were at Tunis at the marriage of your daughter, who is now queen."
+    },
+    {
+      "role": 4,
+      "start": 218.96,
+      "end": 220.83,
+      "text": "And the rarest that e'er came there."
+    },
+    {
+      "role": 3,
+      "start": 220.83,
+      "end": 222.83,
+      "text": "Bate, I beseech you, widow Dido."
+    },
+    {
+      "role": 4,
+      "start": 222.83,
+      "end": 225.39,
+      "text": "O, widow Dido! ay, widow Dido."
+    },
+    {
+      "role": 1,
+      "start": 225.39,
+      "end": 231.09,
+      "text": "Is not, sir, my doublet as fresh as the first day I wore it? I mean, in a sort."
+    },
+    {
+      "role": 4,
+      "start": 231.09,
+      "end": 233.19,
+      "text": "That sort was well fished for."
+    },
+    {
+      "role": 1,
+      "start": 233.19,
+      "end": 235.56,
+      "text": "When I wore it at your daughter's marriage?"
+    },
+    {
+      "role": 2,
+      "start": 235.56,
+      "end": 243.36,
+      "text": "You cram these words into mine ears against The stomach of my sense. Would I had never Married my daughter there!"
+    },
+    {
+      "role": 2,
+      "start": 243.36,
+      "end": 260.13,
+      "text": "for, coming thence, My son is lost and, in my rate, she too, Who is so far from Italy removed I ne'er again shall see her. O thou mine heir Of Naples and of Milan, what strange fish Hath made his meal on thee?"
+    },
+    {
+      "role": 6,
+      "start": 260.13,
+      "end": 274.13,
+      "text": "Sir, he may live: I saw him beat the surges under him, And ride upon their backs; he trod the water, Whose enmity he flung aside, and breasted The surge most swoln that met him;"
+    },
+    {
+      "role": 6,
+      "start": 274.13,
+      "end": 292.41,
+      "text": "his bold head 'Bove the contentious waves he kept, and oar'd Himself with his good arms in lusty stroke To the shore, that o'er his wave-worn basis bow'd, As stooping to relieve him: I not doubt He came alive to land."
+    },
+    {
+      "role": 2,
+      "start": 292.41,
+      "end": 294.24,
+      "text": "No, no, he's gone."
+    },
+    {
+      "role": 3,
+      "start": 294.24,
+      "end": 307.74,
+      "text": "Sir, you may thank yourself for this great loss, That would not bless our Europe with your daughter, But rather lose her to an African; Where she at least is banish'd from your eye, Who hath cause to wet the grief on't."
+    },
+    {
+      "role": 2,
+      "start": 307.74,
+      "end": 309.31,
+      "text": "Prithee, peace."
+    },
+    {
+      "role": 3,
+      "start": 309.31,
+      "end": 320.63,
+      "text": "You were kneel'd to and importuned otherwise By all of us, and the fair soul herself Weigh'd between loathness and obedience, at Which end o' the beam should bow."
+    },
+    {
+      "role": 3,
+      "start": 320.63,
+      "end": 331.19,
+      "text": "We have lost your son, I fear, for ever: Milan and Naples have More widows in them of this business' making Than we bring men to comfort them: The fault's your own."
+    },
+    {
+      "role": 2,
+      "start": 331.19,
+      "end": 333.85,
+      "text": "So is the dear'st o' the loss."
+    },
+    {
+      "role": 1,
+      "start": 333.85,
+      "end": 342.08,
+      "text": "My lord Sebastian, The truth you speak doth lack some gentleness And time to speak it in: you rub the sore, When you should bring the plaster."
+    },
+    {
+      "role": 3,
+      "start": 342.08,
+      "end": 343.25,
+      "text": "Very well."
+    },
+    {
+      "role": 4,
+      "start": 343.25,
+      "end": 344.51,
+      "text": "And most chirurgeonly."
+    },
+    {
+      "role": 1,
+      "start": 344.51,
+      "end": 348.15,
+      "text": "It is foul weather in us all, good sir, When you are cloudy."
+    },
+    {
+      "role": 3,
+      "start": 348.15,
+      "end": 349.4,
+      "text": "Foul weather?"
+    },
+    {
+      "role": 4,
+      "start": 349.4,
+      "end": 350.89,
+      "text": "Very foul."
+    },
+    {
+      "role": 1,
+      "start": 350.89,
+      "end": 353.63,
+      "text": "Had I plantation of this isle, my lord,--"
+    },
+    {
+      "role": 4,
+      "start": 353.63,
+      "end": 355.33,
+      "text": "He'ld sow't with nettle-seed."
+    },
+    {
+      "role": 3,
+      "start": 355.33,
+      "end": 357.17,
+      "text": "Or docks, or mallows."
+    },
+    {
+      "role": 1,
+      "start": 357.17,
+      "end": 360.03,
+      "text": "And were the king on't, what would I do?"
+    },
+    {
+      "role": 3,
+      "start": 360.03,
+      "end": 362.37,
+      "text": "'Scape being drunk for want of wine."
+    },
+    {
+      "role": 1,
+      "start": 362.37,
+      "end": 375.52,
+      "text": "I' the commonwealth I would by contraries Execute all things; for no kind of traffic Would I admit; no name of magistrate; Letters should not be known; riches, poverty, And use of service, none;"
+    },
+    {
+      "role": 1,
+      "start": 375.52,
+      "end": 392.37,
+      "text": "contract, succession, Bourn, bound of land, tilth, vineyard, none; No use of metal, corn, or wine, or oil; No occupation; all men idle, all; And women too, but innocent and pure; No sovereignty;--"
+    },
+    {
+      "role": 3,
+      "start": 392.37,
+      "end": 393.73,
+      "text": "Yet he would be king on't."
+    },
+    {
+      "role": 4,
+      "start": 393.73,
+      "end": 396.12,
+      "text": "The latter end of his commonwealth forgets the beginning."
+    },
+    {
+      "role": 1,
+      "start": 396.12,
+      "end": 413.63,
+      "text": "All things in common nature should produce Without sweat or endeavour: treason, felony, Sword, pike, knife, gun, or need of any engine, Would I not have; but nature should bring forth, Of its own kind, all foison, all abundance, To feed my innocent people."
+    },
+    {
+      "role": 3,
+      "start": 413.63,
+      "end": 415.77,
+      "text": "No marrying 'mong his subjects?"
+    },
+    {
+      "role": 4,
+      "start": 415.77,
+      "end": 419.44,
+      "text": "None, man; all idle: whores and knaves."
+    },
+    {
+      "role": 1,
+      "start": 419.44,
+      "end": 424.49,
+      "text": "I would with such perfection govern, sir, To excel the golden age."
+    },
+    {
+      "role": 3,
+      "start": 424.49,
+      "end": 426.33,
+      "text": "God save his majesty!"
+    },
+    {
+      "role": 4,
+      "start": 426.33,
+      "end": 427.95,
+      "text": "Long live Gonzalo!"
+    },
+    {
+      "role": 1,
+      "start": 427.95,
+      "end": 430.35,
+      "text": "And,--do you mark me, sir?"
+    },
+    {
+      "role": 2,
+      "start": 430.35,
+      "end": 433.87,
+      "text": "Prithee, no more: thou dost talk nothing to me."
+    },
+    {
+      "role": 1,
+      "start": 433.87,
+      "end": 442.83,
+      "text": "I do well believe your highness; and did it to minister occasion to these gentlemen, who are of such sensible and nimble lungs that they always use to laugh at nothing."
+    },
+    {
+      "role": 4,
+      "start": 442.83,
+      "end": 444.27,
+      "text": "'Twas you we laughed at."
+    },
+    {
+      "role": 1,
+      "start": 444.27,
+      "end": 450.91,
+      "text": "Who in this kind of merry fooling am nothing to you: so you may continue and laugh at nothing still."
+    },
+    {
+      "role": 4,
+      "start": 450.91,
+      "end": 452.5,
+      "text": "What a blow was there given!"
+    },
+    {
+      "role": 3,
+      "start": 452.5,
+      "end": 454.78,
+      "text": "An it had not fallen flat-long."
+    },
+    {
+      "role": 1,
+      "start": 454.78,
+      "end": 461.74,
+      "text": "You are gentlemen of brave metal; you would lift the moon out of her sphere, if she would continue in it five weeks without changing."
+    },
+    {
+      "role": 0,
+      "start": 461.74,
+      "end": 465.69,
+      "text": "Enter Ariel, invisible, playing solemn music."
+    },
+    {
+      "role": 3,
+      "start": 465.69,
+      "end": 468.43,
+      "text": "We would so, and then go a bat-fowling."
+    },
+    {
+      "role": 4,
+      "start": 468.43,
+      "end": 470.92,
+      "text": "Nay, good my lord, be not angry."
+    },
+    {
+      "role": 1,
+      "start": 470.92,
+      "end": 478.99,
+      "text": "No, I warrant you; I will not adventure my discretion so weakly. Will you laugh me asleep, for I am very heavy?"
+    },
+    {
+      "role": 4,
+      "start": 478.99,
+      "end": 480.81,
+      "text": "Go sleep, and hear us."
+    },
+    {
+      "role": 0,
+      "start": 480.81,
+      "end": 485.31,
+      "text": "All sleep except Alonso, Sebastian, and Antonio."
+    },
+    {
+      "role": 2,
+      "start": 485.31,
+      "end": 495.5,
+      "text": "What, all so soon asleep! I wish mine eyes Would, with themselves, shut up my thoughts: I find They are inclined to do so."
+    },
+    {
+      "role": 3,
+      "start": 495.5,
+      "end": 503.26,
+      "text": "Please you, sir, Do not omit the heavy offer of it: It seldom visits sorrow; when it doth, It is a comforter."
+    },
+    {
+      "role": 4,
+      "start": 503.26,
+      "end": 507.63,
+      "text": "We two, my lord, Will guard your person while you take your rest, And watch your safety."
+    },
+    {
+      "role": 2,
+      "start": 507.63,
+      "end": 509.75,
+      "text": "Thank you. Wondrous heavy."
+    },
+    {
+      "role": 0,
+      "start": 509.75,
+      "end": 512.85,
+      "text": "Alonso sleeps. Exit Ariel."
+    },
+    {
+      "role": 3,
+      "start": 512.85,
+      "end": 516.02,
+      "text": "What a strange drowsiness possesses them!"
+    },
+    {
+      "role": 4,
+      "start": 516.02,
+      "end": 517.84,
+      "text": "It is the quality o' the climate."
+    },
+    {
+      "role": 3,
+      "start": 517.84,
+      "end": 523.01,
+      "text": "Why Doth it not then our eyelids sink? I find not Myself disposed to sleep."
+    },
+    {
+      "role": 4,
+      "start": 523.01,
+      "end": 534.95,
+      "text": "Nor I; my spirits are nimble. They fell together all, as by consent; They dropp'd, as by a thunder-stroke. What might, Worthy Sebastian?"
+    },
+    {
+      "role": 4,
+      "start": 534.95,
+      "end": 551.48,
+      "text": "O, what might?--No more:-- And yet me thinks I see it in thy face, What thou shouldst be: the occasion speaks thee, and My strong imagination sees a crown Dropping upon thy head."
+    },
+    {
+      "role": 3,
+      "start": 551.48,
+      "end": 553.16,
+      "text": "What, art thou waking?"
+    },
+    {
+      "role": 4,
+      "start": 553.16,
+      "end": 554.68,
+      "text": "Do you not hear me speak?"
+    },
+    {
+      "role": 3,
+      "start": 554.68,
+      "end": 569.87,
+      "text": "I do; and surely It is a sleepy language and thou speak'st Out of thy sleep. What is it thou didst say? This is a strange repose, to be asleep With eyes wide open; standing, speaking, moving, And yet so fast asleep."
+    },
+    {
+      "role": 4,
+      "start": 569.87,
+      "end": 576.53,
+      "text": "Noble Sebastian, Thou let'st thy fortune sleep--die, rather; wink'st Whiles thou art waking."
+    },
+    {
+      "role": 3,
+      "start": 576.53,
+      "end": 580.26,
+      "text": "Thou dost snore distinctly; There's meaning in thy snores."
+    },
+    {
+      "role": 4,
+      "start": 580.26,
+      "end": 588.59,
+      "text": "I am more serious than my custom: you Must be so too, if heed me; which to do Trebles thee o'er."
+    },
+    {
+      "role": 3,
+      "start": 588.59,
+      "end": 590.22,
+      "text": "Well, I am standing water."
+    },
+    {
+      "role": 4,
+      "start": 590.22,
+      "end": 591.85,
+      "text": "I'll teach you how to flow."
+    },
+    {
+      "role": 3,
+      "start": 591.85,
+      "end": 595.19,
+      "text": "Do so: to ebb Hereditary sloth instructs me."
+    },
+    {
+      "role": 4,
+      "start": 595.19,
+      "end": 609.27,
+      "text": "O, If you but knew how you the purpose cherish Whiles thus you mock it! how, in stripping it, You more invest it! Ebbing men, indeed, Most often do so near the bottom run By their own fear or sloth."
+    },
+    {
+      "role": 3,
+      "start": 609.27,
+      "end": 617.45,
+      "text": "Prithee, say on: The setting of thine eye and cheek proclaim A matter from thee, and a birth indeed Which throes thee much to yield."
+    },
+    {
+      "role": 4,
+      "start": 617.45,
+      "end": 637.52,
+      "text": "Thus, sir: Although this lord of weak remembrance, this, Who shall be of as little memory When he is earth'd, hath here almost persuade,-- For he's a spirit of persuasion, only Professes to persuade,--the king his son's alive, 'Tis as impossible that he's undrown'd And he that sleeps here swims."
+    },
+    {
+      "role": 3,
+      "start": 637.52,
+      "end": 639.73,
+      "text": "I have no hope That he's undrown'd."
+    },
+    {
+      "role": 4,
+      "start": 639.73,
+      "end": 655.51,
+      "text": "O, out of that 'no hope' What great hope have you! no hope that way is Another way so high a hope that even Ambition cannot pierce a wink beyond, But doubt discovery there. Will you grant with me That Ferdinand is drown'd?"
+    },
+    {
+      "role": 3,
+      "start": 655.51,
+      "end": 656.51,
+      "text": "He's gone."
+    },
+    {
+      "role": 4,
+      "start": 656.51,
+      "end": 660.19,
+      "text": "Then, tell me, Who's the next heir of Naples?"
+    },
+    {
+      "role": 3,
+      "start": 660.19,
+      "end": 661.27,
+      "text": "Claribel."
+    },
+    {
+      "role": 4,
+      "start": 661.27,
+      "end": 677.42,
+      "text": "She that is queen of Tunis; she that dwells Ten leagues beyond man's life; she that from Naples Can have no note, unless the sun were post-- The man i' the moon's too slow--till new-born chins Be rough and razorable; she that--from whom?"
+    },
+    {
+      "role": 4,
+      "start": 677.42,
+      "end": 688.84,
+      "text": "We all were sea-swallow'd, though some cast again, And by that destiny to perform an act Whereof what's past is prologue, what to come In yours and my discharge."
+    },
+    {
+      "role": 3,
+      "start": 688.84,
+      "end": 698.55,
+      "text": "What stuff is this! how say you? 'Tis true, my brother's daughter's queen of Tunis; So is she heir of Naples; 'twixt which regions There is some space."
+    },
+    {
+      "role": 4,
+      "start": 698.55,
+      "end": 714.09,
+      "text": "A space whose every cubit Seems to cry out, 'How shall that Claribel Measure us back to Naples? Keep in Tunis, And let Sebastian wake.' Say, this were death That now hath seized them; why, they were no worse Than now they are."
+    },
+    {
+      "role": 4,
+      "start": 714.09,
+      "end": 731.97,
+      "text": "There be that can rule Naples As well as he that sleeps; lords that can prate As amply and unnecessarily As this Gonzalo; I myself could make A chough of as deep chat. O, that you bore The mind that I do! what a sleep were this For your advancement! Do you understand me?"
+    },
+    {
+      "role": 3,
+      "start": 731.97,
+      "end": 733.74,
+      "text": "Methinks I do."
+    },
+    {
+      "role": 4,
+      "start": 733.74,
+      "end": 736.78,
+      "text": "And how does your content Tender your own good fortune?"
+    },
+    {
+      "role": 3,
+      "start": 736.78,
+      "end": 739.49,
+      "text": "I remember You did supplant your brother Prospero."
+    },
+    {
+      "role": 4,
+      "start": 739.49,
+      "end": 749.14,
+      "text": "True: And look how well my garments sit upon me; Much feater than before: my brother's servants Were then my fellows; now they are my men."
+    },
+    {
+      "role": 3,
+      "start": 749.14,
+      "end": 750.88,
+      "text": "But, for your conscience?"
+    },
+    {
+      "role": 4,
+      "start": 750.88,
+      "end": 764.34,
+      "text": "Ay, sir; where lies that? if 'twere a kibe, 'Twould put me to my slipper: but I feel not This deity in my bosom: twenty consciences, That stand 'twixt me and Milan, candied be they And melt ere they molest!"
+    },
+    {
+      "role": 4,
+      "start": 764.34,
+      "end": 778.09,
+      "text": "Here lies your brother, No better than the earth he lies upon, If he were that which now he's like, that's dead; Whom I, with this obedient steel, three inches of it, Can lay to bed for ever;"
+    },
+    {
+      "role": 4,
+      "start": 778.09,
+      "end": 794.73,
+      "text": "whiles you, doing thus, To the perpetual wink for aye might put This ancient morsel, this Sir Prudence, who Should not upbraid our course. For all the rest, They'll take suggestion as a cat laps milk; They'll tell the clock to any business that We say befits the hour."
+    },
+    {
+      "role": 3,
+      "start": 794.73,
+      "end": 807.22,
+      "text": "Thy case, dear friend, Shall be my precedent; as thou got'st Milan, I'll come by Naples. Draw thy sword: one stroke Shall free thee from the tribute which thou payest; And I the king shall love thee."
+    },
+    {
+      "role": 4,
+      "start": 807.22,
+      "end": 812.32,
+      "text": "Draw together; And when I rear my hand, do you the like, To fall it on Gonzalo."
+    },
+    {
+      "role": 3,
+      "start": 812.32,
+      "end": 813.81,
+      "text": "O, but one word."
+    },
+    {
+      "role": 0,
+      "start": 813.81,
+      "end": 818.05,
+      "text": "They talk apart. Re-enter Ariel, invisible."
+    },
+    {
+      "role": 7,
+      "start": 818.05,
+      "end": 826.91,
+      "text": "My master through his art foresees the danger That you, his friend, are in; and sends me forth-- For else his project dies--to keep them living."
+    },
+    {
+      "role": 0,
+      "start": 826.91,
+      "end": 829.06,
+      "text": "Sings in Gonzalo's ear."
+    },
+    {
+      "role": 7,
+      "start": 829.06,
+      "end": 840.92,
+      "text": "While you here do snoring lie, Open-eyed conspiracy His time doth take. If of life you keep a care, Shake off slumber, and beware: Awake, awake!"
+    },
+    {
+      "role": 4,
+      "start": 840.92,
+      "end": 842.44,
+      "text": "Then let us both be sudden."
+    },
+    {
+      "role": 1,
+      "start": 842.44,
+      "end": 845.17,
+      "text": "Now, good angels Preserve the king."
+    },
+    {
+      "role": 0,
+      "start": 845.17,
+      "end": 846.25,
+      "text": "They wake."
+    },
+    {
+      "role": 2,
+      "start": 846.25,
+      "end": 852.77,
+      "text": "Why, how now? ho, awake! Why are you drawn? Wherefore this ghastly looking?"
+    },
+    {
+      "role": 1,
+      "start": 852.77,
+      "end": 853.97,
+      "text": "What's the matter?"
+    },
+    {
+      "role": 3,
+      "start": 853.97,
+      "end": 865.13,
+      "text": "Whiles we stood here securing your repose, Even now, we heard a hollow burst of bellowing Like bulls, or rather lions: did't not wake you? It struck mine ear most terribly."
+    },
+    {
+      "role": 2,
+      "start": 865.13,
+      "end": 866.43,
+      "text": "I heard nothing."
+    },
+    {
+      "role": 4,
+      "start": 866.43,
+      "end": 873.25,
+      "text": "O, 'twas a din to fright a monster's ear, To make an earthquake! sure, it was the roar Of a whole herd of lions."
+    },
+    {
+      "role": 2,
+      "start": 873.25,
+      "end": 875.11,
+      "text": "Heard you this, Gonzalo?"
+    },
+    {
+      "role": 1,
+      "start": 875.11,
+      "end": 886.43,
+      "text": "Upon mine honour, sir, I heard a humming, And that a strange one too, which did awake me: I shaked you, sir, and cried: as mine eyes open'd, I saw their weapons drawn: there was a noise, That's verily."
+    },
+    {
+      "role": 1,
+      "start": 886.43,
+      "end": 890.89,
+      "text": "'Tis best we stand upon our guard, Or that we quit this place; let's draw our weapons."
+    },
+    {
+      "role": 2,
+      "start": 890.89,
+      "end": 895.47,
+      "text": "Lead off this ground; and let's make further search For my poor son."
+    },
+    {
+      "role": 1,
+      "start": 895.47,
+      "end": 899.49,
+      "text": "Heavens keep him from these beasts! For he is, sure, i' the island."
+    },
+    {
+      "role": 2,
+      "start": 899.49,
+      "end": 900.71,
+      "text": "Lead away."
+    },
+    {
+      "role": 7,
+      "start": 900.71,
+      "end": 907.19,
+      "text": "Prospero my lord shall know what I have done: So, king, go safely on to seek thy son."
+    },
+    {
+      "role": 0,
+      "start": 907.19,
+      "end": 908.73,
+      "text": "Exeunt."
+    }
+  ]
+}

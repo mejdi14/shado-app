@@ -1,0 +1,353 @@
+{
+  "id": "macbeth-4-2",
+  "title": "The Attack on Macduff’s Castle",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Lady Macduff",
+    "Ross",
+    "Son",
+    "Messenger",
+    "First Murderer"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "LC",
+    "Rosalind Wills",
+    "David Lawrence",
+    "Ezwa",
+    "hefyd"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:39.78–00:13:53.00",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 253.22,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.45,
+      "text": "Fife. Macduff's castle. Enter Lady Macduff, her Son, and Ross."
+    },
+    {
+      "role": 1,
+      "start": 6.45,
+      "end": 9.82,
+      "text": "What had he done, to make him fly the land?"
+    },
+    {
+      "role": 2,
+      "start": 9.82,
+      "end": 12.36,
+      "text": "You must have patience, madam."
+    },
+    {
+      "role": 1,
+      "start": 12.36,
+      "end": 19.82,
+      "text": "He had none: His flight was madness: when our actions do not, Our fears do make us traitors."
+    },
+    {
+      "role": 2,
+      "start": 19.82,
+      "end": 23.66,
+      "text": "You know not Whether it was his wisdom or his fear."
+    },
+    {
+      "role": 1,
+      "start": 23.66,
+      "end": 42.05,
+      "text": "Wisdom! to leave his wife, to leave his babes, His mansion and his titles in a place From whence himself does fly? He loves us not; He wants the natural touch: for the poor wren, The most diminutive of birds, will fight, Her young ones in her nest, against the owl."
+    },
+    {
+      "role": 1,
+      "start": 42.05,
+      "end": 49.44,
+      "text": "All is the fear and nothing is the love; As little is the wisdom, where the flight So runs against all reason."
+    },
+    {
+      "role": 2,
+      "start": 49.44,
+      "end": 57.65,
+      "text": "My dearest coz, I pray you, school yourself: but for your husband, He is noble, wise, judicious, and best knows The fits o' the season."
+    },
+    {
+      "role": 2,
+      "start": 57.65,
+      "end": 70.44,
+      "text": "I dare not speak much further; But cruel are the times, when we are traitors And do not know ourselves, when we hold rumour From what we fear, yet know not what we fear, But float upon a wild and violent sea Each way and move."
+    },
+    {
+      "role": 2,
+      "start": 70.44,
+      "end": 80.64,
+      "text": "I take my leave of you: Shall not be long but I'll be here again: Things at the worst will cease, or else climb upward To what they were before. My pretty cousin, Blessing upon you!"
+    },
+    {
+      "role": 1,
+      "start": 80.64,
+      "end": 84.66,
+      "text": "Father'd he is, and yet he's fatherless."
+    },
+    {
+      "role": 2,
+      "start": 84.66,
+      "end": 91.56,
+      "text": "I am so much a fool, should I stay longer, It would be my disgrace and your discomfort: I take my leave at once."
+    },
+    {
+      "role": 0,
+      "start": 91.56,
+      "end": 93.18,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 93.18,
+      "end": 98.76,
+      "text": "Sirrah, your father's dead; And what will you do now? How will you live?"
+    },
+    {
+      "role": 3,
+      "start": 98.76,
+      "end": 100.36,
+      "text": "As birds do, mother."
+    },
+    {
+      "role": 1,
+      "start": 100.36,
+      "end": 102.44,
+      "text": "What, with worms and flies?"
+    },
+    {
+      "role": 3,
+      "start": 102.44,
+      "end": 105.45,
+      "text": "With what I get, I mean; and so do they."
+    },
+    {
+      "role": 1,
+      "start": 105.45,
+      "end": 110.04,
+      "text": "Poor bird! thou'ldst never fear the net nor lime, The pitfall nor the gin."
+    },
+    {
+      "role": 3,
+      "start": 110.04,
+      "end": 116.28,
+      "text": "Why should I, mother? Poor birds they are not set for. My father is not dead, for all your saying."
+    },
+    {
+      "role": 1,
+      "start": 116.28,
+      "end": 120.17,
+      "text": "Yes, he is dead; how wilt thou do for a father?"
+    },
+    {
+      "role": 3,
+      "start": 120.17,
+      "end": 122.4,
+      "text": "Nay, how will you do for a husband?"
+    },
+    {
+      "role": 1,
+      "start": 122.4,
+      "end": 125.58,
+      "text": "Why, I can buy me twenty at any market."
+    },
+    {
+      "role": 3,
+      "start": 125.58,
+      "end": 127.38,
+      "text": "Then you'll buy 'em to sell again."
+    },
+    {
+      "role": 1,
+      "start": 127.38,
+      "end": 132.13,
+      "text": "Thou speak'st with all thy wit: and yet, i' faith, With wit enough for thee."
+    },
+    {
+      "role": 3,
+      "start": 132.13,
+      "end": 134.24,
+      "text": "Was my father a traitor, mother?"
+    },
+    {
+      "role": 1,
+      "start": 134.24,
+      "end": 136.34,
+      "text": "Ay, that he was."
+    },
+    {
+      "role": 3,
+      "start": 136.34,
+      "end": 138.03,
+      "text": "What is a traitor?"
+    },
+    {
+      "role": 1,
+      "start": 138.03,
+      "end": 140.53,
+      "text": "Why, one that swears and lies."
+    },
+    {
+      "role": 3,
+      "start": 140.53,
+      "end": 142.6,
+      "text": "And be all traitors that do so?"
+    },
+    {
+      "role": 1,
+      "start": 142.6,
+      "end": 146.02,
+      "text": "Every one that does so is a traitor, and must be hanged."
+    },
+    {
+      "role": 3,
+      "start": 146.02,
+      "end": 148.95,
+      "text": "And must they all be hanged that swear and lie?"
+    },
+    {
+      "role": 1,
+      "start": 148.95,
+      "end": 150.26,
+      "text": "Every one."
+    },
+    {
+      "role": 3,
+      "start": 150.26,
+      "end": 151.72,
+      "text": "Who must hang them?"
+    },
+    {
+      "role": 1,
+      "start": 151.72,
+      "end": 153.74,
+      "text": "Why, the honest men."
+    },
+    {
+      "role": 3,
+      "start": 153.74,
+      "end": 160.56,
+      "text": "Then the liars and swearers are fools, for there are liars and swearers enow to beat the honest men and hang up them."
+    },
+    {
+      "role": 1,
+      "start": 160.56,
+      "end": 165.23,
+      "text": "Now, God help thee, poor monkey! But how wilt thou do for a father?"
+    },
+    {
+      "role": 3,
+      "start": 165.23,
+      "end": 172.01,
+      "text": "If he were dead, you'ld weep for him: if you would not, it were a good sign that I should quickly have a new father."
+    },
+    {
+      "role": 1,
+      "start": 172.01,
+      "end": 174.46,
+      "text": "Poor prattler, how thou talk'st!"
+    },
+    {
+      "role": 0,
+      "start": 174.46,
+      "end": 176.6,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 4,
+      "start": 176.6,
+      "end": 192.01,
+      "text": "Bless you, fair dame! I am not to you known, Though in your state of honour I am perfect. I doubt some danger does approach you nearly: If you will take a homely man's advice, Be not found here; hence, with your little ones."
+    },
+    {
+      "role": 4,
+      "start": 192.01,
+      "end": 204.84,
+      "text": "To fright you thus, methinks, I am too savage; To do worse to you were fell cruelty, Which is too nigh your person. Heaven preserve you! I dare abide no longer."
+    },
+    {
+      "role": 0,
+      "start": 204.84,
+      "end": 206.14,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 206.14,
+      "end": 221.68,
+      "text": "Whither should I fly? I have done no harm. But I remember now I am in this earthly world; where to do harm Is often laudable, to do good sometime Accounted dangerous folly: why then, alas, Do I put up that womanly defence, To say I have done no harm?"
+    },
+    {
+      "role": 0,
+      "start": 221.68,
+      "end": 223.68,
+      "text": "Enter Murderers."
+    },
+    {
+      "role": 1,
+      "start": 223.68,
+      "end": 225.38,
+      "text": "What are these faces?"
+    },
+    {
+      "role": 5,
+      "start": 225.38,
+      "end": 226.58,
+      "text": "Where is your husband?"
+    },
+    {
+      "role": 1,
+      "start": 226.58,
+      "end": 230.6,
+      "text": "I hope, in no place so unsanctified Where such as thou mayst find him."
+    },
+    {
+      "role": 5,
+      "start": 230.6,
+      "end": 232.0,
+      "text": "He's a traitor."
+    },
+    {
+      "role": 3,
+      "start": 232.0,
+      "end": 234.12,
+      "text": "Thou liest, thou shag-hair'd villain!"
+    },
+    {
+      "role": 5,
+      "start": 234.12,
+      "end": 235.68,
+      "text": "What, you egg!"
+    },
+    {
+      "role": 0,
+      "start": 235.68,
+      "end": 236.84,
+      "text": "Stabbing him."
+    },
+    {
+      "role": 5,
+      "start": 236.84,
+      "end": 239.16,
+      "text": "Young fry of treachery!"
+    },
+    {
+      "role": 3,
+      "start": 239.16,
+      "end": 242.5,
+      "text": "He has kill'd me, mother: Run away, I pray you!"
+    },
+    {
+      "role": 0,
+      "start": 242.5,
+      "end": 253.22,
+      "text": "Dies. Exit Lady Macduff, crying 'Murder!' Exeunt Murderers, following her."
+    }
+  ]
+}

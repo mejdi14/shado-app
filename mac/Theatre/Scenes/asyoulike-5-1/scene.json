@@ -1,0 +1,237 @@
+{
+  "id": "asyoulike-5-1",
+  "title": "Touchstone and William",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Touchstone",
+    "Audrey",
+    "William",
+    "Corin"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Mark F. Smith",
+    "Mindy H",
+    "Ernst Pattynama",
+    "Sibella Denton"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.38–00:03:36.01",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 198.63,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.08,
+      "text": "The forest. Enter Touchstone and Audrey."
+    },
+    {
+      "role": 1,
+      "start": 3.08,
+      "end": 6.66,
+      "text": "We shall find a time, Audrey; patience, gentle Audrey."
+    },
+    {
+      "role": 2,
+      "start": 6.66,
+      "end": 11.08,
+      "text": "Faith, the priest was good enough, for all the old gentleman's saying."
+    },
+    {
+      "role": 1,
+      "start": 11.08,
+      "end": 19.98,
+      "text": "A most wicked Sir Oliver, Audrey, a most vile Martext. But, Audrey, there is a youth here in the forest lays claim to you."
+    },
+    {
+      "role": 2,
+      "start": 19.98,
+      "end": 27.33,
+      "text": "Ay, I know who 'tis; he hath no interest in me in the world: here comes the man you mean."
+    },
+    {
+      "role": 1,
+      "start": 27.33,
+      "end": 37.7,
+      "text": "It is meat and drink to me to see a clown: by my troth, we that have good wits have much to answer for; we shall be flouting; we cannot hold."
+    },
+    {
+      "role": 0,
+      "start": 37.7,
+      "end": 38.98,
+      "text": "Enter William."
+    },
+    {
+      "role": 3,
+      "start": 38.98,
+      "end": 40.22,
+      "text": "Good even, Audrey."
+    },
+    {
+      "role": 2,
+      "start": 40.22,
+      "end": 42.4,
+      "text": "God ye good even, William."
+    },
+    {
+      "role": 3,
+      "start": 42.4,
+      "end": 44.1,
+      "text": "And good even to you, sir."
+    },
+    {
+      "role": 1,
+      "start": 44.1,
+      "end": 52.06,
+      "text": "Good even, gentle friend. Cover thy head, cover thy head; nay, prithee, be covered. How old are you, friend?"
+    },
+    {
+      "role": 3,
+      "start": 52.06,
+      "end": 53.94,
+      "text": "Five and twenty, sir."
+    },
+    {
+      "role": 1,
+      "start": 53.94,
+      "end": 56.93,
+      "text": "A ripe age. Is thy name William?"
+    },
+    {
+      "role": 3,
+      "start": 56.93,
+      "end": 58.06,
+      "text": "William, sir."
+    },
+    {
+      "role": 1,
+      "start": 58.06,
+      "end": 61.34,
+      "text": "A fair name. Wast born i' the forest here?"
+    },
+    {
+      "role": 3,
+      "start": 61.34,
+      "end": 63.08,
+      "text": "Ay, sir, I thank God."
+    },
+    {
+      "role": 1,
+      "start": 63.08,
+      "end": 67.02,
+      "text": "'Thank God;' a good answer. Art rich?"
+    },
+    {
+      "role": 3,
+      "start": 67.02,
+      "end": 69.18,
+      "text": "Faith, sir, so so."
+    },
+    {
+      "role": 1,
+      "start": 69.18,
+      "end": 78.77,
+      "text": "'So so' is good, very good, very excellent good; and yet it is not; it is but so so. Art thou wise?"
+    },
+    {
+      "role": 3,
+      "start": 78.77,
+      "end": 81.24,
+      "text": "Ay, sir, I have a pretty wit."
+    },
+    {
+      "role": 1,
+      "start": 81.24,
+      "end": 91.42,
+      "text": "Why, thou sayest well. I do now remember a saying, 'The fool doth think he is wise, but the wise man knows himself to be a fool.'"
+    },
+    {
+      "role": 1,
+      "start": 91.42,
+      "end": 104.65,
+      "text": "The heathen philosopher, when he had a desire to eat a grape, would open his lips when he put it into his mouth; meaning thereby that grapes were made to eat and lips to open. You do love this maid?"
+    },
+    {
+      "role": 3,
+      "start": 104.65,
+      "end": 106.1,
+      "text": "I do, sir."
+    },
+    {
+      "role": 1,
+      "start": 106.1,
+      "end": 108.64,
+      "text": "Give me your hand. Art thou learned?"
+    },
+    {
+      "role": 3,
+      "start": 108.64,
+      "end": 109.62,
+      "text": "No, sir."
+    },
+    {
+      "role": 1,
+      "start": 109.62,
+      "end": 130.06,
+      "text": "Then learn this of me: to have, is to have; for it is a figure in rhetoric that drink, being poured out of a cup into a glass, by filling the one doth empty the other; for all your writers do consent that ipse is he: now, you are not ipse, for I am he."
+    },
+    {
+      "role": 3,
+      "start": 130.06,
+      "end": 131.5,
+      "text": "Which he, sir?"
+    },
+    {
+      "role": 1,
+      "start": 131.5,
+      "end": 161.8,
+      "text": "He, sir, that must marry this woman. Therefore, you clown, abandon,--which is in the vulgar leave,--the society,--which in the boorish is company,--of this female,--which in the common is woman; which together is, abandon the society of this female, or, clown, thou perishest; or, to thy better understanding, diest; or, to wit I kill thee,"
+    },
+    {
+      "role": 1,
+      "start": 161.8,
+      "end": 182.72,
+      "text": "make thee away, translate thy life into death, thy liberty into bondage: I will deal in poison with thee, or in bastinado, or in steel; I will bandy with thee in faction; I will o'errun thee with policy; I will kill thee a hundred and fifty ways: therefore tremble and depart."
+    },
+    {
+      "role": 2,
+      "start": 182.72,
+      "end": 184.53,
+      "text": "Do, good William."
+    },
+    {
+      "role": 3,
+      "start": 184.53,
+      "end": 186.39,
+      "text": "God rest you merry, sir."
+    },
+    {
+      "role": 0,
+      "start": 186.39,
+      "end": 188.7,
+      "text": "Exit. Enter Corin."
+    },
+    {
+      "role": 4,
+      "start": 188.7,
+      "end": 192.54,
+      "text": "Our master and mistress seeks you; come, away, away!"
+    },
+    {
+      "role": 1,
+      "start": 192.54,
+      "end": 197.1,
+      "text": "Trip, Audrey! trip, Audrey! I attend, I attend."
+    },
+    {
+      "role": 0,
+      "start": 197.1,
+      "end": 198.63,
+      "text": "Exeunt."
+    }
+  ]
+}

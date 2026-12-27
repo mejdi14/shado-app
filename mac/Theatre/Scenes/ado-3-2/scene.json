@@ -1,0 +1,437 @@
+{
+  "id": "ado-3-2",
+  "title": "A Warning for Claudio",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Don Pedro",
+    "Claudio",
+    "Benedick",
+    "Leonato",
+    "Don John"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Bruce Pirie",
+    "Beth Thomas",
+    "mb",
+    "Bob Neufeld",
+    "Eden Rea-Hedrick"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_03_shakespeare_64kb.mp3",
+  "sourceRange": "00:06:45.72–00:12:51.92",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 366.2,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.2,
+      "text": "A room in Leonato's house. Enter Don Pedro, Claudio, Benedick, and Leonato."
+    },
+    {
+      "role": 1,
+      "start": 6.2,
+      "end": 11.68,
+      "text": "I do but stay till your marriage be consummate, and then go I toward Arragon."
+    },
+    {
+      "role": 2,
+      "start": 11.68,
+      "end": 14.88,
+      "text": "I'll bring you thither, my lord, if you'll vouchsafe me."
+    },
+    {
+      "role": 1,
+      "start": 14.88,
+      "end": 29.97,
+      "text": "Nay, that would be as great a soil in the new gloss of your marriage as to show a child his new coat and forbid him to wear it. I will only be bold with Benedick for his company; for, from the crown of his head to the sole of his foot,"
+    },
+    {
+      "role": 1,
+      "start": 29.97,
+      "end": 46.47,
+      "text": "he is all mirth: he hath twice or thrice cut Cupid's bow-string and the little hangman dare not shoot at him; he hath a heart as sound as a bell and his tongue is the clapper, for what his heart thinks his tongue speaks."
+    },
+    {
+      "role": 3,
+      "start": 46.47,
+      "end": 50.46,
+      "text": "Gallants, I am not as I have been."
+    },
+    {
+      "role": 4,
+      "start": 50.46,
+      "end": 53.83,
+      "text": "So say I methinks you are sadder."
+    },
+    {
+      "role": 2,
+      "start": 53.83,
+      "end": 55.68,
+      "text": "I hope he be in love."
+    },
+    {
+      "role": 1,
+      "start": 55.68,
+      "end": 65.1,
+      "text": "Hang him, truant! there's no true drop of blood in him, to be truly touched with love: if he be sad, he wants money."
+    },
+    {
+      "role": 3,
+      "start": 65.1,
+      "end": 67.0,
+      "text": "I have the toothache."
+    },
+    {
+      "role": 1,
+      "start": 67.0,
+      "end": 68.82,
+      "text": "Draw it."
+    },
+    {
+      "role": 3,
+      "start": 68.82,
+      "end": 69.56,
+      "text": "Hang it!"
+    },
+    {
+      "role": 2,
+      "start": 69.56,
+      "end": 72.43,
+      "text": "You must hang it first, and draw it afterwards."
+    },
+    {
+      "role": 1,
+      "start": 72.43,
+      "end": 75.38,
+      "text": "What! sigh for the toothache?"
+    },
+    {
+      "role": 4,
+      "start": 75.38,
+      "end": 78.53,
+      "text": "Where is but a humour or a worm."
+    },
+    {
+      "role": 3,
+      "start": 78.53,
+      "end": 82.32,
+      "text": "Well, every one can master a grief but he that has it."
+    },
+    {
+      "role": 2,
+      "start": 82.32,
+      "end": 84.6,
+      "text": "Yet say I, he is in love."
+    },
+    {
+      "role": 1,
+      "start": 84.6,
+      "end": 104.77,
+      "text": "There is no appearance of fancy in him, unless it be a fancy that he hath to strange disguises; as, to be a Dutchman today, a Frenchman to-morrow, or in the shape of two countries at once, as, a German from the waist downward, all slops, and a Spaniard from the hip upward, no doublet."
+    },
+    {
+      "role": 1,
+      "start": 104.77,
+      "end": 114.0,
+      "text": "Unless he have a fancy to this foolery, as it appears he hath, he is no fool for fancy, as you would have it appear he is."
+    },
+    {
+      "role": 2,
+      "start": 114.0,
+      "end": 120.61,
+      "text": "If he be not in love with some woman, there is no believing old signs: a' brushes his hat o' mornings; what should that bode?"
+    },
+    {
+      "role": 1,
+      "start": 120.61,
+      "end": 123.2,
+      "text": "Hath any man seen him at the barber's?"
+    },
+    {
+      "role": 2,
+      "start": 123.2,
+      "end": 129.2,
+      "text": "No, but the barber's man hath been seen with him, and the old ornament of his cheek hath already stuffed tennis-balls."
+    },
+    {
+      "role": 4,
+      "start": 129.2,
+      "end": 133.45,
+      "text": "Indeed, he looks younger than he did, by the loss of a beard."
+    },
+    {
+      "role": 1,
+      "start": 133.45,
+      "end": 137.81,
+      "text": "Nay, a' rubs himself with civet: can you smell him out by that?"
+    },
+    {
+      "role": 2,
+      "start": 137.81,
+      "end": 141.08,
+      "text": "That's as much as to say, the sweet youth's in love."
+    },
+    {
+      "role": 1,
+      "start": 141.08,
+      "end": 144.54,
+      "text": "The greatest note of it is his melancholy."
+    },
+    {
+      "role": 2,
+      "start": 144.54,
+      "end": 146.6,
+      "text": "And when was he wont to wash his face?"
+    },
+    {
+      "role": 1,
+      "start": 146.6,
+      "end": 151.97,
+      "text": "Yea, or to paint himself? for the which, I hear what they say of him."
+    },
+    {
+      "role": 2,
+      "start": 151.97,
+      "end": 157.14,
+      "text": "Nay, but his jesting spirit; which is now crept into a lute-string and now governed by stops."
+    },
+    {
+      "role": 1,
+      "start": 157.14,
+      "end": 163.26,
+      "text": "Indeed, that tells a heavy tale for him: conclude, conclude he is in love."
+    },
+    {
+      "role": 2,
+      "start": 163.26,
+      "end": 165.11,
+      "text": "Nay, but I know who loves him."
+    },
+    {
+      "role": 1,
+      "start": 165.11,
+      "end": 169.15,
+      "text": "That would I know too: I warrant, one that knows him not."
+    },
+    {
+      "role": 2,
+      "start": 169.15,
+      "end": 173.61,
+      "text": "Yes, and his ill conditions; and, in despite of all, dies for him."
+    },
+    {
+      "role": 1,
+      "start": 173.61,
+      "end": 176.4,
+      "text": "She shall be buried with her face upwards."
+    },
+    {
+      "role": 3,
+      "start": 176.4,
+      "end": 191.2,
+      "text": "Yet is this no charm for the toothache. Old signior, walk aside with me: I have studied eight or nine wise words to speak to you, which these hobby-horses must not hear."
+    },
+    {
+      "role": 0,
+      "start": 191.2,
+      "end": 194.1,
+      "text": "Exeunt Benedick and Leonato."
+    },
+    {
+      "role": 1,
+      "start": 194.1,
+      "end": 197.25,
+      "text": "For my life, to break with him about Beatrice."
+    },
+    {
+      "role": 2,
+      "start": 197.25,
+      "end": 204.82,
+      "text": "'Tis even so. Hero and Margaret have by this played their parts with Beatrice; and then the two bears will not bite one another when they meet."
+    },
+    {
+      "role": 0,
+      "start": 204.82,
+      "end": 206.59,
+      "text": "Enter Don John."
+    },
+    {
+      "role": 5,
+      "start": 206.59,
+      "end": 210.71,
+      "text": "My lord and brother, God save you!"
+    },
+    {
+      "role": 1,
+      "start": 210.71,
+      "end": 211.96,
+      "text": "Good den, brother."
+    },
+    {
+      "role": 5,
+      "start": 211.96,
+      "end": 216.95,
+      "text": "If your leisure served, I would speak with you."
+    },
+    {
+      "role": 1,
+      "start": 216.95,
+      "end": 218.04,
+      "text": "In private?"
+    },
+    {
+      "role": 5,
+      "start": 218.04,
+      "end": 228.08,
+      "text": "If it please you: yet Count Claudio may hear; for what I would speak of concerns him."
+    },
+    {
+      "role": 1,
+      "start": 228.08,
+      "end": 229.38,
+      "text": "What's the matter?"
+    },
+    {
+      "role": 0,
+      "start": 229.38,
+      "end": 230.62,
+      "text": "To Claudio."
+    },
+    {
+      "role": 5,
+      "start": 230.62,
+      "end": 234.44,
+      "text": "Means your lordship to be married to-morrow?"
+    },
+    {
+      "role": 1,
+      "start": 234.44,
+      "end": 236.02,
+      "text": "You know he does."
+    },
+    {
+      "role": 5,
+      "start": 236.02,
+      "end": 239.94,
+      "text": "I know not that, when he knows what I know."
+    },
+    {
+      "role": 2,
+      "start": 239.94,
+      "end": 243.16,
+      "text": "If there be any impediment, I pray you discover it."
+    },
+    {
+      "role": 5,
+      "start": 243.16,
+      "end": 265.81,
+      "text": "You may think I love you not: let that appear hereafter, and aim better at me by that I now will manifest. For my brother, I think he holds you well, and in dearness of heart hath holp to effect your ensuing marriage;--surely suit ill spent and labour ill bestowed."
+    },
+    {
+      "role": 1,
+      "start": 265.81,
+      "end": 267.72,
+      "text": "Why, what's the matter?"
+    },
+    {
+      "role": 5,
+      "start": 267.72,
+      "end": 278.58,
+      "text": "I came hither to tell you; and, circumstances shortened, for she has been too long a talking of, the lady is disloyal."
+    },
+    {
+      "role": 2,
+      "start": 278.58,
+      "end": 280.08,
+      "text": "Who, Hero?"
+    },
+    {
+      "role": 1,
+      "start": 280.08,
+      "end": 286.16,
+      "text": "Even she; Leonato's Hero, your Hero, every man's Hero:"
+    },
+    {
+      "role": 2,
+      "start": 286.16,
+      "end": 287.36,
+      "text": "Disloyal?"
+    },
+    {
+      "role": 5,
+      "start": 287.36,
+      "end": 297.6,
+      "text": "The word is too good to paint out her wickedness; I could say she were worse: think you of a worse title, and I will fit her to it."
+    },
+    {
+      "role": 5,
+      "start": 297.6,
+      "end": 314.2,
+      "text": "Wonder not till further warrant: go but with me to-night, you shall see her chamber-window entered, even the night before her wedding-day: if you love her then, to-morrow wed her; but it would better fit your honour to change your mind."
+    },
+    {
+      "role": 2,
+      "start": 314.2,
+      "end": 315.74,
+      "text": "May this be so?"
+    },
+    {
+      "role": 1,
+      "start": 315.74,
+      "end": 317.52,
+      "text": "I will not think it."
+    },
+    {
+      "role": 5,
+      "start": 317.52,
+      "end": 330.44,
+      "text": "If you dare not trust that you see, confess not that you know: if you will follow me, I will show you enough; and when you have seen more and heard more, proceed accordingly."
+    },
+    {
+      "role": 2,
+      "start": 330.44,
+      "end": 337.96,
+      "text": "If I see any thing to-night why I should not marry her to-morrow in the congregation, where I should wed, there will I shame her."
+    },
+    {
+      "role": 1,
+      "start": 337.96,
+      "end": 343.46,
+      "text": "And, as I wooed for thee to obtain her, I will join with thee to disgrace her."
+    },
+    {
+      "role": 5,
+      "start": 343.46,
+      "end": 353.29,
+      "text": "I will disparage her no farther till you are my witnesses: bear it coldly but till midnight, and let the issue show itself."
+    },
+    {
+      "role": 1,
+      "start": 353.29,
+      "end": 356.38,
+      "text": "O day untowardly turned!"
+    },
+    {
+      "role": 2,
+      "start": 356.38,
+      "end": 359.04,
+      "text": "O mischief strangely thwarting!"
+    },
+    {
+      "role": 5,
+      "start": 359.04,
+      "end": 364.58,
+      "text": "O plague right well prevented! so will you say when you have seen the sequel."
+    },
+    {
+      "role": 0,
+      "start": 364.58,
+      "end": 366.2,
+      "text": "Exeunt."
+    }
+  ]
+}

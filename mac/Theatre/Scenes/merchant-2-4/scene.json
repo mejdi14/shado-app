@@ -1,0 +1,185 @@
+{
+  "id": "merchant-2-4",
+  "title": "Plans for the Masque",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Lorenzo",
+    "Gratiano",
+    "Salarino",
+    "Salanio",
+    "Launcelot"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Aaron Elliott",
+    "David Leeson",
+    "Laurie Anne Walden",
+    "Rosalind Wills",
+    "L. Lambert Lawson"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:28.20–00:17:39.28",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 131.08,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.68,
+      "text": "The same. A street. Enter Gratiano, Lorenzo, Salarino, and Salanio."
+    },
+    {
+      "role": 1,
+      "start": 9.68,
+      "end": 17.28,
+      "text": "Nay, we will slink away in supper-time, Disguise us at my lodging and return, All in an hour."
+    },
+    {
+      "role": 2,
+      "start": 17.28,
+      "end": 19.47,
+      "text": "We have not made good preparation."
+    },
+    {
+      "role": 3,
+      "start": 19.47,
+      "end": 21.92,
+      "text": "We have not spoke us yet of torchbearers."
+    },
+    {
+      "role": 4,
+      "start": 21.92,
+      "end": 26.76,
+      "text": "'Tis vile, unless it may be quaintly order'd, And better in my mind not undertook."
+    },
+    {
+      "role": 1,
+      "start": 26.76,
+      "end": 30.37,
+      "text": "'Tis now but four o'clock: we have two hours To furnish us."
+    },
+    {
+      "role": 0,
+      "start": 30.37,
+      "end": 33.58,
+      "text": "Enter Launcelot, with a letter."
+    },
+    {
+      "role": 1,
+      "start": 33.58,
+      "end": 36.32,
+      "text": "Friend Launcelot, what's the news?"
+    },
+    {
+      "role": 5,
+      "start": 36.32,
+      "end": 42.18,
+      "text": "An it shall please you to break up this, it shall seem to signify."
+    },
+    {
+      "role": 1,
+      "start": 42.18,
+      "end": 49.84,
+      "text": "I know the hand: in faith, 'tis a fair hand; And whiter than the paper it writ on Is the fair hand that writ."
+    },
+    {
+      "role": 2,
+      "start": 49.84,
+      "end": 52.12,
+      "text": "Love-news, in faith."
+    },
+    {
+      "role": 5,
+      "start": 52.12,
+      "end": 54.03,
+      "text": "By your leave, sir."
+    },
+    {
+      "role": 1,
+      "start": 54.03,
+      "end": 55.52,
+      "text": "Whither goest thou?"
+    },
+    {
+      "role": 5,
+      "start": 55.52,
+      "end": 62.52,
+      "text": "Marry, sir, to bid my old master the Jew to sup to-night with my new master the Christian."
+    },
+    {
+      "role": 1,
+      "start": 62.52,
+      "end": 70.1,
+      "text": "Hold here, take this: tell gentle Jessica I will not fail her; speak it privately. Go, gentlemen,"
+    },
+    {
+      "role": 0,
+      "start": 70.1,
+      "end": 71.98,
+      "text": "Exit Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 71.98,
+      "end": 78.26,
+      "text": "Will you prepare you for this masque tonight? I am provided of a torch-bearer."
+    },
+    {
+      "role": 4,
+      "start": 78.26,
+      "end": 80.68,
+      "text": "Ay, marry, I'll be gone about it straight."
+    },
+    {
+      "role": 4,
+      "start": 80.68,
+      "end": 82.0,
+      "text": "And so will I."
+    },
+    {
+      "role": 1,
+      "start": 82.0,
+      "end": 87.0,
+      "text": "Meet me and Gratiano At Gratiano's lodging some hour hence."
+    },
+    {
+      "role": 3,
+      "start": 87.0,
+      "end": 88.38,
+      "text": "'Tis good we do so."
+    },
+    {
+      "role": 0,
+      "start": 88.38,
+      "end": 91.48,
+      "text": "Exeunt Salarino and Salanio."
+    },
+    {
+      "role": 2,
+      "start": 91.48,
+      "end": 94.56,
+      "text": "Was not that letter from fair Jessica?"
+    },
+    {
+      "role": 1,
+      "start": 94.56,
+      "end": 107.25,
+      "text": "I must needs tell thee all. She hath directed How I shall take her from her father's house, What gold and jewels she is furnish'd with, What page's suit she hath in readiness."
+    },
+    {
+      "role": 1,
+      "start": 107.25,
+      "end": 129.38,
+      "text": "If e'er the Jew her father come to heaven, It will be for his gentle daughter's sake: And never dare misfortune cross her foot, Unless she do it under this excuse, That she is issue to a faithless Jew. Come, go with me; peruse this as thou goest: Fair Jessica shall be my torch-beare r."
+    },
+    {
+      "role": 0,
+      "start": 129.38,
+      "end": 131.08,
+      "text": "Exeunt."
+    }
+  ]
+}

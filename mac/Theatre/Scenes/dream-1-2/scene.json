@@ -1,0 +1,309 @@
+{
+  "id": "dream-1-2",
+  "title": "The Players Choose Their Parts",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Quince",
+    "Bottom",
+    "Flute",
+    "Starveling",
+    "Snout",
+    "Snug",
+    "All"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Arielle Lipshaw",
+    "Bob Gonzalez",
+    "Jeff Schwab",
+    "Nolan Fount",
+    "Grace",
+    "Katalina Watt",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:16:53.80–00:22:46.49",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 352.69,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 11.69,
+      "text": "Athens. Quince's house. Enter Quince, Snug, Bottom, Flute, Snout, and Starveling."
+    },
+    {
+      "role": 1,
+      "start": 11.69,
+      "end": 13.88,
+      "text": "Is all our company here?"
+    },
+    {
+      "role": 2,
+      "start": 13.88,
+      "end": 18.62,
+      "text": "You were best to call them generally, man by man, according to the scrip."
+    },
+    {
+      "role": 1,
+      "start": 18.62,
+      "end": 27.75,
+      "text": "Here is the scroll of every man's name, which is thought fit, through all Athens, to play in our interlude before the duke and the duchess, on his wedding-day at night."
+    },
+    {
+      "role": 2,
+      "start": 27.75,
+      "end": 35.56,
+      "text": "First, good Peter Quince, say what the play treats on, then read the names of the actors, and so grow to a point."
+    },
+    {
+      "role": 1,
+      "start": 35.56,
+      "end": 43.12,
+      "text": "Marry, our play is, The most lamentable comedy, and most cruel death of Pyramus and Thisby."
+    },
+    {
+      "role": 2,
+      "start": 43.12,
+      "end": 54.43,
+      "text": "A very good piece of work, I assure you, and a merry. Now, good Peter Quince, call forth your actors by the scroll. Masters, spread yourselves."
+    },
+    {
+      "role": 1,
+      "start": 54.43,
+      "end": 57.75,
+      "text": "Answer as I call you. Nick Bottom, the weaver."
+    },
+    {
+      "role": 2,
+      "start": 57.75,
+      "end": 61.94,
+      "text": "Ready. Name what part I am for, and proceed."
+    },
+    {
+      "role": 1,
+      "start": 61.94,
+      "end": 65.34,
+      "text": "You, Nick Bottom, are set down for Pyramus."
+    },
+    {
+      "role": 2,
+      "start": 65.34,
+      "end": 69.28,
+      "text": "What is Pyramus? a lover, or a tyrant?"
+    },
+    {
+      "role": 1,
+      "start": 69.28,
+      "end": 72.94,
+      "text": "A lover, that kills himself most gallant for love."
+    },
+    {
+      "role": 2,
+      "start": 72.94,
+      "end": 87.18,
+      "text": "That will ask some tears in the true performing of it: if I do it, let the audience look to their eyes; I will move storms, I will condole in some measure."
+    },
+    {
+      "role": 2,
+      "start": 87.18,
+      "end": 99.64,
+      "text": "To the rest: yet my chief humour is for a tyrant: I could play Ercles rarely, or a part to tear a cat in, to make all split."
+    },
+    {
+      "role": 2,
+      "start": 99.64,
+      "end": 128.24,
+      "text": "The raging rocks And shivering shocks Shall break the locks Of prison gates; And Phibbus' car Shall shine from far And make and mar The foolish Fates. This was lofty! Now name the rest of the players. This is Ercles' vein, a tyrant's vein; a lover is more condoling."
+    },
+    {
+      "role": 1,
+      "start": 128.24,
+      "end": 130.48,
+      "text": "Francis Flute, the bellows-mender."
+    },
+    {
+      "role": 3,
+      "start": 130.48,
+      "end": 132.08,
+      "text": "Here, Peter Quince."
+    },
+    {
+      "role": 1,
+      "start": 132.08,
+      "end": 134.61,
+      "text": "Flute, you must take Thisby on you."
+    },
+    {
+      "role": 3,
+      "start": 134.61,
+      "end": 139.1,
+      "text": "What is Thisby? a wandering knight?"
+    },
+    {
+      "role": 1,
+      "start": 139.1,
+      "end": 141.59,
+      "text": "It is the lady that Pyramus must love."
+    },
+    {
+      "role": 3,
+      "start": 141.59,
+      "end": 148.08,
+      "text": "Nay, faith, let me not play a woman; I have a beard coming."
+    },
+    {
+      "role": 1,
+      "start": 148.08,
+      "end": 152.81,
+      "text": "That's all one: you shall play it in a mask, and you may speak as small as you will."
+    },
+    {
+      "role": 2,
+      "start": 152.81,
+      "end": 169.98,
+      "text": "An I may hide my face, let me play Thisby too, I'll speak in a monstrous little voice. 'Thisne, Thisne;' 'Ah, Pyramus, lover dear! thy Thisby dear, and lady dear!'"
+    },
+    {
+      "role": 1,
+      "start": 169.98,
+      "end": 174.21,
+      "text": "No, no; you must play Pyramus: and, Flute, you Thisby."
+    },
+    {
+      "role": 2,
+      "start": 174.21,
+      "end": 175.83,
+      "text": "Well, proceed."
+    },
+    {
+      "role": 1,
+      "start": 175.83,
+      "end": 177.69,
+      "text": "Robin Starveling, the tailor."
+    },
+    {
+      "role": 4,
+      "start": 177.69,
+      "end": 179.7,
+      "text": "Here, Peter Quince."
+    },
+    {
+      "role": 1,
+      "start": 179.7,
+      "end": 184.96,
+      "text": "Robin Starveling, you must play Thisby's mother. Tom Snout, the tinker."
+    },
+    {
+      "role": 5,
+      "start": 184.96,
+      "end": 186.21,
+      "text": "Here, Peter Quince."
+    },
+    {
+      "role": 1,
+      "start": 186.21,
+      "end": 195.52,
+      "text": "You, Pyramus' father: myself, Thisby's father: Snug, the joiner; you, the lion's part: and, I hope, here is a play fitted."
+    },
+    {
+      "role": 6,
+      "start": 195.52,
+      "end": 200.58,
+      "text": "Have you the lion's part written? pray you, if it be, give it me, for I am slow of study."
+    },
+    {
+      "role": 1,
+      "start": 200.58,
+      "end": 204.35,
+      "text": "You may do it extempore, for it is nothing but roaring."
+    },
+    {
+      "role": 2,
+      "start": 204.35,
+      "end": 219.53,
+      "text": "Let me play the lion too: I will roar, that I will do any man's heart good to hear me; I will roar, that I will make the duke say 'Let him roar again, let him roar again.'"
+    },
+    {
+      "role": 1,
+      "start": 219.53,
+      "end": 227.19,
+      "text": "An you should do it too terribly, you would fright the duchess and the ladies, that they would shriek; and that were enough to hang us all."
+    },
+    {
+      "role": 7,
+      "start": 227.19,
+      "end": 230.44,
+      "text": "That would hang us, every mother's son."
+    },
+    {
+      "role": 2,
+      "start": 230.44,
+      "end": 262.16,
+      "text": "I grant you, friends, if that you should fright the ladies out of their wits, they would have no more discretion but to hang us: but I will aggravate my voice so that I will roar you as gently as any sucking dove; I will roar you an 'twere any nightingale."
+    },
+    {
+      "role": 1,
+      "start": 262.16,
+      "end": 279.0,
+      "text": "You can play no part but Pyramus; for Pyramus is a sweet-faced man; a proper man, as one shall see in a summer's day; a most lovely gentleman-like man: therefore you must needs play Pyramus."
+    },
+    {
+      "role": 2,
+      "start": 279.0,
+      "end": 284.98,
+      "text": "Well, I will undertake it. What beard were I best to play it in?"
+    },
+    {
+      "role": 1,
+      "start": 284.98,
+      "end": 287.61,
+      "text": "Why, what you will."
+    },
+    {
+      "role": 2,
+      "start": 287.61,
+      "end": 301.05,
+      "text": "I will discharge it in either your straw-colour beard, your orange-tawny beard, your purple-in-grain beard, or your French-crown-colour beard, your perfect yellow."
+    },
+    {
+      "role": 1,
+      "start": 301.05,
+      "end": 321.12,
+      "text": "Some of your French crowns have no hair at all, and then you will play bare-faced. But, masters, here are your parts: and I am to entreat you, request you and desire you, to con them by to-morrow night; and meet me in the palace wood, a mile without the town, by moonlight;"
+    },
+    {
+      "role": 1,
+      "start": 321.12,
+      "end": 335.11,
+      "text": "there will we rehearse, for if we meet in the city, we shall be dogged with company, and our devices known. In the meantime I will draw a bill of properties, such as our play wants. I pray you, fail me not."
+    },
+    {
+      "role": 2,
+      "start": 335.11,
+      "end": 345.18,
+      "text": "We will meet; and there we may rehearse most obscenely and courageously. Take pains; be perfect: adieu."
+    },
+    {
+      "role": 1,
+      "start": 345.18,
+      "end": 347.47,
+      "text": "At the duke's oak we meet."
+    },
+    {
+      "role": 2,
+      "start": 347.47,
+      "end": 351.14,
+      "text": "Enough; hold or cut bow-strings."
+    },
+    {
+      "role": 0,
+      "start": 351.14,
+      "end": 352.69,
+      "text": "Exeunt."
+    }
+  ]
+}

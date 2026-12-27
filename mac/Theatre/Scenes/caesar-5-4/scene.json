@@ -1,0 +1,145 @@
+{
+  "id": "caesar-5-4",
+  "title": "Lucilius Poses as Brutus",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene IV",
+  "roles": [
+    "Narrator",
+    "Brutus",
+    "Cato",
+    "Lucilius",
+    "First Soldier",
+    "Second Soldier",
+    "Antony"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Denny Sayers",
+    "Sonja",
+    "Christian Al-Kadi",
+    "Mark I. Smith",
+    "om123",
+    "Barry Eads"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_05_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:04.60–00:17:12.06",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 127.46,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.38,
+      "text": "Another part of the field. Alarum. Enter fighting, Soldiers of both armies; then Brutus, Cato, Lucilius, and others."
+    },
+    {
+      "role": 1,
+      "start": 9.38,
+      "end": 14.37,
+      "text": "Yet, countrymen, O, yet hold up your heads!"
+    },
+    {
+      "role": 2,
+      "start": 14.37,
+      "end": 28.52,
+      "text": "What bastard doth not? Who will go with me? I will proclaim my name about the field: I am the son of Marcus Cato, ho! A foe to tyrants, and my country's friend; I am the son of Marcus Cato, ho!"
+    },
+    {
+      "role": 1,
+      "start": 28.52,
+      "end": 40.36,
+      "text": "And I am Brutus, Marcus Brutus, I; Brutus, my country's friend; know me for Brutus!"
+    },
+    {
+      "role": 0,
+      "start": 40.36,
+      "end": 41.39,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 41.39,
+      "end": 53.25,
+      "text": "O young and noble Cato, art thou down? Why, now thou diest as bravely as Titinius; And mayst be honour'd, being Cato's son."
+    },
+    {
+      "role": 4,
+      "start": 53.25,
+      "end": 56.07,
+      "text": "Yield, or thou diest."
+    },
+    {
+      "role": 3,
+      "start": 56.07,
+      "end": 62.18,
+      "text": "Only I yield to die: There is so much that thou wilt kill me straight;"
+    },
+    {
+      "role": 0,
+      "start": 62.18,
+      "end": 63.62,
+      "text": "Offering money."
+    },
+    {
+      "role": 3,
+      "start": 63.62,
+      "end": 66.84,
+      "text": "Kill Brutus, and be honour'd in his death."
+    },
+    {
+      "role": 4,
+      "start": 66.84,
+      "end": 69.76,
+      "text": "We must not. A noble prisoner!"
+    },
+    {
+      "role": 5,
+      "start": 69.76,
+      "end": 73.4,
+      "text": "Room, ho! Tell Antony, Brutus is ta'en."
+    },
+    {
+      "role": 4,
+      "start": 73.4,
+      "end": 76.64,
+      "text": "I'll tell the news. Here comes the general."
+    },
+    {
+      "role": 0,
+      "start": 76.64,
+      "end": 78.22,
+      "text": "Enter Antony."
+    },
+    {
+      "role": 4,
+      "start": 78.22,
+      "end": 82.28,
+      "text": "Brutus is ta'en, Brutus is ta'en, my lord."
+    },
+    {
+      "role": 6,
+      "start": 82.28,
+      "end": 83.28,
+      "text": "Where is he?"
+    },
+    {
+      "role": 3,
+      "start": 83.28,
+      "end": 105.09,
+      "text": "Safe, Antony; Brutus is safe enough: I dare assure thee that no enemy Shall ever take alive the noble Brutus: The gods defend him from so great a shame! When you do find him, or alive or dead, He will be found like Brutus, like himself."
+    },
+    {
+      "role": 6,
+      "start": 105.09,
+      "end": 125.32,
+      "text": "This is not Brutus, friend; but, I assure you, A prize no less in worth: keep this man safe; Give him all kindness: I had rather have Such men my friends than enemies. Go on, And see whether Brutus be alive or dead; And bring us word unto Octavius' tent How every thing is chanced."
+    },
+    {
+      "role": 0,
+      "start": 125.32,
+      "end": 127.46,
+      "text": "Exeunt."
+    }
+  ]
+}

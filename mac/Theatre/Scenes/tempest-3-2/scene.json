@@ -1,0 +1,489 @@
+{
+  "id": "tempest-3-2",
+  "title": "A Plot against Prospero",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Stephano",
+    "Trinculo",
+    "Caliban",
+    "Ariel"
+  ],
+  "readers": [
+    "Great Plains",
+    "Arielle Lipshaw",
+    "Ryan Dressler",
+    "Jason Mills",
+    "Karen Savage"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:05:56.66–00:13:49.31",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 472.65,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.42,
+      "text": "Another part of the island. Enter Caliban, Stephano, and Trinculo."
+    },
+    {
+      "role": 1,
+      "start": 6.42,
+      "end": 17.31,
+      "text": "Tell not me; when the butt is out, we will drink water; not a drop before: therefore bear up, and board 'em. Servant-monster, drink to me."
+    },
+    {
+      "role": 2,
+      "start": 17.31,
+      "end": 29.3,
+      "text": "Servant-monster! the folly of this island! They say there's but five upon this isle: we are three of them; if th' other two be brained like us, the state totters."
+    },
+    {
+      "role": 1,
+      "start": 29.3,
+      "end": 34.46,
+      "text": "Drink, servant-monster, when I bid thee: thy eyes are almost set in thy head."
+    },
+    {
+      "role": 2,
+      "start": 34.46,
+      "end": 40.58,
+      "text": "Where should they be set else? he were a brave monster indeed, if they were set in his tail."
+    },
+    {
+      "role": 1,
+      "start": 40.58,
+      "end": 55.99,
+      "text": "My man-monster hath drown'd his tongue in sack: for my part, the sea cannot drown me; I swam, ere I could recover the shore, five and thirty leagues off and on. By this light, thou shalt be my lieutenant, monster, or my standard."
+    },
+    {
+      "role": 2,
+      "start": 55.99,
+      "end": 59.42,
+      "text": "Your lieutenant, if you list; he's no standard."
+    },
+    {
+      "role": 1,
+      "start": 59.42,
+      "end": 61.73,
+      "text": "We'll not run, Monsieur Monster."
+    },
+    {
+      "role": 2,
+      "start": 61.73,
+      "end": 66.93,
+      "text": "Nor go neither; but you'll lie like dogs and yet say nothing neither."
+    },
+    {
+      "role": 1,
+      "start": 66.93,
+      "end": 70.86,
+      "text": "Moon-calf, speak once in thy life, if thou beest a good moon-calf."
+    },
+    {
+      "role": 3,
+      "start": 70.86,
+      "end": 77.54,
+      "text": "How does thy honour? Let me lick thy shoe. I'll not serve him; he's not valiant."
+    },
+    {
+      "role": 2,
+      "start": 77.54,
+      "end": 97.77,
+      "text": "Thou liest, most ignorant monster: I am in case to justle a constable. Why, thou deboshed fish thou, was there ever man a coward that hath drunk so much sack as I to-day? Wilt thou tell a monstrous lie, being but half a fish and half a monster?"
+    },
+    {
+      "role": 3,
+      "start": 97.77,
+      "end": 101.18,
+      "text": "Lo, how he mocks me! wilt thou let him, my lord?"
+    },
+    {
+      "role": 2,
+      "start": 101.18,
+      "end": 105.76,
+      "text": "'Lord' quoth he! That a monster should be such a natural!"
+    },
+    {
+      "role": 3,
+      "start": 105.76,
+      "end": 109.68,
+      "text": "Lo, lo, again! bite him to death, I prithee."
+    },
+    {
+      "role": 1,
+      "start": 109.68,
+      "end": 120.56,
+      "text": "Trinculo, keep a good tongue in your head: if you prove a mutineer,--the next tree! The poor monster's my subject and he shall not suffer indignity."
+    },
+    {
+      "role": 3,
+      "start": 120.56,
+      "end": 126.15,
+      "text": "I thank my noble lord. Wilt thou be pleased to hearken once again to the suit I made to thee?"
+    },
+    {
+      "role": 1,
+      "start": 126.15,
+      "end": 131.74,
+      "text": "Marry, will I kneel and repeat it; I will stand, and so shall Trinculo."
+    },
+    {
+      "role": 0,
+      "start": 131.74,
+      "end": 134.06,
+      "text": "Enter Ariel, invisible."
+    },
+    {
+      "role": 3,
+      "start": 134.06,
+      "end": 142.06,
+      "text": "As I told thee before, I am subject to a tyrant, a sorcerer, that by his cunning hath cheated me of the island."
+    },
+    {
+      "role": 4,
+      "start": 142.06,
+      "end": 143.57,
+      "text": "Thou liest."
+    },
+    {
+      "role": 3,
+      "start": 143.57,
+      "end": 151.22,
+      "text": "Thou liest, thou jesting monkey, thou: I would my valiant master would destroy thee! I do not lie."
+    },
+    {
+      "role": 1,
+      "start": 151.22,
+      "end": 157.39,
+      "text": "Trinculo, if you trouble him any more in's tale, by this hand, I will supplant some of your teeth."
+    },
+    {
+      "role": 2,
+      "start": 157.39,
+      "end": 159.84,
+      "text": "Why, I said nothing."
+    },
+    {
+      "role": 1,
+      "start": 159.84,
+      "end": 163.19,
+      "text": "Mum, then, and no more. Proceed."
+    },
+    {
+      "role": 3,
+      "start": 163.19,
+      "end": 174.07,
+      "text": "I say, by sorcery he got this isle; From me he got it. if thy greatness will Revenge it on him,--for I know thou darest, But this thing dare not,--"
+    },
+    {
+      "role": 1,
+      "start": 174.07,
+      "end": 175.48,
+      "text": "That's most certain."
+    },
+    {
+      "role": 3,
+      "start": 175.48,
+      "end": 178.69,
+      "text": "Thou shalt be lord of it and I'll serve thee."
+    },
+    {
+      "role": 1,
+      "start": 178.69,
+      "end": 182.59,
+      "text": "How now shall this be compassed? Canst thou bring me to the party?"
+    },
+    {
+      "role": 3,
+      "start": 182.59,
+      "end": 188.88,
+      "text": "Yea, yea, my lord: I'll yield him thee asleep, Where thou mayst knock a nail into his bead."
+    },
+    {
+      "role": 4,
+      "start": 188.88,
+      "end": 191.16,
+      "text": "Thou liest; thou canst not."
+    },
+    {
+      "role": 3,
+      "start": 191.16,
+      "end": 204.9,
+      "text": "What a pied ninny's this! Thou scurvy patch! I do beseech thy greatness, give him blows And take his bottle from him: when that's gone He shall drink nought but brine; for I'll not show him Where the quick freshes are."
+    },
+    {
+      "role": 1,
+      "start": 204.9,
+      "end": 215.77,
+      "text": "Trinculo, run into no further danger: interrupt the monster one word further, and, by this hand, I'll turn my mercy out o' doors and make a stock-fish of thee."
+    },
+    {
+      "role": 2,
+      "start": 215.77,
+      "end": 221.09,
+      "text": "Why, what did I? I did nothing. I'll go farther off."
+    },
+    {
+      "role": 1,
+      "start": 221.09,
+      "end": 223.06,
+      "text": "Didst thou not say he lied?"
+    },
+    {
+      "role": 4,
+      "start": 223.06,
+      "end": 224.5,
+      "text": "Thou liest."
+    },
+    {
+      "role": 1,
+      "start": 224.5,
+      "end": 226.55,
+      "text": "Do I so? take thou that."
+    },
+    {
+      "role": 0,
+      "start": 226.55,
+      "end": 227.65,
+      "text": "Beats Trinculo."
+    },
+    {
+      "role": 1,
+      "start": 227.65,
+      "end": 230.94,
+      "text": "As you like this, give me the lie another time."
+    },
+    {
+      "role": 2,
+      "start": 230.94,
+      "end": 242.03,
+      "text": "I did not give the lie. Out o' your wits and bearing too? A pox o' your bottle! this can sack and drinking do. A murrain on your monster, and the devil take your fingers!"
+    },
+    {
+      "role": 3,
+      "start": 242.03,
+      "end": 243.83,
+      "text": "Ha, ha, ha!"
+    },
+    {
+      "role": 1,
+      "start": 243.83,
+      "end": 247.56,
+      "text": "Now, forward with your tale. Prithee, stand farther off."
+    },
+    {
+      "role": 3,
+      "start": 247.56,
+      "end": 252.36,
+      "text": "Beat him enough: after a little time I'll beat him too."
+    },
+    {
+      "role": 1,
+      "start": 252.36,
+      "end": 255.2,
+      "text": "Stand farther. Come, proceed."
+    },
+    {
+      "role": 3,
+      "start": 255.2,
+      "end": 274.67,
+      "text": "Why, as I told thee, 'tis a custom with him, I' th' afternoon to sleep: there thou mayst brain him, Having first seized his books, or with a log Batter his skull, or paunch him with a stake, Or cut his wezand with thy knife."
+    },
+    {
+      "role": 3,
+      "start": 274.67,
+      "end": 295.78,
+      "text": "Remember First to possess his books; for without them He's but a sot, as I am, nor hath not One spirit to command: they all do hate him As rootedly as I. Burn but his books. He has brave utensils,--for so he calls them--"
+    },
+    {
+      "role": 3,
+      "start": 295.78,
+      "end": 316.56,
+      "text": "Which when he has a house, he'll deck withal And that most deeply to consider is The beauty of his daughter; he himself Calls her a nonpareil: I never saw a woman, But only Sycorax my dam and she; But she as far surpasseth Sycorax As great'st does least."
+    },
+    {
+      "role": 1,
+      "start": 316.56,
+      "end": 318.88,
+      "text": "Is it so brave a lass?"
+    },
+    {
+      "role": 3,
+      "start": 318.88,
+      "end": 324.95,
+      "text": "Ay, lord; she will become thy bed, I warrant. And bring thee forth brave brood."
+    },
+    {
+      "role": 1,
+      "start": 324.95,
+      "end": 336.63,
+      "text": "Monster, I will kill this man: his daughter and I will be king and queen--save our graces!--and Trinculo and thyself shall be viceroys. Dost thou like the plot, Trinculo?"
+    },
+    {
+      "role": 2,
+      "start": 336.63,
+      "end": 338.42,
+      "text": "Excellent."
+    },
+    {
+      "role": 1,
+      "start": 338.42,
+      "end": 344.42,
+      "text": "Give me thy hand: I am sorry I beat thee; but, while thou livest, keep a good tongue in thy head."
+    },
+    {
+      "role": 3,
+      "start": 344.42,
+      "end": 349.22,
+      "text": "Within this half hour will he be asleep: Wilt thou destroy him then?"
+    },
+    {
+      "role": 1,
+      "start": 349.22,
+      "end": 350.87,
+      "text": "Ay, on mine honour."
+    },
+    {
+      "role": 4,
+      "start": 350.87,
+      "end": 352.97,
+      "text": "This will I tell my master."
+    },
+    {
+      "role": 3,
+      "start": 352.97,
+      "end": 362.59,
+      "text": "Thou makest me merry; I am full of pleasure: Let us be jocund: will you troll the catch You taught me but while-ere?"
+    },
+    {
+      "role": 1,
+      "start": 362.59,
+      "end": 368.45,
+      "text": "At thy request, monster, I will do reason, any reason. Come on, Trinculo, let us sing."
+    },
+    {
+      "role": 0,
+      "start": 368.45,
+      "end": 369.5,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 369.5,
+      "end": 374.12,
+      "text": "Flout 'em and scout 'em And scout 'em and flout 'em Thought is free."
+    },
+    {
+      "role": 3,
+      "start": 374.12,
+      "end": 376.02,
+      "text": "That's not the tune."
+    },
+    {
+      "role": 0,
+      "start": 376.02,
+      "end": 379.16,
+      "text": "Ariel plays the tune on a tabour and pipe."
+    },
+    {
+      "role": 1,
+      "start": 379.16,
+      "end": 381.46,
+      "text": "What is this same?"
+    },
+    {
+      "role": 2,
+      "start": 381.46,
+      "end": 386.52,
+      "text": "This is the tune of our catch, played by the picture of Nobody."
+    },
+    {
+      "role": 1,
+      "start": 386.52,
+      "end": 391.8,
+      "text": "If thou beest a man, show thyself in thy likeness: if thou beest a devil, take't as thou list."
+    },
+    {
+      "role": 2,
+      "start": 391.8,
+      "end": 394.68,
+      "text": "O, forgive me my sins!"
+    },
+    {
+      "role": 1,
+      "start": 394.68,
+      "end": 398.86,
+      "text": "He that dies pays all debts: I defy thee. Mercy upon us!"
+    },
+    {
+      "role": 3,
+      "start": 398.86,
+      "end": 400.76,
+      "text": "Art thou afeard?"
+    },
+    {
+      "role": 1,
+      "start": 400.76,
+      "end": 403.0,
+      "text": "No, monster, not I."
+    },
+    {
+      "role": 3,
+      "start": 403.0,
+      "end": 413.81,
+      "text": "Be not afeard; the isle is full of noises, Sounds and sweet airs, that give delight and hurt not."
+    },
+    {
+      "role": 3,
+      "start": 413.81,
+      "end": 442.32,
+      "text": "Sometimes a thousand twangling instruments Will hum about mine ears, and sometime voices That, if I then had waked after long sleep, Will make me sleep again: and then, in dreaming, The clouds methought would open and show riches Ready to drop upon me that, when I waked, I cried to dream again."
+    },
+    {
+      "role": 1,
+      "start": 442.32,
+      "end": 447.48,
+      "text": "This will prove a brave kingdom to me, where I shall have my music for nothing."
+    },
+    {
+      "role": 3,
+      "start": 447.48,
+      "end": 451.31,
+      "text": "When Prospero is destroyed."
+    },
+    {
+      "role": 1,
+      "start": 451.31,
+      "end": 454.38,
+      "text": "That shall be by and by: I remember the story."
+    },
+    {
+      "role": 2,
+      "start": 454.38,
+      "end": 460.36,
+      "text": "The sound is going away; let's follow it, and after do our work."
+    },
+    {
+      "role": 1,
+      "start": 460.36,
+      "end": 466.06,
+      "text": "Lead, monster; we'll follow. I would I could see this tabourer; he lays it on."
+    },
+    {
+      "role": 2,
+      "start": 466.06,
+      "end": 471.2,
+      "text": "Wilt come? I'll follow, Stephano."
+    },
+    {
+      "role": 0,
+      "start": 471.2,
+      "end": 472.65,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "macbeth-3-5",
+  "title": "Hecate’s Rebuke",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene V",
+  "roles": [
+    "Narrator",
+    "First Witch",
+    "Hecate"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Jennifer Stearns",
+    "Ruth Golding"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:22:17.54–00:24:35.52",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 137.98,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.36,
+      "text": "A Heath. Thunder. Enter the three Witches meeting Hecate."
+    },
+    {
+      "role": 1,
+      "start": 5.36,
+      "end": 8.7,
+      "text": "Why, how now, Hecate! you look angerly."
+    },
+    {
+      "role": 2,
+      "start": 8.7,
+      "end": 33.24,
+      "text": "Have I not reason, beldams as you are, Saucy and overbold? How did you dare To trade and traffic with Macbeth In riddles and affairs of death; And I, the mistress of your charms, The close contriver of all harms, Was never call'd to bear my part, Or show the glory of our art?"
+    },
+    {
+      "role": 2,
+      "start": 33.24,
+      "end": 49.67,
+      "text": "And, which is worse, all you have done Hath been but for a wayward son, Spiteful and wrathful, who, as others do, Loves for his own ends, not for you."
+    },
+    {
+      "role": 2,
+      "start": 49.67,
+      "end": 69.27,
+      "text": "But make amends now: get you gone, And at the pit of Acheron Meet me i' the morning: thither he Will come to know his destiny: Your vessels and your spells provide, Your charms and every thing beside."
+    },
+    {
+      "role": 2,
+      "start": 69.27,
+      "end": 88.84,
+      "text": "I am for the air; this night I'll spend Unto a dismal and a fatal end: Great business must be wrought ere noon: Upon the corner of the moon There hangs a vaporous drop profound; I'll catch it ere it come to ground:"
+    },
+    {
+      "role": 2,
+      "start": 88.84,
+      "end": 116.88,
+      "text": "And that distill'd by magic sleights Shall raise such artificial sprites As by the strength of their illusion Shall draw him on to his confusion: He shall spurn fate, scorn death, and bear He hopes 'bove wisdom, grace and fear: And you all know, security Is mortals' chiefest enemy."
+    },
+    {
+      "role": 0,
+      "start": 116.88,
+      "end": 122.18,
+      "text": "Music and a song within: 'Come away, come away,' &c."
+    },
+    {
+      "role": 2,
+      "start": 122.18,
+      "end": 130.92,
+      "text": "Hark! I am call'd; my little spirit, see, Sits in a foggy cloud, and stays for me."
+    },
+    {
+      "role": 0,
+      "start": 130.92,
+      "end": 132.08,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 132.08,
+      "end": 135.79,
+      "text": "Come, let's make haste; she'll soon be back again."
+    },
+    {
+      "role": 0,
+      "start": 135.79,
+      "end": 137.98,
+      "text": "Exeunt."
+    }
+  ]
+}

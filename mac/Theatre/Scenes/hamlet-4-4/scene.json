@@ -1,0 +1,201 @@
+{
+  "id": "hamlet-4-4",
+  "title": "The Army of Fortinbras",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene IV",
+  "roles": [
+    "Narrator",
+    "Fortinbras",
+    "Captain",
+    "Hamlet",
+    "Rosencrantz"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Algy Pug",
+    "Wupperhippo",
+    "Arielle Lipshaw",
+    "Grace"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:08:18.35–00:12:06.82",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 228.47,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.73,
+      "text": "A plain in Denmark. Enter Fortinbras, a Captain, and Soldiers, marching."
+    },
+    {
+      "role": 1,
+      "start": 6.73,
+      "end": 27.54,
+      "text": "Go, captain, from me greet the Danish king; Tell him that, by his licence, Fortinbras Craves the conveyance of a promised march Over his kingdom. You know the rendezvous. If that his majesty would aught with us, We shall express our duty in his eye; And let him know so."
+    },
+    {
+      "role": 2,
+      "start": 27.54,
+      "end": 29.77,
+      "text": "I will do't, my lord."
+    },
+    {
+      "role": 1,
+      "start": 29.77,
+      "end": 32.22,
+      "text": "Go softly on."
+    },
+    {
+      "role": 0,
+      "start": 32.22,
+      "end": 40.33,
+      "text": "Exeunt Fortinbras and Soldiers. Enter Hamlet, Rosencrantz, Guildenstern, and others."
+    },
+    {
+      "role": 3,
+      "start": 40.33,
+      "end": 42.91,
+      "text": "Good sir, whose powers are these?"
+    },
+    {
+      "role": 2,
+      "start": 42.91,
+      "end": 44.96,
+      "text": "They are of Norway, sir."
+    },
+    {
+      "role": 3,
+      "start": 44.96,
+      "end": 47.11,
+      "text": "How purposed, sir, I pray you?"
+    },
+    {
+      "role": 2,
+      "start": 47.11,
+      "end": 49.7,
+      "text": "Against some part of Poland."
+    },
+    {
+      "role": 3,
+      "start": 49.7,
+      "end": 51.51,
+      "text": "Who commands them, sir?"
+    },
+    {
+      "role": 2,
+      "start": 51.51,
+      "end": 55.03,
+      "text": "The nephews to old Norway, Fortinbras."
+    },
+    {
+      "role": 3,
+      "start": 55.03,
+      "end": 59.33,
+      "text": "Goes it against the main of Poland, sir, Or for some frontier?"
+    },
+    {
+      "role": 2,
+      "start": 59.33,
+      "end": 77.81,
+      "text": "Truly to speak, and with no addition, We go to gain a little patch of ground That hath in it no profit but the name. To pay five ducats, five, I would not farm it; Nor will it yield to Norway or the Pole A ranker rate, should it be sold in fee."
+    },
+    {
+      "role": 3,
+      "start": 77.81,
+      "end": 80.4,
+      "text": "Why, then the Polack never will defend it."
+    },
+    {
+      "role": 2,
+      "start": 80.4,
+      "end": 83.45,
+      "text": "Yes, it is already garrison'd."
+    },
+    {
+      "role": 3,
+      "start": 83.45,
+      "end": 100.21,
+      "text": "Two thousand souls and twenty thousand ducats Will not debate the question of this straw: This is the imposthume of much wealth and peace, That inward breaks, and shows no cause without Why the man dies. I humbly thank you, sir."
+    },
+    {
+      "role": 2,
+      "start": 100.21,
+      "end": 102.03,
+      "text": "God be wi' you, sir."
+    },
+    {
+      "role": 0,
+      "start": 102.03,
+      "end": 102.99,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 102.99,
+      "end": 104.88,
+      "text": "Wilt please you go, my lord?"
+    },
+    {
+      "role": 3,
+      "start": 104.88,
+      "end": 108.01,
+      "text": "I'll be with you straight go a little before."
+    },
+    {
+      "role": 0,
+      "start": 108.01,
+      "end": 111.01,
+      "text": "Exeunt all except Hamlet."
+    },
+    {
+      "role": 3,
+      "start": 111.01,
+      "end": 125.27,
+      "text": "How all occasions do inform against me, And spur my dull revenge! What is a man, If his chief good and market of his time Be but to sleep and feed? a beast, no more."
+    },
+    {
+      "role": 3,
+      "start": 125.27,
+      "end": 143.35,
+      "text": "Sure, he that made us with such large discourse, Looking before and after, gave us not That capability and god-like reason To fust in us unused. Now, whether it be Bestial oblivion, or some craven scruple Of thinking too precisely on the event,"
+    },
+    {
+      "role": 3,
+      "start": 143.35,
+      "end": 158.18,
+      "text": "A thought which, quarter'd, hath but one part wisdom And ever three parts coward, I do not know Why yet I live to say 'This thing's to do;' Sith I have cause and will and strength and means To do't."
+    },
+    {
+      "role": 3,
+      "start": 158.18,
+      "end": 181.96,
+      "text": "Examples gross as earth exhort me: Witness this army of such mass and charge Led by a delicate and tender prince, Whose spirit with divine ambition puff'd Makes mouths at the invisible event, Exposing what is mortal and unsure To all that fortune, death and danger dare, Even for an egg-shell."
+    },
+    {
+      "role": 3,
+      "start": 181.96,
+      "end": 200.85,
+      "text": "Rightly to be great Is not to stir without great argument, But greatly to find quarrel in a straw When honour's at the stake. How stand I then, That have a father kill'd, a mother stain'd, Excitements of my reason and my blood, And let all sleep?"
+    },
+    {
+      "role": 3,
+      "start": 200.85,
+      "end": 220.47,
+      "text": "while, to my shame, I see The imminent death of twenty thousand men, That, for a fantasy and trick of fame, Go to their graves like beds, fight for a plot Whereon the numbers cannot try the cause, Which is not tomb enough and continent To hide the slain?"
+    },
+    {
+      "role": 3,
+      "start": 220.47,
+      "end": 226.93,
+      "text": "O, from this time forth, My thoughts be bloody, or be nothing worth!"
+    },
+    {
+      "role": 0,
+      "start": 226.93,
+      "end": 228.47,
+      "text": "Exit."
+    }
+  ]
+}

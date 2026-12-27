@@ -1,0 +1,561 @@
+{
+  "id": "hamlet-3-4",
+  "title": "The Queen’s Closet",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene IV",
+  "roles": [
+    "Narrator",
+    "Polonius",
+    "Hamlet",
+    "Gertrude",
+    "Ghost"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Algy Pug",
+    "Arielle Lipshaw",
+    "Amy Gramour",
+    "Bob Gonzalez"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:39:02.24–00:51:25.36",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 743.12,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.69,
+      "text": "The Queen's closet. Enter Queen Gertrude and Polonius."
+    },
+    {
+      "role": 1,
+      "start": 5.69,
+      "end": 23.14,
+      "text": "He will come straight. Look you lay home to him: Tell him his pranks have been too broad to bear with, And that your grace hath screen'd and stood between Much heat and him. I'll sconce me even here. Pray you, be round with him."
+    },
+    {
+      "role": 0,
+      "start": 23.14,
+      "end": 24.43,
+      "text": "Within."
+    },
+    {
+      "role": 2,
+      "start": 24.43,
+      "end": 26.9,
+      "text": "Mother, mother, mother!"
+    },
+    {
+      "role": 3,
+      "start": 26.9,
+      "end": 31.1,
+      "text": "I'll warrant you, Fear me not: withdraw, I hear him coming."
+    },
+    {
+      "role": 0,
+      "start": 31.1,
+      "end": 36.18,
+      "text": "Polonius hides behind the arras. Enter Hamlet."
+    },
+    {
+      "role": 2,
+      "start": 36.18,
+      "end": 38.05,
+      "text": "Now, mother, what's the matter?"
+    },
+    {
+      "role": 3,
+      "start": 38.05,
+      "end": 41.43,
+      "text": "Hamlet, thou hast thy father much offended."
+    },
+    {
+      "role": 2,
+      "start": 41.43,
+      "end": 43.82,
+      "text": "Mother, you have my father much offended."
+    },
+    {
+      "role": 3,
+      "start": 43.82,
+      "end": 46.77,
+      "text": "Come, come, you answer with an idle tongue."
+    },
+    {
+      "role": 2,
+      "start": 46.77,
+      "end": 49.34,
+      "text": "Go, go, you question with a wicked tongue."
+    },
+    {
+      "role": 3,
+      "start": 49.34,
+      "end": 51.16,
+      "text": "Why, how now, Hamlet!"
+    },
+    {
+      "role": 2,
+      "start": 51.16,
+      "end": 52.82,
+      "text": "What's the matter now?"
+    },
+    {
+      "role": 3,
+      "start": 52.82,
+      "end": 54.78,
+      "text": "Have you forgot me?"
+    },
+    {
+      "role": 2,
+      "start": 54.78,
+      "end": 62.62,
+      "text": "No, by the rood, not so: You are the queen, your husband's brother's wife; And--would it were not so!--you are my mother."
+    },
+    {
+      "role": 3,
+      "start": 62.62,
+      "end": 65.87,
+      "text": "Nay, then, I'll set those to you that can speak."
+    },
+    {
+      "role": 2,
+      "start": 65.87,
+      "end": 73.48,
+      "text": "Come, come, and sit you down; you shall not budge; You go not till I set you up a glass Where you may see the inmost part of you."
+    },
+    {
+      "role": 3,
+      "start": 73.48,
+      "end": 81.27,
+      "text": "What wilt thou do? thou wilt not murder me? Help, help, ho!"
+    },
+    {
+      "role": 0,
+      "start": 81.27,
+      "end": 82.56,
+      "text": "Behind."
+    },
+    {
+      "role": 1,
+      "start": 82.56,
+      "end": 87.11,
+      "text": "What, ho! help, help, help!"
+    },
+    {
+      "role": 0,
+      "start": 87.11,
+      "end": 88.4,
+      "text": "Drawing."
+    },
+    {
+      "role": 2,
+      "start": 88.4,
+      "end": 91.6,
+      "text": "How now! a rat? Dead, for a ducat, dead!"
+    },
+    {
+      "role": 0,
+      "start": 91.6,
+      "end": 94.45,
+      "text": "Makes a pass through the arras."
+    },
+    {
+      "role": 0,
+      "start": 94.45,
+      "end": 95.77,
+      "text": "Behind."
+    },
+    {
+      "role": 1,
+      "start": 95.77,
+      "end": 103.58,
+      "text": "O, I am slain!"
+    },
+    {
+      "role": 0,
+      "start": 103.58,
+      "end": 105.72,
+      "text": "Falls and dies."
+    },
+    {
+      "role": 3,
+      "start": 105.72,
+      "end": 108.33,
+      "text": "O me, what hast thou done?"
+    },
+    {
+      "role": 2,
+      "start": 108.33,
+      "end": 111.23,
+      "text": "Nay, I know not: Is it the king?"
+    },
+    {
+      "role": 3,
+      "start": 111.23,
+      "end": 113.78,
+      "text": "O, what a rash and bloody deed is this!"
+    },
+    {
+      "role": 2,
+      "start": 113.78,
+      "end": 119.78,
+      "text": "A bloody deed! almost as bad, good mother, As kill a king, and marry with his brother."
+    },
+    {
+      "role": 3,
+      "start": 119.78,
+      "end": 121.76,
+      "text": "As kill a king!"
+    },
+    {
+      "role": 2,
+      "start": 121.76,
+      "end": 123.7,
+      "text": "Ay, lady, 'twas my word."
+    },
+    {
+      "role": 0,
+      "start": 123.7,
+      "end": 127.8,
+      "text": "Lifts up the array and discovers Polonius."
+    },
+    {
+      "role": 2,
+      "start": 127.8,
+      "end": 142.06,
+      "text": "Thou wretched, rash, intruding fool, farewell! I took thee for thy better: take thy fortune; Thou find'st to be too busy is some danger. Leave wringing of your hands: peace!"
+    },
+    {
+      "role": 2,
+      "start": 142.06,
+      "end": 153.91,
+      "text": "sit you down, And let me wring your heart; for so I shall, If it be made of penetrable stuff, If damned custom have not brass'd it so That it is proof and bulwark against sense."
+    },
+    {
+      "role": 3,
+      "start": 153.91,
+      "end": 159.3,
+      "text": "What have I done, that thou darest wag thy tongue In noise so rude against me?"
+    },
+    {
+      "role": 2,
+      "start": 159.3,
+      "end": 173.94,
+      "text": "Such an act That blurs the grace and blush of modesty, Calls virtue hypocrite, takes off the rose From the fair forehead of an innocent love And sets a blister there, makes marriage-vows As false as dicers' oaths:"
+    },
+    {
+      "role": 2,
+      "start": 173.94,
+      "end": 192.61,
+      "text": "O, such a deed As from the body of contraction plucks The very soul, and sweet religion makes A rhapsody of words: heaven's face doth glow: Yea, this solidity and compound mass, With tristful visage, as against the doom, Is thought-sick at the act."
+    },
+    {
+      "role": 3,
+      "start": 192.61,
+      "end": 198.15,
+      "text": "Ay me, what act, That roars so loud, and thunders in the index?"
+    },
+    {
+      "role": 2,
+      "start": 198.15,
+      "end": 219.05,
+      "text": "Look here, upon this picture, and on this, The counterfeit presentment of two brothers. See, what a grace was seated on this brow; Hyperion's curls; the front of Jove himself; An eye like Mars, to threaten and command; A station like the herald Mercury New-lighted on a heaven-kissing hill;"
+    },
+    {
+      "role": 2,
+      "start": 219.05,
+      "end": 240.14,
+      "text": "A combination and a form indeed, Where every god did seem to set his seal, To give the world assurance of a man: This was your husband. Look you now, what follows: Here is your husband; like a mildew'd ear, Blasting his wholesome brother. Have you eyes?"
+    },
+    {
+      "role": 2,
+      "start": 240.14,
+      "end": 257.74,
+      "text": "Could you on this fair mountain leave to feed, And batten on this moor? Ha! have you eyes? You cannot call it love; for at your age The hey-day in the blood is tame, it's humble, And waits upon the judgment: and what judgment Would step from this to this?"
+    },
+    {
+      "role": 2,
+      "start": 257.74,
+      "end": 273.47,
+      "text": "Sense, sure, you have, Else could you not have motion; but sure, that sense Is apoplex'd; for madness would not err, Nor sense to ecstasy was ne'er so thrall'd But it reserved some quantity of choice, To serve in such a difference."
+    },
+    {
+      "role": 2,
+      "start": 273.47,
+      "end": 289.87,
+      "text": "What devil was't That thus hath cozen'd you at hoodman-blind? Eyes without feeling, feeling without sight, Ears without hands or eyes, smelling sans all, Or but a sickly part of one true sense Could not so mope."
+    },
+    {
+      "role": 2,
+      "start": 289.87,
+      "end": 310.6,
+      "text": "O shame! where is thy blush? Rebellious hell, If thou canst mutine in a matron's bones, To flaming youth let virtue be as wax, And melt in her own fire: proclaim no shame When the compulsive ardour gives the charge, Since frost itself as actively doth burn And reason panders will."
+    },
+    {
+      "role": 3,
+      "start": 310.6,
+      "end": 322.35,
+      "text": "O Hamlet, speak no more: Thou turn'st mine eyes into my very soul; And there I see such black and grained spots As will not leave their tinct."
+    },
+    {
+      "role": 2,
+      "start": 322.35,
+      "end": 333.23,
+      "text": "Nay, but to live In the rank sweat of an enseamed bed, Stew'd in corruption, honeying and making love Over the nasty sty,--"
+    },
+    {
+      "role": 3,
+      "start": 333.23,
+      "end": 341.82,
+      "text": "O, speak to me no more; These words, like daggers, enter in mine ears; No more, sweet Hamlet!"
+    },
+    {
+      "role": 2,
+      "start": 341.82,
+      "end": 355.56,
+      "text": "A murderer and a villain; A slave that is not twentieth part the tithe Of your precedent lord; a vice of kings; A cutpurse of the empire and the rule, That from a shelf the precious diadem stole, And put it in his pocket!"
+    },
+    {
+      "role": 3,
+      "start": 355.56,
+      "end": 357.02,
+      "text": "No more!"
+    },
+    {
+      "role": 2,
+      "start": 357.02,
+      "end": 360.42,
+      "text": "A king of shreds and patches,--"
+    },
+    {
+      "role": 0,
+      "start": 360.42,
+      "end": 362.32,
+      "text": "Enter Ghost."
+    },
+    {
+      "role": 2,
+      "start": 362.32,
+      "end": 369.51,
+      "text": "Save me, and hover o'er me with your wings, You heavenly guards! What would your gracious figure?"
+    },
+    {
+      "role": 3,
+      "start": 369.51,
+      "end": 372.24,
+      "text": "Alas, he's mad!"
+    },
+    {
+      "role": 2,
+      "start": 372.24,
+      "end": 382.49,
+      "text": "Do you not come your tardy son to chide, That, lapsed in time and passion, lets go by The important acting of your dread command? O, say!"
+    },
+    {
+      "role": 4,
+      "start": 382.49,
+      "end": 405.34,
+      "text": "Do not forget: this visitation Is but to whet thy almost blunted purpose. But, look, amazement on thy mother sits: O, step between her and her fighting soul: Conceit in weakest bodies strongest works: Speak to her, Hamlet."
+    },
+    {
+      "role": 2,
+      "start": 405.34,
+      "end": 407.69,
+      "text": "How is it with you, lady?"
+    },
+    {
+      "role": 3,
+      "start": 407.69,
+      "end": 416.82,
+      "text": "Alas, how is't with you, That you do bend your eye on vacancy And with the incorporal air do hold discourse?"
+    },
+    {
+      "role": 3,
+      "start": 416.82,
+      "end": 439.06,
+      "text": "Forth at your eyes your spirits wildly peep; And, as the sleeping soldiers in the alarm, Your bedded hair, like life in excrements, Starts up, and stands on end. O gentle son, Upon the heat and flame of thy distemper Sprinkle cool patience. Whereon do you look?"
+    },
+    {
+      "role": 2,
+      "start": 439.06,
+      "end": 461.76,
+      "text": "On him, on him! Look you, how pale he glares! His form and cause conjoin'd, preaching to stones, Would make them capable. Do not look upon me; Lest with this piteous action you convert My stern effects: then what I have to do Will want true colour; tears perchance for blood."
+    },
+    {
+      "role": 3,
+      "start": 461.76,
+      "end": 463.75,
+      "text": "To whom do you speak this?"
+    },
+    {
+      "role": 2,
+      "start": 463.75,
+      "end": 465.59,
+      "text": "Do you see nothing there?"
+    },
+    {
+      "role": 3,
+      "start": 465.59,
+      "end": 470.16,
+      "text": "Nothing at all; yet all that is I see."
+    },
+    {
+      "role": 2,
+      "start": 470.16,
+      "end": 472.03,
+      "text": "Nor did you nothing hear?"
+    },
+    {
+      "role": 3,
+      "start": 472.03,
+      "end": 474.86,
+      "text": "No, nothing but ourselves."
+    },
+    {
+      "role": 2,
+      "start": 474.86,
+      "end": 483.63,
+      "text": "Why, look you there! look, how it steals away! My father, in his habit as he lived! Look, where he goes, even now, out at the portal!"
+    },
+    {
+      "role": 0,
+      "start": 483.63,
+      "end": 485.52,
+      "text": "Exit Ghost."
+    },
+    {
+      "role": 3,
+      "start": 485.52,
+      "end": 493.04,
+      "text": "This the very coinage of your brain: This bodiless creation ecstasy Is very cunning in."
+    },
+    {
+      "role": 2,
+      "start": 493.04,
+      "end": 508.19,
+      "text": "Ecstasy! My pulse, as yours, doth temperately keep time, And makes as healthful music: it is not madness That I have utter'd: bring me to the test, And I the matter will re-word; which madness Would gambol from."
+    },
+    {
+      "role": 2,
+      "start": 508.19,
+      "end": 523.92,
+      "text": "Mother, for love of grace, Lay not that mattering unction to your soul, That not your trespass, but my madness speaks: It will but skin and film the ulcerous place, Whilst rank corruption, mining all within, Infects unseen."
+    },
+    {
+      "role": 2,
+      "start": 523.92,
+      "end": 544.4,
+      "text": "Confess yourself to heaven; Repent what's past; avoid what is to come; And do not spread the compost on the weeds, To make them ranker. Forgive me this my virtue; For in the fatness of these pursy times Virtue itself of vice must pardon beg, Yea, curb and woo for leave to do him good."
+    },
+    {
+      "role": 3,
+      "start": 544.4,
+      "end": 548.18,
+      "text": "O Hamlet, thou hast cleft my heart in twain."
+    },
+    {
+      "role": 2,
+      "start": 548.18,
+      "end": 560.14,
+      "text": "O, throw away the worser part of it, And live the purer with the other half. Good night: but go not to mine uncle's bed; Assume a virtue, if you have it not."
+    },
+    {
+      "role": 2,
+      "start": 560.14,
+      "end": 580.7,
+      "text": "That monster, custom, who all sense doth eat, Of habits devil, is angel yet in this, That to the use of actions fair and good He likewise gives a frock or livery, That aptly is put on. Refrain to-night, And that shall lend a kind of easiness To the next abstinence: the next more easy;"
+    },
+    {
+      "role": 2,
+      "start": 580.7,
+      "end": 597.42,
+      "text": "For use almost can change the stamp of nature, And either … the devil, or throw him out With wondrous potency. Once more, good night: And when you are desirous to be bless'd, I'll blessing beg of you. For this same lord,"
+    },
+    {
+      "role": 0,
+      "start": 597.42,
+      "end": 599.68,
+      "text": "Pointing to Polonius."
+    },
+    {
+      "role": 2,
+      "start": 599.68,
+      "end": 608.3,
+      "text": "I do repent: but heaven hath pleased it so, To punish me with this and this with me, That I must be their scourge and minister."
+    },
+    {
+      "role": 2,
+      "start": 608.3,
+      "end": 623.38,
+      "text": "I will bestow him, and will answer well The death I gave him. So, again, good night. I must be cruel, only to be kind: Thus bad begins and worse remains behind. One word more, good lady."
+    },
+    {
+      "role": 3,
+      "start": 623.38,
+      "end": 625.1,
+      "text": "What shall I do?"
+    },
+    {
+      "role": 2,
+      "start": 625.1,
+      "end": 639.32,
+      "text": "Not this, by no means, that I bid you do: Let the bloat king tempt you again to bed; Pinch wanton on your cheek; call you his mouse; And let him, for a pair of reechy kisses, Or paddling in your neck with his damn'd fingers,"
+    },
+    {
+      "role": 2,
+      "start": 639.32,
+      "end": 658.37,
+      "text": "Make you to ravel all this matter out, That I essentially am not in madness, But mad in craft. 'Twere good you let him know; For who, that's but a queen, fair, sober, wise, Would from a paddock, from a bat, a gib, Such dear concernings hide? who would do so?"
+    },
+    {
+      "role": 2,
+      "start": 658.37,
+      "end": 671.83,
+      "text": "No, in despite of sense and secrecy, Unpeg the basket on the house's top. Let the birds fly, and, like the famous ape, To try conclusions, in the basket creep, And break your own neck down."
+    },
+    {
+      "role": 3,
+      "start": 671.83,
+      "end": 681.3,
+      "text": "Be thou assured, if words be made of breath, And breath of life, I have no life to breathe What thou hast said to me."
+    },
+    {
+      "role": 2,
+      "start": 681.3,
+      "end": 684.48,
+      "text": "I must to England; you know that?"
+    },
+    {
+      "role": 3,
+      "start": 684.48,
+      "end": 688.93,
+      "text": "Alack, I had forgot: 'tis so concluded on."
+    },
+    {
+      "role": 2,
+      "start": 688.93,
+      "end": 701.5,
+      "text": "There's letters seal'd: and my two schoolfellows, Whom I will trust as I will adders fang'd, They bear the mandate; they must sweep my way, And marshal me to knavery."
+    },
+    {
+      "role": 2,
+      "start": 701.5,
+      "end": 717.18,
+      "text": "Let it work; For 'tis the sport to have the engineer Hoist with his own petard: and 't shall go hard But I will delve one yard below their mines, And blow them at the moon: O, 'tis most sweet, When in one line two crafts directly meet."
+    },
+    {
+      "role": 2,
+      "start": 717.18,
+      "end": 737.9,
+      "text": "This man shall set me packing: I'll lug the guts into the neighbour room. Mother, good night. Indeed this counsellor Is now most still, most secret and most grave, Who was in life a foolish prating knave. Come, sir, to draw toward an end with you. Good night, mother."
+    },
+    {
+      "role": 0,
+      "start": 737.9,
+      "end": 743.12,
+      "text": "Exeunt severally; Hamlet dragging in Polonius."
+    }
+  ]
+}

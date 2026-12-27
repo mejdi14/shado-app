@@ -1,0 +1,159 @@
+{
+  "id": "romeo-2-1",
+  "title": "The Orchard Wall",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Chorus",
+    "Romeo",
+    "Benvolio",
+    "Mercutio"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "LibriVox cast",
+    "mb",
+    "MarcyT",
+    "Eden Rea-Hedrick"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:16.78–00:03:27.44",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 190.66,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.27,
+      "text": "Prologue. Enter Chorus."
+    },
+    {
+      "role": 1,
+      "start": 3.27,
+      "end": 18.38,
+      "text": "Now old desire doth in his death-bed lie, And young affection gapes to be his heir; That fair for which love groan'd for and would die, With tender Juliet match'd, is now not fair."
+    },
+    {
+      "role": 1,
+      "start": 18.38,
+      "end": 31.65,
+      "text": "Now Romeo is beloved and loves again, Alike betwitched by the charm of looks, But to his foe supposed he must complain, And she steal love's sweet bait from fearful hooks:"
+    },
+    {
+      "role": 1,
+      "start": 31.65,
+      "end": 53.71,
+      "text": "Being held a foe, he may not have access To breathe such vows as lovers use to swear; And she as much in love, her means much less To meet her new-beloved any where: But passion lends them power, time means, to meet Tempering extremities with extreme sweet."
+    },
+    {
+      "role": 0,
+      "start": 53.71,
+      "end": 55.62,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 55.62,
+      "end": 61.06,
+      "text": "A lane by the wall of Capulet's orchard. Enter Romeo."
+    },
+    {
+      "role": 2,
+      "start": 61.06,
+      "end": 68.53,
+      "text": "Can I go forward when my heart is here? Turn back, dull earth, and find thy centre out."
+    },
+    {
+      "role": 0,
+      "start": 68.53,
+      "end": 75.16,
+      "text": "He climbs the wall, and leaps down within it. Enter Benvolio and Mercutio."
+    },
+    {
+      "role": 3,
+      "start": 75.16,
+      "end": 78.11,
+      "text": "Romeo! my cousin Romeo!"
+    },
+    {
+      "role": 4,
+      "start": 78.11,
+      "end": 81.97,
+      "text": "He is wise; And, on my lie, hath stol'n him home to bed."
+    },
+    {
+      "role": 3,
+      "start": 81.97,
+      "end": 88.42,
+      "text": "He ran this way, and leap'd this orchard wall: Call, good Mercutio."
+    },
+    {
+      "role": 4,
+      "start": 88.42,
+      "end": 100.52,
+      "text": "Nay, I'll conjure too. Romeo! humours! madman! passion! lover! Appear thou in the likeness of a sigh: Speak but one rhyme, and I am satisfied; Cry but 'Ay me!'"
+    },
+    {
+      "role": 4,
+      "start": 100.52,
+      "end": 118.01,
+      "text": "pronounce but 'love' and 'dove;' Speak to my gossip Venus one fair word, One nick-name for her purblind son and heir, Young Adam Cupid, he that shot so trim, When King Cophetua loved the beggar-maid! He heareth not, he stirreth not, he moveth not; The ape is dead, and I must conjure him."
+    },
+    {
+      "role": 4,
+      "start": 118.01,
+      "end": 130.36,
+      "text": "I conjure thee by Rosaline's bright eyes, By her high forehead and her scarlet lip, By her fine foot, straight leg and quivering thigh And the demesnes that there adjacent lie, That in thy likeness thou appear to us!"
+    },
+    {
+      "role": 3,
+      "start": 130.36,
+      "end": 134.6,
+      "text": "And if he hear thee, thou wilt anger him."
+    },
+    {
+      "role": 4,
+      "start": 134.6,
+      "end": 143.45,
+      "text": "This cannot anger him: 'twould anger him To raise a spirit in his mistress' circle Of some strange nature, letting it there stand Till she had laid it and conjured it down;"
+    },
+    {
+      "role": 4,
+      "start": 143.45,
+      "end": 150.23,
+      "text": "That were some spite: my invocation Is fair and honest, and in his mistres s' name I conjure only but to raise up him."
+    },
+    {
+      "role": 3,
+      "start": 150.23,
+      "end": 160.39,
+      "text": "Come, he hath hid himself among these trees, To be consorted with the humorous night: Blind is his love and best befits the dark."
+    },
+    {
+      "role": 4,
+      "start": 160.39,
+      "end": 169.44,
+      "text": "If love be blind, love cannot hit the mark. Now will he sit under a medlar tree, And wish his mistress were that kind of fruit As maids call medlars, when they laugh alone."
+    },
+    {
+      "role": 4,
+      "start": 169.44,
+      "end": 181.5,
+      "text": "Romeo, that she were, O, that she were An open et caetera, thou a poperin pear! Romeo, good night: I'll to my truckle-bed; This field-bed is too cold for me to sleep: Come, shall we go?"
+    },
+    {
+      "role": 3,
+      "start": 181.5,
+      "end": 188.87,
+      "text": "Go, then; for 'tis in vain To seek him here that means not to be found."
+    },
+    {
+      "role": 0,
+      "start": 188.87,
+      "end": 190.66,
+      "text": "Exeunt."
+    }
+  ]
+}

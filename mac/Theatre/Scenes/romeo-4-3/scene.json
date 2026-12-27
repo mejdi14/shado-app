@@ -1,0 +1,131 @@
+{
+  "id": "romeo-4-3",
+  "title": "Juliet Takes the Potion",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Juliet",
+    "Lady Capulet"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Beth Thomas",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:11:49.44–00:14:50.93",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 181.49,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.58,
+      "text": "Juliet's chamber. Enter Juliet and Nurse."
+    },
+    {
+      "role": 1,
+      "start": 3.58,
+      "end": 18.18,
+      "text": "Ay, those attires are best: but, gentle nurse, I pray thee, leave me to my self to-night, For I have need of many orisons To move the heavens to smile upon my state, Which, well thou know'st, is cross, and full of sin."
+    },
+    {
+      "role": 0,
+      "start": 18.18,
+      "end": 20.6,
+      "text": "Enter Lady Capulet."
+    },
+    {
+      "role": 2,
+      "start": 20.6,
+      "end": 24.35,
+      "text": "What, are you busy, ho? need you my help?"
+    },
+    {
+      "role": 1,
+      "start": 24.35,
+      "end": 39.11,
+      "text": "No, madam; we have cull'd such necessaries As are behoveful for our state to-morrow: So please you, let me now be left alone, And let the nurse this night sit up with you; For, I am sure, you have your hands full all, In this so sudden business."
+    },
+    {
+      "role": 2,
+      "start": 39.11,
+      "end": 45.12,
+      "text": "Good night: Get thee to bed, and rest; for thou hast need."
+    },
+    {
+      "role": 0,
+      "start": 45.12,
+      "end": 48.9,
+      "text": "Exeunt Lady Capulet and Nurse."
+    },
+    {
+      "role": 1,
+      "start": 48.9,
+      "end": 63.52,
+      "text": "Farewell! God knows when we shall meet again. I have a faint cold fear thrills through my veins, That almost freezes up the heat of life: I'll call them back again to comfort me: Nurse! What should she do here?"
+    },
+    {
+      "role": 1,
+      "start": 63.52,
+      "end": 76.06,
+      "text": "My dismal scene I needs must act alone. Come, vial. What if this mixture do not work at all? Shall I be married then to-morrow morning? No, no: this shall forbid it: lie thou there."
+    },
+    {
+      "role": 0,
+      "start": 76.06,
+      "end": 78.3,
+      "text": "Laying down her dagger."
+    },
+    {
+      "role": 1,
+      "start": 78.3,
+      "end": 87.78,
+      "text": "What if it be a poison, which the friar Subtly hath minister'd to have me dead, Lest in this marriage he should be dishonour'd, Because he married me before to Romeo?"
+    },
+    {
+      "role": 1,
+      "start": 87.78,
+      "end": 100.97,
+      "text": "I fear it is: and yet, methinks, it should not, For he hath still been tried a holy man. How if, when I am laid into the tomb, I wake before the time that Romeo Come to redeem me? there's a fearful point!"
+    },
+    {
+      "role": 1,
+      "start": 100.97,
+      "end": 118.71,
+      "text": "Shall I not, then, be stifled in the vault, To whose foul mouth no healthsome air breathes in, And there die strangled ere my Romeo comes? Or, if I live, is it not very like, The horrible conceit of death and night, Together with the terror of the place,--"
+    },
+    {
+      "role": 1,
+      "start": 118.71,
+      "end": 134.64,
+      "text": "As in a vault, an ancient receptacle, Where, for these many hundred years, the bones Of all my buried ancestors are packed: Where bloody Tybalt, yet but green in earth, Lies festering in his shroud; where, as they say, At some hours in the night spirits resort;--"
+    },
+    {
+      "role": 1,
+      "start": 134.64,
+      "end": 151.24,
+      "text": "Alack, alack, is it not like that I, So early waking, what with loathsome smells, And shrieks like mandrakes' torn out of the earth, That living mortals, hearing them, run mad:-- O, if I wake, shall I not be distraught, Environed with all these hideous fears?"
+    },
+    {
+      "role": 1,
+      "start": 151.24,
+      "end": 163.95,
+      "text": "And madly play with my forefather's joints? And pluck the mangled Tybalt from his shroud? And, in this rage, with some great kinsman's bone, As with a club, dash out my desperate brains?"
+    },
+    {
+      "role": 1,
+      "start": 163.95,
+      "end": 177.9,
+      "text": "O, look! methinks I see my cousin's ghost Seeking out Romeo, that did spit his body Upon a rapier's point: stay, Tybalt, stay! Romeo, I come! this do I drink to thee."
+    },
+    {
+      "role": 0,
+      "start": 177.9,
+      "end": 181.49,
+      "text": "She falls upon her bed, within the curtains."
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "id": "hamlet-4-5",
+  "title": "Ophelia and Laertes",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene V",
+  "roles": [
+    "Narrator",
+    "Gertrude",
+    "Gentleman",
+    "Horatio",
+    "Ophelia",
+    "Claudius",
+    "Laertes",
+    "Danes"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Amy Gramour",
+    "Martin Geeson",
+    "Robert Hoffman",
+    "Miss Avarice",
+    "Elizabeth Klett",
+    "Nathanial W.C. Higgins",
+    "Martin Geeson, Algy Pug, Wupperhippo & Ric F"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:12:08.66–00:25:43.40",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 814.74,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.57,
+      "text": "Elsinore. A room in the castle. Enter Queen Gertrude, Horatio, and a Gentleman."
+    },
+    {
+      "role": 1,
+      "start": 7.57,
+      "end": 9.49,
+      "text": "I will not speak with her."
+    },
+    {
+      "role": 2,
+      "start": 9.49,
+      "end": 16.84,
+      "text": "She is importunate, indeed distract: Her mood will needs be pitied."
+    },
+    {
+      "role": 1,
+      "start": 16.84,
+      "end": 18.32,
+      "text": "What would she have?"
+    },
+    {
+      "role": 2,
+      "start": 18.32,
+      "end": 43.47,
+      "text": "She speaks much of her father; says she hears There's tricks i' the world; and hems, and beats her heart; Spurns enviously at straws; speaks things in doubt, That carry but half sense: her speech is nothing, Yet the unshaped use of it doth move The hearers to collection;"
+    },
+    {
+      "role": 2,
+      "start": 43.47,
+      "end": 63.54,
+      "text": "they aim at it, And botch the words up fit to their own thoughts; Which, as her winks, and nods, and gestures yield them, Indeed would make one think there might be thought, Though nothing sure, yet much unhappily."
+    },
+    {
+      "role": 3,
+      "start": 63.54,
+      "end": 70.3,
+      "text": "'Twere good she were spoken with; for she may strew Dangerous conjectures in ill-breeding minds."
+    },
+    {
+      "role": 1,
+      "start": 70.3,
+      "end": 71.66,
+      "text": "Let her come in."
+    },
+    {
+      "role": 0,
+      "start": 71.66,
+      "end": 73.59,
+      "text": "Exit Horatio."
+    },
+    {
+      "role": 1,
+      "start": 73.59,
+      "end": 87.58,
+      "text": "To my sick soul, as sin's true nature is, Each toy seems prologue to some great amiss: So full of artless jealousy is guilt, It spills itself in fearing to be spilt."
+    },
+    {
+      "role": 0,
+      "start": 87.58,
+      "end": 90.74,
+      "text": "Re-enter Horatio, with Ophelia."
+    },
+    {
+      "role": 4,
+      "start": 90.74,
+      "end": 94.33,
+      "text": "Where is the beauteous majesty of Denmark?"
+    },
+    {
+      "role": 1,
+      "start": 94.33,
+      "end": 96.14,
+      "text": "How now, Ophelia!"
+    },
+    {
+      "role": 0,
+      "start": 96.14,
+      "end": 96.14,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 96.14,
+      "end": 107.91,
+      "text": "How should I your true love know From another one? By his cockle hat and staff, And his sandal shoon."
+    },
+    {
+      "role": 1,
+      "start": 107.91,
+      "end": 111.62,
+      "text": "Alas, sweet lady, what imports this song?"
+    },
+    {
+      "role": 4,
+      "start": 111.62,
+      "end": 116.6,
+      "text": "Say you? nay, pray you, mark."
+    },
+    {
+      "role": 0,
+      "start": 116.6,
+      "end": 116.6,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 116.6,
+      "end": 128.77,
+      "text": "He is dead and gone, lady, He is dead and gone; At his head a grass-green turf, At his heels a stone."
+    },
+    {
+      "role": 1,
+      "start": 128.77,
+      "end": 130.72,
+      "text": "Nay, but, Ophelia,--"
+    },
+    {
+      "role": 4,
+      "start": 130.72,
+      "end": 133.46,
+      "text": "Pray you, mark."
+    },
+    {
+      "role": 0,
+      "start": 133.46,
+      "end": 133.46,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 133.46,
+      "end": 139.89,
+      "text": "White his shroud as the mountain snow,--"
+    },
+    {
+      "role": 0,
+      "start": 139.89,
+      "end": 141.9,
+      "text": "Enter King Claudius."
+    },
+    {
+      "role": 1,
+      "start": 141.9,
+      "end": 143.82,
+      "text": "Alas, look here, my lord."
+    },
+    {
+      "role": 0,
+      "start": 143.82,
+      "end": 143.82,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 143.82,
+      "end": 157.7,
+      "text": "Larded with sweet flowers Which bewept to the grave did go With true-love showers."
+    },
+    {
+      "role": 5,
+      "start": 157.7,
+      "end": 159.74,
+      "text": "How do you, pretty lady?"
+    },
+    {
+      "role": 4,
+      "start": 159.74,
+      "end": 172.4,
+      "text": "Well, God 'ild you! They say the owl was a baker's daughter. Lord, we know what we are, but know not what we may be. God be at your table!"
+    },
+    {
+      "role": 5,
+      "start": 172.4,
+      "end": 174.54,
+      "text": "Conceit upon her father."
+    },
+    {
+      "role": 4,
+      "start": 174.54,
+      "end": 181.7,
+      "text": "Pray you, let's have no words of this; but when they ask you what it means, say you this:"
+    },
+    {
+      "role": 0,
+      "start": 181.7,
+      "end": 181.7,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 181.7,
+      "end": 217.53,
+      "text": "To-morrow is Saint Valentine's day, All in the morning betime, And I a maid at your window, To be your Valentine. Then up he rose, and donn'd his clothes, And dupp'd the chamber-door; Let in the maid, that out a maid Never departed more."
+    },
+    {
+      "role": 5,
+      "start": 217.53,
+      "end": 219.34,
+      "text": "Pretty Ophelia!"
+    },
+    {
+      "role": 4,
+      "start": 219.34,
+      "end": 225.01,
+      "text": "Indeed, la, without an oath, I'll make an end on't:"
+    },
+    {
+      "role": 0,
+      "start": 225.01,
+      "end": 225.01,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 225.01,
+      "end": 263.3,
+      "text": "By Gis and by Saint Charity, Alack, and fie for shame! Young men will do't, if they come to't; By cock, they are to blame. Quoth she, before you tumbled me, You promised me to wed. So would I ha' done, by yonder sun, An thou hadst not come to my bed."
+    },
+    {
+      "role": 5,
+      "start": 263.3,
+      "end": 265.94,
+      "text": "How long hath she been thus?"
+    },
+    {
+      "role": 4,
+      "start": 265.94,
+      "end": 289.1,
+      "text": "I hope all will be well. We must be patient: but I cannot choose but weep, to think they should lay him i' the cold ground. My brother shall know of it: and so I thank you for your good counsel. Come, my coach! Good night, ladies; good night, sweet ladies; good night, good night."
+    },
+    {
+      "role": 0,
+      "start": 289.1,
+      "end": 290.22,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 290.22,
+      "end": 293.56,
+      "text": "Follow her close; give her good watch, I pray you."
+    },
+    {
+      "role": 0,
+      "start": 293.56,
+      "end": 295.55,
+      "text": "Exit Horatio."
+    },
+    {
+      "role": 5,
+      "start": 295.55,
+      "end": 310.33,
+      "text": "O, this is the poison of deep grief; it springs All from her father's death. O Gertrude, Gertrude, When sorrows come, they come not single spies But in battalions."
+    },
+    {
+      "role": 5,
+      "start": 310.33,
+      "end": 328.83,
+      "text": "First, her father slain: Next, your son gone; and he most violent author Of his own just remove: the people muddied, Thick and unwholesome in their thoughts and whispers, For good Polonius' death; and we have done but greenly, In hugger-mugger to inter him:"
+    },
+    {
+      "role": 5,
+      "start": 328.83,
+      "end": 342.65,
+      "text": "poor Ophelia Divided from herself and her fair judgment, Without the which we are pictures, or mere beasts: Last, and as much containing as all these, Her brother is in secret come from France;"
+    },
+    {
+      "role": 5,
+      "start": 342.65,
+      "end": 364.7,
+      "text": "Feeds on his wonder, keeps himself in clouds, And wants not buzzers to infect his ear With pestilent speeches of his father's death; Wherein necessity, of matter beggar'd, Will nothing stick our person to arraign In ear and ear. O my dear Gertrude, this, Like to a murdering-piece, in many places Gives me superfluous death."
+    },
+    {
+      "role": 0,
+      "start": 364.7,
+      "end": 366.46,
+      "text": "A noise within."
+    },
+    {
+      "role": 1,
+      "start": 366.46,
+      "end": 368.57,
+      "text": "Alack, what noise is this?"
+    },
+    {
+      "role": 5,
+      "start": 368.57,
+      "end": 371.54,
+      "text": "Where are my Switzers? Let them guard the door."
+    },
+    {
+      "role": 0,
+      "start": 371.54,
+      "end": 373.7,
+      "text": "Enter another Gentleman."
+    },
+    {
+      "role": 5,
+      "start": 373.7,
+      "end": 375.2,
+      "text": "What is the matter?"
+    },
+    {
+      "role": 2,
+      "start": 375.2,
+      "end": 389.87,
+      "text": "Save yourself, my lord: The ocean, overpeering of his list, Eats not the flats with more impetuous haste Than young Laertes, in a riotous head, O'erbears your officers."
+    },
+    {
+      "role": 2,
+      "start": 389.87,
+      "end": 417.22,
+      "text": "The rabble call him lord; And, as the world were now but to begin, Antiquity forgot, custom not known, The ratifiers and props of every word, They cry 'Choose we: Laertes shall be king:' Caps, hands, and tongues, applaud it to the clouds: 'Laertes shall be king, Laertes king!'"
+    },
+    {
+      "role": 1,
+      "start": 417.22,
+      "end": 424.73,
+      "text": "How cheerfully on the false trail they cry! O, this is counter, you false Danish dogs!"
+    },
+    {
+      "role": 5,
+      "start": 424.73,
+      "end": 426.4,
+      "text": "The doors are broke."
+    },
+    {
+      "role": 0,
+      "start": 426.4,
+      "end": 432.3,
+      "text": "Noise within. Enter Laertes, armed; Danes following."
+    },
+    {
+      "role": 6,
+      "start": 432.3,
+      "end": 437.16,
+      "text": "Where is this king? Sirs, stand you all without."
+    },
+    {
+      "role": 7,
+      "start": 437.16,
+      "end": 439.94,
+      "text": "No, let's come in."
+    },
+    {
+      "role": 6,
+      "start": 439.94,
+      "end": 442.2,
+      "text": "I pray you, give me leave."
+    },
+    {
+      "role": 7,
+      "start": 442.2,
+      "end": 445.48,
+      "text": "We will, we will."
+    },
+    {
+      "role": 0,
+      "start": 445.48,
+      "end": 447.77,
+      "text": "They retire without the door."
+    },
+    {
+      "role": 6,
+      "start": 447.77,
+      "end": 453.68,
+      "text": "I thank you: keep the door. O thou vile king, Give me my father!"
+    },
+    {
+      "role": 1,
+      "start": 453.68,
+      "end": 455.72,
+      "text": "Calmly, good Laertes."
+    },
+    {
+      "role": 6,
+      "start": 455.72,
+      "end": 465.88,
+      "text": "That drop of blood that's calm proclaims me bastard, Cries cuckold to my father, brands the harlot Even here, between the chaste unsmirched brow Of my true mother."
+    },
+    {
+      "role": 5,
+      "start": 465.88,
+      "end": 489.98,
+      "text": "What is the cause, Laertes, That thy rebellion looks so giant-like? Let him go, Gertrude; do not fear our person: There's such divinity doth hedge a king, That treason can but peep to what it would, Acts little of his will. Tell me, Laertes, Why thou art thus incensed. Let him go, Gertrude. Speak, man."
+    },
+    {
+      "role": 6,
+      "start": 489.98,
+      "end": 491.65,
+      "text": "Where is my father?"
+    },
+    {
+      "role": 5,
+      "start": 491.65,
+      "end": 492.64,
+      "text": "Dead."
+    },
+    {
+      "role": 1,
+      "start": 492.64,
+      "end": 494.19,
+      "text": "But not by him."
+    },
+    {
+      "role": 5,
+      "start": 494.19,
+      "end": 496.87,
+      "text": "Let him demand his fill."
+    },
+    {
+      "role": 6,
+      "start": 496.87,
+      "end": 516.29,
+      "text": "How came he dead? I'll not be juggled with: To hell, allegiance! vows, to the blackest devil! Conscience and grace, to the profoundest pit! I dare damnation. To this point I stand, That both the worlds I give to negligence, Let come what comes; only I'll be revenged Most thoroughly for my father."
+    },
+    {
+      "role": 5,
+      "start": 516.29,
+      "end": 518.0,
+      "text": "Who shall stay you?"
+    },
+    {
+      "role": 6,
+      "start": 518.0,
+      "end": 524.6,
+      "text": "My will, not all the world: And for my means, I'll husband them so well, They shall go far with little."
+    },
+    {
+      "role": 5,
+      "start": 524.6,
+      "end": 536.18,
+      "text": "Good Laertes, If you desire to know the certainty Of your dear father's death, is't writ in your revenge, That, swoopstake, you will draw both friend and foe, Winner and loser?"
+    },
+    {
+      "role": 6,
+      "start": 536.18,
+      "end": 538.08,
+      "text": "None but his enemies."
+    },
+    {
+      "role": 5,
+      "start": 538.08,
+      "end": 540.01,
+      "text": "Will you know them then?"
+    },
+    {
+      "role": 6,
+      "start": 540.01,
+      "end": 547.13,
+      "text": "To his good friends thus wide I'll ope my arms; And like the kind life-rendering pelican, Repast them with my blood."
+    },
+    {
+      "role": 5,
+      "start": 547.13,
+      "end": 562.96,
+      "text": "Why, now you speak Like a good child and a true gentleman. That I am guiltless of your father's death, And am most sensible in grief for it, It shall as level to your judgment pierce As day does to your eye."
+    },
+    {
+      "role": 0,
+      "start": 562.96,
+      "end": 562.96,
+      "text": "Within."
+    },
+    {
+      "role": 7,
+      "start": 562.96,
+      "end": 565.25,
+      "text": "Let her come in."
+    },
+    {
+      "role": 6,
+      "start": 565.25,
+      "end": 567.37,
+      "text": "How now! what noise is that?"
+    },
+    {
+      "role": 0,
+      "start": 567.37,
+      "end": 569.4,
+      "text": "Re-enter Ophelia."
+    },
+    {
+      "role": 6,
+      "start": 569.4,
+      "end": 585.96,
+      "text": "O heat, dry up my brains! tears seven times salt, Burn out the sense and virtue of mine eye! By heaven, thy madness shall be paid by weight, Till our scale turn the beam. O rose of May! Dear maid, kind sister, sweet Ophelia!"
+    },
+    {
+      "role": 6,
+      "start": 585.96,
+      "end": 601.92,
+      "text": "O heavens! is't possible, a young maid's wits Should be as moral as an old man's life? Nature is fine in love, and where 'tis fine, It sends some precious instance of itself After the thing it loves."
+    },
+    {
+      "role": 0,
+      "start": 601.92,
+      "end": 601.92,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 601.92,
+      "end": 618.72,
+      "text": "They bore him barefaced on the bier; Hey non nonny, nonny, hey nonny; And in his grave rain'd many a tear:-- Fare you well, my dove!"
+    },
+    {
+      "role": 6,
+      "start": 618.72,
+      "end": 623.43,
+      "text": "Hadst thou thy wits, and didst persuade revenge, It could not move thus."
+    },
+    {
+      "role": 0,
+      "start": 623.43,
+      "end": 623.43,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 623.43,
+      "end": 637.48,
+      "text": "You must sing a-down a-down, An you call him a-down-a. O, how the wheel becomes it! It is the false steward, that stole his master's daughter."
+    },
+    {
+      "role": 6,
+      "start": 637.48,
+      "end": 639.56,
+      "text": "This nothing's more than matter."
+    },
+    {
+      "role": 4,
+      "start": 639.56,
+      "end": 651.74,
+      "text": "There's rosemary, that's for remembrance; pray, love, remember: and there is pansies. that's for thoughts."
+    },
+    {
+      "role": 6,
+      "start": 651.74,
+      "end": 655.53,
+      "text": "A document in madness, thoughts and remembrance fitted."
+    },
+    {
+      "role": 4,
+      "start": 655.53,
+      "end": 678.46,
+      "text": "There's fennel for you, and columbines: there's rue for you; and here's some for me: we may call it herb-grace o' Sundays: O you must wear your rue with a difference. There's a daisy: I would give you some violets, but they withered all when my father died: they say he made a good end,--"
+    },
+    {
+      "role": 0,
+      "start": 678.46,
+      "end": 678.46,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 678.46,
+      "end": 684.5,
+      "text": "For bonny sweet Robin is all my joy."
+    },
+    {
+      "role": 6,
+      "start": 684.5,
+      "end": 690.75,
+      "text": "Thought and affliction, passion, hell itself, She turns to favour and to prettiness."
+    },
+    {
+      "role": 0,
+      "start": 690.75,
+      "end": 690.75,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 690.75,
+      "end": 715.47,
+      "text": "And will he not come again? And will he not come again? No, no, he is dead: Go to thy death-bed: He never will come again."
+    },
+    {
+      "role": 4,
+      "start": 715.47,
+      "end": 755.22,
+      "text": "His beard was as white as snow, All flaxen was his poll: He is gone, he is gone, And we cast away moan: God ha' mercy on his soul! And of all Christian souls, I pray God. God be wi' ye."
+    },
+    {
+      "role": 0,
+      "start": 755.22,
+      "end": 756.6,
+      "text": "Exit."
+    },
+    {
+      "role": 6,
+      "start": 756.6,
+      "end": 759.1,
+      "text": "Do you see this, O God?"
+    },
+    {
+      "role": 5,
+      "start": 759.1,
+      "end": 771.3,
+      "text": "Laertes, I must commune with your grief, Or you deny me right. Go but apart, Make choice of whom your wisest friends you will. And they shall hear and judge 'twixt you and me:"
+    },
+    {
+      "role": 5,
+      "start": 771.3,
+      "end": 790.7,
+      "text": "If by direct or by collateral hand They find us touch'd, we will our kingdom give, Our crown, our life, and all that we can ours, To you in satisfaction; but if not, Be you content to lend your patience to us, And we shall jointly labour with your soul To give it due content."
+    },
+    {
+      "role": 6,
+      "start": 790.7,
+      "end": 806.42,
+      "text": "Let this be so; His means of death, his obscure funeral-- No trophy, sword, nor hatchment o'er his bones, No noble rite nor formal ostentation-- Cry to be heard, as 'twere from heaven to earth, That I must call't in question."
+    },
+    {
+      "role": 5,
+      "start": 806.42,
+      "end": 813.38,
+      "text": "So you shall; And where the offence is let the great axe fall. I pray you, go with me."
+    },
+    {
+      "role": 0,
+      "start": 813.38,
+      "end": 814.74,
+      "text": "Exeunt."
+    }
+  ]
+}

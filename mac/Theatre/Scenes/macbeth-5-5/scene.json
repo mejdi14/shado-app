@@ -1,0 +1,169 @@
+{
+  "id": "macbeth-5-5",
+  "title": "Tomorrow and Tomorrow",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene V",
+  "roles": [
+    "Narrator",
+    "Macbeth",
+    "Seyton",
+    "Messenger"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Mark F. Smith",
+    "Paul Williams",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:11:57.68–00:15:09.34",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 191.66,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.78,
+      "text": "Dunsinane. Within the castle. Enter Macbeth, Seyton, and Soldiers, with drum and colours."
+    },
+    {
+      "role": 1,
+      "start": 7.78,
+      "end": 20.97,
+      "text": "Hang out our banners on the outward walls; The cry is still 'They come:' our castle's strength Will laugh a siege to scorn: here let them lie Till famine and the ague eat them up:"
+    },
+    {
+      "role": 1,
+      "start": 20.97,
+      "end": 29.2,
+      "text": "Were they not forced with those that should be ours, We might have met them dareful, beard to beard, And beat them backward home."
+    },
+    {
+      "role": 0,
+      "start": 29.2,
+      "end": 31.83,
+      "text": "A cry of women within."
+    },
+    {
+      "role": 1,
+      "start": 31.83,
+      "end": 34.22,
+      "text": "What is that noise?"
+    },
+    {
+      "role": 2,
+      "start": 34.22,
+      "end": 37.45,
+      "text": "It is the cry of women, my good lord."
+    },
+    {
+      "role": 0,
+      "start": 37.45,
+      "end": 38.83,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 38.83,
+      "end": 59.35,
+      "text": "I have almost forgot the taste of fears; The time has been, my senses would have cool'd To hear a night-shriek; and my fell of hair Would at a dismal treatise rouse and stir As life were in't: I have supp'd full with horrors; Direness, familiar to my slaughterous thoughts Cannot once start me."
+    },
+    {
+      "role": 0,
+      "start": 59.35,
+      "end": 61.68,
+      "text": "Re-enter Seyton."
+    },
+    {
+      "role": 1,
+      "start": 61.68,
+      "end": 64.16,
+      "text": "Wherefore was that cry?"
+    },
+    {
+      "role": 2,
+      "start": 64.16,
+      "end": 67.6,
+      "text": "The queen, my lord, is dead."
+    },
+    {
+      "role": 1,
+      "start": 67.6,
+      "end": 90.4,
+      "text": "She should have died hereafter; There would have been a time for such a word. To-morrow, and to-morrow, and to-morrow, Creeps in this petty pace from day to day To the last syllable of recorded time, And all our yesterdays have lighted fools The way to dusty death. Out, out, brief candle!"
+    },
+    {
+      "role": 1,
+      "start": 90.4,
+      "end": 106.28,
+      "text": "Life's but a walking shadow, a poor player That struts and frets his hour upon the stage And then is heard no more: it is a tale Told by an idiot, full of sound and fury, Signifying nothing."
+    },
+    {
+      "role": 0,
+      "start": 106.28,
+      "end": 108.43,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 1,
+      "start": 108.43,
+      "end": 112.86,
+      "text": "Thou comest to use thy tongue; thy story quickly."
+    },
+    {
+      "role": 3,
+      "start": 112.86,
+      "end": 119.19,
+      "text": "Gracious my lord, I should report that which I say I saw, But know not how to do it."
+    },
+    {
+      "role": 1,
+      "start": 119.19,
+      "end": 121.62,
+      "text": "Well, say, sir."
+    },
+    {
+      "role": 3,
+      "start": 121.62,
+      "end": 130.48,
+      "text": "As I did stand my watch upon the hill, I look'd toward Birnam, and anon, methought, The wood began to move."
+    },
+    {
+      "role": 1,
+      "start": 130.48,
+      "end": 133.04,
+      "text": "Liar and slave!"
+    },
+    {
+      "role": 3,
+      "start": 133.04,
+      "end": 141.9,
+      "text": "Let me endure your wrath, if't be not so: Within this three mile may you see it coming; I say, a moving grove."
+    },
+    {
+      "role": 1,
+      "start": 141.9,
+      "end": 154.28,
+      "text": "If thou speak'st false, Upon the next tree shalt thou hang alive, Till famine cling thee: if thy speech be sooth, I care not if thou dost for me as much."
+    },
+    {
+      "role": 1,
+      "start": 154.28,
+      "end": 170.54,
+      "text": "I pull in resolution, and begin To doubt the equivocation of the fiend That lies like truth: 'Fear not, till Birnam wood Do come to Dunsinane:' and now a wood Comes toward Dunsinane. Arm, arm, and out!"
+    },
+    {
+      "role": 1,
+      "start": 170.54,
+      "end": 189.66,
+      "text": "If this which he avouches does appear, There is nor flying hence nor tarrying here. I gin to be aweary of the sun, And wish the estate o' the world were now undone. Ring the alarum-bell! Blow, wind! come, wrack! At least we'll die with harness on our back."
+    },
+    {
+      "role": 0,
+      "start": 189.66,
+      "end": 191.66,
+      "text": "Exeunt."
+    }
+  ]
+}

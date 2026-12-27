@@ -1,0 +1,481 @@
+{
+  "id": "ado-5-4",
+  "title": "The Veiled Bride",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene IV",
+  "roles": [
+    "Narrator",
+    "Friar Francis",
+    "Leonato",
+    "Antonio",
+    "Benedick",
+    "Don Pedro",
+    "Claudio",
+    "Hero",
+    "Beatrice",
+    "Messenger"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "bala",
+    "Bob Neufeld",
+    "Larry Wilson",
+    "mb",
+    "Bruce Pirie",
+    "Beth Thomas",
+    "Amanda Friday",
+    "Elizabeth Klett",
+    "Ernst Pattynama"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_05_shakespeare_64kb.mp3",
+  "sourceRange": "00:26:43.79–00:34:20.89",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 457.1,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.0,
+      "text": "A room in Leonato's house. Enter Leonato, Antonio, Benedick, Beatrice, Margaret, Ursula, Friar Francis, and Hero."
+    },
+    {
+      "role": 1,
+      "start": 10.0,
+      "end": 12.4,
+      "text": "Did I not tell you she was innocent?"
+    },
+    {
+      "role": 2,
+      "start": 12.4,
+      "end": 26.69,
+      "text": "So are the prince and Claudio, who accused her Upon the error that you heard debated: But Margaret was in some fault for this, Although against her will, as it appears In the true course of all the question."
+    },
+    {
+      "role": 3,
+      "start": 26.69,
+      "end": 29.95,
+      "text": "Well, I am glad that all things sort so well."
+    },
+    {
+      "role": 4,
+      "start": 29.95,
+      "end": 34.99,
+      "text": "And so am I, being else by faith enforced To call young Claudio to a reckoning for it."
+    },
+    {
+      "role": 2,
+      "start": 34.99,
+      "end": 45.33,
+      "text": "Well, daughter, and you gentle-women all, Withdraw into a chamber by yourselves, And when I send for you, come hither mask'd."
+    },
+    {
+      "role": 0,
+      "start": 45.33,
+      "end": 47.21,
+      "text": "Exeunt Ladies."
+    },
+    {
+      "role": 2,
+      "start": 47.21,
+      "end": 59.59,
+      "text": "The prince and Claudio promised by this hour To visit me. You know your office, brother: You must be father to your brother's daughter And give her to young Claudio."
+    },
+    {
+      "role": 3,
+      "start": 59.59,
+      "end": 62.69,
+      "text": "Which I will do with confirm'd countenance."
+    },
+    {
+      "role": 4,
+      "start": 62.69,
+      "end": 66.05,
+      "text": "Friar, I must entreat your pains, I think."
+    },
+    {
+      "role": 1,
+      "start": 66.05,
+      "end": 68.37,
+      "text": "To do what, signior?"
+    },
+    {
+      "role": 4,
+      "start": 68.37,
+      "end": 82.12,
+      "text": "To bind me, or undo me; one of them. Signior Leonato, truth it is, good signior, Your niece regards me with an eye of favour."
+    },
+    {
+      "role": 2,
+      "start": 82.12,
+      "end": 86.57,
+      "text": "That eye my daughter lent her: 'tis most true."
+    },
+    {
+      "role": 4,
+      "start": 86.57,
+      "end": 94.11,
+      "text": "And I do with an eye of love requite her."
+    },
+    {
+      "role": 2,
+      "start": 94.11,
+      "end": 102.91,
+      "text": "The sight whereof I think you had from me, From Claudio and the prince: but what's your will?"
+    },
+    {
+      "role": 4,
+      "start": 102.91,
+      "end": 125.97,
+      "text": "Your answer, sir, is enigmatical: But, for my will, my will is your good will May stand with ours, this day to be conjoin'd In the state of honourable marriage: In which, good friar, I shall desire your help."
+    },
+    {
+      "role": 2,
+      "start": 125.97,
+      "end": 129.03,
+      "text": "My heart is with your liking."
+    },
+    {
+      "role": 1,
+      "start": 129.03,
+      "end": 132.71,
+      "text": "And my help. Here comes the prince and Claudio."
+    },
+    {
+      "role": 0,
+      "start": 132.71,
+      "end": 136.67,
+      "text": "Enter Don Pedro and Claudio, and two or three others."
+    },
+    {
+      "role": 5,
+      "start": 136.67,
+      "end": 139.17,
+      "text": "Good morrow to this fair assembly."
+    },
+    {
+      "role": 2,
+      "start": 139.17,
+      "end": 150.07,
+      "text": "Good morrow, prince; good morrow, Claudio: We here attend you. Are you yet determined To-day to marry with my brother's daughter?"
+    },
+    {
+      "role": 6,
+      "start": 150.07,
+      "end": 152.73,
+      "text": "I'll hold my mind, were she an Ethiope."
+    },
+    {
+      "role": 2,
+      "start": 152.73,
+      "end": 157.29,
+      "text": "Call her forth, brother; here's the friar ready."
+    },
+    {
+      "role": 0,
+      "start": 157.29,
+      "end": 159.13,
+      "text": "Exit Antonio."
+    },
+    {
+      "role": 5,
+      "start": 159.13,
+      "end": 167.34,
+      "text": "Good morrow, Benedick. Why, what's the matter, That you have such a February face, So full of frost, of storm and cloudiness?"
+    },
+    {
+      "role": 6,
+      "start": 167.34,
+      "end": 178.35,
+      "text": "I think he thinks upon the savage bull. Tush, fear not, man; we'll tip thy horns with gold And all Europa shall rejoice at thee, As once Europa did at lusty Jove, When he would play the noble beast in love."
+    },
+    {
+      "role": 4,
+      "start": 178.35,
+      "end": 192.59,
+      "text": "Bull Jove, sir, had an amiable low; And some such strange bull leap'd your father's cow, And got a calf in that same noble feat Much like to you, for you have just his bleat."
+    },
+    {
+      "role": 6,
+      "start": 192.59,
+      "end": 195.37,
+      "text": "For this I owe you: here comes other reckonings."
+    },
+    {
+      "role": 0,
+      "start": 195.37,
+      "end": 199.01,
+      "text": "Re-enter Antonio, with the Ladies masked."
+    },
+    {
+      "role": 6,
+      "start": 199.01,
+      "end": 201.15,
+      "text": "Which is the lady I must seize upon?"
+    },
+    {
+      "role": 3,
+      "start": 201.15,
+      "end": 204.0,
+      "text": "This same is she, and I do give you her."
+    },
+    {
+      "role": 6,
+      "start": 204.0,
+      "end": 207.03,
+      "text": "Why, then she's mine. Sweet, let me see your face."
+    },
+    {
+      "role": 2,
+      "start": 207.03,
+      "end": 214.11,
+      "text": "No, that you shall not, till you take her hand Before this friar and swear to marry her."
+    },
+    {
+      "role": 6,
+      "start": 214.11,
+      "end": 218.61,
+      "text": "Give me your hand: before this holy friar, I am your husband, if you like of me."
+    },
+    {
+      "role": 7,
+      "start": 218.61,
+      "end": 221.33,
+      "text": "And when I lived, I was your other wife:"
+    },
+    {
+      "role": 0,
+      "start": 221.33,
+      "end": 222.72,
+      "text": "Unmasking."
+    },
+    {
+      "role": 7,
+      "start": 222.72,
+      "end": 225.79,
+      "text": "And when you loved, you were my other husband."
+    },
+    {
+      "role": 6,
+      "start": 225.79,
+      "end": 227.06,
+      "text": "Another Hero!"
+    },
+    {
+      "role": 7,
+      "start": 227.06,
+      "end": 234.67,
+      "text": "Nothing certainer: One Hero died defiled, but I do live, And surely as I live, I am a maid."
+    },
+    {
+      "role": 5,
+      "start": 234.67,
+      "end": 237.83,
+      "text": "The former Hero! Hero that is dead!"
+    },
+    {
+      "role": 2,
+      "start": 237.83,
+      "end": 242.51,
+      "text": "She died, my lord, but whiles her slander lived."
+    },
+    {
+      "role": 1,
+      "start": 242.51,
+      "end": 257.15,
+      "text": "All this amazement can I qualify: When after that the holy rites are ended, I'll tell you largely of fair Hero's death: Meantime let wonder seem familiar, And to the chapel let us presently."
+    },
+    {
+      "role": 4,
+      "start": 257.15,
+      "end": 261.64,
+      "text": "Soft and fair, friar. Which is Beatrice?"
+    },
+    {
+      "role": 0,
+      "start": 261.64,
+      "end": 262.97,
+      "text": "Unmasking."
+    },
+    {
+      "role": 8,
+      "start": 262.97,
+      "end": 266.93,
+      "text": "I answer to that name. What is your will?"
+    },
+    {
+      "role": 4,
+      "start": 266.93,
+      "end": 269.87,
+      "text": "Do not you love me?"
+    },
+    {
+      "role": 8,
+      "start": 269.87,
+      "end": 273.52,
+      "text": "Why, no; no more than reason."
+    },
+    {
+      "role": 4,
+      "start": 273.52,
+      "end": 279.94,
+      "text": "Why, then your uncle and the prince and Claudio Have been deceived; they swore you did."
+    },
+    {
+      "role": 8,
+      "start": 279.94,
+      "end": 282.03,
+      "text": "Do not you love me?"
+    },
+    {
+      "role": 4,
+      "start": 282.03,
+      "end": 286.08,
+      "text": "Troth, no; no more than reason."
+    },
+    {
+      "role": 8,
+      "start": 286.08,
+      "end": 291.41,
+      "text": "Why, then my cousin Margaret and Ursula Are much deceived; for they did swear you did."
+    },
+    {
+      "role": 4,
+      "start": 291.41,
+      "end": 294.01,
+      "text": "They swore that you were almost sick for me."
+    },
+    {
+      "role": 8,
+      "start": 294.01,
+      "end": 297.01,
+      "text": "They swore that you were well-nigh dead for me."
+    },
+    {
+      "role": 4,
+      "start": 297.01,
+      "end": 301.49,
+      "text": "'Tis no such matter. Then you do not love me?"
+    },
+    {
+      "role": 8,
+      "start": 301.49,
+      "end": 304.69,
+      "text": "No, truly, but in friendly recompense."
+    },
+    {
+      "role": 2,
+      "start": 304.69,
+      "end": 309.01,
+      "text": "Come, cousin, I am sure you love the gentleman."
+    },
+    {
+      "role": 6,
+      "start": 309.01,
+      "end": 318.04,
+      "text": "And I'll be sworn upon't that he loves her; For here's a paper written in his hand, A halting sonnet of his own pure brain, Fashion'd to Beatrice."
+    },
+    {
+      "role": 7,
+      "start": 318.04,
+      "end": 325.26,
+      "text": "And here's another Writ in my cousin's hand, stolen from her pocket, Containing her affection unto Benedick."
+    },
+    {
+      "role": 4,
+      "start": 325.26,
+      "end": 336.87,
+      "text": "A miracle! here's our own hands against our hearts. Come, I will have thee; but, by this light, I take thee for pity."
+    },
+    {
+      "role": 8,
+      "start": 336.87,
+      "end": 346.41,
+      "text": "I would not deny you; but, by this good day, I yield upon great persuasion; and partly to save your life, for I was told you were in a consumption."
+    },
+    {
+      "role": 4,
+      "start": 346.41,
+      "end": 349.95,
+      "text": "Peace! I will stop your mouth."
+    },
+    {
+      "role": 0,
+      "start": 349.95,
+      "end": 351.35,
+      "text": "Kissing her."
+    },
+    {
+      "role": 5,
+      "start": 351.35,
+      "end": 354.98,
+      "text": "How dost thou, Benedick, the married man?"
+    },
+    {
+      "role": 4,
+      "start": 354.98,
+      "end": 373.33,
+      "text": "I'll tell thee what, prince; a college of wit-crackers cannot flout me out of my humour. Dost thou think I care for a satire or an epigram? No: if a man will be beaten with brains, a' shall wear nothing handsome about him."
+    },
+    {
+      "role": 4,
+      "start": 373.33,
+      "end": 388.71,
+      "text": "In brief, since I do purpose to marry, I will think nothing to any purpose that the world can say against it; and therefore never flout at me for what I have said against it; for man is a giddy thing, and this is my conclusion."
+    },
+    {
+      "role": 4,
+      "start": 388.71,
+      "end": 398.92,
+      "text": "For thy part, Claudio, I did think to have beaten thee, but in that thou art like to be my kinsman, live unbruised and love my cousin."
+    },
+    {
+      "role": 6,
+      "start": 398.92,
+      "end": 410.35,
+      "text": "I had well hoped thou wouldst have denied Beatrice, that I might have cudgelled thee out of thy single life, to make thee a double-dealer; which, out of question, thou wilt be, if my cousin do not look exceedingly narrowly to thee."
+    },
+    {
+      "role": 4,
+      "start": 410.35,
+      "end": 418.25,
+      "text": "Come, come, we are friends: let's have a dance ere we are married, that we may lighten our own hearts and our wives' heels."
+    },
+    {
+      "role": 2,
+      "start": 418.25,
+      "end": 420.25,
+      "text": "We'll have dancing afterward."
+    },
+    {
+      "role": 4,
+      "start": 420.25,
+      "end": 436.1,
+      "text": "First, of my word; therefore play, music. Prince, thou art sad; get thee a wife, get thee a wife: there is no staff more reverend than one tipped with horn."
+    },
+    {
+      "role": 0,
+      "start": 436.1,
+      "end": 437.95,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 9,
+      "start": 437.95,
+      "end": 444.44,
+      "text": "My lord, your brother John is ta'en in flight, And brought with armed men back to Messina."
+    },
+    {
+      "role": 4,
+      "start": 444.44,
+      "end": 453.03,
+      "text": "Think not on him till to-morrow: I'll devise thee brave punishments for him. Strike up, pipers."
+    },
+    {
+      "role": 0,
+      "start": 453.03,
+      "end": 457.1,
+      "text": "Dance. Exeunt."
+    }
+  ]
+}

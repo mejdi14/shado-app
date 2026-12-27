@@ -1,0 +1,197 @@
+{
+  "id": "romeo-2-5",
+  "title": "The Nurse Returns",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene V",
+  "roles": [
+    "Narrator",
+    "Juliet",
+    "Nurse"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Beth Thomas",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:30:45.96–00:34:56.53",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 250.57,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Capulet's orchard. Enter Juliet."
+    },
+    {
+      "role": 1,
+      "start": 2.8,
+      "end": 19.89,
+      "text": "The clock struck nine when I did send the nurse; In half an hour she promised to return. Perchance she cannot meet him: that's not so. O, she is lame! love's heralds should be thoughts, Which ten times faster glide than the sun's beams, Driving back shadows over louring hills:"
+    },
+    {
+      "role": 1,
+      "start": 19.89,
+      "end": 34.19,
+      "text": "Therefore do nimble-pinion'd doves draw love, And therefore hath the wind-swift Cupid wings. Now is the sun upon the highmost hill Of this day's journey, and from nine till twelve Is three long hours, yet she is not come."
+    },
+    {
+      "role": 1,
+      "start": 34.19,
+      "end": 52.74,
+      "text": "Had she affections and warm youthful blood, She would be as swift in motion as a ball; My words would bandy her to my sweet love, And his to me: But old folks, many feign as they were dead; Unwieldy, slow, heavy and pale as lead. O God, she comes!"
+    },
+    {
+      "role": 0,
+      "start": 52.74,
+      "end": 55.22,
+      "text": "Enter Nurse and Peter."
+    },
+    {
+      "role": 1,
+      "start": 55.22,
+      "end": 60.3,
+      "text": "O honey nurse, what news? Hast thou met with him? Send thy man away."
+    },
+    {
+      "role": 2,
+      "start": 60.3,
+      "end": 62.38,
+      "text": "Peter, stay at the gate."
+    },
+    {
+      "role": 0,
+      "start": 62.38,
+      "end": 64.42,
+      "text": "Exit Peter."
+    },
+    {
+      "role": 1,
+      "start": 64.42,
+      "end": 77.08,
+      "text": "Now, good sweet nurse,--O Lord, why look'st thou sad? Though news be sad, yet tell them merrily; If good, thou shamest the music of sweet news By playing it to me with so sour a face."
+    },
+    {
+      "role": 2,
+      "start": 77.08,
+      "end": 85.06,
+      "text": "I am a-weary, give me leave awhile: Fie, how my bones ache! what a jaunt have I had!"
+    },
+    {
+      "role": 1,
+      "start": 85.06,
+      "end": 92.74,
+      "text": "I would thou hadst my bones, and I thy news: Nay, come, I pray thee, speak; good, good nurse, speak."
+    },
+    {
+      "role": 2,
+      "start": 92.74,
+      "end": 98.49,
+      "text": "Jesu, what haste? can you not stay awhile? Do you not see that I am out of breath?"
+    },
+    {
+      "role": 1,
+      "start": 98.49,
+      "end": 108.49,
+      "text": "How art thou out of breath, when thou hast breath To say to me that thou art out of breath? The excuse that thou dost make in this delay Is longer than the tale thou dost excuse."
+    },
+    {
+      "role": 1,
+      "start": 108.49,
+      "end": 117.62,
+      "text": "Is thy news good, or bad? answer to that; Say either, and I'll stay the circumstance: Let me be satisfied, is't good or bad?"
+    },
+    {
+      "role": 2,
+      "start": 117.62,
+      "end": 131.56,
+      "text": "Well, you have made a simple choice; you know not how to choose a man: Romeo! no, not he; though his face be better than any man's, yet his leg excels all men's;"
+    },
+    {
+      "role": 2,
+      "start": 131.56,
+      "end": 149.53,
+      "text": "and for a hand, and a foot, and a body, though they be not to be talked on, yet they are past compare: he is not the flower of courtesy, but, I'll warrant him, as gentle as a lamb. Go thy ways, wench; serve God. What, have you dined at home?"
+    },
+    {
+      "role": 1,
+      "start": 149.53,
+      "end": 155.6,
+      "text": "No, no: but all this did I know before. What says he of our marriage? what of that?"
+    },
+    {
+      "role": 2,
+      "start": 155.6,
+      "end": 173.0,
+      "text": "Lord, how my head aches! what a head have I! It beats as it would fall in twenty pieces. My back o' t' other side,--O, my back, my back! Beshrew your heart for sending me about, To catch my death with jaunting up and down!"
+    },
+    {
+      "role": 1,
+      "start": 173.0,
+      "end": 181.51,
+      "text": "I' faith, I am sorry that thou art not well. Sweet, sweet, sweet nurse, tell me, what says my love?"
+    },
+    {
+      "role": 2,
+      "start": 181.51,
+      "end": 190.96,
+      "text": "Your love says, like an honest gentleman, and a courteous, and a kind, and a handsome, and, I warrant, a virtuous,--Where is your mother?"
+    },
+    {
+      "role": 1,
+      "start": 190.96,
+      "end": 200.47,
+      "text": "Where is my mother! why, she is within; Where should she be? How oddly thou repliest! 'Your love says, like an honest gentleman, Where is your mother?'"
+    },
+    {
+      "role": 2,
+      "start": 200.47,
+      "end": 209.78,
+      "text": "O God's lady dear! Are you so hot? marry, come up, I trow; Is this the poultice for my aching bones? Henceforward do your messages yourself."
+    },
+    {
+      "role": 1,
+      "start": 209.78,
+      "end": 213.96,
+      "text": "Here's such a coil! come, what says Romeo?"
+    },
+    {
+      "role": 2,
+      "start": 213.96,
+      "end": 216.15,
+      "text": "Have you got leave to go to shrift to-day?"
+    },
+    {
+      "role": 1,
+      "start": 216.15,
+      "end": 216.86,
+      "text": "I have."
+    },
+    {
+      "role": 2,
+      "start": 216.86,
+      "end": 228.75,
+      "text": "Then hie you hence to Friar Laurence' cell; There stays a husband to make you a wife: Now comes the wanton blood up in your cheeks, They'll be in scarlet straight at any news."
+    },
+    {
+      "role": 2,
+      "start": 228.75,
+      "end": 245.75,
+      "text": "Hie you to church; I must another way, To fetch a ladder, by the which your love Must climb a bird's nest soon when it is dark: I am the drudge and toil in your delight, But you shall bear the burden soon at night. Go; I'll to dinner: hie you to the cell."
+    },
+    {
+      "role": 1,
+      "start": 245.75,
+      "end": 249.36,
+      "text": "Hie to high fortune! Honest nurse, farewell."
+    },
+    {
+      "role": 0,
+      "start": 249.36,
+      "end": 250.57,
+      "text": "Exeunt."
+    }
+  ]
+}

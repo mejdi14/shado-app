@@ -1,0 +1,179 @@
+{
+  "id": "twelfth-1-2",
+  "title": "Viola Comes Ashore",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Viola",
+    "Captain"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Elizabeth Klett",
+    "Alan Mapstone"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:04:09.67–00:07:31.34",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 201.67,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.97,
+      "text": "The sea-coast. Enter Viola, a Captain, and Sailors."
+    },
+    {
+      "role": 1,
+      "start": 4.97,
+      "end": 7.48,
+      "text": "What country, friends, is this?"
+    },
+    {
+      "role": 2,
+      "start": 7.48,
+      "end": 9.66,
+      "text": "This is Illyria, lady."
+    },
+    {
+      "role": 1,
+      "start": 9.66,
+      "end": 22.11,
+      "text": "And what should I do in Illyria? My brother he is in Elysium. Perchance he is not drown'd: what think you, sailors?"
+    },
+    {
+      "role": 2,
+      "start": 22.11,
+      "end": 25.55,
+      "text": "It is perchance that you yourself were saved."
+    },
+    {
+      "role": 1,
+      "start": 25.55,
+      "end": 31.07,
+      "text": "O my poor brother! and so perchance may he be."
+    },
+    {
+      "role": 2,
+      "start": 31.07,
+      "end": 48.09,
+      "text": "True, madam: and, to comfort you with chance, Assure yourself, after our ship did split, When you and those poor number saved with you Hung on our driving boat, I saw your brother, Most provident in peril, bind himself,"
+    },
+    {
+      "role": 2,
+      "start": 48.09,
+      "end": 61.33,
+      "text": "Courage and hope both teaching him the practise, To a strong mast that lived upon the sea; Where, like Arion on the dolphin's back, I saw him hold acquaintance with the waves So long as I could see."
+    },
+    {
+      "role": 1,
+      "start": 61.33,
+      "end": 73.22,
+      "text": "For saying so, there's gold: Mine own escape unfoldeth to my hope, Whereto thy speech serves for authority, The like of him. Know'st thou this country?"
+    },
+    {
+      "role": 2,
+      "start": 73.22,
+      "end": 79.27,
+      "text": "Ay, madam, well; for I was bred and born Not three hours' travel from this very place."
+    },
+    {
+      "role": 1,
+      "start": 79.27,
+      "end": 80.78,
+      "text": "Who governs here?"
+    },
+    {
+      "role": 2,
+      "start": 80.78,
+      "end": 83.86,
+      "text": "A noble duke, in nature as in name."
+    },
+    {
+      "role": 1,
+      "start": 83.86,
+      "end": 85.25,
+      "text": "What is the name?"
+    },
+    {
+      "role": 2,
+      "start": 85.25,
+      "end": 86.49,
+      "text": "Orsino."
+    },
+    {
+      "role": 1,
+      "start": 86.49,
+      "end": 92.86,
+      "text": "Orsino! I have heard my father name him: He was a bachelor then."
+    },
+    {
+      "role": 2,
+      "start": 92.86,
+      "end": 107.37,
+      "text": "And so is now, or was so very late; For but a month ago I went from hence, And then 'twas fresh in murmur,--as, you know, What great ones do the less will prattle of,-- That he did seek the love of fair Olivia."
+    },
+    {
+      "role": 1,
+      "start": 107.37,
+      "end": 108.84,
+      "text": "What's she?"
+    },
+    {
+      "role": 2,
+      "start": 108.84,
+      "end": 124.6,
+      "text": "A virtuous maid, the daughter of a count That died some twelvemonth since, then leaving her In the protection of his son, her brother, Who shortly also died: for whose dear love, They say, she hath abjured the company And sight of men."
+    },
+    {
+      "role": 1,
+      "start": 124.6,
+      "end": 134.71,
+      "text": "O that I served that lady And might not be delivered to the world, Till I had made mine own occasion mellow, What my estate is!"
+    },
+    {
+      "role": 2,
+      "start": 134.71,
+      "end": 140.73,
+      "text": "That were hard to compass; Because she will admit no kind of suit, No, not the duke's."
+    },
+    {
+      "role": 1,
+      "start": 140.73,
+      "end": 156.09,
+      "text": "There is a fair behavior in thee, captain; And though that nature with a beauteous wall Doth oft close in pollution, yet of thee I will believe thou hast a mind that suits With this thy fair and outward character."
+    },
+    {
+      "role": 1,
+      "start": 156.09,
+      "end": 173.55,
+      "text": "I prithee, and I'll pay thee bounteously, Conceal me what I am, and be my aid For such disguise as haply shall become The form of my intent. I'll serve this duke: Thou shall present me as an eunuch to him:"
+    },
+    {
+      "role": 1,
+      "start": 173.55,
+      "end": 189.99,
+      "text": "It may be worth thy pains; for I can sing And speak to him in many sorts of music That will allow me very worth his service. What else may hap to time I will commit; Only shape thou thy silence to my wit."
+    },
+    {
+      "role": 2,
+      "start": 189.99,
+      "end": 196.73,
+      "text": "Be you his eunuch, and your mute I'll be: When my tongue blabs, then let mine eyes not see."
+    },
+    {
+      "role": 1,
+      "start": 196.73,
+      "end": 199.69,
+      "text": "I thank thee: lead me on."
+    },
+    {
+      "role": 0,
+      "start": 199.69,
+      "end": 201.67,
+      "text": "Exeunt."
+    }
+  ]
+}

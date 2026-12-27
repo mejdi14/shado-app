@@ -1,0 +1,137 @@
+{
+  "id": "twelfth-3-3",
+  "title": "Plans to Meet at the Elephant",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Sebastian",
+    "Antonio"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Caprisha Page",
+    "Ernst Pattynama"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:12:28.74–00:14:58.51",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 149.77,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.9,
+      "text": "A street. Enter Sebastian and Antonio."
+    },
+    {
+      "role": 1,
+      "start": 3.9,
+      "end": 10.98,
+      "text": "I would not by my will have troubled you; But, since you make your pleasure of your pains, I will no further chide you."
+    },
+    {
+      "role": 2,
+      "start": 10.98,
+      "end": 26.54,
+      "text": "I could not stay behind you: my desire, More sharp than filed steel, did spur me forth; And not all love to see you, though so much As might have drawn one to a longer voyage, But jealousy what might befall your travel, Being skilless in these parts;"
+    },
+    {
+      "role": 2,
+      "start": 26.54,
+      "end": 38.1,
+      "text": "which to a stranger, Unguided and unfriended, often prove Rough and unhospitable: my willing love, The rather by these arguments of fear, Set forth in your pursuit."
+    },
+    {
+      "role": 1,
+      "start": 38.1,
+      "end": 59.87,
+      "text": "My kind Antonio, I can no other answer make but thanks, And thanks; and ever … oft good turns Are shuffled off with such uncurrent pay: But, were my worth as is my conscience firm, You should find better dealing. What's to do? Shall we go see the reliques of this town?"
+    },
+    {
+      "role": 2,
+      "start": 59.87,
+      "end": 63.62,
+      "text": "To-morrow, sir: best first go see your lodging."
+    },
+    {
+      "role": 1,
+      "start": 63.62,
+      "end": 74.56,
+      "text": "I am not weary, and 'tis long to night: I pray you, let us satisfy our eyes With the memorials and the things of fame That do renown this city."
+    },
+    {
+      "role": 2,
+      "start": 74.56,
+      "end": 88.32,
+      "text": "Would you'ld pardon me; I do not without danger walk these streets: Once, in a sea-fight, 'gainst the count his galleys I did some service; of such note indeed, That were I ta'en here it would scarce be answer'd."
+    },
+    {
+      "role": 1,
+      "start": 88.32,
+      "end": 90.9,
+      "text": "Belike you slew great number of his people."
+    },
+    {
+      "role": 2,
+      "start": 90.9,
+      "end": 98.17,
+      "text": "The offence is not of such a bloody nature; Albeit the quality of the time and quarrel Might well have given us bloody argument."
+    },
+    {
+      "role": 2,
+      "start": 98.17,
+      "end": 112.41,
+      "text": "It might have since been answer'd in repaying What we took from them; which, for traffic's sake, Most of our city did: only myself stood out; For which, if I be lapsed in this place, I shall pay dear."
+    },
+    {
+      "role": 1,
+      "start": 112.41,
+      "end": 114.87,
+      "text": "Do not then walk too open."
+    },
+    {
+      "role": 2,
+      "start": 114.87,
+      "end": 132.36,
+      "text": "It doth not fit me. Hold, sir, here's my purse. In the south suburbs, at the Elephant, Is best to lodge: I will bespeak our diet, Whiles you beguile the time and feed your knowledge With viewing of the town: there shall you have me."
+    },
+    {
+      "role": 1,
+      "start": 132.36,
+      "end": 133.98,
+      "text": "Why I your purse?"
+    },
+    {
+      "role": 2,
+      "start": 133.98,
+      "end": 141.82,
+      "text": "Haply your eye shall light upon some toy You have desire to purchase; and your store, I think, is not for idle markets, sir."
+    },
+    {
+      "role": 1,
+      "start": 141.82,
+      "end": 145.24,
+      "text": "I'll be your purse-bearer and leave you For an hour."
+    },
+    {
+      "role": 2,
+      "start": 145.24,
+      "end": 146.65,
+      "text": "To the Elephant."
+    },
+    {
+      "role": 1,
+      "start": 146.65,
+      "end": 148.08,
+      "text": "I do remember."
+    },
+    {
+      "role": 0,
+      "start": 148.08,
+      "end": 149.77,
+      "text": "Exeunt."
+    }
+  ]
+}

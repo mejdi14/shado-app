@@ -1,0 +1,409 @@
+{
+  "id": "romeo-3-3",
+  "title": "Romeo in Hiding",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Friar Laurence",
+    "Romeo",
+    "Nurse"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Denny Sayers",
+    "mb",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:20:10.27–00:32:36.63",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 746.36,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.87,
+      "text": "Friar Laurence's cell. Enter Friar Laurence."
+    },
+    {
+      "role": 1,
+      "start": 3.87,
+      "end": 16.85,
+      "text": "Romeo, come forth; come forth, thou fearful man: Affliction is enamour'd of thy parts, And thou art wedded to calamity."
+    },
+    {
+      "role": 0,
+      "start": 16.85,
+      "end": 18.68,
+      "text": "Enter Romeo."
+    },
+    {
+      "role": 2,
+      "start": 18.68,
+      "end": 26.02,
+      "text": "Father, what news? what is the prince's doom? What sorrow craves acquaintance at my hand, That I yet know not?"
+    },
+    {
+      "role": 1,
+      "start": 26.02,
+      "end": 35.55,
+      "text": "Too familiar Is my dear son with such sour company: I bring thee tidings of the prince's doom."
+    },
+    {
+      "role": 2,
+      "start": 35.55,
+      "end": 39.04,
+      "text": "What less than dooms-day is the prince's doom?"
+    },
+    {
+      "role": 1,
+      "start": 39.04,
+      "end": 49.6,
+      "text": "A gentler judgment vanish'd from his lips, Not body's death, but body's banishment."
+    },
+    {
+      "role": 2,
+      "start": 49.6,
+      "end": 59.66,
+      "text": "Ha, banishment! be merciful, say 'death;' For exile hath more terror in his look, Much more than death: do not say 'banishment.'"
+    },
+    {
+      "role": 1,
+      "start": 59.66,
+      "end": 69.47,
+      "text": "Hence from Verona art thou banished: Be patient, for the world is broad and wide."
+    },
+    {
+      "role": 2,
+      "start": 69.47,
+      "end": 91.79,
+      "text": "There is no world without Verona walls, But purgatory, torture, hell itself. Hence-banished is banish'd from the world, And world's exile is death: then banished, Is death mis-term'd: calling death banishment, Thou cutt'st my head off with a golden axe, And smilest upon the stroke that murders me."
+    },
+    {
+      "role": 1,
+      "start": 91.79,
+      "end": 119.81,
+      "text": "O deadly sin! O rude unthankfulness! Thy fault our law calls death; but the kind prince, Taking thy part, hath rush'd aside the law, And turn'd that black word death to banishment: This is dear mercy, and thou seest it not."
+    },
+    {
+      "role": 2,
+      "start": 119.81,
+      "end": 138.27,
+      "text": "'Tis torture, and not mercy: heaven is here, Where Juliet lives; and every cat and dog And little mouse, every unworthy thing, Live here in heaven and may look on her; But Romeo may not: more validity, More honourable state, more courtship lives In carrion-flies than Romeo:"
+    },
+    {
+      "role": 2,
+      "start": 138.27,
+      "end": 152.87,
+      "text": "they my seize On the white wonder of dear Juliet's hand And steal immortal blessing from her lips, Who even in pure and vestal modesty, Still blush, as thinking their own kisses sin; But Romeo may not; he is banished:"
+    },
+    {
+      "role": 2,
+      "start": 152.87,
+      "end": 171.78,
+      "text": "Flies may do this, but I from this must fly: They are free men, but I am banished. And say'st thou yet that exile is not death? Hadst thou no poison mix'd, no sharp-ground knife, No sudden mean of death, though ne'er so mean, But 'banished' to kill me?--'banished'?"
+    },
+    {
+      "role": 2,
+      "start": 171.78,
+      "end": 187.19,
+      "text": "O friar, the damned use that word in hell; Howlings attend it: how hast thou the heart, Being a divine, a ghostly confessor, A sin-absolver, and my friend profess'd, To mangle me with that word 'banished'?"
+    },
+    {
+      "role": 1,
+      "start": 187.19,
+      "end": 192.24,
+      "text": "Thou fond mad man, hear me but speak a word."
+    },
+    {
+      "role": 2,
+      "start": 192.24,
+      "end": 195.43,
+      "text": "O, thou wilt speak again of banishment."
+    },
+    {
+      "role": 1,
+      "start": 195.43,
+      "end": 208.75,
+      "text": "I'll give thee armour to keep off that word: Adversity's sweet milk, philosophy, To comfort thee, though thou art banished."
+    },
+    {
+      "role": 2,
+      "start": 208.75,
+      "end": 219.35,
+      "text": "Yet 'banished'? Hang up philosophy! Unless philosophy can make a Juliet, Displant a town, reverse a prince's doom, It helps not, it prevails not: talk no more."
+    },
+    {
+      "role": 1,
+      "start": 219.35,
+      "end": 224.61,
+      "text": "O, then I see that madmen have no ears."
+    },
+    {
+      "role": 2,
+      "start": 224.61,
+      "end": 228.37,
+      "text": "How should they, when that wise men have no eyes?"
+    },
+    {
+      "role": 1,
+      "start": 228.37,
+      "end": 232.92,
+      "text": "Let me dispute with thee of thy estate."
+    },
+    {
+      "role": 2,
+      "start": 232.92,
+      "end": 245.18,
+      "text": "Thou canst not speak of that thou dost not feel: Wert thou as young as I, Juliet thy love, An hour but married, Tybalt murdered, Doting like me and like me banished,"
+    },
+    {
+      "role": 2,
+      "start": 245.18,
+      "end": 254.43,
+      "text": "Then mightst thou speak, then mightst thou tear thy hair, And fall upon the ground, as I do now, Taking the measure of an unmade grave."
+    },
+    {
+      "role": 0,
+      "start": 254.43,
+      "end": 256.13,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 256.13,
+      "end": 261.99,
+      "text": "Arise; one knocks; good Romeo, hide thyself."
+    },
+    {
+      "role": 2,
+      "start": 261.99,
+      "end": 269.99,
+      "text": "Not I; unless the breath of heartsick groans, Mist-like, infold me from the search of eyes."
+    },
+    {
+      "role": 0,
+      "start": 269.99,
+      "end": 271.57,
+      "text": "Knocking."
+    },
+    {
+      "role": 1,
+      "start": 271.57,
+      "end": 285.41,
+      "text": "Hark, how they knock! Who's there? Romeo, arise; Thou wilt be taken. Stay awhile! Stand up;"
+    },
+    {
+      "role": 0,
+      "start": 285.41,
+      "end": 286.45,
+      "text": "Knocking."
+    },
+    {
+      "role": 1,
+      "start": 286.45,
+      "end": 298.63,
+      "text": "Run to my study. By and by! God's will, What simpleness is this! I come, I come!"
+    },
+    {
+      "role": 0,
+      "start": 298.63,
+      "end": 299.67,
+      "text": "Knocking."
+    },
+    {
+      "role": 1,
+      "start": 299.67,
+      "end": 306.13,
+      "text": "Who knocks so hard? whence come you? what's your will?"
+    },
+    {
+      "role": 0,
+      "start": 306.13,
+      "end": 307.35,
+      "text": "Within."
+    },
+    {
+      "role": 3,
+      "start": 307.35,
+      "end": 311.95,
+      "text": "Let me come in, and you shall know my errand; I come from Lady Juliet."
+    },
+    {
+      "role": 1,
+      "start": 311.95,
+      "end": 313.95,
+      "text": "Welcome, then."
+    },
+    {
+      "role": 0,
+      "start": 313.95,
+      "end": 315.53,
+      "text": "Enter Nurse."
+    },
+    {
+      "role": 3,
+      "start": 315.53,
+      "end": 322.09,
+      "text": "O holy friar, O, tell me, holy friar, Where is my lady's lord, where's Romeo?"
+    },
+    {
+      "role": 1,
+      "start": 322.09,
+      "end": 329.03,
+      "text": "There on the ground, with his own tears made drunk."
+    },
+    {
+      "role": 3,
+      "start": 329.03,
+      "end": 350.61,
+      "text": "O, he is even in my mistress' case, Just in her case! O woful sympathy! Piteous predicament! Even so lies she, Blubbering and weeping, weeping and blubbering. Stand up, stand up; stand, and you be a man: For Juliet's sake, for her sake, rise and stand; Why should you fall into so deep an O?"
+    },
+    {
+      "role": 2,
+      "start": 350.61,
+      "end": 351.83,
+      "text": "Nurse!"
+    },
+    {
+      "role": 3,
+      "start": 351.83,
+      "end": 356.26,
+      "text": "Ah sir! ah sir! Well, death's the end of all."
+    },
+    {
+      "role": 2,
+      "start": 356.26,
+      "end": 372.87,
+      "text": "Spakest thou of Juliet? how is it with her? Doth she not think me an old murderer, Now I have stain'd the childhood of our joy With blood removed but little from her own? Where is she? and how doth she? and what says My conceal'd lady to our cancell'd love?"
+    },
+    {
+      "role": 3,
+      "start": 372.87,
+      "end": 386.78,
+      "text": "O, she says nothing, sir, but weeps and weeps; And now falls on her bed; and then starts up, And Tybalt calls; and then on Romeo cries, And then down falls again."
+    },
+    {
+      "role": 2,
+      "start": 386.78,
+      "end": 405.41,
+      "text": "As if that name, Shot from the deadly level of a gun, Did murder her; as that name's cursed hand Murder'd her kinsman. O, tell me, friar, tell me, In what vile part of this anatomy Doth my name lodge? tell me, that I may sack The hateful mansion."
+    },
+    {
+      "role": 0,
+      "start": 405.41,
+      "end": 407.37,
+      "text": "Drawing his sword."
+    },
+    {
+      "role": 1,
+      "start": 407.37,
+      "end": 445.8,
+      "text": "Hold thy desperate hand: Art thou a man? thy form cries out thou art: Thy tears are womanish; thy wild acts denote The unreasonable fury of a beast: Unseemly woman in a seeming man! Or ill-beseeming beast in seeming both! Thou hast amazed me: by my holy order, I thought thy disposition better temper'd."
+    },
+    {
+      "role": 1,
+      "start": 445.8,
+      "end": 476.58,
+      "text": "Hast thou slain Tybalt? wilt thou slay thyself? And stay thy lady too that lives in thee, By doing damned hate upon thyself? Why rail'st thou on thy birth, the heaven, and earth? Since birth, and heaven, and earth, all three do meet In thee at once; which thou at once wouldst lose."
+    },
+    {
+      "role": 1,
+      "start": 476.58,
+      "end": 509.11,
+      "text": "Fie, fie, thou shamest thy shape, thy love, thy wit; Which, like a usurer, abound'st in all, And usest none in that true use indeed Which should bedeck thy shape, thy love, thy wit: Thy noble shape is but a form of wax, Digressing from the valour of a man;"
+    },
+    {
+      "role": 1,
+      "start": 509.11,
+      "end": 545.45,
+      "text": "Thy dear love sworn but hollow perjury, Killing that love which thou hast vow'd to cherish; Thy wit, that ornament to shape and love, Misshapen in the conduct of them both, Like powder in a skitless soldier's flask, Is set afire by thine own ignorance, And thou dismember'd with thine own defence."
+    },
+    {
+      "role": 1,
+      "start": 545.45,
+      "end": 580.15,
+      "text": "What, rouse thee, man! thy Juliet is alive, For whose dear sake thou wast but lately dead; There art thou happy: Tybalt would kill thee, But thou slew'st Tybalt; there are thou happy too: The law that threaten'd death becomes thy friend And turns it to exile; there art thou happy:"
+    },
+    {
+      "role": 1,
+      "start": 580.15,
+      "end": 610.26,
+      "text": "A pack of blessings lights up upon thy back; Happiness courts thee in her best array; But, like a misbehaved and sullen wench, Thou pout'st upon thy fortune and thy love: Take heed, take heed, for such die miserable."
+    },
+    {
+      "role": 1,
+      "start": 610.26,
+      "end": 631.58,
+      "text": "Go, get thee to thy love, as was decreed, Ascend her chamber, hence and comfort her: But look thou stay not till the watch be set, For then thou canst not pass to Mantua;"
+    },
+    {
+      "role": 1,
+      "start": 631.58,
+      "end": 657.0,
+      "text": "Where thou shalt live, till we can find a time To blaze your marriage, reconcile your friends, Beg pardon of the prince, and call thee back With twenty hundred thousand times more joy Than thou went'st forth in lamentation."
+    },
+    {
+      "role": 1,
+      "start": 657.0,
+      "end": 672.86,
+      "text": "Go before, nurse: commend me to thy lady; And bid her hasten all the house to bed, Which heavy sorrow makes them apt unto: Romeo is coming."
+    },
+    {
+      "role": 3,
+      "start": 672.86,
+      "end": 682.43,
+      "text": "O Lord, I could have stay'd here all the night To hear good counsel: O, what learning is! My lord, I'll tell my lady you will come."
+    },
+    {
+      "role": 2,
+      "start": 682.43,
+      "end": 687.97,
+      "text": "Do so, and bid my sweet prepare to chide."
+    },
+    {
+      "role": 3,
+      "start": 687.97,
+      "end": 694.89,
+      "text": "Here, sir, a ring she bid me give you, sir: Hie you, make haste, for it grows very late."
+    },
+    {
+      "role": 0,
+      "start": 694.89,
+      "end": 696.35,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 696.35,
+      "end": 700.46,
+      "text": "How well my comfort is revived by this!"
+    },
+    {
+      "role": 1,
+      "start": 700.46,
+      "end": 716.15,
+      "text": "Go hence; good night; and here stands all your state: Either be gone before the watch be set, Or by the break of day disguised from hence:"
+    },
+    {
+      "role": 1,
+      "start": 716.15,
+      "end": 736.93,
+      "text": "Sojourn in Mantua; I'll find out your man, And he shall signify from time to time Every good hap to you that chances here: Give me thy hand; 'tis late: farewell; good night."
+    },
+    {
+      "role": 2,
+      "start": 736.93,
+      "end": 744.83,
+      "text": "But that a joy past joy calls out on me, It were a grief, so brief to part with thee: Farewell."
+    },
+    {
+      "role": 0,
+      "start": 744.83,
+      "end": 746.36,
+      "text": "Exeunt."
+    }
+  ]
+}

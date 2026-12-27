@@ -1,0 +1,141 @@
+{
+  "id": "asyoulike-2-1",
+  "title": "The Exiled Duke",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Duke Senior",
+    "Amiens",
+    "First Lord",
+    "Second Lord"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "hefyd",
+    "Cecelia Prior",
+    "Mirza",
+    "David Lawrence"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.78–00:03:47.65",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 209.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.79,
+      "text": "The Forest of Arden. Enter Duke Senior, Amiens, and two or three Lords, like foresters."
+    },
+    {
+      "role": 1,
+      "start": 6.79,
+      "end": 19.66,
+      "text": "Now, my co-mates and brothers in exile, Hath not old custom made this life more sweet Than that of painted pomp? Are not these woods More free from peril than the envious court?"
+    },
+    {
+      "role": 1,
+      "start": 19.66,
+      "end": 41.33,
+      "text": "Here feel we but the penalty of Adam, The seasons' difference, as the icy fang And churlish chiding of the winter's wind, Which, when it bites and blows upon my body, Even till I shrink with cold, I smile and say 'This is no flattery: these are counsellors That feelingly persuade me what I am.'"
+    },
+    {
+      "role": 1,
+      "start": 41.33,
+      "end": 64.13,
+      "text": "Sweet are the uses of adversity, Which, like the toad, ugly and venomous, Wears yet a precious jewel in his head; And this our life exempt from public haunt Finds tongues in trees, books in the running brooks, Sermons in stones and good in every thing. I would not change it."
+    },
+    {
+      "role": 2,
+      "start": 64.13,
+      "end": 70.77,
+      "text": "Happy is your grace, That can translate the stubbornness of fortune Into so quiet and so sweet a style."
+    },
+    {
+      "role": 1,
+      "start": 70.77,
+      "end": 86.22,
+      "text": "Come, shall we go and kill us venison? And yet it irks me the poor dappled fools, Being native burghers of this desert city, Should in their own confines with forked heads Have their round haunches gored."
+    },
+    {
+      "role": 3,
+      "start": 86.22,
+      "end": 96.66,
+      "text": "Indeed, my lord, The melancholy Jaques grieves at that, And, in that kind, swears you do more usurp Than doth your brother that hath banish'd you."
+    },
+    {
+      "role": 3,
+      "start": 96.66,
+      "end": 108.04,
+      "text": "To-day my Lord of Amiens and myself Did steal behind him as he lay along Under an oak whose antique root peeps out Upon the brook that brawls along this wood:"
+    },
+    {
+      "role": 3,
+      "start": 108.04,
+      "end": 123.62,
+      "text": "To the which place a poor sequester'd stag, That from the hunter's aim had ta'en a hurt, Did come to languish, and indeed, my lord, The wretched animal heaved forth such groans That their discharge did stretch his leathern coat Almost to bursting,"
+    },
+    {
+      "role": 3,
+      "start": 123.62,
+      "end": 137.42,
+      "text": "and the big round tears Coursed one another down his innocent nose In piteous chase; and thus the hairy fool Much marked of the melancholy Jaques, Stood on the extremest verge of the swift brook, Augmenting it with tears."
+    },
+    {
+      "role": 1,
+      "start": 137.42,
+      "end": 141.78,
+      "text": "But what said Jaques? Did he not moralize this spectacle?"
+    },
+    {
+      "role": 3,
+      "start": 141.78,
+      "end": 160.11,
+      "text": "O, yes, into a thousand similes. First, for his weeping into the needless stream; 'Poor deer,' quoth he, 'thou makest a testament As worldlings do, giving thy sum of more To that which had too much:' then, being there alone, Left and abandon'd of his velvet friends, ''Tis right:' quoth he;"
+    },
+    {
+      "role": 3,
+      "start": 160.11,
+      "end": 177.42,
+      "text": "'thus misery doth part The flux of company:' anon a careless herd, Full of the pasture, jumps along by him And never stays to greet him; 'Ay' quoth Jaques, 'Sweep on, you fat and greasy citizens; 'Tis just the fashion: wherefore do you look Upon that poor and broken bankrupt there?'"
+    },
+    {
+      "role": 3,
+      "start": 177.42,
+      "end": 192.94,
+      "text": "Thus most invectively he pierceth through The body of the country, city, court, Yea, and of this our life, swearing that we Are mere usurpers, tyrants and what's worse, To fright the animals and to kill them up In their assign'd and native dwelling-place."
+    },
+    {
+      "role": 1,
+      "start": 192.94,
+      "end": 195.56,
+      "text": "And did you leave him in this contemplation?"
+    },
+    {
+      "role": 4,
+      "start": 195.56,
+      "end": 199.78,
+      "text": "We did, my lord, weeping and commenting Upon the sobbing deer."
+    },
+    {
+      "role": 1,
+      "start": 199.78,
+      "end": 206.32,
+      "text": "Show me the place: I love to cope him in these sullen fits, For then he's full of matter."
+    },
+    {
+      "role": 3,
+      "start": 206.32,
+      "end": 208.34,
+      "text": "I'll bring you to him straight."
+    },
+    {
+      "role": 0,
+      "start": 208.34,
+      "end": 209.87,
+      "text": "Exeunt."
+    }
+  ]
+}

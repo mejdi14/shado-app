@@ -1,0 +1,179 @@
+{
+  "id": "merchant-3-4",
+  "title": "Portia Sends for Bellario",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene IV",
+  "roles": [
+    "Narrator",
+    "Lorenzo",
+    "Portia",
+    "Jessica",
+    "Balthasar",
+    "Nerissa"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Aaron Elliott",
+    "Arielle Lipshaw",
+    "Elizabeth Klett",
+    "David Lawrence",
+    "Megan Kunkel"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:27:57.41–00:31:53.20",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 235.79,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 11.15,
+      "text": "Belmont. A room in Portia's house. Enter Portia, Nerissa, Lorenzo, Jessica, and Balthasar."
+    },
+    {
+      "role": 1,
+      "start": 11.15,
+      "end": 23.75,
+      "text": "Madam, although I speak it in your presence, You have a noble and a true conceit Of godlike amity; which appears most strongly In bearing thus the absence of your lord."
+    },
+    {
+      "role": 1,
+      "start": 23.75,
+      "end": 38.11,
+      "text": "But if you knew to whom you show this honour, How true a gentleman you send relief, How dear a lover of my lord your husband, I know you would be prouder of the work Than customary bounty can enforce you."
+    },
+    {
+      "role": 2,
+      "start": 38.11,
+      "end": 52.99,
+      "text": "I never did repent for doing good, Nor shall not now: for in companions That do converse and waste the time together, Whose souls do bear an equal yoke Of love, There must be needs a like proportion Of lineaments, of manners and of spirit;"
+    },
+    {
+      "role": 2,
+      "start": 52.99,
+      "end": 70.09,
+      "text": "Which makes me think that this Antonio, Being the bosom lover of my lord, Must needs be like my lord. If it be so, How little is the cost I have bestow'd In purchasing the semblance of my soul From out the state of hellish misery! This comes too near the praising of myself;"
+    },
+    {
+      "role": 2,
+      "start": 70.09,
+      "end": 90.13,
+      "text": "Therefore no more of it: hear other things. Lorenzo, I commit into your hands The husbandry and manage of my house Until my lord's return: for mine own part, I have toward heaven breathed a secret vow To live in prayer and contemplation, Only attended by Nerissa here, Until her husband and my lord's return:"
+    },
+    {
+      "role": 2,
+      "start": 90.13,
+      "end": 100.83,
+      "text": "There is a monastery two miles off; And there will we abide. I do desire you Not to deny this imposition; The which my love and some necessity Now lays upon you."
+    },
+    {
+      "role": 1,
+      "start": 100.83,
+      "end": 105.93,
+      "text": "Madam, with all my heart; I shall obey you in all fair commands."
+    },
+    {
+      "role": 2,
+      "start": 105.93,
+      "end": 114.78,
+      "text": "My people do already know my mind, And will acknowledge you and Jessica In place of Lord Bassanio and myself. And so farewell, till we shall meet again."
+    },
+    {
+      "role": 1,
+      "start": 114.78,
+      "end": 117.84,
+      "text": "Fair thoughts and happy hours attend on you!"
+    },
+    {
+      "role": 3,
+      "start": 117.84,
+      "end": 120.68,
+      "text": "I wish your ladyship all heart's content."
+    },
+    {
+      "role": 2,
+      "start": 120.68,
+      "end": 126.48,
+      "text": "I thank you for your wish, and am well pleased To wish it back on you: fare you well Jessica."
+    },
+    {
+      "role": 0,
+      "start": 126.48,
+      "end": 130.01,
+      "text": "Exeunt Jessica and Lorenzo."
+    },
+    {
+      "role": 2,
+      "start": 130.01,
+      "end": 144.67,
+      "text": "Now, Balthasar, As I have ever found thee honest-true, So let me find thee still. Take this same letter, And use thou all the endeavour of a man In speed to Padua: see thou render this Into my cousin's hand, Doctor Bellario;"
+    },
+    {
+      "role": 2,
+      "start": 144.67,
+      "end": 157.56,
+      "text": "And, look, what notes and garments he doth give thee, Bring them, I pray thee, with imagined speed Unto the tranect, to the common ferry Which trades to Venice. Waste no time in words, But get thee gone: I shall be there before thee."
+    },
+    {
+      "role": 4,
+      "start": 157.56,
+      "end": 160.36,
+      "text": "Madam, I go with all convenient speed."
+    },
+    {
+      "role": 0,
+      "start": 160.36,
+      "end": 161.43,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 161.43,
+      "end": 168.05,
+      "text": "Come on, Nerissa; I have work in hand That you yet know not of: we'll see our husbands Before they think of us."
+    },
+    {
+      "role": 5,
+      "start": 168.05,
+      "end": 169.29,
+      "text": "Shall they see us?"
+    },
+    {
+      "role": 2,
+      "start": 169.29,
+      "end": 183.91,
+      "text": "They shall, Nerissa; but in such a habit, That they shall think we are accomplished With that we lack. I'll hold thee any wager, When we are both accoutred like young men, I'll prove the prettier fellow of the two, And wear my dagger with the braver grace,"
+    },
+    {
+      "role": 2,
+      "start": 183.91,
+      "end": 200.39,
+      "text": "And speak between the change of man and boy With a reed voice, and turn two mincing steps Into a manly stride, and speak of frays Like a fine bragging youth, and tell quaint lies, How honourable ladies sought my love, Which I denying, they fell sick and died;"
+    },
+    {
+      "role": 2,
+      "start": 200.39,
+      "end": 217.51,
+      "text": "I could not do withal; then I'll repent, And wish for all that, that I had not killed them; And twenty of these puny lies I'll tell, That men shall swear I have discontinued school Above a twelvemonth. I have within my mind A thousand raw tricks of these bragging Jacks, Which I will practise."
+    },
+    {
+      "role": 5,
+      "start": 217.51,
+      "end": 219.02,
+      "text": "Why, shall we turn to men?"
+    },
+    {
+      "role": 2,
+      "start": 219.02,
+      "end": 234.03,
+      "text": "Fie, what a question's that, If thou wert near a lewd interpreter! But come, I'll tell thee all my whole device When I am in my coach, which stays for us At the park gate; and therefore haste away, For we must measure twenty miles to-day."
+    },
+    {
+      "role": 0,
+      "start": 234.03,
+      "end": 235.79,
+      "text": "Exeunt."
+    }
+  ]
+}

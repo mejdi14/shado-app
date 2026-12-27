@@ -1,0 +1,561 @@
+{
+  "id": "macbeth-2-3",
+  "title": "The Porter and the Alarm",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Porter",
+    "Macduff",
+    "Lennox",
+    "Macbeth",
+    "Macbeth & Lennox",
+    "Lady Macbeth",
+    "Banquo",
+    "Donalbain",
+    "Malcolm",
+    "All"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "David Leeson",
+    "John Lieder",
+    "Mirza",
+    "Mark F. Smith",
+    "Mark F. Smith & Mirza",
+    "Elizabeth Klett",
+    "Simon Larois",
+    "Ellis Christoff",
+    "mb",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:16.14–00:18:27.95",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 551.81,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.5,
+      "text": "The same. Knocking within. Enter a Porter."
+    },
+    {
+      "role": 1,
+      "start": 4.5,
+      "end": 12.55,
+      "text": "Here's a knocking indeed! If a man were porter of hell-gate, he should have old turning the key."
+    },
+    {
+      "role": 0,
+      "start": 12.55,
+      "end": 14.59,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 14.59,
+      "end": 30.93,
+      "text": "Knock, knock, knock! Who's there, i' the name of Beelzebub? Here's a farmer, that hanged himself on the expectation of plenty: come in time; have napkins enow about you; here you'll sweat for't."
+    },
+    {
+      "role": 0,
+      "start": 30.93,
+      "end": 32.91,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 32.91,
+      "end": 54.56,
+      "text": "Knock, knock! Who's there, in the other devil's name? Faith, here's an equivocator, that could swear in both the scales against either scale; who committed treason enough for God's sake, yet could not equivocate to heaven: O, come in, equivocator."
+    },
+    {
+      "role": 0,
+      "start": 54.56,
+      "end": 56.81,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 56.81,
+      "end": 72.03,
+      "text": "Knock, knock, knock! Who's there? Faith, here's an English tailor come hither, for stealing out of a French hose: come in, tailor; here you may roast your goose."
+    },
+    {
+      "role": 0,
+      "start": 72.03,
+      "end": 74.05,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 74.05,
+      "end": 91.32,
+      "text": "Knock, knock; never at quiet! What are you? But this place is too cold for hell. I'll devil-porter it no further: I had thought to have let in some of all professions that go the primrose way to the everlasting bonfire."
+    },
+    {
+      "role": 0,
+      "start": 91.32,
+      "end": 93.27,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 93.27,
+      "end": 98.31,
+      "text": "Anon, anon! I pray you, remember the porter."
+    },
+    {
+      "role": 0,
+      "start": 98.31,
+      "end": 102.28,
+      "text": "Opens the gate. Enter Macduff and Lennox."
+    },
+    {
+      "role": 2,
+      "start": 102.28,
+      "end": 106.69,
+      "text": "Was it so late, friend, ere you went to bed, That you do lie so late?"
+    },
+    {
+      "role": 1,
+      "start": 106.69,
+      "end": 116.35,
+      "text": "'Faith sir, we were carousing till the second cock: and drink, sir, is a great provoker of three things."
+    },
+    {
+      "role": 2,
+      "start": 116.35,
+      "end": 119.92,
+      "text": "What three things does drink especially provoke?"
+    },
+    {
+      "role": 1,
+      "start": 119.92,
+      "end": 138.67,
+      "text": "Marry, sir, nose-painting, sleep, and urine. Lechery, sir, it provokes, and unprovokes; it provokes the desire, but it takes away the performance: therefore, much drink may be said to be an equivocator with lechery:"
+    },
+    {
+      "role": 1,
+      "start": 138.67,
+      "end": 158.6,
+      "text": "it makes him, and it mars him; it sets him on, and it takes him off; it persuades him, and disheartens him; makes him stand to, and not stand to; in conclusion, equivocates him in a sleep, and, giving him the lie, leaves him."
+    },
+    {
+      "role": 2,
+      "start": 158.6,
+      "end": 162.34,
+      "text": "I believe drink gave thee the lie last night."
+    },
+    {
+      "role": 1,
+      "start": 162.34,
+      "end": 177.48,
+      "text": "That it did, sir, i' the very throat on me: but I requited him for his lie; and, I think, being too strong for him, though he took up my legs sometime, yet I made a shift to cast him."
+    },
+    {
+      "role": 2,
+      "start": 177.48,
+      "end": 179.48,
+      "text": "Is thy master stirring?"
+    },
+    {
+      "role": 0,
+      "start": 179.48,
+      "end": 181.29,
+      "text": "Enter Macbeth."
+    },
+    {
+      "role": 2,
+      "start": 181.29,
+      "end": 184.26,
+      "text": "Our knocking has awaked him; here he comes."
+    },
+    {
+      "role": 3,
+      "start": 184.26,
+      "end": 186.4,
+      "text": "Good morrow, noble sir."
+    },
+    {
+      "role": 4,
+      "start": 186.4,
+      "end": 188.3,
+      "text": "Good morrow, both."
+    },
+    {
+      "role": 2,
+      "start": 188.3,
+      "end": 191.2,
+      "text": "Is the king stirring, worthy thane?"
+    },
+    {
+      "role": 4,
+      "start": 191.2,
+      "end": 192.74,
+      "text": "Not yet."
+    },
+    {
+      "role": 2,
+      "start": 192.74,
+      "end": 198.1,
+      "text": "He did command me to call timely on him: I have almost slipp'd the hour."
+    },
+    {
+      "role": 4,
+      "start": 198.1,
+      "end": 199.97,
+      "text": "I'll bring you to him."
+    },
+    {
+      "role": 2,
+      "start": 199.97,
+      "end": 203.81,
+      "text": "I know this is a joyful trouble to you; But yet 'tis one."
+    },
+    {
+      "role": 4,
+      "start": 203.81,
+      "end": 208.31,
+      "text": "The labour we delight in physics pain. This is the door."
+    },
+    {
+      "role": 2,
+      "start": 208.31,
+      "end": 212.38,
+      "text": "I'll make so bold to call, For 'tis my limited service."
+    },
+    {
+      "role": 0,
+      "start": 212.38,
+      "end": 213.36,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 213.36,
+      "end": 215.54,
+      "text": "Goes the king hence to-day?"
+    },
+    {
+      "role": 4,
+      "start": 215.54,
+      "end": 218.18,
+      "text": "He does: he did appoint so."
+    },
+    {
+      "role": 3,
+      "start": 218.18,
+      "end": 225.79,
+      "text": "The night has been unruly: where we lay, Our chimneys were blown down; and, as they say, Lamentings heard i' the air;"
+    },
+    {
+      "role": 3,
+      "start": 225.79,
+      "end": 240.8,
+      "text": "strange screams of death, And prophesying with accents terrible Of dire combustion and confused events New hatch'd to the woeful time: the obscure bird Clamour'd the livelong night: some say, the earth Was feverous and did shake."
+    },
+    {
+      "role": 4,
+      "start": 240.8,
+      "end": 242.73,
+      "text": "'Twas a rough night."
+    },
+    {
+      "role": 3,
+      "start": 242.73,
+      "end": 246.34,
+      "text": "My young remembrance cannot parallel A fellow to it."
+    },
+    {
+      "role": 0,
+      "start": 246.34,
+      "end": 248.06,
+      "text": "Re-enter Macduff."
+    },
+    {
+      "role": 2,
+      "start": 248.06,
+      "end": 254.48,
+      "text": "O horror, horror, horror! Tongue nor heart Cannot conceive nor name thee!"
+    },
+    {
+      "role": 5,
+      "start": 254.48,
+      "end": 256.0,
+      "text": "What's the matter."
+    },
+    {
+      "role": 2,
+      "start": 256.0,
+      "end": 266.68,
+      "text": "Confusion now hath made his masterpiece! Most sacrilegious murder hath broke ope The Lord's anointed temple, and stole thence The life o' the building!"
+    },
+    {
+      "role": 4,
+      "start": 266.68,
+      "end": 269.15,
+      "text": "What is 't you say? the life?"
+    },
+    {
+      "role": 3,
+      "start": 269.15,
+      "end": 270.84,
+      "text": "Mean you his majesty?"
+    },
+    {
+      "role": 2,
+      "start": 270.84,
+      "end": 279.36,
+      "text": "Approach the chamber, and destroy your sight With a new Gorgon: do not bid me speak; See, and then speak yourselves."
+    },
+    {
+      "role": 0,
+      "start": 279.36,
+      "end": 281.92,
+      "text": "Exeunt Macbeth and Lennox."
+    },
+    {
+      "role": 2,
+      "start": 281.92,
+      "end": 309.12,
+      "text": "Awake, awake! Ring the alarum-bell. Murder and treason! Banquo and Donalbain! Malcolm! awake! Shake off this downy sleep, death's counterfeit, And look on death itself! up, up, and see The great doom's image! Malcolm! Banquo! As from your graves rise up, and walk like sprites, To countenance this horror! Ring the bell."
+    },
+    {
+      "role": 0,
+      "start": 309.12,
+      "end": 312.72,
+      "text": "Bell rings. Enter Lady Macbeth."
+    },
+    {
+      "role": 6,
+      "start": 312.72,
+      "end": 320.16,
+      "text": "What's the business, That such a hideous trumpet calls to parley The sleepers of the house? speak, speak!"
+    },
+    {
+      "role": 2,
+      "start": 320.16,
+      "end": 328.12,
+      "text": "O gentle lady, 'Tis not for you to hear what I can speak: The repetition, in a woman's ear, Would murder as it fell."
+    },
+    {
+      "role": 0,
+      "start": 328.12,
+      "end": 329.68,
+      "text": "Enter Banquo."
+    },
+    {
+      "role": 2,
+      "start": 329.68,
+      "end": 333.99,
+      "text": "O Banquo, Banquo, Our royal master 's murder'd!"
+    },
+    {
+      "role": 6,
+      "start": 333.99,
+      "end": 339.08,
+      "text": "Woe, alas! What, in our house?"
+    },
+    {
+      "role": 7,
+      "start": 339.08,
+      "end": 345.89,
+      "text": "Too cruel any where. Dear Duff, I prithee, contradict thyself, And say it is not so."
+    },
+    {
+      "role": 0,
+      "start": 345.89,
+      "end": 349.1,
+      "text": "Re-enter Macbeth and Lennox, with Ross."
+    },
+    {
+      "role": 4,
+      "start": 349.1,
+      "end": 368.7,
+      "text": "Had I but died an hour before this chance, I had lived a blessed time; for, from this instant, There 's nothing serious in mortality: All is but toys: renown and grace is dead; The wine of life is drawn, and the mere lees Is left this vault to brag of."
+    },
+    {
+      "role": 0,
+      "start": 368.7,
+      "end": 371.12,
+      "text": "Enter Malcolm and Donalbain."
+    },
+    {
+      "role": 8,
+      "start": 371.12,
+      "end": 372.75,
+      "text": "What is amiss?"
+    },
+    {
+      "role": 4,
+      "start": 372.75,
+      "end": 381.4,
+      "text": "You are, and do not know't: The spring, the head, the fountain of your blood Is stopp'd; the very source of it is stopp'd."
+    },
+    {
+      "role": 2,
+      "start": 381.4,
+      "end": 384.18,
+      "text": "Your royal father 's murder'd."
+    },
+    {
+      "role": 9,
+      "start": 384.18,
+      "end": 387.07,
+      "text": "O, by whom?"
+    },
+    {
+      "role": 3,
+      "start": 387.07,
+      "end": 400.68,
+      "text": "Those of his chamber, as it seem'd, had done 't: Their hands and faces were an badged with blood; So were their daggers, which unwiped we found Upon their pillows: They stared, and were distracted; no man's life Was to be trusted with them."
+    },
+    {
+      "role": 4,
+      "start": 400.68,
+      "end": 404.97,
+      "text": "O, yet I do repent me of my fury, That I did kill them."
+    },
+    {
+      "role": 2,
+      "start": 404.97,
+      "end": 406.7,
+      "text": "Wherefore did you so?"
+    },
+    {
+      "role": 4,
+      "start": 406.7,
+      "end": 423.94,
+      "text": "Who can be wise, amazed, temperate and furious, Loyal and neutral, in a moment? No man: The expedition my violent love Outrun the pauser, reason. Here lay Duncan, His silver skin laced with his golden blood;"
+    },
+    {
+      "role": 4,
+      "start": 423.94,
+      "end": 444.26,
+      "text": "And his gash'd stabs look'd like a breach in nature For ruin's wasteful entrance: there, the murderers, Steep'd in the colours of their trade, their daggers Unmannerly breech'd with gore: who could refrain, That had a heart to love, and in that heart Courage to make 's love kno wn?"
+    },
+    {
+      "role": 6,
+      "start": 444.26,
+      "end": 446.82,
+      "text": "Help me hence, ho!"
+    },
+    {
+      "role": 2,
+      "start": 446.82,
+      "end": 448.5,
+      "text": "Look to the lady."
+    },
+    {
+      "role": 0,
+      "start": 448.5,
+      "end": 450.61,
+      "text": "Aside to Donalbain."
+    },
+    {
+      "role": 9,
+      "start": 450.61,
+      "end": 454.9,
+      "text": "Why do we hold our tongues, That most may claim this argument for ours?"
+    },
+    {
+      "role": 0,
+      "start": 454.9,
+      "end": 456.66,
+      "text": "Aside to Malcolm."
+    },
+    {
+      "role": 8,
+      "start": 456.66,
+      "end": 465.94,
+      "text": "What should be spoken here, where our fate, Hid in an auger-hole, may rush, and seize us? Let 's away; Our tears are not yet brew'd."
+    },
+    {
+      "role": 0,
+      "start": 465.94,
+      "end": 467.84,
+      "text": "Aside to Donalbain."
+    },
+    {
+      "role": 9,
+      "start": 467.84,
+      "end": 471.45,
+      "text": "Nor our strong sorrow Upon the foot of motion."
+    },
+    {
+      "role": 7,
+      "start": 471.45,
+      "end": 472.84,
+      "text": "Look to the lady:"
+    },
+    {
+      "role": 0,
+      "start": 472.84,
+      "end": 475.41,
+      "text": "Lady Macbeth is carried out."
+    },
+    {
+      "role": 7,
+      "start": 475.41,
+      "end": 496.35,
+      "text": "And when we have our naked frailties hid, That suffer in exposure, let us meet, And question this most bloody piece of work, To know it further. Fears and scruples shake us: In the great hand of God I stand; and thence Against the undivulged pretence I fight Of treasonous malice."
+    },
+    {
+      "role": 2,
+      "start": 496.35,
+      "end": 497.9,
+      "text": "And so do I."
+    },
+    {
+      "role": 10,
+      "start": 497.9,
+      "end": 499.3,
+      "text": "So all."
+    },
+    {
+      "role": 4,
+      "start": 499.3,
+      "end": 503.57,
+      "text": "Let's briefly put on manly readiness, And meet i' the hall together."
+    },
+    {
+      "role": 10,
+      "start": 503.57,
+      "end": 505.46,
+      "text": "Well contented."
+    },
+    {
+      "role": 0,
+      "start": 505.46,
+      "end": 509.0,
+      "text": "Exeunt all but Malcolm and Donalbain."
+    },
+    {
+      "role": 9,
+      "start": 509.0,
+      "end": 519.07,
+      "text": "What will you do? Let's not consort with them: To show an unfelt sorrow is an office Which the false man does easy. I'll to England."
+    },
+    {
+      "role": 8,
+      "start": 519.07,
+      "end": 531.98,
+      "text": "To Ireland, I; our separated fortune Shall keep us both the safer: where we are, There's daggers in men's smiles: the near in blood, The nearer bloody."
+    },
+    {
+      "role": 9,
+      "start": 531.98,
+      "end": 548.76,
+      "text": "This murderous shaft that's shot Hath not yet lighted, and our safest way Is to avoid the aim. Therefore, to horse; And let us not be dainty of leave-taking, But shift away: there's warrant in that theft Which steals itself, when there's no mercy left."
+    },
+    {
+      "role": 0,
+      "start": 548.76,
+      "end": 551.81,
+      "text": "Exeunt."
+    }
+  ]
+}

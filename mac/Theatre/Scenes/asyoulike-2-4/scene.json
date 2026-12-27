@@ -1,0 +1,305 @@
+{
+  "id": "asyoulike-2-4",
+  "title": "Shelter in Arden",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Rosalind",
+    "Touchstone",
+    "Celia",
+    "Corin",
+    "Silvius"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Rosalind Wills",
+    "Mark F. Smith",
+    "Philippa",
+    "Sibella Denton",
+    "David Nicol"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:08:48.05–00:13:35.38",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 287.33,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.83,
+      "text": "The Forest of Arden. Enter Rosalind for Ganymede, Celia for Aliena, and Touchstone."
+    },
+    {
+      "role": 1,
+      "start": 6.83,
+      "end": 10.23,
+      "text": "O Jupiter, how weary are my spirits!"
+    },
+    {
+      "role": 2,
+      "start": 10.23,
+      "end": 14.49,
+      "text": "I care not for my spirits, if my legs were not weary."
+    },
+    {
+      "role": 1,
+      "start": 14.49,
+      "end": 27.52,
+      "text": "I could find in my heart to disgrace my man's apparel and to cry like a woman; but I must comfort the weaker vessel, as doublet and hose ought to show itself courageous to petticoat: therefore courage, good Aliena!"
+    },
+    {
+      "role": 3,
+      "start": 27.52,
+      "end": 31.42,
+      "text": "I pray you, bear with me; I cannot go no further."
+    },
+    {
+      "role": 2,
+      "start": 31.42,
+      "end": 41.45,
+      "text": "For my part, I had rather bear with you than bear you; yet I should bear no cross if I did bear you, for I think you have no money in your purse."
+    },
+    {
+      "role": 1,
+      "start": 41.45,
+      "end": 44.76,
+      "text": "Well, this is the forest of Arden."
+    },
+    {
+      "role": 2,
+      "start": 44.76,
+      "end": 54.11,
+      "text": "Ay, now am I in Arden; the more fool I; when I was at home, I was in a better place: but travellers must be content."
+    },
+    {
+      "role": 1,
+      "start": 54.11,
+      "end": 56.22,
+      "text": "Ay, be so, good Touchstone."
+    },
+    {
+      "role": 0,
+      "start": 56.22,
+      "end": 58.72,
+      "text": "Enter Corin and Silvius."
+    },
+    {
+      "role": 1,
+      "start": 58.72,
+      "end": 63.09,
+      "text": "Look you, who comes here; a young man and an old in solemn talk."
+    },
+    {
+      "role": 4,
+      "start": 63.09,
+      "end": 66.33,
+      "text": "That is the way to make her scorn you still."
+    },
+    {
+      "role": 5,
+      "start": 66.33,
+      "end": 69.88,
+      "text": "O Corin, that thou knew'st how I do love her!"
+    },
+    {
+      "role": 4,
+      "start": 69.88,
+      "end": 72.85,
+      "text": "I partly guess; for I have loved ere now."
+    },
+    {
+      "role": 5,
+      "start": 72.85,
+      "end": 81.41,
+      "text": "No, Corin, being old, thou canst not guess, Though in thy youth thou wast as true a lover As ever sigh'd upon a midnight pillow:"
+    },
+    {
+      "role": 5,
+      "start": 81.41,
+      "end": 92.14,
+      "text": "But if thy love were ever like to mine-- As sure I think did never man love so-- How many actions most ridiculous Hast thou been drawn to by thy fantasy?"
+    },
+    {
+      "role": 4,
+      "start": 92.14,
+      "end": 94.61,
+      "text": "Into a thousand that I have forgotten."
+    },
+    {
+      "role": 5,
+      "start": 94.61,
+      "end": 103.89,
+      "text": "O, thou didst then ne'er love so heartily! If thou remember'st not the slightest folly That ever love did make thee run into, Thou hast not loved:"
+    },
+    {
+      "role": 5,
+      "start": 103.89,
+      "end": 120.61,
+      "text": "Or if thou hast not sat as I do now, Wearying thy hearer in thy mistress' praise, Thou hast not loved: Or if thou hast not broke from company Abruptly, as my passion now makes me, Thou hast not loved. O Phebe, Phebe, Phebe!"
+    },
+    {
+      "role": 0,
+      "start": 120.61,
+      "end": 121.66,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 121.66,
+      "end": 127.45,
+      "text": "Alas, poor shepherd! searching of thy wound, I have by hard adventure found mine own."
+    },
+    {
+      "role": 2,
+      "start": 127.45,
+      "end": 144.02,
+      "text": "And I mine. I remember, when I was in love I broke my sword upon a stone and bid him take that for coming a-night to Jane Smile; and I remember the kissing of her batlet and the cow's dugs that her pretty chopt hands had milked;"
+    },
+    {
+      "role": 2,
+      "start": 144.02,
+      "end": 155.61,
+      "text": "and I remember the wooing of a peascod instead of her, from whom I took two cods and, giving her them again, said with weeping tears 'Wear these for my sake.'"
+    },
+    {
+      "role": 2,
+      "start": 155.61,
+      "end": 165.98,
+      "text": "We that are true lovers run into strange capers; but as all is mortal in nature, so is all nature in love mortal in folly."
+    },
+    {
+      "role": 1,
+      "start": 165.98,
+      "end": 168.35,
+      "text": "Thou speakest wiser than thou art ware of."
+    },
+    {
+      "role": 2,
+      "start": 168.35,
+      "end": 173.35,
+      "text": "Nay, I shall ne'er be ware of mine own wit till I break my shins against it."
+    },
+    {
+      "role": 1,
+      "start": 173.35,
+      "end": 177.41,
+      "text": "Jove, Jove! this shepherd's passion Is much upon my fashion."
+    },
+    {
+      "role": 2,
+      "start": 177.41,
+      "end": 181.22,
+      "text": "And mine; but it grows something stale with me."
+    },
+    {
+      "role": 3,
+      "start": 181.22,
+      "end": 188.6,
+      "text": "I pray you, one of you question yond man If he for gold will give us any food: I faint almost to death."
+    },
+    {
+      "role": 2,
+      "start": 188.6,
+      "end": 190.41,
+      "text": "Holla, you clown!"
+    },
+    {
+      "role": 1,
+      "start": 190.41,
+      "end": 193.61,
+      "text": "Peace, fool: he's not thy kinsman."
+    },
+    {
+      "role": 4,
+      "start": 193.61,
+      "end": 194.85,
+      "text": "Who calls?"
+    },
+    {
+      "role": 2,
+      "start": 194.85,
+      "end": 196.61,
+      "text": "Your betters, sir."
+    },
+    {
+      "role": 4,
+      "start": 196.61,
+      "end": 198.57,
+      "text": "Else are they very wretched."
+    },
+    {
+      "role": 1,
+      "start": 198.57,
+      "end": 202.04,
+      "text": "Peace, I say. Good even to you, friend."
+    },
+    {
+      "role": 4,
+      "start": 202.04,
+      "end": 204.91,
+      "text": "And to you, gentle sir, and to you all."
+    },
+    {
+      "role": 1,
+      "start": 204.91,
+      "end": 216.06,
+      "text": "I prithee, shepherd, if that love or gold Can in this desert place buy entertainment, Bring us where we may rest ourselves and feed: Here's a young maid with travel much oppress'd And faints for succor."
+    },
+    {
+      "role": 4,
+      "start": 216.06,
+      "end": 223.82,
+      "text": "Fair sir, I pity her And wish, for her sake more than for mine own, My fortunes were more able to relieve her;"
+    },
+    {
+      "role": 4,
+      "start": 223.82,
+      "end": 235.95,
+      "text": "But I am shepherd to another man And do not shear the fleeces that I graze: My master is of churlish disposition And little recks to find the way to heaven By doing deeds of hospitality:"
+    },
+    {
+      "role": 4,
+      "start": 235.95,
+      "end": 250.43,
+      "text": "Besides, his cote, his flocks and bounds of feed Are now on sale, and at our sheepcote now, By reason of his absence, there is nothing That you will feed on; but what is, come see. And in my voice most welcome shall you be."
+    },
+    {
+      "role": 1,
+      "start": 250.43,
+      "end": 253.37,
+      "text": "What is he that shall buy his flock and pasture?"
+    },
+    {
+      "role": 4,
+      "start": 253.37,
+      "end": 258.81,
+      "text": "That young swain that you saw here but erewhile, That little cares for buying any thing."
+    },
+    {
+      "role": 1,
+      "start": 258.81,
+      "end": 265.98,
+      "text": "I pray thee, if it stand with honesty, Buy thou the cottage, pasture and the flock, And thou shalt have to pay for it of us."
+    },
+    {
+      "role": 3,
+      "start": 265.98,
+      "end": 272.75,
+      "text": "And we will mend thy wages. I like this place. And willingly could waste my time in it."
+    },
+    {
+      "role": 4,
+      "start": 272.75,
+      "end": 285.7,
+      "text": "Assuredly the thing is to be sold: Go with me: if you like upon report The soil, the profit and this kind of life, I will your very faithful feeder be And buy it with your gold right suddenly."
+    },
+    {
+      "role": 0,
+      "start": 285.7,
+      "end": 287.33,
+      "text": "Exeunt."
+    }
+  ]
+}

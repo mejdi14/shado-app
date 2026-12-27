@@ -1,0 +1,1231 @@
+{
+  "id": "hamlet-3-2",
+  "title": "The Mousetrap",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Hamlet",
+    "First Player",
+    "Polonius",
+    "Rosencrantz & Guildenstern",
+    "Horatio",
+    "Claudius",
+    "Rosencrantz",
+    "Gertrude",
+    "Ophelia",
+    "Prologue",
+    "Player King",
+    "Player Queen",
+    "Lucianus",
+    "All",
+    "Guildenstern"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Arielle Lipshaw",
+    "Bob Gonzalez",
+    "Algy Pug",
+    "Grace & Chuck Williamson",
+    "Robert Hoffman",
+    "Elizabeth Klett",
+    "Grace",
+    "Amy Gramour",
+    "Miss Avarice",
+    "Emily Feuka",
+    "Bob Gonzalez",
+    "CaprishaPage",
+    "Emily Feuka",
+    "LibriVox cast",
+    "Chuck Williamson"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:11:01.53–00:32:38.11",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 1296.58,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.07,
+      "text": "A hall in the castle. Enter Hamlet and Players."
+    },
+    {
+      "role": 1,
+      "start": 5.07,
+      "end": 21.33,
+      "text": "Speak the speech, I pray you, as I pronounced it to you, trippingly on the tongue: but if you mouth it, as many of your players do, I had as lief the town-crier spoke my lines. Nor do not saw the air too much with your hand, thus, but use all gently;"
+    },
+    {
+      "role": 1,
+      "start": 21.33,
+      "end": 37.79,
+      "text": "for in the very torrent, tempest, and, as I may say, the whirlwind of passion, you must acquire and beget a temperance that may give it smoothness. O, it offends me to the soul to hear a robustious periwig-pated fellow tear a passion to tatters,"
+    },
+    {
+      "role": 1,
+      "start": 37.79,
+      "end": 55.18,
+      "text": "to very rags, to split the ears of the groundlings, who for the most part are capable of nothing but inexplicable dumbshows and noise: I would have such a fellow whipped for o'erdoing Termagant; it out-herods Herod: pray you, avoid it."
+    },
+    {
+      "role": 2,
+      "start": 55.18,
+      "end": 56.93,
+      "text": "I warrant your honour."
+    },
+    {
+      "role": 1,
+      "start": 56.93,
+      "end": 69.83,
+      "text": "Be not too tame neither, but let your own discretion be your tutor: suit the action to the word, the word to the action; with this special o'erstep not the modesty of nature:"
+    },
+    {
+      "role": 1,
+      "start": 69.83,
+      "end": 88.33,
+      "text": "for any thing so overdone is from the purpose of playing, whose end, both at the first and now, was and is, to hold, as 'twere, the mirror up to nature; to show virtue her own feature, scorn her own image, and the very age and body of the time his form and pressure."
+    },
+    {
+      "role": 1,
+      "start": 88.33,
+      "end": 106.32,
+      "text": "Now this overdone, or come tardy off, though it make the unskilful laugh, cannot but make the judicious grieve; the censure of the which one must in your allowance o'erweigh a whole theatre of others. O, there be players that I have seen play, and heard others praise,"
+    },
+    {
+      "role": 1,
+      "start": 106.32,
+      "end": 125.47,
+      "text": "and that highly, not to speak it profanely, that, neither having the accent of Christians nor the gait of Christian, pagan, nor man, have so strutted and bellowed that I have thought some of nature's journeymen had made men and not made them well, they imitated humanity so abominably."
+    },
+    {
+      "role": 2,
+      "start": 125.47,
+      "end": 128.92,
+      "text": "I hope we have reformed that indifferently with us, sir."
+    },
+    {
+      "role": 1,
+      "start": 128.92,
+      "end": 142.27,
+      "text": "O, reform it altogether. And let those that play your clowns speak no more than is set down for them; for there be of them that will themselves laugh, to set on some quantity of barren spectators to laugh too;"
+    },
+    {
+      "role": 1,
+      "start": 142.27,
+      "end": 154.15,
+      "text": "though, in the mean time, some necessary question of the play be then to be considered: that's villanous, and shows a most pitiful ambition in the fool that uses it. Go, make you ready."
+    },
+    {
+      "role": 0,
+      "start": 154.15,
+      "end": 160.34,
+      "text": "Exeunt Players. Enter Polonius, Rosencrantz, and Guildenstern."
+    },
+    {
+      "role": 1,
+      "start": 160.34,
+      "end": 164.08,
+      "text": "How now, my lord! I will the king hear this piece of work?"
+    },
+    {
+      "role": 3,
+      "start": 164.08,
+      "end": 168.27,
+      "text": "And the queen too, and that presently."
+    },
+    {
+      "role": 1,
+      "start": 168.27,
+      "end": 170.07,
+      "text": "Bid the players make haste."
+    },
+    {
+      "role": 0,
+      "start": 170.07,
+      "end": 171.93,
+      "text": "Exit Polonius."
+    },
+    {
+      "role": 1,
+      "start": 171.93,
+      "end": 174.03,
+      "text": "Will you two help to hasten them?"
+    },
+    {
+      "role": 4,
+      "start": 174.03,
+      "end": 175.35,
+      "text": "We will, my lord."
+    },
+    {
+      "role": 0,
+      "start": 175.35,
+      "end": 178.51,
+      "text": "Exeunt Rosencrantz and Guildenstern."
+    },
+    {
+      "role": 1,
+      "start": 178.51,
+      "end": 180.04,
+      "text": "What ho! Horatio!"
+    },
+    {
+      "role": 0,
+      "start": 180.04,
+      "end": 181.74,
+      "text": "Enter Horatio."
+    },
+    {
+      "role": 5,
+      "start": 181.74,
+      "end": 184.39,
+      "text": "Here, sweet lord, at your service."
+    },
+    {
+      "role": 1,
+      "start": 184.39,
+      "end": 189.84,
+      "text": "Horatio, thou art e'en as just a man As e'er my conversation coped withal."
+    },
+    {
+      "role": 5,
+      "start": 189.84,
+      "end": 191.56,
+      "text": "O, my dear lord,--"
+    },
+    {
+      "role": 1,
+      "start": 191.56,
+      "end": 201.67,
+      "text": "Nay, do not think I flatter; For what advancement may I hope from thee That no revenue hast but thy good spirits, To feed and clothe thee? Why should the poor be flatter'd?"
+    },
+    {
+      "role": 1,
+      "start": 201.67,
+      "end": 219.39,
+      "text": "No, let the candied tongue lick absurd pomp, And crook the pregnant hinges of the knee Where thrift may follow fawning. Dost thou hear? Since my dear soul was mistress of her choice And could of men distinguish, her election Hath seal'd thee for herself;"
+    },
+    {
+      "role": 1,
+      "start": 219.39,
+      "end": 236.89,
+      "text": "for thou hast been As one, in suffering all, that suffers nothing, A man that fortune's buffets and rewards Hast ta'en with equal thanks: and blest are those Whose blood and judgment are so well commingled, That they are not a pipe for fortune's finger To sound what stop she please."
+    },
+    {
+      "role": 1,
+      "start": 236.89,
+      "end": 251.43,
+      "text": "Give me that man That is not passion's slave, and I will wear him In my heart's core, ay, in my heart of heart, As I do thee.--Something too much of this.-- There is a play to-night before the king;"
+    },
+    {
+      "role": 1,
+      "start": 251.43,
+      "end": 263.07,
+      "text": "One scene of it comes near the circumstance Which I have told thee of my father's death: I prithee, when thou seest that act afoot, Even with the very comment of thy soul Observe mine uncle:"
+    },
+    {
+      "role": 1,
+      "start": 263.07,
+      "end": 283.41,
+      "text": "if his occulted guilt Do not itself unkennel in one speech, It is a damned ghost that we have seen, And my imaginations are as foul As Vulcan's stithy. Give him heedful note; For I mine eyes will rivet to his face, And after we will both our judgments join In censure of his seeming."
+    },
+    {
+      "role": 5,
+      "start": 283.41,
+      "end": 290.32,
+      "text": "Well, my lord: If he steal aught the whilst this play is playing, And 'scape detecting, I will pay the theft."
+    },
+    {
+      "role": 1,
+      "start": 290.32,
+      "end": 294.11,
+      "text": "They are coming to the play; I must be idle: Get you a place."
+    },
+    {
+      "role": 0,
+      "start": 294.11,
+      "end": 306.55,
+      "text": "Danish march. A flourish. Enter King Claudius, Queen Gertrude, Polonius, Ophelia, Rosencrantz, Guildenstern, and others."
+    },
+    {
+      "role": 6,
+      "start": 306.55,
+      "end": 308.97,
+      "text": "How fares our cousin Hamlet?"
+    },
+    {
+      "role": 1,
+      "start": 308.97,
+      "end": 316.89,
+      "text": "Excellent, i' faith; of the chameleon's dish: I eat the air, promise-crammed: you cannot feed capons so."
+    },
+    {
+      "role": 6,
+      "start": 316.89,
+      "end": 321.33,
+      "text": "I have nothing with this answer, Hamlet; these words are not mine."
+    },
+    {
+      "role": 1,
+      "start": 321.33,
+      "end": 323.37,
+      "text": "No, nor mine now."
+    },
+    {
+      "role": 0,
+      "start": 323.37,
+      "end": 324.93,
+      "text": "To Polonius."
+    },
+    {
+      "role": 1,
+      "start": 324.93,
+      "end": 328.67,
+      "text": "My lord, you played once i' the university, you say?"
+    },
+    {
+      "role": 3,
+      "start": 328.67,
+      "end": 333.29,
+      "text": "That did I, my lord; and was accounted a good actor."
+    },
+    {
+      "role": 1,
+      "start": 333.29,
+      "end": 335.39,
+      "text": "What did you enact?"
+    },
+    {
+      "role": 3,
+      "start": 335.39,
+      "end": 341.83,
+      "text": "I did enact Julius Caesar: I was killed i' the Capitol; Brutus killed me."
+    },
+    {
+      "role": 1,
+      "start": 341.83,
+      "end": 347.98,
+      "text": "It was a brute part of him to kill so capital a calf there. Be the players ready?"
+    },
+    {
+      "role": 7,
+      "start": 347.98,
+      "end": 351.07,
+      "text": "Ay, my lord; they stay upon your patience."
+    },
+    {
+      "role": 8,
+      "start": 351.07,
+      "end": 354.33,
+      "text": "Come hither, my dear Hamlet, sit by me."
+    },
+    {
+      "role": 1,
+      "start": 354.33,
+      "end": 358.05,
+      "text": "No, good mother, here's metal more attractive."
+    },
+    {
+      "role": 0,
+      "start": 358.05,
+      "end": 359.92,
+      "text": "To King Claudius."
+    },
+    {
+      "role": 3,
+      "start": 359.92,
+      "end": 363.21,
+      "text": "O, ho! do you mark that?"
+    },
+    {
+      "role": 1,
+      "start": 363.21,
+      "end": 366.27,
+      "text": "Lady, shall I lie in your lap?"
+    },
+    {
+      "role": 0,
+      "start": 366.27,
+      "end": 366.27,
+      "text": "Lying down at Ophelia's feet."
+    },
+    {
+      "role": 9,
+      "start": 366.27,
+      "end": 368.21,
+      "text": "No, my lord."
+    },
+    {
+      "role": 1,
+      "start": 368.21,
+      "end": 370.46,
+      "text": "I mean, my head upon your lap?"
+    },
+    {
+      "role": 9,
+      "start": 370.46,
+      "end": 372.4,
+      "text": "Ay, my lord."
+    },
+    {
+      "role": 1,
+      "start": 372.4,
+      "end": 374.99,
+      "text": "Do you think I meant country matters?"
+    },
+    {
+      "role": 9,
+      "start": 374.99,
+      "end": 377.42,
+      "text": "I think nothing, my lord."
+    },
+    {
+      "role": 1,
+      "start": 377.42,
+      "end": 380.33,
+      "text": "That's a fair thought to lie between maids' legs."
+    },
+    {
+      "role": 9,
+      "start": 380.33,
+      "end": 382.61,
+      "text": "What is, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 382.61,
+      "end": 383.43,
+      "text": "Nothing."
+    },
+    {
+      "role": 9,
+      "start": 383.43,
+      "end": 385.69,
+      "text": "You are merry, my lord."
+    },
+    {
+      "role": 1,
+      "start": 385.69,
+      "end": 387.36,
+      "text": "Who, I?"
+    },
+    {
+      "role": 9,
+      "start": 387.36,
+      "end": 388.71,
+      "text": "Ay, my lord."
+    },
+    {
+      "role": 1,
+      "start": 388.71,
+      "end": 398.23,
+      "text": "O God, your only jig-maker. What should a man do but be merry? for, look you, how cheerfully my mother looks, and my father died within these two hours."
+    },
+    {
+      "role": 9,
+      "start": 398.23,
+      "end": 401.98,
+      "text": "Nay, 'tis twice two months, my lord."
+    },
+    {
+      "role": 1,
+      "start": 401.98,
+      "end": 410.77,
+      "text": "So long? Nay then, let the devil wear black, for I'll have a suit of sables. O heavens! die two months ago, and not forgotten yet?"
+    },
+    {
+      "role": 1,
+      "start": 410.77,
+      "end": 427.09,
+      "text": "Then there's hope a great man's memory may outlive his life half a year: but, by'r lady, he must build churches, then; or else shall he suffer not thinking on, with the hobby-horse, whose epitaph is 'For, O, for, O, the hobby-horse is forgot.'"
+    },
+    {
+      "role": 0,
+      "start": 427.09,
+      "end": 455.62,
+      "text": "Hautboys play. The dumb-show enters. Enter a King and a Queen very lovingly; the Queen embracing him, and he her. She kneels, and makes show of protestation unto him. He takes her up, and declines his head upon her neck: lays him down upon a bank of flowers: she, seeing him asleep, leaves him."
+    },
+    {
+      "role": 0,
+      "start": 455.62,
+      "end": 472.49,
+      "text": "Anon comes in a fellow, takes off his crown, kisses it, and pours poison in the King's ears, and exit. The Queen returns; finds the King dead, and makes passionate action."
+    },
+    {
+      "role": 0,
+      "start": 472.49,
+      "end": 494.75,
+      "text": "The Poisoner, with some two or three Mutes, comes in again, seeming to lament with her. The dead body is carried away. The Poisoner wooes the Queen with gifts: she seems loath and unwilling awhile, but in the end accepts his love. Exeunt."
+    },
+    {
+      "role": 9,
+      "start": 494.75,
+      "end": 497.12,
+      "text": "What means this, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 497.12,
+      "end": 501.09,
+      "text": "Marry, this is miching mallecho; it means mischief."
+    },
+    {
+      "role": 9,
+      "start": 501.09,
+      "end": 504.61,
+      "text": "Belike this show imports the argument of the play."
+    },
+    {
+      "role": 0,
+      "start": 504.61,
+      "end": 506.21,
+      "text": "Enter Prologue."
+    },
+    {
+      "role": 1,
+      "start": 506.21,
+      "end": 511.14,
+      "text": "We shall know by this fellow: the players cannot keep counsel; they'll tell all."
+    },
+    {
+      "role": 9,
+      "start": 511.14,
+      "end": 513.44,
+      "text": "Will he tell us what this show meant?"
+    },
+    {
+      "role": 1,
+      "start": 513.44,
+      "end": 519.39,
+      "text": "Ay, or any show that you'll show him: be not you ashamed to show, he'll not shame to tell you what it means."
+    },
+    {
+      "role": 9,
+      "start": 519.39,
+      "end": 523.84,
+      "text": "You are naught, you are naught: I'll mark the play."
+    },
+    {
+      "role": 10,
+      "start": 523.84,
+      "end": 529.94,
+      "text": "For us, and for our tragedy, Here stooping to your clemency, We beg your hearing patiently."
+    },
+    {
+      "role": 0,
+      "start": 529.94,
+      "end": 530.87,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 530.87,
+      "end": 533.93,
+      "text": "Is this a prologue, or the posy of a ring?"
+    },
+    {
+      "role": 9,
+      "start": 533.93,
+      "end": 536.19,
+      "text": "'Tis brief, my lord."
+    },
+    {
+      "role": 1,
+      "start": 536.19,
+      "end": 537.91,
+      "text": "As woman's love."
+    },
+    {
+      "role": 0,
+      "start": 537.91,
+      "end": 541.59,
+      "text": "Enter two Players, King and Queen."
+    },
+    {
+      "role": 11,
+      "start": 541.59,
+      "end": 564.53,
+      "text": "Full thirty times hath Phoebus' cart gone round Neptune's salt wash and Tellus' orbed ground, And thirty dozen moons with borrow'd sheen About the world have times twelve thirties been, Since love our hearts and Hymen did our hands Unite commutual in most sacred bands."
+    },
+    {
+      "role": 12,
+      "start": 564.53,
+      "end": 586.05,
+      "text": "So many journeys may the sun and moon Make us again count o'er ere love be done! But, woe is me, you are so sick of late, So far from cheer and from your former state, That I distrust you. Yet, though I distrust, Discomfort you, my lord, it nothing must:"
+    },
+    {
+      "role": 12,
+      "start": 586.05,
+      "end": 609.02,
+      "text": "For women's fear and love holds quantity; In neither aught, or in extremity. Now, what my love is, proof hath made you know; And as my love is sized, my fear is so: Where love is great, the littlest doubts are fear; Where little fears grow great, great love grows there."
+    },
+    {
+      "role": 11,
+      "start": 609.02,
+      "end": 627.09,
+      "text": "'Faith, I must leave thee, love, and shortly too; My operant powers their functions leave to do: And thou shalt live in this fair world behind, Honour'd, beloved; and haply one as kind For husband shalt thou--"
+    },
+    {
+      "role": 12,
+      "start": 627.09,
+      "end": 640.77,
+      "text": "O, confound the rest! Such love must needs be treason in my breast: In second husband let me be accurst! None wed the second but who kill'd the first."
+    },
+    {
+      "role": 0,
+      "start": 640.77,
+      "end": 640.77,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 640.77,
+      "end": 643.11,
+      "text": "Wormwood, wormwood."
+    },
+    {
+      "role": 12,
+      "start": 643.11,
+      "end": 655.45,
+      "text": "The instances that second marriage move Are base respects of thrift, but none of love: A second time I kill my husband dead, When second husband kisses me in bed."
+    },
+    {
+      "role": 11,
+      "start": 655.45,
+      "end": 677.35,
+      "text": "I do believe you think what now you speak; But what we do determine oft we break. Purpose is but the slave to memory, Of violent birth, but poor validity; Which now, like fruit unripe, sticks on the tree; But fall, unshaken, when they mellow be."
+    },
+    {
+      "role": 11,
+      "start": 677.35,
+      "end": 701.06,
+      "text": "Most necessary 'tis that we forget To pay ourselves what to ourselves is debt: What to ourselves in passion we propose, The passion ending, doth the purpose lose. The violence of either grief or joy Their own enactures with themselves destroy: Where joy most revels, grief doth most lament;"
+    },
+    {
+      "role": 11,
+      "start": 701.06,
+      "end": 721.87,
+      "text": "Grief joys, joy grieves, on slender accident. This world is not for aye, nor 'tis not strange That even our loves should with our fortunes change; For 'tis a question left us yet to prove, Whether love lead fortune, or else fortune love."
+    },
+    {
+      "role": 11,
+      "start": 721.87,
+      "end": 743.49,
+      "text": "The great man down, you mark his favourite flies; The poor advanced makes friends of enemies. And hitherto doth love on fortune tend; For who not needs shall never lack a friend, And who in want a hollow friend doth try, Directly seasons him his enemy."
+    },
+    {
+      "role": 11,
+      "start": 743.49,
+      "end": 766.45,
+      "text": "But, orderly to end where I begun, Our wills and fates do so contrary run That our devices still are overthrown; Our thoughts are ours, their ends none of our own: So think thou wilt no second husband wed; But die thy thoughts when thy first lord is dead."
+    },
+    {
+      "role": 12,
+      "start": 766.45,
+      "end": 780.51,
+      "text": "Nor earth to me give food, nor heaven light! Sport and repose lock from me day and night! To desperation turn my trust and hope! An anchor's cheer in prison be my scope!"
+    },
+    {
+      "role": 12,
+      "start": 780.51,
+      "end": 799.13,
+      "text": "Each opposite that blanks the face of joy Meet what I would have well and it destroy! Both here and hence pursue me lasting strife, If, once a widow, ever I be wife!"
+    },
+    {
+      "role": 1,
+      "start": 799.13,
+      "end": 801.28,
+      "text": "If she should break it now!"
+    },
+    {
+      "role": 11,
+      "start": 801.28,
+      "end": 813.35,
+      "text": "'Tis deeply sworn. Sweet, leave me here awhile; My spirits grow dull, and fain I would beguile The tedious day with sleep."
+    },
+    {
+      "role": 0,
+      "start": 813.35,
+      "end": 813.35,
+      "text": "Sleeps."
+    },
+    {
+      "role": 12,
+      "start": 813.35,
+      "end": 819.35,
+      "text": "Sleep rock thy brain, And never come mischance between us twain!"
+    },
+    {
+      "role": 0,
+      "start": 819.35,
+      "end": 820.69,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 820.69,
+      "end": 823.49,
+      "text": "Madam, how like you this play?"
+    },
+    {
+      "role": 8,
+      "start": 823.49,
+      "end": 826.81,
+      "text": "The lady protests too much, methinks."
+    },
+    {
+      "role": 1,
+      "start": 826.81,
+      "end": 828.72,
+      "text": "O, but she'll keep her word."
+    },
+    {
+      "role": 6,
+      "start": 828.72,
+      "end": 832.17,
+      "text": "Have you heard the argument? Is there no offence in 't?"
+    },
+    {
+      "role": 1,
+      "start": 832.17,
+      "end": 837.65,
+      "text": "No, no, they do but jest, poison in jest; no offence i' the world."
+    },
+    {
+      "role": 6,
+      "start": 837.65,
+      "end": 839.75,
+      "text": "What do you call the play?"
+    },
+    {
+      "role": 1,
+      "start": 839.75,
+      "end": 853.85,
+      "text": "The Mouse-trap. Marry, how? Tropically. This play is the image of a murder done in Vienna: Gonzago is the duke's name; his wife, Baptista: you shall see anon; 'tis a knavish piece of work: but what o' that?"
+    },
+    {
+      "role": 1,
+      "start": 853.85,
+      "end": 860.89,
+      "text": "your majesty and we that have free souls, it touches us not: let the galled jade wince, our withers are unwrung."
+    },
+    {
+      "role": 0,
+      "start": 860.89,
+      "end": 862.71,
+      "text": "Enter Lucianus."
+    },
+    {
+      "role": 1,
+      "start": 862.71,
+      "end": 866.02,
+      "text": "This is one Lucianus, nephew to the king."
+    },
+    {
+      "role": 9,
+      "start": 866.02,
+      "end": 868.86,
+      "text": "You are as good as a chorus, my lord."
+    },
+    {
+      "role": 1,
+      "start": 868.86,
+      "end": 873.17,
+      "text": "I could interpret between you and your love, if I could see the puppets dallying."
+    },
+    {
+      "role": 9,
+      "start": 873.17,
+      "end": 876.51,
+      "text": "You are keen, my lord, you are keen."
+    },
+    {
+      "role": 1,
+      "start": 876.51,
+      "end": 879.56,
+      "text": "It would cost you a groaning to take off my edge."
+    },
+    {
+      "role": 9,
+      "start": 879.56,
+      "end": 882.43,
+      "text": "Still better, and worse."
+    },
+    {
+      "role": 1,
+      "start": 882.43,
+      "end": 893.69,
+      "text": "So you must take your husbands. Begin, murderer; pox, leave thy damnable faces, and begin. Come: 'the croaking raven doth bellow for revenge.'"
+    },
+    {
+      "role": 13,
+      "start": 893.69,
+      "end": 917.74,
+      "text": "Thoughts black, hands apt, drugs fit, and time agreeing; Confederate season, else no creature seeing; Thou mixture rank, of midnight weeds collected, With Hecate's ban thrice blasted, thrice infected, Thy natural magic and dire property, On wholesome life usurp immediately."
+    },
+    {
+      "role": 0,
+      "start": 917.74,
+      "end": 921.51,
+      "text": "Pours the poison into the sleeper's ears."
+    },
+    {
+      "role": 1,
+      "start": 921.51,
+      "end": 932.57,
+      "text": "He poisons him i' the garden for's estate. His name's Gonzago: the story is extant, and writ in choice Italian: you shall see anon how the murderer gets the love of Gonzago's wife."
+    },
+    {
+      "role": 9,
+      "start": 932.57,
+      "end": 934.14,
+      "text": "The king rises."
+    },
+    {
+      "role": 1,
+      "start": 934.14,
+      "end": 936.87,
+      "text": "What, frighted with false fire!"
+    },
+    {
+      "role": 8,
+      "start": 936.87,
+      "end": 938.33,
+      "text": "How fares my lord?"
+    },
+    {
+      "role": 3,
+      "start": 938.33,
+      "end": 940.33,
+      "text": "Give o'er the play."
+    },
+    {
+      "role": 6,
+      "start": 940.33,
+      "end": 943.15,
+      "text": "Give me some light: away!"
+    },
+    {
+      "role": 14,
+      "start": 943.15,
+      "end": 946.54,
+      "text": "Lights, lights, lights!"
+    },
+    {
+      "role": 0,
+      "start": 946.54,
+      "end": 949.89,
+      "text": "Exeunt all but Hamlet and Horatio."
+    },
+    {
+      "role": 1,
+      "start": 949.89,
+      "end": 959.47,
+      "text": "Why, let the stricken deer go weep, The hart ungalled play; For some must watch, while some must sleep: So runs the world away."
+    },
+    {
+      "role": 1,
+      "start": 959.47,
+      "end": 970.27,
+      "text": "Would not this, sir, and a forest of feathers-- if the rest of my fortunes turn Turk with me--with two Provincial roses on my razed shoes, get me a fellowship in a cry of players, sir?"
+    },
+    {
+      "role": 5,
+      "start": 970.27,
+      "end": 971.45,
+      "text": "Half a share."
+    },
+    {
+      "role": 1,
+      "start": 971.45,
+      "end": 982.67,
+      "text": "A whole one, I. For thou dost know, O Damon dear, This realm dismantled was Of Jove himself; and now reigns here A very, very--pajock."
+    },
+    {
+      "role": 5,
+      "start": 982.67,
+      "end": 984.26,
+      "text": "You might have rhymed."
+    },
+    {
+      "role": 1,
+      "start": 984.26,
+      "end": 990.27,
+      "text": "O good Horatio, I'll take the ghost's word for a thousand pound. Didst perceive?"
+    },
+    {
+      "role": 5,
+      "start": 990.27,
+      "end": 991.81,
+      "text": "Very well, my lord."
+    },
+    {
+      "role": 1,
+      "start": 991.81,
+      "end": 993.83,
+      "text": "Upon the talk of the poisoning?"
+    },
+    {
+      "role": 5,
+      "start": 993.83,
+      "end": 996.02,
+      "text": "I did very well note him."
+    },
+    {
+      "role": 1,
+      "start": 996.02,
+      "end": 1004.38,
+      "text": "Ah, ha! Come, some music! come, the recorders! For if the king like not the comedy, Why then, belike, he likes it not, perdy. Come, some music!"
+    },
+    {
+      "role": 0,
+      "start": 1004.38,
+      "end": 1007.65,
+      "text": "Re-enter Rosencrantz and Guildenstern."
+    },
+    {
+      "role": 15,
+      "start": 1007.65,
+      "end": 1010.92,
+      "text": "Good my lord, vouchsafe me a word with you."
+    },
+    {
+      "role": 1,
+      "start": 1010.92,
+      "end": 1013.01,
+      "text": "Sir, a whole history."
+    },
+    {
+      "role": 15,
+      "start": 1013.01,
+      "end": 1014.51,
+      "text": "The king, sir,--"
+    },
+    {
+      "role": 1,
+      "start": 1014.51,
+      "end": 1015.89,
+      "text": "Ay, sir, what of him?"
+    },
+    {
+      "role": 15,
+      "start": 1015.89,
+      "end": 1019.52,
+      "text": "Is in his retirement marvellous distempered."
+    },
+    {
+      "role": 1,
+      "start": 1019.52,
+      "end": 1021.37,
+      "text": "With drink, sir?"
+    },
+    {
+      "role": 15,
+      "start": 1021.37,
+      "end": 1024.49,
+      "text": "No, my lord, rather with choler."
+    },
+    {
+      "role": 1,
+      "start": 1024.49,
+      "end": 1033.77,
+      "text": "Your wisdom should show itself more richer to signify this to his doctor; for, for me to put him to his purgation would perhaps plunge him into far more choler."
+    },
+    {
+      "role": 15,
+      "start": 1033.77,
+      "end": 1040.71,
+      "text": "Good my lord, put your discourse into some frame and start not so wildly from my affair."
+    },
+    {
+      "role": 1,
+      "start": 1040.71,
+      "end": 1042.97,
+      "text": "I am tame, sir: pronounce."
+    },
+    {
+      "role": 15,
+      "start": 1042.97,
+      "end": 1050.22,
+      "text": "The queen, your mother, in most great affliction of spirit, hath sent me to you."
+    },
+    {
+      "role": 1,
+      "start": 1050.22,
+      "end": 1051.41,
+      "text": "You are welcome."
+    },
+    {
+      "role": 15,
+      "start": 1051.41,
+      "end": 1068.13,
+      "text": "Nay, good my lord, this courtesy is not of the right breed. If it shall please you to make me a wholesome answer, I will do your mother's commandment: if not, your pardon and my return shall be the end of my business."
+    },
+    {
+      "role": 1,
+      "start": 1068.13,
+      "end": 1069.63,
+      "text": "Sir, I cannot."
+    },
+    {
+      "role": 15,
+      "start": 1069.63,
+      "end": 1070.97,
+      "text": "What, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 1070.97,
+      "end": 1084.3,
+      "text": "Make you a wholesome answer; my wit's diseased: but, sir, such answer as I can make, you shall command; or, rather, as you say, my mother: therefore no more, but to the matter: my mother, you say,--"
+    },
+    {
+      "role": 7,
+      "start": 1084.3,
+      "end": 1089.71,
+      "text": "Then thus she says; your behavior hath struck her into amazement and admiration."
+    },
+    {
+      "role": 1,
+      "start": 1089.71,
+      "end": 1097.76,
+      "text": "O wonderful son, that can so astonish a mother! But is there no sequel at the heels of this mother's admiration? Impart."
+    },
+    {
+      "role": 7,
+      "start": 1097.76,
+      "end": 1101.45,
+      "text": "She desires to speak with you in her closet, ere you go to bed."
+    },
+    {
+      "role": 1,
+      "start": 1101.45,
+      "end": 1107.02,
+      "text": "We shall obey, were she ten times our mother. Have you any further trade with us?"
+    },
+    {
+      "role": 7,
+      "start": 1107.02,
+      "end": 1109.27,
+      "text": "My lord, you once did love me."
+    },
+    {
+      "role": 1,
+      "start": 1109.27,
+      "end": 1112.74,
+      "text": "So I do still, by these pickers and stealers."
+    },
+    {
+      "role": 7,
+      "start": 1112.74,
+      "end": 1120.81,
+      "text": "Good my lord, what is your cause of distemper? you do, surely, bar the door upon your own liberty, if you deny your griefs to your friend."
+    },
+    {
+      "role": 1,
+      "start": 1120.81,
+      "end": 1123.78,
+      "text": "Sir, I lack advancement."
+    },
+    {
+      "role": 7,
+      "start": 1123.78,
+      "end": 1129.33,
+      "text": "How can that be, when you have the voice of the king himself for your succession in Denmark?"
+    },
+    {
+      "role": 1,
+      "start": 1129.33,
+      "end": 1134.49,
+      "text": "Ay, but sir, 'While the grass grows,'--the proverb is something musty."
+    },
+    {
+      "role": 0,
+      "start": 1134.49,
+      "end": 1137.31,
+      "text": "Re-enter Players with recorders."
+    },
+    {
+      "role": 1,
+      "start": 1137.31,
+      "end": 1146.35,
+      "text": "O, the recorders! let me see one. To withdraw with you:--why do you go about to recover the wind of me, as if you would drive me into a toil?"
+    },
+    {
+      "role": 15,
+      "start": 1146.35,
+      "end": 1153.83,
+      "text": "O, my lord, if my duty be too bold, my love is too unmannerly."
+    },
+    {
+      "role": 1,
+      "start": 1153.83,
+      "end": 1159.09,
+      "text": "I do not well understand that. Will you play upon this pipe?"
+    },
+    {
+      "role": 15,
+      "start": 1159.09,
+      "end": 1161.09,
+      "text": "My lord, I cannot."
+    },
+    {
+      "role": 1,
+      "start": 1161.09,
+      "end": 1162.15,
+      "text": "I pray you."
+    },
+    {
+      "role": 15,
+      "start": 1162.15,
+      "end": 1164.5,
+      "text": "Believe me, I cannot."
+    },
+    {
+      "role": 1,
+      "start": 1164.5,
+      "end": 1165.98,
+      "text": "I do beseech you."
+    },
+    {
+      "role": 15,
+      "start": 1165.98,
+      "end": 1168.41,
+      "text": "I know no touch of it, my lord."
+    },
+    {
+      "role": 1,
+      "start": 1168.41,
+      "end": 1178.58,
+      "text": "'Tis as easy as lying: govern these ventages with your lingers and thumb, give it breath with your mouth, and it will discourse most eloquent music. Look you, these are the stops."
+    },
+    {
+      "role": 15,
+      "start": 1178.58,
+      "end": 1184.3,
+      "text": "But these cannot I command to any utterance of harmony; I have not the skill."
+    },
+    {
+      "role": 1,
+      "start": 1184.3,
+      "end": 1198.39,
+      "text": "Why, look you now, how unworthy a thing you make of me! You would play upon me; you would seem to know my stops; you would pluck out the heart of my mystery; you would sound me from my lowest note to the top of my compass:"
+    },
+    {
+      "role": 1,
+      "start": 1198.39,
+      "end": 1215.42,
+      "text": "and there is much music, excellent voice, in this little organ; yet cannot you make it speak. 'Sblood, do you think I am easier to be played on than a pipe? Call me what instrument you will, though you can fret me, yet you cannot play upon me."
+    },
+    {
+      "role": 0,
+      "start": 1215.42,
+      "end": 1217.09,
+      "text": "Enter Polonius."
+    },
+    {
+      "role": 1,
+      "start": 1217.09,
+      "end": 1218.41,
+      "text": "God bless you, sir!"
+    },
+    {
+      "role": 3,
+      "start": 1218.41,
+      "end": 1223.06,
+      "text": "My lord, the queen would speak with you, and presently."
+    },
+    {
+      "role": 1,
+      "start": 1223.06,
+      "end": 1227.09,
+      "text": "Do you see yonder cloud that's almost in shape of a camel?"
+    },
+    {
+      "role": 3,
+      "start": 1227.09,
+      "end": 1231.05,
+      "text": "By the mass, and 'tis like a camel, indeed."
+    },
+    {
+      "role": 1,
+      "start": 1231.05,
+      "end": 1232.64,
+      "text": "Methinks it is like a weasel."
+    },
+    {
+      "role": 3,
+      "start": 1232.64,
+      "end": 1235.03,
+      "text": "It is backed like a weasel."
+    },
+    {
+      "role": 1,
+      "start": 1235.03,
+      "end": 1236.35,
+      "text": "Or like a whale?"
+    },
+    {
+      "role": 3,
+      "start": 1236.35,
+      "end": 1238.69,
+      "text": "Very like a whale."
+    },
+    {
+      "role": 1,
+      "start": 1238.69,
+      "end": 1245.95,
+      "text": "Then I will come to my mother by and by. They fool me to the top of my bent. I will come by and by."
+    },
+    {
+      "role": 3,
+      "start": 1245.95,
+      "end": 1247.81,
+      "text": "I will say so."
+    },
+    {
+      "role": 1,
+      "start": 1247.81,
+      "end": 1249.96,
+      "text": "By and by is easily said."
+    },
+    {
+      "role": 0,
+      "start": 1249.96,
+      "end": 1251.85,
+      "text": "Exit Polonius."
+    },
+    {
+      "role": 1,
+      "start": 1251.85,
+      "end": 1253.44,
+      "text": "Leave me, friends."
+    },
+    {
+      "role": 0,
+      "start": 1253.44,
+      "end": 1255.9,
+      "text": "Exeunt all but Hamlet."
+    },
+    {
+      "role": 1,
+      "start": 1255.9,
+      "end": 1276.09,
+      "text": "Tis now the very witching time of night, When churchyards yawn and hell itself breathes out Contagion to this world: now could I drink hot blood, And do such bitter business as the day Would quake to look on. Soft! now to my mother. O heart, lose not thy nature;"
+    },
+    {
+      "role": 1,
+      "start": 1276.09,
+      "end": 1295.41,
+      "text": "let not ever The soul of Nero enter this firm bosom: Let me be cruel, not unnatural: I will speak daggers to her, but use none; My tongue and soul in this be hypocrites; How in my words soever she be shent, To give them seals never, my soul, consent!"
+    },
+    {
+      "role": 0,
+      "start": 1295.41,
+      "end": 1296.58,
+      "text": "Exit."
+    }
+  ]
+}

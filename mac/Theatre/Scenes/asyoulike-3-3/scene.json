@@ -1,0 +1,297 @@
+{
+  "id": "asyoulike-3-3",
+  "title": "Touchstone’s Wedding Plans",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Touchstone",
+    "Audrey",
+    "Jaques",
+    "Sir Oliver Martext"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Mark F. Smith",
+    "Mindy H",
+    "Elizabeth Klett",
+    "Aaron Elliott"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:20:56.13–00:26:15.31",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 319.18,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.43,
+      "text": "The forest. Enter Touchstone and Audrey; Jaques behind."
+    },
+    {
+      "role": 1,
+      "start": 4.43,
+      "end": 14.69,
+      "text": "Come apace, good Audrey: I will fetch up your goats, Audrey. And how, Audrey? am I the man yet? doth my simple feature content you?"
+    },
+    {
+      "role": 2,
+      "start": 14.69,
+      "end": 19.15,
+      "text": "Your features! Lord warrant us! what features!"
+    },
+    {
+      "role": 1,
+      "start": 19.15,
+      "end": 25.79,
+      "text": "I am here with thee and thy goats, as the most capricious poet, honest Ovid, was among the Goths."
+    },
+    {
+      "role": 0,
+      "start": 25.79,
+      "end": 26.81,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 26.81,
+      "end": 31.95,
+      "text": "O knowledge ill-inhabited, worse than Jove in a thatched house!"
+    },
+    {
+      "role": 1,
+      "start": 31.95,
+      "end": 48.69,
+      "text": "When a man's verses cannot be understood, nor a man's good wit seconded with the forward child Understanding, it strikes a man more dead than a great reckoning in a little room. Truly, I would the gods had made thee poetical."
+    },
+    {
+      "role": 2,
+      "start": 48.69,
+      "end": 56.95,
+      "text": "I do not know what 'poetical' is: is it honest in deed and word? is it a true thing?"
+    },
+    {
+      "role": 1,
+      "start": 56.95,
+      "end": 67.81,
+      "text": "No, truly; for the truest poetry is the most feigning; and lovers are given to poetry, and what they swear in poetry may be said as lovers they do feign."
+    },
+    {
+      "role": 2,
+      "start": 67.81,
+      "end": 71.45,
+      "text": "Do you wish then that the gods had made me poetical?"
+    },
+    {
+      "role": 1,
+      "start": 71.45,
+      "end": 80.71,
+      "text": "I do, truly; for thou swearest to me thou art honest: now, if thou wert a poet, I might have some hope thou didst feign."
+    },
+    {
+      "role": 2,
+      "start": 80.71,
+      "end": 82.72,
+      "text": "Would you not have me honest?"
+    },
+    {
+      "role": 1,
+      "start": 82.72,
+      "end": 90.77,
+      "text": "No, truly, unless thou wert hard-favoured; for honesty coupled to beauty is to have honey a sauce to sugar."
+    },
+    {
+      "role": 0,
+      "start": 90.77,
+      "end": 91.86,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 91.86,
+      "end": 94.23,
+      "text": "A material fool!"
+    },
+    {
+      "role": 2,
+      "start": 94.23,
+      "end": 99.61,
+      "text": "Well, I am not fair; and therefore I pray the gods make me honest."
+    },
+    {
+      "role": 1,
+      "start": 99.61,
+      "end": 106.3,
+      "text": "Truly, and to cast away honesty upon a foul slut were to put good meat into an unclean dish."
+    },
+    {
+      "role": 2,
+      "start": 106.3,
+      "end": 111.09,
+      "text": "I am not a slut, though I thank the gods I am foul."
+    },
+    {
+      "role": 1,
+      "start": 111.09,
+      "end": 116.73,
+      "text": "Well, praised be the gods for thy foulness! sluttishness may come hereafter."
+    },
+    {
+      "role": 1,
+      "start": 116.73,
+      "end": 129.55,
+      "text": "But be it as it may be, I will marry thee, and to that end I have been with Sir Oliver Martext, the vicar of the next village, who hath promised to meet me in this place of the forest and to couple us."
+    },
+    {
+      "role": 0,
+      "start": 129.55,
+      "end": 130.41,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 130.41,
+      "end": 132.69,
+      "text": "I would fain see this meeting."
+    },
+    {
+      "role": 2,
+      "start": 132.69,
+      "end": 135.31,
+      "text": "Well, the gods give us joy!"
+    },
+    {
+      "role": 1,
+      "start": 135.31,
+      "end": 155.77,
+      "text": "Amen. A man may, if he were of a fearful heart, stagger in this attempt; for here we have no temple but the wood, no assembly but horn-beasts. But what though? C ourage! As horns are odious, they are necessary. It is said, 'many a man knows no end of his goods:'"
+    },
+    {
+      "role": 1,
+      "start": 155.77,
+      "end": 176.73,
+      "text": "right; many a man has good horns, and knows no end of them. Well, that is the dowry of his wife; 'tis none of his own getting. Horns? Even so. Poor men alone? No, no; the noblest deer hath them as huge as the rascal. Is the single man therefore blessed?"
+    },
+    {
+      "role": 1,
+      "start": 176.73,
+      "end": 195.78,
+      "text": "No: as a walled town is more worthier than a village, so is the forehead of a married man more honourable than the bare brow of a bachelor; and by how much defence is better than no skill, by so much is a horn more precious than to want. Here comes Sir Oliver."
+    },
+    {
+      "role": 0,
+      "start": 195.78,
+      "end": 197.97,
+      "text": "Enter Sir Oliver Martext."
+    },
+    {
+      "role": 1,
+      "start": 197.97,
+      "end": 205.57,
+      "text": "Sir Oliver Martext, you are well met: will you dispatch us here under this tree, or shall we go with you to your chapel?"
+    },
+    {
+      "role": 4,
+      "start": 205.57,
+      "end": 208.43,
+      "text": "Is there none here to give the woman?"
+    },
+    {
+      "role": 1,
+      "start": 208.43,
+      "end": 211.53,
+      "text": "I will not take her on gift of any man."
+    },
+    {
+      "role": 4,
+      "start": 211.53,
+      "end": 215.87,
+      "text": "Truly, she must be given, or the marriage is not lawful."
+    },
+    {
+      "role": 0,
+      "start": 215.87,
+      "end": 217.05,
+      "text": "Advancing."
+    },
+    {
+      "role": 3,
+      "start": 217.05,
+      "end": 219.83,
+      "text": "Proceed, proceed I'll give her."
+    },
+    {
+      "role": 1,
+      "start": 219.83,
+      "end": 234.58,
+      "text": "Good even, good Master What-ye-call't: how do you, sir? You are very well met: God 'ild you for your last company: I am very glad to see you: even a toy in hand here, sir: nay, pray be covered."
+    },
+    {
+      "role": 3,
+      "start": 234.58,
+      "end": 236.77,
+      "text": "Will you be married, motley?"
+    },
+    {
+      "role": 1,
+      "start": 236.77,
+      "end": 247.92,
+      "text": "As the ox hath his bow, sir, the horse his curb and the falcon her bells, so man hath his desires; and as pigeons bill, so wedlock would be nibbling."
+    },
+    {
+      "role": 3,
+      "start": 247.92,
+      "end": 253.23,
+      "text": "And will you, being a man of your breeding, be married under a bush like a beggar?"
+    },
+    {
+      "role": 3,
+      "start": 253.23,
+      "end": 268.65,
+      "text": "Get you to church, and have a good priest that can tell you what marriage is: this fellow will but join you together as they join wainscot; then one of you will prove a shrunk panel and, like green timber, warp, warp."
+    },
+    {
+      "role": 0,
+      "start": 268.65,
+      "end": 269.65,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 269.65,
+      "end": 283.78,
+      "text": "I am not in the mind but I were better to be married of him than of another: for he is not like to marry me well; and not being well married, it will be a good excuse for me hereafter to leave my wife."
+    },
+    {
+      "role": 3,
+      "start": 283.78,
+      "end": 287.71,
+      "text": "Go thou with me, and let me counsel thee."
+    },
+    {
+      "role": 1,
+      "start": 287.71,
+      "end": 307.09,
+      "text": "'Come, sweet Audrey: We must be married, or we must live in bawdry. Farewell, good Master Oliver: not,-- O sweet Oliver, O brave Oliver, Leave me not behind thee: but,-- Wind away, Begone, I say, I will not to wedding with thee."
+    },
+    {
+      "role": 0,
+      "start": 307.09,
+      "end": 310.4,
+      "text": "Exeunt Jaques, Touchstone and Audrey."
+    },
+    {
+      "role": 4,
+      "start": 310.4,
+      "end": 317.57,
+      "text": "'Tis no matter: ne'er a fantastical knave of them all shall flout me out of my calling."
+    },
+    {
+      "role": 0,
+      "start": 317.57,
+      "end": 319.18,
+      "text": "Exit."
+    }
+  ]
+}

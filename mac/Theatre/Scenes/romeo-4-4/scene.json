@@ -1,0 +1,173 @@
+{
+  "id": "romeo-4-4",
+  "title": "Preparations at Dawn",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene IV",
+  "roles": [
+    "Narrator",
+    "Lady Capulet",
+    "Nurse",
+    "Capulet",
+    "First Servant",
+    "Second Servant"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Elizabeth Klett",
+    "Arielle Lipshaw",
+    "John Trevithick",
+    "Algy Pug",
+    "Lyn Silva"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:14:52.48–00:16:52.71",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 120.23,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.64,
+      "text": "Hall in Capulet's house. Enter Lady Capulet and Nurse."
+    },
+    {
+      "role": 1,
+      "start": 4.64,
+      "end": 8.91,
+      "text": "Hold, take these keys, and fetch more spices, nurse."
+    },
+    {
+      "role": 2,
+      "start": 8.91,
+      "end": 12.35,
+      "text": "They call for dates and quinces in the pastry."
+    },
+    {
+      "role": 0,
+      "start": 12.35,
+      "end": 14.28,
+      "text": "Enter Capulet."
+    },
+    {
+      "role": 3,
+      "start": 14.28,
+      "end": 26.9,
+      "text": "Come, stir, stir, stir! the second cock hath crow'd, The curfew-bell hath rung, 'tis three o'clock: Look to the baked meats, good Angelica: Spare not for the cost."
+    },
+    {
+      "role": 2,
+      "start": 26.9,
+      "end": 33.84,
+      "text": "Go, you cot-quean, go, Get you to bed; faith, You'll be sick to-morrow For this night's watching."
+    },
+    {
+      "role": 3,
+      "start": 33.84,
+      "end": 41.66,
+      "text": "No, not a whit: what! I have watch'd ere now All night for lesser cause, and ne'er been sick."
+    },
+    {
+      "role": 1,
+      "start": 41.66,
+      "end": 47.58,
+      "text": "Ay, you have been a mouse-hunt in your time; But I will watch you from such watching now."
+    },
+    {
+      "role": 0,
+      "start": 47.58,
+      "end": 50.92,
+      "text": "Exeunt Lady Capulet and Nurse."
+    },
+    {
+      "role": 3,
+      "start": 50.92,
+      "end": 54.12,
+      "text": "A jealous hood, a jealous hood!"
+    },
+    {
+      "role": 0,
+      "start": 54.12,
+      "end": 58.98,
+      "text": "Enter three or four Servingmen, with spits, logs, and baskets."
+    },
+    {
+      "role": 3,
+      "start": 58.98,
+      "end": 61.38,
+      "text": "Now, fellow, What's there?"
+    },
+    {
+      "role": 4,
+      "start": 61.38,
+      "end": 65.87,
+      "text": "Things for the cook, sir; but I know not what."
+    },
+    {
+      "role": 3,
+      "start": 65.87,
+      "end": 68.36,
+      "text": "Make haste, make haste."
+    },
+    {
+      "role": 0,
+      "start": 68.36,
+      "end": 70.09,
+      "text": "Exit First Servant."
+    },
+    {
+      "role": 3,
+      "start": 70.09,
+      "end": 75.08,
+      "text": "Sirrah, fetch drier logs: Call Peter, he will show thee where they are."
+    },
+    {
+      "role": 5,
+      "start": 75.08,
+      "end": 81.59,
+      "text": "I have a head, sir, that will find out logs, And never trouble Peter for the matter."
+    },
+    {
+      "role": 0,
+      "start": 81.59,
+      "end": 83.24,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 83.24,
+      "end": 98.88,
+      "text": "Mass, and well said; a merry whoreson, ha! Thou shalt be logger-head. Good faith, 'tis day: The county will be here with music straight, For so he said he would: I hear him near."
+    },
+    {
+      "role": 0,
+      "start": 98.88,
+      "end": 100.96,
+      "text": "Music within."
+    },
+    {
+      "role": 3,
+      "start": 100.96,
+      "end": 105.47,
+      "text": "Nurse! Wife! What, ho! What, nurse, I say!"
+    },
+    {
+      "role": 0,
+      "start": 105.47,
+      "end": 107.62,
+      "text": "Re-enter Nurse."
+    },
+    {
+      "role": 3,
+      "start": 107.62,
+      "end": 118.47,
+      "text": "Go waken Juliet, go and trim her up; I'll go and chat with Paris: hie, make haste, Make haste; the bridegroom he is come already: Make haste, I say."
+    },
+    {
+      "role": 0,
+      "start": 118.47,
+      "end": 120.23,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "caesar-3-3",
+  "title": "Cinna the Poet",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Cinna the Poet",
+    "First Citizen",
+    "Second Citizen",
+    "Third Citizen",
+    "Fourth Citizen"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Elli",
+    "Bellona Times",
+    "Mark Paar",
+    "David Cole",
+    "wimberprincess"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_03_shakespeare_64kb.mp3",
+  "sourceRange": "00:32:12.64–00:33:47.47",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 94.83,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.52,
+      "text": "A street. Enter Cinna the poet."
+    },
+    {
+      "role": 1,
+      "start": 3.52,
+      "end": 13.38,
+      "text": "I dreamt to-night that I did feast with Caesar, And things unlucky charge my fantasy: I have no will to wander forth of doors, Yet something leads me forth."
+    },
+    {
+      "role": 0,
+      "start": 13.38,
+      "end": 15.04,
+      "text": "Enter Citizens."
+    },
+    {
+      "role": 2,
+      "start": 15.04,
+      "end": 16.6,
+      "text": "What is your name?"
+    },
+    {
+      "role": 3,
+      "start": 16.6,
+      "end": 17.86,
+      "text": "Whither are you going?"
+    },
+    {
+      "role": 4,
+      "start": 17.86,
+      "end": 19.77,
+      "text": "Where do you dwell?"
+    },
+    {
+      "role": 5,
+      "start": 19.77,
+      "end": 21.8,
+      "text": "Are you a married man or a bachelor?"
+    },
+    {
+      "role": 3,
+      "start": 21.8,
+      "end": 23.65,
+      "text": "Answer every man directly."
+    },
+    {
+      "role": 2,
+      "start": 23.65,
+      "end": 25.27,
+      "text": "Ay, and briefly."
+    },
+    {
+      "role": 5,
+      "start": 25.27,
+      "end": 26.7,
+      "text": "Ay, and wisely."
+    },
+    {
+      "role": 4,
+      "start": 26.7,
+      "end": 29.63,
+      "text": "Ay, and truly, you were best."
+    },
+    {
+      "role": 1,
+      "start": 29.63,
+      "end": 41.86,
+      "text": "What is my name? Whither am I going? Where do I dwell? Am I a married man or a bachelor? Then, to answer every man directly and briefly, wisely and truly: wisely I say, I am a bachelor."
+    },
+    {
+      "role": 3,
+      "start": 41.86,
+      "end": 47.7,
+      "text": "That's as much as to say, they are fools that marry: you'll bear me a bang for that, I fear. Proceed; directly."
+    },
+    {
+      "role": 1,
+      "start": 47.7,
+      "end": 50.72,
+      "text": "Directly, I am going to Caesar's funeral."
+    },
+    {
+      "role": 2,
+      "start": 50.72,
+      "end": 52.66,
+      "text": "As a friend or an enemy?"
+    },
+    {
+      "role": 1,
+      "start": 52.66,
+      "end": 53.88,
+      "text": "As a friend."
+    },
+    {
+      "role": 3,
+      "start": 53.88,
+      "end": 55.94,
+      "text": "That matter is answered directly."
+    },
+    {
+      "role": 5,
+      "start": 55.94,
+      "end": 57.64,
+      "text": "For your dwelling,--briefly."
+    },
+    {
+      "role": 1,
+      "start": 57.64,
+      "end": 59.52,
+      "text": "Briefly, I dwell by the Capitol."
+    },
+    {
+      "role": 4,
+      "start": 59.52,
+      "end": 61.96,
+      "text": "Your name, sir, truly."
+    },
+    {
+      "role": 1,
+      "start": 61.96,
+      "end": 63.98,
+      "text": "Truly, my name is Cinna."
+    },
+    {
+      "role": 2,
+      "start": 63.98,
+      "end": 66.95,
+      "text": "Tear him to pieces; he's a conspirator."
+    },
+    {
+      "role": 1,
+      "start": 66.95,
+      "end": 70.18,
+      "text": "I am Cinna the poet, I am Cinna the poet."
+    },
+    {
+      "role": 5,
+      "start": 70.18,
+      "end": 73.92,
+      "text": "Tear him for his bad verses, tear him for his bad verses."
+    },
+    {
+      "role": 1,
+      "start": 73.92,
+      "end": 75.98,
+      "text": "I am not Cinna the conspirator."
+    },
+    {
+      "role": 5,
+      "start": 75.98,
+      "end": 80.66,
+      "text": "It is no matter, his name's Cinna; pluck but his name out of his heart, and turn him going."
+    },
+    {
+      "role": 4,
+      "start": 80.66,
+      "end": 93.18,
+      "text": "Tear him, tear him! Come, brands ho! fire-brands: to Brutus', to Cassius'; burn all: some to Decius' house, and some to Casca's; some to Ligarius': away, go!"
+    },
+    {
+      "role": 0,
+      "start": 93.18,
+      "end": 94.83,
+      "text": "Exeunt."
+    }
+  ]
+}

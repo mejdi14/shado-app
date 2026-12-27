@@ -1,0 +1,157 @@
+{
+  "id": "macbeth-3-2",
+  "title": "A Troubled Crown",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Lady Macbeth",
+    "Servant",
+    "Macbeth"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Elizabeth Klett",
+    "Anna Simon",
+    "Mark F. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:08:15.26–00:11:41.18",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 205.92,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.84,
+      "text": "The palace. Enter Lady Macbeth and a Servant."
+    },
+    {
+      "role": 1,
+      "start": 4.84,
+      "end": 7.72,
+      "text": "Is Banquo gone from court?"
+    },
+    {
+      "role": 2,
+      "start": 7.72,
+      "end": 11.14,
+      "text": "Ay, madam, but returns again to-night."
+    },
+    {
+      "role": 1,
+      "start": 11.14,
+      "end": 15.76,
+      "text": "Say to the king, I would attend his leisure For a few words."
+    },
+    {
+      "role": 2,
+      "start": 15.76,
+      "end": 17.83,
+      "text": "Madam, I will."
+    },
+    {
+      "role": 0,
+      "start": 17.83,
+      "end": 19.1,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 19.1,
+      "end": 33.43,
+      "text": "Nought's had, all's spent, Where our desire is got without content: 'Tis safer to be that which we destroy Than by destruction dwell in doubtful joy."
+    },
+    {
+      "role": 0,
+      "start": 33.43,
+      "end": 35.34,
+      "text": "Enter Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 35.34,
+      "end": 54.68,
+      "text": "How now, my lord! why do you keep alone, Of sorriest fancies your companions making, Using those thoughts which should indeed have died With them they think on? Things without all remedy Should be without regard: what's done is done."
+    },
+    {
+      "role": 3,
+      "start": 54.68,
+      "end": 68.62,
+      "text": "We have scotch'd the snake, not kill'd it: She'll close and be herself, whilst our poor malice Remains in danger of her former tooth. But let the frame of things disjoint, both the worlds suffer,"
+    },
+    {
+      "role": 3,
+      "start": 68.62,
+      "end": 84.54,
+      "text": "Ere we will eat our meal in fear and sleep In the affliction of these terrible dreams That shake us nightly: better be with the dead, Whom we, to gain our peace, have sent to peace, Than on the torture of the mind to lie In restless ecstasy."
+    },
+    {
+      "role": 3,
+      "start": 84.54,
+      "end": 99.41,
+      "text": "Duncan is in his grave; After life's fitful fever he sleeps well; Treason has done his worst: nor steel, nor poison, Malice domestic, foreign levy, nothing, Can touch him further."
+    },
+    {
+      "role": 1,
+      "start": 99.41,
+      "end": 109.02,
+      "text": "Come on; Gentle my lord, sleek o'er your rugged looks; Be bright and jovial among your guests to-night."
+    },
+    {
+      "role": 3,
+      "start": 109.02,
+      "end": 129.65,
+      "text": "So shall I, love; and so, I pray, be you: Let your remembrance apply to Banquo; Present him eminence, both with eye and tongue: Unsafe the while, that we Must lave our honours in these flattering streams, And make our faces vizards to our hearts, Disguising what they are."
+    },
+    {
+      "role": 1,
+      "start": 129.65,
+      "end": 132.93,
+      "text": "You must leave this."
+    },
+    {
+      "role": 3,
+      "start": 132.93,
+      "end": 140.36,
+      "text": "O, full of scorpions is my mind, dear wife! Thou know'st that Banquo, and his Fleance, lives."
+    },
+    {
+      "role": 1,
+      "start": 140.36,
+      "end": 143.55,
+      "text": "But in them nature's copy's not eterne."
+    },
+    {
+      "role": 3,
+      "start": 143.55,
+      "end": 161.78,
+      "text": "There's comfort yet; they are assailable; Then be thou jocund: ere the bat hath flown His cloister'd flight, ere to black Hecate's summons The shard-borne beetle with his drowsy hums Hath rung night's yawning peal, there shall be done A deed of dreadful note."
+    },
+    {
+      "role": 1,
+      "start": 161.78,
+      "end": 164.0,
+      "text": "What's to be done?"
+    },
+    {
+      "role": 3,
+      "start": 164.0,
+      "end": 181.23,
+      "text": "Be innocent of the knowledge, dearest chuck, Till thou applaud the deed. Come, seeling night, Scarf up the tender eye of pitiful day; And with thy bloody and invisible hand Cancel and tear to pieces that great bond Which keeps me pale!"
+    },
+    {
+      "role": 3,
+      "start": 181.23,
+      "end": 203.38,
+      "text": "Light thickens; and the crow Makes wing to the rooky wood: Good things of day begin to droop and drowse; While night's black agents to their preys do rouse. Thou marvell'st at my words: but hold thee still; Things bad begun make strong themselves by ill. So, prithee, go with me."
+    },
+    {
+      "role": 0,
+      "start": 203.38,
+      "end": 205.92,
+      "text": "Exeunt."
+    }
+  ]
+}

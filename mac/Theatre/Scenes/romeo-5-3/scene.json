@@ -1,0 +1,831 @@
+{
+  "id": "romeo-5-3",
+  "title": "The Capulet Tomb",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene III",
+  "roles": [
+    "Narrator",
+    "Paris",
+    "Page",
+    "Romeo",
+    "Balthasar",
+    "Friar Laurence",
+    "Juliet",
+    "First Watchman",
+    "Second Watchman",
+    "Third Watchman",
+    "Prince",
+    "Capulet",
+    "Lady Capulet",
+    "Montague"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Libby Gohn",
+    "ToddHW",
+    "mb",
+    "Ethan Hardman",
+    "Denny Sayers",
+    "Beth Thomas",
+    "James Silverstein",
+    "April Gonzales",
+    "LibriVox cast",
+    "Algy Pug",
+    "John Trevithick",
+    "Elizabeth Klett",
+    "alanmapstone"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:07:16.23–00:29:01.20",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 1304.97,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.91,
+      "text": "A churchyard; in it a tomb belonging to the Capulets. Enter Paris, and his Page bearing flowers and a torch."
+    },
+    {
+      "role": 1,
+      "start": 7.91,
+      "end": 20.21,
+      "text": "Give me thy torch, boy: hence, and stand aloof: Yet put it out, for I would not be seen. Under yond yew-trees lay thee all along, Holding thine ear close to the hollow ground;"
+    },
+    {
+      "role": 1,
+      "start": 20.21,
+      "end": 35.91,
+      "text": "So shall no foot upon the churchyard tread, Being loose, unfirm, with digging up of graves, But thou shalt hear it: whistle then to me, As signal that thou hear'st something approach. Give me those flowers. Do as I bid thee, go."
+    },
+    {
+      "role": 0,
+      "start": 35.91,
+      "end": 37.95,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 37.95,
+      "end": 44.87,
+      "text": "I am almost afraid to stand alone Here in the churchyard; yet I will adventure."
+    },
+    {
+      "role": 0,
+      "start": 44.87,
+      "end": 46.82,
+      "text": "Retires."
+    },
+    {
+      "role": 1,
+      "start": 46.82,
+      "end": 69.29,
+      "text": "Sweet flower, with flowers thy bridal bed I strew,-- O woe! thy canopy is dust and stones;-- Which with sweet water nightly I will dew, Or, wanting that, with tears distill'd by moans: The obsequies that I for thee will keep Nightly shall be to strew thy grave and weep."
+    },
+    {
+      "role": 0,
+      "start": 69.29,
+      "end": 70.95,
+      "text": "The Page whistles."
+    },
+    {
+      "role": 1,
+      "start": 70.95,
+      "end": 83.96,
+      "text": "The boy gives warning something doth approach. What cursed foot wanders this way to-night, To cross my obsequies and true love's rite? What with a torch! muffle me, night, awhile."
+    },
+    {
+      "role": 0,
+      "start": 83.96,
+      "end": 90.19,
+      "text": "Retires. Enter Romeo and Balthasar, with a torch, mattock, &c."
+    },
+    {
+      "role": 3,
+      "start": 90.19,
+      "end": 112.71,
+      "text": "Give me that mattock and the wrenching iron. Hold, take this letter; early in the morning See thou deliver it to my lord and father. Give me the light: upon thy life, I charge thee, Whate'er thou hear'st or seest, stand all aloof, And do not interrupt me in my course."
+    },
+    {
+      "role": 3,
+      "start": 112.71,
+      "end": 130.41,
+      "text": "Why I descend into this bed of death, Is partly to behold my lady's face; But chiefly to take thence from her dead finger A precious ring, a ring that I must use In dear employment: therefore hence, be gone:"
+    },
+    {
+      "role": 3,
+      "start": 130.41,
+      "end": 150.46,
+      "text": "But if thou, jealous, dost return to pry In what I further shall intend to do, By heaven, I will tear thee joint by joint And strew this hungry churchyard with thy limbs: The time and my intents are savage-wild, More fierce and more inexorable far Than empty tigers or the roaring sea."
+    },
+    {
+      "role": 4,
+      "start": 150.46,
+      "end": 153.87,
+      "text": "I will be gone, sir, and not trouble you."
+    },
+    {
+      "role": 3,
+      "start": 153.87,
+      "end": 163.6,
+      "text": "So shalt thou show me friendship. Take thou that: Live, and be prosperous: and farewell, good fellow."
+    },
+    {
+      "role": 0,
+      "start": 163.6,
+      "end": 165.36,
+      "text": "Aside."
+    },
+    {
+      "role": 4,
+      "start": 165.36,
+      "end": 171.87,
+      "text": "For all this same, I'll hide me hereabout: His looks I fear, and his intents I doubt."
+    },
+    {
+      "role": 0,
+      "start": 171.87,
+      "end": 173.78,
+      "text": "Retires."
+    },
+    {
+      "role": 3,
+      "start": 173.78,
+      "end": 189.51,
+      "text": "Thou detestable maw, thou womb of death, Gorged with the dearest morsel of the earth, Thus I enforce thy rotten jaws to open, And, in despite, I'll cram thee with more food!"
+    },
+    {
+      "role": 0,
+      "start": 189.51,
+      "end": 191.33,
+      "text": "Opens the tomb."
+    },
+    {
+      "role": 1,
+      "start": 191.33,
+      "end": 205.46,
+      "text": "This is that banish'd haughty Montague, That murder'd my love's cousin, with which grief, It is supposed, the fair creature died; And here is come to do some villanous shame To the dead bodies: I will apprehend him."
+    },
+    {
+      "role": 0,
+      "start": 205.46,
+      "end": 207.4,
+      "text": "Comes forward."
+    },
+    {
+      "role": 1,
+      "start": 207.4,
+      "end": 219.77,
+      "text": "Stop thy unhallow'd toil, vile Montague! Can vengeance be pursued further than death? Condemned villain, I do apprehend thee: Obey, and go with me; for thou must die."
+    },
+    {
+      "role": 3,
+      "start": 219.77,
+      "end": 241.79,
+      "text": "I must indeed; and therefore came I hither. Good gentle youth, tempt not a desperate man; Fly hence, and leave me: think upon these gone; Let them affright thee. I beseech thee, youth, Put not another sin upon my head, By urging me to fury: O, be gone!"
+    },
+    {
+      "role": 3,
+      "start": 241.79,
+      "end": 253.25,
+      "text": "By heaven, I love thee better than myself; For I come hither arm'd against myself: Stay not, be gone; live, and hereafter say, A madman's mercy bade thee run away."
+    },
+    {
+      "role": 1,
+      "start": 253.25,
+      "end": 258.44,
+      "text": "I do defy thy conjurations, And apprehend thee for a felon here."
+    },
+    {
+      "role": 3,
+      "start": 258.44,
+      "end": 262.83,
+      "text": "Wilt thou provoke me? then have at thee, boy!"
+    },
+    {
+      "role": 0,
+      "start": 262.83,
+      "end": 264.54,
+      "text": "They fight."
+    },
+    {
+      "role": 2,
+      "start": 264.54,
+      "end": 269.09,
+      "text": "O Lord, they fight! I will go call the watch."
+    },
+    {
+      "role": 0,
+      "start": 269.09,
+      "end": 270.37,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 270.37,
+      "end": 273.17,
+      "text": "O, I am slain!"
+    },
+    {
+      "role": 0,
+      "start": 273.17,
+      "end": 274.47,
+      "text": "Falls."
+    },
+    {
+      "role": 1,
+      "start": 274.47,
+      "end": 279.7,
+      "text": "If thou be merciful, Open the tomb, lay me with Juliet."
+    },
+    {
+      "role": 0,
+      "start": 279.7,
+      "end": 281.43,
+      "text": "Dies."
+    },
+    {
+      "role": 3,
+      "start": 281.43,
+      "end": 303.29,
+      "text": "In faith, I will. Let me peruse this face. Mercutio's kinsman, noble County Paris! What said my man, when my betossed soul Did not attend him as we rode? I think He told me Paris should have married Juliet: Said he not so?"
+    },
+    {
+      "role": 3,
+      "start": 303.29,
+      "end": 317.64,
+      "text": "or did I dream it so? Or am I mad, hearing him talk of Juliet, To think it was so? O, give me thy hand, One writ with me in sour misfortune's book!"
+    },
+    {
+      "role": 3,
+      "start": 317.64,
+      "end": 341.33,
+      "text": "I'll bury thee in a triumphant grave; A grave? O no! a lantern, slaughter'd youth, For here lies Juliet, and her beauty makes This vault a feasting presence full of light. Death, lie thou there, by a dead man interr'd."
+    },
+    {
+      "role": 0,
+      "start": 341.33,
+      "end": 343.29,
+      "text": "Laying Paris in the tomb."
+    },
+    {
+      "role": 3,
+      "start": 343.29,
+      "end": 357.43,
+      "text": "How oft when men are at the point of death Have they been merry! which their keepers call A lightning before death: O, how may I Call this a lightning? O my love! my wife!"
+    },
+    {
+      "role": 3,
+      "start": 357.43,
+      "end": 373.11,
+      "text": "Death, that hath suck'd the honey of thy breath, Hath had no power yet upon thy beauty: Thou art not conquer'd; beauty's ensign yet Is crimson in thy lips and in thy cheeks, And death's pale flag is not advanced there."
+    },
+    {
+      "role": 3,
+      "start": 373.11,
+      "end": 386.39,
+      "text": "Tybalt, liest thou there in thy bloody sheet? O, what more favour can I do to thee, Than with that hand that cut thy youth in twain To sunder his that was thine enemy?"
+    },
+    {
+      "role": 3,
+      "start": 386.39,
+      "end": 402.05,
+      "text": "Forgive me, cousin! Ah, dear Juliet, Why art thou yet so fair? shall I believe That unsubstantial death is amorous, And that the lean abhorred monster keeps Thee here in dark to be his paramour?"
+    },
+    {
+      "role": 3,
+      "start": 402.05,
+      "end": 428.33,
+      "text": "For fear of that, I still will stay with thee; And never from this palace of dim night Depart again: here, here will I remain With worms that are thy chamber-maids; O, here Will I set up my everlasting rest, And shake the yoke of inauspicious stars From this world-wearied flesh. Eyes, look your last!"
+    },
+    {
+      "role": 3,
+      "start": 428.33,
+      "end": 460.43,
+      "text": "Arms, take your last embrace! and, lips, O you The doors of breath, seal with a righteous kiss A dateless bargain to engrossing death! Come, bitter conduct, come, unsavoury guide! Thou desperate pilot, now at once run on The dashing rocks thy sea-sick weary bark! Here's to my love!"
+    },
+    {
+      "role": 0,
+      "start": 460.43,
+      "end": 462.93,
+      "text": "Drinks."
+    },
+    {
+      "role": 3,
+      "start": 462.93,
+      "end": 472.71,
+      "text": "O true apothecary! Thy drugs are quick. Thus with a kiss I die."
+    },
+    {
+      "role": 0,
+      "start": 472.71,
+      "end": 481.03,
+      "text": "Dies. Enter, at the other end of the churchyard, Friar Laurence, with a lantern, crow, and spade."
+    },
+    {
+      "role": 5,
+      "start": 481.03,
+      "end": 491.02,
+      "text": "Saint Francis be my speed! how oft to-night Have my old feet stumbled at graves! Who's there?"
+    },
+    {
+      "role": 4,
+      "start": 491.02,
+      "end": 494.85,
+      "text": "Here's one, a friend, and one that knows you well."
+    },
+    {
+      "role": 5,
+      "start": 494.85,
+      "end": 512.8,
+      "text": "Bliss be upon you! Tell me, good my friend, What torch is yond, that vainly lends his light To grubs and eyeless skulls? as I discern, It burneth in the Capel's monument."
+    },
+    {
+      "role": 4,
+      "start": 512.8,
+      "end": 517.23,
+      "text": "It doth so, holy sir; and there's my master, One that you love."
+    },
+    {
+      "role": 5,
+      "start": 517.23,
+      "end": 519.34,
+      "text": "Who is it?"
+    },
+    {
+      "role": 4,
+      "start": 519.34,
+      "end": 521.11,
+      "text": "Romeo."
+    },
+    {
+      "role": 5,
+      "start": 521.11,
+      "end": 523.57,
+      "text": "How long hath he been there?"
+    },
+    {
+      "role": 4,
+      "start": 523.57,
+      "end": 526.04,
+      "text": "Full half an hour."
+    },
+    {
+      "role": 5,
+      "start": 526.04,
+      "end": 528.54,
+      "text": "Go with me to the vault."
+    },
+    {
+      "role": 4,
+      "start": 528.54,
+      "end": 537.79,
+      "text": "I dare not, sir My master knows not but I am gone hence; And fearfully did menace me with death, If I did stay to look on his intents."
+    },
+    {
+      "role": 5,
+      "start": 537.79,
+      "end": 550.75,
+      "text": "Stay, then; I'll go alone. Fear comes upon me: O, much I fear some ill unlucky thing."
+    },
+    {
+      "role": 4,
+      "start": 550.75,
+      "end": 559.41,
+      "text": "As I did sleep under this yew-tree here, I dreamt my master and another fought, And that my master slew him."
+    },
+    {
+      "role": 5,
+      "start": 559.41,
+      "end": 561.26,
+      "text": "Romeo!"
+    },
+    {
+      "role": 0,
+      "start": 561.26,
+      "end": 563.11,
+      "text": "Advances."
+    },
+    {
+      "role": 5,
+      "start": 563.11,
+      "end": 579.56,
+      "text": "Alack, alack, what blood is this, which stains The stony entrance of this sepulchre? What mean these masterless and gory swords To lie discolour'd by this place of peace?"
+    },
+    {
+      "role": 0,
+      "start": 579.56,
+      "end": 581.45,
+      "text": "Enters the tomb."
+    },
+    {
+      "role": 5,
+      "start": 581.45,
+      "end": 603.54,
+      "text": "Romeo! O, pale! Who else? what, Paris too? And steep'd in blood? Ah, what an unkind hour Is guilty of this lamentable chance! The lady stirs."
+    },
+    {
+      "role": 0,
+      "start": 603.54,
+      "end": 605.81,
+      "text": "Juliet wakes."
+    },
+    {
+      "role": 6,
+      "start": 605.81,
+      "end": 614.41,
+      "text": "O comfortable friar! where is my lord? I do remember well where I should be, And there I am. Where is my Romeo?"
+    },
+    {
+      "role": 0,
+      "start": 614.41,
+      "end": 616.48,
+      "text": "Noise within."
+    },
+    {
+      "role": 5,
+      "start": 616.48,
+      "end": 635.16,
+      "text": "I hear some noise. Lady, come from that nest Of death, contagion, and unnatural sleep: A greater power than we can contradict Hath thwarted our intents. Come, come away."
+    },
+    {
+      "role": 5,
+      "start": 635.16,
+      "end": 658.65,
+      "text": "Thy husband in thy bosom there lies dead; And Paris too. Come, I'll dispose of thee Among a sisterhood of holy nuns: Stay not to question, for the watch is coming; Come, go, good Juliet,"
+    },
+    {
+      "role": 0,
+      "start": 658.65,
+      "end": 660.76,
+      "text": "Noise again."
+    },
+    {
+      "role": 5,
+      "start": 660.76,
+      "end": 664.28,
+      "text": "I dare no longer stay."
+    },
+    {
+      "role": 6,
+      "start": 664.28,
+      "end": 667.76,
+      "text": "Go, get thee hence, for I will not away."
+    },
+    {
+      "role": 0,
+      "start": 667.76,
+      "end": 670.12,
+      "text": "Exit Friar Laurence."
+    },
+    {
+      "role": 6,
+      "start": 670.12,
+      "end": 687.56,
+      "text": "What's here? a cup, closed in my true love's hand? Poison, I see, hath been his timeless end: O churl! drunk all, and left no friendly drop To help me after? I will kiss thy lips; Haply some poison yet doth hang on them, To make die with a restorative."
+    },
+    {
+      "role": 0,
+      "start": 687.56,
+      "end": 688.92,
+      "text": "Kisses him."
+    },
+    {
+      "role": 6,
+      "start": 688.92,
+      "end": 691.21,
+      "text": "Thy lips are warm."
+    },
+    {
+      "role": 0,
+      "start": 691.21,
+      "end": 693.7,
+      "text": "Within."
+    },
+    {
+      "role": 7,
+      "start": 693.7,
+      "end": 696.03,
+      "text": "Lead, boy: which way?"
+    },
+    {
+      "role": 6,
+      "start": 696.03,
+      "end": 700.3,
+      "text": "Yea, noise? then I'll be brief. O happy dagger!"
+    },
+    {
+      "role": 0,
+      "start": 700.3,
+      "end": 702.95,
+      "text": "Snatching Romeo's dagger."
+    },
+    {
+      "role": 6,
+      "start": 702.95,
+      "end": 705.11,
+      "text": "This is thy sheath;"
+    },
+    {
+      "role": 0,
+      "start": 705.11,
+      "end": 708.05,
+      "text": "Stabs herself."
+    },
+    {
+      "role": 6,
+      "start": 708.05,
+      "end": 710.97,
+      "text": "there rust, and let me die."
+    },
+    {
+      "role": 0,
+      "start": 710.97,
+      "end": 717.49,
+      "text": "Falls on Romeo's body, and dies. Enter Watch, with the Page of Paris."
+    },
+    {
+      "role": 2,
+      "start": 717.49,
+      "end": 722.11,
+      "text": "This is the place; there, where the torch doth burn."
+    },
+    {
+      "role": 7,
+      "start": 722.11,
+      "end": 740.65,
+      "text": "The ground is bloody; search about the churchyard: Go, some of you, whoe'er you find attach. Pitiful sight! here lies the county slain, And Juliet bleeding, warm, and newly dead, Who here hath lain these two days buried."
+    },
+    {
+      "role": 7,
+      "start": 740.65,
+      "end": 757.26,
+      "text": "Go, tell the prince: run to the Capulets: Raise up the Montagues: some others search: We see the ground whereon these woes do lie; But the true ground of all these piteous woes We cannot without circumstance descry."
+    },
+    {
+      "role": 0,
+      "start": 757.26,
+      "end": 760.68,
+      "text": "Re-enter some of the Watch, with Balthasar."
+    },
+    {
+      "role": 8,
+      "start": 760.68,
+      "end": 764.86,
+      "text": "Here's Romeo's man; we found him in the churchyard."
+    },
+    {
+      "role": 7,
+      "start": 764.86,
+      "end": 768.26,
+      "text": "Hold him in safety, till the prince come hither."
+    },
+    {
+      "role": 0,
+      "start": 768.26,
+      "end": 771.97,
+      "text": "Re-enter others of the Watch, with Friar Laurence."
+    },
+    {
+      "role": 9,
+      "start": 771.97,
+      "end": 780.26,
+      "text": "Here is a friar, that trembles, sighs and weeps: We took this mattock and this spade from him, As he was coming from this churchyard side."
+    },
+    {
+      "role": 7,
+      "start": 780.26,
+      "end": 784.37,
+      "text": "A great suspicion: stay the friar too."
+    },
+    {
+      "role": 0,
+      "start": 784.37,
+      "end": 787.11,
+      "text": "Enter the Prince and Attendants."
+    },
+    {
+      "role": 10,
+      "start": 787.11,
+      "end": 792.63,
+      "text": "What misadventure is so early up, That calls our person from our morning's rest?"
+    },
+    {
+      "role": 0,
+      "start": 792.63,
+      "end": 796.39,
+      "text": "Enter Capulet, Lady Capulet, and others."
+    },
+    {
+      "role": 11,
+      "start": 796.39,
+      "end": 800.8,
+      "text": "What should it be, that they so shriek abroad?"
+    },
+    {
+      "role": 12,
+      "start": 800.8,
+      "end": 809.76,
+      "text": "The people in the street cry Romeo, Some Juliet, and some Paris; and all run, With open outcry toward our monument."
+    },
+    {
+      "role": 10,
+      "start": 809.76,
+      "end": 813.76,
+      "text": "What fear is this which startles in our ears?"
+    },
+    {
+      "role": 7,
+      "start": 813.76,
+      "end": 824.71,
+      "text": "Sovereign, here lies the County Paris slain; And Romeo dead; and Juliet, dead before, Warm and new kill'd."
+    },
+    {
+      "role": 10,
+      "start": 824.71,
+      "end": 829.5,
+      "text": "Search, seek, and know how this foul murder comes."
+    },
+    {
+      "role": 7,
+      "start": 829.5,
+      "end": 837.92,
+      "text": "Here is a friar, and slaughter'd Romeo's man; With instruments upon them, fit to open These dead men's tombs."
+    },
+    {
+      "role": 11,
+      "start": 837.92,
+      "end": 855.15,
+      "text": "O heavens! O wife, look how our daughter bleeds! This dagger hath mista'en--for, lo, his house Is empty on the back of Montague,-- And it mis-sheathed in my daughter's bosom!"
+    },
+    {
+      "role": 12,
+      "start": 855.15,
+      "end": 862.93,
+      "text": "O me! this sight of death is as a bell, That warns my old age to a sepulchre."
+    },
+    {
+      "role": 0,
+      "start": 862.93,
+      "end": 866.11,
+      "text": "Enter Montague and others."
+    },
+    {
+      "role": 10,
+      "start": 866.11,
+      "end": 874.09,
+      "text": "Come, Montague; for thou art early up, To see thy son and heir more early down."
+    },
+    {
+      "role": 13,
+      "start": 874.09,
+      "end": 886.21,
+      "text": "Alas, my liege, my wife is dead to-night; Grief of my son's exile hath stopp'd her breath: What further woe conspires against mine age?"
+    },
+    {
+      "role": 10,
+      "start": 886.21,
+      "end": 889.52,
+      "text": "Look, and thou shalt see."
+    },
+    {
+      "role": 13,
+      "start": 889.52,
+      "end": 897.73,
+      "text": "O thou untaught! what manners is in this? To press before thy father to a grave?"
+    },
+    {
+      "role": 10,
+      "start": 897.73,
+      "end": 921.64,
+      "text": "Seal up the mouth of outrage for a while, Till we can clear these ambiguities, And know their spring, their head, their true descent; And then will I be general of your woes, And lead you even to death: meantime forbear, And let mischance be slave to patience. Bring forth the parties of suspicion."
+    },
+    {
+      "role": 5,
+      "start": 921.64,
+      "end": 949.57,
+      "text": "I am the greatest, able to do least, Yet most suspected, as the time and place Doth make against me of this direful murder; And here I stand, both to impeach and purge Myself condemned and myself excused."
+    },
+    {
+      "role": 10,
+      "start": 949.57,
+      "end": 953.51,
+      "text": "Then say at once what thou dost know in this."
+    },
+    {
+      "role": 5,
+      "start": 953.51,
+      "end": 976.3,
+      "text": "I will be brief, for my short date of breath Is not so long as is a tedious tale. Romeo, there dead, was husband to that Juliet; And she, there dead, that Romeo's faithful wife:"
+    },
+    {
+      "role": 5,
+      "start": 976.3,
+      "end": 1005.78,
+      "text": "I married them; and their stol'n marriage-day Was Tybalt's dooms-day, whose untimely death Banish'd the new-made bridegroom from the city, For whom, and not for Tybalt, Juliet pined. You, to remove that siege of grief from her, Betroth'd and would have married her perforce To County Paris:"
+    },
+    {
+      "role": 5,
+      "start": 1005.78,
+      "end": 1030.56,
+      "text": "then comes she to me, And, with wild looks, bid me devise some mean To rid her from this second marriage, Or in my cell there would she kill herself. Then gave I her, so tutor'd by my art, A sleeping potion;"
+    },
+    {
+      "role": 5,
+      "start": 1030.56,
+      "end": 1053.81,
+      "text": "which so took effect As I intended, for it wrought on her The form of death: meantime I writ to Romeo, That he should hither come as this dire night, To help to take her from her borrow'd grave, Being the time the potion's force should cease."
+    },
+    {
+      "role": 5,
+      "start": 1053.81,
+      "end": 1074.86,
+      "text": "But he which bore my letter, Friar John, Was stay'd by accident, and yesternight Return'd my letter back. Then all alone At the prefixed hour of her waking, Came I to take her from her kindred's vault;"
+    },
+    {
+      "role": 5,
+      "start": 1074.86,
+      "end": 1097.01,
+      "text": "Meaning to keep her closely at my cell, Till I conveniently could send to Romeo: But when I came, some minute ere the time Of her awaking, here untimely lay The noble Paris and true Romeo dead."
+    },
+    {
+      "role": 5,
+      "start": 1097.01,
+      "end": 1122.51,
+      "text": "She wakes; and I entreated her come forth, And bear this work of heaven with patience: But then a noise did scare me from the tomb; And she, too desperate, would not go with me, But, as it seems, did violence on herself."
+    },
+    {
+      "role": 5,
+      "start": 1122.51,
+      "end": 1147.29,
+      "text": "All this I know; and to the marriage Her nurse is privy: and, if aught in this Miscarried by my fault, let my old life Be sacrificed, some hour before his time, Unto the rigour of severest law."
+    },
+    {
+      "role": 10,
+      "start": 1147.29,
+      "end": 1155.29,
+      "text": "We still have known thee for a holy man. Where's Romeo's man? what can he say in this?"
+    },
+    {
+      "role": 4,
+      "start": 1155.29,
+      "end": 1173.09,
+      "text": "I brought my master news of Juliet's death; And then in post he came from Mantua To this same place, to this same monument. This letter he early bid me give his father, And threatened me with death, going in the vault, I departed not and left him there."
+    },
+    {
+      "role": 10,
+      "start": 1173.09,
+      "end": 1183.71,
+      "text": "Give me the letter; I will look on it. Where is the county's page, that raised the watch? Sirrah, what made your master in this place?"
+    },
+    {
+      "role": 2,
+      "start": 1183.71,
+      "end": 1202.18,
+      "text": "He came with flowers to strew his lady's grave; And bid me stand aloof, and so I did: Anon comes one with light to ope the tomb; And by and by my master drew on him; And then I ran away to call the watch."
+    },
+    {
+      "role": 10,
+      "start": 1202.18,
+      "end": 1218.54,
+      "text": "This letter doth make good the friar's words, Their course of love, the tidings of her death: And here he writes that he did buy a poison Of a poor 'pothecary, and therewithal Came to this vault to die, and lie with Juliet."
+    },
+    {
+      "role": 10,
+      "start": 1218.54,
+      "end": 1239.49,
+      "text": "Where be these enemies? Capulet! Montague! See, what a scourge is laid upon your hate, That heaven finds means to kill your joys with love. And I for winking at your discords too Have lost a brace of kinsmen: all are punish'd."
+    },
+    {
+      "role": 11,
+      "start": 1239.49,
+      "end": 1251.57,
+      "text": "O brother Montague, give me thy hand: This is my daughter's jointure, for no more Can I demand."
+    },
+    {
+      "role": 13,
+      "start": 1251.57,
+      "end": 1268.12,
+      "text": "But I can give thee more: For I will raise her statue in pure gold; That while Verona by that name is known, There shall no figure at such rate be set As that of true and faithful Juliet."
+    },
+    {
+      "role": 11,
+      "start": 1268.12,
+      "end": 1278.31,
+      "text": "As rich shall Romeo's by his lady's lie; Poor sacrifices of our enmity!"
+    },
+    {
+      "role": 10,
+      "start": 1278.31,
+      "end": 1303.27,
+      "text": "A glooming peace this morning with it brings; The sun, for sorrow, will not show his head: Go hence, to have more talk of these sad things; Some shall be pardon'd, and some punished: For never was a story of more woe Than this of Juliet and her Romeo."
+    },
+    {
+      "role": 0,
+      "start": 1303.27,
+      "end": 1304.97,
+      "text": "Exeunt."
+    }
+  ]
+}

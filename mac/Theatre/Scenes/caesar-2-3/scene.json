@@ -1,0 +1,51 @@
+{
+  "id": "caesar-2-3",
+  "title": "A Letter for Caesar",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Artemidorus"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Aspergine"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:28:33.87–00:29:35.49",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 61.62,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.02,
+      "text": "A street near the Capitol. Enter Artemidorus, reading a paper."
+    },
+    {
+      "role": 1,
+      "start": 6.02,
+      "end": 24.41,
+      "text": "'Caesar, beware of Brutus; take heed of Cassius; come not near Casca; have an eye to Cinna, trust not Trebonius: mark well Metellus Cimber: Decius Brutus loves thee not: thou hast wronged Caius Ligarius."
+    },
+    {
+      "role": 1,
+      "start": 24.41,
+      "end": 41.22,
+      "text": "There is but one mind in all these men, and it is bent against Caesar. If thou beest not immortal, look about you: security gives way to conspiracy. The mighty gods defend thee! Thy lover, 'ARTEMIDORUS.'"
+    },
+    {
+      "role": 1,
+      "start": 41.22,
+      "end": 59.39,
+      "text": "Here will I stand till Caesar pass along, And as a suitor will I give him this. My heart laments that virtue cannot live Out of the teeth of emulation. If thou read this, O Caesar, thou mayst live; If not, the Fates with traitors do contrive."
+    },
+    {
+      "role": 0,
+      "start": 59.39,
+      "end": 61.62,
+      "text": "Exit."
+    }
+  ]
+}

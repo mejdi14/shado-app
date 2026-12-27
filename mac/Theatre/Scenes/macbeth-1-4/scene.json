@@ -1,0 +1,153 @@
+{
+  "id": "macbeth-1-4",
+  "title": "The Prince of Cumberland",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Narrator",
+    "Duncan",
+    "Malcolm",
+    "Macbeth",
+    "Banquo"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Joshua B. Christensen",
+    "mb",
+    "Mark F. Smith",
+    "Simon Larois"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:13:02.24–00:16:28.04",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 205.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.11,
+      "text": "Forres. The palace. Flourish. Enter Duncan, Malcolm, Donalbain, Lennox, and Attendants."
+    },
+    {
+      "role": 1,
+      "start": 8.11,
+      "end": 13.78,
+      "text": "Is execution done on Cawdor? Are not Those in commission yet return'd?"
+    },
+    {
+      "role": 2,
+      "start": 13.78,
+      "end": 28.76,
+      "text": "My liege, They are not yet come back. But I have spoke With one that saw him die: who did report That very frankly he confess'd his treasons, Implored your highness' pardon and set forth A deep repentance:"
+    },
+    {
+      "role": 2,
+      "start": 28.76,
+      "end": 40.34,
+      "text": "nothing in his life Became him like the leaving it; he died As one that had been studied in his death To throw away the dearest thing he owed, As 'twere a careless trifle."
+    },
+    {
+      "role": 1,
+      "start": 40.34,
+      "end": 49.18,
+      "text": "There's no art To find the mind's construction in the face: He was a gentleman on whom I built An absolute trust."
+    },
+    {
+      "role": 0,
+      "start": 49.18,
+      "end": 53.08,
+      "text": "Enter Macbeth, Banquo, Ross, and Angus."
+    },
+    {
+      "role": 1,
+      "start": 53.08,
+      "end": 64.94,
+      "text": "O worthiest cousin! The sin of my ingratitude even now Was heavy on me: thou art so far before That swiftest wing of recompense is slow To overtake thee."
+    },
+    {
+      "role": 1,
+      "start": 64.94,
+      "end": 77.08,
+      "text": "Would thou hadst less deserved, That the proportion both of thanks and payment Might have been mine! only I have left to say, More is thy due than more than all can pay."
+    },
+    {
+      "role": 3,
+      "start": 77.08,
+      "end": 94.82,
+      "text": "The service and the loyalty I owe, In doing it, pays itself. Your highness' part Is to receive our duties; and our duties Are to your throne and state children and servants, Which do but what they should, by doing every thing Safe toward your love and honour."
+    },
+    {
+      "role": 1,
+      "start": 94.82,
+      "end": 109.98,
+      "text": "Welcome hither: I have begun to plant thee, and will labour To make thee full of growing. Noble Banquo, That hast no less deserved, nor must be known No less to have done so, let me enfold thee And hold thee to my heart."
+    },
+    {
+      "role": 4,
+      "start": 109.98,
+      "end": 113.42,
+      "text": "There if I grow, The harvest is your own."
+    },
+    {
+      "role": 1,
+      "start": 113.42,
+      "end": 135.17,
+      "text": "My plenteous joys, Wanton in fulness, seek to hide themselves In drops of sorrow. Sons, kinsmen, thanes, And you whose places are the nearest, know We will establish our estate upon Our eldest, Malcolm, whom we name hereafter The Prince of Cumberland;"
+    },
+    {
+      "role": 1,
+      "start": 135.17,
+      "end": 147.64,
+      "text": "which honour must Not unaccompanied invest him only, But signs of nobleness, like stars, shall shine On all deservers. From hence to Inverness, And bind us further to you."
+    },
+    {
+      "role": 3,
+      "start": 147.64,
+      "end": 158.57,
+      "text": "The rest is labour, which is not used for you: I'll be myself the harbinger and make joyful The hearing of my wife with your approach; So humbly take my leave."
+    },
+    {
+      "role": 1,
+      "start": 158.57,
+      "end": 161.0,
+      "text": "My worthy Cawdor!"
+    },
+    {
+      "role": 0,
+      "start": 161.0,
+      "end": 162.4,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 162.4,
+      "end": 171.5,
+      "text": "The Prince of Cumberland! that is a step On which I must fall down, or else o'erleap, For in my way it lies."
+    },
+    {
+      "role": 3,
+      "start": 171.5,
+      "end": 185.44,
+      "text": "Stars, hide your fires; Let not light see my black and deep desires: The eye wink at the hand; yet let that be, Which the eye fears, when it is done, to see."
+    },
+    {
+      "role": 0,
+      "start": 185.44,
+      "end": 186.92,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 186.92,
+      "end": 201.62,
+      "text": "True, worthy Banquo; he is full so valiant, And in his commendations I am fed; It is a banquet to me. Let's after him, Whose care is gone before to bid us welcome: It is a peerless kinsman."
+    },
+    {
+      "role": 0,
+      "start": 201.62,
+      "end": 205.8,
+      "text": "Flourish. Exeunt."
+    }
+  ]
+}

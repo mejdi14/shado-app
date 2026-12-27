@@ -1,0 +1,93 @@
+{
+  "id": "asyoulike-4-2",
+  "title": "The Hunters’ Song",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Jaques",
+    "A Lord",
+    "Forester",
+    "Foresters"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Elizabeth Klett",
+    "LibriVox cast",
+    "pla303",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:48.12–00:10:47.08",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 58.96,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.03,
+      "text": "The forest. Enter Jaques, Lords, and Foresters."
+    },
+    {
+      "role": 1,
+      "start": 4.03,
+      "end": 6.72,
+      "text": "Which is he that killed the deer?"
+    },
+    {
+      "role": 2,
+      "start": 6.72,
+      "end": 8.9,
+      "text": "Sir, it was I."
+    },
+    {
+      "role": 1,
+      "start": 8.9,
+      "end": 20.69,
+      "text": "Let's present him to the duke, like a Roman conqueror; and it would do well to set the deer's horns upon his head, for a branch of victory. Have you no song, forester, for this purpose?"
+    },
+    {
+      "role": 3,
+      "start": 20.69,
+      "end": 21.85,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 1,
+      "start": 21.85,
+      "end": 26.71,
+      "text": "Sing it: 'tis no matter how it be in tune, so it make noise enough."
+    },
+    {
+      "role": 0,
+      "start": 26.71,
+      "end": 26.71,
+      "text": "Song."
+    },
+    {
+      "role": 3,
+      "start": 26.71,
+      "end": 36.09,
+      "text": "What shall he have that kill'd the deer? His leather skin and horns to wear. Then sing him home;"
+    },
+    {
+      "role": 0,
+      "start": 36.09,
+      "end": 39.47,
+      "text": "The rest shall bear this burden."
+    },
+    {
+      "role": 4,
+      "start": 39.47,
+      "end": 56.95,
+      "text": "Take thou no scorn to wear the horn; It was a crest ere thou wast born: Thy father's father wore it, And thy father bore it: The horn, the horn, the lusty horn Is not a thing to laugh to scorn."
+    },
+    {
+      "role": 0,
+      "start": 56.95,
+      "end": 58.96,
+      "text": "Exeunt."
+    }
+  ]
+}

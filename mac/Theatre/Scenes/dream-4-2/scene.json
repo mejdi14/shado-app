@@ -1,0 +1,149 @@
+{
+  "id": "dream-4-2",
+  "title": "Bottom Returns",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Quince",
+    "Starveling",
+    "Flute",
+    "Snug",
+    "Bottom"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Arielle Lipshaw",
+    "Nolan Fount",
+    "Jeff Schwab",
+    "Katalina Watt",
+    "Bob Gonzalez"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:14:10.16–00:16:56.98",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 166.82,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.22,
+      "text": "Athens. Quince's house. Enter Quince, Flute, Snout, and Starveling."
+    },
+    {
+      "role": 1,
+      "start": 9.22,
+      "end": 12.92,
+      "text": "Have you sent to Bottom's house ? is he come home yet?"
+    },
+    {
+      "role": 2,
+      "start": 12.92,
+      "end": 17.72,
+      "text": "He cannot be heard of. Out of doubt he is transported."
+    },
+    {
+      "role": 3,
+      "start": 17.72,
+      "end": 25.31,
+      "text": "If he come not, then the play is marred: it goes not forward, doth it?"
+    },
+    {
+      "role": 1,
+      "start": 25.31,
+      "end": 32.24,
+      "text": "It is not possible: you have not a man in all Athens able to discharge Pyramus but he."
+    },
+    {
+      "role": 3,
+      "start": 32.24,
+      "end": 39.93,
+      "text": "No, he hath simply the best wit of any handicraft man in Athens."
+    },
+    {
+      "role": 1,
+      "start": 39.93,
+      "end": 45.49,
+      "text": "Yea and the best person too; and he is a very paramour for a sweet voice."
+    },
+    {
+      "role": 3,
+      "start": 45.49,
+      "end": 52.3,
+      "text": "You must say 'paragon:' a paramour is, God bless us, a thing of naught."
+    },
+    {
+      "role": 0,
+      "start": 52.3,
+      "end": 53.78,
+      "text": "Enter Snug."
+    },
+    {
+      "role": 4,
+      "start": 53.78,
+      "end": 61.22,
+      "text": "Masters, the duke is coming from the temple, and there is two or three lords and ladies more married: if our sport had gone forward, we had all been made men."
+    },
+    {
+      "role": 3,
+      "start": 61.22,
+      "end": 88.24,
+      "text": "O sweet bully Bottom! Thus hath he lost sixpence a day during his life; he could not have 'scaped sixpence a day: an the duke had not given him sixpence a day for playing Pyramus, I'll be hanged; he would have deserved it: sixpence a day in Pyramus, or nothing."
+    },
+    {
+      "role": 0,
+      "start": 88.24,
+      "end": 89.64,
+      "text": "Enter Bottom."
+    },
+    {
+      "role": 5,
+      "start": 89.64,
+      "end": 95.4,
+      "text": "Where are these lads? where are these hearts?"
+    },
+    {
+      "role": 1,
+      "start": 95.4,
+      "end": 101.02,
+      "text": "Bottom! O most courageous day! O most happy hour!"
+    },
+    {
+      "role": 5,
+      "start": 101.02,
+      "end": 113.24,
+      "text": "Masters, I am to discourse wonders: but ask me not what; for if I tell you, I am no true Athenian. I will tell you every thing, right as it fell out."
+    },
+    {
+      "role": 1,
+      "start": 113.24,
+      "end": 115.1,
+      "text": "Let us hear, sweet Bottom."
+    },
+    {
+      "role": 5,
+      "start": 115.1,
+      "end": 137.8,
+      "text": "Not a word of me. All that I will tell you is, that the duke hath dined. Get your apparel together, good strings to your beards, new ribbons to your pumps; meet presently at the palace; every man look o'er his part; for the short and the long is, our play is preferred."
+    },
+    {
+      "role": 5,
+      "start": 137.8,
+      "end": 147.7,
+      "text": "In any case, let Thisby have clean linen; and let not him that plays the lion pair his nails, for they shall hang out for the lion's claws."
+    },
+    {
+      "role": 5,
+      "start": 147.7,
+      "end": 164.92,
+      "text": "And, most dear actors, eat no onions nor garlic, for we are to utter sweet breath; and I do not doubt but to hear them say, it is a sweet comedy. No more words: away! go, away!"
+    },
+    {
+      "role": 0,
+      "start": 164.92,
+      "end": 166.82,
+      "text": "Exeunt."
+    }
+  ]
+}

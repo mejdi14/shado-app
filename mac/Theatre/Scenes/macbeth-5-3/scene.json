@@ -1,0 +1,213 @@
+{
+  "id": "macbeth-5-3",
+  "title": "Inside Dunsinane",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene III",
+  "roles": [
+    "Narrator",
+    "Macbeth",
+    "Servant",
+    "Seyton",
+    "Doctor"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Mark F. Smith",
+    "Anna Simon",
+    "Paul Williams",
+    "Eric M. Johnson"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:06:44.19–00:10:29.95",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 225.76,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.03,
+      "text": "Dunsinane. A room in the castle. Enter Macbeth, Doctor, and Attendants."
+    },
+    {
+      "role": 1,
+      "start": 6.03,
+      "end": 23.47,
+      "text": "Bring me no more reports; let them fly all: Till Birnam wood remove to Dunsinane, I cannot taint with fear. What's the boy Malcolm? Was he not born of woman? The spirits that know All mortal consequences have pronounced me thus:"
+    },
+    {
+      "role": 1,
+      "start": 23.47,
+      "end": 40.31,
+      "text": "'Fear not, Macbeth; no man that's born of woman Shall e'er have power upon thee.' Then fly, false thanes, And mingle with the English epicures: The mind I sway by and the heart I bear Shall never sag with doubt nor shake with fear."
+    },
+    {
+      "role": 0,
+      "start": 40.31,
+      "end": 42.61,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 1,
+      "start": 42.61,
+      "end": 48.79,
+      "text": "The devil damn thee black, thou cream-faced loon! Where got'st thou that goose look?"
+    },
+    {
+      "role": 2,
+      "start": 48.79,
+      "end": 51.31,
+      "text": "There is ten thousand--"
+    },
+    {
+      "role": 1,
+      "start": 51.31,
+      "end": 52.9,
+      "text": "Geese, villain!"
+    },
+    {
+      "role": 2,
+      "start": 52.9,
+      "end": 54.54,
+      "text": "Soldiers, sir."
+    },
+    {
+      "role": 1,
+      "start": 54.54,
+      "end": 69.71,
+      "text": "Go prick thy face, and over-red thy fear, Thou lily-liver'd boy. What soldiers, patch? Death of thy soul! those linen cheeks of thine Are counsellors to fear. What soldiers, whey-face?"
+    },
+    {
+      "role": 2,
+      "start": 69.71,
+      "end": 72.43,
+      "text": "The English force, so please you."
+    },
+    {
+      "role": 1,
+      "start": 72.43,
+      "end": 74.35,
+      "text": "Take thy face hence."
+    },
+    {
+      "role": 0,
+      "start": 74.35,
+      "end": 75.95,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 1,
+      "start": 75.95,
+      "end": 91.37,
+      "text": "Seyton!--I am sick at heart, When I behold--Seyton, I say!--This push Will cheer me ever, or disseat me now. I have lived long enough: my way of life Is fall'n into the sear, the yellow leaf;"
+    },
+    {
+      "role": 1,
+      "start": 91.37,
+      "end": 110.41,
+      "text": "And that which should accompany old age, As honour, love, obedience, troops of friends, I must not look to have; but, in their stead, Curses, not loud but deep, mouth-honour, breath, Which the poor heart would fain deny, and dare not. Seyton!"
+    },
+    {
+      "role": 0,
+      "start": 110.41,
+      "end": 112.51,
+      "text": "Enter Seyton."
+    },
+    {
+      "role": 3,
+      "start": 112.51,
+      "end": 115.03,
+      "text": "What is your gracious pleasure?"
+    },
+    {
+      "role": 1,
+      "start": 115.03,
+      "end": 116.83,
+      "text": "What news more?"
+    },
+    {
+      "role": 3,
+      "start": 116.83,
+      "end": 121.15,
+      "text": "All is confirm'd, my lord, which was reported."
+    },
+    {
+      "role": 1,
+      "start": 121.15,
+      "end": 126.65,
+      "text": "I'll fight till from my bones my flesh be hack'd. Give me my armour."
+    },
+    {
+      "role": 3,
+      "start": 126.65,
+      "end": 129.38,
+      "text": "'Tis not needed yet."
+    },
+    {
+      "role": 1,
+      "start": 129.38,
+      "end": 141.98,
+      "text": "I'll put it on. Send out more horses; skirr the country round; Hang those that talk of fear. Give me mine armour. How does your patient, doctor?"
+    },
+    {
+      "role": 4,
+      "start": 141.98,
+      "end": 148.48,
+      "text": "Not so sick, my lord, As she is troubled with thick coming fancies, That keep her from her rest."
+    },
+    {
+      "role": 1,
+      "start": 148.48,
+      "end": 166.01,
+      "text": "Cure her of that. Canst thou not minister to a mind diseased, Pluck from the memory a rooted sorrow, Raze out the written troubles of the brain And with some sweet oblivious antidote Cleanse the stuff'd bosom of that perilous stuff Which weighs upon the heart?"
+    },
+    {
+      "role": 4,
+      "start": 166.01,
+      "end": 169.31,
+      "text": "Therein the patient Must minister to himself."
+    },
+    {
+      "role": 1,
+      "start": 169.31,
+      "end": 184.16,
+      "text": "Throw physic to the dogs; I'll none of it. Come, put mine armour on; give me my staff. Seyton, send out. Doctor, the thanes fly from me. Come, sir, dispatch."
+    },
+    {
+      "role": 1,
+      "start": 184.16,
+      "end": 206.21,
+      "text": "If thou couldst, doctor, cast The water of my land, find her disease, And purge it to a sound and pristine health, I would applaud thee to the very echo, That should applaud again.--Pull't off, I say.-- What rhubarb, cyme, or what purgative drug, Would scour these English hence? Hear'st thou of them?"
+    },
+    {
+      "role": 4,
+      "start": 206.21,
+      "end": 210.37,
+      "text": "Ay, my good lord; your royal preparation Makes us hear something."
+    },
+    {
+      "role": 1,
+      "start": 210.37,
+      "end": 217.19,
+      "text": "Bring it after me. I will not be afraid of death and bane, Till Birnam forest come to Dunsinane."
+    },
+    {
+      "role": 0,
+      "start": 217.19,
+      "end": 218.71,
+      "text": "Aside."
+    },
+    {
+      "role": 4,
+      "start": 218.71,
+      "end": 223.7,
+      "text": "Were I from Dunsinane away and clear, Profit again should hardly draw me here."
+    },
+    {
+      "role": 0,
+      "start": 223.7,
+      "end": 225.76,
+      "text": "Exeunt."
+    }
+  ]
+}

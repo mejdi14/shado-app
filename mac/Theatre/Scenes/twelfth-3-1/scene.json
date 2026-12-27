@@ -1,0 +1,521 @@
+{
+  "id": "twelfth-3-1",
+  "title": "Olivia’s Confession",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Viola",
+    "Feste (Clown)",
+    "Sir Toby Belch",
+    "Sir Andrew",
+    "Olivia"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Elizabeth Klett",
+    "Chris Marcellus",
+    "Bruce Pirie",
+    "mb",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.46–00:08:23.66",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 486.2,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.06,
+      "text": "Olivia's garden. Enter Viola, and Clown with a tabour."
+    },
+    {
+      "role": 1,
+      "start": 5.06,
+      "end": 9.86,
+      "text": "Save thee, friend, and thy music: dost thou live by thy tabour?"
+    },
+    {
+      "role": 2,
+      "start": 9.86,
+      "end": 12.16,
+      "text": "No, sir, I live by the church."
+    },
+    {
+      "role": 1,
+      "start": 12.16,
+      "end": 14.26,
+      "text": "Art thou a churchman?"
+    },
+    {
+      "role": 2,
+      "start": 14.26,
+      "end": 20.31,
+      "text": "No such matter, sir: I do live by the church; for I do live at my house, and my house doth stand by the church."
+    },
+    {
+      "role": 1,
+      "start": 20.31,
+      "end": 29.78,
+      "text": "So thou mayst say, the king lies by a beggar, if a beggar dwell near him; or, the church stands by thy tabour, if thy tabour stand by the church."
+    },
+    {
+      "role": 2,
+      "start": 29.78,
+      "end": 38.01,
+      "text": "You have said, sir. To see this age! A sentence is but a cheveril glove to a good wit: how quickly the wrong side may be turned outward!"
+    },
+    {
+      "role": 1,
+      "start": 38.01,
+      "end": 43.5,
+      "text": "Nay, that's certain; they that dally nicely with words may quickly make them wanton."
+    },
+    {
+      "role": 2,
+      "start": 43.5,
+      "end": 46.78,
+      "text": "I would, therefore, my sister had had no name, sir."
+    },
+    {
+      "role": 1,
+      "start": 46.78,
+      "end": 47.94,
+      "text": "Why, man?"
+    },
+    {
+      "role": 2,
+      "start": 47.94,
+      "end": 56.67,
+      "text": "Why, sir, her name's a word; and to dally with that word might make my sister wanton. But indeed words are very rascals since bonds disgraced them."
+    },
+    {
+      "role": 1,
+      "start": 56.67,
+      "end": 58.19,
+      "text": "Thy reason, man?"
+    },
+    {
+      "role": 2,
+      "start": 58.19,
+      "end": 64.69,
+      "text": "Troth, sir, I can yield you none without words; and words are grown so false, I am loath to prove reason with them."
+    },
+    {
+      "role": 1,
+      "start": 64.69,
+      "end": 68.14,
+      "text": "I warrant thou art a merry fellow and carest for nothing."
+    },
+    {
+      "role": 2,
+      "start": 68.14,
+      "end": 76.84,
+      "text": "Not so, sir, I do care for something; but in my conscience, sir, I do not care for you: if that be to care for nothing, sir, I would it would make you invisible."
+    },
+    {
+      "role": 1,
+      "start": 76.84,
+      "end": 79.22,
+      "text": "Art not thou the Lady Olivia's fool?"
+    },
+    {
+      "role": 2,
+      "start": 79.22,
+      "end": 93.24,
+      "text": "No, indeed, sir; the Lady Olivia has no folly: she will keep no fool, sir, till she be married; and fools are as like husbands as pilchards are to herrings; the husband's the bigger: I am indeed not her fool, but her corrupter of words."
+    },
+    {
+      "role": 1,
+      "start": 93.24,
+      "end": 95.78,
+      "text": "I saw thee late at the Count Orsino's."
+    },
+    {
+      "role": 2,
+      "start": 95.78,
+      "end": 106.22,
+      "text": "Foolery, sir, does walk about the orb like the sun, it shines every where. I would be sorry, sir, but the fool should be as oft with your master as with my mistress: I think I saw your wisdom there."
+    },
+    {
+      "role": 1,
+      "start": 106.22,
+      "end": 112.66,
+      "text": "Nay, an thou pass upon me, I'll no more with thee. Hold, there's expenses for thee."
+    },
+    {
+      "role": 2,
+      "start": 112.66,
+      "end": 116.84,
+      "text": "Now Jove, in his next commodity of hair, send thee a beard!"
+    },
+    {
+      "role": 1,
+      "start": 116.84,
+      "end": 121.1,
+      "text": "By my troth, I'll tell thee, I am almost sick for one;"
+    },
+    {
+      "role": 0,
+      "start": 121.1,
+      "end": 122.34,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 122.34,
+      "end": 128.08,
+      "text": "though I would not have it grow on my chin. Is thy lady within?"
+    },
+    {
+      "role": 2,
+      "start": 128.08,
+      "end": 130.24,
+      "text": "Would not a pair of these have bred, sir?"
+    },
+    {
+      "role": 1,
+      "start": 130.24,
+      "end": 133.59,
+      "text": "Yes, being kept together and put to use."
+    },
+    {
+      "role": 2,
+      "start": 133.59,
+      "end": 138.3,
+      "text": "I would play Lord Pandarus of Phrygia, sir, to bring a Cressida to this Troilus."
+    },
+    {
+      "role": 1,
+      "start": 138.3,
+      "end": 141.41,
+      "text": "I understand you, sir; 'tis well begged."
+    },
+    {
+      "role": 2,
+      "start": 141.41,
+      "end": 156.48,
+      "text": "The matter, I hope, is not great, sir, begging but a beggar: Cressida was a beggar. My lady is within, sir. I will construe to them whence you come; who you are and what you would are out of my welkin, I might say 'element,' but the word is over-worn."
+    },
+    {
+      "role": 0,
+      "start": 156.48,
+      "end": 157.58,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 157.58,
+      "end": 175.6,
+      "text": "This fellow is wise enough to play the fool; And to do that well craves a kind of wit: He must observe their mood on whom he jests, The quality of persons, and the time, And, like the haggard, cheque at every feather That comes before his eye."
+    },
+    {
+      "role": 1,
+      "start": 175.6,
+      "end": 189.54,
+      "text": "This is a practise As full of labour as a wise man's art For folly that he wisely shows is fit; But wise men, folly-fall'n, quite taint their wit."
+    },
+    {
+      "role": 0,
+      "start": 189.54,
+      "end": 192.46,
+      "text": "Enter Sir Toby Belch, and Sir Andrew."
+    },
+    {
+      "role": 3,
+      "start": 192.46,
+      "end": 193.94,
+      "text": "Save you, gentleman."
+    },
+    {
+      "role": 1,
+      "start": 193.94,
+      "end": 195.02,
+      "text": "And you, sir."
+    },
+    {
+      "role": 4,
+      "start": 195.02,
+      "end": 197.88,
+      "text": "Dieu vous garde, monsieur."
+    },
+    {
+      "role": 1,
+      "start": 197.88,
+      "end": 200.28,
+      "text": "Et vous aussi; votre serviteur."
+    },
+    {
+      "role": 4,
+      "start": 200.28,
+      "end": 204.11,
+      "text": "I hope, sir, you are; and I am yours."
+    },
+    {
+      "role": 3,
+      "start": 204.11,
+      "end": 210.38,
+      "text": "Will you encounter the house? my niece is desirous you should enter, if your trade be to her."
+    },
+    {
+      "role": 1,
+      "start": 210.38,
+      "end": 214.72,
+      "text": "I am bound to your niece, sir; I mean, she is the list of my voyage."
+    },
+    {
+      "role": 3,
+      "start": 214.72,
+      "end": 217.97,
+      "text": "Taste your legs, sir; put them to motion."
+    },
+    {
+      "role": 1,
+      "start": 217.97,
+      "end": 225.04,
+      "text": "My legs do better understand me, sir, than I understand what you mean by bidding me taste my legs."
+    },
+    {
+      "role": 3,
+      "start": 225.04,
+      "end": 228.04,
+      "text": "I mean, to go, sir, to enter."
+    },
+    {
+      "role": 1,
+      "start": 228.04,
+      "end": 233.84,
+      "text": "I will answer you with gait and entrance. But we are prevented."
+    },
+    {
+      "role": 0,
+      "start": 233.84,
+      "end": 236.08,
+      "text": "Enter Olivia and Maria."
+    },
+    {
+      "role": 1,
+      "start": 236.08,
+      "end": 241.09,
+      "text": "Most excellent accomplished lady, the heavens rain odours on you!"
+    },
+    {
+      "role": 4,
+      "start": 241.09,
+      "end": 247.66,
+      "text": "That youth's a rare courtier: 'Rain odours;' well."
+    },
+    {
+      "role": 1,
+      "start": 247.66,
+      "end": 252.07,
+      "text": "My matter hath no voice, to your own most pregnant and vouchsafed ear."
+    },
+    {
+      "role": 4,
+      "start": 252.07,
+      "end": 259.26,
+      "text": "'Odours,' 'pregnant' and 'vouchsafed:' I'll get 'em all three all ready."
+    },
+    {
+      "role": 5,
+      "start": 259.26,
+      "end": 262.9,
+      "text": "Let the garden door be shut, and leave me to my hearing."
+    },
+    {
+      "role": 0,
+      "start": 262.9,
+      "end": 266.79,
+      "text": "Exeunt Sir Toby Belch, Sir Andrew, and Maria."
+    },
+    {
+      "role": 5,
+      "start": 266.79,
+      "end": 268.4,
+      "text": "Give me your hand, sir."
+    },
+    {
+      "role": 1,
+      "start": 268.4,
+      "end": 271.3,
+      "text": "My duty, madam, and most humble service."
+    },
+    {
+      "role": 5,
+      "start": 271.3,
+      "end": 272.74,
+      "text": "What is your name?"
+    },
+    {
+      "role": 1,
+      "start": 272.74,
+      "end": 276.01,
+      "text": "Cesario is your servant's name, fair princess."
+    },
+    {
+      "role": 5,
+      "start": 276.01,
+      "end": 284.71,
+      "text": "My servant, sir! 'Twas never merry world Since lowly feigning was call'd compliment: You're servant to the Count Orsino, youth."
+    },
+    {
+      "role": 1,
+      "start": 284.71,
+      "end": 292.09,
+      "text": "And he is yours, and his must needs be yours: Your servant's servant is your servant, madam."
+    },
+    {
+      "role": 5,
+      "start": 292.09,
+      "end": 298.19,
+      "text": "For him, I think not on him: for his thoughts, Would they were blanks, rather than fill'd with me!"
+    },
+    {
+      "role": 1,
+      "start": 298.19,
+      "end": 301.8,
+      "text": "Madam, I come to whet your gentle thoughts On his behalf."
+    },
+    {
+      "role": 5,
+      "start": 301.8,
+      "end": 314.36,
+      "text": "O, by your leave, I pray you, I bade you never speak again of him: But, would you undertake another suit, I had rather hear you to solicit that Than music from the spheres."
+    },
+    {
+      "role": 1,
+      "start": 314.36,
+      "end": 315.45,
+      "text": "Dear lady,--"
+    },
+    {
+      "role": 5,
+      "start": 315.45,
+      "end": 335.52,
+      "text": "Give me leave, beseech you. I did send, After the last enchantment you did here, A ring in chase of you: so did I abuse Myself, my servant and, I fear me, you: Under your hard construction must I sit, To force that on you, in a shameful cunning, Which you knew none of yours:"
+    },
+    {
+      "role": 5,
+      "start": 335.52,
+      "end": 353.07,
+      "text": "what might you think? Have you not set mine honour at the stake And baited it with all the unmuzzled thoughts That tyrannous heart can think? To one of your receiving Enough is shown: a cypress, not a bosom, Hideth my heart. So, let me hear you speak."
+    },
+    {
+      "role": 1,
+      "start": 353.07,
+      "end": 354.47,
+      "text": "I pity you."
+    },
+    {
+      "role": 5,
+      "start": 354.47,
+      "end": 355.96,
+      "text": "That's a degree to love."
+    },
+    {
+      "role": 1,
+      "start": 355.96,
+      "end": 362.52,
+      "text": "No, not a grize; for 'tis a vulgar proof, That very oft we pity enemies."
+    },
+    {
+      "role": 5,
+      "start": 362.52,
+      "end": 373.42,
+      "text": "Why, then, methinks 'tis time to smile again. O, world, how apt the poor are to be proud! If one should be a prey, how much the better To fall before the lion than the wolf!"
+    },
+    {
+      "role": 0,
+      "start": 373.42,
+      "end": 374.89,
+      "text": "Clock strikes."
+    },
+    {
+      "role": 5,
+      "start": 374.89,
+      "end": 391.02,
+      "text": "The clock upbraids me with the waste of time. Be not afraid, good youth, I will not have you: And yet, when wit and youth is come to harvest, Your were is alike to reap a proper man: There lies your way, due west."
+    },
+    {
+      "role": 1,
+      "start": 391.02,
+      "end": 401.0,
+      "text": "Then westward-ho! Grace and good disposition Attend your ladyship! You'll nothing, madam, to my lord by me?"
+    },
+    {
+      "role": 5,
+      "start": 401.0,
+      "end": 406.04,
+      "text": "Stay: I prithee, tell me what thou thinkest of me."
+    },
+    {
+      "role": 1,
+      "start": 406.04,
+      "end": 409.28,
+      "text": "That you do think you are not what you are."
+    },
+    {
+      "role": 5,
+      "start": 409.28,
+      "end": 411.4,
+      "text": "If I think so, I think the same of you."
+    },
+    {
+      "role": 1,
+      "start": 411.4,
+      "end": 414.18,
+      "text": "Then think you right: I am not what I am."
+    },
+    {
+      "role": 5,
+      "start": 414.18,
+      "end": 416.35,
+      "text": "I would you were as I would have you be!"
+    },
+    {
+      "role": 1,
+      "start": 416.35,
+      "end": 421.38,
+      "text": "Would it be better, madam, than I am? I wish it might, for now I am your fool."
+    },
+    {
+      "role": 5,
+      "start": 421.38,
+      "end": 432.72,
+      "text": "O, what a deal of scorn looks beautiful In the contempt and anger of his lip! A murderous guilt shows not itself more soon Than love that would seem hid: love's night is noon."
+    },
+    {
+      "role": 5,
+      "start": 432.72,
+      "end": 446.33,
+      "text": "Cesario, by the roses of the spring, By maidhood, honour, truth and every thing, I love thee so, that, maugre all thy pride, Nor wit nor reason can my passion hide."
+    },
+    {
+      "role": 5,
+      "start": 446.33,
+      "end": 459.75,
+      "text": "Do not extort thy reasons from this clause, For that I woo, thou therefore hast no cause, But rather reason thus with reason fetter, Love sought is good, but given unsought better."
+    },
+    {
+      "role": 1,
+      "start": 459.75,
+      "end": 477.79,
+      "text": "By innocence I swear, and by my youth I have one heart, one bosom and one truth, And that no woman has; nor never none Shall mistress be of it, save I alone. And so adieu, good madam: never more Will I my master's tears to you deplore."
+    },
+    {
+      "role": 5,
+      "start": 477.79,
+      "end": 484.55,
+      "text": "Yet come again; for thou perhaps mayst move That heart, which now abhors, to like his love."
+    },
+    {
+      "role": 0,
+      "start": 484.55,
+      "end": 486.2,
+      "text": "Exeunt."
+    }
+  ]
+}

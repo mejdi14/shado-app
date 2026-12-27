@@ -1,0 +1,495 @@
+{
+  "id": "macbeth-4-1",
+  "title": "The Apparitions",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "First Witch",
+    "Second Witch",
+    "Third Witch",
+    "All",
+    "Hecate",
+    "Macbeth",
+    "First Apparition",
+    "Second Apparition",
+    "Third Apparition",
+    "Lennox"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Jennifer Stearns",
+    "Kristin Hughes",
+    "Charlene V. Smith",
+    "LibriVox cast",
+    "Ruth Golding",
+    "Mark F. Smith",
+    "David Lawrence",
+    "Annoying Twit",
+    "Fionn Jameson",
+    "Mirza"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.26–00:09:36.92",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 559.66,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.93,
+      "text": "A cavern. In the middle, a boiling cauldron. Thunder. Enter the three Witches."
+    },
+    {
+      "role": 1,
+      "start": 6.93,
+      "end": 9.53,
+      "text": "Thrice the brinded cat hath mew'd."
+    },
+    {
+      "role": 2,
+      "start": 9.53,
+      "end": 12.52,
+      "text": "Thrice and once the hedge-pig whined."
+    },
+    {
+      "role": 3,
+      "start": 12.52,
+      "end": 15.83,
+      "text": "Harpier cries 'Tis time, 'tis time."
+    },
+    {
+      "role": 1,
+      "start": 15.83,
+      "end": 29.16,
+      "text": "Round about the cauldron go; In the poison'd entrails throw. Toad, that under cold stone Days and nights has thirty-one Swelter'd venom sleeping got, Boil thou first i' the charmed pot."
+    },
+    {
+      "role": 4,
+      "start": 29.16,
+      "end": 35.04,
+      "text": "Double, double toil and trouble; Fire burn, and cauldron bubble."
+    },
+    {
+      "role": 2,
+      "start": 35.04,
+      "end": 58.96,
+      "text": "Fillet of a fenny snake, In the cauldron boil and bake; Eye of newt and toe of frog, Wool of bat and tongue of dog, Adder's fork and blind-worm's sting, Lizard's leg and owlet's wing, For a charm of powerful trouble, Like a hell-broth boil and bubble."
+    },
+    {
+      "role": 4,
+      "start": 58.96,
+      "end": 65.37,
+      "text": "Double, double toil and trouble; Fire burn and cauldron bubble."
+    },
+    {
+      "role": 3,
+      "start": 65.37,
+      "end": 80.16,
+      "text": "Scale of dragon, tooth of wolf, Witches' mummy, maw and gulf Of the ravin'd salt-sea shark, Root of hemlock digg'd i' the dark, Liver of blaspheming Jew, Gall of goat, and slips of yew Silver'd in the moon's eclipse,"
+    },
+    {
+      "role": 3,
+      "start": 80.16,
+      "end": 93.62,
+      "text": "Nose of Turk and Tartar's lips, Finger of birth-strangled babe Ditch-deliver'd by a drab, Make the gruel thick and slab: Add thereto a tiger's chaudron, For the ingredients of our cauldron."
+    },
+    {
+      "role": 4,
+      "start": 93.62,
+      "end": 99.73,
+      "text": "Double, double toil and trouble; Fire burn and cauldron bubble."
+    },
+    {
+      "role": 2,
+      "start": 99.73,
+      "end": 105.76,
+      "text": "Cool it with a baboon's blood, Then the charm is firm and good."
+    },
+    {
+      "role": 0,
+      "start": 105.76,
+      "end": 108.83,
+      "text": "Enter Hecate to the other three Witches."
+    },
+    {
+      "role": 5,
+      "start": 108.83,
+      "end": 126.68,
+      "text": "O well done! I commend your pains; And every one shall share i' the gains; And now about the cauldron sing, Live elves and fairies in a ring, Enchanting all that you put in."
+    },
+    {
+      "role": 0,
+      "start": 126.68,
+      "end": 132.45,
+      "text": "Music and a song: 'Black spirits,' &c. Hecate retires."
+    },
+    {
+      "role": 2,
+      "start": 132.45,
+      "end": 140.47,
+      "text": "By the pricking of my thumbs, Something wicked this way comes. Open, locks, Whoever knocks!"
+    },
+    {
+      "role": 0,
+      "start": 140.47,
+      "end": 141.76,
+      "text": "Enter Macbeth."
+    },
+    {
+      "role": 6,
+      "start": 141.76,
+      "end": 146.87,
+      "text": "How now, you secret, black, and midnight hags! What is't you do?"
+    },
+    {
+      "role": 4,
+      "start": 146.87,
+      "end": 149.26,
+      "text": "A deed without a name."
+    },
+    {
+      "role": 6,
+      "start": 149.26,
+      "end": 167.3,
+      "text": "I conjure you, by that which you profess, Howe'er you come to know it, answer me: Though you untie the winds and let them fight Against the churches; though the yesty waves Confound and swallow navigation up; Though bladed corn be lodged and trees blown down;"
+    },
+    {
+      "role": 6,
+      "start": 167.3,
+      "end": 184.06,
+      "text": "Though castles topple on their warders' heads; Though palaces and pyramids do slope Their heads to their foundations; though the treasure Of nature's germens tumble all together, Even till destruction sicken; answer me To what I ask you."
+    },
+    {
+      "role": 1,
+      "start": 184.06,
+      "end": 185.47,
+      "text": "Speak."
+    },
+    {
+      "role": 2,
+      "start": 185.47,
+      "end": 187.08,
+      "text": "Demand."
+    },
+    {
+      "role": 3,
+      "start": 187.08,
+      "end": 189.38,
+      "text": "We'll answer."
+    },
+    {
+      "role": 1,
+      "start": 189.38,
+      "end": 194.07,
+      "text": "Say, if thou'dst rather hear it from our mouths, Or from our masters?"
+    },
+    {
+      "role": 6,
+      "start": 194.07,
+      "end": 196.69,
+      "text": "Call 'em; let me see 'em."
+    },
+    {
+      "role": 1,
+      "start": 196.69,
+      "end": 205.84,
+      "text": "Pour in sow's blood, that hath eaten Her nine farrow; grease that's sweaten From the murderer's gibbet throw Into the flame."
+    },
+    {
+      "role": 4,
+      "start": 205.84,
+      "end": 211.48,
+      "text": "Come, high or low; Thyself and office deftly show!"
+    },
+    {
+      "role": 0,
+      "start": 211.48,
+      "end": 215.7,
+      "text": "Thunder. First Apparition: an armed Head."
+    },
+    {
+      "role": 6,
+      "start": 215.7,
+      "end": 218.76,
+      "text": "Tell me, thou unknown power,--"
+    },
+    {
+      "role": 1,
+      "start": 218.76,
+      "end": 223.42,
+      "text": "He knows thy thought: Hear his speech, but say thou nought."
+    },
+    {
+      "role": 7,
+      "start": 223.42,
+      "end": 238.52,
+      "text": "Macbeth! Macbeth! Macbeth! beware Macduff; Beware the thane of Fife. Dismiss me. Enough."
+    },
+    {
+      "role": 0,
+      "start": 238.52,
+      "end": 240.26,
+      "text": "Descends."
+    },
+    {
+      "role": 6,
+      "start": 240.26,
+      "end": 249.02,
+      "text": "Whate'er thou art, for thy good caution, thanks; Thou hast harp'd my fear aright: but one word more,--"
+    },
+    {
+      "role": 1,
+      "start": 249.02,
+      "end": 253.97,
+      "text": "He will not be commanded: here's another, More potent than the first."
+    },
+    {
+      "role": 0,
+      "start": 253.97,
+      "end": 258.3,
+      "text": "Thunder. Second Apparition: A bloody Child."
+    },
+    {
+      "role": 8,
+      "start": 258.3,
+      "end": 263.45,
+      "text": "Macbeth! Macbeth! Macbeth!"
+    },
+    {
+      "role": 6,
+      "start": 263.45,
+      "end": 266.78,
+      "text": "Had I three ears, I'ld hear thee."
+    },
+    {
+      "role": 8,
+      "start": 266.78,
+      "end": 280.76,
+      "text": "Be bloody, bold, and resolute; laugh to scorn The power of man, for none of woman born Shall harm Macbeth."
+    },
+    {
+      "role": 0,
+      "start": 280.76,
+      "end": 282.57,
+      "text": "Descends."
+    },
+    {
+      "role": 6,
+      "start": 282.57,
+      "end": 298.78,
+      "text": "Then live, Macduff: what need I fear of thee? But yet I'll make assurance double sure, And take a bond of fate: thou shalt not live; That I may tell pale-hearted fear it lies, And sleep in spite of thunder."
+    },
+    {
+      "role": 0,
+      "start": 298.78,
+      "end": 304.68,
+      "text": "Thunder. Third Apparition: a Child crowned, with a tree in his hand."
+    },
+    {
+      "role": 6,
+      "start": 304.68,
+      "end": 312.6,
+      "text": "What is this That rises like the issue of a king, And wears upon his baby-brow the round And top of sovereignty?"
+    },
+    {
+      "role": 4,
+      "start": 312.6,
+      "end": 315.78,
+      "text": "Listen, but speak not to't."
+    },
+    {
+      "role": 9,
+      "start": 315.78,
+      "end": 329.52,
+      "text": "Be lion-mettled, proud; and take no care Who chafes, who frets, or where conspirers are: Macbeth shall never vanquish'd be until Great Birnam wood to high Dunsinane hill Shall come against him."
+    },
+    {
+      "role": 0,
+      "start": 329.52,
+      "end": 331.0,
+      "text": "Descends."
+    },
+    {
+      "role": 6,
+      "start": 331.0,
+      "end": 351.98,
+      "text": "That will never be Who can impress the forest, bid the tree Unfix his earth-bound root? Sweet bodements! good! Rebellion's head, rise never till the wood Of Birnam rise, and our high-placed Macbeth Shall live the lease of nature, pay his breath To time and mortal custom."
+    },
+    {
+      "role": 6,
+      "start": 351.98,
+      "end": 361.77,
+      "text": "Yet my heart Throbs to know one thing: tell me, if your art Can tell so much: shall Banquo's issue ever Reign in this kingdom?"
+    },
+    {
+      "role": 4,
+      "start": 361.77,
+      "end": 364.75,
+      "text": "Seek to know no more."
+    },
+    {
+      "role": 6,
+      "start": 364.75,
+      "end": 376.54,
+      "text": "I will be satisfied: deny me this, And an eternal curse fall on you! Let me know. Why sinks that cauldron? and what noise is this?"
+    },
+    {
+      "role": 0,
+      "start": 376.54,
+      "end": 378.22,
+      "text": "Hautboys."
+    },
+    {
+      "role": 1,
+      "start": 378.22,
+      "end": 379.7,
+      "text": "Show!"
+    },
+    {
+      "role": 2,
+      "start": 379.7,
+      "end": 381.3,
+      "text": "Show!"
+    },
+    {
+      "role": 3,
+      "start": 381.3,
+      "end": 382.84,
+      "text": "Show!"
+    },
+    {
+      "role": 4,
+      "start": 382.84,
+      "end": 390.04,
+      "text": "Show his eyes, and grieve his heart; Come like shadows, so depart!"
+    },
+    {
+      "role": 0,
+      "start": 390.04,
+      "end": 396.6,
+      "text": "A show of Eight Kings, the last with a glass in his hand; Ghost Of Banquo following."
+    },
+    {
+      "role": 6,
+      "start": 396.6,
+      "end": 420.06,
+      "text": "Thou art too like the spirit of Banquo: down! Thy crown does sear mine eye-balls. And thy hair, Thou other gold-bound brow, is like the first. A third is like the former. Filthy hags! Why do you show me this? A fourth! Start, eyes! What, will the line stretch out to the crack of doom?"
+    },
+    {
+      "role": 6,
+      "start": 420.06,
+      "end": 443.99,
+      "text": "Another yet! A seventh! I'll see no more: And yet the eighth appears, who bears a glass Which shows me many more; and some I see That two-fold balls and treble scepters carry: Horrible sight! Now, I see, 'tis true; For the blood-bolter'd Banquo smiles upon me, And points at them for his."
+    },
+    {
+      "role": 0,
+      "start": 443.99,
+      "end": 446.26,
+      "text": "Apparitions vanish."
+    },
+    {
+      "role": 6,
+      "start": 446.26,
+      "end": 449.34,
+      "text": "What, is this so?"
+    },
+    {
+      "role": 1,
+      "start": 449.34,
+      "end": 468.95,
+      "text": "Ay, sir, all this is so: but why Stands Macbeth thus amazedly? Come, sisters, cheer we up his sprites, And show the best of our delights: I'll charm the air to give a sound, While you perform your antic round: That this great king may kindly say, Our duties did his welcome pay."
+    },
+    {
+      "role": 0,
+      "start": 468.95,
+      "end": 473.63,
+      "text": "Music. The witches dance and then vanish, with Hecate."
+    },
+    {
+      "role": 6,
+      "start": 473.63,
+      "end": 483.56,
+      "text": "Where are they? Gone? Let this pernicious hour Stand aye accursed in the calendar! Come in, without there!"
+    },
+    {
+      "role": 0,
+      "start": 483.56,
+      "end": 485.8,
+      "text": "Enter Lennox."
+    },
+    {
+      "role": 10,
+      "start": 485.8,
+      "end": 488.36,
+      "text": "What's your grace's will?"
+    },
+    {
+      "role": 6,
+      "start": 488.36,
+      "end": 490.58,
+      "text": "Saw you the weird sisters?"
+    },
+    {
+      "role": 10,
+      "start": 490.58,
+      "end": 492.08,
+      "text": "No, my lord."
+    },
+    {
+      "role": 6,
+      "start": 492.08,
+      "end": 494.12,
+      "text": "Came they not by you?"
+    },
+    {
+      "role": 10,
+      "start": 494.12,
+      "end": 496.3,
+      "text": "No, indeed, my lord."
+    },
+    {
+      "role": 6,
+      "start": 496.3,
+      "end": 505.64,
+      "text": "Infected be the air whereon they ride; And damn'd all those that trust them! I did hear The galloping of horse: who was't came by?"
+    },
+    {
+      "role": 10,
+      "start": 505.64,
+      "end": 511.0,
+      "text": "'Tis two or three, my lord, that bring you word Macduff is fled to England."
+    },
+    {
+      "role": 6,
+      "start": 511.0,
+      "end": 512.96,
+      "text": "Fled to England!"
+    },
+    {
+      "role": 10,
+      "start": 512.96,
+      "end": 515.07,
+      "text": "Ay, my good lord."
+    },
+    {
+      "role": 6,
+      "start": 515.07,
+      "end": 536.95,
+      "text": "Time, thou anticipatest my dread exploits: The flighty purpose never is o'ertook Unless the deed go with it; from this moment The very firstlings of my heart shall be The firstlings of my hand. And even now, To crown my thoughts with acts, be it thought and done: The castle of Macduff I will surprise;"
+    },
+    {
+      "role": 6,
+      "start": 536.95,
+      "end": 557.55,
+      "text": "Seize upon Fife; give to the edge o' the sword His wife, his babes, and all unfortunate souls That trace him in his line. No boasting like a fool; This deed I'll do before this purpose cool. But no more sights!--Where are these gentlemen? Come, bring me where they are."
+    },
+    {
+      "role": 0,
+      "start": 557.55,
+      "end": 559.66,
+      "text": "Exeunt."
+    }
+  ]
+}

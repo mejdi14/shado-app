@@ -1,0 +1,127 @@
+{
+  "id": "hamlet-4-6",
+  "title": "A Letter for Horatio",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene VI",
+  "roles": [
+    "Narrator",
+    "Horatio",
+    "Servant",
+    "First Sailor"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Robert Hoffman",
+    "Algy Pug",
+    "Ric F"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:25:45.24–00:27:33.13",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 107.89,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.94,
+      "text": "Another room in the castle. Enter Horatio and a Servant."
+    },
+    {
+      "role": 1,
+      "start": 5.94,
+      "end": 8.19,
+      "text": "What are they that would speak with me?"
+    },
+    {
+      "role": 2,
+      "start": 8.19,
+      "end": 12.2,
+      "text": "Sailors, sir: they say they have letters for you."
+    },
+    {
+      "role": 1,
+      "start": 12.2,
+      "end": 13.64,
+      "text": "Let them come in."
+    },
+    {
+      "role": 0,
+      "start": 13.64,
+      "end": 15.4,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 1,
+      "start": 15.4,
+      "end": 20.38,
+      "text": "I do not know from what part of the world I should be greeted, if not from Lord Hamlet."
+    },
+    {
+      "role": 0,
+      "start": 20.38,
+      "end": 22.3,
+      "text": "Enter Sailors."
+    },
+    {
+      "role": 3,
+      "start": 22.3,
+      "end": 24.03,
+      "text": "God bless you, sir."
+    },
+    {
+      "role": 1,
+      "start": 24.03,
+      "end": 25.82,
+      "text": "Let him bless thee too."
+    },
+    {
+      "role": 3,
+      "start": 25.82,
+      "end": 38.7,
+      "text": "He shall, sir, an't please him. There's a letter for you, sir; it comes from the ambassador that was bound for England; if your name be Horatio, as I am let to know it is."
+    },
+    {
+      "role": 0,
+      "start": 38.7,
+      "end": 39.85,
+      "text": "Reads."
+    },
+    {
+      "role": 1,
+      "start": 39.85,
+      "end": 55.03,
+      "text": "'Horatio, when thou shalt have overlooked this, give these fellows some means to the king: they have letters for him. Ere we were two days old at sea, a pirate of very warlike appointment gave us chase."
+    },
+    {
+      "role": 1,
+      "start": 55.03,
+      "end": 66.02,
+      "text": "Finding ourselves too slow of sail, we put on a compelled valour, and in the grapple I boarded them: on the instant they got clear of our ship; so I alone became their prisoner."
+    },
+    {
+      "role": 1,
+      "start": 66.02,
+      "end": 79.26,
+      "text": "They have dealt with me like thieves of mercy: but they knew what they did; I am to do a good turn for them. Let the king have the letters I have sent; and repair thou to me with as much speed as thou wouldst fly death."
+    },
+    {
+      "role": 1,
+      "start": 79.26,
+      "end": 96.71,
+      "text": "I have words to speak in thine ear will make thee dumb; yet are they much too light for the bore of the matter. These good fellows will bring thee where I am. Rosencrantz and Guildenstern hold their course for England: of them I have much to tell thee. Farewell."
+    },
+    {
+      "role": 1,
+      "start": 96.71,
+      "end": 106.54,
+      "text": "'He that thou knowest thine, HAMLET.' Come, I will make you way for these your letters; And do't the speedier, that you may direct me To him from whom you brought them."
+    },
+    {
+      "role": 0,
+      "start": 106.54,
+      "end": 107.89,
+      "text": "Exeunt."
+    }
+  ]
+}

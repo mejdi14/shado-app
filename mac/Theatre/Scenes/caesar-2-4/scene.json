@@ -1,0 +1,181 @@
+{
+  "id": "caesar-2-4",
+  "title": "Portia and the Soothsayer",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Portia",
+    "Lucius",
+    "Soothsayer"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Abigail Bartels",
+    "MGVestal",
+    "Availle"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:29:38.08–00:32:10.42",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 152.34,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.87,
+      "text": "Another part of the same street, before the house of Brutus. Enter Portia and Lucius."
+    },
+    {
+      "role": 1,
+      "start": 6.87,
+      "end": 16.24,
+      "text": "I prithee, boy, run to the senate-house; Stay not to answer me, but get thee gone: Why dost thou stay?"
+    },
+    {
+      "role": 2,
+      "start": 16.24,
+      "end": 18.01,
+      "text": "To know my errand, madam."
+    },
+    {
+      "role": 1,
+      "start": 18.01,
+      "end": 29.68,
+      "text": "I would have had thee there, and here again, Ere I can tell thee what thou shouldst do there. O constancy, be strong upon my side, Set a huge mountain 'tween my heart and tongue!"
+    },
+    {
+      "role": 1,
+      "start": 29.68,
+      "end": 37.24,
+      "text": "I have a man's mind, but a woman's might. How hard it is for women to keep counsel! Art thou here yet?"
+    },
+    {
+      "role": 2,
+      "start": 37.24,
+      "end": 42.62,
+      "text": "Madam, what should I do? Run to the Capitol, and nothing else? And so return to you, and nothing else?"
+    },
+    {
+      "role": 1,
+      "start": 42.62,
+      "end": 57.3,
+      "text": "Yes, bring me word, boy, if thy lord look well, For he went sickly forth: and take good note What Caesar doth, what suitors press to him. Hark, boy! what noise is that?"
+    },
+    {
+      "role": 2,
+      "start": 57.3,
+      "end": 58.63,
+      "text": "I hear none, madam."
+    },
+    {
+      "role": 1,
+      "start": 58.63,
+      "end": 66.38,
+      "text": "Prithee, listen well; I heard a bustling rumour, like a fray, And the wind brings it from the Capitol."
+    },
+    {
+      "role": 2,
+      "start": 66.38,
+      "end": 68.74,
+      "text": "Sooth, madam, I hear nothing."
+    },
+    {
+      "role": 0,
+      "start": 68.74,
+      "end": 70.53,
+      "text": "Enter the Soothsayer."
+    },
+    {
+      "role": 1,
+      "start": 70.53,
+      "end": 73.72,
+      "text": "Come hither, fellow: which way hast thou been?"
+    },
+    {
+      "role": 3,
+      "start": 73.72,
+      "end": 76.1,
+      "text": "At mine own house, good lady."
+    },
+    {
+      "role": 1,
+      "start": 76.1,
+      "end": 77.83,
+      "text": "What is't o'clock?"
+    },
+    {
+      "role": 3,
+      "start": 77.83,
+      "end": 80.41,
+      "text": "About the ninth hour, lady."
+    },
+    {
+      "role": 1,
+      "start": 80.41,
+      "end": 82.95,
+      "text": "Is Caesar yet gone to the Capitol?"
+    },
+    {
+      "role": 3,
+      "start": 82.95,
+      "end": 89.01,
+      "text": "Madam, not yet: I go to take my stand, To see him pass on to the Capitol."
+    },
+    {
+      "role": 1,
+      "start": 89.01,
+      "end": 92.28,
+      "text": "Thou hast some suit to Caesar, hast thou not?"
+    },
+    {
+      "role": 3,
+      "start": 92.28,
+      "end": 100.33,
+      "text": "That I have, lady: if it will please Caesar To be so good to Caesar as to hear me, I shall beseech him to befriend himself."
+    },
+    {
+      "role": 1,
+      "start": 100.33,
+      "end": 104.4,
+      "text": "Why, know'st thou any harm's intended towards him?"
+    },
+    {
+      "role": 3,
+      "start": 104.4,
+      "end": 109.72,
+      "text": "None that I know will be, much that I fear may chance. Good morrow to you."
+    },
+    {
+      "role": 3,
+      "start": 109.72,
+      "end": 126.75,
+      "text": "Here the street is narrow: The throng that follows Caesar at the heels, Of senators, of praetors, common suitors, Will crowd a feeble man almost to death: I'll get me to a place more void, and there Speak to great Caesar as he comes along."
+    },
+    {
+      "role": 0,
+      "start": 126.75,
+      "end": 128.06,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 128.06,
+      "end": 143.01,
+      "text": "I must go in. Ay me, how weak a thing The heart of woman is! O Brutus, The heavens speed thee in thine enterprise! Sure, the boy heard me: Brutus hath a suit That Caesar will not grant. O, I grow faint."
+    },
+    {
+      "role": 1,
+      "start": 143.01,
+      "end": 150.21,
+      "text": "Run, Lucius, and commend me to my lord; Say I am merry: come to me again, And bring me word what he doth say to thee."
+    },
+    {
+      "role": 0,
+      "start": 150.21,
+      "end": 152.34,
+      "text": "Exeunt severally."
+    }
+  ]
+}

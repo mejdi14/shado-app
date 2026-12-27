@@ -1,0 +1,429 @@
+{
+  "id": "romeo-4-5",
+  "title": "The Nurse Finds Juliet",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene V",
+  "roles": [
+    "Narrator",
+    "Nurse",
+    "Lady Capulet",
+    "Capulet",
+    "Friar Laurence",
+    "Paris",
+    "First Musician",
+    "Peter",
+    "Second Musician",
+    "Musician",
+    "Third Musician"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Arielle Lipshaw",
+    "Elizabeth Klett",
+    "John Trevithick",
+    "Denny Sayers",
+    "Libby Gohn",
+    "Beth Thomas",
+    "ToddHW",
+    "Wupperhippo",
+    "LibriVox cast",
+    "J.J. Wazman"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:16:53.98–00:26:50.80",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 596.82,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.07,
+      "text": "Juliet's chamber. Enter Nurse."
+    },
+    {
+      "role": 1,
+      "start": 3.07,
+      "end": 18.01,
+      "text": "Mistress! what, mistress! Juliet! fast, I warrant her, she: Why, lamb! why, lady! fie, you slug-a-bed! Why, love, I say! madam! sweet-heart! why, bride!"
+    },
+    {
+      "role": 1,
+      "start": 18.01,
+      "end": 27.92,
+      "text": "What, not a word? you take your pennyworths now; Sleep for a week; for the next night, I warrant, The County Paris hath set up his rest, That you shall rest but little."
+    },
+    {
+      "role": 1,
+      "start": 27.92,
+      "end": 42.63,
+      "text": "God forgive me, Marry, and amen, how sound is she asleep! I must needs wake her. Madam, madam, madam! Ay, let the county take you in your bed; He'll fright you up, i' faith. Will it not be?"
+    },
+    {
+      "role": 0,
+      "start": 42.63,
+      "end": 44.58,
+      "text": "Undraws the curtains."
+    },
+    {
+      "role": 1,
+      "start": 44.58,
+      "end": 64.15,
+      "text": "What, dress'd! and in your clothes! and down again! I must needs wake you; Lady! lady! lady! Alas, alas! Help, help! my lady's dead! O, well-a-day, that ever I was born! Some aqua vitae, ho! My lord! my lady!"
+    },
+    {
+      "role": 0,
+      "start": 64.15,
+      "end": 66.42,
+      "text": "Enter Lady Capulet."
+    },
+    {
+      "role": 2,
+      "start": 66.42,
+      "end": 69.14,
+      "text": "What noise is here?"
+    },
+    {
+      "role": 1,
+      "start": 69.14,
+      "end": 72.61,
+      "text": "O lamentable day!"
+    },
+    {
+      "role": 2,
+      "start": 72.61,
+      "end": 74.55,
+      "text": "What is the matter?"
+    },
+    {
+      "role": 1,
+      "start": 74.55,
+      "end": 78.36,
+      "text": "Look, look! O heavy day!"
+    },
+    {
+      "role": 2,
+      "start": 78.36,
+      "end": 92.59,
+      "text": "O me, O me! My child, my only life, Revive, look up, or I will die with thee! Help, help! Call help."
+    },
+    {
+      "role": 0,
+      "start": 92.59,
+      "end": 94.86,
+      "text": "Enter Capulet."
+    },
+    {
+      "role": 3,
+      "start": 94.86,
+      "end": 100.2,
+      "text": "For shame, bring Juliet forth; her lord is come."
+    },
+    {
+      "role": 1,
+      "start": 100.2,
+      "end": 105.56,
+      "text": "She's dead, deceased, she's dead; alack the day!"
+    },
+    {
+      "role": 2,
+      "start": 105.56,
+      "end": 111.42,
+      "text": "Alack the day, she's dead, she's dead, she's dead!"
+    },
+    {
+      "role": 3,
+      "start": 111.42,
+      "end": 132.53,
+      "text": "Ha! let me see her: out, alas! she's cold: Her blood is settled, and her joints are stiff; Life and these lips have long been separated: Death lies on her like an untimely frost Upon the sweetest flower of all the field."
+    },
+    {
+      "role": 1,
+      "start": 132.53,
+      "end": 135.64,
+      "text": "O lamentable day!"
+    },
+    {
+      "role": 2,
+      "start": 135.64,
+      "end": 138.34,
+      "text": "O woful time!"
+    },
+    {
+      "role": 3,
+      "start": 138.34,
+      "end": 148.29,
+      "text": "Death, that hath ta'en her hence to make me wail, Ties up my tongue, and will not let me speak."
+    },
+    {
+      "role": 0,
+      "start": 148.29,
+      "end": 152.38,
+      "text": "Enter Friar Laurence and Paris, with Musicians."
+    },
+    {
+      "role": 4,
+      "start": 152.38,
+      "end": 158.34,
+      "text": "Come, is the bride ready to go to church?"
+    },
+    {
+      "role": 3,
+      "start": 158.34,
+      "end": 192.77,
+      "text": "Ready to go, but never to return. O son! the night before thy wedding-day Hath Death lain with thy wife. There she lies, Flower as she was, deflowered by him. Death is my son-in-law, Death is my heir; My daughter he hath wedded: I will die, And leave him all; life, living, all is Death's."
+    },
+    {
+      "role": 5,
+      "start": 192.77,
+      "end": 199.44,
+      "text": "Have I thought long to see this morning's face, And doth it give me such a sight as this?"
+    },
+    {
+      "role": 2,
+      "start": 199.44,
+      "end": 221.8,
+      "text": "Accursed, unhappy, wretched, hateful day! Most miserable hour that e'er time saw In lasting labour of his pilgrimage! But one, poor one, one poor and loving child, But one thing to rejoice and solace in, And cruel death hath catch'd it from my sight!"
+    },
+    {
+      "role": 1,
+      "start": 221.8,
+      "end": 244.04,
+      "text": "O woe! O woful, woful, woful day! Most lamentable day, most woful day, That ever, ever, I did yet behold! O day! O day! O day! O hateful day! Never was seen so black a day as this: O woful day, O woful day!"
+    },
+    {
+      "role": 5,
+      "start": 244.04,
+      "end": 259.64,
+      "text": "Beguiled, divorced, wronged, spited, slain! Most detestable death, by thee beguil'd, By cruel cruel thee quite overthrown! O love! O life! not life, but love in death!"
+    },
+    {
+      "role": 3,
+      "start": 259.64,
+      "end": 288.98,
+      "text": "Despised, distressed, hated, martyr'd, kill'd! Uncomfortable time, why camest thou now To murder, murder our solemnity? O child! O child! my soul, and not my child! Dead art thou! Alack! my child is dead; And with my child my joys are buried."
+    },
+    {
+      "role": 4,
+      "start": 288.98,
+      "end": 316.88,
+      "text": "Peace, ho, for shame! confusion's cure lives not In these confusions. Heaven and yourself Had part in this fair maid; now heaven hath all, And all the better is it for the maid: Your part in her you could not keep from death, But heaven keeps his part in eternal life."
+    },
+    {
+      "role": 4,
+      "start": 316.88,
+      "end": 334.22,
+      "text": "The most you sought was her promotion; For 'twas your heaven she should be advanced: And weep ye now, seeing she is advanced Above the clouds, as high as heaven itself?"
+    },
+    {
+      "role": 4,
+      "start": 334.22,
+      "end": 354.44,
+      "text": "O, in this love, you love your child so ill, That you run mad, seeing that she is well: She's not well married that lives married long; But she's best married that dies married young."
+    },
+    {
+      "role": 4,
+      "start": 354.44,
+      "end": 381.7,
+      "text": "Dry up your tears, and stick your rosemary On this fair corse; and, as the custom is, In all her best array bear her to church: For though fond nature bids us an lament, Yet nature's tears are reason's merriment."
+    },
+    {
+      "role": 3,
+      "start": 381.7,
+      "end": 408.46,
+      "text": "All things that we ordained festival, Turn from their office to black funeral; Our instruments to melancholy bells, Our wedding cheer to a sad burial feast, Our solemn hymns to sullen dirges change, Our bridal flowers serve for a buried corse, And all things change them to the contrary."
+    },
+    {
+      "role": 4,
+      "start": 408.46,
+      "end": 436.08,
+      "text": "Sir, go you in; and, madam, go with him; And go, Sir Paris; every one prepare To follow this fair corse unto her grave: The heavens do lour upon you for some ill; Move them no more by crossing their high will."
+    },
+    {
+      "role": 0,
+      "start": 436.08,
+      "end": 441.24,
+      "text": "Exeunt Capulet, Lady Capulet, Paris, and Friar Laurence."
+    },
+    {
+      "role": 6,
+      "start": 441.24,
+      "end": 444.69,
+      "text": "Faith, we may put up our pipes, and be gone."
+    },
+    {
+      "role": 1,
+      "start": 444.69,
+      "end": 451.34,
+      "text": "Honest goodfellows, ah, put up, put up; For, well you know, this is a pitiful case."
+    },
+    {
+      "role": 0,
+      "start": 451.34,
+      "end": 452.94,
+      "text": "Exit."
+    },
+    {
+      "role": 6,
+      "start": 452.94,
+      "end": 456.36,
+      "text": "Ay, by my troth, the case may be amended."
+    },
+    {
+      "role": 0,
+      "start": 456.36,
+      "end": 458.22,
+      "text": "Enter Peter."
+    },
+    {
+      "role": 7,
+      "start": 458.22,
+      "end": 469.62,
+      "text": "Musicians, O, musicians, 'Heart's ease, Heart's ease:' O, an you will have me live, play 'Heart's ease.'"
+    },
+    {
+      "role": 6,
+      "start": 469.62,
+      "end": 471.82,
+      "text": "Why 'Heart's ease?'"
+    },
+    {
+      "role": 7,
+      "start": 471.82,
+      "end": 481.06,
+      "text": "O, musicians, because my heart itself plays 'My heart is full of woe:' O, play me some merry dump, to comfort me."
+    },
+    {
+      "role": 6,
+      "start": 481.06,
+      "end": 483.97,
+      "text": "Not a dump we; 'tis no time to play now."
+    },
+    {
+      "role": 7,
+      "start": 483.97,
+      "end": 486.26,
+      "text": "You will not, then?"
+    },
+    {
+      "role": 6,
+      "start": 486.26,
+      "end": 487.6,
+      "text": "No."
+    },
+    {
+      "role": 7,
+      "start": 487.6,
+      "end": 490.36,
+      "text": "I will then give it you soundly."
+    },
+    {
+      "role": 6,
+      "start": 490.36,
+      "end": 491.98,
+      "text": "What will you give us?"
+    },
+    {
+      "role": 7,
+      "start": 491.98,
+      "end": 497.58,
+      "text": "No money, on my faith, but the gleek; I will give you the minstrel."
+    },
+    {
+      "role": 6,
+      "start": 497.58,
+      "end": 500.22,
+      "text": "Then I will give you the serving-creature."
+    },
+    {
+      "role": 7,
+      "start": 500.22,
+      "end": 510.39,
+      "text": "Then will I lay the serving-creature's dagger on your pate. I will carry no crotchets: I'll re you, I'll fa you; do you note me?"
+    },
+    {
+      "role": 6,
+      "start": 510.39,
+      "end": 514.2,
+      "text": "An you re us and fa us, you note us."
+    },
+    {
+      "role": 8,
+      "start": 514.2,
+      "end": 518.4,
+      "text": "Pray you, put up your dagger, and put out your wit."
+    },
+    {
+      "role": 7,
+      "start": 518.4,
+      "end": 525.28,
+      "text": "Then have at you with my wit! I will dry-beat you with an iron wit, and put up my iron dagger."
+    },
+    {
+      "role": 7,
+      "start": 525.28,
+      "end": 544.04,
+      "text": "Answer me like men: 'When griping grief the heart doth wound, And doleful dumps the mind oppress, Then music with her silver sound'-- why 'silver sound'? why 'music with her silver sound'? What say you, Simon Catling?"
+    },
+    {
+      "role": 9,
+      "start": 544.04,
+      "end": 547.74,
+      "text": "Marry, sir, because silver hath a sweet sound."
+    },
+    {
+      "role": 7,
+      "start": 547.74,
+      "end": 551.52,
+      "text": "Pretty! What say you, Hugh Rebeck?"
+    },
+    {
+      "role": 8,
+      "start": 551.52,
+      "end": 556.26,
+      "text": "I say 'silver sound,' because musicians sound for silver."
+    },
+    {
+      "role": 7,
+      "start": 556.26,
+      "end": 561.2,
+      "text": "Pretty too! What say you, James Soundpost?"
+    },
+    {
+      "role": 10,
+      "start": 561.2,
+      "end": 564.4,
+      "text": "Faith, I know not what to say."
+    },
+    {
+      "role": 7,
+      "start": 564.4,
+      "end": 584.25,
+      "text": "O, I cry you mercy; you are the singer: I will say for you. It is 'music with her silver sound,' because musicians have no gold for sounding: 'Then music with her silver sound With speedy help doth lend redress.'"
+    },
+    {
+      "role": 0,
+      "start": 584.25,
+      "end": 585.8,
+      "text": "Exit."
+    },
+    {
+      "role": 6,
+      "start": 585.8,
+      "end": 588.92,
+      "text": "What a pestilent knave is this same!"
+    },
+    {
+      "role": 8,
+      "start": 588.92,
+      "end": 595.16,
+      "text": "Hang him, Jack! Come, we'll in here; tarry for the mourners, and stay dinner."
+    },
+    {
+      "role": 0,
+      "start": 595.16,
+      "end": 596.82,
+      "text": "Exeunt."
+    }
+  ]
+}

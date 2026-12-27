@@ -1,0 +1,149 @@
+{
+  "id": "macbeth-5-7",
+  "title": "Young Siward",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene VII",
+  "roles": [
+    "Narrator",
+    "Macbeth",
+    "Young Siward",
+    "Macduff",
+    "Siward",
+    "Malcolm"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Mark F. Smith",
+    "Laurie Anne Walden",
+    "John Lieder",
+    "Brian Edwards",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:59.36–00:17:57.09",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 117.73,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.67,
+      "text": "Another part of the field. Alarums. Enter Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 4.67,
+      "end": 16.28,
+      "text": "They have tied me to a stake; I cannot fly, But, bear-like, I must fight the course. What's he That was not born of woman? Such a one Am I to fear, or none."
+    },
+    {
+      "role": 0,
+      "start": 16.28,
+      "end": 18.04,
+      "text": "Enter Young Siward."
+    },
+    {
+      "role": 2,
+      "start": 18.04,
+      "end": 19.46,
+      "text": "What is thy name?"
+    },
+    {
+      "role": 1,
+      "start": 19.46,
+      "end": 21.66,
+      "text": "Thou'lt be afraid to hear it."
+    },
+    {
+      "role": 2,
+      "start": 21.66,
+      "end": 26.29,
+      "text": "No; though thou call'st thyself a hotter name Than any is in hell."
+    },
+    {
+      "role": 1,
+      "start": 26.29,
+      "end": 28.2,
+      "text": "My name's Macbeth."
+    },
+    {
+      "role": 2,
+      "start": 28.2,
+      "end": 32.84,
+      "text": "The devil himself could not pronounce a title More hateful to mine ear."
+    },
+    {
+      "role": 1,
+      "start": 32.84,
+      "end": 34.94,
+      "text": "No, nor more fearful."
+    },
+    {
+      "role": 2,
+      "start": 34.94,
+      "end": 40.48,
+      "text": "Thou liest, abhorred tyrant; with my sword I'll prove the lie thou speak'st."
+    },
+    {
+      "role": 0,
+      "start": 40.48,
+      "end": 43.48,
+      "text": "They fight and Young Siward is slain."
+    },
+    {
+      "role": 1,
+      "start": 43.48,
+      "end": 51.74,
+      "text": "Thou wast born of woman But swords I smile at, weapons laugh to scorn, Brandish'd by man that's of a woman born."
+    },
+    {
+      "role": 0,
+      "start": 51.74,
+      "end": 55.64,
+      "text": "Exit. Alarums. Enter Macduff."
+    },
+    {
+      "role": 3,
+      "start": 55.64,
+      "end": 66.6,
+      "text": "That way the noise is. Tyrant, show thy face! If thou be'st slain and with no stroke of mine, My wife and children's ghosts will haunt me still."
+    },
+    {
+      "role": 3,
+      "start": 66.6,
+      "end": 90.25,
+      "text": "I cannot strike at wretched kerns, whose arms Are hired to bear their staves: either thou, Macbeth, Or else my sword with an unbatter'd edge I sheathe again undeeded. There thou shouldst be; By this great clatter, one of greatest note Seems bruited. Let me find him, fortune! And more I beg not."
+    },
+    {
+      "role": 0,
+      "start": 90.25,
+      "end": 94.6,
+      "text": "Exit. Alarums. Enter Malcolm and Siward."
+    },
+    {
+      "role": 4,
+      "start": 94.6,
+      "end": 108.8,
+      "text": "This way, my lord; the castle's gently render'd: The tyrant's people on both sides do fight; The noble thanes do bravely in the war; The day almost itself professes yours, And little is to do."
+    },
+    {
+      "role": 5,
+      "start": 108.8,
+      "end": 112.04,
+      "text": "We have met with foes That strike beside us."
+    },
+    {
+      "role": 4,
+      "start": 112.04,
+      "end": 115.0,
+      "text": "Enter, sir, the castle."
+    },
+    {
+      "role": 0,
+      "start": 115.0,
+      "end": 117.73,
+      "text": "Exeunt. Alarums."
+    }
+  ]
+}

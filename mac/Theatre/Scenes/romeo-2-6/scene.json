@@ -1,0 +1,103 @@
+{
+  "id": "romeo-2-6",
+  "title": "The Wedding",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene VI",
+  "roles": [
+    "Narrator",
+    "Friar Laurence",
+    "Romeo",
+    "Juliet"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Denny Sayers",
+    "mb",
+    "Beth Thomas"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:34:57.74–00:37:21.78",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 144.04,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.9,
+      "text": "Friar Laurence's cell. Enter Friar Laurence and Romeo."
+    },
+    {
+      "role": 1,
+      "start": 3.9,
+      "end": 12.65,
+      "text": "So smile the heavens upon this holy act, That after hours with sorrow chide us not!"
+    },
+    {
+      "role": 2,
+      "start": 12.65,
+      "end": 31.95,
+      "text": "Amen, amen! but come what sorrow can, It cannot countervail the exchange of joy That one short minute gives me in her sight: Do thou but close our hands with holy words, Then love-devouring death do what he dare; It is enough I may but call her mine."
+    },
+    {
+      "role": 1,
+      "start": 31.95,
+      "end": 65.06,
+      "text": "These violent delights have violent ends And in their triumph die, like fire and powder, Which as they kiss consume: the sweetest honey Is loathsome in his own deliciousness And in the taste confounds the appetite: Therefore love moderately; long love doth so; Too swift arrives as tardy as too slow."
+    },
+    {
+      "role": 0,
+      "start": 65.06,
+      "end": 66.66,
+      "text": "Enter Juliet."
+    },
+    {
+      "role": 1,
+      "start": 66.66,
+      "end": 86.96,
+      "text": "Here comes the lady: O, so light a foot Will ne'er wear out the everlasting flint: A lover may bestride the gossamer That idles in the wanton summer air, And yet not fall; so light is vanity."
+    },
+    {
+      "role": 3,
+      "start": 86.96,
+      "end": 89.15,
+      "text": "Good even to my ghostly confessor."
+    },
+    {
+      "role": 1,
+      "start": 89.15,
+      "end": 93.7,
+      "text": "Romeo shall thank thee, daughter, for us both."
+    },
+    {
+      "role": 3,
+      "start": 93.7,
+      "end": 96.99,
+      "text": "As much to him, else is his thanks too much."
+    },
+    {
+      "role": 2,
+      "start": 96.99,
+      "end": 114.53,
+      "text": "Ah, Juliet, if the measure of thy joy Be heap'd like mine and that thy skill be more To blazon it, then sweeten with thy breath This neighbour air, and let rich music's tongue Unfold the imagined happiness that both Receive in either by this dear encounter."
+    },
+    {
+      "role": 3,
+      "start": 114.53,
+      "end": 127.71,
+      "text": "Conceit, more rich in matter than in words, Brags of his substance, not of ornament: They are but beggars that can count their worth; But my true love is grown to such excess I cannot sum up sum of half my wealth."
+    },
+    {
+      "role": 1,
+      "start": 127.71,
+      "end": 142.56,
+      "text": "Come, come with me, and we will make short work; For, by your leaves, you shall not stay alone Till holy church incorporate two in one."
+    },
+    {
+      "role": 0,
+      "start": 142.56,
+      "end": 144.04,
+      "text": "Exeunt."
+    }
+  ]
+}

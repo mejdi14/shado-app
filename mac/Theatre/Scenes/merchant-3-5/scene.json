@@ -1,0 +1,235 @@
+{
+  "id": "merchant-3-5",
+  "title": "Launcelot Jests with Jessica",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene V",
+  "roles": [
+    "Narrator",
+    "Launcelot",
+    "Jessica",
+    "Lorenzo"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "L. Lambert Lawson",
+    "Elizabeth Klett",
+    "Aaron Elliott"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:31:55.32–00:33:17.94, 00:33:22.79–00:33:24.82, 00:33:17.94–00:33:22.79, 00:33:24.82–00:36:39.02",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 283.7,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.13,
+      "text": "The same. A garden. Enter Launcelot and Jessica."
+    },
+    {
+      "role": 1,
+      "start": 6.13,
+      "end": 23.56,
+      "text": "Yes, truly; for, look you, the sins of the father are to be laid upon the children: therefore, I promise ye, I fear you. I was always plain with you, and so now I speak my agitation of the matter:"
+    },
+    {
+      "role": 1,
+      "start": 23.56,
+      "end": 34.68,
+      "text": "therefore be of good cheer, for truly I think you are damned. There is but one hope in it that can do you any good; and that is but a kind of bastard hope neither."
+    },
+    {
+      "role": 2,
+      "start": 34.68,
+      "end": 36.92,
+      "text": "And what hope is that, I pray thee?"
+    },
+    {
+      "role": 1,
+      "start": 36.92,
+      "end": 42.62,
+      "text": "Marry, you may partly hope that your father got you not, that you are not the Jew's daughter."
+    },
+    {
+      "role": 2,
+      "start": 42.62,
+      "end": 48.55,
+      "text": "That were a kind of bastard hope, indeed: so the sins of my mother should be visited upon me."
+    },
+    {
+      "role": 1,
+      "start": 48.55,
+      "end": 61.17,
+      "text": "Truly then I fear you are damned both by father and mother: thus when I shun Scylla, your father, I fall into Charybdis, your mother: well, you are gone both ways."
+    },
+    {
+      "role": 2,
+      "start": 61.17,
+      "end": 65.16,
+      "text": "I shall be saved by my husband; he hath made me a Christian."
+    },
+    {
+      "role": 1,
+      "start": 65.16,
+      "end": 82.62,
+      "text": "Truly, the more to blame he: we were Christians enow before; e'en as many as could well live, one by another. This making Christians will raise the price of hogs: if we grow all to be pork-eaters, we shall not shortly have a rasher on the coals for money."
+    },
+    {
+      "role": 0,
+      "start": 82.62,
+      "end": 84.65,
+      "text": "Enter Lorenzo."
+    },
+    {
+      "role": 2,
+      "start": 84.65,
+      "end": 89.5,
+      "text": "I'll tell my husband, Launcelot, what you say: here he comes."
+    },
+    {
+      "role": 3,
+      "start": 89.5,
+      "end": 95.48,
+      "text": "I shall grow jealous of you shortly, Launcelot, if you thus get my wife into corners."
+    },
+    {
+      "role": 2,
+      "start": 95.48,
+      "end": 113.16,
+      "text": "Nay, you need not fear us, Lorenzo: Launcelot and I are out. He tells me flatly, there is no mercy for me in heaven, because I am a Jew's daughter: and he says, you are no good member of the commonwealth, for in converting Jews to Christians, you raise the price of pork."
+    },
+    {
+      "role": 3,
+      "start": 113.16,
+      "end": 123.39,
+      "text": "I shall answer that better to the commonwealth than you can the getting up of the negro's belly: the Moor is with child by you, Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 123.39,
+      "end": 132.55,
+      "text": "It is much that the Moor should be more than reason: but if she be less than an honest woman, she is indeed more than I took her for."
+    },
+    {
+      "role": 3,
+      "start": 132.55,
+      "end": 149.45,
+      "text": "How every fool can play upon the word! I think the best grace of wit will shortly turn into silence, and discourse grow commendable in none only but parrots. Go in, sirrah; bid them prepare for dinner."
+    },
+    {
+      "role": 1,
+      "start": 149.45,
+      "end": 153.23,
+      "text": "That is done, sir; they have all stomachs."
+    },
+    {
+      "role": 3,
+      "start": 153.23,
+      "end": 157.83,
+      "text": "Goodly Lord, what a wit-snapper are you! then bid them prepare dinner."
+    },
+    {
+      "role": 1,
+      "start": 157.83,
+      "end": 161.2,
+      "text": "That is done too, sir; only 'cover' is the word."
+    },
+    {
+      "role": 3,
+      "start": 161.2,
+      "end": 163.34,
+      "text": "Will you cover then, sir?"
+    },
+    {
+      "role": 1,
+      "start": 163.34,
+      "end": 166.88,
+      "text": "Not so, sir, neither; I know my duty."
+    },
+    {
+      "role": 3,
+      "start": 166.88,
+      "end": 185.4,
+      "text": "Yet more quarrelling with occasion! Wilt thou show the whole wealth of thy wit in an instant? I pray tree, understand a plain man in his plain meaning: go to thy fellows; bid them cover the table, serve in the meat, and we will come in to dinner."
+    },
+    {
+      "role": 1,
+      "start": 185.4,
+      "end": 197.26,
+      "text": "For the table, sir, it shall be served in; for the meat, sir, it shall be covered; for your coming in to dinner, sir, why, let it be as humours and conceits shall govern."
+    },
+    {
+      "role": 0,
+      "start": 197.26,
+      "end": 198.16,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 198.16,
+      "end": 215.78,
+      "text": "O dear discretion, how his words are suited! The fool hath planted in his memory An army of good words; and I do know A many fools, that stand in better place, Garnish'd like him, that for a tricksy word Defy the matter."
+    },
+    {
+      "role": 3,
+      "start": 215.78,
+      "end": 224.34,
+      "text": "How cheerest thou, Jessica? And now, good sweet, say thy opinion, How dost thou like the Lord Bassanio's wife?"
+    },
+    {
+      "role": 2,
+      "start": 224.34,
+      "end": 237.72,
+      "text": "Past all expressing. It is very meet The Lord Bassanio live an upright life; For, having such a blessing in his lady, He finds the joys of heaven here on earth; And if on earth he do not mean it,"
+    },
+    {
+      "role": 2,
+      "start": 237.72,
+      "end": 255.05,
+      "text": "then In reason he should never come to heaven Why, if two gods should play some heavenly match And on the wager lay two earthly women, And Portia one, there must be something else Pawn'd with the other, for the poor rude world Hath not her fellow."
+    },
+    {
+      "role": 3,
+      "start": 255.05,
+      "end": 259.9,
+      "text": "Even such a husband Hast thou of me as she is for a wife."
+    },
+    {
+      "role": 2,
+      "start": 259.9,
+      "end": 263.33,
+      "text": "Nay, but ask my opinion too of that."
+    },
+    {
+      "role": 3,
+      "start": 263.33,
+      "end": 266.69,
+      "text": "I will anon: first, let us go to dinner."
+    },
+    {
+      "role": 2,
+      "start": 266.69,
+      "end": 269.86,
+      "text": "Nay, let me praise you while I have a stomach."
+    },
+    {
+      "role": 3,
+      "start": 269.86,
+      "end": 279.23,
+      "text": "No, pray thee, let it serve for table-talk; ' Then, howso'er thou speak'st, 'mong other things I shall digest it."
+    },
+    {
+      "role": 2,
+      "start": 279.23,
+      "end": 282.08,
+      "text": "Well, I'll set you forth."
+    },
+    {
+      "role": 0,
+      "start": 282.08,
+      "end": 283.7,
+      "text": "Exeunt."
+    }
+  ]
+}

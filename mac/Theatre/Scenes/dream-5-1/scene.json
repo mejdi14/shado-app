@@ -1,0 +1,1069 @@
+{
+  "id": "dream-5-1",
+  "title": "Pyramus and Thisbe",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Hippolyta",
+    "Theseus",
+    "Lysander",
+    "Philostrate",
+    "Prologue",
+    "Demetrius",
+    "Wall",
+    "Pyramus",
+    "Thisbe",
+    "Lion",
+    "Moonshine",
+    "Bottom",
+    "Puck",
+    "Oberon",
+    "Titania"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Elizabeth Klett",
+    "Algy Pug",
+    "Dan Raynham",
+    "Amy Gramour",
+    "Arielle Lipshaw",
+    "Bear Schacht",
+    "Grace",
+    "Bob Gonzalez",
+    "Jeff Schwab",
+    "Katalina Watt",
+    "Nolan Fount",
+    "Bob Gonzalez",
+    "Amy Gramour",
+    "Algy Pug",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:21.11–00:01:57.76, 00:02:02.64–00:02:06.35, 00:01:57.76–00:02:02.64, 00:02:06.35–00:09:49.76, 00:09:52.48–00:09:54.16, 00:09:49.76–00:09:52.48, 00:09:54.16–00:12:44.37, 00:12:52.98–00:12:54.87, 00:12:44.37–00:12:52.98, 00:12:54.87–00:15:45.23, 00:15:47.02–00:15:48.66, 00:15:45.23–00:15:47.02, 00:15:48.66–00:16:05.42, 00:16:07.36–00:16:09.80, 00:16:05.42–00:16:07.36, 00:16:09.80–00:18:28.01, 00:18:47.75–00:18:49.70, 00:18:28.01–00:18:47.75, 00:18:49.70–00:26:01.50",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 1540.39,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.41,
+      "text": "Athens. The palace of Theseus. Enter Theseus, Hippolyta, Philostrate, Lords and Attendants."
+    },
+    {
+      "role": 1,
+      "start": 10.41,
+      "end": 14.56,
+      "text": "'Tis strange my Theseus, that these lovers speak of."
+    },
+    {
+      "role": 2,
+      "start": 14.56,
+      "end": 30.64,
+      "text": "More strange than true: I never may believe These antique fables, nor these fairy toys. Lovers and madmen have such seething brains, Such shaping fantasies, that apprehend More than cool reason ever comprehends."
+    },
+    {
+      "role": 2,
+      "start": 30.64,
+      "end": 46.49,
+      "text": "The lunatic, the lover and the poet Are of imagination all compact: One sees more devils than vast hell can hold, That is, the madman: the lover, all as frantic, Sees Helen's beauty in a brow of Egypt:"
+    },
+    {
+      "role": 2,
+      "start": 46.49,
+      "end": 64.63,
+      "text": "The poet's eye, in fine frenzy rolling, Doth glance from heaven to earth, from earth to heaven; And as imagination bodies forth The forms of things unknown, the poet's pen Turns them to shapes and gives to airy nothing A local habitation and a name."
+    },
+    {
+      "role": 2,
+      "start": 64.63,
+      "end": 79.42,
+      "text": "Such tricks hath strong imagination, That if it would but apprehend some joy, It comprehends some bringer of that joy; Or in the night, imagining some fear, How easy is a bush supposed a bear!"
+    },
+    {
+      "role": 1,
+      "start": 79.42,
+      "end": 96.65,
+      "text": "But all the story of the night told over, And all their minds transfigured so together, More witnesseth than fancy's images And grows to something of great constancy; But, howsoever, strange and admirable."
+    },
+    {
+      "role": 2,
+      "start": 96.65,
+      "end": 100.36,
+      "text": "Here come the lovers, full of joy and mirth."
+    },
+    {
+      "role": 0,
+      "start": 100.36,
+      "end": 105.24,
+      "text": "Enter Lysander, Demetrius, Hermia, and Helena."
+    },
+    {
+      "role": 2,
+      "start": 105.24,
+      "end": 111.59,
+      "text": "Joy, gentle friends! joy and fresh days of love Accompany your hearts!"
+    },
+    {
+      "role": 3,
+      "start": 111.59,
+      "end": 116.39,
+      "text": "More than to us Wait in your royal walks, your board, your bed!"
+    },
+    {
+      "role": 2,
+      "start": 116.39,
+      "end": 136.41,
+      "text": "Come now; what masques, what dances shall we have, To wear away this long age of three hours Between our after-supper and bed-time? Where is our usual manager of mirth? What revels are in hand? Is there no play, To ease the anguish of a torturing hour? Call Philostrate."
+    },
+    {
+      "role": 4,
+      "start": 136.41,
+      "end": 138.64,
+      "text": "Here, mighty Theseus."
+    },
+    {
+      "role": 2,
+      "start": 138.64,
+      "end": 147.94,
+      "text": "Say, what abridgement have you for this evening? What masque? what music? How shall we beguile The lazy time, if not with some delight?"
+    },
+    {
+      "role": 4,
+      "start": 147.94,
+      "end": 153.79,
+      "text": "There is a brief how many sports are ripe: Make choice of which your highness will see first."
+    },
+    {
+      "role": 0,
+      "start": 153.79,
+      "end": 155.52,
+      "text": "Giving a paper."
+    },
+    {
+      "role": 0,
+      "start": 155.52,
+      "end": 157.43,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 157.43,
+      "end": 168.92,
+      "text": "'The battle with the Centaurs, to be sung By an Athenian eunuch to the harp.' We'll none of that: that have I told my love, In glory of my kinsman Hercules."
+    },
+    {
+      "role": 0,
+      "start": 168.92,
+      "end": 168.92,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 168.92,
+      "end": 180.44,
+      "text": "'The riot of the tipsy Bacchanals, Tearing the Thracian singer in their rage.' That is an old device; and it was play'd When I from Thebes came last a conqueror."
+    },
+    {
+      "role": 0,
+      "start": 180.44,
+      "end": 180.44,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 180.44,
+      "end": 193.29,
+      "text": "'The thrice three Muses mourning for the death Of Learning, late deceased in beggary.' That is some satire, keen and critical, Not sorting with a nuptial ceremony."
+    },
+    {
+      "role": 0,
+      "start": 193.29,
+      "end": 193.29,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 193.29,
+      "end": 210.07,
+      "text": "'A tedious brief scene of young Pyramus And his love Thisbe; very tragical mirth.' Merry and tragical! tedious and brief! That is, hot ice and wondrous strange snow. How shall we find the concord of this discord?"
+    },
+    {
+      "role": 4,
+      "start": 210.07,
+      "end": 225.53,
+      "text": "A play there is, my lord, some ten words long, Which is as brief as I have known a play; But by ten words, my lord, it is too long, Which makes it tedious; for in all the play There is not one word apt, one player fitted:"
+    },
+    {
+      "role": 4,
+      "start": 225.53,
+      "end": 240.51,
+      "text": "And tragical, my noble lord, it is; For Pyramus therein doth kill himself. Which, when I saw rehearsed, I must confess, Made mine eyes water; but more merry tears The passion of loud laughter never shed."
+    },
+    {
+      "role": 2,
+      "start": 240.51,
+      "end": 242.74,
+      "text": "What are they that do play it?"
+    },
+    {
+      "role": 4,
+      "start": 242.74,
+      "end": 254.51,
+      "text": "Hard-handed men that work in Athens here, Which never labour'd in their minds till now, And now have toil'd their unbreathed memories With this same play, against your nuptial."
+    },
+    {
+      "role": 2,
+      "start": 254.51,
+      "end": 255.98,
+      "text": "And we will hear it."
+    },
+    {
+      "role": 4,
+      "start": 255.98,
+      "end": 270.13,
+      "text": "No, my noble lord; It is not for you: I have heard it over, And it is nothing, nothing in the world; Unless you can find sport in their intents, Extremely stretch'd and conn'd with cruel pain, To do you service."
+    },
+    {
+      "role": 2,
+      "start": 270.13,
+      "end": 280.35,
+      "text": "I will hear that play; For never anything can be amiss, When simpleness and duty tender it. Go, bring them in: and take your places, ladies."
+    },
+    {
+      "role": 0,
+      "start": 280.35,
+      "end": 282.36,
+      "text": "Exit Philostrate."
+    },
+    {
+      "role": 1,
+      "start": 282.36,
+      "end": 288.34,
+      "text": "I love not to see wretchedness o'er charged And duty in his service perishing."
+    },
+    {
+      "role": 2,
+      "start": 288.34,
+      "end": 292.56,
+      "text": "Why, gentle sweet, you shall see no such thing."
+    },
+    {
+      "role": 1,
+      "start": 292.56,
+      "end": 295.47,
+      "text": "He says they can do nothing in this kind."
+    },
+    {
+      "role": 2,
+      "start": 295.47,
+      "end": 307.27,
+      "text": "The kinder we, to give them thanks for nothing. Our sport shall be to take what they mistake: And what poor duty cannot do, noble respect Takes it in might, not merit."
+    },
+    {
+      "role": 2,
+      "start": 307.27,
+      "end": 326.7,
+      "text": "Where I have come, great clerks have purposed To greet me with premeditated welcomes; Where I have seen them shiver and look pale, Make periods in the midst of sentences, Throttle their practised accent in their fears And in conclusion dumbly have broke off, Not paying me a welcome."
+    },
+    {
+      "role": 2,
+      "start": 326.7,
+      "end": 345.69,
+      "text": "Trust me, sweet, Out of this silence yet I pick'd a welcome; And in the modesty of fearful duty I read as much as from the rattling tongue Of saucy and audacious eloquence. Love, therefore, and tongue-tied simplicity In least speak most, to my capacity."
+    },
+    {
+      "role": 0,
+      "start": 345.69,
+      "end": 347.4,
+      "text": "Re-enter Philostrate."
+    },
+    {
+      "role": 4,
+      "start": 347.4,
+      "end": 350.61,
+      "text": "So please your grace, the Prologue is address'd."
+    },
+    {
+      "role": 2,
+      "start": 350.61,
+      "end": 352.32,
+      "text": "Let him approach."
+    },
+    {
+      "role": 0,
+      "start": 352.32,
+      "end": 356.14,
+      "text": "Flourish of trumpets. Enter Quince for the Prologue."
+    },
+    {
+      "role": 5,
+      "start": 356.14,
+      "end": 371.75,
+      "text": "If we offend, it is with our good will. That you should think, we come not to offend, But with good will. To show our simple skill, That is the true beginning of our end. Consider then we come but in despite."
+    },
+    {
+      "role": 5,
+      "start": 371.75,
+      "end": 389.71,
+      "text": "We do not come as minding to contest you, Our true intent is. All for your delight We are not here. That you should here repent you, The actors are at hand and by their show You shall know all that you are like to know."
+    },
+    {
+      "role": 2,
+      "start": 389.71,
+      "end": 392.94,
+      "text": "This fellow doth not stand upon points."
+    },
+    {
+      "role": 3,
+      "start": 392.94,
+      "end": 404.77,
+      "text": "He hath rid his prologue like a rough colt; he knows not the stop. A good moral, my lord: it is not enough to speak, but to speak true."
+    },
+    {
+      "role": 1,
+      "start": 404.77,
+      "end": 412.45,
+      "text": "Indeed he hath played on his prologue like a child on a recorder; a sound, but not in government."
+    },
+    {
+      "role": 2,
+      "start": 412.45,
+      "end": 419.15,
+      "text": "His speech, was like a tangled chain; nothing impaired, but all disordered. Who is next?"
+    },
+    {
+      "role": 0,
+      "start": 419.15,
+      "end": 426.87,
+      "text": "Enter Pyramus and Thisbe, Wall, Moonshine, and Lion."
+    },
+    {
+      "role": 5,
+      "start": 426.87,
+      "end": 447.85,
+      "text": "Gentles, perchance you wonder at this show; But wonder on, till truth make all things plain. This man is Pyramus, if you would know; This beauteous lady Thisby is certain. This man, with lime and rough-cast, doth present Wall, that vile Wall which did these lovers sunder;"
+    },
+    {
+      "role": 5,
+      "start": 447.85,
+      "end": 469.86,
+      "text": "And through Wall's chink, poor souls, they are content To whisper. At the which let no man wonder. This man, with lanthorn, dog, and bush of thorn, Presenteth Moonshine; for, if you will know, By moonshine did these lovers think no scorn To meet at Ninus' tomb, there, there to woo."
+    },
+    {
+      "role": 5,
+      "start": 469.86,
+      "end": 493.7,
+      "text": "This grisly beast, which Lion hight by name, The trusty Thisby, coming first by night, Did scare away, or rather did affright; And, as she fled, her mantle she did fall, Which Lion vile with bloody mouth did stain. Anon comes Pyramus, sweet youth and tall, And finds his trusty Thisby's mantle slain:"
+    },
+    {
+      "role": 5,
+      "start": 493.7,
+      "end": 517.25,
+      "text": "Whereat, with blade, with bloody blameful blade, He bravely broach'd is boiling bloody breast; And Thisby, tarrying in mulberry shade, His dagger drew, and died. For all the rest, Let Lion, Moonshine, Wall, and lovers twain At large discourse, while here they do remain."
+    },
+    {
+      "role": 0,
+      "start": 517.25,
+      "end": 522.3,
+      "text": "Exeunt Prologue, Thisbe, Lion, and Moonshine."
+    },
+    {
+      "role": 2,
+      "start": 522.3,
+      "end": 524.93,
+      "text": "I wonder if the lion be to speak."
+    },
+    {
+      "role": 6,
+      "start": 524.93,
+      "end": 531.03,
+      "text": "No wonder, my lord: one lion may, when many asses do."
+    },
+    {
+      "role": 7,
+      "start": 531.03,
+      "end": 547.59,
+      "text": "In this same interlude it doth befall That I, one Snout by name, present a wall; And such a wall, as I would have you think, That had in it a crannied hole or chink, Through which the lovers, Pyramus and Thisby, Did whisper often very secretly."
+    },
+    {
+      "role": 7,
+      "start": 547.59,
+      "end": 560.5,
+      "text": "This loam, this rough-cast and this stone doth show That I am that same wall; the truth is so: And this the cranny is, right and sinister, Through which the fearful lovers are to whisper."
+    },
+    {
+      "role": 2,
+      "start": 560.5,
+      "end": 563.84,
+      "text": "Would you desire lime and hair to speak better?"
+    },
+    {
+      "role": 6,
+      "start": 563.84,
+      "end": 568.65,
+      "text": "It is the wittiest partition that ever I heard discourse, my lord."
+    },
+    {
+      "role": 0,
+      "start": 568.65,
+      "end": 570.33,
+      "text": "Enter Pyramus."
+    },
+    {
+      "role": 2,
+      "start": 570.33,
+      "end": 573.05,
+      "text": "Pyramus draws near the wall: silence!"
+    },
+    {
+      "role": 8,
+      "start": 573.05,
+      "end": 597.09,
+      "text": "O grim-look'd night! O night with hue so black! O night, which ever art when day is not! O night, O night! alack, alack, alack, I fear my Thisby's promise is forgot!"
+    },
+    {
+      "role": 8,
+      "start": 597.09,
+      "end": 622.42,
+      "text": "And thou, O wall, O sweet, O lovely wall, That stand'st between her father's ground and mine! Thou wall, O wall, O sweet and lovely wall, Show me thy chink, to blink through with mine eyne!"
+    },
+    {
+      "role": 0,
+      "start": 622.42,
+      "end": 624.94,
+      "text": "Wall holds up his fingers."
+    },
+    {
+      "role": 8,
+      "start": 624.94,
+      "end": 645.82,
+      "text": "Thanks, courteous wall: Jove shield thee well for this! But what see I? No Thisby do I see. O wicked wall, through whom I see no bliss! Cursed be thy stones for thus deceiving me!"
+    },
+    {
+      "role": 2,
+      "start": 645.82,
+      "end": 649.66,
+      "text": "The wall, methinks, being sensible, should curse again."
+    },
+    {
+      "role": 8,
+      "start": 649.66,
+      "end": 664.44,
+      "text": "No, in truth, sir, he should not. 'Deceiving me' is Thisby's cue: she is to enter now, and I am to spy her through the wall. You shall see, it will fall pat as I told you. Yonder she comes."
+    },
+    {
+      "role": 0,
+      "start": 664.44,
+      "end": 665.95,
+      "text": "Enter Thisbe."
+    },
+    {
+      "role": 9,
+      "start": 665.95,
+      "end": 686.41,
+      "text": "O wall, full often hast thou heard my moans, For parting my fair Pyramus and me! My cherry lips have often kiss'd thy stones, Thy stones with lime and hair knit up in thee."
+    },
+    {
+      "role": 8,
+      "start": 686.41,
+      "end": 697.03,
+      "text": "I see a voice: now will I to the chink, To spy an I can hear my Thisby's face. Thisby!"
+    },
+    {
+      "role": 9,
+      "start": 697.03,
+      "end": 702.25,
+      "text": "My love thou art, my love I think."
+    },
+    {
+      "role": 8,
+      "start": 702.25,
+      "end": 710.23,
+      "text": "Think what thou wilt, I am thy lover's grace; And, like Limander, am I trusty still."
+    },
+    {
+      "role": 9,
+      "start": 710.23,
+      "end": 715.22,
+      "text": "And I like Helen, till the Fates me kill."
+    },
+    {
+      "role": 8,
+      "start": 715.22,
+      "end": 719.43,
+      "text": "Not Shafalus to Procrus was so true."
+    },
+    {
+      "role": 9,
+      "start": 719.43,
+      "end": 723.92,
+      "text": "As Shafalus to Procrus, I to you."
+    },
+    {
+      "role": 8,
+      "start": 723.92,
+      "end": 728.45,
+      "text": "O kiss me through the hole of this vile wall!"
+    },
+    {
+      "role": 9,
+      "start": 728.45,
+      "end": 733.38,
+      "text": "I kiss the wall's hole, not your lips at all."
+    },
+    {
+      "role": 8,
+      "start": 733.38,
+      "end": 737.85,
+      "text": "Wilt thou at Ninny's tomb meet me straightway?"
+    },
+    {
+      "role": 9,
+      "start": 737.85,
+      "end": 743.26,
+      "text": "'Tide life, 'tide death, I come without delay."
+    },
+    {
+      "role": 0,
+      "start": 743.26,
+      "end": 745.15,
+      "text": "Exeunt Pyramus and Thisbe."
+    },
+    {
+      "role": 7,
+      "start": 745.15,
+      "end": 752.0,
+      "text": "Thus have I, Wall, my part discharged so; And, being done, thus Wall away doth go."
+    },
+    {
+      "role": 0,
+      "start": 752.0,
+      "end": 753.76,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 753.76,
+      "end": 757.55,
+      "text": "Now is the mural down between the two neighbours."
+    },
+    {
+      "role": 6,
+      "start": 757.55,
+      "end": 763.93,
+      "text": "No remedy, my lord, when walls are so wilful to hear without warning."
+    },
+    {
+      "role": 1,
+      "start": 763.93,
+      "end": 767.41,
+      "text": "This is the silliest stuff that ever I heard."
+    },
+    {
+      "role": 2,
+      "start": 767.41,
+      "end": 773.09,
+      "text": "The best in this kind are but shadows; and the worst are no worse, if imagination amend them."
+    },
+    {
+      "role": 1,
+      "start": 773.09,
+      "end": 776.91,
+      "text": "It must be your imagination then, and not theirs."
+    },
+    {
+      "role": 2,
+      "start": 776.91,
+      "end": 787.01,
+      "text": "If we imagine no worse of them than they of themselves, they may pass for excellent men. Here come two noble beasts in, a man and a lion."
+    },
+    {
+      "role": 0,
+      "start": 787.01,
+      "end": 789.81,
+      "text": "Enter Lion and Moonshine."
+    },
+    {
+      "role": 10,
+      "start": 789.81,
+      "end": 801.1,
+      "text": "You, ladies, you, whose gentle hearts do fear The smallest monstrous mouse that creeps on floor, May now perchance both quake and tremble here, When lion rough in wildest rage doth roar."
+    },
+    {
+      "role": 10,
+      "start": 801.1,
+      "end": 810.94,
+      "text": "Then know that I, one Snug the joiner, am A lion-fell, nor else no lion's dam; For, if I should as lion come in strife Into this place, 'twere pity on my life."
+    },
+    {
+      "role": 2,
+      "start": 810.94,
+      "end": 814.66,
+      "text": "A very gentle beast, of a good conscience."
+    },
+    {
+      "role": 6,
+      "start": 814.66,
+      "end": 818.67,
+      "text": "The very best at a beast, my lord, that e'er I saw."
+    },
+    {
+      "role": 3,
+      "start": 818.67,
+      "end": 822.13,
+      "text": "This lion is a very fox for his valour."
+    },
+    {
+      "role": 2,
+      "start": 822.13,
+      "end": 825.09,
+      "text": "True; and a goose for his discretion."
+    },
+    {
+      "role": 6,
+      "start": 825.09,
+      "end": 832.67,
+      "text": "Not so, my lord; for his valour cannot carry his discretion; and the fox carries the goose."
+    },
+    {
+      "role": 2,
+      "start": 832.67,
+      "end": 844.55,
+      "text": "His discretion, I am sure, cannot carry his valour; for the goose carries not the fox. It is well: leave it to his discretion, and let us listen to the moon."
+    },
+    {
+      "role": 11,
+      "start": 844.55,
+      "end": 848.27,
+      "text": "This lanthorn doth the horned moon present;--"
+    },
+    {
+      "role": 6,
+      "start": 848.27,
+      "end": 851.01,
+      "text": "He should have worn the horns on his head."
+    },
+    {
+      "role": 2,
+      "start": 851.01,
+      "end": 855.25,
+      "text": "He is no crescent, and his horns are invisible within the circumference."
+    },
+    {
+      "role": 11,
+      "start": 855.25,
+      "end": 863.15,
+      "text": "This lanthorn doth the horned moon present; Myself the man i' the moon do seem to be."
+    },
+    {
+      "role": 2,
+      "start": 863.15,
+      "end": 870.8,
+      "text": "This is the greatest error of all the rest: the man should be put into the lanthorn. How is it else the man i' the moon?"
+    },
+    {
+      "role": 6,
+      "start": 870.8,
+      "end": 877.73,
+      "text": "He dares not come there for the candle; for, you see, it is already in snuff."
+    },
+    {
+      "role": 1,
+      "start": 877.73,
+      "end": 882.98,
+      "text": "I am aweary of this moon: would he would change!"
+    },
+    {
+      "role": 2,
+      "start": 882.98,
+      "end": 892.26,
+      "text": "It appears, by his small light of discretion, that he is in the wane; but yet, in courtesy, in all reason, we must stay the time."
+    },
+    {
+      "role": 3,
+      "start": 892.26,
+      "end": 894.31,
+      "text": "Proceed, Moon."
+    },
+    {
+      "role": 11,
+      "start": 894.31,
+      "end": 905.95,
+      "text": "All that I have to say, is, to tell you that the lanthorn is the moon; I, the man in the moon; this thorn-bush, my thorn-bush; and this dog, my dog."
+    },
+    {
+      "role": 6,
+      "start": 905.95,
+      "end": 914.87,
+      "text": "Why, all these should be in the lanthorn; for all these are in the moon. But, silence! here comes Thisbe."
+    },
+    {
+      "role": 0,
+      "start": 914.87,
+      "end": 916.49,
+      "text": "Enter Thisbe."
+    },
+    {
+      "role": 9,
+      "start": 916.49,
+      "end": 922.34,
+      "text": "This is old Ninny's tomb. Where is my love?"
+    },
+    {
+      "role": 0,
+      "start": 922.34,
+      "end": 924.12,
+      "text": "Roaring."
+    },
+    {
+      "role": 10,
+      "start": 924.12,
+      "end": 925.76,
+      "text": "Oh--"
+    },
+    {
+      "role": 0,
+      "start": 925.76,
+      "end": 927.55,
+      "text": "Thisbe runs off."
+    },
+    {
+      "role": 6,
+      "start": 927.55,
+      "end": 929.77,
+      "text": "Well roared, Lion."
+    },
+    {
+      "role": 2,
+      "start": 929.77,
+      "end": 932.08,
+      "text": "Well run, Thisbe."
+    },
+    {
+      "role": 1,
+      "start": 932.08,
+      "end": 937.25,
+      "text": "Well shone, Moon. Truly, the moon shines with a good grace."
+    },
+    {
+      "role": 0,
+      "start": 937.25,
+      "end": 942.39,
+      "text": "The Lion shakes Thisbe's mantle, and exit."
+    },
+    {
+      "role": 2,
+      "start": 942.39,
+      "end": 944.31,
+      "text": "Well moused, Lion."
+    },
+    {
+      "role": 3,
+      "start": 944.31,
+      "end": 946.75,
+      "text": "And so the lion vanished."
+    },
+    {
+      "role": 6,
+      "start": 946.75,
+      "end": 948.69,
+      "text": "And then came Pyramus."
+    },
+    {
+      "role": 0,
+      "start": 948.69,
+      "end": 950.41,
+      "text": "Enter Pyramus."
+    },
+    {
+      "role": 8,
+      "start": 950.41,
+      "end": 980.31,
+      "text": "Sweet Moon, I thank thee for thy sunny beams; I thank thee, Moon, for shining now so bright; For, by thy gracious, golden, glittering gleams, I trust to take of truest Thisby sight. But stay, O spite! But mark, poor knight, What dreadful dole is here!"
+    },
+    {
+      "role": 8,
+      "start": 980.31,
+      "end": 1012.61,
+      "text": "Eyes, do you see? How can it be? O dainty duck! O dear! Thy mantle good, What, stain'd with blood! Approach, ye Furies fell! O Fates, come, come, Cut thread and thrum; Quail, crush, conclude, and quell!"
+    },
+    {
+      "role": 2,
+      "start": 1012.61,
+      "end": 1018.15,
+      "text": "This passion, and the death of a dear friend, would go near to make a man look sad."
+    },
+    {
+      "role": 1,
+      "start": 1018.15,
+      "end": 1022.1,
+      "text": "Beshrew my heart, but I pity the man."
+    },
+    {
+      "role": 8,
+      "start": 1022.1,
+      "end": 1062.43,
+      "text": "O wherefore, Nature, didst thou lions frame? Since lion vile hath here deflower'd my dear: Which is--no, no--which was the fairest dame That lived, that loved, that liked, that look'd with cheer. Come, tears, confound; Out, sword, and wound The pap of Pyramus; Ay, that left pap, Where heart doth hop:"
+    },
+    {
+      "role": 0,
+      "start": 1062.43,
+      "end": 1062.43,
+      "text": "Stabs himself."
+    },
+    {
+      "role": 8,
+      "start": 1062.43,
+      "end": 1086.9,
+      "text": "Thus die I, thus, thus, thus. Now am I dead, Now am I fled; My soul is in the sky: Tongue, lose thy light; Moon take thy flight:"
+    },
+    {
+      "role": 0,
+      "start": 1086.9,
+      "end": 1088.85,
+      "text": "Exit Moonshine."
+    },
+    {
+      "role": 8,
+      "start": 1088.85,
+      "end": 1107.1,
+      "text": "Now die, die, die, die, die."
+    },
+    {
+      "role": 0,
+      "start": 1107.1,
+      "end": 1108.59,
+      "text": "Dies."
+    },
+    {
+      "role": 6,
+      "start": 1108.59,
+      "end": 1113.27,
+      "text": "No die, but an ace, for him; for he is but one."
+    },
+    {
+      "role": 3,
+      "start": 1113.27,
+      "end": 1119.03,
+      "text": "Less than an ace, man; for he is dead; he is nothing."
+    },
+    {
+      "role": 2,
+      "start": 1119.03,
+      "end": 1123.64,
+      "text": "With the help of a surgeon he might yet recover, and prove an ass."
+    },
+    {
+      "role": 1,
+      "start": 1123.64,
+      "end": 1128.42,
+      "text": "How chance Moonshine is gone before Thisbe comes back and finds her lover?"
+    },
+    {
+      "role": 2,
+      "start": 1128.42,
+      "end": 1134.47,
+      "text": "She will find him by starlight. Here she comes; and her passion ends the play."
+    },
+    {
+      "role": 0,
+      "start": 1134.47,
+      "end": 1136.24,
+      "text": "Re-enter Thisbe."
+    },
+    {
+      "role": 1,
+      "start": 1136.24,
+      "end": 1142.68,
+      "text": "Methinks she should not use a long one for such a Pyramus: I hope she will be brief."
+    },
+    {
+      "role": 6,
+      "start": 1142.68,
+      "end": 1147.89,
+      "text": "A mote will turn the balance, which Pyramus, which Thisbe, is the better; he for a man, God warrant us; she for a woman, God bless us."
+    },
+    {
+      "role": 3,
+      "start": 1147.89,
+      "end": 1151.57,
+      "text": "She hath spied him already with those sweet eyes."
+    },
+    {
+      "role": 6,
+      "start": 1151.57,
+      "end": 1154.46,
+      "text": "And thus she means, videlicet:--"
+    },
+    {
+      "role": 9,
+      "start": 1154.46,
+      "end": 1220.66,
+      "text": "Asleep, my love? What, dead, my dove? O Pyramus, arise! Speak, speak. Quite dumb? Dead, dead? A tomb Must cover thy sweet eyes. These My lips, This cherry nose, These yellow cowslip cheeks, Are gone, are gone: Lovers, make moan: His eyes were green as leeks."
+    },
+    {
+      "role": 9,
+      "start": 1220.66,
+      "end": 1256.21,
+      "text": "O Sisters Three, Come, come to me, With hands as pale as milk; Lay them in gore, Since you have shore With shears his thread of silk. Tongue, not a word: Come, trusty sword; Come, blade, my breast imbrue:"
+    },
+    {
+      "role": 0,
+      "start": 1256.21,
+      "end": 1256.21,
+      "text": "Stabs herself."
+    },
+    {
+      "role": 9,
+      "start": 1256.21,
+      "end": 1280.34,
+      "text": "And, farewell, friends; Thus Thisby ends: Adieu, adieu, adieu."
+    },
+    {
+      "role": 0,
+      "start": 1280.34,
+      "end": 1282.57,
+      "text": "Dies."
+    },
+    {
+      "role": 2,
+      "start": 1282.57,
+      "end": 1285.64,
+      "text": "Moonshine and Lion are left to bury the dead."
+    },
+    {
+      "role": 6,
+      "start": 1285.64,
+      "end": 1287.84,
+      "text": "Ay, and Wall too."
+    },
+    {
+      "role": 0,
+      "start": 1287.84,
+      "end": 1287.84,
+      "text": "Starting up."
+    },
+    {
+      "role": 12,
+      "start": 1287.84,
+      "end": 1298.31,
+      "text": "No assure you; the wall is down that parted their fathers. Will it please you to see the epilogue, or to hear a Bergomask dance between two of our company?"
+    },
+    {
+      "role": 2,
+      "start": 1298.31,
+      "end": 1307.95,
+      "text": "No epilogue, I pray you; for your play needs no excuse. Never excuse; for when the players are all dead, there needs none to be blamed."
+    },
+    {
+      "role": 2,
+      "start": 1307.95,
+      "end": 1323.38,
+      "text": "Marry, if he that writ it had played Pyramus and hanged himself in Thisbe's garter, it would have been a fine tragedy: and so it is, truly; and very notably discharged. But come, your Bergomask: let your epilogue alone."
+    },
+    {
+      "role": 0,
+      "start": 1323.38,
+      "end": 1325.65,
+      "text": "A dance."
+    },
+    {
+      "role": 2,
+      "start": 1325.65,
+      "end": 1340.34,
+      "text": "The iron tongue of midnight hath told twelve: Lovers, to bed; 'tis almost fairy time. I fear we shall out-sleep the coming morn As much as we this night have overwatch'd."
+    },
+    {
+      "role": 2,
+      "start": 1340.34,
+      "end": 1354.63,
+      "text": "This palpable-gross play hath well beguiled The heavy gait of night. Sweet friends, to bed. A fortnight hold we this solemnity, In nightly revels and new jollity."
+    },
+    {
+      "role": 0,
+      "start": 1354.63,
+      "end": 1359.37,
+      "text": "Exeunt. Enter Puck."
+    },
+    {
+      "role": 13,
+      "start": 1359.37,
+      "end": 1380.02,
+      "text": "Now the hungry lion roars, And the wolf behowls the moon; Whilst the heavy ploughman snores, All with weary task fordone. Now the wasted brands do glow, Whilst the screech-owl, screeching loud, Puts the wretch that lies in woe In remembrance of a shroud."
+    },
+    {
+      "role": 13,
+      "start": 1380.02,
+      "end": 1391.05,
+      "text": "Now it is the time of night That the graves all gaping wide, Every one lets forth his sprite, In the church-way paths to glide:"
+    },
+    {
+      "role": 13,
+      "start": 1391.05,
+      "end": 1412.36,
+      "text": "And we fairies, that do run By the triple Hecate's team, From the presence of the sun, Following darkness like a dream, Now are frolic: not a mouse Shall disturb this hallow'd house: I am sent with broom before, To sweep the dust behind the door."
+    },
+    {
+      "role": 0,
+      "start": 1412.36,
+      "end": 1416.37,
+      "text": "Enter Oberon and Titania with their train."
+    },
+    {
+      "role": 14,
+      "start": 1416.37,
+      "end": 1430.25,
+      "text": "Through the house give gathering light, By the dead and drowsy fire: Every elf and fairy sprite Hop as light as bird from brier; And this ditty, after me, Sing, and dance it trippingly."
+    },
+    {
+      "role": 15,
+      "start": 1430.25,
+      "end": 1442.82,
+      "text": "First, rehearse your song by rote To each word a warbling note: Hand in hand, with fairy grace, Will we sing, and bless this place."
+    },
+    {
+      "role": 0,
+      "start": 1442.82,
+      "end": 1444.37,
+      "text": "Song and dance."
+    },
+    {
+      "role": 14,
+      "start": 1444.37,
+      "end": 1457.01,
+      "text": "Now, until the break of day, Through this house each fairy stray. To the best bride-bed will we, Which by us shall blessed be; And the issue there create Ever shall be fortunate."
+    },
+    {
+      "role": 14,
+      "start": 1457.01,
+      "end": 1474.61,
+      "text": "So shall all the couples three Ever true in loving be; And the blots of Nature's hand Shall not in their issue stand; Never mole, hare lip, nor scar, Nor mark prodigious, such as are Despised in nativity, Shall upon their children be."
+    },
+    {
+      "role": 14,
+      "start": 1474.61,
+      "end": 1495.05,
+      "text": "With this field-dew consecrate, Every fairy take his gait; And each several chamber bless, Through this palace, with sweet peace; And the owner of it blest Ever shall in safety rest. Trip away; make no stay; Meet me all by break of day."
+    },
+    {
+      "role": 0,
+      "start": 1495.05,
+      "end": 1498.61,
+      "text": "Exeunt Oberon, Titania, and train."
+    },
+    {
+      "role": 13,
+      "start": 1498.61,
+      "end": 1518.29,
+      "text": "If we shadows have offended, Think but this, and all is mended, That you have but slumber'd here While these visions did appear. And this weak and idle theme, No more yielding but a dream, Gentles, do not reprehend: if you pardon, we will mend:"
+    },
+    {
+      "role": 13,
+      "start": 1518.29,
+      "end": 1540.39,
+      "text": "And, as I am an honest Puck, If we have unearned luck Now to 'scape the serpent's tongue, We will make amends ere long; Else the Puck a liar call; So, good night unto you all. Give me your hands, if we be friends, And Robin shall restore amends."
+    }
+  ]
+}

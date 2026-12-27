@@ -1,0 +1,265 @@
+{
+  "id": "hamlet-4-3",
+  "title": "Bound for England",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Claudius",
+    "Rosencrantz",
+    "Hamlet"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Elizabeth Klett",
+    "Grace",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:04:23.44–00:08:16.60",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 233.16,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Another room in the castle. Enter King Claudius, attended."
+    },
+    {
+      "role": 1,
+      "start": 5.8,
+      "end": 21.49,
+      "text": "I have sent to seek him, and to find the body. How dangerous is it that this man goes loose! Yet must not we put the strong law on him: He's loved of the distracted multitude, Who like not in their judgment, but their eyes;"
+    },
+    {
+      "role": 1,
+      "start": 21.49,
+      "end": 37.28,
+      "text": "And where tis so, the offender's scourge is weigh'd, But never the offence. To bear all smooth and even, This sudden sending him away must seem Deliberate pause: diseases desperate grown By desperate appliance are relieved, Or not at all."
+    },
+    {
+      "role": 0,
+      "start": 37.28,
+      "end": 39.02,
+      "text": "Enter Rosencrantz."
+    },
+    {
+      "role": 1,
+      "start": 39.02,
+      "end": 41.23,
+      "text": "How now! what hath befall'n?"
+    },
+    {
+      "role": 2,
+      "start": 41.23,
+      "end": 44.64,
+      "text": "Where the dead body is bestow'd, my lord, We cannot get from him."
+    },
+    {
+      "role": 1,
+      "start": 44.64,
+      "end": 46.3,
+      "text": "But where is he?"
+    },
+    {
+      "role": 2,
+      "start": 46.3,
+      "end": 49.26,
+      "text": "Without, my lord; guarded, to know your pleasure."
+    },
+    {
+      "role": 1,
+      "start": 49.26,
+      "end": 50.8,
+      "text": "Bring him before us."
+    },
+    {
+      "role": 2,
+      "start": 50.8,
+      "end": 53.85,
+      "text": "Ho, Guildenstern! bring in my lord."
+    },
+    {
+      "role": 0,
+      "start": 53.85,
+      "end": 56.62,
+      "text": "Enter Hamlet and Guildenstern."
+    },
+    {
+      "role": 1,
+      "start": 56.62,
+      "end": 60.04,
+      "text": "Now, Hamlet, where's Polonius?"
+    },
+    {
+      "role": 3,
+      "start": 60.04,
+      "end": 61.43,
+      "text": "At supper."
+    },
+    {
+      "role": 1,
+      "start": 61.43,
+      "end": 64.59,
+      "text": "At supper! where?"
+    },
+    {
+      "role": 3,
+      "start": 64.59,
+      "end": 71.36,
+      "text": "Not where he eats, but where he is eaten: a certain convocation of politic worms are e'en at him."
+    },
+    {
+      "role": 3,
+      "start": 71.36,
+      "end": 87.42,
+      "text": "Your worm is your only emperor for diet: we fat all creatures else to fat us, and we fat ourselves for maggots: your fat king and your lean beggar is but variable service, two dishes, but to one table: that's the end."
+    },
+    {
+      "role": 1,
+      "start": 87.42,
+      "end": 89.66,
+      "text": "Alas, alas!"
+    },
+    {
+      "role": 3,
+      "start": 89.66,
+      "end": 94.73,
+      "text": "A man may fish with the worm that hath eat of a king, and eat of the fish that hath fed of that worm."
+    },
+    {
+      "role": 1,
+      "start": 94.73,
+      "end": 97.62,
+      "text": "What dost you mean by this?"
+    },
+    {
+      "role": 3,
+      "start": 97.62,
+      "end": 103.08,
+      "text": "Nothing but to show you how a king may go a progress through the guts of a beggar."
+    },
+    {
+      "role": 1,
+      "start": 103.08,
+      "end": 106.3,
+      "text": "Where is Polonius?"
+    },
+    {
+      "role": 3,
+      "start": 106.3,
+      "end": 122.23,
+      "text": "In heaven; send hither to see: if your messenger find him not there, seek him i' the other place yourself. But indeed, if you find him not within this month, you shall nose him as you go up the stairs into the lobby."
+    },
+    {
+      "role": 1,
+      "start": 122.23,
+      "end": 123.65,
+      "text": "Go seek him there."
+    },
+    {
+      "role": 0,
+      "start": 123.65,
+      "end": 123.65,
+      "text": "To some Attendants."
+    },
+    {
+      "role": 3,
+      "start": 123.65,
+      "end": 125.38,
+      "text": "He will stay till ye come."
+    },
+    {
+      "role": 0,
+      "start": 125.38,
+      "end": 127.51,
+      "text": "Exeunt Attendants."
+    },
+    {
+      "role": 1,
+      "start": 127.51,
+      "end": 149.76,
+      "text": "Hamlet, this deed, for thine especial safety,-- Which we do tender, as we dearly grieve For that which thou hast done,--must send thee hence With fiery quickness: therefore prepare thyself; The bark is ready, and the wind at help, The associates tend, and every thing is bent For England."
+    },
+    {
+      "role": 3,
+      "start": 149.76,
+      "end": 150.84,
+      "text": "For England!"
+    },
+    {
+      "role": 1,
+      "start": 150.84,
+      "end": 152.82,
+      "text": "Ay, Hamlet."
+    },
+    {
+      "role": 3,
+      "start": 152.82,
+      "end": 153.39,
+      "text": "Good."
+    },
+    {
+      "role": 1,
+      "start": 153.39,
+      "end": 156.99,
+      "text": "So is it, if thou knew'st our purposes."
+    },
+    {
+      "role": 3,
+      "start": 156.99,
+      "end": 163.3,
+      "text": "I see a cherub that sees them. But, come; for England! Farewell, dear mother."
+    },
+    {
+      "role": 1,
+      "start": 163.3,
+      "end": 165.9,
+      "text": "Thy loving father, Hamlet."
+    },
+    {
+      "role": 3,
+      "start": 165.9,
+      "end": 174.79,
+      "text": "My mother: father and mother is man and wife; man and wife is one flesh; and so, my mother. Come, for England!"
+    },
+    {
+      "role": 0,
+      "start": 174.79,
+      "end": 175.92,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 175.92,
+      "end": 188.44,
+      "text": "Follow him at foot; tempt him with speed aboard; Delay it not; I'll have him hence to-night: Away! for every thing is seal'd and done That else leans on the affair: pray you, make haste."
+    },
+    {
+      "role": 0,
+      "start": 188.44,
+      "end": 191.58,
+      "text": "Exeunt Rosencrantz and Guildenstern."
+    },
+    {
+      "role": 1,
+      "start": 191.58,
+      "end": 210.37,
+      "text": "And, England, if my love thou hold'st at aught-- As my great power thereof may give thee sense, Since yet thy cicatrice looks raw and red After the Danish sword, and thy free awe Pays homage to us--thou mayst not coldly set Our sovereign process;"
+    },
+    {
+      "role": 1,
+      "start": 210.37,
+      "end": 231.92,
+      "text": "which imports at full, By letters congruing to that effect, The present death of Hamlet. Do it, England; For like the hectic in my blood he rages, And thou must cure me: till I know 'tis done, Howe'er my haps, my joys were ne'er begun."
+    },
+    {
+      "role": 0,
+      "start": 231.92,
+      "end": 233.16,
+      "text": "Exit."
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "id": "twelfth-2-3",
+  "title": "A Midnight Revel",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Sir Toby Belch",
+    "Sir Andrew",
+    "Feste (Clown)",
+    "Maria",
+    "Malvolio"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Bruce Pirie",
+    "mb",
+    "Chris Marcellus",
+    "Amanda Friday",
+    "Timothy Ferguson"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:06:00.40–00:15:41.34",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 580.94,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.67,
+      "text": "Olivia's house. Enter Sir Toby Belch and Sir Andrew."
+    },
+    {
+      "role": 1,
+      "start": 4.67,
+      "end": 13.0,
+      "text": "Approach, Sir Andrew: not to be abed after midnight is to be up betimes; and 'diluculo surgere,' thou know'st,--"
+    },
+    {
+      "role": 2,
+      "start": 13.0,
+      "end": 21.8,
+      "text": "Nay, my troth, I know not: but I know, to be up late is to be up late."
+    },
+    {
+      "role": 1,
+      "start": 21.8,
+      "end": 39.44,
+      "text": "A false conclusion: I hate it as an unfilled can. To be up after midnight and to go to bed then, is early: so that to go to bed after midnight is to go to bed betimes. Does not our life consist of the four elements?"
+    },
+    {
+      "role": 2,
+      "start": 39.44,
+      "end": 46.35,
+      "text": "Faith, so they say; but I think it rather consists of eating and drinking."
+    },
+    {
+      "role": 1,
+      "start": 46.35,
+      "end": 53.93,
+      "text": "Thou'rt a scholar; let us therefore eat and drink. Marian, I say! a stoup of wine!"
+    },
+    {
+      "role": 0,
+      "start": 53.93,
+      "end": 55.18,
+      "text": "Enter Clown."
+    },
+    {
+      "role": 2,
+      "start": 55.18,
+      "end": 57.2,
+      "text": "Here comes the fool, i' faith."
+    },
+    {
+      "role": 3,
+      "start": 57.2,
+      "end": 61.1,
+      "text": "How now, my hearts! did you never see the picture of 'we three'?"
+    },
+    {
+      "role": 1,
+      "start": 61.1,
+      "end": 64.68,
+      "text": "Welcome, ass. Now let's have a catch."
+    },
+    {
+      "role": 2,
+      "start": 64.68,
+      "end": 78.82,
+      "text": "By my troth, the fool has an excellent breast. I had rather than forty shillings I had such a leg, and so sweet a breath to sing, as the fool has."
+    },
+    {
+      "role": 2,
+      "start": 78.82,
+      "end": 99.76,
+      "text": "In sooth, thou wast in very gracious fooling last night, when thou spokest of Pigrogromitus, of the Vapians passing the equinoctial of Queubus: 'twas very good, i' faith. I sent thee sixpence for thy leman: hadst it?"
+    },
+    {
+      "role": 3,
+      "start": 99.76,
+      "end": 109.1,
+      "text": "I did impeticos thy gratillity; for Malvolio's nose is no whipstock: my lady has a white hand, and the Myrmidons are no bottle-ale houses."
+    },
+    {
+      "role": 2,
+      "start": 109.1,
+      "end": 116.36,
+      "text": "Excellent! why, this is the best fooling, when all is done. Now, a song."
+    },
+    {
+      "role": 1,
+      "start": 116.36,
+      "end": 119.38,
+      "text": "Come on; there is sixpence for you: let's have a song."
+    },
+    {
+      "role": 2,
+      "start": 119.38,
+      "end": 123.21,
+      "text": "There's a testril of me too: if one knight give a--"
+    },
+    {
+      "role": 3,
+      "start": 123.21,
+      "end": 125.88,
+      "text": "Would you have a love-song, or a song of good life?"
+    },
+    {
+      "role": 1,
+      "start": 125.88,
+      "end": 128.73,
+      "text": "A love-song, a love-song."
+    },
+    {
+      "role": 2,
+      "start": 128.73,
+      "end": 133.58,
+      "text": "Ay, ay: I care not for good life."
+    },
+    {
+      "role": 0,
+      "start": 133.58,
+      "end": 133.58,
+      "text": "Sings."
+    },
+    {
+      "role": 3,
+      "start": 133.58,
+      "end": 158.38,
+      "text": "O mistress mine, where are you roaming? O, stay and hear; your true love's coming, That can sing both high and low: Trip no further, pretty sweeting; Journeys end in lovers meeting, Every wise man's son doth know."
+    },
+    {
+      "role": 2,
+      "start": 158.38,
+      "end": 161.06,
+      "text": "Excellent good, i' faith."
+    },
+    {
+      "role": 1,
+      "start": 161.06,
+      "end": 162.64,
+      "text": "Good, good."
+    },
+    {
+      "role": 0,
+      "start": 162.64,
+      "end": 162.64,
+      "text": "Sings."
+    },
+    {
+      "role": 3,
+      "start": 162.64,
+      "end": 179.21,
+      "text": "What is love? 'tis not hereafter; Present mirth hath present laughter; What's to come is still unsure: In delay there lies no plenty; Then come kiss me, sweet and twenty, Youth's a stuff will not endure."
+    },
+    {
+      "role": 2,
+      "start": 179.21,
+      "end": 182.24,
+      "text": "A mellifluous voice, as I am true knight."
+    },
+    {
+      "role": 1,
+      "start": 182.24,
+      "end": 184.0,
+      "text": "A contagious breath."
+    },
+    {
+      "role": 2,
+      "start": 184.0,
+      "end": 187.22,
+      "text": "Very sweet and contagious, i' faith."
+    },
+    {
+      "role": 1,
+      "start": 187.22,
+      "end": 200.48,
+      "text": "To hear by the nose, it is dulcet in contagion. But shall we make the welkin dance indeed? shall we rouse the night-owl in a catch that will draw three souls out of one weaver? shall we do that?"
+    },
+    {
+      "role": 2,
+      "start": 200.48,
+      "end": 204.08,
+      "text": "An you love me, let's do't: I am dog at a catch."
+    },
+    {
+      "role": 3,
+      "start": 204.08,
+      "end": 206.95,
+      "text": "By'r lady, sir, and some dogs will catch well."
+    },
+    {
+      "role": 2,
+      "start": 206.95,
+      "end": 212.14,
+      "text": "Most certain. Let our catch be, 'Thou knave.'"
+    },
+    {
+      "role": 3,
+      "start": 212.14,
+      "end": 217.1,
+      "text": "'Hold thy peace, thou knave,' knight? I shall be constrained in't to call thee knave, knight."
+    },
+    {
+      "role": 2,
+      "start": 217.1,
+      "end": 226.21,
+      "text": "'Tis not the first time I have constrained one to call me knave. Begin, fool: it begins 'Hold thy peace.'"
+    },
+    {
+      "role": 3,
+      "start": 226.21,
+      "end": 228.77,
+      "text": "I shall never begin if I hold my peace."
+    },
+    {
+      "role": 2,
+      "start": 228.77,
+      "end": 232.0,
+      "text": "Good, i' faith. Come, begin."
+    },
+    {
+      "role": 0,
+      "start": 232.0,
+      "end": 235.23,
+      "text": "Catch sung. Enter Maria."
+    },
+    {
+      "role": 4,
+      "start": 235.23,
+      "end": 243.51,
+      "text": "What a caterwauling do you keep here! If my lady have not called up her steward Malvolio and bid him turn you out of doors, never trust me."
+    },
+    {
+      "role": 1,
+      "start": 243.51,
+      "end": 259.42,
+      "text": "My lady's a Cataian, we are politicians, Malvolio's a Peg-a-Ramsey, and 'Three merry men be we.' Am not I consanguineous? am I not of her blood? Tillyvally. Lady!"
+    },
+    {
+      "role": 0,
+      "start": 259.42,
+      "end": 259.42,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 259.42,
+      "end": 265.58,
+      "text": "'There dwelt a man in Babylon, lady, lady!'"
+    },
+    {
+      "role": 3,
+      "start": 265.58,
+      "end": 269.01,
+      "text": "Beshrew me, the knight's in admirable fooling."
+    },
+    {
+      "role": 2,
+      "start": 269.01,
+      "end": 278.96,
+      "text": "Ay, he does well enough if he be disposed, and so do I too: he does it with a better grace, but I do it more natural."
+    },
+    {
+      "role": 0,
+      "start": 278.96,
+      "end": 278.96,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 278.96,
+      "end": 282.38,
+      "text": "'O, the twelfth day of December,'--"
+    },
+    {
+      "role": 4,
+      "start": 282.38,
+      "end": 284.82,
+      "text": "For the love o' God, peace!"
+    },
+    {
+      "role": 0,
+      "start": 284.82,
+      "end": 286.55,
+      "text": "Enter Malvolio."
+    },
+    {
+      "role": 5,
+      "start": 286.55,
+      "end": 296.7,
+      "text": "My masters, are you mad? or what are you? Have ye no wit, manners, nor honesty, but to gabble like tinkers at this time of night?"
+    },
+    {
+      "role": 5,
+      "start": 296.7,
+      "end": 310.28,
+      "text": "Do ye make an alehouse of my lady's house, that ye squeak out your coziers' catches without any mitigation or remorse of voice? Is there no respect of place, persons, nor time in you?"
+    },
+    {
+      "role": 1,
+      "start": 310.28,
+      "end": 315.1,
+      "text": "We did keep time, sir, in our catches. Sneck up!"
+    },
+    {
+      "role": 5,
+      "start": 315.1,
+      "end": 325.85,
+      "text": "Sir Toby, I must be round with you. My lady bade me tell you, that, though she harbours you as her kinsman, she's nothing allied to your disorders."
+    },
+    {
+      "role": 5,
+      "start": 325.85,
+      "end": 337.59,
+      "text": "If you can separate yourself and your misdemeanors, you are welcome to the house; if not, an it would please you to take leave of her, she is very willing to bid you farewell."
+    },
+    {
+      "role": 1,
+      "start": 337.59,
+      "end": 341.72,
+      "text": "'Farewell, dear heart, since I must needs be gone.'"
+    },
+    {
+      "role": 4,
+      "start": 341.72,
+      "end": 343.23,
+      "text": "Nay, good Sir Toby."
+    },
+    {
+      "role": 3,
+      "start": 343.23,
+      "end": 347.39,
+      "text": "'His eyes do show his days are almost done.'"
+    },
+    {
+      "role": 5,
+      "start": 347.39,
+      "end": 348.56,
+      "text": "Is't even so?"
+    },
+    {
+      "role": 1,
+      "start": 348.56,
+      "end": 351.26,
+      "text": "'But I will never die.'"
+    },
+    {
+      "role": 3,
+      "start": 351.26,
+      "end": 354.14,
+      "text": "Sir Toby, there you lie."
+    },
+    {
+      "role": 5,
+      "start": 354.14,
+      "end": 356.0,
+      "text": "This is much credit to you."
+    },
+    {
+      "role": 1,
+      "start": 356.0,
+      "end": 358.81,
+      "text": "'Shall I bid him go?'"
+    },
+    {
+      "role": 3,
+      "start": 358.81,
+      "end": 361.38,
+      "text": "'What an if you do?'"
+    },
+    {
+      "role": 1,
+      "start": 361.38,
+      "end": 364.93,
+      "text": "'Shall I bid him go, and spare not?'"
+    },
+    {
+      "role": 3,
+      "start": 364.93,
+      "end": 368.42,
+      "text": "'O no, no, no, no, you dare not.'"
+    },
+    {
+      "role": 1,
+      "start": 368.42,
+      "end": 378.24,
+      "text": "Out o' tune, sir: ye lie. Art any more than a steward? Dost thou think, because thou art virtuous, there shall be no more cakes and ale?"
+    },
+    {
+      "role": 3,
+      "start": 378.24,
+      "end": 382.2,
+      "text": "Yes, by Saint Anne, and ginger shall be hot i' the mouth too."
+    },
+    {
+      "role": 1,
+      "start": 382.2,
+      "end": 389.32,
+      "text": "Thou'rt i' the right. Go, sir, rub your chain with crumbs. A stoup of wine, Maria!"
+    },
+    {
+      "role": 5,
+      "start": 389.32,
+      "end": 400.24,
+      "text": "Mistress Mary, if you prized my lady's favour at any thing more than contempt, you would not give means for this uncivil rule: she shall know of it, by this hand."
+    },
+    {
+      "role": 0,
+      "start": 400.24,
+      "end": 401.26,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 401.26,
+      "end": 402.92,
+      "text": "Go shake your ears."
+    },
+    {
+      "role": 2,
+      "start": 402.92,
+      "end": 411.07,
+      "text": "'Twere as good a deed as to drink when a man's a-hungry, to challenge him the field, and then to break promise with him and make a fool of him."
+    },
+    {
+      "role": 1,
+      "start": 411.07,
+      "end": 416.65,
+      "text": "Do't, knight: I'll write thee a challenge: or I'll deliver thy indignation to him by word of mouth."
+    },
+    {
+      "role": 4,
+      "start": 416.65,
+      "end": 423.86,
+      "text": "Sweet Sir Toby, be patient for tonight: since the youth of the count's was today with thy lady, she is much out of quiet."
+    },
+    {
+      "role": 4,
+      "start": 423.86,
+      "end": 435.16,
+      "text": "For Monsieur Malvolio, let me alone with him: if I do not gull him into a nayword, and make him a common recreation, do not think I have wit enough to lie straight in my bed: I know I can do it."
+    },
+    {
+      "role": 1,
+      "start": 435.16,
+      "end": 438.3,
+      "text": "Possess us, possess us; tell us something of him."
+    },
+    {
+      "role": 4,
+      "start": 438.3,
+      "end": 441.44,
+      "text": "Marry, sir, sometimes he is a kind of puritan."
+    },
+    {
+      "role": 2,
+      "start": 441.44,
+      "end": 446.29,
+      "text": "O, if I thought that I'ld beat him like a dog!"
+    },
+    {
+      "role": 1,
+      "start": 446.29,
+      "end": 450.0,
+      "text": "What, for being a puritan? thy exquisite reason, dear knight?"
+    },
+    {
+      "role": 2,
+      "start": 450.0,
+      "end": 455.02,
+      "text": "I have no exquisite reason for't, but I have reason good enough."
+    },
+    {
+      "role": 4,
+      "start": 455.02,
+      "end": 465.7,
+      "text": "The devil a puritan that he is, or any thing constantly, but a time-pleaser; an affectioned ass, that cons state without book and utters it by great swarths:"
+    },
+    {
+      "role": 4,
+      "start": 465.7,
+      "end": 478.9,
+      "text": "the best persuaded of himself, so crammed, as he thinks, with excellencies, that it is his grounds of faith that all that look on him love him; and on that vice in him will my revenge find notable cause to work."
+    },
+    {
+      "role": 1,
+      "start": 478.9,
+      "end": 480.48,
+      "text": "What wilt thou do?"
+    },
+    {
+      "role": 4,
+      "start": 480.48,
+      "end": 495.25,
+      "text": "I will drop in his way some obscure epistles of love; wherein, by the colour of his beard, the shape of his leg, the manner of his gait, the expressure of his eye, forehead, and complexion, he shall find himself most feelingly personated."
+    },
+    {
+      "role": 4,
+      "start": 495.25,
+      "end": 501.47,
+      "text": "I can write very like my lady your niece: on a forgotten matter we can hardly make distinction of our hands."
+    },
+    {
+      "role": 1,
+      "start": 501.47,
+      "end": 504.7,
+      "text": "Excellent! I smell a device."
+    },
+    {
+      "role": 2,
+      "start": 504.7,
+      "end": 507.18,
+      "text": "I have't in my nose too."
+    },
+    {
+      "role": 1,
+      "start": 507.18,
+      "end": 514.59,
+      "text": "He shall think, by the letters that thou wilt drop, that they come from my niece, and that she's in love with him."
+    },
+    {
+      "role": 4,
+      "start": 514.59,
+      "end": 517.94,
+      "text": "My purpose is, indeed, a horse of that colour."
+    },
+    {
+      "role": 2,
+      "start": 517.94,
+      "end": 520.83,
+      "text": "And your horse now would make him an ass."
+    },
+    {
+      "role": 4,
+      "start": 520.83,
+      "end": 522.56,
+      "text": "Ass, I doubt not."
+    },
+    {
+      "role": 2,
+      "start": 522.56,
+      "end": 524.94,
+      "text": "O, 'twill be admirable!"
+    },
+    {
+      "role": 4,
+      "start": 524.94,
+      "end": 539.34,
+      "text": "Sport royal, I warrant you: I know my physic will work with him. I will plant you two, and let the fool make a third, where he shall find the letter: observe his construction of it. For this night, to bed, and dream on the event. Farewell."
+    },
+    {
+      "role": 0,
+      "start": 539.34,
+      "end": 540.41,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 540.41,
+      "end": 542.8,
+      "text": "Good night, Penthesilea."
+    },
+    {
+      "role": 2,
+      "start": 542.8,
+      "end": 545.56,
+      "text": "Before me, she's a good wench."
+    },
+    {
+      "role": 1,
+      "start": 545.56,
+      "end": 552.74,
+      "text": "She's a beagle, true-bred, and one that adores me: what o' that?"
+    },
+    {
+      "role": 2,
+      "start": 552.74,
+      "end": 555.33,
+      "text": "I was adored once too."
+    },
+    {
+      "role": 1,
+      "start": 555.33,
+      "end": 558.76,
+      "text": "Let's to bed, knight. Thou hadst need send for more money."
+    },
+    {
+      "role": 2,
+      "start": 558.76,
+      "end": 562.72,
+      "text": "If I cannot recover your niece, I am a foul way out."
+    },
+    {
+      "role": 1,
+      "start": 562.72,
+      "end": 567.57,
+      "text": "Send for money, knight: if thou hast her not i' the end, call me cut."
+    },
+    {
+      "role": 2,
+      "start": 567.57,
+      "end": 572.62,
+      "text": "If I do not, never trust me, take it how you will."
+    },
+    {
+      "role": 1,
+      "start": 572.62,
+      "end": 579.14,
+      "text": "Come, come, I'll go burn some sack; 'tis too late to go to bed now: come, knight; come, knight."
+    },
+    {
+      "role": 0,
+      "start": 579.14,
+      "end": 580.94,
+      "text": "Exeunt."
+    }
+  ]
+}

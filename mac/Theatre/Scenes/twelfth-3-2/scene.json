@@ -1,0 +1,243 @@
+{
+  "id": "twelfth-3-2",
+  "title": "A Challenge for Cesario",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Sir Andrew",
+    "Sir Toby Belch",
+    "Fabian",
+    "Maria"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "mb",
+    "Bruce Pirie",
+    "Allison Walker Elders",
+    "Amanda Friday"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:08:25.33–00:12:27.20",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 241.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.37,
+      "text": "Olivia's house. Enter Sir Toby Belch, Sir Andrew, and Fabian."
+    },
+    {
+      "role": 1,
+      "start": 5.37,
+      "end": 8.96,
+      "text": "No, faith, I'll not stay a jot longer."
+    },
+    {
+      "role": 2,
+      "start": 8.96,
+      "end": 11.59,
+      "text": "Thy reason, dear venom, give thy reason."
+    },
+    {
+      "role": 3,
+      "start": 11.59,
+      "end": 14.33,
+      "text": "You must needs yield your reason, Sir Andrew."
+    },
+    {
+      "role": 1,
+      "start": 14.33,
+      "end": 23.71,
+      "text": "Marry, I saw your niece do more favours to the count's serving-man than ever she bestowed upon me; I saw't i' the orchard."
+    },
+    {
+      "role": 2,
+      "start": 23.71,
+      "end": 27.31,
+      "text": "Did she see thee the while, old boy? tell me that."
+    },
+    {
+      "role": 1,
+      "start": 27.31,
+      "end": 30.2,
+      "text": "As plain as I see you now."
+    },
+    {
+      "role": 3,
+      "start": 30.2,
+      "end": 32.93,
+      "text": "This was a great argument of love in her toward you."
+    },
+    {
+      "role": 1,
+      "start": 32.93,
+      "end": 35.57,
+      "text": "'Slight, will you make an ass o' me?"
+    },
+    {
+      "role": 3,
+      "start": 35.57,
+      "end": 40.11,
+      "text": "I will prove it legitimate, sir, upon the oaths of judgment and reason."
+    },
+    {
+      "role": 2,
+      "start": 40.11,
+      "end": 43.99,
+      "text": "And they have been grand-jury-men since before Noah was a sailor."
+    },
+    {
+      "role": 3,
+      "start": 43.99,
+      "end": 53.14,
+      "text": "She did show favour to the youth in your sight only to exasperate you, to awake your dormouse valour, to put fire in your heart and brimstone in your liver."
+    },
+    {
+      "role": 3,
+      "start": 53.14,
+      "end": 63.76,
+      "text": "You should then have accosted her; and with some excellent jests, fire-new from the mint, you should have banged the youth into dumbness. This was looked for at your hand, and this was balked:"
+    },
+    {
+      "role": 3,
+      "start": 63.76,
+      "end": 79.85,
+      "text": "the double gilt of this opportunity you let time wash off, and you are now sailed into the north of my lady's opinion; where you will hang like an icicle on a Dutchman's beard, unless you do redeem it by some laudable attempt either of valour or policy."
+    },
+    {
+      "role": 1,
+      "start": 79.85,
+      "end": 89.15,
+      "text": "An't be any way, it must be with valour; for policy I hate: I had as lief be a Brownist as a politician."
+    },
+    {
+      "role": 2,
+      "start": 89.15,
+      "end": 109.5,
+      "text": "Why, then, build me thy fortunes upon the basis of valour. Challenge me the count's youth to fight with him; hurt him in eleven places: my niece shall take note of it; and assure thyself, there is no love-broker in the world can more prevail in man's commendation with woman than report of valour."
+    },
+    {
+      "role": 3,
+      "start": 109.5,
+      "end": 112.05,
+      "text": "There is no way but this, Sir Andrew."
+    },
+    {
+      "role": 1,
+      "start": 112.05,
+      "end": 114.93,
+      "text": "Will either of you bear me a challenge to him?"
+    },
+    {
+      "role": 2,
+      "start": 114.93,
+      "end": 127.86,
+      "text": "Go, write it in a martial hand; be curst and brief; it is no matter how witty, so it be eloquent and fun of invention: taunt him with the licence of ink: if thou thou'st him some thrice, it shall not be amiss;"
+    },
+    {
+      "role": 2,
+      "start": 127.86,
+      "end": 144.27,
+      "text": "and as many lies as will lie in thy sheet of paper, although the sheet were big enough for the bed of Ware in England, set 'em down: go, about it. Let there be gall enough in thy ink, though thou write with a goose-pen, no matter: about it."
+    },
+    {
+      "role": 1,
+      "start": 144.27,
+      "end": 146.31,
+      "text": "Where shall I find you?"
+    },
+    {
+      "role": 2,
+      "start": 146.31,
+      "end": 148.83,
+      "text": "We'll call thee at the cubiculo: go."
+    },
+    {
+      "role": 0,
+      "start": 148.83,
+      "end": 150.43,
+      "text": "Exit Sir Andrew."
+    },
+    {
+      "role": 3,
+      "start": 150.43,
+      "end": 152.97,
+      "text": "This is a dear manikin to you, Sir Toby."
+    },
+    {
+      "role": 2,
+      "start": 152.97,
+      "end": 156.79,
+      "text": "I have been dear to him, lad, some two thousand strong, or so."
+    },
+    {
+      "role": 3,
+      "start": 156.79,
+      "end": 160.58,
+      "text": "We shall have a rare letter from him: but you'll not deliver't?"
+    },
+    {
+      "role": 2,
+      "start": 160.58,
+      "end": 176.9,
+      "text": "Never trust me, then; and by all means stir on the youth to an answer. I think oxen and wainropes cannot hale them together. For Andrew, if he were opened, and you find so much blood in his liver as will clog the foot of a flea, I'll eat the rest of the anatomy."
+    },
+    {
+      "role": 3,
+      "start": 176.9,
+      "end": 181.97,
+      "text": "And his opposite, the youth, bears in his visage no great presage of cruelty."
+    },
+    {
+      "role": 0,
+      "start": 181.97,
+      "end": 183.51,
+      "text": "Enter Maria."
+    },
+    {
+      "role": 2,
+      "start": 183.51,
+      "end": 186.39,
+      "text": "Look, where the youngest wren of nine comes."
+    },
+    {
+      "role": 4,
+      "start": 186.39,
+      "end": 206.28,
+      "text": "If you desire the spleen, and will laugh yourself into stitches, follow me. Yond gull Malvolio is turned heathen, a very renegado; for there is no Christian, that means to be saved by believing rightly, can ever believe such impossible passages of grossness. He's in yellow stockings."
+    },
+    {
+      "role": 2,
+      "start": 206.28,
+      "end": 208.13,
+      "text": "And cross-gartered?"
+    },
+    {
+      "role": 4,
+      "start": 208.13,
+      "end": 225.82,
+      "text": "Most villanously; like a pedant that keeps a school i' the church. I have dogged him, like his murderer. He does obey every point of the letter that I dropped to betray him: he does smile his face into more lines than is in the new map with the augmentation of the Indies:"
+    },
+    {
+      "role": 4,
+      "start": 225.82,
+      "end": 237.61,
+      "text": "you have not seen such a thing as 'tis. I can hardly forbear hurling things at him. I know my lady will strike him: if she do, he'll smile and take't for a great favour."
+    },
+    {
+      "role": 2,
+      "start": 237.61,
+      "end": 240.26,
+      "text": "Come, bring us, bring us where he is."
+    },
+    {
+      "role": 0,
+      "start": 240.26,
+      "end": 241.87,
+      "text": "Exeunt."
+    }
+  ]
+}

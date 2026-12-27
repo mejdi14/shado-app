@@ -1,0 +1,821 @@
+{
+  "id": "caesar-3-1",
+  "title": "At the Capitol",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Caesar",
+    "Soothsayer",
+    "Artemidorus",
+    "Decius Brutus",
+    "Publius",
+    "Cassius",
+    "Popilius",
+    "Brutus",
+    "Cinna",
+    "Metellus Cimber",
+    "Casca",
+    "Trebonius",
+    "Servant",
+    "Antony"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Kim Stich",
+    "Availle",
+    "Aspergine",
+    "Kalynda",
+    "Nathan Miller",
+    "Christopher Sanner",
+    "Andrew",
+    "Denny Sayers",
+    "Sonja",
+    "Chris Caron",
+    "mb",
+    "Mark I. Smith",
+    "Laurie Anne Walden",
+    "Barry Eads"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_03_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:21.34–00:17:11.18",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 1009.84,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 22.57,
+      "text": "Rome. Before the Capitol; the Senate sitting above. A crowd of people; among them Artemidorus and the Soothsayer. Flourish. Enter Caesar, Brutus, Cassius, Casca, Decius Brutus, Metellus Cimber, Trebonius, Cinna, Antony, Lepidus, Popilius, Publius, and others."
+    },
+    {
+      "role": 0,
+      "start": 22.57,
+      "end": 24.54,
+      "text": "To the Soothsayer."
+    },
+    {
+      "role": 1,
+      "start": 24.54,
+      "end": 27.68,
+      "text": "The ides of March are come."
+    },
+    {
+      "role": 2,
+      "start": 27.68,
+      "end": 30.34,
+      "text": "Ay, Caesar; but not gone."
+    },
+    {
+      "role": 3,
+      "start": 30.34,
+      "end": 33.24,
+      "text": "Hail, Caesar! read this schedule."
+    },
+    {
+      "role": 4,
+      "start": 33.24,
+      "end": 38.34,
+      "text": "Trebonius doth desire you to o'erread, At your best leisure, this his humble suit."
+    },
+    {
+      "role": 3,
+      "start": 38.34,
+      "end": 45.38,
+      "text": "O Caesar, read mine first; for mine's a suit That touches Caesar nearer: read it, great Caesar."
+    },
+    {
+      "role": 1,
+      "start": 45.38,
+      "end": 48.79,
+      "text": "What touches us ourself shall be last served."
+    },
+    {
+      "role": 3,
+      "start": 48.79,
+      "end": 52.06,
+      "text": "Delay not, Caesar; read it instantly."
+    },
+    {
+      "role": 1,
+      "start": 52.06,
+      "end": 54.5,
+      "text": "What, is the fellow mad?"
+    },
+    {
+      "role": 5,
+      "start": 54.5,
+      "end": 56.51,
+      "text": "Sirrah, give place."
+    },
+    {
+      "role": 6,
+      "start": 56.51,
+      "end": 60.17,
+      "text": "What, urge you your petitions in the street? Come to the Capitol."
+    },
+    {
+      "role": 0,
+      "start": 60.17,
+      "end": 63.79,
+      "text": "Caesar goes up to the Senate-House, the rest following."
+    },
+    {
+      "role": 7,
+      "start": 63.79,
+      "end": 66.46,
+      "text": "I wish your enterprise to-day may thrive."
+    },
+    {
+      "role": 6,
+      "start": 66.46,
+      "end": 68.58,
+      "text": "What enterprise, Popilius?"
+    },
+    {
+      "role": 7,
+      "start": 68.58,
+      "end": 69.9,
+      "text": "Fare you well."
+    },
+    {
+      "role": 0,
+      "start": 69.9,
+      "end": 71.76,
+      "text": "Advances to Caesar."
+    },
+    {
+      "role": 8,
+      "start": 71.76,
+      "end": 74.26,
+      "text": "What said Popilius Lena?"
+    },
+    {
+      "role": 6,
+      "start": 74.26,
+      "end": 79.22,
+      "text": "He wish'd to-day our enterprise might thrive. I fear our purpose is discovered."
+    },
+    {
+      "role": 8,
+      "start": 79.22,
+      "end": 82.68,
+      "text": "Look, how he makes to Caesar; mark him."
+    },
+    {
+      "role": 6,
+      "start": 82.68,
+      "end": 91.9,
+      "text": "Casca, be sudden, for we fear prevention. Brutus, what shall be done? If this be known, Cassius or Caesar never shall turn back, For I will slay myself."
+    },
+    {
+      "role": 8,
+      "start": 91.9,
+      "end": 102.56,
+      "text": "Cassius, be constant: Popilius Lena speaks not of our purposes; For, look, he smiles, and Caesar doth not change."
+    },
+    {
+      "role": 6,
+      "start": 102.56,
+      "end": 107.0,
+      "text": "Trebonius knows his time; for, look you, Brutus. He draws Mark Antony out of the way."
+    },
+    {
+      "role": 0,
+      "start": 107.0,
+      "end": 109.72,
+      "text": "Exeunt Antony and Trebonius."
+    },
+    {
+      "role": 4,
+      "start": 109.72,
+      "end": 114.58,
+      "text": "Where is Metellus Cimber? Let him go, And presently prefer his suit to Caesar."
+    },
+    {
+      "role": 8,
+      "start": 114.58,
+      "end": 119.45,
+      "text": "He is address'd: press near and second him."
+    },
+    {
+      "role": 9,
+      "start": 119.45,
+      "end": 123.17,
+      "text": "Casca, you are the first that rears your hand."
+    },
+    {
+      "role": 1,
+      "start": 123.17,
+      "end": 129.98,
+      "text": "Are we all ready? What is now amiss That Caesar and his senate must redress?"
+    },
+    {
+      "role": 10,
+      "start": 129.98,
+      "end": 138.68,
+      "text": "Most high, most mighty, and most puissant Caesar, Metellus Cimber throws before thy seat An humble heart,--"
+    },
+    {
+      "role": 0,
+      "start": 138.68,
+      "end": 139.82,
+      "text": "Kneeling."
+    },
+    {
+      "role": 1,
+      "start": 139.82,
+      "end": 159.26,
+      "text": "I must prevent thee, Cimber. These couchings and these lowly courtesies Might fire the blood of ordinary men, And turn pre-ordinance and first decree Into the law of children. Be not fond, To think that Caesar bears such rebel blood That will be thaw'd from the true quality With that which melteth fools;"
+    },
+    {
+      "role": 1,
+      "start": 159.26,
+      "end": 180.12,
+      "text": "I mean, sweet words, Low-crooked court'sies and base spaniel-fawning. Thy brother by decree is banished: If thou dost bend and pray and fawn for him, I spurn thee like a cur out of my way. Know, Caesar doth not wrong, nor without cause Will he be satisfied."
+    },
+    {
+      "role": 10,
+      "start": 180.12,
+      "end": 188.42,
+      "text": "Is there no voice more worthy than my own To sound more sweetly in great Caesar's ear For the repealing of my banish'd brother?"
+    },
+    {
+      "role": 8,
+      "start": 188.42,
+      "end": 199.36,
+      "text": "I kiss thy hand, but not in flattery, Caesar; Desiring thee that Publius Cimber may Have an immediate freedom of repeal."
+    },
+    {
+      "role": 1,
+      "start": 199.36,
+      "end": 201.08,
+      "text": "What, Brutus!"
+    },
+    {
+      "role": 6,
+      "start": 201.08,
+      "end": 208.28,
+      "text": "Pardon, Caesar; Caesar, pardon: As low as to thy foot doth Cassius fall, To beg enfranchisement for Publius Cimber."
+    },
+    {
+      "role": 6,
+      "start": 208.28,
+      "end": 222.06,
+      "text": "I could be well moved, if I were as you: If I could pray to move, prayers would move me: But I am constant as the northern star, Of whose true-fix'd and resting quality There is no fellow in the firmament."
+    },
+    {
+      "role": 6,
+      "start": 222.06,
+      "end": 239.72,
+      "text": "The skies are painted with unnumber'd sparks, They are all fire and every one doth shine, But there's but one in all doth hold his place: So in the world; 'tis furnish'd well with men, And men are flesh and blood, and apprehensive;"
+    },
+    {
+      "role": 6,
+      "start": 239.72,
+      "end": 256.35,
+      "text": "Yet in the number I do know but one That unassailable holds on his rank, Unshaked of motion: and that I am he, Let me a little show it, even in this; That I was constant Cimber should be banish'd, And constant do remain to keep him so."
+    },
+    {
+      "role": 9,
+      "start": 256.35,
+      "end": 257.63,
+      "text": "O Caesar,--"
+    },
+    {
+      "role": 1,
+      "start": 257.63,
+      "end": 260.79,
+      "text": "Hence! wilt thou lift up Olympus?"
+    },
+    {
+      "role": 4,
+      "start": 260.79,
+      "end": 261.91,
+      "text": "Great Caesar,--"
+    },
+    {
+      "role": 1,
+      "start": 261.91,
+      "end": 264.2,
+      "text": "Doth not Brutus bootless kneel?"
+    },
+    {
+      "role": 11,
+      "start": 264.2,
+      "end": 266.4,
+      "text": "Speak, hands for me!"
+    },
+    {
+      "role": 0,
+      "start": 266.4,
+      "end": 271.56,
+      "text": "Casca first, then the other Conspirators and Brutus stab Caesar."
+    },
+    {
+      "role": 1,
+      "start": 271.56,
+      "end": 278.47,
+      "text": "Et tu, Brute! Then fall, Caesar."
+    },
+    {
+      "role": 0,
+      "start": 278.47,
+      "end": 279.62,
+      "text": "Dies."
+    },
+    {
+      "role": 9,
+      "start": 279.62,
+      "end": 287.96,
+      "text": "Liberty! Freedom! Tyranny is dead! Run hence, proclaim, cry it about the streets."
+    },
+    {
+      "role": 6,
+      "start": 287.96,
+      "end": 292.25,
+      "text": "Some to the common pulpits, and cry out 'Liberty, freedom, and enfranchisement!'"
+    },
+    {
+      "role": 8,
+      "start": 292.25,
+      "end": 301.8,
+      "text": "People and senators, be not affrighted; Fly not; stand stiff: ambition's debt is paid."
+    },
+    {
+      "role": 11,
+      "start": 301.8,
+      "end": 303.66,
+      "text": "Go to the pulpit, Brutus."
+    },
+    {
+      "role": 4,
+      "start": 303.66,
+      "end": 305.03,
+      "text": "And Cassius too."
+    },
+    {
+      "role": 8,
+      "start": 305.03,
+      "end": 306.6,
+      "text": "Where's Publius?"
+    },
+    {
+      "role": 9,
+      "start": 306.6,
+      "end": 309.97,
+      "text": "Here, quite confounded with this mutiny."
+    },
+    {
+      "role": 10,
+      "start": 309.97,
+      "end": 314.29,
+      "text": "Stand fast together, lest some friend of Caesar's Should chance--"
+    },
+    {
+      "role": 8,
+      "start": 314.29,
+      "end": 325.26,
+      "text": "Talk not of standing. Publius, good cheer; There is no harm intended to your person, Nor to no Roman else: so tell them, Publius."
+    },
+    {
+      "role": 6,
+      "start": 325.26,
+      "end": 329.42,
+      "text": "And leave us, Publius; lest that the people, Rushing on us, should do your age some mischief."
+    },
+    {
+      "role": 8,
+      "start": 329.42,
+      "end": 336.82,
+      "text": "Do so: and let no man abide this deed, But we the doers."
+    },
+    {
+      "role": 0,
+      "start": 336.82,
+      "end": 339.04,
+      "text": "Re-enter Trebonius."
+    },
+    {
+      "role": 6,
+      "start": 339.04,
+      "end": 340.44,
+      "text": "Where is Antony?"
+    },
+    {
+      "role": 12,
+      "start": 340.44,
+      "end": 350.12,
+      "text": "Fled to his house amazed: Men, wives and children stare, cry out and run As it were doomsday."
+    },
+    {
+      "role": 8,
+      "start": 350.12,
+      "end": 362.3,
+      "text": "Fates, we will know your pleasures: That we shall die, we know; 'tis but the time And drawing days out, that men stand upon."
+    },
+    {
+      "role": 6,
+      "start": 362.3,
+      "end": 366.9,
+      "text": "Why, he that cuts off twenty years of life Cuts off so many years of fearing death."
+    },
+    {
+      "role": 8,
+      "start": 366.9,
+      "end": 377.72,
+      "text": "Grant that, and then is death a benefit: So are we Caesar's friends, that have abridged His time of fearing death."
+    },
+    {
+      "role": 8,
+      "start": 377.72,
+      "end": 401.42,
+      "text": "Stoop, Romans, stoop, And let us bathe our hands in Caesar's blood Up to the elbows, and besmear our swords: Then walk we forth, even to the market-place, And, waving our red weapons o'er our heads, Let's all cry 'Peace, freedom and liberty!'"
+    },
+    {
+      "role": 6,
+      "start": 401.42,
+      "end": 409.22,
+      "text": "Stoop, then, and wash. How many ages hence Shall this our lofty scene be acted over In states unborn and accents yet unknown!"
+    },
+    {
+      "role": 8,
+      "start": 409.22,
+      "end": 420.24,
+      "text": "How many times shall Caesar bleed in sport, That now on Pompey's basis lies along No worthier than the dust!"
+    },
+    {
+      "role": 6,
+      "start": 420.24,
+      "end": 425.66,
+      "text": "So oft as that shall be, So often shall the knot of us be call'd The men that gave their country liberty."
+    },
+    {
+      "role": 4,
+      "start": 425.66,
+      "end": 427.52,
+      "text": "What, shall we forth?"
+    },
+    {
+      "role": 6,
+      "start": 427.52,
+      "end": 434.1,
+      "text": "Ay, every man away: Brutus shall lead; and we will grace his heels With the most boldest and best hearts of Rome."
+    },
+    {
+      "role": 0,
+      "start": 434.1,
+      "end": 435.85,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 8,
+      "start": 435.85,
+      "end": 440.42,
+      "text": "Soft! who comes here? A friend of Antony's."
+    },
+    {
+      "role": 13,
+      "start": 440.42,
+      "end": 463.23,
+      "text": "Thus, Brutus, did my master bid me kneel: Thus did Mark Antony bid me fall down; And, being prostrate, thus he bade me say: Brutus is noble, wise, valiant, and honest; Caesar was mighty, bold, royal, and loving: Say I love Brutus, and I honour him; Say I fear'd Caesar, honour'd him and loved him."
+    },
+    {
+      "role": 13,
+      "start": 463.23,
+      "end": 475.02,
+      "text": "If Brutus will vouchsafe that Antony May safely come to him, and be resolved How Caesar hath deserved to lie in death, Mark Antony shall not love Caesar dead So well as Brutus living;"
+    },
+    {
+      "role": 13,
+      "start": 475.02,
+      "end": 484.14,
+      "text": "but will follow The fortunes and affairs of noble Brutus Thorough the hazards of this untrod state With all true faith. So says my master Antony."
+    },
+    {
+      "role": 8,
+      "start": 484.14,
+      "end": 499.79,
+      "text": "Thy master is a wise and valiant Roman; I never thought him worse. Tell him, so please him come unto this place, He shall be satisfied; and, by my honour, Depart untouch'd."
+    },
+    {
+      "role": 13,
+      "start": 499.79,
+      "end": 501.42,
+      "text": "I'll fetch him presently."
+    },
+    {
+      "role": 0,
+      "start": 501.42,
+      "end": 502.68,
+      "text": "Exit."
+    },
+    {
+      "role": 8,
+      "start": 502.68,
+      "end": 506.48,
+      "text": "I know that we shall have him well to friend."
+    },
+    {
+      "role": 6,
+      "start": 506.48,
+      "end": 513.4,
+      "text": "I wish we may: but yet have I a mind That fears him much; and my misgiving still Falls shrewdly to the purpose."
+    },
+    {
+      "role": 8,
+      "start": 513.4,
+      "end": 515.38,
+      "text": "But here comes Antony."
+    },
+    {
+      "role": 0,
+      "start": 515.38,
+      "end": 517.34,
+      "text": "Re-enter Antony."
+    },
+    {
+      "role": 8,
+      "start": 517.34,
+      "end": 519.46,
+      "text": "Welcome, Mark Antony."
+    },
+    {
+      "role": 14,
+      "start": 519.46,
+      "end": 537.54,
+      "text": "O mighty Caesar! dost thou lie so low? Are all thy conquests, glories, triumphs, spoils, Shrunk to this little measure? Fare thee well. I know not, gentlemen, what you intend, Who else must be let blood, who else is rank:"
+    },
+    {
+      "role": 14,
+      "start": 537.54,
+      "end": 549.58,
+      "text": "If I myself, there is no hour so fit As Caesar's death hour, nor no instrument Of half that worth as those your swords, made rich With the most noble blood of all this world."
+    },
+    {
+      "role": 14,
+      "start": 549.58,
+      "end": 557.71,
+      "text": "I do beseech ye, if you bear me hard, Now, whilst your purpled hands do reek and smoke, Fulfil your pleasure."
+    },
+    {
+      "role": 14,
+      "start": 557.71,
+      "end": 572.12,
+      "text": "Live a thousand years, I shall not find myself so apt to die: No place will please me so, no mean of death, As here by Caesar, and by you cut off, The choice and master spirits of this age."
+    },
+    {
+      "role": 8,
+      "start": 572.12,
+      "end": 590.4,
+      "text": "O Antony, beg not your death of us. Though now we must appear bloody and cruel, As, by our hands and this our present act, You see we do, yet see you but our hands And this the bleeding business they have done:"
+    },
+    {
+      "role": 8,
+      "start": 590.4,
+      "end": 607.38,
+      "text": "Our hearts you see not; they are pitiful; And pity to the general wrong of Rome-- As fire drives out fire, so pity pity-- Hath done this deed on Caesar."
+    },
+    {
+      "role": 8,
+      "start": 607.38,
+      "end": 627.25,
+      "text": "For your part, To you our swords have leaden points, Mark Antony: Our arms, in strength of malice, and our hearts Of brothers' temper, do receive you in With all kind love, good thoughts, and reverence."
+    },
+    {
+      "role": 6,
+      "start": 627.25,
+      "end": 631.42,
+      "text": "Your voice shall be as strong as any man's In the disposing of new dignities."
+    },
+    {
+      "role": 8,
+      "start": 631.42,
+      "end": 648.28,
+      "text": "Only be patient till we have appeased The multitude, beside themselves with fear, And then we will deliver you the cause, Why I, that did love Caesar when I struck him, Have thus proceeded."
+    },
+    {
+      "role": 14,
+      "start": 648.28,
+      "end": 673.6,
+      "text": "I doubt not of your wisdom. Let each man render me his bloody hand: First, Marcus Brutus, will I shake with you; Next, Caius Cassius, do I take your hand; Now, Decius Brutus, yours: now yours, Metellus; Yours, Cinna; and, my valiant Casca, yours; Though last, not last in love, yours, good Trebonius."
+    },
+    {
+      "role": 14,
+      "start": 673.6,
+      "end": 686.79,
+      "text": "Gentlemen all,--alas, what shall I say? My credit now stands on such slippery ground, That one of two bad ways you must conceit me, Either a coward or a flatterer."
+    },
+    {
+      "role": 14,
+      "start": 686.79,
+      "end": 704.78,
+      "text": "That I did love thee, Caesar, O, 'tis true: If then thy spirit look upon us now, Shall it not grieve thee dearer than thy death, To see thy thy Anthony making his peace, Shaking the bloody fingers of thy foes, Most noble! in the presence of thy corse?"
+    },
+    {
+      "role": 14,
+      "start": 704.78,
+      "end": 718.16,
+      "text": "Had I as many eyes as thou hast wounds, Weeping as fast as they stream forth thy blood, It would become me better than to close In terms of friendship with thine enemies. Pardon me, Julius!"
+    },
+    {
+      "role": 14,
+      "start": 718.16,
+      "end": 740.79,
+      "text": "Here wast thou bay'd, brave hart; Here didst thou fall; and here thy hunters stand, Sign'd in thy spoil, and crimson'd in thy lethe. O world, thou wast the forest to this hart; And this, indeed, O world, the heart of thee. How like a deer, strucken by many princes, Dost thou here lie!"
+    },
+    {
+      "role": 6,
+      "start": 740.79,
+      "end": 741.76,
+      "text": "Mark Antony,--"
+    },
+    {
+      "role": 14,
+      "start": 741.76,
+      "end": 749.16,
+      "text": "Pardon me, Caius Cassius: The enemies of Caesar shall say this; Then, in a friend, it is cold modesty."
+    },
+    {
+      "role": 6,
+      "start": 749.16,
+      "end": 760.02,
+      "text": "I blame you not for praising Caesar so; But what compact mean you to have with us? Will you be prick'd in number of our friends; Or shall we on, and not depend on you?"
+    },
+    {
+      "role": 14,
+      "start": 760.02,
+      "end": 775.3,
+      "text": "Therefore I took your hands, but was, indeed, Sway'd from the point, by looking down on Caesar. Friends am I with you all and love you all, Upon this hope, that you shall give me reasons Why and wherein Caesar was dangerous."
+    },
+    {
+      "role": 8,
+      "start": 775.3,
+      "end": 787.1,
+      "text": "Or else were this a savage spectacle: Our reasons are so full of good regard That were you, Antony, the son of Caesar, You should be satisfied."
+    },
+    {
+      "role": 14,
+      "start": 787.1,
+      "end": 798.25,
+      "text": "That's all I seek: And am moreover suitor that I may Produce his body to the market-place; And in the pulpit, as becomes a friend, Speak in the order of his funeral."
+    },
+    {
+      "role": 8,
+      "start": 798.25,
+      "end": 800.6,
+      "text": "You shall, Mark Antony."
+    },
+    {
+      "role": 6,
+      "start": 800.6,
+      "end": 802.02,
+      "text": "Brutus, a word with you."
+    },
+    {
+      "role": 0,
+      "start": 802.02,
+      "end": 803.86,
+      "text": "Aside to Brutus."
+    },
+    {
+      "role": 6,
+      "start": 803.86,
+      "end": 811.91,
+      "text": "You know not what you do: do not consent That Antony speak in his funeral: Know you how much the people may be moved By that which he will utter?"
+    },
+    {
+      "role": 8,
+      "start": 811.91,
+      "end": 836.97,
+      "text": "By your pardon; I will myself into the pulpit first, And show the reason of our Caesar's death: What Antony shall speak, I will protest He speaks by leave and by permission, And that we are contented Caesar shall Have all true rites and lawful ceremonies. It shall advantage more than do us wrong."
+    },
+    {
+      "role": 6,
+      "start": 836.97,
+      "end": 841.1,
+      "text": "I know not what may fall; I like it not."
+    },
+    {
+      "role": 8,
+      "start": 841.1,
+      "end": 857.56,
+      "text": "Mark Antony, here, take you Caesar's body. You shall not in your funeral speech blame us, But speak all good you can devise of Caesar, And say you do't by our permission;"
+    },
+    {
+      "role": 8,
+      "start": 857.56,
+      "end": 869.84,
+      "text": "Else shall you not have any hand at all About his funeral: and you shall speak In the same pulpit whereto I am going, After my speech is ended."
+    },
+    {
+      "role": 14,
+      "start": 869.84,
+      "end": 872.81,
+      "text": "Be it so. I do desire no more."
+    },
+    {
+      "role": 8,
+      "start": 872.81,
+      "end": 877.26,
+      "text": "Prepare the body then, and follow us."
+    },
+    {
+      "role": 0,
+      "start": 877.26,
+      "end": 879.76,
+      "text": "Exeunt all but Antony."
+    },
+    {
+      "role": 14,
+      "start": 879.76,
+      "end": 893.84,
+      "text": "O, pardon me, thou bleeding piece of earth, That I am meek and gentle with these butchers! Thou art the ruins of the noblest man That ever lived in the tide of times. Woe to the hand that shed this costly blood!"
+    },
+    {
+      "role": 14,
+      "start": 893.84,
+      "end": 912.37,
+      "text": "Over thy wounds now do I prophesy,-- Which, like dumb mouths, do ope their ruby lips, To beg the voice and utterance of my tongue-- A curse shall light upon the limbs of men; Domestic fury and fierce civil strife Shall cumber all the parts of Italy;"
+    },
+    {
+      "role": 14,
+      "start": 912.37,
+      "end": 925.86,
+      "text": "Blood and destruction shall be so in use And dreadful objects so familiar That mothers shall but smile when they behold Their infants quarter'd with the hands of war; All pity choked with custom of fell deeds:"
+    },
+    {
+      "role": 14,
+      "start": 925.86,
+      "end": 944.15,
+      "text": "And Caesar's spirit, ranging for revenge, With Ate by his side come hot from hell, Shall in these confines with a monarch's voice Cry 'Havoc,' and let slip the dogs of war; That this foul deed shall smell above the earth With carrion men, groaning for burial."
+    },
+    {
+      "role": 0,
+      "start": 944.15,
+      "end": 945.74,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 14,
+      "start": 945.74,
+      "end": 948.61,
+      "text": "You serve Octavius Caesar, do you not?"
+    },
+    {
+      "role": 13,
+      "start": 948.61,
+      "end": 950.32,
+      "text": "I do, Mark Antony."
+    },
+    {
+      "role": 14,
+      "start": 950.32,
+      "end": 952.92,
+      "text": "Caesar did write for him to come to Rome."
+    },
+    {
+      "role": 13,
+      "start": 952.92,
+      "end": 959.5,
+      "text": "He did receive his letters, and is coming; And bid me say to you by word of mouth-- O Caesar!--"
+    },
+    {
+      "role": 0,
+      "start": 959.5,
+      "end": 961.13,
+      "text": "Seeing the body."
+    },
+    {
+      "role": 14,
+      "start": 961.13,
+      "end": 973.27,
+      "text": "Thy heart is big, get thee apart and weep. Passion, I see, is catching; for mine eyes, Seeing those beads of sorrow stand in thine, Began to water. Is thy master coming?"
+    },
+    {
+      "role": 13,
+      "start": 973.27,
+      "end": 976.27,
+      "text": "He lies to-night within seven leagues of Rome."
+    },
+    {
+      "role": 14,
+      "start": 976.27,
+      "end": 987.84,
+      "text": "Post back with speed, and tell him what hath chanced: Here is a mourning Rome, a dangerous Rome, No Rome of safety for Octavius yet; Hie hence, and tell him so."
+    },
+    {
+      "role": 14,
+      "start": 987.84,
+      "end": 1006.43,
+      "text": "Yet, stay awhile; Thou shalt not back till I have borne this corse Into the market-place: there shall I try In my oration, how the people take The cruel issue of these bloody men; According to the which, thou shalt discourse To young Octavius of the state of things. Lend me your hand."
+    },
+    {
+      "role": 0,
+      "start": 1006.43,
+      "end": 1009.84,
+      "text": "Exeunt with Caesar's body."
+    }
+  ]
+}

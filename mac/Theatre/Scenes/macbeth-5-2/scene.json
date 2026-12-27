@@ -1,0 +1,99 @@
+{
+  "id": "macbeth-5-2",
+  "title": "The Forces Gather",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "Menteith",
+    "Angus",
+    "Caithness",
+    "Lennox"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "David Lawrence",
+    "Annoying Twit",
+    "David Nicol",
+    "Mirza"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:04:48.52–00:06:41.40",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 112.88,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.62,
+      "text": "The country near Dunsinane. Drum and colours. Enter Menteith, Caithness, Angus, Lennox, and Soldiers."
+    },
+    {
+      "role": 1,
+      "start": 9.62,
+      "end": 22.79,
+      "text": "The English power is near, led on by Malcolm, His uncle Siward and the good Macduff: Revenges burn in them; for their dear causes Would to the bleeding and the grim alarm Excite the mortified man."
+    },
+    {
+      "role": 2,
+      "start": 22.79,
+      "end": 28.16,
+      "text": "Near Birnam wood Shall we well meet them; that way are they coming."
+    },
+    {
+      "role": 3,
+      "start": 28.16,
+      "end": 31.07,
+      "text": "Who knows if Donalbain be with his brother?"
+    },
+    {
+      "role": 4,
+      "start": 31.07,
+      "end": 42.26,
+      "text": "For certain, sir, he is not: I have a file Of all the gentry: there is Siward's son, And many unrough youths that even now Protest their first of manhood."
+    },
+    {
+      "role": 1,
+      "start": 42.26,
+      "end": 44.02,
+      "text": "What does the tyrant?"
+    },
+    {
+      "role": 3,
+      "start": 44.02,
+      "end": 60.08,
+      "text": "Great Dunsinane he strongly fortifies: Some say he's mad; others that lesser hate him Do call it valiant fury: but, for certain, He cannot buckle his distemper'd cause Within the belt of rule."
+    },
+    {
+      "role": 2,
+      "start": 60.08,
+      "end": 79.44,
+      "text": "Now does he feel His secret murders sticking on his hands; Now minutely revolts upbraid his faith-breach; Those he commands move only in command, Nothing in love: now does he feel his title Hang loose about him, like a giant's robe Upon a dwarfish thief."
+    },
+    {
+      "role": 1,
+      "start": 79.44,
+      "end": 87.4,
+      "text": "Who then shall blame His pester'd senses to recoil and start, When all that is within him does condemn Itself for being there?"
+    },
+    {
+      "role": 3,
+      "start": 87.4,
+      "end": 101.8,
+      "text": "Well, march we on, To give obedience where 'tis truly owed: Meet we the medicine of the sickly weal, And with him pour we in our country's purge Each drop of us."
+    },
+    {
+      "role": 4,
+      "start": 101.8,
+      "end": 109.96,
+      "text": "Or so much as it needs, To dew the sovereign flower and drown the weeds. Make we our march towards Birnam."
+    },
+    {
+      "role": 0,
+      "start": 109.96,
+      "end": 112.88,
+      "text": "Exeunt, marching."
+    }
+  ]
+}

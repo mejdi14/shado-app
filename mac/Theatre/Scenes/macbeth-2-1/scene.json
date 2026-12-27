@@ -1,0 +1,199 @@
+{
+  "id": "macbeth-2-1",
+  "title": "The Dagger",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Banquo",
+    "Fleance",
+    "Macbeth"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Simon Larois",
+    "Aaron Elliott",
+    "Mark F. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:19.35–00:04:11.19",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 231.84,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.05,
+      "text": "Court of Macbeth's castle. Enter Banquo, and Fleance bearing a torch before him."
+    },
+    {
+      "role": 1,
+      "start": 6.05,
+      "end": 7.84,
+      "text": "How goes the night, boy?"
+    },
+    {
+      "role": 2,
+      "start": 7.84,
+      "end": 10.86,
+      "text": "The moon is down; I have not heard the clock."
+    },
+    {
+      "role": 1,
+      "start": 10.86,
+      "end": 12.77,
+      "text": "And she goes down at twelve."
+    },
+    {
+      "role": 2,
+      "start": 12.77,
+      "end": 15.19,
+      "text": "I take't, 'tis later, sir."
+    },
+    {
+      "role": 1,
+      "start": 15.19,
+      "end": 35.8,
+      "text": "Hold, take my sword. There's husbandry in heaven; Their candles are all out. Take thee that too. A heavy summons lies like lead upon me, And yet I would not sleep: merciful powers, Restrain in me the cursed thoughts that nature Gives way to in repose!"
+    },
+    {
+      "role": 0,
+      "start": 35.8,
+      "end": 38.99,
+      "text": "Enter Macbeth, and a Servant with a torch."
+    },
+    {
+      "role": 1,
+      "start": 38.99,
+      "end": 41.23,
+      "text": "Give me my sword. Who's there?"
+    },
+    {
+      "role": 3,
+      "start": 41.23,
+      "end": 42.39,
+      "text": "A friend."
+    },
+    {
+      "role": 1,
+      "start": 42.39,
+      "end": 60.45,
+      "text": "What, sir, not yet at rest? The king's a-bed: He hath been in unusual pleasure, and Sent forth great largess to your offices. This diamond he greets your wife withal, By the name of most kind hostess; and shut up In measureless content."
+    },
+    {
+      "role": 3,
+      "start": 60.45,
+      "end": 66.61,
+      "text": "Being unprepared, Our will became the servant to defect; Which else should free have wrought."
+    },
+    {
+      "role": 1,
+      "start": 66.61,
+      "end": 74.19,
+      "text": "All's well. I dreamt last night of the three weird sisters: To you they have show'd some truth."
+    },
+    {
+      "role": 3,
+      "start": 74.19,
+      "end": 84.27,
+      "text": "I think not of them: Yet, when we can entreat an hour to serve, We would spend it in some words upon that business, If you would grant the time."
+    },
+    {
+      "role": 1,
+      "start": 84.27,
+      "end": 86.13,
+      "text": "At your kind'st leisure."
+    },
+    {
+      "role": 3,
+      "start": 86.13,
+      "end": 91.2,
+      "text": "If you shall cleave to my consent, when 'tis, It shall make honour for you."
+    },
+    {
+      "role": 1,
+      "start": 91.2,
+      "end": 99.44,
+      "text": "So I lose none In seeking to augment it, but still keep My bosom franchised and allegiance clear, I shall be counsell'd."
+    },
+    {
+      "role": 3,
+      "start": 99.44,
+      "end": 101.33,
+      "text": "Good repose the while!"
+    },
+    {
+      "role": 1,
+      "start": 101.33,
+      "end": 103.27,
+      "text": "Thanks, sir: the like to you!"
+    },
+    {
+      "role": 0,
+      "start": 103.27,
+      "end": 106.11,
+      "text": "Exeunt Banquo and Fleance."
+    },
+    {
+      "role": 3,
+      "start": 106.11,
+      "end": 112.4,
+      "text": "Go bid thy mistress, when my drink is ready, She strike upon the bell. Get thee to bed."
+    },
+    {
+      "role": 0,
+      "start": 112.4,
+      "end": 114.17,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 3,
+      "start": 114.17,
+      "end": 131.46,
+      "text": "Is this a dagger which I see before me, The handle toward my hand? Come, let me clutch thee. I have thee not, and yet I see thee still. Art thou not, fatal vision, sensible To feeling as to sight?"
+    },
+    {
+      "role": 3,
+      "start": 131.46,
+      "end": 150.31,
+      "text": "or art thou but A dagger of the mind, a false creation, Proceeding from the heat-oppressed brain? I see thee yet, in form as palpable As this which now I draw. Thou marshall'st me the way that I was going; And such an instrument I was to use."
+    },
+    {
+      "role": 3,
+      "start": 150.31,
+      "end": 168.94,
+      "text": "Mine eyes are made the fools o' the other senses, Or else worth all the rest; I see thee still, And on thy blade and dudgeon gouts of blood, Which was not so before. There's no such thing: It is the bloody business which informs Thus to mine eyes."
+    },
+    {
+      "role": 3,
+      "start": 168.94,
+      "end": 192.85,
+      "text": "Now o'er the one halfworld Nature seems dead, and wicked dreams abuse The curtain'd sleep; witchcraft celebrates Pale Hecate's offerings, and wither'd murder, Alarum'd by his sentinel, the wolf, Whose howl's his watch, thus with his stealthy pace. With Tarquin's ravishing strides, towards his design Moves like a ghost."
+    },
+    {
+      "role": 3,
+      "start": 192.85,
+      "end": 214.39,
+      "text": "Thou sure and firm-set earth, Hear not my steps, which way they walk, for fear Thy very stones prate of my whereabout, And take the present horror from the time, Which now suits with it. Whiles I threat, he lives: Words to the heat of deeds too cold breath gives."
+    },
+    {
+      "role": 0,
+      "start": 214.39,
+      "end": 216.51,
+      "text": "A bell rings."
+    },
+    {
+      "role": 3,
+      "start": 216.51,
+      "end": 229.35,
+      "text": "I go, and it is done; the bell invites me. Hear it not, Duncan; for it is a knell That summons thee to heaven or to hell."
+    },
+    {
+      "role": 0,
+      "start": 229.35,
+      "end": 231.84,
+      "text": "Exit."
+    }
+  ]
+}

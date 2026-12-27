@@ -1,0 +1,183 @@
+{
+  "id": "macbeth-3-3",
+  "title": "The Ambush",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "First Murderer",
+    "Third Murderer",
+    "Second Murderer",
+    "Banquo"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "hefyd",
+    "Annoying Twit",
+    "Anna Roberts",
+    "Simon Larois"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:11:43.96–00:13:10.76",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 86.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.01,
+      "text": "A park near the palace. Enter three Murderers."
+    },
+    {
+      "role": 1,
+      "start": 4.01,
+      "end": 6.58,
+      "text": "But who did bid thee join with us?"
+    },
+    {
+      "role": 2,
+      "start": 6.58,
+      "end": 8.12,
+      "text": "Macbeth."
+    },
+    {
+      "role": 3,
+      "start": 8.12,
+      "end": 13.96,
+      "text": "He needs not our mistrust, since he delivers Our offices and what we have to do To the direction just."
+    },
+    {
+      "role": 1,
+      "start": 13.96,
+      "end": 27.26,
+      "text": "Then stand with us. The west yet glimmers with some streaks of day: Now spurs the lated traveller apace To gain the timely inn; and near approaches The subject of our watch."
+    },
+    {
+      "role": 2,
+      "start": 27.26,
+      "end": 30.24,
+      "text": "Hark! I hear horses."
+    },
+    {
+      "role": 0,
+      "start": 30.24,
+      "end": 31.45,
+      "text": "Within."
+    },
+    {
+      "role": 4,
+      "start": 31.45,
+      "end": 33.29,
+      "text": "Give us a light there, ho!"
+    },
+    {
+      "role": 3,
+      "start": 33.29,
+      "end": 38.96,
+      "text": "Then 'tis he: the rest That are within the note of expectation Already are i' the court."
+    },
+    {
+      "role": 1,
+      "start": 38.96,
+      "end": 40.88,
+      "text": "His horses go about."
+    },
+    {
+      "role": 2,
+      "start": 40.88,
+      "end": 49.46,
+      "text": "Almost a mile: but he does usually, So all men do, from hence to the palace gate Make it their walk."
+    },
+    {
+      "role": 3,
+      "start": 49.46,
+      "end": 51.24,
+      "text": "A light, a light!"
+    },
+    {
+      "role": 0,
+      "start": 51.24,
+      "end": 54.31,
+      "text": "Enter Banquo, and Fleance with a torch."
+    },
+    {
+      "role": 2,
+      "start": 54.31,
+      "end": 55.6,
+      "text": "'Tis he."
+    },
+    {
+      "role": 1,
+      "start": 55.6,
+      "end": 57.18,
+      "text": "Stand to't."
+    },
+    {
+      "role": 4,
+      "start": 57.18,
+      "end": 59.08,
+      "text": "It will be rain to-night."
+    },
+    {
+      "role": 1,
+      "start": 59.08,
+      "end": 60.58,
+      "text": "Let it come down."
+    },
+    {
+      "role": 0,
+      "start": 60.58,
+      "end": 62.44,
+      "text": "They set upon Banquo."
+    },
+    {
+      "role": 4,
+      "start": 62.44,
+      "end": 69.72,
+      "text": "O, treachery! Fly, good Fleance, fly, fly, fly! Thou mayst revenge. O slave!"
+    },
+    {
+      "role": 0,
+      "start": 69.72,
+      "end": 72.98,
+      "text": "Dies. Fleance escapes."
+    },
+    {
+      "role": 2,
+      "start": 72.98,
+      "end": 74.95,
+      "text": "Who did strike out the light?"
+    },
+    {
+      "role": 1,
+      "start": 74.95,
+      "end": 76.34,
+      "text": "Wast not the way?"
+    },
+    {
+      "role": 2,
+      "start": 76.34,
+      "end": 79.34,
+      "text": "There's but one down; the son is fled."
+    },
+    {
+      "role": 3,
+      "start": 79.34,
+      "end": 81.84,
+      "text": "We have lost Best half of our affair."
+    },
+    {
+      "role": 1,
+      "start": 81.84,
+      "end": 84.9,
+      "text": "Well, let's away, and say how much is done."
+    },
+    {
+      "role": 0,
+      "start": 84.9,
+      "end": 86.8,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "romeo-1-4",
+  "title": "Queen Mab",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Narrator",
+    "Romeo",
+    "Benvolio",
+    "Mercutio"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "mb",
+    "MarcyT",
+    "Eden Rea-Hedrick"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:28:08.78–00:33:33.01",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 324.23,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.66,
+      "text": "A street. Enter Romeo, Mercutio, Benvolio, with five or six Maskers, Torch-bearers, and others."
+    },
+    {
+      "role": 1,
+      "start": 7.66,
+      "end": 12.54,
+      "text": "What, shall this speech be spoke for our excuse? Or shall we on without a apology?"
+    },
+    {
+      "role": 2,
+      "start": 12.54,
+      "end": 25.13,
+      "text": "The date is out of such prolixity: We'll have no Cupid hoodwink'd with a scarf, Bearing a Tartar's painted bow of lath, Scaring the ladies like a crow-keeper;"
+    },
+    {
+      "role": 2,
+      "start": 25.13,
+      "end": 38.02,
+      "text": "Nor no without-book prologue, faintly spoke After the prompter, for our entrance: But let them measure us by what they will; We'll measure them a measure, and be gone."
+    },
+    {
+      "role": 1,
+      "start": 38.02,
+      "end": 43.84,
+      "text": "Give me a torch: I am not for this ambling; Being but heavy, I will bear the light."
+    },
+    {
+      "role": 3,
+      "start": 43.84,
+      "end": 46.79,
+      "text": "Nay, gentle Romeo, we must have you dance."
+    },
+    {
+      "role": 1,
+      "start": 46.79,
+      "end": 55.3,
+      "text": "Not I, believe me: you have dancing shoes With nimble soles: I have a soul of lead So stakes me to the ground I cannot move."
+    },
+    {
+      "role": 3,
+      "start": 55.3,
+      "end": 60.3,
+      "text": "You are a lover; borrow Cupid's wings, And soar with them above a common bound."
+    },
+    {
+      "role": 1,
+      "start": 60.3,
+      "end": 74.05,
+      "text": "I am too sore enpierced with his shaft To soar with his light feathers, and so bound, I cannot bound a pitch above dull woe: Under love's heavy burden do I sink."
+    },
+    {
+      "role": 3,
+      "start": 74.05,
+      "end": 79.36,
+      "text": "And, to sink in it, should you burden love; Too great oppression for a tender thing."
+    },
+    {
+      "role": 1,
+      "start": 79.36,
+      "end": 87.34,
+      "text": "Is love a tender thing? it is too rough, Too rude, too boisterous, and it pricks like thorn."
+    },
+    {
+      "role": 3,
+      "start": 87.34,
+      "end": 102.29,
+      "text": "If love be rough with you, be rough with love; Prick love for pricking, and you beat love down. Give me a case to put my visage in: A visor for a visor! what care I What curious eye doth quote deformities? Here are the beetle brows shall blush for me."
+    },
+    {
+      "role": 2,
+      "start": 102.29,
+      "end": 108.96,
+      "text": "Come, knock and enter; and no sooner in, But every man betake him to his legs."
+    },
+    {
+      "role": 1,
+      "start": 108.96,
+      "end": 123.44,
+      "text": "A torch for me: let wantons light of heart Tickle the senseless rushes with their heels, For I am proverb'd with a grandsire phrase; I'll be a candle-holder, and look on. The game was ne'er so fair, and I am done."
+    },
+    {
+      "role": 3,
+      "start": 123.44,
+      "end": 134.46,
+      "text": "Tut, dun's the mouse, the constable's own word: If thou art dun, we'll draw thee from the mire Of this sir-reverence love, wherein thou stick'st Up to the ears. Come, we burn daylight, ho!"
+    },
+    {
+      "role": 1,
+      "start": 134.46,
+      "end": 136.56,
+      "text": "Nay, that's not so."
+    },
+    {
+      "role": 3,
+      "start": 136.56,
+      "end": 145.9,
+      "text": "I mean, sir, in delay We waste our lights in vain, like lamps by day. Take our good meaning, for our judgment sits Five times in that ere once in our five wits."
+    },
+    {
+      "role": 1,
+      "start": 145.9,
+      "end": 149.16,
+      "text": "And we mean well in going to this mask; But 'tis no wit to go."
+    },
+    {
+      "role": 3,
+      "start": 149.16,
+      "end": 151.22,
+      "text": "Why, may one ask?"
+    },
+    {
+      "role": 1,
+      "start": 151.22,
+      "end": 153.01,
+      "text": "I dream'd a dream to-night."
+    },
+    {
+      "role": 3,
+      "start": 153.01,
+      "end": 154.51,
+      "text": "And so did I."
+    },
+    {
+      "role": 1,
+      "start": 154.51,
+      "end": 156.37,
+      "text": "Well, what was yours?"
+    },
+    {
+      "role": 3,
+      "start": 156.37,
+      "end": 158.36,
+      "text": "That dreamers often lie."
+    },
+    {
+      "role": 1,
+      "start": 158.36,
+      "end": 161.54,
+      "text": "In bed asleep, while they do dream things true."
+    },
+    {
+      "role": 3,
+      "start": 161.54,
+      "end": 175.3,
+      "text": "O, then, I see Queen Mab hath been with you. She is the fairies' midwife, and she comes In shape no bigger than an agate-stone On the fore-finger of an alderman, Drawn with a team of little atomies Athwart men's noses as they lie asleep;"
+    },
+    {
+      "role": 3,
+      "start": 175.3,
+      "end": 190.15,
+      "text": "Her wagon-spokes made of long spiders' legs, The cover of the wings of grasshoppers, The traces of the smallest spider's web, The collars of the moonshine's watery beams, Her whip of cricket's bone, the lash of film, Her wagoner a small grey-coated gnat,"
+    },
+    {
+      "role": 3,
+      "start": 190.15,
+      "end": 206.93,
+      "text": "Not so big as a round little worm Prick'd from the lazy finger of a maid; Her chariot is an empty hazel-nut Made by the joiner squirrel or old grub, Time out o' mind the fairies' coachmakers. And in this state she gallops night by night Through lovers' brains, and then they dream of love;"
+    },
+    {
+      "role": 3,
+      "start": 206.93,
+      "end": 220.16,
+      "text": "O'er courtiers' knees, that dream on court'sies straight, O'er lawyers' fingers, who straight dream on fees, O'er ladies ' lips, who straight on kisses dream, Which oft the angry Mab with blisters plagues, Because their breaths with sweetmeats tainted are:"
+    },
+    {
+      "role": 3,
+      "start": 220.16,
+      "end": 232.36,
+      "text": "Sometime she gallops o'er a courtier's nose, And then dreams he of smelling out a suit; And sometime comes she with a tithe-pig's tail Tickling a parson's nose as a' lies asleep, Then dreams, he of another benefice:"
+    },
+    {
+      "role": 3,
+      "start": 232.36,
+      "end": 249.4,
+      "text": "Sometime she driveth o'er a soldier's neck, And then dreams he of cutting foreign throats, Of breaches, ambuscadoes, Spanish blades, Of healths five-fathom deep; and then anon Drums in his ear, at which he starts and wakes, And being thus frighted swears a prayer or two And sleeps again."
+    },
+    {
+      "role": 3,
+      "start": 249.4,
+      "end": 258.19,
+      "text": "This is that very Mab That plats the manes of horses in the night, And bakes the elflocks in foul sluttish hairs, Which once untangled, much misfortune bodes:"
+    },
+    {
+      "role": 3,
+      "start": 258.19,
+      "end": 265.56,
+      "text": "This is the hag, when maids lie on their backs, That presses them and learns them first to bear, Making them women of good carriage: This is she--"
+    },
+    {
+      "role": 1,
+      "start": 265.56,
+      "end": 271.21,
+      "text": "Peace, peace, Mercutio, peace! Thou talk'st of nothing."
+    },
+    {
+      "role": 3,
+      "start": 271.21,
+      "end": 281.24,
+      "text": "True, I talk of dreams, Which are the children of an idle brain, Begot of nothing but vain fantasy, Which is as thin of substance as the air And more inconstant than the wind,"
+    },
+    {
+      "role": 3,
+      "start": 281.24,
+      "end": 288.46,
+      "text": "who wooes Even now the frozen bosom of the north, And, being anger'd, puffs away from thence, Turning his face to the dew-dropping south."
+    },
+    {
+      "role": 2,
+      "start": 288.46,
+      "end": 296.57,
+      "text": "This wind, you talk of, blows us from ourselves; Supper is done, and we shall come too late."
+    },
+    {
+      "role": 1,
+      "start": 296.57,
+      "end": 314.56,
+      "text": "I fear, too early: for my mind misgives Some consequence yet hanging in the stars Shall bitterly begin his fearful date With this night's revels and expire the term Of a despised life closed in my breast By some vile forfeit of untimely death."
+    },
+    {
+      "role": 1,
+      "start": 314.56,
+      "end": 320.89,
+      "text": "But He, that hath the steerage of my course, Direct my sail! On, lusty gentlemen."
+    },
+    {
+      "role": 2,
+      "start": 320.89,
+      "end": 322.88,
+      "text": "Strike, drum."
+    },
+    {
+      "role": 0,
+      "start": 322.88,
+      "end": 324.23,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "id": "macbeth-3-1",
+  "title": "A Plot against Banquo",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Banquo",
+    "Macbeth",
+    "Lady Macbeth",
+    "Attendant",
+    "First Murderer",
+    "Second Murderer",
+    "Both Murderers"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Simon Larois",
+    "Mark F. Smith",
+    "Elizabeth Klett",
+    "Anna Simon",
+    "hefyd",
+    "Anna Roberts",
+    "hefyd & Anna Roberts"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:19.03–00:08:12.58",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 473.55,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.57,
+      "text": "Forres. The palace. Enter Banquo."
+    },
+    {
+      "role": 1,
+      "start": 4.57,
+      "end": 25.85,
+      "text": "Thou hast it now: king, Cawdor, Glamis, all, As the weird women promised, and, I fear, Thou play'dst most foully for't: yet it was said It should not stand in thy posterity, But that myself should be the root and father Of many kings."
+    },
+    {
+      "role": 1,
+      "start": 25.85,
+      "end": 40.58,
+      "text": "If there come truth from them-- As upon thee, Macbeth, their speeches shine-- Why, by the verities on thee made good, May they not be my oracles as well, And set me up in hope? But hush! no more."
+    },
+    {
+      "role": 0,
+      "start": 40.58,
+      "end": 49.57,
+      "text": "Sennet sounded. Enter Macbeth, as king, Lady Macbeth, as queen, Lennox, Ross, Lords, Ladies, and Attendants."
+    },
+    {
+      "role": 2,
+      "start": 49.57,
+      "end": 51.65,
+      "text": "Here's our chief guest."
+    },
+    {
+      "role": 3,
+      "start": 51.65,
+      "end": 59.26,
+      "text": "If he had been forgotten, It had been as a gap in our great feast, And all-thing unbecoming."
+    },
+    {
+      "role": 2,
+      "start": 59.26,
+      "end": 64.15,
+      "text": "To-night we hold a solemn supper sir, And I'll request your presence."
+    },
+    {
+      "role": 1,
+      "start": 64.15,
+      "end": 72.17,
+      "text": "Let your highness Command upon me; to the which my duties Are with a most indissoluble tie For ever knit."
+    },
+    {
+      "role": 2,
+      "start": 72.17,
+      "end": 74.14,
+      "text": "Ride you this afternoon?"
+    },
+    {
+      "role": 1,
+      "start": 74.14,
+      "end": 75.73,
+      "text": "Ay, my good lord."
+    },
+    {
+      "role": 2,
+      "start": 75.73,
+      "end": 86.36,
+      "text": "We should have else desired your good advice, Which still hath been both grave and prosperous, In this day's council; but we'll take to-morrow. Is't far you ride?"
+    },
+    {
+      "role": 1,
+      "start": 86.36,
+      "end": 96.07,
+      "text": "As far, my lord, as will fill up the time 'Twixt this and supper: go not my horse the better, I must become a borrower of the night For a dark hour or twain."
+    },
+    {
+      "role": 2,
+      "start": 96.07,
+      "end": 98.27,
+      "text": "Fail not our feast."
+    },
+    {
+      "role": 1,
+      "start": 98.27,
+      "end": 100.59,
+      "text": "My lord, I will not."
+    },
+    {
+      "role": 2,
+      "start": 100.59,
+      "end": 122.62,
+      "text": "We hear, our bloody cousins are bestow'd In England and in Ireland, not confessing Their cruel parricide, filling their hearers With strange invention: but of that to-morrow, When therewithal we shall have cause of state Craving us jointly. Hie you to horse: adieu, Till you return at night. Goes Fleance with you?"
+    },
+    {
+      "role": 1,
+      "start": 122.62,
+      "end": 125.8,
+      "text": "Ay, my good lord: our time does call upon 's."
+    },
+    {
+      "role": 2,
+      "start": 125.8,
+      "end": 132.11,
+      "text": "I wish your horses swift and sure of foot; And so I do commend you to their backs. Farewell."
+    },
+    {
+      "role": 0,
+      "start": 132.11,
+      "end": 133.71,
+      "text": "Exit Banquo."
+    },
+    {
+      "role": 2,
+      "start": 133.71,
+      "end": 145.77,
+      "text": "Let every man be master of his time Till seven at night: to make society The sweeter welcome, we will keep ourself Till supper-time alone: while then, God be with you!"
+    },
+    {
+      "role": 0,
+      "start": 145.77,
+      "end": 148.99,
+      "text": "Exeunt all but Macbeth, and an attendant."
+    },
+    {
+      "role": 2,
+      "start": 148.99,
+      "end": 152.95,
+      "text": "Sirrah, a word with you: attend those men Our pleasure?"
+    },
+    {
+      "role": 4,
+      "start": 152.95,
+      "end": 156.07,
+      "text": "They are, my lord, without the palace gate."
+    },
+    {
+      "role": 2,
+      "start": 156.07,
+      "end": 157.65,
+      "text": "Bring them before us."
+    },
+    {
+      "role": 0,
+      "start": 157.65,
+      "end": 159.12,
+      "text": "Exit Attendant."
+    },
+    {
+      "role": 2,
+      "start": 159.12,
+      "end": 179.03,
+      "text": "To be thus is nothing; But to be safely thus.--Our fears in Banquo Stick deep; and in his royalty of nature Reigns that which would be fear'd: 'tis much he dares; And, to that dauntless temper of his mind, He hath a wisdom that doth guide his valour To act in safety."
+    },
+    {
+      "role": 2,
+      "start": 179.03,
+      "end": 196.15,
+      "text": "There is none but he Whose being I do fear: and, under him, My Genius is rebuked; as, it is said, Mark Antony's was by Caesar. He chid the sisters When first they put the name of king upon me, And bade them speak to him:"
+    },
+    {
+      "role": 2,
+      "start": 196.15,
+      "end": 215.61,
+      "text": "then prophet-like They hail'd him father to a line of kings: Upon my head they placed a fruitless crown, And put a barren sceptre in my gripe, Thence to be wrench'd with an unlineal hand, No son of mine succeeding. If 't be so, For Banquo's issue have I filed my mind;"
+    },
+    {
+      "role": 2,
+      "start": 215.61,
+      "end": 238.87,
+      "text": "For them the gracious Duncan have I murder'd; Put rancours in the vessel of my peace Only for them; and mine eternal jewel Given to the common enemy of man, To make them kings, the seed of Banquo kings! Rather than so, come fate into the list. And champion me to the utterance! Who's there!"
+    },
+    {
+      "role": 0,
+      "start": 238.87,
+      "end": 242.03,
+      "text": "Re-enter Attendant, with two Murderers."
+    },
+    {
+      "role": 2,
+      "start": 242.03,
+      "end": 245.83,
+      "text": "Now go to the door, and stay there till we call."
+    },
+    {
+      "role": 0,
+      "start": 245.83,
+      "end": 247.91,
+      "text": "Exit Attendant."
+    },
+    {
+      "role": 2,
+      "start": 247.91,
+      "end": 251.04,
+      "text": "Was it not yesterday we spoke together?"
+    },
+    {
+      "role": 5,
+      "start": 251.04,
+      "end": 253.69,
+      "text": "It was, so please your highness."
+    },
+    {
+      "role": 2,
+      "start": 253.69,
+      "end": 264.38,
+      "text": "Well then, now Have you consider'd of my speeches? Know That it was he in the times past which held you So under fortune, which you thought had been Our innocent self:"
+    },
+    {
+      "role": 2,
+      "start": 264.38,
+      "end": 281.5,
+      "text": "this I made good to you In our last conference, pass'd in probation with you, How you were borne in hand, how cross'd, the instruments, Who wrought with them, and all things else that might To half a soul and to a notion crazed Say 'Thus did Banquo.'"
+    },
+    {
+      "role": 5,
+      "start": 281.5,
+      "end": 283.34,
+      "text": "You made it known to us."
+    },
+    {
+      "role": 2,
+      "start": 283.34,
+      "end": 294.34,
+      "text": "I did so, and went further, which is now Our point of second meeting. Do you find Your patience so predominant in your nature That you can let this go?"
+    },
+    {
+      "role": 2,
+      "start": 294.34,
+      "end": 303.27,
+      "text": "Are you so gospell'd To pray for this good man and for his issue, Whose heavy hand hath bow'd you to the grave And beggar'd yours for ever?"
+    },
+    {
+      "role": 5,
+      "start": 303.27,
+      "end": 305.37,
+      "text": "We are men, my liege."
+    },
+    {
+      "role": 2,
+      "start": 305.37,
+      "end": 329.39,
+      "text": "Ay, in the catalogue ye go for men; As hounds and greyhounds, mongrels, spaniels, curs, Shoughs, water-rugs and demi-wolves, are clept All by the name of dogs: the valued file Distinguishes the swift, the slow, the subtle, The housekeeper, the hunter, every one According to the gift which bounteous nature Hath in him closed;"
+    },
+    {
+      "role": 2,
+      "start": 329.39,
+      "end": 343.24,
+      "text": "whereby he does receive Particular addition. from the bill That writes them all alike: and so of men. Now, if you have a station in the file, Not i' the worst rank of manhood, say 't;"
+    },
+    {
+      "role": 2,
+      "start": 343.24,
+      "end": 356.86,
+      "text": "And I will put that business in your bosoms, Whose execution takes your enemy off, Grapples you to the heart and love of us, Who wear our health but sickly in his life, Which in his death were perfect."
+    },
+    {
+      "role": 6,
+      "start": 356.86,
+      "end": 365.75,
+      "text": "I am one, my liege, Whom the vile blows and buffets of the world Have so incensed that I am reckless what I do to spite the world."
+    },
+    {
+      "role": 5,
+      "start": 365.75,
+      "end": 375.55,
+      "text": "And I another So weary with disasters, tugg'd with fortune, That I would set my lie on any chance, To mend it, or be rid on't."
+    },
+    {
+      "role": 2,
+      "start": 375.55,
+      "end": 378.51,
+      "text": "Both of you Know Banquo was your enemy."
+    },
+    {
+      "role": 7,
+      "start": 378.51,
+      "end": 380.02,
+      "text": "True, my lord."
+    },
+    {
+      "role": 2,
+      "start": 380.02,
+      "end": 396.1,
+      "text": "So is he mine; and in such bloody distance, That every minute of his being thrusts Against my near'st of life: and though I could With barefaced power sweep him from my sight And bid my will avouch it, yet I must not,"
+    },
+    {
+      "role": 2,
+      "start": 396.1,
+      "end": 413.61,
+      "text": "For certain friends that are both his and mine, Whose loves I may not drop, but wail his fall Who I myself struck down; and thence it is, That I to your assistance do make love, Masking the business from the common eye For sundry weighty reasons."
+    },
+    {
+      "role": 6,
+      "start": 413.61,
+      "end": 417.13,
+      "text": "We shall, my lord, Perform what you command us."
+    },
+    {
+      "role": 5,
+      "start": 417.13,
+      "end": 418.77,
+      "text": "Though our lives--"
+    },
+    {
+      "role": 2,
+      "start": 418.77,
+      "end": 437.87,
+      "text": "Your spirits shine through you. Within this hour at most I will advise you where to plant yourselves; Acquaint you with the perfect spy o' the time, The moment on't; for't must be done to-night, And something from the palace; always thought That I require a clearness: and with him--"
+    },
+    {
+      "role": 2,
+      "start": 437.87,
+      "end": 455.24,
+      "text": "To leave no rubs nor botches in the work-- Fleance his son, that keeps him company, Whose absence is no less material to me Than is his father's, must embrace the fate Of that dark hour. Resolve yourselves apart: I'll come to you anon."
+    },
+    {
+      "role": 7,
+      "start": 455.24,
+      "end": 457.15,
+      "text": "We are resolved, my lord."
+    },
+    {
+      "role": 2,
+      "start": 457.15,
+      "end": 460.52,
+      "text": "I'll call upon you straight: abide within."
+    },
+    {
+      "role": 0,
+      "start": 460.52,
+      "end": 462.65,
+      "text": "Exeunt Murderers."
+    },
+    {
+      "role": 2,
+      "start": 462.65,
+      "end": 471.27,
+      "text": "It is concluded. Banquo, thy soul's flight, If it find heaven, must find it out to-night."
+    },
+    {
+      "role": 0,
+      "start": 471.27,
+      "end": 473.55,
+      "text": "Exit."
+    }
+  ]
+}

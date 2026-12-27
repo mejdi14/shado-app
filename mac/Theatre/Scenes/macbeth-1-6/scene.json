@@ -1,0 +1,85 @@
+{
+  "id": "macbeth-1-6",
+  "title": "Duncan Arrives",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene VI",
+  "roles": [
+    "Narrator",
+    "Duncan",
+    "Banquo",
+    "Lady Macbeth"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Joshua B. Christensen",
+    "Simon Larois",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:21:22.00–00:23:18.68",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 116.68,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 11.77,
+      "text": "Before Macbeth's castle. Hautboys and torches. Enter Duncan, Malcolm, Donalbain, Banquo, Lennox, Macduff, Ross, Angus, and Attendants."
+    },
+    {
+      "role": 1,
+      "start": 11.77,
+      "end": 20.14,
+      "text": "This castle hath a pleasant seat; the air Nimbly and sweetly recommends itself Unto our gentle senses."
+    },
+    {
+      "role": 2,
+      "start": 20.14,
+      "end": 39.31,
+      "text": "This guest of summer, The temple-haunting martlet, does approve, By his loved mansionry, that the heaven's breath Smells wooingly here: no jutty, frieze, Buttress, nor coign of vantage, but this bird Hath made his pendent bed and procreant cradle: Where they most breed and haunt, I have observed, The air is delicate."
+    },
+    {
+      "role": 0,
+      "start": 39.31,
+      "end": 41.41,
+      "text": "Enter Lady Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 41.41,
+      "end": 56.21,
+      "text": "See, see, our honour'd hostess! The love that follows us sometime is our trouble, Which still we thank as love. Herein I teach you How you shall bid God 'ild us for your pains, And thank us for your trouble."
+    },
+    {
+      "role": 3,
+      "start": 56.21,
+      "end": 76.39,
+      "text": "All our service In every point twice done and then done double Were poor and single business to contend Against those honours deep and broad wherewith Your majesty loads our house: for those of old, And the late dignities heap'd up to them, We rest your hermits."
+    },
+    {
+      "role": 1,
+      "start": 76.39,
+      "end": 92.79,
+      "text": "Where's the thane of Cawdor? We coursed him at the heels, and had a purpose To be his purveyor: but he rides well; And his great love, sharp as his spur, hath holp him To his home before us. Fair and noble hostess, We are your guest to-night."
+    },
+    {
+      "role": 3,
+      "start": 92.79,
+      "end": 103.45,
+      "text": "Your servants ever Have theirs, themselves and what is theirs, in compt, To make their audit at your highness' pleasure, Still to return your own."
+    },
+    {
+      "role": 1,
+      "start": 103.45,
+      "end": 113.86,
+      "text": "Give me your hand; Conduct me to mine host: we love him highly, And shall continue our graces towards him. By your leave, hostess."
+    },
+    {
+      "role": 0,
+      "start": 113.86,
+      "end": 116.68,
+      "text": "Exeunt."
+    }
+  ]
+}

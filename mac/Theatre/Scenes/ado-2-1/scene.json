@@ -1,0 +1,1081 @@
+{
+  "id": "ado-2-1",
+  "title": "The Masked Ball",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Leonato",
+    "Antonio",
+    "Beatrice",
+    "Hero",
+    "Don Pedro",
+    "Balthasar",
+    "Margaret",
+    "Ursula",
+    "Benedick",
+    "Don John",
+    "Borachio",
+    "Claudio"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Bob Neufeld",
+    "Larry Wilson",
+    "Elizabeth Klett",
+    "Amanda Friday",
+    "Bruce Pirie",
+    "James Silverstein",
+    "Arielle Lipshaw",
+    "Sarah Parshall",
+    "mb",
+    "Eden Rea-Hedrick",
+    "Chris Cartwright",
+    "Beth Thomas"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:15.84–00:21:12.21",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 1256.37,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.28,
+      "text": "A hall in Leonato's house. Enter Leonato, Antonio, Hero, Beatrice, and others."
+    },
+    {
+      "role": 1,
+      "start": 7.28,
+      "end": 10.41,
+      "text": "Was not Count John here at supper?"
+    },
+    {
+      "role": 2,
+      "start": 10.41,
+      "end": 12.02,
+      "text": "I saw him not."
+    },
+    {
+      "role": 3,
+      "start": 12.02,
+      "end": 18.27,
+      "text": "How tartly that gentleman looks! I never can see him but I am heart-burned an hour after."
+    },
+    {
+      "role": 4,
+      "start": 18.27,
+      "end": 21.07,
+      "text": "He is of a very melancholy disposition."
+    },
+    {
+      "role": 3,
+      "start": 21.07,
+      "end": 37.39,
+      "text": "He were an excellent man that were made just in the midway between him and Benedick: the one is too like an image and says nothing, and the other too like my lady's eldest son, evermore tattling."
+    },
+    {
+      "role": 1,
+      "start": 37.39,
+      "end": 45.5,
+      "text": "Then half Signior Benedick's tongue in Count John's mouth, and half Count John's melancholy in Signior Benedick's face,--"
+    },
+    {
+      "role": 3,
+      "start": 45.5,
+      "end": 56.87,
+      "text": "With a good leg and a good foot, uncle, and money enough in his purse, such a man would win any woman in the world, if a' could get her good-will."
+    },
+    {
+      "role": 1,
+      "start": 56.87,
+      "end": 63.82,
+      "text": "By my troth, niece, thou wilt never get thee a husband, if thou be so shrewd of thy tongue."
+    },
+    {
+      "role": 2,
+      "start": 63.82,
+      "end": 66.45,
+      "text": "In faith, she's too curst."
+    },
+    {
+      "role": 3,
+      "start": 66.45,
+      "end": 79.05,
+      "text": "Too curst is more than curst: I shall lessen God's sending that way; for it is said, 'God sends a curst cow short horns;' but to a cow too curst he sends none."
+    },
+    {
+      "role": 1,
+      "start": 79.05,
+      "end": 84.0,
+      "text": "So, by being too curst, God will send you no horns."
+    },
+    {
+      "role": 3,
+      "start": 84.0,
+      "end": 101.58,
+      "text": "Just, if he send me no husband; for the which blessing I am at him upon my knees every morning and evening. Lord, I could not endure a husband with a beard on his face: I had rather lie in the woollen."
+    },
+    {
+      "role": 1,
+      "start": 101.58,
+      "end": 105.06,
+      "text": "You may light on a husband that hath no beard."
+    },
+    {
+      "role": 3,
+      "start": 105.06,
+      "end": 116.51,
+      "text": "What should I do with him? dress him in my apparel and make him my waiting-gentlewoman? He that hath a beard is more than a youth, and he that hath no beard is less than a man:"
+    },
+    {
+      "role": 3,
+      "start": 116.51,
+      "end": 131.31,
+      "text": "and he that is more than a youth is not for me, and he that is less than a man, I am not for him: therefore, I will even take sixpence in earnest of the bear-ward, and lead his apes into hell."
+    },
+    {
+      "role": 1,
+      "start": 131.31,
+      "end": 134.42,
+      "text": "Well, then, go you into hell?"
+    },
+    {
+      "role": 3,
+      "start": 134.42,
+      "end": 146.84,
+      "text": "No, but to the gate; and there will the devil meet me, like an old cuckold, with horns on his head, and say 'Get you to heaven, Beatrice, get you to heaven;"
+    },
+    {
+      "role": 3,
+      "start": 146.84,
+      "end": 160.86,
+      "text": "here's no place for you maids:' so deliver I up my apes, and away to Saint Peter for the heavens; he shows me where the bachelors sit, and there live we as merry as the day is long."
+    },
+    {
+      "role": 0,
+      "start": 160.86,
+      "end": 162.3,
+      "text": "To Hero."
+    },
+    {
+      "role": 2,
+      "start": 162.3,
+      "end": 166.19,
+      "text": "Well, niece, I trust you will be ruled by your father."
+    },
+    {
+      "role": 3,
+      "start": 166.19,
+      "end": 184.04,
+      "text": "Yes, faith; it is my cousin's duty to make curtsy and say 'Father, as it please you.' But yet for all that, cousin, let him be a handsome fellow, or else make another curtsy and say 'Father, as it please me.'"
+    },
+    {
+      "role": 1,
+      "start": 184.04,
+      "end": 189.51,
+      "text": "Well, niece, I hope to see you one day fitted with a husband."
+    },
+    {
+      "role": 3,
+      "start": 189.51,
+      "end": 198.96,
+      "text": "Not till God make men of some other metal than earth. Would it not grieve a woman to be overmastered with a pierce of valiant dust?"
+    },
+    {
+      "role": 3,
+      "start": 198.96,
+      "end": 212.88,
+      "text": "to make an account of her life to a clod of wayward marl? No, uncle, I'll none: Adam's sons are my brethren; and, truly, I hold it a sin to match in my kindred."
+    },
+    {
+      "role": 1,
+      "start": 212.88,
+      "end": 221.56,
+      "text": "Daughter, remember what I told you: if the prince do solicit you in that kind, you know your answer."
+    },
+    {
+      "role": 3,
+      "start": 221.56,
+      "end": 243.84,
+      "text": "The fault will be in the music, cousin, if you be not wooed in good time: if the prince be too important, tell him there is measure in every thing and so dance out the answer. For, hear me, Hero: wooing, wedding, and repenting, is as a Scotch jig, a measure, and a cinque pace:"
+    },
+    {
+      "role": 3,
+      "start": 243.84,
+      "end": 266.54,
+      "text": "the first suit is hot and hasty, like a Scotch jig, and full as fantastical; the wedding, mannerly-modest, as a measure, full of state and ancientry; and then comes repentance and, with his bad legs, falls into the cinque pace faster and faster, till he sink into his grave."
+    },
+    {
+      "role": 1,
+      "start": 266.54,
+      "end": 270.76,
+      "text": "Cousin, you apprehend passing shrewdly."
+    },
+    {
+      "role": 3,
+      "start": 270.76,
+      "end": 274.96,
+      "text": "I have a good eye, uncle; I can see a church by daylight."
+    },
+    {
+      "role": 1,
+      "start": 274.96,
+      "end": 279.6,
+      "text": "The revellers are entering, brother: make good room."
+    },
+    {
+      "role": 0,
+      "start": 279.6,
+      "end": 290.24,
+      "text": "All put on their masks. Enter Don Pedro, Claudio, Benedick, Balthasar, Don John, Borachio, Margaret, Ursula and others, masked."
+    },
+    {
+      "role": 5,
+      "start": 290.24,
+      "end": 293.18,
+      "text": "Lady, will you walk about with your friend?"
+    },
+    {
+      "role": 4,
+      "start": 293.18,
+      "end": 300.66,
+      "text": "So you walk softly and look sweetly and say nothing, I am yours for the walk; and especially when I walk away."
+    },
+    {
+      "role": 5,
+      "start": 300.66,
+      "end": 302.92,
+      "text": "With me in your company?"
+    },
+    {
+      "role": 4,
+      "start": 302.92,
+      "end": 305.71,
+      "text": "I may say so, when I please."
+    },
+    {
+      "role": 5,
+      "start": 305.71,
+      "end": 308.24,
+      "text": "And when please you to say so?"
+    },
+    {
+      "role": 4,
+      "start": 308.24,
+      "end": 312.8,
+      "text": "When I like your favour; for God defend the lute should be like the case!"
+    },
+    {
+      "role": 5,
+      "start": 312.8,
+      "end": 318.2,
+      "text": "My visor is Philemon's roof; within the house is Jove."
+    },
+    {
+      "role": 4,
+      "start": 318.2,
+      "end": 320.92,
+      "text": "Why, then, your visor should be thatched."
+    },
+    {
+      "role": 5,
+      "start": 320.92,
+      "end": 323.78,
+      "text": "Speak low, if you speak love."
+    },
+    {
+      "role": 0,
+      "start": 323.78,
+      "end": 326.5,
+      "text": "Drawing her aside."
+    },
+    {
+      "role": 6,
+      "start": 326.5,
+      "end": 329.43,
+      "text": "Well, I would you did like me."
+    },
+    {
+      "role": 7,
+      "start": 329.43,
+      "end": 334.8,
+      "text": "So would not I, for your own sake; for I have many ill-qualities."
+    },
+    {
+      "role": 6,
+      "start": 334.8,
+      "end": 336.22,
+      "text": "Which is one?"
+    },
+    {
+      "role": 7,
+      "start": 336.22,
+      "end": 338.32,
+      "text": "I say my prayers aloud."
+    },
+    {
+      "role": 6,
+      "start": 338.32,
+      "end": 341.44,
+      "text": "I love you the better: the hearers may cry, Amen."
+    },
+    {
+      "role": 7,
+      "start": 341.44,
+      "end": 344.06,
+      "text": "God match me with a good dancer!"
+    },
+    {
+      "role": 6,
+      "start": 344.06,
+      "end": 345.13,
+      "text": "Amen."
+    },
+    {
+      "role": 7,
+      "start": 345.13,
+      "end": 350.32,
+      "text": "And God keep him out of my sight when the dance is done! Answer, clerk."
+    },
+    {
+      "role": 6,
+      "start": 350.32,
+      "end": 354.12,
+      "text": "No more words: the clerk is answered."
+    },
+    {
+      "role": 8,
+      "start": 354.12,
+      "end": 359.11,
+      "text": "I know you well enough; you are Signior Antonio."
+    },
+    {
+      "role": 2,
+      "start": 359.11,
+      "end": 361.41,
+      "text": "At a word, I am not."
+    },
+    {
+      "role": 8,
+      "start": 361.41,
+      "end": 364.2,
+      "text": "I know you by the waggling of your head."
+    },
+    {
+      "role": 2,
+      "start": 364.2,
+      "end": 366.9,
+      "text": "To tell you true, I counterfeit him."
+    },
+    {
+      "role": 8,
+      "start": 366.9,
+      "end": 375.54,
+      "text": "You could never do him so ill-well, unless you were the very man. Here's his dry hand up and down: you are he, you are he."
+    },
+    {
+      "role": 2,
+      "start": 375.54,
+      "end": 378.5,
+      "text": "At a word, I am not."
+    },
+    {
+      "role": 8,
+      "start": 378.5,
+      "end": 391.4,
+      "text": "Come, come, do you think I do not know you by your excellent wit? can virtue hide itself? Go to, mum, you are he: graces will appear, and there's an end."
+    },
+    {
+      "role": 3,
+      "start": 391.4,
+      "end": 394.92,
+      "text": "Will you not tell me who told you so?"
+    },
+    {
+      "role": 9,
+      "start": 394.92,
+      "end": 397.72,
+      "text": "No, you shall pardon me."
+    },
+    {
+      "role": 3,
+      "start": 397.72,
+      "end": 401.08,
+      "text": "Nor will you not tell me who you are?"
+    },
+    {
+      "role": 9,
+      "start": 401.08,
+      "end": 403.33,
+      "text": "Not now."
+    },
+    {
+      "role": 3,
+      "start": 403.33,
+      "end": 415.0,
+      "text": "That I was disdainful, and that I had my good wit out of the 'Hundred Merry Tales:'--well this was Signior Benedick that said so."
+    },
+    {
+      "role": 9,
+      "start": 415.0,
+      "end": 416.23,
+      "text": "What's he?"
+    },
+    {
+      "role": 3,
+      "start": 416.23,
+      "end": 419.0,
+      "text": "I am sure you know him well enough."
+    },
+    {
+      "role": 9,
+      "start": 419.0,
+      "end": 422.38,
+      "text": "Not I, believe me."
+    },
+    {
+      "role": 3,
+      "start": 422.38,
+      "end": 425.98,
+      "text": "Did he never make you laugh?"
+    },
+    {
+      "role": 9,
+      "start": 425.98,
+      "end": 428.49,
+      "text": "I pray you, what is he?"
+    },
+    {
+      "role": 3,
+      "start": 428.49,
+      "end": 444.81,
+      "text": "Why, he is the prince's jester: a very dull fool; only his gift is in devising impossible slanders: none but libertines delight in him; and the commendation is not in his wit, but in his villany;"
+    },
+    {
+      "role": 3,
+      "start": 444.81,
+      "end": 457.78,
+      "text": "for he both pleases men and angers them, and then they laugh at him and beat him. I am sure he is in the fleet: I would he had boarded me."
+    },
+    {
+      "role": 9,
+      "start": 457.78,
+      "end": 461.97,
+      "text": "When I know the gentleman, I'll tell him what you say."
+    },
+    {
+      "role": 3,
+      "start": 461.97,
+      "end": 477.84,
+      "text": "Do, do: he'll but break a comparison or two on me; which, peradventure not marked or not laughed at, strikes him into melancholy; and then there's a partridge wing saved, for the fool will eat no supper that night."
+    },
+    {
+      "role": 0,
+      "start": 477.84,
+      "end": 479.6,
+      "text": "Music."
+    },
+    {
+      "role": 3,
+      "start": 479.6,
+      "end": 482.65,
+      "text": "We must follow the leaders."
+    },
+    {
+      "role": 9,
+      "start": 482.65,
+      "end": 484.99,
+      "text": "In every good thing."
+    },
+    {
+      "role": 3,
+      "start": 484.99,
+      "end": 491.34,
+      "text": "Nay, if they lead to any ill, I will leave them at the next turning."
+    },
+    {
+      "role": 0,
+      "start": 491.34,
+      "end": 497.38,
+      "text": "Dance. Then exeunt all except Don John, Borachio, and Claudio."
+    },
+    {
+      "role": 10,
+      "start": 497.38,
+      "end": 509.24,
+      "text": "Sure my brother is amorous on Hero and hath withdrawn her father to break with him about it. The ladies follow her and but one visor remains."
+    },
+    {
+      "role": 11,
+      "start": 509.24,
+      "end": 512.82,
+      "text": "And that is Claudio: I know him by his bearing."
+    },
+    {
+      "role": 10,
+      "start": 512.82,
+      "end": 516.47,
+      "text": "Are not you Signior Benedick?"
+    },
+    {
+      "role": 12,
+      "start": 516.47,
+      "end": 518.76,
+      "text": "You know me well; I am he."
+    },
+    {
+      "role": 10,
+      "start": 518.76,
+      "end": 533.64,
+      "text": "Signior, you are very near my brother in his love: he is enamoured on Hero; I pray you, dissuade him from her: she is no equal for his birth: you may do the part of an honest man in it."
+    },
+    {
+      "role": 12,
+      "start": 533.64,
+      "end": 535.96,
+      "text": "How know you he loves her?"
+    },
+    {
+      "role": 10,
+      "start": 535.96,
+      "end": 538.9,
+      "text": "I heard him swear his affection."
+    },
+    {
+      "role": 11,
+      "start": 538.9,
+      "end": 543.44,
+      "text": "So did I too; and he swore he would marry her to-night."
+    },
+    {
+      "role": 10,
+      "start": 543.44,
+      "end": 546.32,
+      "text": "Come, let us to the banquet."
+    },
+    {
+      "role": 0,
+      "start": 546.32,
+      "end": 549.89,
+      "text": "Exeunt Don John and Borachio."
+    },
+    {
+      "role": 12,
+      "start": 549.89,
+      "end": 563.01,
+      "text": "Thus answer I in the name of Benedick, But hear these ill news with the ears of Claudio. 'Tis certain so; the prince wooes for himself. Friendship is constant in all other things Save in the office and affairs of love:"
+    },
+    {
+      "role": 12,
+      "start": 563.01,
+      "end": 579.54,
+      "text": "Therefore, all hearts in love use their own tongues; Let every eye negotiate for itself And trust no agent; for beauty is a witch Against whose charms faith melteth into blood. This is an accident of hourly proof, Which I mistrusted not. Farewell, therefore, Hero!"
+    },
+    {
+      "role": 0,
+      "start": 579.54,
+      "end": 581.68,
+      "text": "Re-enter Benedick."
+    },
+    {
+      "role": 9,
+      "start": 581.68,
+      "end": 583.77,
+      "text": "Count Claudio?"
+    },
+    {
+      "role": 12,
+      "start": 583.77,
+      "end": 585.16,
+      "text": "Yea, the same."
+    },
+    {
+      "role": 9,
+      "start": 585.16,
+      "end": 586.6,
+      "text": "Come, will you go with me?"
+    },
+    {
+      "role": 12,
+      "start": 586.6,
+      "end": 587.32,
+      "text": "Whither?"
+    },
+    {
+      "role": 9,
+      "start": 587.32,
+      "end": 605.12,
+      "text": "Even to the next willow, about your own business, county. What fashion will you wear the garland of? about your neck, like an usurer's chain? or under your arm, like a lieutenant's scarf? You must wear it one way, for the prince hath got your Hero."
+    },
+    {
+      "role": 12,
+      "start": 605.12,
+      "end": 607.02,
+      "text": "I wish him joy of her."
+    },
+    {
+      "role": 9,
+      "start": 607.02,
+      "end": 618.12,
+      "text": "Why, that's spoken like an honest drovier: so they sell bullocks. But did you think the prince would have served you thus?"
+    },
+    {
+      "role": 12,
+      "start": 618.12,
+      "end": 620.36,
+      "text": "I pray you, leave me."
+    },
+    {
+      "role": 9,
+      "start": 620.36,
+      "end": 627.86,
+      "text": "Ho! now you strike like the blind man: 'twas the boy that stole your meat, and you'll beat the post."
+    },
+    {
+      "role": 12,
+      "start": 627.86,
+      "end": 630.39,
+      "text": "If it will not be, I'll leave you."
+    },
+    {
+      "role": 0,
+      "start": 630.39,
+      "end": 632.15,
+      "text": "Exit."
+    },
+    {
+      "role": 9,
+      "start": 632.15,
+      "end": 655.74,
+      "text": "Alas, poor hurt fowl! now will he creep into sedges. But that my Lady Beatrice should know me, and not know me! The prince's fool! Ha? It may be I go under that title because I am merry."
+    },
+    {
+      "role": 9,
+      "start": 655.74,
+      "end": 676.22,
+      "text": "Yea, but so I am apt to do myself wrong; I am not so reputed: it is the base, though bitter, disposition of Beatrice that puts the world into her person and so gives me out. Well, I'll be revenged as I may."
+    },
+    {
+      "role": 0,
+      "start": 676.22,
+      "end": 678.43,
+      "text": "Re-enter Don Pedro."
+    },
+    {
+      "role": 5,
+      "start": 678.43,
+      "end": 681.89,
+      "text": "Now, signior, where's the count? did you see him?"
+    },
+    {
+      "role": 9,
+      "start": 681.89,
+      "end": 697.55,
+      "text": "Troth, my lord, I have played the part of Lady Fame. I found him here as melancholy as a lodge in a warren: I told him, and I think I told him true, that your grace had got the good will of this young lady;"
+    },
+    {
+      "role": 9,
+      "start": 697.55,
+      "end": 708.72,
+      "text": "and I offered him my company to a willow-tree, either to make him a garland, as being forsaken, or to bind him up a rod, as being worthy to be whipped."
+    },
+    {
+      "role": 5,
+      "start": 708.72,
+      "end": 711.22,
+      "text": "To be whipped! What's his fault?"
+    },
+    {
+      "role": 9,
+      "start": 711.22,
+      "end": 721.68,
+      "text": "The flat transgression of a schoolboy, who, being overjoyed with finding a birds' nest, shows it his companion, and he steals it."
+    },
+    {
+      "role": 5,
+      "start": 721.68,
+      "end": 726.95,
+      "text": "Wilt thou make a trust a transgression? The transgression is in the stealer."
+    },
+    {
+      "role": 9,
+      "start": 726.95,
+      "end": 740.56,
+      "text": "Yet it had not been amiss the rod had been made, and the garland too; for the garland he might have worn himself, and the rod he might have bestowed on you, who, as I take it, have stolen his birds' nest."
+    },
+    {
+      "role": 5,
+      "start": 740.56,
+      "end": 745.45,
+      "text": "I will but teach them to sing, and restore them to the owner."
+    },
+    {
+      "role": 9,
+      "start": 745.45,
+      "end": 750.6,
+      "text": "If their singing answer your saying, by my faith, you say honestly."
+    },
+    {
+      "role": 5,
+      "start": 750.6,
+      "end": 758.4,
+      "text": "The Lady Beatrice hath a quarrel to you: the gentleman that danced with her told her she is much wronged by you."
+    },
+    {
+      "role": 9,
+      "start": 758.4,
+      "end": 772.84,
+      "text": "O, she misused me past the endurance of a block! an oak but with one green leaf on it would have answered her; my very visor began to assume life and scold with her."
+    },
+    {
+      "role": 9,
+      "start": 772.84,
+      "end": 793.38,
+      "text": "She told me, not thinking I had been myself, that I was the prince's jester, that I was duller than a great thaw; huddling jest upon jest with such impossible conveyance upon me that I stood like a man at a mark, with a whole army shooting at me."
+    },
+    {
+      "role": 9,
+      "start": 793.38,
+      "end": 807.3,
+      "text": "She speaks poniards, and every word stabs: if her breath were as terrible as her terminations, there were no living near her; she would infect to the north star."
+    },
+    {
+      "role": 9,
+      "start": 807.3,
+      "end": 831.42,
+      "text": "I would not marry her, though she were endowed with all that Adam bad left him before he transgressed: she would have made Hercules have turned spit, yea, and have cleft his club to make the fire too. Come, talk not of her: you shall find her the infernal Ate in good apparel."
+    },
+    {
+      "role": 9,
+      "start": 831.42,
+      "end": 850.8,
+      "text": "I would to God some scholar would conjure her; for certainly, while she is here, a man may live as quiet in hell as in a sanctuary; and people sin upon purpose, because they would go thither; so, indeed, all disquiet, horror and perturbation follows her."
+    },
+    {
+      "role": 5,
+      "start": 850.8,
+      "end": 853.28,
+      "text": "Look, here she comes."
+    },
+    {
+      "role": 0,
+      "start": 853.28,
+      "end": 857.3,
+      "text": "Enter Claudio, Beatrice, Hero, and Leonato."
+    },
+    {
+      "role": 9,
+      "start": 857.3,
+      "end": 865.76,
+      "text": "Will your grace command me any service to the world's end? I will go on the slightest errand now to the Antipodes that you can devise to send me on;"
+    },
+    {
+      "role": 9,
+      "start": 865.76,
+      "end": 884.92,
+      "text": "I will fetch you a tooth-picker now from the furthest inch of Asia, bring you the length of Prester John's foot, fetch you a hair off the great Cham's beard, do you any embassage to the Pigmies, rather than hold three words' conference with this harpy. You have no employment for me?"
+    },
+    {
+      "role": 5,
+      "start": 884.92,
+      "end": 888.35,
+      "text": "None, but to desire your good company."
+    },
+    {
+      "role": 9,
+      "start": 888.35,
+      "end": 893.86,
+      "text": "O God, sir, here's a dish I love not: I cannot endure my Lady Tongue."
+    },
+    {
+      "role": 0,
+      "start": 893.86,
+      "end": 895.23,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 895.23,
+      "end": 899.92,
+      "text": "Come, lady, come; you have lost the heart of Signior Benedick."
+    },
+    {
+      "role": 3,
+      "start": 899.92,
+      "end": 919.63,
+      "text": "Indeed, my lord, he lent it me awhile; and I gave him use for it, a double heart for his single one: marry, once before he won it of me with false dice, therefore your grace may well say I have lost it."
+    },
+    {
+      "role": 5,
+      "start": 919.63,
+      "end": 924.19,
+      "text": "You have put him down, lady, you have put him down."
+    },
+    {
+      "role": 3,
+      "start": 924.19,
+      "end": 934.29,
+      "text": "So I would not he should do me, my lord, lest I should prove the mother of fools. I have brought Count Claudio, whom you sent me to seek."
+    },
+    {
+      "role": 5,
+      "start": 934.29,
+      "end": 937.94,
+      "text": "Why, how now, count! wherefore are you sad?"
+    },
+    {
+      "role": 12,
+      "start": 937.94,
+      "end": 939.65,
+      "text": "Not sad, my lord."
+    },
+    {
+      "role": 5,
+      "start": 939.65,
+      "end": 941.45,
+      "text": "How then? sick?"
+    },
+    {
+      "role": 12,
+      "start": 941.45,
+      "end": 942.66,
+      "text": "Neither, my lord."
+    },
+    {
+      "role": 3,
+      "start": 942.66,
+      "end": 956.56,
+      "text": "The count is neither sad, nor sick, nor merry, nor well; but civil count, civil as an orange, and something of that jealous complexion."
+    },
+    {
+      "role": 5,
+      "start": 956.56,
+      "end": 964.06,
+      "text": "I' faith, lady, I think your blazon to be true; though, I'll be sworn, if he be so, his conceit is false."
+    },
+    {
+      "role": 5,
+      "start": 964.06,
+      "end": 977.06,
+      "text": "Here, Claudio, I have wooed in thy name, and fair Hero is won: I have broke with her father, and his good will obtained: name the day of marriage, and God give thee joy!"
+    },
+    {
+      "role": 1,
+      "start": 977.06,
+      "end": 988.83,
+      "text": "Count, take of me my daughter, and with her my fortunes: his grace hath made the match, and an grace say Amen to it."
+    },
+    {
+      "role": 3,
+      "start": 988.83,
+      "end": 993.02,
+      "text": "Speak, count, 'tis your cue."
+    },
+    {
+      "role": 12,
+      "start": 993.02,
+      "end": 1005.28,
+      "text": "Silence is the perfectest herald of joy: I were but little happy, if I could say how much. Lady, as you are mine, I am yours: I give away myself for you and dote upon the exchange."
+    },
+    {
+      "role": 3,
+      "start": 1005.28,
+      "end": 1012.3,
+      "text": "Speak, cousin; or, if you cannot, stop his mouth with a kiss, and let not him speak neither."
+    },
+    {
+      "role": 5,
+      "start": 1012.3,
+      "end": 1014.91,
+      "text": "In faith, lady, you have a merry heart."
+    },
+    {
+      "role": 3,
+      "start": 1014.91,
+      "end": 1028.06,
+      "text": "Yea, my lord; I thank it, poor fool, it keeps on the windy side of care. My cousin tells him in his ear that he is in her heart."
+    },
+    {
+      "role": 12,
+      "start": 1028.06,
+      "end": 1030.74,
+      "text": "And so she doth, cousin."
+    },
+    {
+      "role": 3,
+      "start": 1030.74,
+      "end": 1044.5,
+      "text": "Good Lord, for alliance! Thus goes every one to the world but I, and I am sunburnt; I may sit in a corner and cry heigh-ho for a husband!"
+    },
+    {
+      "role": 5,
+      "start": 1044.5,
+      "end": 1047.57,
+      "text": "Lady Beatrice, I will get you one."
+    },
+    {
+      "role": 3,
+      "start": 1047.57,
+      "end": 1058.4,
+      "text": "I would rather have one of your father's getting. Hath your grace ne'er a brother like you? Your father got excellent husbands, if a maid could come by them."
+    },
+    {
+      "role": 5,
+      "start": 1058.4,
+      "end": 1060.74,
+      "text": "Will you have me, lady?"
+    },
+    {
+      "role": 3,
+      "start": 1060.74,
+      "end": 1077.87,
+      "text": "No, my lord, unless I might have another for working-days: your grace is too costly to wear every day. But, I beseech your grace, pardon me: I was born to speak all mirth and no matter."
+    },
+    {
+      "role": 5,
+      "start": 1077.87,
+      "end": 1086.99,
+      "text": "Your silence most offends me, and to be merry best becomes you; for, out of question, you were born in a merry hour."
+    },
+    {
+      "role": 3,
+      "start": 1086.99,
+      "end": 1101.85,
+      "text": "No, sure, my lord, my mother cried; but then there was a star danced, and under that was I born. Cousins, God give you joy!"
+    },
+    {
+      "role": 1,
+      "start": 1101.85,
+      "end": 1106.28,
+      "text": "Niece, will you look to those things I told you of?"
+    },
+    {
+      "role": 3,
+      "start": 1106.28,
+      "end": 1109.54,
+      "text": "I cry you mercy, uncle. By your grace's pardon."
+    },
+    {
+      "role": 0,
+      "start": 1109.54,
+      "end": 1111.17,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 1111.17,
+      "end": 1114.94,
+      "text": "By my troth, a pleasant-spirited lady."
+    },
+    {
+      "role": 1,
+      "start": 1114.94,
+      "end": 1130.76,
+      "text": "There's little of the melancholy element in her, my lord: she is never sad but when she sleeps, and not ever sad then; for I have heard my daughter say, she hath often dreamed of unhappiness and waked herself with laughing."
+    },
+    {
+      "role": 5,
+      "start": 1130.76,
+      "end": 1134.18,
+      "text": "She cannot endure to hear tell of a husband."
+    },
+    {
+      "role": 1,
+      "start": 1134.18,
+      "end": 1140.21,
+      "text": "O, by no means: she mocks all her wooers out of suit."
+    },
+    {
+      "role": 5,
+      "start": 1140.21,
+      "end": 1144.07,
+      "text": "She were an excellent wife for Benedict."
+    },
+    {
+      "role": 1,
+      "start": 1144.07,
+      "end": 1150.48,
+      "text": "O Lord, my lord, if they were but a week married, they would talk themselves mad."
+    },
+    {
+      "role": 5,
+      "start": 1150.48,
+      "end": 1153.76,
+      "text": "County Claudio, when mean you to go to church?"
+    },
+    {
+      "role": 12,
+      "start": 1153.76,
+      "end": 1158.01,
+      "text": "To-morrow, my lord: time goes on crutches till love have all his rites."
+    },
+    {
+      "role": 1,
+      "start": 1158.01,
+      "end": 1167.84,
+      "text": "Not till Monday, my dear son, which is hence a just seven-night; and a time too brief, too, to have all things answer my mind."
+    },
+    {
+      "role": 5,
+      "start": 1167.84,
+      "end": 1189.21,
+      "text": "Come, you shake the head at so long a breathing: but, I warrant thee, Claudio, the time shall not go dully by us. I will in the interim undertake one of Hercules' labours; which is, to bring Signior Benedick and the Lady Beatrice into a mountain of affection the one with the other."
+    },
+    {
+      "role": 5,
+      "start": 1189.21,
+      "end": 1199.52,
+      "text": "I would fain have it a match, and I doubt not but to fashion it, if you three will but minister such assistance as I shall give you direction."
+    },
+    {
+      "role": 1,
+      "start": 1199.52,
+      "end": 1205.54,
+      "text": "My lord, I am for you, though it cost me ten nights' watchings."
+    },
+    {
+      "role": 12,
+      "start": 1205.54,
+      "end": 1206.94,
+      "text": "And I, my lord."
+    },
+    {
+      "role": 5,
+      "start": 1206.94,
+      "end": 1208.98,
+      "text": "And you too, gentle Hero?"
+    },
+    {
+      "role": 4,
+      "start": 1208.98,
+      "end": 1213.52,
+      "text": "I will do any modest office, my lord, to help my cousin to a good husband."
+    },
+    {
+      "role": 5,
+      "start": 1213.52,
+      "end": 1225.86,
+      "text": "And Benedick is not the unhopefullest husband that I know. Thus far can I praise him; he is of a noble strain, of approved valour and confirmed honesty."
+    },
+    {
+      "role": 5,
+      "start": 1225.86,
+      "end": 1242.37,
+      "text": "I will teach you how to humour your cousin, that she shall fall in love with Benedick; and I, with your two helps, will so practise on Benedick that, in despite of his quick wit and his queasy stomach, he shall fall in love with Beatrice."
+    },
+    {
+      "role": 5,
+      "start": 1242.37,
+      "end": 1255.05,
+      "text": "If we can do this, Cupid is no longer an archer: hi s glory shall be ours, for we are the only love-gods. Go in with me, and I will tell you my drift."
+    },
+    {
+      "role": 0,
+      "start": 1255.05,
+      "end": 1256.37,
+      "text": "Exeunt."
+    }
+  ]
+}

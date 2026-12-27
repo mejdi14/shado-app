@@ -1,0 +1,103 @@
+{
+  "id": "romeo-3-4",
+  "title": "Capulet Sets a Date",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene IV",
+  "roles": [
+    "Narrator",
+    "Capulet",
+    "Paris",
+    "Lady Capulet"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "John Trevithick",
+    "Libby Gohn",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:32:37.84–00:34:58.16",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 140.32,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.46,
+      "text": "A room in Capulet's house. Enter Capulet, Lady Capulet, and Paris."
+    },
+    {
+      "role": 1,
+      "start": 5.46,
+      "end": 23.78,
+      "text": "Things have fall'n out, sir, so unluckily, That we have had no time to move our daughter: Look you, she loved her kinsman Tybalt dearly, And so did I:--Well, we were born to die."
+    },
+    {
+      "role": 1,
+      "start": 23.78,
+      "end": 33.32,
+      "text": "'Tis very late, she'll not come down to-night: I promise you, but for your company, I would have been a-bed an hour ago."
+    },
+    {
+      "role": 2,
+      "start": 33.32,
+      "end": 41.12,
+      "text": "These times of woe afford no time to woo. Madam, good night: commend me to your daughter."
+    },
+    {
+      "role": 3,
+      "start": 41.12,
+      "end": 48.38,
+      "text": "I will, and know her mind early to-morrow; To-night she is mew'd up to her heaviness."
+    },
+    {
+      "role": 1,
+      "start": 48.38,
+      "end": 61.35,
+      "text": "Sir Paris, I will make a desperate tender Of my child's love: I think she will be ruled In all respects by me; nay, more, I doubt it not."
+    },
+    {
+      "role": 1,
+      "start": 61.35,
+      "end": 74.92,
+      "text": "Wife, go you to her ere you go to bed; Acquaint her here of my son Paris' love; And bid her, mark you me, on Wednesday next-- But, soft! what day is this?"
+    },
+    {
+      "role": 2,
+      "start": 74.92,
+      "end": 77.0,
+      "text": "Monday, my lord,"
+    },
+    {
+      "role": 1,
+      "start": 77.0,
+      "end": 90.97,
+      "text": "Monday! ha, ha! Well, Wednesday is too soon, O' Thursday let it be: o' Thursday, tell her, She shall be married to this noble earl. Will you be ready? do you like this haste?"
+    },
+    {
+      "role": 1,
+      "start": 90.97,
+      "end": 112.64,
+      "text": "We'll keep no great ado,--a friend or two; For, hark you, Tybalt being slain so late, It may be thought we held him carelessly, Being our kinsman, if we revel much: Therefore we'll have some half a dozen friends, And there an end. But what say you to Thursday?"
+    },
+    {
+      "role": 2,
+      "start": 112.64,
+      "end": 116.71,
+      "text": "My lord, I would that Thursday were to-morrow."
+    },
+    {
+      "role": 1,
+      "start": 116.71,
+      "end": 139.33,
+      "text": "Well get you gone: o' Thursday be it, then. Go you to Juliet ere you go to bed, Prepare her, wife, against this wedding-day. Farewell, my lord. Light to my chamber, ho! Afore me! it is so very very late, That we may call it early by and by. Good night."
+    },
+    {
+      "role": 0,
+      "start": 139.33,
+      "end": 140.32,
+      "text": "Exeunt."
+    }
+  ]
+}

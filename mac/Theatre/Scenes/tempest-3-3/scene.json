@@ -1,0 +1,353 @@
+{
+  "id": "tempest-3-3",
+  "title": "The Vanishing Banquet",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Gonzalo",
+    "Alonso",
+    "Antonio",
+    "Sebastian",
+    "Prospero",
+    "Francisco",
+    "Ariel",
+    "Adrian"
+  ],
+  "readers": [
+    "Great Plains",
+    "Lorelle Anderson",
+    "hefyd",
+    "Jason Mills",
+    "Nathan Markham",
+    "Bruce Pirie",
+    "Aaron Elliott",
+    "Karen Savage",
+    "EricJ"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:13:50.87–00:20:54.33",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 423.46,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 11.76,
+      "text": "Another part of the island. Enter Alonso, Sebastian, Antonio, Gonzalo, Adrian, Francisco, and others."
+    },
+    {
+      "role": 1,
+      "start": 11.76,
+      "end": 23.53,
+      "text": "By'r lakin, I can go no further, sir; My old bones ache: here's a maze trod indeed Through forth-rights and meanders! By your patience, I needs must rest me."
+    },
+    {
+      "role": 2,
+      "start": 23.53,
+      "end": 32.59,
+      "text": "Old lord, I cannot blame thee, Who am myself attach'd with weariness, To the dulling of my spirits: sit down, and rest."
+    },
+    {
+      "role": 2,
+      "start": 32.59,
+      "end": 48.23,
+      "text": "Even here I will put off my hope and keep it No longer for my flatterer: he is drown'd Whom thus we stray to find, and the sea mocks Our frustrate search on land. Well, let him go."
+    },
+    {
+      "role": 0,
+      "start": 48.23,
+      "end": 50.25,
+      "text": "Aside to Sebastian."
+    },
+    {
+      "role": 3,
+      "start": 50.25,
+      "end": 57.32,
+      "text": "I am right glad that he's so out of hope. Do not, for one repulse, forego the purpose That you resolved to effect."
+    },
+    {
+      "role": 0,
+      "start": 57.32,
+      "end": 59.46,
+      "text": "Aside to Antonio."
+    },
+    {
+      "role": 4,
+      "start": 59.46,
+      "end": 62.37,
+      "text": "The next advantage Will we take throughly."
+    },
+    {
+      "role": 0,
+      "start": 62.37,
+      "end": 64.29,
+      "text": "Aside to Sebastian."
+    },
+    {
+      "role": 3,
+      "start": 64.29,
+      "end": 72.17,
+      "text": "Let it be to-night; For, now they are oppress'd with travel, they Will not, nor cannot, use such vigilance As when they are fresh."
+    },
+    {
+      "role": 0,
+      "start": 72.17,
+      "end": 73.99,
+      "text": "Aside to Antonio."
+    },
+    {
+      "role": 4,
+      "start": 73.99,
+      "end": 76.79,
+      "text": "I say, to-night: no more."
+    },
+    {
+      "role": 0,
+      "start": 76.79,
+      "end": 78.95,
+      "text": "Solemn and strange music."
+    },
+    {
+      "role": 2,
+      "start": 78.95,
+      "end": 83.31,
+      "text": "What harmony is this? My good friends, hark!"
+    },
+    {
+      "role": 1,
+      "start": 83.31,
+      "end": 85.81,
+      "text": "Marvellous sweet music!"
+    },
+    {
+      "role": 0,
+      "start": 85.81,
+      "end": 102.68,
+      "text": "Enter Prospero above, invisible. Enter several strange Shapes, bringing in a banquet; they dance about it with gentle actions of salutation; and, inviting the King, &c. to eat, they depart."
+    },
+    {
+      "role": 2,
+      "start": 102.68,
+      "end": 106.43,
+      "text": "Give us kind keepers, heavens! What were these?"
+    },
+    {
+      "role": 4,
+      "start": 106.43,
+      "end": 117.13,
+      "text": "A living drollery. Now I will believe That there are unicorns, that in Arabia There is one tree, the phoenix' throne, one phoenix At this hour reigning there."
+    },
+    {
+      "role": 3,
+      "start": 117.13,
+      "end": 126.57,
+      "text": "I'll believe both; And what does else want credit, come to me, And I'll be sworn 'tis true: travellers ne'er did lie, Though fools at home condemn 'em."
+    },
+    {
+      "role": 1,
+      "start": 126.57,
+      "end": 146.25,
+      "text": "If in Naples I should report this now, would they believe me? If I should say, I saw such islanders-- For, certes, these are people of the island-- Who, though they are of monstrous shape, yet, note, Their manners are more gentle-kind than of Our human generation you shall find Many, nay, almost any."
+    },
+    {
+      "role": 0,
+      "start": 146.25,
+      "end": 147.04,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 147.04,
+      "end": 152.12,
+      "text": "Honest lord, Thou hast said well; for some of you there present Are worse than devils."
+    },
+    {
+      "role": 2,
+      "start": 152.12,
+      "end": 163.69,
+      "text": "I cannot too much muse Such shapes, such gesture and such sound, expressing, Although they want the use of tongue, a kind Of excellent dumb discourse."
+    },
+    {
+      "role": 0,
+      "start": 163.69,
+      "end": 164.48,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 164.48,
+      "end": 166.6,
+      "text": "Praise in departing."
+    },
+    {
+      "role": 6,
+      "start": 166.6,
+      "end": 168.92,
+      "text": "They vanish'd strangely."
+    },
+    {
+      "role": 4,
+      "start": 168.92,
+      "end": 176.47,
+      "text": "No matter, since They have left their viands behind; for we have stomachs. Will't please you taste of what is here?"
+    },
+    {
+      "role": 2,
+      "start": 176.47,
+      "end": 177.77,
+      "text": "Not I."
+    },
+    {
+      "role": 1,
+      "start": 177.77,
+      "end": 187.56,
+      "text": "Faith, sir, you need not fear. When we were boys, Who would believe that there were mountaineers Dew-lapp'd like bulls, whose throats had hanging at 'em Wallets of flesh?"
+    },
+    {
+      "role": 1,
+      "start": 187.56,
+      "end": 195.67,
+      "text": "or that there were such men Whose heads stood in their breasts? which now we find Each putter-out of five for one will bring us Good warrant of."
+    },
+    {
+      "role": 2,
+      "start": 195.67,
+      "end": 207.81,
+      "text": "I will stand to and feed, Although my last: no matter, since I feel The best is past. Brother, my lord the duke, Stand to and do as we."
+    },
+    {
+      "role": 0,
+      "start": 207.81,
+      "end": 218.85,
+      "text": "Thunder and lightning. Enter Ariel, like a harpy; claps his wings upon the table; and, with a quaint device, the banquet vanishes."
+    },
+    {
+      "role": 7,
+      "start": 218.85,
+      "end": 235.1,
+      "text": "You are three men of sin, whom Destiny, That hath to instrument this lower world And what is in't, the never-surfeited sea Hath caused to belch up you; and on this island Where man doth not inhabit; you 'mongst men Being most unfit to live."
+    },
+    {
+      "role": 7,
+      "start": 235.1,
+      "end": 241.79,
+      "text": "I have made you mad; And even with such-like valour men hang and drown Their proper selves."
+    },
+    {
+      "role": 0,
+      "start": 241.79,
+      "end": 246.05,
+      "text": "Alonso, Sebastian &c. draw their swords."
+    },
+    {
+      "role": 7,
+      "start": 246.05,
+      "end": 265.45,
+      "text": "You fools! I and my fellows Are ministers of Fate: the elements, Of whom your swords are temper'd, may as well Wound the loud winds, or with bemock'd-at stabs Kill the still-closing waters, as diminish One dowle that's in my plume: my fellow-ministers Are like invulnerable."
+    },
+    {
+      "role": 7,
+      "start": 265.45,
+      "end": 278.51,
+      "text": "If you could hurt, Your swords are now too massy for your strengths And will not be uplifted. But remember-- For that's my business to you--that you three From Milan did supplant good Prospero;"
+    },
+    {
+      "role": 7,
+      "start": 278.51,
+      "end": 298.57,
+      "text": "Exposed unto the sea, which hath requit it, Him and his innocent child: for which foul deed The powers, delaying, not forgetting, have Incensed the seas and shores, yea, all the creatures, Against your peace. Thee of thy son, Alonso, They have bereft; and do pronounce by me:"
+    },
+    {
+      "role": 7,
+      "start": 298.57,
+      "end": 317.15,
+      "text": "Lingering perdition, worse than any death Can be at once, shall step by step attend You and your ways; whose wraths to guard you from-- Which here, in this most desolate isle, else falls Upon your heads--is nothing but heart-sorrow And a clear life ensuing."
+    },
+    {
+      "role": 0,
+      "start": 317.15,
+      "end": 327.95,
+      "text": "He vanishes in thunder; then, to soft music enter the Shapes again, and dance, with mocks and mows, and carrying out the table."
+    },
+    {
+      "role": 5,
+      "start": 327.95,
+      "end": 343.39,
+      "text": "Bravely the figure of this harpy hast thou Perform'd, my Ariel; a grace it had, devouring: Of my instruction hast thou nothing bated In what thou hadst to say: so, with good life And observation strange, my meaner ministers Their several kinds have done."
+    },
+    {
+      "role": 5,
+      "start": 343.39,
+      "end": 363.27,
+      "text": "My high charms work And these mine enemies are all knit up In their distractions; they now are in my power; And in these fits I leave them, while I visit Young Ferdinand, whom they suppose is drown'd, And his and mine loved darling."
+    },
+    {
+      "role": 0,
+      "start": 363.27,
+      "end": 364.75,
+      "text": "Exit above."
+    },
+    {
+      "role": 1,
+      "start": 364.75,
+      "end": 369.17,
+      "text": "I' the name of something holy, sir, why stand you In this strange stare?"
+    },
+    {
+      "role": 2,
+      "start": 369.17,
+      "end": 386.64,
+      "text": "O, it is monstrous, monstrous: Methought the billows spoke and told me of it; The winds did sing it to me, and the thunder, That deep and dreadful organ-pipe, pronounced The name of Prosper: it did bass my trespass."
+    },
+    {
+      "role": 2,
+      "start": 386.64,
+      "end": 396.03,
+      "text": "Therefore my son i' the ooze is bedded, and I'll seek him deeper than e'er plummet sounded And with him there lie mudded."
+    },
+    {
+      "role": 0,
+      "start": 396.03,
+      "end": 397.21,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 397.21,
+      "end": 401.59,
+      "text": "But one fiend at a time, I'll fight their legions o'er."
+    },
+    {
+      "role": 3,
+      "start": 401.59,
+      "end": 403.12,
+      "text": "I'll be thy second."
+    },
+    {
+      "role": 0,
+      "start": 403.12,
+      "end": 406.14,
+      "text": "Exeunt Sebastian, and Antonio."
+    },
+    {
+      "role": 1,
+      "start": 406.14,
+      "end": 421.52,
+      "text": "All three of them are desperate: their great guilt, Like poison given to work a great time after, Now 'gins to bite the spirits. I do beseech you That are of suppler joints, follow them swiftly And hinder them from what this ecstasy May now provoke them to."
+    },
+    {
+      "role": 8,
+      "start": 421.52,
+      "end": 423.46,
+      "text": "Follow, I pray you."
+    },
+    {
+      "role": 0,
+      "start": 423.46,
+      "end": 423.46,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "twelfth-4-2",
+  "title": "Sir Topas",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Maria",
+    "Feste (Clown)",
+    "Sir Toby Belch",
+    "Malvolio"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Amanda Friday",
+    "Chris Marcellus",
+    "Bruce Pirie",
+    "Timothy Ferguson"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:37.61–00:09:30.85",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 353.24,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.75,
+      "text": "Olivia's house. Enter Maria and Clown."
+    },
+    {
+      "role": 1,
+      "start": 3.75,
+      "end": 13.43,
+      "text": "Nay, I prithee, put on this gown and this beard; make him believe thou art Sir Topas the curate: do it quickly; I'll call Sir Toby the whilst."
+    },
+    {
+      "role": 0,
+      "start": 13.43,
+      "end": 14.6,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 14.6,
+      "end": 21.45,
+      "text": "Well, I'll put it on, and I will dissemble myself in't; and I would I were the first that ever dissembled in such a gown."
+    },
+    {
+      "role": 2,
+      "start": 21.45,
+      "end": 34.01,
+      "text": "I am not tall enough to become the function well, nor lean enough to be thought a good student; but to be said an honest man and a good housekeeper goes as fairly as to say a careful man and a great scholar. The competitors enter."
+    },
+    {
+      "role": 0,
+      "start": 34.01,
+      "end": 36.59,
+      "text": "Enter Sir Toby Belch and Maria."
+    },
+    {
+      "role": 3,
+      "start": 36.59,
+      "end": 39.28,
+      "text": "Jove bless thee, master Parson."
+    },
+    {
+      "role": 2,
+      "start": 39.28,
+      "end": 57.06,
+      "text": "Bonos dies, Sir Toby: for, as the old hermit of Prague, that never saw pen and ink, very wittily said to a niece of King Gorboduc, 'That that is is;' so I, being Master Parson, am Master Parson; for, what is 'that' but 'that,' and 'is' but 'is'?"
+    },
+    {
+      "role": 3,
+      "start": 57.06,
+      "end": 59.01,
+      "text": "To him, Sir Topas."
+    },
+    {
+      "role": 2,
+      "start": 59.01,
+      "end": 61.98,
+      "text": "What, ho, I say! peace in this prison!"
+    },
+    {
+      "role": 3,
+      "start": 61.98,
+      "end": 64.91,
+      "text": "The knave counterfeits well; a good knave."
+    },
+    {
+      "role": 0,
+      "start": 64.91,
+      "end": 65.99,
+      "text": "Within."
+    },
+    {
+      "role": 4,
+      "start": 65.99,
+      "end": 67.07,
+      "text": "Who calls there?"
+    },
+    {
+      "role": 2,
+      "start": 67.07,
+      "end": 71.45,
+      "text": "Sir Topas the curate, who comes to visit Malvolio the lunatic."
+    },
+    {
+      "role": 4,
+      "start": 71.45,
+      "end": 75.94,
+      "text": "Sir Topas, Sir Topas, good Sir Topas, go to my lady."
+    },
+    {
+      "role": 2,
+      "start": 75.94,
+      "end": 82.21,
+      "text": "Out, hyperbolical fiend! how vexest thou this man! talkest thou nothing but of ladies?"
+    },
+    {
+      "role": 3,
+      "start": 82.21,
+      "end": 84.31,
+      "text": "Well said, Master Parson."
+    },
+    {
+      "role": 4,
+      "start": 84.31,
+      "end": 95.34,
+      "text": "Sir Topas, never was man thus wronged: good Sir Topas, do not think I am mad: they have laid me here in hideous darkness."
+    },
+    {
+      "role": 2,
+      "start": 95.34,
+      "end": 106.27,
+      "text": "Fie, thou dishonest Satan! I call thee by the most modest terms; for I am one of those gentle ones that will use the devil himself with courtesy: sayest thou that house is dark?"
+    },
+    {
+      "role": 4,
+      "start": 106.27,
+      "end": 108.19,
+      "text": "As hell, Sir Topas."
+    },
+    {
+      "role": 2,
+      "start": 108.19,
+      "end": 118.77,
+      "text": "Why it hath bay windows transparent as barricadoes, and the clearstores toward the south north are as lustrous as ebony; and yet complainest thou of obstruction?"
+    },
+    {
+      "role": 4,
+      "start": 118.77,
+      "end": 123.85,
+      "text": "I am not mad, Sir Topas: I say to you, this house is dark."
+    },
+    {
+      "role": 2,
+      "start": 123.85,
+      "end": 131.64,
+      "text": "Madman, thou errest: I say, there is no darkness but ignorance; in which thou art more puzzled than the Egyptians in their fog."
+    },
+    {
+      "role": 4,
+      "start": 131.64,
+      "end": 145.08,
+      "text": "I say, this house is as dark as ignorance, though ignorance were as dark as hell; and I say, there was never man thus abused. I am no more mad than you are: make the trial of it in any constant question."
+    },
+    {
+      "role": 2,
+      "start": 145.08,
+      "end": 148.45,
+      "text": "What is the opinion of Pythagoras concerning wild fowl?"
+    },
+    {
+      "role": 4,
+      "start": 148.45,
+      "end": 152.16,
+      "text": "That the soul of our grandam might haply inhabit a bird."
+    },
+    {
+      "role": 2,
+      "start": 152.16,
+      "end": 154.93,
+      "text": "What thinkest thou of his opinion?"
+    },
+    {
+      "role": 4,
+      "start": 154.93,
+      "end": 159.33,
+      "text": "I think nobly of the soul, and no way approve his opinion."
+    },
+    {
+      "role": 2,
+      "start": 159.33,
+      "end": 169.69,
+      "text": "Fare thee well. Remain thou still in darkness: thou shalt hold the opinion of Pythagoras ere I will allow of thy wits, and fear to kill a woodcock, lest thou dispossess the soul of thy grandam. Fare thee well."
+    },
+    {
+      "role": 4,
+      "start": 169.69,
+      "end": 171.71,
+      "text": "Sir Topas, Sir Topas!"
+    },
+    {
+      "role": 3,
+      "start": 171.71,
+      "end": 174.49,
+      "text": "My most exquisite Sir Topas!"
+    },
+    {
+      "role": 2,
+      "start": 174.49,
+      "end": 176.61,
+      "text": "Nay, I am for all waters."
+    },
+    {
+      "role": 1,
+      "start": 176.61,
+      "end": 181.08,
+      "text": "Thou mightst have done this without thy beard and gown: he sees thee not."
+    },
+    {
+      "role": 3,
+      "start": 181.08,
+      "end": 188.27,
+      "text": "To him in thine own voice, and bring me word how thou findest him: I would we were well rid of this knavery."
+    },
+    {
+      "role": 3,
+      "start": 188.27,
+      "end": 202.61,
+      "text": "If he may be conveniently delivered, I would he were, for I am now so far in offence with my niece that I cannot pursue with any safety this sport to the upshot. Come by and by to my chamber."
+    },
+    {
+      "role": 0,
+      "start": 202.61,
+      "end": 205.64,
+      "text": "Exeunt Sir Toby Belch and Maria."
+    },
+    {
+      "role": 0,
+      "start": 205.64,
+      "end": 205.64,
+      "text": "Singing."
+    },
+    {
+      "role": 2,
+      "start": 205.64,
+      "end": 209.49,
+      "text": "'Hey, Robin, jolly Robin, Tell me how thy lady does.'"
+    },
+    {
+      "role": 4,
+      "start": 209.49,
+      "end": 210.35,
+      "text": "Fool!"
+    },
+    {
+      "role": 2,
+      "start": 210.35,
+      "end": 213.68,
+      "text": "'My lady is unkind, perdy.'"
+    },
+    {
+      "role": 4,
+      "start": 213.68,
+      "end": 214.66,
+      "text": "Fool!"
+    },
+    {
+      "role": 2,
+      "start": 214.66,
+      "end": 218.17,
+      "text": "'Alas, why is she so?'"
+    },
+    {
+      "role": 4,
+      "start": 218.17,
+      "end": 220.17,
+      "text": "Fool, I say!"
+    },
+    {
+      "role": 2,
+      "start": 220.17,
+      "end": 223.49,
+      "text": "'She loves another'--Who calls, ha?"
+    },
+    {
+      "role": 4,
+      "start": 223.49,
+      "end": 235.44,
+      "text": "Good fool, as ever thou wilt deserve well at my hand, help me to a candle, and pen, ink and paper: as I am a gentleman, I will live to be thankful to thee for't."
+    },
+    {
+      "role": 2,
+      "start": 235.44,
+      "end": 237.14,
+      "text": "Master Malvolio?"
+    },
+    {
+      "role": 4,
+      "start": 237.14,
+      "end": 238.25,
+      "text": "Ay, good fool."
+    },
+    {
+      "role": 2,
+      "start": 238.25,
+      "end": 240.99,
+      "text": "Alas, sir, how fell you besides your five wits?"
+    },
+    {
+      "role": 4,
+      "start": 240.99,
+      "end": 246.93,
+      "text": "Fool, there was never a man so notoriously abused: I am as well in my wits, fool, as thou art."
+    },
+    {
+      "role": 2,
+      "start": 246.93,
+      "end": 251.78,
+      "text": "But as well? then you are mad indeed, if you be no better in your wits than a fool."
+    },
+    {
+      "role": 4,
+      "start": 251.78,
+      "end": 261.29,
+      "text": "They have here propertied me; keep me in darkness, send ministers to me, asses, and do all they can to face me out of my wits."
+    },
+    {
+      "role": 2,
+      "start": 261.29,
+      "end": 270.81,
+      "text": "Advise you what you say; the minister is here. Malvolio, Malvolio, thy wits the heavens restore! endeavour thyself to sleep, and leave thy vain bibble babble."
+    },
+    {
+      "role": 4,
+      "start": 270.81,
+      "end": 271.95,
+      "text": "Sir Topas!"
+    },
+    {
+      "role": 2,
+      "start": 271.95,
+      "end": 280.75,
+      "text": "Maintain no words with him, good fellow. Who, I, sir? not I, sir. God be wi' you, good Sir Topas. Merry, amen. I will, sir, I will."
+    },
+    {
+      "role": 4,
+      "start": 280.75,
+      "end": 283.25,
+      "text": "Fool, fool, fool, I say!"
+    },
+    {
+      "role": 2,
+      "start": 283.25,
+      "end": 287.73,
+      "text": "Alas, sir, be patient. What say you sir? I am shent for speaking to you."
+    },
+    {
+      "role": 4,
+      "start": 287.73,
+      "end": 293.89,
+      "text": "Good fool, help me to some light and some paper: I tell thee, I am as well in my wits as any man in Illyria."
+    },
+    {
+      "role": 2,
+      "start": 293.89,
+      "end": 295.73,
+      "text": "Well-a-day that you were, sir"
+    },
+    {
+      "role": 4,
+      "start": 295.73,
+      "end": 309.41,
+      "text": "By this hand, I am. Good fool, some ink, paper and light; and convey what I will set down to my lady: it shall advantage thee more than ever the bearing of letter did."
+    },
+    {
+      "role": 2,
+      "start": 309.41,
+      "end": 315.87,
+      "text": "I will help you to't. But tell me true, are you not mad indeed? or do you but counterfeit?"
+    },
+    {
+      "role": 4,
+      "start": 315.87,
+      "end": 319.31,
+      "text": "Believe me, I am not; I tell thee true."
+    },
+    {
+      "role": 2,
+      "start": 319.31,
+      "end": 324.87,
+      "text": "Nay, I'll ne'er believe a madman till I see his brains. I will fetch you light and paper and ink."
+    },
+    {
+      "role": 4,
+      "start": 324.87,
+      "end": 329.09,
+      "text": "Fool, I'll requite it in the highest degree: I prithee, be gone."
+    },
+    {
+      "role": 0,
+      "start": 329.09,
+      "end": 329.09,
+      "text": "Singing."
+    },
+    {
+      "role": 2,
+      "start": 329.09,
+      "end": 351.77,
+      "text": "I am gone, sir, And anon, sir, I'll be with you again, In a trice, Like to the old Vice, Your need to sustain; Who, with dagger of lath, In his rage and his wrath, Cries, ah, ha! to the devil: Like a mad lad, Pare thy nails, dad; Adieu, good man devil."
+    },
+    {
+      "role": 0,
+      "start": 351.77,
+      "end": 353.24,
+      "text": "Exit."
+    }
+  ]
+}

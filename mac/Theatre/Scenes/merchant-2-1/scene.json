@@ -1,0 +1,101 @@
+{
+  "id": "merchant-2-1",
+  "title": "The Prince of Morocco",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Morocco",
+    "Portia"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Mark F. Smith",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:24.97–00:03:03.28",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 158.31,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 16.01,
+      "text": "Belmont. A room in Portia's house. Flourish of cornets. Enter the Prince Of Morocco and his train; Portia, Nerissa, and others attending."
+    },
+    {
+      "role": 1,
+      "start": 16.01,
+      "end": 36.45,
+      "text": "Mislike me not for my complexion, The shadow'd livery of the burnish'd sun, To whom I am a neighbour and near bred. Bring me the fairest creature northward born, Where Phoebus' fire scarce thaws the icicles, And let us make incision for your love, To prove whose blood is reddest, his or mine."
+    },
+    {
+      "role": 1,
+      "start": 36.45,
+      "end": 52.25,
+      "text": "I tell thee, lady, this aspect of mine Hath fear'd the valiant: by my love I swear The best-regarded virgins of our clime Have loved it too: I would not change this hue, Except to steal your thoughts, my gentle queen."
+    },
+    {
+      "role": 2,
+      "start": 52.25,
+      "end": 62.79,
+      "text": "In terms of choice I am not solely led By nice direction of a maiden's eyes; Besides, the lottery of my destiny Bars me the right of voluntary choosing:"
+    },
+    {
+      "role": 2,
+      "start": 62.79,
+      "end": 78.05,
+      "text": "But if my father had not scanted me And hedged me by his wit, to yield myself His wife who wins me by that means I told you, Yourself, renowned prince, then stood as fair As any comer I have look'd on yet For my affection."
+    },
+    {
+      "role": 1,
+      "start": 78.05,
+      "end": 84.91,
+      "text": "Even for that I thank you: Therefore, I pray you, lead me to the caskets To try my fortune."
+    },
+    {
+      "role": 1,
+      "start": 84.91,
+      "end": 106.53,
+      "text": "By this scimitar That slew the Sophy and a Persian prince That won three fields of Sultan Solyman, I would outstare the sternest eyes that look, Outbrave the heart most daring on the earth, Pluck the young sucking cubs from the she-bear, Yea, mock the lion when he roars for prey, To win thee, lady."
+    },
+    {
+      "role": 1,
+      "start": 106.53,
+      "end": 129.14,
+      "text": "But, alas the while! If Hercules and Lichas play at dice Which is the better man, the greater throw May turn by fortune from the weaker hand: So is Alcides beaten by his page; And so may I, blind fortune leading me, Miss that which one unworthier may attain, And die with grieving."
+    },
+    {
+      "role": 2,
+      "start": 129.14,
+      "end": 142.2,
+      "text": "You must take your chance, And either not attempt to choose at all Or swear before you choose, if you choose wrong Never to speak to lady afterward In way of marriage: therefore be advised."
+    },
+    {
+      "role": 1,
+      "start": 142.2,
+      "end": 146.19,
+      "text": "Nor will not. Come, bring me unto my chance."
+    },
+    {
+      "role": 2,
+      "start": 146.19,
+      "end": 150.42,
+      "text": "First, forward to the temple: after dinner Your hazard shall be made."
+    },
+    {
+      "role": 1,
+      "start": 150.42,
+      "end": 155.03,
+      "text": "Good fortune then! To make me blest or cursed'st among men."
+    },
+    {
+      "role": 0,
+      "start": 155.03,
+      "end": 158.31,
+      "text": "Cornets, and exeunt."
+    }
+  ]
+}

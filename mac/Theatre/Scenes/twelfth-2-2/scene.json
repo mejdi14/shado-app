@@ -1,0 +1,107 @@
+{
+  "id": "twelfth-2-2",
+  "title": "The Ring",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Malvolio",
+    "Viola"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Timothy Ferguson",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:07.96–00:05:58.48",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 170.52,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.8,
+      "text": "A street. Enter Viola, Malvolio following."
+    },
+    {
+      "role": 1,
+      "start": 4.8,
+      "end": 7.56,
+      "text": "Were not you even now with the Countess Olivia?"
+    },
+    {
+      "role": 2,
+      "start": 7.56,
+      "end": 12.21,
+      "text": "Even now, sir; on a moderate pace I have since arrived but hither."
+    },
+    {
+      "role": 1,
+      "start": 12.21,
+      "end": 17.59,
+      "text": "She returns this ring to you, sir: you might have saved me my pains, to have taken it away yourself."
+    },
+    {
+      "role": 1,
+      "start": 17.59,
+      "end": 34.09,
+      "text": "She adds, moreover, that you should put your lord into a desperate assurance she will none of him: and one thing more, that you be never so hardy to come again in his affairs, unless it be to report your lord's taking of this. Receive it so."
+    },
+    {
+      "role": 2,
+      "start": 34.09,
+      "end": 37.27,
+      "text": "She took the ring of me: I'll none of it."
+    },
+    {
+      "role": 1,
+      "start": 37.27,
+      "end": 48.13,
+      "text": "Come, sir, you peevishly threw it to her; and her will is, it should be so returned: if it be worth stooping for, there it lies in your eye; if not, be it his that finds it."
+    },
+    {
+      "role": 0,
+      "start": 48.13,
+      "end": 49.4,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 49.4,
+      "end": 73.69,
+      "text": "I left no ring with her: what means this lady? Fortune forbid my outside have not charm'd her! She made good view of me; indeed, so much, That sure methought her eyes had lost her tongue, For she did speak in starts distractedly."
+    },
+    {
+      "role": 2,
+      "start": 73.69,
+      "end": 101.89,
+      "text": "She loves me, sure; the cunning of her passion Invites me in this churlish messenger. None of my lord's ring! why, he sent her none. I am the man: if it be so, as 'tis, Poor lady, she were better love a dream."
+    },
+    {
+      "role": 2,
+      "start": 101.89,
+      "end": 119.82,
+      "text": "Disguise, I see, thou art a wickedness, Wherein the pregnant enemy does much. How easy is it for the proper-false In women's waxen hearts to set their forms! Alas, our frailty is the cause, not we!"
+    },
+    {
+      "role": 2,
+      "start": 119.82,
+      "end": 139.91,
+      "text": "For such as we are made of, such we be. How will this fadge? my master loves her dearly; And I, poor monster, fond as much on him; And she, mistaken, seems to dote on me."
+    },
+    {
+      "role": 2,
+      "start": 139.91,
+      "end": 168.55,
+      "text": "What will become of this? As I am man, My state is desperate for my master's love; As I am woman,--now alas the day!-- What thriftless sighs shall poor Olivia breathe! O time! thou must untangle this, not I; It is too hard a knot for me to untie!"
+    },
+    {
+      "role": 0,
+      "start": 168.55,
+      "end": 170.52,
+      "text": "Exit."
+    }
+  ]
+}

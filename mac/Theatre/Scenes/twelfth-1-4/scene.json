@@ -1,0 +1,145 @@
+{
+  "id": "twelfth-1-4",
+  "title": "Orsino’s Messenger",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Narrator",
+    "Valentine",
+    "Viola",
+    "Orsino"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Nathaniel W. C. Higgins",
+    "Elizabeth Klett",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:14:03.80–00:16:43.60",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 159.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.6,
+      "text": "Duke Orsino's palace. Enter Valentine and Viola in man's attire."
+    },
+    {
+      "role": 1,
+      "start": 6.6,
+      "end": 16.26,
+      "text": "If the duke continue these favours towards you, Cesario, you are like to be much advanced: he hath known you but three days, and already you are no stranger."
+    },
+    {
+      "role": 2,
+      "start": 16.26,
+      "end": 25.78,
+      "text": "You either fear his humour or my negligence, that you call in question the continuance of his love: is he inconstant, sir, in his favours?"
+    },
+    {
+      "role": 1,
+      "start": 25.78,
+      "end": 27.62,
+      "text": "No, believe me."
+    },
+    {
+      "role": 2,
+      "start": 27.62,
+      "end": 31.0,
+      "text": "I thank you. Here comes the count."
+    },
+    {
+      "role": 0,
+      "start": 31.0,
+      "end": 34.64,
+      "text": "Enter Duke Orsino, Curio, and Attendants."
+    },
+    {
+      "role": 3,
+      "start": 34.64,
+      "end": 37.8,
+      "text": "Who saw Cesario, ho?"
+    },
+    {
+      "role": 2,
+      "start": 37.8,
+      "end": 40.74,
+      "text": "On your attendance, my lord; here."
+    },
+    {
+      "role": 3,
+      "start": 40.74,
+      "end": 64.76,
+      "text": "Stand you a while aloof, Cesario, Thou know'st no less but all; I have unclasp'd To thee the book even of my secret soul: Therefore, good youth, address thy gait unto her; Be not denied access, stand at her doors, And tell them, there thy fixed foot shall grow Till thou have audience."
+    },
+    {
+      "role": 2,
+      "start": 64.76,
+      "end": 72.25,
+      "text": "Sure, my noble lord, If she be so abandon'd to her sorrow As it is spoke, she never will admit me."
+    },
+    {
+      "role": 3,
+      "start": 72.25,
+      "end": 78.43,
+      "text": "Be clamorous and leap all civil bounds Rather than make unprofited return."
+    },
+    {
+      "role": 2,
+      "start": 78.43,
+      "end": 82.12,
+      "text": "Say I do speak with her, my lord, what then?"
+    },
+    {
+      "role": 3,
+      "start": 82.12,
+      "end": 102.3,
+      "text": "O, then unfold the passion of my love, Surprise her with discourse of my dear faith: It shall become thee well to act my woes; She will attend it better in thy youth Than in a nuncio's of more grave aspect."
+    },
+    {
+      "role": 2,
+      "start": 102.3,
+      "end": 104.47,
+      "text": "I think not so, my lord."
+    },
+    {
+      "role": 3,
+      "start": 104.47,
+      "end": 124.98,
+      "text": "Dear lad, believe it; For they shall yet belie thy happy years, That say thou art a man: Diana's lip Is not more smooth and rubious; thy small pipe Is as the maiden's organ, shrill and sound, And all is semblative a woman's part."
+    },
+    {
+      "role": 3,
+      "start": 124.98,
+      "end": 146.14,
+      "text": "I know thy constellation is right apt For this affair. Some four or five attend him; All, if you will; for I myself am best When least in company. Prosper well in this, And thou shalt live as freely as thy lord, To call his fortunes thine."
+    },
+    {
+      "role": 2,
+      "start": 146.14,
+      "end": 149.19,
+      "text": "I'll do my best To woo your lady:"
+    },
+    {
+      "role": 0,
+      "start": 149.19,
+      "end": 150.58,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 150.58,
+      "end": 157.86,
+      "text": "yet, a barful strife! Whoe'er I woo, myself would be his wife."
+    },
+    {
+      "role": 0,
+      "start": 157.86,
+      "end": 159.8,
+      "text": "Exeunt."
+    }
+  ]
+}

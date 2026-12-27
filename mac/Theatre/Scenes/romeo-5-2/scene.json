@@ -1,0 +1,101 @@
+{
+  "id": "romeo-5-2",
+  "title": "The Undelivered Letter",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "Friar John",
+    "Friar Laurence"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Wupperhippo",
+    "Denny Sayers"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:05:19.41–00:07:14.91",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 115.5,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.74,
+      "text": "Friar Laurence's cell. Enter Friar John."
+    },
+    {
+      "role": 1,
+      "start": 3.74,
+      "end": 7.75,
+      "text": "Holy Franciscan friar! brother, ho!"
+    },
+    {
+      "role": 0,
+      "start": 7.75,
+      "end": 10.31,
+      "text": "Enter Friar Laurence."
+    },
+    {
+      "role": 2,
+      "start": 10.31,
+      "end": 21.97,
+      "text": "This same should be the voice of Friar John. Welcome from Mantua: what says Romeo? Or, if his mind be writ, give me his letter."
+    },
+    {
+      "role": 1,
+      "start": 21.97,
+      "end": 33.0,
+      "text": "Going to find a bare-foot brother out One of our order, to associate me, Here in this city visiting the sick, And finding him, the searchers of the town,"
+    },
+    {
+      "role": 1,
+      "start": 33.0,
+      "end": 45.81,
+      "text": "Suspecting that we both were in a house Where the infectious pestilence did reign, Seal'd up the doors, and would not let us forth; So that my speed to Mantua there was stay'd."
+    },
+    {
+      "role": 2,
+      "start": 45.81,
+      "end": 49.3,
+      "text": "Who bare my letter, then, to Romeo?"
+    },
+    {
+      "role": 1,
+      "start": 49.3,
+      "end": 58.85,
+      "text": "I could not send it,--here it is again,-- Nor get a messenger to bring it thee, So fearful were they of infection."
+    },
+    {
+      "role": 2,
+      "start": 58.85,
+      "end": 80.23,
+      "text": "Unhappy fortune! by my brotherhood, The letter was not nice but full of charge Of dear import, and the neglecting it May do much danger. Friar John, go hence; Get me an iron crow, and bring it straight Unto my cell."
+    },
+    {
+      "role": 1,
+      "start": 80.23,
+      "end": 83.78,
+      "text": "Brother, I'll go and bring it thee."
+    },
+    {
+      "role": 0,
+      "start": 83.78,
+      "end": 85.23,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 85.23,
+      "end": 113.9,
+      "text": "Now must I to the monument alone; Within three hours will fair Juliet wake: She will beshrew me much that Romeo Hath had no notice of these accidents; But I will write again to Mantua, And keep her at my cell till Romeo come; Poor living corse, closed in a dead man's tomb!"
+    },
+    {
+      "role": 0,
+      "start": 113.9,
+      "end": 115.5,
+      "text": "Exit."
+    }
+  ]
+}

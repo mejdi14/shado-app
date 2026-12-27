@@ -1,0 +1,349 @@
+{
+  "id": "caesar-5-5",
+  "title": "The Last of Brutus",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene V",
+  "roles": [
+    "Narrator",
+    "Brutus",
+    "Clitus",
+    "Dardanius",
+    "Volumnius",
+    "Strato",
+    "Octavius",
+    "Messala",
+    "Lucilius",
+    "Antony"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Denny Sayers",
+    "Mark Penfold",
+    "Chris Caron",
+    "Laurie Anne Walden",
+    "Philippa",
+    "Glenn Simonsen",
+    "Arielle Lipshaw",
+    "Christian Al-Kadi",
+    "Barry Eads"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_05_shakespeare_64kb.mp3",
+  "sourceRange": "00:17:14.12–00:23:07.24",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 353.12,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.14,
+      "text": "Another part of the field. Enter Brutus, Dardanius, Clitus, Strato, and Volumnius."
+    },
+    {
+      "role": 1,
+      "start": 7.14,
+      "end": 13.7,
+      "text": "Come, poor remains of friends, rest on this rock."
+    },
+    {
+      "role": 2,
+      "start": 13.7,
+      "end": 20.32,
+      "text": "Statilius show'd the torch-light, but, my lord, He came not back: he is or ta'en or slain."
+    },
+    {
+      "role": 1,
+      "start": 20.32,
+      "end": 31.15,
+      "text": "Sit thee down, Clitus: slaying is the word; It is a deed in fashion. Hark thee, Clitus."
+    },
+    {
+      "role": 0,
+      "start": 31.15,
+      "end": 35.41,
+      "text": "Whispers."
+    },
+    {
+      "role": 2,
+      "start": 35.41,
+      "end": 39.41,
+      "text": "What, I, my lord? No, not for all the world."
+    },
+    {
+      "role": 1,
+      "start": 39.41,
+      "end": 42.06,
+      "text": "Peace then! no words."
+    },
+    {
+      "role": 2,
+      "start": 42.06,
+      "end": 44.37,
+      "text": "I'll rather kill myself."
+    },
+    {
+      "role": 1,
+      "start": 44.37,
+      "end": 47.01,
+      "text": "Hark thee, Dardanius."
+    },
+    {
+      "role": 0,
+      "start": 47.01,
+      "end": 50.46,
+      "text": "Whispers."
+    },
+    {
+      "role": 3,
+      "start": 50.46,
+      "end": 52.27,
+      "text": "Shall I do such a deed?"
+    },
+    {
+      "role": 2,
+      "start": 52.27,
+      "end": 53.85,
+      "text": "O Dardanius!"
+    },
+    {
+      "role": 3,
+      "start": 53.85,
+      "end": 55.14,
+      "text": "O Clitus!"
+    },
+    {
+      "role": 2,
+      "start": 55.14,
+      "end": 57.96,
+      "text": "What ill request did Brutus make to thee?"
+    },
+    {
+      "role": 3,
+      "start": 57.96,
+      "end": 61.7,
+      "text": "To kill him, Clitus. Look, he meditates."
+    },
+    {
+      "role": 2,
+      "start": 61.7,
+      "end": 66.95,
+      "text": "Now is that noble vessel full of grief, That it runs over even at his eyes."
+    },
+    {
+      "role": 1,
+      "start": 66.95,
+      "end": 71.37,
+      "text": "Come hither, good Volumnius; list a word."
+    },
+    {
+      "role": 4,
+      "start": 71.37,
+      "end": 72.76,
+      "text": "What says my lord?"
+    },
+    {
+      "role": 1,
+      "start": 72.76,
+      "end": 93.07,
+      "text": "Why, this, Volumnius: The ghost of Caesar hath appear'd to me Two several times by night; at Sardis once, And, this last night, here in Philippi fields: I know my hour is come."
+    },
+    {
+      "role": 4,
+      "start": 93.07,
+      "end": 94.93,
+      "text": "Not so, my lord."
+    },
+    {
+      "role": 1,
+      "start": 94.93,
+      "end": 106.43,
+      "text": "Nay, I am sure it is, Volumnius. Thou seest the world, Volumnius, how it goes; Our enemies have beat us to the pit:"
+    },
+    {
+      "role": 0,
+      "start": 106.43,
+      "end": 108.35,
+      "text": "Low alarums."
+    },
+    {
+      "role": 1,
+      "start": 108.35,
+      "end": 131.95,
+      "text": "It is more worthy to leap in ourselves, Than tarry till they push us. Good Volumnius, Thou know'st that we two went to school together: Even for that our love of old, I prithee, Hold thou my sword-hilts, whilst I run on it."
+    },
+    {
+      "role": 4,
+      "start": 131.95,
+      "end": 134.57,
+      "text": "That's not an office for a friend, my lord."
+    },
+    {
+      "role": 0,
+      "start": 134.57,
+      "end": 136.18,
+      "text": "Alarum still."
+    },
+    {
+      "role": 2,
+      "start": 136.18,
+      "end": 139.95,
+      "text": "Fly, fly, my lord; there is no tarrying here."
+    },
+    {
+      "role": 1,
+      "start": 139.95,
+      "end": 162.52,
+      "text": "Farewell to you; and you; and you, Volumnius. Strato, thou hast been all this while asleep; Farewell to thee too, Strato. Countrymen, My heart doth joy that yet in all my life I found no man but he was true to me."
+    },
+    {
+      "role": 1,
+      "start": 162.52,
+      "end": 196.52,
+      "text": "I shall have glory by this losing day More than Octavius and Mark Antony By this vile conquest shall attain unto. So fare you well at once; for Brutus' tongue Hath almost ended his life's history: Night hangs upon mine eyes; my bones would rest, That have but labour'd to attain this hour."
+    },
+    {
+      "role": 0,
+      "start": 196.52,
+      "end": 201.49,
+      "text": "Alarum. Cry within, 'Fly, fly, fly!'"
+    },
+    {
+      "role": 2,
+      "start": 201.49,
+      "end": 204.06,
+      "text": "Fly, my lord, fly."
+    },
+    {
+      "role": 1,
+      "start": 204.06,
+      "end": 206.78,
+      "text": "Hence! I will follow."
+    },
+    {
+      "role": 0,
+      "start": 206.78,
+      "end": 210.54,
+      "text": "Exeunt Clitus, Dardanius, and Volumnius."
+    },
+    {
+      "role": 1,
+      "start": 210.54,
+      "end": 237.06,
+      "text": "I prithee, Strato, stay thou by thy lord: Thou art a fellow of a good respect; Thy life hath had some smatch of honour in it: Hold then my sword, and turn away thy face, While I do run upon it. Wilt thou, Strato?"
+    },
+    {
+      "role": 5,
+      "start": 237.06,
+      "end": 240.37,
+      "text": "Give me your hand first. Fare you well, my lord."
+    },
+    {
+      "role": 1,
+      "start": 240.37,
+      "end": 243.69,
+      "text": "Farewell, good Strato."
+    },
+    {
+      "role": 0,
+      "start": 243.69,
+      "end": 246.92,
+      "text": "Runs on his sword."
+    },
+    {
+      "role": 1,
+      "start": 246.92,
+      "end": 257.1,
+      "text": "Caesar, now be still: I kill'd not thee with half so good a will."
+    },
+    {
+      "role": 0,
+      "start": 257.1,
+      "end": 265.36,
+      "text": "Dies. Alarum. Retreat. Enter Octavius, Antony, Messala, Lucilius, and the army."
+    },
+    {
+      "role": 6,
+      "start": 265.36,
+      "end": 266.94,
+      "text": "What man is that?"
+    },
+    {
+      "role": 7,
+      "start": 266.94,
+      "end": 270.48,
+      "text": "My master's man. Strato, where is thy master?"
+    },
+    {
+      "role": 5,
+      "start": 270.48,
+      "end": 280.62,
+      "text": "Free from the bondage you are in, Messala: The conquerors can but make a fire of him; For Brutus only overcame himself, And no man else hath honour by his death."
+    },
+    {
+      "role": 8,
+      "start": 280.62,
+      "end": 289.29,
+      "text": "So Brutus should be found. I thank thee, Brutus, That thou hast proved Lucilius' saying true."
+    },
+    {
+      "role": 6,
+      "start": 289.29,
+      "end": 296.56,
+      "text": "All that served Brutus, I will entertain them. Fellow, wilt thou bestow thy time with me?"
+    },
+    {
+      "role": 5,
+      "start": 296.56,
+      "end": 298.99,
+      "text": "Ay, if Messala will prefer me to you."
+    },
+    {
+      "role": 6,
+      "start": 298.99,
+      "end": 300.96,
+      "text": "Do so, good Messala."
+    },
+    {
+      "role": 7,
+      "start": 300.96,
+      "end": 303.08,
+      "text": "How died my master, Strato?"
+    },
+    {
+      "role": 5,
+      "start": 303.08,
+      "end": 305.64,
+      "text": "I held the sword, and he did run on it."
+    },
+    {
+      "role": 7,
+      "start": 305.64,
+      "end": 311.72,
+      "text": "Octavius, then take him to follow thee, That did the latest service to my master."
+    },
+    {
+      "role": 9,
+      "start": 311.72,
+      "end": 325.94,
+      "text": "This was the noblest Roman of them all: All the conspirators save only he Did that they did in envy of great Caesar; He only, in a general honest thought And common good to all, made one of them."
+    },
+    {
+      "role": 9,
+      "start": 325.94,
+      "end": 334.18,
+      "text": "His life was gentle, and the elements So mix'd in him that Nature might stand up And say to all the world 'This was a man!'"
+    },
+    {
+      "role": 6,
+      "start": 334.18,
+      "end": 351.64,
+      "text": "According to his virtue let us use him, With all respect and rites of burial. Within my tent his bones to-night shall lie, Most like a soldier, order'd honourably. So call the field to rest; and let's away, To part the glories of this happy day."
+    },
+    {
+      "role": 0,
+      "start": 351.64,
+      "end": 353.12,
+      "text": "Exeunt."
+    }
+  ]
+}

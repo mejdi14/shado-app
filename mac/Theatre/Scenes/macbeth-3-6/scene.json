@@ -1,0 +1,101 @@
+{
+  "id": "macbeth-3-6",
+  "title": "Lennox’s Suspicions",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene VI",
+  "roles": [
+    "Narrator",
+    "Lennox",
+    "Lord"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Mirza",
+    "David Nicol"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:24:38.50–00:27:23.78",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 165.28,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.58,
+      "text": "Forres. The palace. Enter Lennox and another Lord."
+    },
+    {
+      "role": 1,
+      "start": 4.58,
+      "end": 24.94,
+      "text": "My former speeches have but hit your thoughts, Which can interpret further: only, I say, Things have been strangely borne. The gracious Duncan Was pitied of Macbeth: marry, he was dead: And the right-valiant Banquo walk'd too late; Whom, you may say, if't please you, Fleance kill'd, For Fleance fled:"
+    },
+    {
+      "role": 1,
+      "start": 24.94,
+      "end": 44.09,
+      "text": "men must not walk too late. Who cannot want the thought how monstrous It was for Malcolm and for Donalbain To kill their gracious father? damned fact! How it did grieve Macbeth! did he not straight In pious rage the two delinquents tear, That were the slaves of drink and thralls of sleep?"
+    },
+    {
+      "role": 1,
+      "start": 44.09,
+      "end": 59.59,
+      "text": "Was not that nobly done? Ay, and wisely too; For 'twould have anger'd any heart alive To hear the men deny't. So that, I say, He has borne all things well: and I do think That had he Duncan's sons under his key--"
+    },
+    {
+      "role": 1,
+      "start": 59.59,
+      "end": 78.28,
+      "text": "As, an't please heaven, he shall not--they should find What 'twere to kill a father; so should Fleance. But, peace! for from broad words and 'cause he fail'd His presence at the tyrant's feast, I hear Macduff lives in disgrace: sir, can you tell Where he bestows himself?"
+    },
+    {
+      "role": 2,
+      "start": 78.28,
+      "end": 94.06,
+      "text": "The son of Duncan, From whom this tyrant holds the due of birth Lives in the English court, and is received Of the most pious Edward with such grace That the malevolence of fortune nothing Takes from his high respect:"
+    },
+    {
+      "role": 2,
+      "start": 94.06,
+      "end": 111.76,
+      "text": "thither Macduff Is gone to pray the holy king, upon his aid To wake Northumberland and warlike Siward: That, by the help of these--with Him above To ratify the work--we may again Give to our tables meat, sleep to our nights,"
+    },
+    {
+      "role": 2,
+      "start": 111.76,
+      "end": 126.8,
+      "text": "Free from our feasts and banquets bloody knives, Do faithful homage and receive free honours: All which we pine for now: and this report Hath so exasperate the king that he Prepares for some attempt of war."
+    },
+    {
+      "role": 1,
+      "start": 126.8,
+      "end": 129.34,
+      "text": "Sent he to Macduff?"
+    },
+    {
+      "role": 2,
+      "start": 129.34,
+      "end": 143.96,
+      "text": "He did: and with an absolute 'Sir, not I,' The cloudy messenger turns me his back, And hums, as who should say 'You'll rue the time That clogs me with this answer.'"
+    },
+    {
+      "role": 1,
+      "start": 143.96,
+      "end": 159.95,
+      "text": "And that well might Advise him to a caution, to hold what distance His wisdom can provide. Some holy angel Fly to the court of England and unfold His message ere he come, that a swift blessing May soon return to this our suffering country Under a hand accursed!"
+    },
+    {
+      "role": 2,
+      "start": 159.95,
+      "end": 162.86,
+      "text": "I'll send my prayers with him."
+    },
+    {
+      "role": 0,
+      "start": 162.86,
+      "end": 165.28,
+      "text": "Exeunt."
+    }
+  ]
+}

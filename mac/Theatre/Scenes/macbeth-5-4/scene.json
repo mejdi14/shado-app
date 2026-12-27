@@ -1,0 +1,101 @@
+{
+  "id": "macbeth-5-4",
+  "title": "Branches from Birnam Wood",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene IV",
+  "roles": [
+    "Narrator",
+    "Malcolm",
+    "Menteith",
+    "Siward",
+    "Soldiers",
+    "Macduff"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "mb",
+    "David Lawrence",
+    "Brian Edwards",
+    "David Nicol",
+    "John Lieder"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:10:32.71–00:11:55.02",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 82.31,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.83,
+      "text": "Country near Birnam wood. Drum and colours. Enter Malcolm, Siward and Young Siward, Macduff, Menteith, Caithness, Angus, Lennox, Ross, and Soldiers, marching."
+    },
+    {
+      "role": 1,
+      "start": 12.83,
+      "end": 17.85,
+      "text": "Cousins, I hope the days are near at hand That chambers will be safe."
+    },
+    {
+      "role": 2,
+      "start": 17.85,
+      "end": 19.39,
+      "text": "We doubt it nothing."
+    },
+    {
+      "role": 3,
+      "start": 19.39,
+      "end": 21.79,
+      "text": "What wood is this before us?"
+    },
+    {
+      "role": 2,
+      "start": 21.79,
+      "end": 23.43,
+      "text": "The wood of Birnam."
+    },
+    {
+      "role": 1,
+      "start": 23.43,
+      "end": 33.85,
+      "text": "Let every soldier hew him down a bough And bear't before him: thereby shall we shadow The numbers of our host and make discovery Err in report of us."
+    },
+    {
+      "role": 4,
+      "start": 33.85,
+      "end": 35.63,
+      "text": "It shall be done."
+    },
+    {
+      "role": 3,
+      "start": 35.63,
+      "end": 43.64,
+      "text": "We learn no other but the confident tyrant Keeps still in Dunsinane, and will endure Our setting down before 't."
+    },
+    {
+      "role": 1,
+      "start": 43.64,
+      "end": 56.24,
+      "text": "'Tis his main hope: For where there is advantage to be given, Both more and less have given him the revolt, And none serve with him but constrained things Whose hearts are absent too."
+    },
+    {
+      "role": 5,
+      "start": 56.24,
+      "end": 62.63,
+      "text": "Let our just censures Attend the true event, and put we on Industrious soldiership."
+    },
+    {
+      "role": 3,
+      "start": 62.63,
+      "end": 79.49,
+      "text": "The time approaches That will with due decision make us know What we shall say we have and what we owe. Thoughts speculative their unsure hopes relate, But certain issue strokes must arbitrate: Towards which advance the war."
+    },
+    {
+      "role": 0,
+      "start": 79.49,
+      "end": 82.31,
+      "text": "Exeunt, marching."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "ado-1-3",
+  "title": "Don John’s Discontent",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "Conrade",
+    "Don John",
+    "Borachio"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Brett Downey",
+    "Eden Rea-Hedrick",
+    "Chris Cartwright"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_01_shakespeare_64kb.mp3",
+  "sourceRange": "00:19:23.62–00:22:56.52",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 212.9,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.87,
+      "text": "The same. Enter Don John and Conrade."
+    },
+    {
+      "role": 1,
+      "start": 3.87,
+      "end": 8.42,
+      "text": "What the good-year, my lord! why are you thus out of measure sad?"
+    },
+    {
+      "role": 2,
+      "start": 8.42,
+      "end": 16.47,
+      "text": "There is no measure in the occasion that breeds; therefore the sadness is without limit."
+    },
+    {
+      "role": 1,
+      "start": 16.47,
+      "end": 18.2,
+      "text": "You should hear reason."
+    },
+    {
+      "role": 2,
+      "start": 18.2,
+      "end": 22.5,
+      "text": "And when I have heard it, what blessing brings it?"
+    },
+    {
+      "role": 1,
+      "start": 22.5,
+      "end": 26.45,
+      "text": "If not a present remedy, at least a patient sufferance."
+    },
+    {
+      "role": 2,
+      "start": 26.45,
+      "end": 36.71,
+      "text": "I wonder that thou, being, as thou sayest thou art, born under Saturn, goest about to apply a moral medicine to a mortifying mischief."
+    },
+    {
+      "role": 2,
+      "start": 36.71,
+      "end": 56.56,
+      "text": "I cannot hide what I am: I must be sad when I have cause and smile at no man's jests, eat when I have stomach and wait for no man's leisure, sleep when I am drowsy and tend on no man's business, laugh when I am merry and claw no man in his humour."
+    },
+    {
+      "role": 1,
+      "start": 56.56,
+      "end": 66.02,
+      "text": "Yea, but you must not make the full show of this till you may do it without controlment. You have of late stood out against your brother, and he hath ta'en you newly into his grace;"
+    },
+    {
+      "role": 1,
+      "start": 66.02,
+      "end": 74.73,
+      "text": "where it is impossible you should take true root but by the fair weather that you make yourself: it is needful that you frame the season for your own harvest."
+    },
+    {
+      "role": 2,
+      "start": 74.73,
+      "end": 85.44,
+      "text": "I had rather be a canker in a hedge than a rose in his grace, and it better fits my blood to be disdained of all than to fashion a carriage to rob love from any:"
+    },
+    {
+      "role": 2,
+      "start": 85.44,
+      "end": 101.28,
+      "text": "in this, though I cannot be said to be a flattering honest man, it must not be denied but I am a plain-dealing villain. I am trusted with a muzzle and enfranchised with a clog; therefore I have decreed not to sing in my cage."
+    },
+    {
+      "role": 2,
+      "start": 101.28,
+      "end": 111.37,
+      "text": "If I had my mouth, I would bite; if I had my liberty, I would do my liking: in the meantime let me be that I am and seek not to alter me."
+    },
+    {
+      "role": 1,
+      "start": 111.37,
+      "end": 114.06,
+      "text": "Can you make no use of your discontent?"
+    },
+    {
+      "role": 2,
+      "start": 114.06,
+      "end": 119.28,
+      "text": "I make all use of it, for I use it only. Who comes here?"
+    },
+    {
+      "role": 0,
+      "start": 119.28,
+      "end": 121.32,
+      "text": "Enter Borachio."
+    },
+    {
+      "role": 2,
+      "start": 121.32,
+      "end": 123.91,
+      "text": "What news, Borachio?"
+    },
+    {
+      "role": 3,
+      "start": 123.91,
+      "end": 133.45,
+      "text": "I came yonder from a great supper: the prince your brother is royally entertained by Leonato: and I can give you intelligence of an intended marriage."
+    },
+    {
+      "role": 2,
+      "start": 133.45,
+      "end": 141.18,
+      "text": "Will it serve for any model to build mischief on? What is he for a fool that betroths himself to unquietness?"
+    },
+    {
+      "role": 3,
+      "start": 141.18,
+      "end": 143.76,
+      "text": "Marry, it is your brother's right hand."
+    },
+    {
+      "role": 2,
+      "start": 143.76,
+      "end": 147.33,
+      "text": "Who? the most exquisite Claudio?"
+    },
+    {
+      "role": 3,
+      "start": 147.33,
+      "end": 148.38,
+      "text": "Even he."
+    },
+    {
+      "role": 2,
+      "start": 148.38,
+      "end": 153.5,
+      "text": "A proper squire! And who, and who? which way looks he?"
+    },
+    {
+      "role": 3,
+      "start": 153.5,
+      "end": 157.0,
+      "text": "Marry, on Hero, the daughter and heir of Leonato."
+    },
+    {
+      "role": 2,
+      "start": 157.0,
+      "end": 161.08,
+      "text": "A very forward March-chick! How came you to this?"
+    },
+    {
+      "role": 3,
+      "start": 161.08,
+      "end": 181.42,
+      "text": "Being entertained for a perfumer, as I was smoking a musty room, comes me the prince and Claudio, hand in hand in sad conference: I whipt me behind the arras; and there heard it agreed upon that the prince should woo Hero for himself, and having obtained her, give her to Count Claudio."
+    },
+    {
+      "role": 2,
+      "start": 181.42,
+      "end": 197.06,
+      "text": "Come, come, let us thither: this may prove food to my displeasure. That young start-up hath all the glory of my overthrow: if I can cross him any way, I bless myself every way. You are both sure, and will assist me?"
+    },
+    {
+      "role": 1,
+      "start": 197.06,
+      "end": 198.91,
+      "text": "To the death, my lord."
+    },
+    {
+      "role": 2,
+      "start": 198.91,
+      "end": 208.64,
+      "text": "Let us to the great supper: their cheer is the greater that I am subdued. Would the cook were of my mind! Shall we go prove what's to be done?"
+    },
+    {
+      "role": 3,
+      "start": 208.64,
+      "end": 210.92,
+      "text": "We'll wait upon your lordship."
+    },
+    {
+      "role": 0,
+      "start": 210.92,
+      "end": 212.9,
+      "text": "Exeunt."
+    }
+  ]
+}

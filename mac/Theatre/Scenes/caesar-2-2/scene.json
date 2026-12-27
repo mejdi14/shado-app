@@ -1,0 +1,359 @@
+{
+  "id": "caesar-2-2",
+  "title": "Calpurnia’s Dream",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Caesar",
+    "Servant",
+    "Calpurnia",
+    "Decius Brutus",
+    "Publius",
+    "Brutus",
+    "Antony",
+    "Trebonius"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Kim Stich",
+    "Laurie Anne Walden",
+    "Miriam Esther Goldman",
+    "Kalynda",
+    "Nathan Miller",
+    "Denny Sayers",
+    "Barry Eads",
+    "Mark I. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:21:23.96–00:28:31.65",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 427.69,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.01,
+      "text": "Caesar's house. Thunder and lightning. Enter Caesar, in his night-gown."
+    },
+    {
+      "role": 1,
+      "start": 6.01,
+      "end": 17.82,
+      "text": "Nor heaven nor earth have been at peace to-night: Thrice hath Calpurnia in her sleep cried out, 'Help, ho! they murder Caesar!' Who's within?"
+    },
+    {
+      "role": 0,
+      "start": 17.82,
+      "end": 19.42,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 2,
+      "start": 19.42,
+      "end": 20.5,
+      "text": "My lord?"
+    },
+    {
+      "role": 1,
+      "start": 20.5,
+      "end": 26.26,
+      "text": "Go bid the priests do present sacrifice And bring me their opinions of success."
+    },
+    {
+      "role": 2,
+      "start": 26.26,
+      "end": 27.6,
+      "text": "I will, my lord."
+    },
+    {
+      "role": 0,
+      "start": 27.6,
+      "end": 30.46,
+      "text": "Exit. Enter Calpurnia."
+    },
+    {
+      "role": 3,
+      "start": 30.46,
+      "end": 37.6,
+      "text": "What mean you, Caesar? think you to walk forth? You shall not stir out of your house to-day."
+    },
+    {
+      "role": 1,
+      "start": 37.6,
+      "end": 48.58,
+      "text": "Caesar shall forth: the things that threaten'd me Ne'er look'd but on my back; when they shall see The face of Caesar, they are vanished."
+    },
+    {
+      "role": 3,
+      "start": 48.58,
+      "end": 62.94,
+      "text": "Caesar, I never stood on ceremonies, Yet now they fright me. There is one within, Besides the things that we have heard and seen, Recounts most horrid sights seen by the watch."
+    },
+    {
+      "role": 3,
+      "start": 62.94,
+      "end": 79.09,
+      "text": "A lioness hath whelped in the streets; And graves have yawn'd, and yielded up their dead; Fierce fiery warriors fought upon the clouds, In ranks and squadrons and right form of war, Which drizzled blood upon the Capitol;"
+    },
+    {
+      "role": 3,
+      "start": 79.09,
+      "end": 96.41,
+      "text": "The noise of battle hurtled in the air, Horses did neigh, and dying men did groan, And ghosts did shriek and squeal about the streets. O Caesar! these things are beyond all use, And I do fear them."
+    },
+    {
+      "role": 1,
+      "start": 96.41,
+      "end": 107.61,
+      "text": "What can be avoided Whose end is purposed by the mighty gods? Yet Caesar shall go forth; for these predictions Are to the world in general as to Caesar."
+    },
+    {
+      "role": 3,
+      "start": 107.61,
+      "end": 115.82,
+      "text": "When beggars die, there are no comets seen; The heavens themselves blaze forth the death of princes."
+    },
+    {
+      "role": 1,
+      "start": 115.82,
+      "end": 132.71,
+      "text": "Cowards die many times before their deaths; The valiant never taste of death but once. Of all the wonders that I yet have heard. It seems to me most strange that men should fear; Seeing that death, a necessary end, Will come when it will come."
+    },
+    {
+      "role": 0,
+      "start": 132.71,
+      "end": 134.94,
+      "text": "Re-enter Servant."
+    },
+    {
+      "role": 1,
+      "start": 134.94,
+      "end": 137.45,
+      "text": "What say the augurers?"
+    },
+    {
+      "role": 2,
+      "start": 137.45,
+      "end": 145.14,
+      "text": "They would not have you to stir forth to-day. Plucking the entrails of an offering forth, They could not find a heart within the beast."
+    },
+    {
+      "role": 1,
+      "start": 145.14,
+      "end": 152.94,
+      "text": "The gods do this in shame of cowardice: Caesar should be a beast without a heart, If he should stay at home to-day for fear."
+    },
+    {
+      "role": 1,
+      "start": 152.94,
+      "end": 168.48,
+      "text": "No, Caesar shall not: danger knows full well That Caesar is more dangerous than he: We are two lions litter'd in one day, And I the elder and more terrible: And Caesar shall go forth."
+    },
+    {
+      "role": 3,
+      "start": 168.48,
+      "end": 189.23,
+      "text": "Alas, my lord, Your wisdom is consumed in confidence. Do not go forth to-day: call it my fear That keeps you in the house, and not your own. We'll send Mark Antony to the senate-house: And he shall say you are not well to-day: Let me, upon my knee, prevail in this."
+    },
+    {
+      "role": 1,
+      "start": 189.23,
+      "end": 195.24,
+      "text": "Mark Antony shall say I am not well, And, for thy humour, I will stay at home."
+    },
+    {
+      "role": 0,
+      "start": 195.24,
+      "end": 197.42,
+      "text": "Enter Decius Brutus."
+    },
+    {
+      "role": 1,
+      "start": 197.42,
+      "end": 200.88,
+      "text": "Here's Decius Brutus, he shall tell them so."
+    },
+    {
+      "role": 4,
+      "start": 200.88,
+      "end": 206.2,
+      "text": "Caesar, all hail! good morrow, worthy Caesar: I come to fetch you to the senate-house."
+    },
+    {
+      "role": 1,
+      "start": 206.2,
+      "end": 219.72,
+      "text": "And you are come in very happy time, To bear my greeting to the senators And tell them that I will not come to-day: Cannot, is false, and that I dare not, falser: I will not come to-day: tell them so, Decius."
+    },
+    {
+      "role": 3,
+      "start": 219.72,
+      "end": 221.6,
+      "text": "Say he is sick."
+    },
+    {
+      "role": 1,
+      "start": 221.6,
+      "end": 234.76,
+      "text": "Shall Caesar send a lie? Have I in conquest stretch'd mine arm so far, To be afraid to tell graybeards the truth? Decius, go tell them Caesar will not come."
+    },
+    {
+      "role": 4,
+      "start": 234.76,
+      "end": 240.0,
+      "text": "Most mighty Caesar, let me know some cause, Lest I be laugh'd at when I tell them so."
+    },
+    {
+      "role": 1,
+      "start": 240.0,
+      "end": 256.77,
+      "text": "The cause is in my will: I will not come; That is enough to satisfy the senate. But for your private satisfaction, Because I love you, I will let you know: Calpurnia here, my wife, stays me at home: She dreamt to-night she saw my statua,"
+    },
+    {
+      "role": 1,
+      "start": 256.77,
+      "end": 274.84,
+      "text": "Which, like a fountain with an hundred spouts, Did run pure blood: and many lusty Romans Came smiling, and did bathe their hands in it: And these does she apply for warnings, and portents, And evils imminent; and on her knee Hath begg'd that I will stay at home to-day."
+    },
+    {
+      "role": 4,
+      "start": 274.84,
+      "end": 296.18,
+      "text": "This dream is all amiss interpreted; It was a vision fair and fortunate: Your statue spouting blood in many pipes, In which so many smiling Romans bathed, Signifies that from you great Rome shall suck Reviving blood, and that great men shall press For tinctures, stains, relics and cognizance. This by Calpurnia's dream is signified."
+    },
+    {
+      "role": 1,
+      "start": 296.18,
+      "end": 298.54,
+      "text": "And this way have you well expounded it."
+    },
+    {
+      "role": 4,
+      "start": 298.54,
+      "end": 306.7,
+      "text": "I have, when you have heard what I can say: And know it now: the senate have concluded To give this day a crown to mighty Caesar."
+    },
+    {
+      "role": 4,
+      "start": 306.7,
+      "end": 319.57,
+      "text": "If you shall send them word you will not come, Their minds may change. Besides, it were a mock Apt to be render'd, for some one to say 'Break up the senate till another time, When Caesar's wife shall meet with better dreams.'"
+    },
+    {
+      "role": 4,
+      "start": 319.57,
+      "end": 331.06,
+      "text": "If Caesar hide himself, shall they not whisper 'Lo, Caesar is afraid'? Pardon me, Caesar; for my dear dear love To our proceeding bids me tell you this; And reason to my love is liable."
+    },
+    {
+      "role": 1,
+      "start": 331.06,
+      "end": 338.43,
+      "text": "How foolish do your fears seem now, Calpurnia! I am ashamed I did yield to them. Give me my robe, for I will go."
+    },
+    {
+      "role": 0,
+      "start": 338.43,
+      "end": 344.92,
+      "text": "Enter Publius, Brutus, Ligarius, Metellus, Casca, Trebonius, and Cinna."
+    },
+    {
+      "role": 1,
+      "start": 344.92,
+      "end": 347.54,
+      "text": "And look where Publius is come to fetch me."
+    },
+    {
+      "role": 5,
+      "start": 347.54,
+      "end": 349.06,
+      "text": "Good morrow, Caesar."
+    },
+    {
+      "role": 1,
+      "start": 349.06,
+      "end": 365.54,
+      "text": "Welcome, Publius. What, Brutus, are you stirr'd so early too? Good morrow, Casca. Caius Ligarius, Caesar was ne'er so much your enemy As that same ague which hath made you lean. What is 't o'clock?"
+    },
+    {
+      "role": 6,
+      "start": 365.54,
+      "end": 368.42,
+      "text": "Caesar, 'tis strucken eight."
+    },
+    {
+      "role": 1,
+      "start": 368.42,
+      "end": 371.46,
+      "text": "I thank you for your pains and courtesy."
+    },
+    {
+      "role": 0,
+      "start": 371.46,
+      "end": 372.88,
+      "text": "Enter Antony."
+    },
+    {
+      "role": 1,
+      "start": 372.88,
+      "end": 380.65,
+      "text": "See! Antony, that revels long o' nights, Is notwithstanding up. Good morrow, Antony."
+    },
+    {
+      "role": 7,
+      "start": 380.65,
+      "end": 382.56,
+      "text": "So to most noble Caesar."
+    },
+    {
+      "role": 1,
+      "start": 382.56,
+      "end": 398.28,
+      "text": "Bid them prepare within: I am to blame to be thus waited for. Now, Cinna: now, Metellus: what, Trebonius! I have an hour's talk in store for you; Remember that you call on me to-day: Be near me, that I may remember you."
+    },
+    {
+      "role": 8,
+      "start": 398.28,
+      "end": 400.73,
+      "text": "Caesar, I will:"
+    },
+    {
+      "role": 0,
+      "start": 400.73,
+      "end": 402.26,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 402.26,
+      "end": 408.08,
+      "text": "and so near will I be, That your best friends shall wish I had been further."
+    },
+    {
+      "role": 1,
+      "start": 408.08,
+      "end": 414.61,
+      "text": "Good friends, go in, and taste some wine with me; And we, like friends, will straightway go together."
+    },
+    {
+      "role": 0,
+      "start": 414.61,
+      "end": 415.74,
+      "text": "Aside."
+    },
+    {
+      "role": 6,
+      "start": 415.74,
+      "end": 425.47,
+      "text": "That every like is not the same, O Caesar, The heart of Brutus yearns to think upon!"
+    },
+    {
+      "role": 0,
+      "start": 425.47,
+      "end": 427.69,
+      "text": "Exeunt."
+    }
+  ]
+}

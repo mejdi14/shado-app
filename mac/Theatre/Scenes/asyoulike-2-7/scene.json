@@ -1,0 +1,409 @@
+{
+  "id": "asyoulike-2-7",
+  "title": "All the World’s a Stage",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene VII",
+  "roles": [
+    "Narrator",
+    "Duke Senior",
+    "First Lord",
+    "Jaques",
+    "Orlando",
+    "Adam",
+    "Amiens"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "hefyd",
+    "Mirza",
+    "Elizabeth Klett",
+    "mb",
+    "Brian Edwards",
+    "Cecelia Prior"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:18:13.72–00:29:52.20",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 698.48,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.62,
+      "text": "The forest. A table set out. Enter Duke Senior, Amiens, and Lords like outlaws."
+    },
+    {
+      "role": 1,
+      "start": 6.62,
+      "end": 11.81,
+      "text": "I think he be transform'd into a beast; For I can no where find him like a man."
+    },
+    {
+      "role": 2,
+      "start": 11.81,
+      "end": 17.66,
+      "text": "My lord, he is but even now gone hence: Here was he merry, hearing of a song."
+    },
+    {
+      "role": 1,
+      "start": 17.66,
+      "end": 27.43,
+      "text": "If he, compact of jars, grow musical, We shall have shortly discord in the spheres. Go, seek him: tell him I would speak with him."
+    },
+    {
+      "role": 0,
+      "start": 27.43,
+      "end": 29.26,
+      "text": "Enter Jaques."
+    },
+    {
+      "role": 2,
+      "start": 29.26,
+      "end": 32.03,
+      "text": "He saves my labour by his own approach."
+    },
+    {
+      "role": 1,
+      "start": 32.03,
+      "end": 40.94,
+      "text": "Why, how now, monsieur! what a life is this, That your poor friends must woo your company? What, you look merrily!"
+    },
+    {
+      "role": 3,
+      "start": 40.94,
+      "end": 62.3,
+      "text": "A fool, a fool! I met a fool i' the forest, A motley fool; a miserable world! As I do live by food, I met a fool Who laid him down and bask'd him in the sun, And rail'd on Lady Fortune in good terms, In good set terms and yet a motley fool."
+    },
+    {
+      "role": 3,
+      "start": 62.3,
+      "end": 79.44,
+      "text": "'Good morrow, fool,' quoth I. 'No, sir,' quoth he, 'Call me not fool till heaven hath sent me fortune:' And then he drew a dial from his poke, And, looking on it with lack-lustre eye, Says very wisely, 'It is ten o'clock:"
+    },
+    {
+      "role": 3,
+      "start": 79.44,
+      "end": 101.53,
+      "text": "Thus we may see,' quoth he, 'how the world wags: 'Tis but an hour ago since it was nine, And after one hour more 'twill be eleven; And so, from hour to hour, we ripe and ripe, And then, from hour to hour, we rot and rot; And thereby hangs a tale.'"
+    },
+    {
+      "role": 3,
+      "start": 101.53,
+      "end": 123.95,
+      "text": "When I did hear The motley fool thus moral on the time, My lungs began to crow like chanticleer, That fools should be so deep-contemplative, And I did laugh sans intermission An hour by his dial. O noble fool! A worthy fool! Motley's the only wear."
+    },
+    {
+      "role": 1,
+      "start": 123.95,
+      "end": 125.7,
+      "text": "What fool is this?"
+    },
+    {
+      "role": 3,
+      "start": 125.7,
+      "end": 135.6,
+      "text": "O worthy fool! One that hath been a courtier, And says, if ladies be but young and fair, They have the gift to know it:"
+    },
+    {
+      "role": 3,
+      "start": 135.6,
+      "end": 152.98,
+      "text": "and in his brain, Which is as dry as the remainder biscuit After a voyage, he hath strange places cramm'd With observation, the which he vents In mangled forms. O that I were a fool! I am ambitious for a motley coat."
+    },
+    {
+      "role": 1,
+      "start": 152.98,
+      "end": 154.37,
+      "text": "Thou shalt have one."
+    },
+    {
+      "role": 3,
+      "start": 154.37,
+      "end": 171.65,
+      "text": "It is my only suit; Provided that you weed your better judgments Of all opinion that grows rank in them That I am wise. I must have liberty Withal, as large a charter as the wind, To blow on whom I please; for so fools have;"
+    },
+    {
+      "role": 3,
+      "start": 171.65,
+      "end": 191.16,
+      "text": "And they that are most galled with my folly, They most must laugh. And why, sir, must they so? The 'why' is plain as way to parish church: He that a fool doth very wisely hit Doth very foolishly, although he smart, Not to seem senseless of the bob:"
+    },
+    {
+      "role": 3,
+      "start": 191.16,
+      "end": 210.36,
+      "text": "if not, The wise man's folly is anatomized Even by the squandering glances of the fool. Invest me in my motley; give me leave To speak my mind, and I will through and through Cleanse the foul body of the infected world, If they will patiently receive my medicine."
+    },
+    {
+      "role": 1,
+      "start": 210.36,
+      "end": 213.81,
+      "text": "Fie on thee! I can tell what thou wouldst do."
+    },
+    {
+      "role": 3,
+      "start": 213.81,
+      "end": 216.96,
+      "text": "What, for a counter, would I do but good?"
+    },
+    {
+      "role": 1,
+      "start": 216.96,
+      "end": 236.82,
+      "text": "Most mischievous foul sin, in chiding sin: For thou thyself hast been a libertine, As sensual as the brutish sting itself; And all the embossed sores and headed evils, That thou with licence of free foot hast caught, Wouldst thou disgorge into the general world."
+    },
+    {
+      "role": 3,
+      "start": 236.82,
+      "end": 255.8,
+      "text": "Why, who cries out on pride, That can therein tax any private party? Doth it not flow as hugely as the sea, Till that the weary very means do ebb? What woman in the city do I name, When that I say the city-woman bears The cost of princes on unworthy shoulders?"
+    },
+    {
+      "role": 3,
+      "start": 255.8,
+      "end": 271.92,
+      "text": "Who can come in and say that I mean her, When such a one as she such is her neighbour? Or what is he of basest function That says his bravery is not of my cost, Thinking that I mean him, but therein suits His folly to the mettle of my speech?"
+    },
+    {
+      "role": 3,
+      "start": 271.92,
+      "end": 289.14,
+      "text": "There then; how then? what then? Let me see wherein My tongue hath wrong'd him: if it do him right, Then he hath wrong'd himself; if he be free, Why then my taxing like a wild-goose flies, Unclaim'd of any man. But who comes here?"
+    },
+    {
+      "role": 0,
+      "start": 289.14,
+      "end": 292.15,
+      "text": "Enter Orlando, with his sword drawn."
+    },
+    {
+      "role": 4,
+      "start": 292.15,
+      "end": 294.7,
+      "text": "Forbear, and eat no more."
+    },
+    {
+      "role": 3,
+      "start": 294.7,
+      "end": 296.89,
+      "text": "Why, I have eat none yet."
+    },
+    {
+      "role": 4,
+      "start": 296.89,
+      "end": 299.56,
+      "text": "Nor shalt not, till necessity be served."
+    },
+    {
+      "role": 3,
+      "start": 299.56,
+      "end": 302.27,
+      "text": "Of what kind should this cock come of?"
+    },
+    {
+      "role": 1,
+      "start": 302.27,
+      "end": 311.88,
+      "text": "Art thou thus bolden'd, man, by thy distress, Or else a rude despiser of good manners, That in civility thou seem'st so empty?"
+    },
+    {
+      "role": 4,
+      "start": 311.88,
+      "end": 328.92,
+      "text": "You touch'd my vein at first: the thorny point Of bare distress hath ta'en from me the show Of smooth civility: yet am I inland bred And know some nurture. But forbear, I say: He dies that touches any of this fruit Till I and my affairs are answered."
+    },
+    {
+      "role": 3,
+      "start": 328.92,
+      "end": 333.2,
+      "text": "An you will not be answered with reason, I must die."
+    },
+    {
+      "role": 1,
+      "start": 333.2,
+      "end": 339.26,
+      "text": "What would you have? Your gentleness shall force More than your force move us to gentleness."
+    },
+    {
+      "role": 4,
+      "start": 339.26,
+      "end": 342.36,
+      "text": "I almost die for food; and let me have it."
+    },
+    {
+      "role": 1,
+      "start": 342.36,
+      "end": 345.62,
+      "text": "Sit down and feed, and welcome to our table."
+    },
+    {
+      "role": 4,
+      "start": 345.62,
+      "end": 355.62,
+      "text": "Speak you so gently? Pardon me, I pray you: I thought that all things had been savage here; And therefore put I on the countenance Of stern commandment."
+    },
+    {
+      "role": 4,
+      "start": 355.62,
+      "end": 368.17,
+      "text": "But whate'er you are That in this desert inaccessible, Under the shade of melancholy boughs, Lose and neglect the creeping hours of time If ever you have look'd on better days, If ever been where bells have knoll'd to church,"
+    },
+    {
+      "role": 4,
+      "start": 368.17,
+      "end": 383.16,
+      "text": "If ever sat at any good man's feast, If ever from your eyelids wiped a tear And know what 'tis to pity and be pitied, Let gentleness my strong enforcement be: In the which hope I blush, and hide my sword."
+    },
+    {
+      "role": 1,
+      "start": 383.16,
+      "end": 395.44,
+      "text": "True is it that we have seen better days, And have with holy bell been knoll'd to church And sat at good men's feasts and wiped our eyes Of drops that sacred pity hath engender'd:"
+    },
+    {
+      "role": 1,
+      "start": 395.44,
+      "end": 403.72,
+      "text": "And therefore sit you down in gentleness And take upon command what help we have That to your wanting may be minister'd."
+    },
+    {
+      "role": 4,
+      "start": 403.72,
+      "end": 410.14,
+      "text": "Then but forbear your food a little while, Whiles, like a doe, I go to find my fawn And give it food."
+    },
+    {
+      "role": 4,
+      "start": 410.14,
+      "end": 424.96,
+      "text": "There is an old poor man, Who after me hath many a weary step Limp'd in pure love: till he be first sufficed, Oppress'd with two weak evils, age and hunger, I will not touch a bit."
+    },
+    {
+      "role": 1,
+      "start": 424.96,
+      "end": 428.98,
+      "text": "Go find him out, And we will nothing waste till you return."
+    },
+    {
+      "role": 4,
+      "start": 428.98,
+      "end": 432.59,
+      "text": "I thank ye; and be blest for your good comfort!"
+    },
+    {
+      "role": 0,
+      "start": 432.59,
+      "end": 433.94,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 433.94,
+      "end": 444.36,
+      "text": "Thou seest we are not all alone unhappy: This wide and universal theatre Presents more woeful pageants than the scene Wherein we play in."
+    },
+    {
+      "role": 3,
+      "start": 444.36,
+      "end": 465.96,
+      "text": "All the world's a stage, And all the men and women merely players: They have their exits and their entrances; And one man in his time plays many parts, His acts being seven ages. At first the infant, Mewling and puking in the nurse's arms."
+    },
+    {
+      "role": 3,
+      "start": 465.96,
+      "end": 482.68,
+      "text": "And then the whining school-boy, with his satchel And shining morning face, creeping like snail Unwillingly to school. And then the lover, Sighing like furnace, with a woeful ballad Made to his mistress' eyebrow."
+    },
+    {
+      "role": 3,
+      "start": 482.68,
+      "end": 495.4,
+      "text": "Then a soldier, Full of strange oaths and bearded like the pard, Jealous in honour, sudden and quick in quarrel, Seeking the bubble reputation Even in the cannon's mouth."
+    },
+    {
+      "role": 3,
+      "start": 495.4,
+      "end": 510.7,
+      "text": "And then the justice, In fair round belly with good capon lined, With eyes severe and beard of formal cut, Full of wise saws and modern instances; And so he plays his part."
+    },
+    {
+      "role": 3,
+      "start": 510.7,
+      "end": 532.16,
+      "text": "The sixth age shifts Into the lean and slipper'd pantaloon, With spectacles on nose and pouch on side, His youthful hose, well saved, a world too wide For his shrunk shank; and his big manly voice, Turning again toward childish treble, pipes And whistles in his sound."
+    },
+    {
+      "role": 3,
+      "start": 532.16,
+      "end": 551.07,
+      "text": "Last scene of all, That ends this strange eventful history, Is second childishness and mere oblivion, Sans teeth, sans eyes, sans taste, sans everything."
+    },
+    {
+      "role": 0,
+      "start": 551.07,
+      "end": 553.9,
+      "text": "Re-enter Orlando, with Adam."
+    },
+    {
+      "role": 1,
+      "start": 553.9,
+      "end": 559.06,
+      "text": "Welcome. Set down your venerable burthen, And let him feed."
+    },
+    {
+      "role": 4,
+      "start": 559.06,
+      "end": 561.49,
+      "text": "I thank you most for him."
+    },
+    {
+      "role": 5,
+      "start": 561.49,
+      "end": 566.61,
+      "text": "So had you need: I scarce can speak to thank you for myself."
+    },
+    {
+      "role": 1,
+      "start": 566.61,
+      "end": 576.02,
+      "text": "Welcome; fall to: I will not trouble you As yet, to question you about your fortunes. Give us some music; and, good cousin, sing."
+    },
+    {
+      "role": 0,
+      "start": 576.02,
+      "end": 577.42,
+      "text": "Song."
+    },
+    {
+      "role": 6,
+      "start": 577.42,
+      "end": 616.44,
+      "text": "Blow, blow, thou winter wind. Thou art not so unkind As man's ingratitude; Thy tooth is not so keen, Because thou art not seen, Although thy breath be rude. Heigh-ho! sing, heigh-ho! unto the green holly: Most friendship is feigning, most loving mere folly: Then, heigh-ho, the holly!"
+    },
+    {
+      "role": 6,
+      "start": 616.44,
+      "end": 664.18,
+      "text": "This life is most jolly. Freeze, freeze, thou bitter sky, That dost not bite so nigh As benefits forgot: Though thou the waters warp, Thy sting is not so sharp As friend remember'd not. Heigh-ho! sing, &c."
+    },
+    {
+      "role": 1,
+      "start": 664.18,
+      "end": 680.95,
+      "text": "If that you were the good Sir Rowland's son, As you have whisper'd faithfully you were, And as mine eye doth his effigies witness Most truly limn'd and living in your face, Be truly welcome hither: I am the duke That loved your father:"
+    },
+    {
+      "role": 1,
+      "start": 680.95,
+      "end": 696.49,
+      "text": "the residue of your fortune, Go to my cave and tell me. Good old man, Thou art right welcome as thy master is. Support him by the arm. Give me your hand, And let me all your fortunes understand."
+    },
+    {
+      "role": 0,
+      "start": 696.49,
+      "end": 698.48,
+      "text": "Exeunt."
+    }
+  ]
+}
