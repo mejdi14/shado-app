@@ -1,0 +1,99 @@
+{
+  "id": "earnest",
+  "title": "Afternoon Tea",
+  "play": "The Importance of Being Earnest",
+  "author": "Oscar Wilde",
+  "act": "Act II",
+  "roles": [
+    "Cecily",
+    "Gwendolen"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://librivox.org/the-importance-of-being-earnest-version-3-by-oscar-wilde/",
+  "sourceRange": "41:42.24–43:24.43 (stage directions removed, pauses adjusted)",
+  "textURL": "https://www.gutenberg.org/ebooks/844",
+  "duration": 75.38,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.19,
+      "text": "May I offer you some tea, Miss Fairfax?"
+    },
+    {
+      "role": 1,
+      "start": 3.26,
+      "end": 9.46,
+      "text": "Thank you. Detestable girl! But I require tea!"
+    },
+    {
+      "role": 0,
+      "start": 9.46,
+      "end": 10.55,
+      "text": "Sugar?"
+    },
+    {
+      "role": 1,
+      "start": 10.61,
+      "end": 15.45,
+      "text": "No, thank you. Sugar is not fashionable any more."
+    },
+    {
+      "role": 0,
+      "start": 15.64,
+      "end": 17.93,
+      "text": "Cake or bread and butter?"
+    },
+    {
+      "role": 1,
+      "start": 18.0,
+      "end": 23.61,
+      "text": "Bread and butter, please. Cake is rarely seen at the best houses nowadays."
+    },
+    {
+      "role": 0,
+      "start": 23.95,
+      "end": 26.84,
+      "text": "Hand that to Miss Fairfax."
+    },
+    {
+      "role": 1,
+      "start": 27.5,
+      "end": 35.32,
+      "text": "You have filled my tea with lumps of sugar, and though I asked most distinctly for bread and butter, you have given me cake."
+    },
+    {
+      "role": 1,
+      "start": 35.4,
+      "end": 45.9,
+      "text": "I am known for the gentleness of my disposition and the extraordinary sweetness of my nature, but I warn you, Miss Cardew, you may go too far."
+    },
+    {
+      "role": 0,
+      "start": 46.03,
+      "end": 53.55,
+      "text": "To save my poor, innocent, trusting boy from the machinations of any other girl there are no lengths to which I would not go."
+    },
+    {
+      "role": 1,
+      "start": 53.57,
+      "end": 59.86,
+      "text": "From the moment I saw you I distrusted you. I felt that you were false and deceitful."
+    },
+    {
+      "role": 1,
+      "start": 59.89,
+      "end": 65.85,
+      "text": "I am never deceived in such matters. My first impressions of people are invariably right."
+    },
+    {
+      "role": 0,
+      "start": 65.94,
+      "end": 75.38,
+      "text": "It seems to me, Miss Fairfax, that I am trespassing on your valuable time. No doubt you have many other calls of a similar character to make in the neighbourhood."
+    }
+  ]
+}
