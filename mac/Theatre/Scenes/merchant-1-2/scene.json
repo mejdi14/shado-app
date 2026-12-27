@@ -1,0 +1,289 @@
+{
+  "id": "merchant-1-2",
+  "title": "Portia and Her Suitors",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Portia",
+    "Nerissa",
+    "Servant"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Arielle Lipshaw",
+    "Megan Kunkel",
+    "Joshua B. Christensen"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:49.82–00:15:56.36",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 366.54,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.94,
+      "text": "Belmont. A room in Portia's house. Enter Portia and Nerissa."
+    },
+    {
+      "role": 1,
+      "start": 6.94,
+      "end": 12.46,
+      "text": "By my troth, Nerissa, my little body is aweary of this great world."
+    },
+    {
+      "role": 2,
+      "start": 12.46,
+      "end": 22.37,
+      "text": "You would be, sweet madam, if your miseries were in the same abundance as your good fortunes are: and yet, for aught I see, they are as sick that surfeit with too much as they that starve with nothing."
+    },
+    {
+      "role": 2,
+      "start": 22.37,
+      "end": 29.66,
+      "text": "It is no mean happiness therefore, to be seated in the mean: superfluity comes sooner by white hairs, but competency lives longer."
+    },
+    {
+      "role": 1,
+      "start": 29.66,
+      "end": 32.33,
+      "text": "Good sentences and well pronounced."
+    },
+    {
+      "role": 2,
+      "start": 32.33,
+      "end": 34.37,
+      "text": "They would be better, if well followed."
+    },
+    {
+      "role": 1,
+      "start": 34.37,
+      "end": 42.68,
+      "text": "If to do were as easy as to know what were good to do, chapels had been churches and poor men's cottages princes' palaces."
+    },
+    {
+      "role": 1,
+      "start": 42.68,
+      "end": 52.34,
+      "text": "It is a good divine that follows his own instructions: I can easier teach twenty what were good to be done, than be one of the twenty to follow mine own teaching."
+    },
+    {
+      "role": 1,
+      "start": 52.34,
+      "end": 67.84,
+      "text": "The brain may devise laws for the blood, but a hot temper leaps o'er a cold decree: such a hare is madness the youth, to skip o'er the meshes of good counsel the cripple. But this reasoning is not in the fashion to choose me a husband."
+    },
+    {
+      "role": 1,
+      "start": 67.84,
+      "end": 83.48,
+      "text": "O me, the word 'choose!' I may neither choose whom I would nor refuse whom I dislike; so is the will of a living daughter curbed by the will of a dead father. Is it not hard, Nerissa, that I cannot choose one nor refuse none?"
+    },
+    {
+      "role": 2,
+      "start": 83.48,
+      "end": 99.43,
+      "text": "Your father was ever virtuous; and holy men at their death have good inspirations: therefore the lottery, that he hath devised in these three chests of gold, silver and lead, whereof who chooses his meaning chooses you, will, no doubt, never be chosen by any rightly but one who shall rightly love."
+    },
+    {
+      "role": 2,
+      "start": 99.43,
+      "end": 103.73,
+      "text": "But what warmth is there in your affection towards any of these princely suitors that are already come?"
+    },
+    {
+      "role": 1,
+      "start": 103.73,
+      "end": 111.8,
+      "text": "I pray thee, over-name them; and as thou namest them, I will describe them; and, according to my description, level at my affection."
+    },
+    {
+      "role": 2,
+      "start": 111.8,
+      "end": 113.88,
+      "text": "First, there is the Neapolitan prince."
+    },
+    {
+      "role": 1,
+      "start": 113.88,
+      "end": 127.3,
+      "text": "Ay, that's a colt indeed, for he doth nothing but talk of his horse; and he makes it a great appropriation to his own good parts, that he can shoe him himself. I am much afeard my lady his mother played false with a smith."
+    },
+    {
+      "role": 2,
+      "start": 127.3,
+      "end": 129.05,
+      "text": "Then there is the County Palatine."
+    },
+    {
+      "role": 1,
+      "start": 129.05,
+      "end": 144.67,
+      "text": "He doth nothing but frown, as who should say 'If you will not have me, choose:' he hears merry tales and smiles not: I fear he will prove the weeping philosopher when he grows old, being so full of unmannerly sadness in his youth."
+    },
+    {
+      "role": 1,
+      "start": 144.67,
+      "end": 152.5,
+      "text": "I had rather be married to a death's-head with a bone in his mouth than to either of these. God defend me from these two!"
+    },
+    {
+      "role": 2,
+      "start": 152.5,
+      "end": 155.02,
+      "text": "How say you by the French lord, Monsieur Le Bon?"
+    },
+    {
+      "role": 1,
+      "start": 155.02,
+      "end": 171.23,
+      "text": "God made him, and therefore let him pass for a man. In truth, I know it is a sin to be a mocker: but, he! why, he hath a horse better than the Neapolitan's, a better bad habit of frowning than the Count Palatine; he is every man in no man;"
+    },
+    {
+      "role": 1,
+      "start": 171.23,
+      "end": 186.1,
+      "text": "if a throstle sing, he falls straight a capering: he will fence with his own shadow: if I should marry him, I should marry twenty husbands. If he would despise me I would forgive him, for if he love me to madness, I shall never requite him."
+    },
+    {
+      "role": 2,
+      "start": 186.1,
+      "end": 189.2,
+      "text": "What say you, then, to Falconbridge, the young baron of England?"
+    },
+    {
+      "role": 1,
+      "start": 189.2,
+      "end": 201.8,
+      "text": "You know I say nothing to him, for he understands not me, nor I him: he hath neither Latin, French, nor Italian, and you will come into the court and swear that I have a poor pennyworth in the English."
+    },
+    {
+      "role": 1,
+      "start": 201.8,
+      "end": 217.36,
+      "text": "He is a proper man's picture, but, alas, who can converse with a dumb-show? How oddly he is suited! I think he bought his doublet in Italy, his round hose in France, his bonnet in Germany and his behavior every where."
+    },
+    {
+      "role": 2,
+      "start": 217.36,
+      "end": 219.58,
+      "text": "What think you of the Scottish lord, his neighbour?"
+    },
+    {
+      "role": 1,
+      "start": 219.58,
+      "end": 232.05,
+      "text": "That he hath a neighbourly charity in him, for he borrowed a box of the ear of the Englishman and swore he would pay him again when he was able: I think the Frenchman became his surety and sealed under for another."
+    },
+    {
+      "role": 2,
+      "start": 232.05,
+      "end": 235.03,
+      "text": "How like you the young German, the Duke of Saxony's nephew?"
+    },
+    {
+      "role": 1,
+      "start": 235.03,
+      "end": 247.08,
+      "text": "Very vilely in the morning, when he is sober, and most vilely in the afternoon, when he is drunk: when he is best, he is a little worse than a man, and when he is worst, he is little better than a beast:"
+    },
+    {
+      "role": 1,
+      "start": 247.08,
+      "end": 252.06,
+      "text": "and the worst fall that ever fell, I hope I shall make shift to go without him."
+    },
+    {
+      "role": 2,
+      "start": 252.06,
+      "end": 258.63,
+      "text": "If he should offer to choose, and choose the right casket, you should refuse to perform your father's will, if you should refuse to accept him."
+    },
+    {
+      "role": 1,
+      "start": 258.63,
+      "end": 274.0,
+      "text": "Therefore, for fear of the worst, I pray thee, set a deep glass of rhenish wine on the contrary casket, for if the devil be within and that temptation without, I know he will choose it. I will do any thing, Nerissa, ere I'll be married to a sponge."
+    },
+    {
+      "role": 2,
+      "start": 274.0,
+      "end": 287.48,
+      "text": "You need not fear, lady, the having any of these lords: they have acquainted me with their determinations; which is, indeed, to return to their home and to trouble you with no more suit, unless you may be won by some other sort than your father's imposition depending on the caskets."
+    },
+    {
+      "role": 1,
+      "start": 287.48,
+      "end": 295.82,
+      "text": "If I live to be as old as Sibylla, I will die as chaste as Diana, unless I be obtained by the manner of my father's will."
+    },
+    {
+      "role": 1,
+      "start": 295.82,
+      "end": 306.23,
+      "text": "I am glad this parcel of wooers are so reasonable, for there is not one among them but I dote on his very absence, and I pray God grant them a fair departure."
+    },
+    {
+      "role": 2,
+      "start": 306.23,
+      "end": 313.58,
+      "text": "Do you not remember, lady, in your father's time, a Venetian, a scholar and a soldier, that came hither in company of the Marquis of Montferrat?"
+    },
+    {
+      "role": 1,
+      "start": 313.58,
+      "end": 319.0,
+      "text": "Yes, yes, it was Bassanio; as I think, he was so called."
+    },
+    {
+      "role": 2,
+      "start": 319.0,
+      "end": 325.24,
+      "text": "True, madam: he, of all the men that ever my foolish eyes looked upon, was the best deserving a fair lady."
+    },
+    {
+      "role": 1,
+      "start": 325.24,
+      "end": 329.56,
+      "text": "I remember him well, and I remember him worthy of thy praise."
+    },
+    {
+      "role": 0,
+      "start": 329.56,
+      "end": 331.42,
+      "text": "Enter a Serving-man."
+    },
+    {
+      "role": 1,
+      "start": 331.42,
+      "end": 332.92,
+      "text": "How now! what news?"
+    },
+    {
+      "role": 3,
+      "start": 332.92,
+      "end": 343.44,
+      "text": "The four strangers seek for you, madam, to take their leave: and there is a forerunner come from a fifth, the Prince of Morocco, who brings word the prince his master will be here to-night."
+    },
+    {
+      "role": 1,
+      "start": 343.44,
+      "end": 350.34,
+      "text": "If I could bid the fifth welcome with so good a heart as I can bid the other four farewell, I should be glad of his approach:"
+    },
+    {
+      "role": 1,
+      "start": 350.34,
+      "end": 364.38,
+      "text": "if he have the condition of a saint and the complexion of a devil, I had rather he should shrive me than wive me. Come, Nerissa. Sirrah, go before. Whiles we shut the gates upon one wooer, another knocks at the door."
+    },
+    {
+      "role": 0,
+      "start": 364.38,
+      "end": 366.54,
+      "text": "Exeunt."
+    }
+  ]
+}

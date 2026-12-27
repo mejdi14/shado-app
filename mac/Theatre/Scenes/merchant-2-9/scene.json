@@ -1,0 +1,231 @@
+{
+  "id": "merchant-2-9",
+  "title": "The Silver Casket",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IX",
+  "roles": [
+    "Narrator",
+    "Nerissa",
+    "Portia",
+    "Arragon",
+    "Servant"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Megan Kunkel",
+    "Arielle Lipshaw",
+    "David Nicol",
+    "Joshua B. Christensen"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:31:58.56–00:38:22.70",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 384.14,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.5,
+      "text": "Belmont. A room in Portia's house. Enter Nerissa with a Servitor."
+    },
+    {
+      "role": 1,
+      "start": 7.5,
+      "end": 14.08,
+      "text": "Quick, quick, I pray thee; draw the curtain straight: The Prince of Arragon hath ta'en his oath, And comes to his election presently."
+    },
+    {
+      "role": 0,
+      "start": 14.08,
+      "end": 21.47,
+      "text": "Flourish of cornets. Enter the Prince Of Arragon, Portia, and their trains."
+    },
+    {
+      "role": 2,
+      "start": 21.47,
+      "end": 35.62,
+      "text": "Behold, there stand the caskets, noble prince: If you choose that wherein I am contain'd, Straight shall our nuptial rites be solemnized: But if you fail, without more speech, my lord, You must be gone from hence immediately."
+    },
+    {
+      "role": 3,
+      "start": 35.62,
+      "end": 47.32,
+      "text": "I am enjoin'd by oath to observe three things: First, never to unfold to any one Which casket 'twas I chose;"
+    },
+    {
+      "role": 3,
+      "start": 47.32,
+      "end": 64.75,
+      "text": "next, if I fail Of the right casket, never in my life To woo a maid in way of marriage: Lastly, If I do fail in fortune of my choice, Immediately to leave you and be gone."
+    },
+    {
+      "role": 2,
+      "start": 64.75,
+      "end": 69.9,
+      "text": "To these injunctions every one doth swear That comes to hazard for my worthless self."
+    },
+    {
+      "role": 3,
+      "start": 69.9,
+      "end": 93.77,
+      "text": "And so have I address'd me. Fortune now To my heart's hope! Gold; silver; and base lead. 'Who chooseth me must give and hazard all he hath.' You shall look fairer, ere I give or hazard."
+    },
+    {
+      "role": 3,
+      "start": 93.77,
+      "end": 113.82,
+      "text": "What says the golden chest? ha! let me see: 'Who chooseth me shall gain what many men desire.' What many men desire! that 'many' may be meant By the fool multitude, that choose by show, Not learning more than the fond eye doth teach;"
+    },
+    {
+      "role": 3,
+      "start": 113.82,
+      "end": 132.74,
+      "text": "Which pries not to the interior, but, like the martlet, Builds in the weather on the outward wall, Even in the force and road of casualty. I will not choose what many men desire, Because I will not jump with common spirits And rank me with the barbarous multitudes."
+    },
+    {
+      "role": 3,
+      "start": 132.74,
+      "end": 161.97,
+      "text": "Why, then to thee, thou silver treasure-house; Tell me once more what title thou dost bear: 'Who chooseth me shall get as much as he deserves:' And well said too; for who shall go about To cozen fortune and be honourable Without the stamp of merit? Let none presume To wear an undeserved dignity."
+    },
+    {
+      "role": 3,
+      "start": 161.97,
+      "end": 187.82,
+      "text": "O, that estates, degrees and offices Were not derived corruptly, and that clear honour Were purchased by the merit of the wearer! How many then should cover that stand bare! How many be commanded that command! How much low peasantry would then be glean'd From the true seed of honour!"
+    },
+    {
+      "role": 3,
+      "start": 187.82,
+      "end": 211.6,
+      "text": "and how much honour Pick'd from the chaff and ruin of the times To be new-varnish'd! Well, but to my choice: 'Who chooseth me shall get as much as he deserves.' I will assume desert. Give me a key for this, And instantly unlock my fortunes here."
+    },
+    {
+      "role": 0,
+      "start": 211.6,
+      "end": 214.68,
+      "text": "He opens the silver casket."
+    },
+    {
+      "role": 2,
+      "start": 214.68,
+      "end": 217.75,
+      "text": "Too long a pause for that which you find there."
+    },
+    {
+      "role": 3,
+      "start": 217.75,
+      "end": 234.95,
+      "text": "What's here? the portrait of a blinking idiot, Presenting me a schedule! I will read it. How much unlike art thou to Portia! How much unlike my hopes and my deservings!"
+    },
+    {
+      "role": 3,
+      "start": 234.95,
+      "end": 245.75,
+      "text": "'Who chooseth me shall have as much as he deserves.' Did I deserve no more than a fool's head? Is that my prize? are my deserts no better?"
+    },
+    {
+      "role": 2,
+      "start": 245.75,
+      "end": 250.83,
+      "text": "To offend, and judge, are distinct offices And of opposed natures."
+    },
+    {
+      "role": 3,
+      "start": 250.83,
+      "end": 253.84,
+      "text": "What is here?"
+    },
+    {
+      "role": 0,
+      "start": 253.84,
+      "end": 253.84,
+      "text": "Reads."
+    },
+    {
+      "role": 3,
+      "start": 253.84,
+      "end": 287.92,
+      "text": "The fire seven times tried this: Seven times tried that judgment is, That did never choose amiss. Some there be that shadows kiss; Such have but a shadow's bliss: There be fools alive, I wis, Silver'd o'er; and so was this. Take what wife you will to bed, I will ever be your head:"
+    },
+    {
+      "role": 3,
+      "start": 287.92,
+      "end": 315.4,
+      "text": "So be gone: you are sped. Still more fool I shall appear By the time I linger here With one fool's head I came to woo, But I go away with two. Sweet, adieu. I'll keep my oath, Patiently to bear my wroth."
+    },
+    {
+      "role": 0,
+      "start": 315.4,
+      "end": 318.58,
+      "text": "Exeunt Arragon and train."
+    },
+    {
+      "role": 2,
+      "start": 318.58,
+      "end": 328.36,
+      "text": "Thus hath the candle singed the moth. O, these deliberate fools! when they do choose, They have the wisdom by their wit to lose."
+    },
+    {
+      "role": 1,
+      "start": 328.36,
+      "end": 332.27,
+      "text": "The ancient saying is no heresy, Hanging and wiving goes by destiny."
+    },
+    {
+      "role": 2,
+      "start": 332.27,
+      "end": 334.33,
+      "text": "Come, draw the curtain, Nerissa."
+    },
+    {
+      "role": 0,
+      "start": 334.33,
+      "end": 336.11,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 4,
+      "start": 336.11,
+      "end": 337.96,
+      "text": "Where is my lady?"
+    },
+    {
+      "role": 2,
+      "start": 337.96,
+      "end": 339.49,
+      "text": "Here: what would my lord?"
+    },
+    {
+      "role": 4,
+      "start": 339.49,
+      "end": 353.4,
+      "text": "Madam, there is alighted at your gate A young Venetian, one that comes before To signify the approaching of his lord; From whom he bringeth sensible regreets, To wit, besides commends and courteous breath, Gifts of rich value."
+    },
+    {
+      "role": 4,
+      "start": 353.4,
+      "end": 365.04,
+      "text": "Yet I have not seen So likely an ambassador of love: A day in April never came so sweet, To show how costly summer was at hand, As this fore-spurrer comes before his lord."
+    },
+    {
+      "role": 2,
+      "start": 365.04,
+      "end": 379.2,
+      "text": "No more, I pray thee: I am half afeard Thou wilt say anon he is some kin to thee, Thou spend'st such high-day wit in praising him. Come, come, Nerissa; for I long to see Quick Cupid's post that comes so mannerly."
+    },
+    {
+      "role": 1,
+      "start": 379.2,
+      "end": 382.37,
+      "text": "Bassanio, lord Love, if thy will it be!"
+    },
+    {
+      "role": 0,
+      "start": 382.37,
+      "end": 384.14,
+      "text": "Exeunt."
+    }
+  ]
+}

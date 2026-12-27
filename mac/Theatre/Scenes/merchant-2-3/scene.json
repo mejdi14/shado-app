@@ -1,0 +1,71 @@
+{
+  "id": "merchant-2-3",
+  "title": "Jessica’s Letter",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Jessica",
+    "Launcelot"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Elizabeth Klett",
+    "L. Lambert Lawson"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:14:05.60–00:15:26.10",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 80.5,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.9,
+      "text": "The same. A room in Shylock's house. Enter Jessica and Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 6.9,
+      "end": 17.54,
+      "text": "I am sorry thou wilt leave my father so: Our house is hell, and thou, a merry devil, Didst rob it of some taste of tediousness."
+    },
+    {
+      "role": 1,
+      "start": 17.54,
+      "end": 35.22,
+      "text": "But fare thee well, there is a ducat for thee: And, Launcelot, soon at supper shalt thou see Lorenzo, who is thy new master's guest: Give him this letter; do it secretly; And so farewell: I would not have my father See me in talk with thee."
+    },
+    {
+      "role": 2,
+      "start": 35.22,
+      "end": 53.5,
+      "text": "Adieu! tears exhibit my tongue. Most beautiful pagan, most sweet Jew! if a Christian did not play the knave and get thee, I am much deceived. But, adieu: these foolish drops do something drown my manly spirit: adieu."
+    },
+    {
+      "role": 1,
+      "start": 53.5,
+      "end": 55.26,
+      "text": "Farewell, good Launcelot."
+    },
+    {
+      "role": 0,
+      "start": 55.26,
+      "end": 57.24,
+      "text": "Exit Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 57.24,
+      "end": 78.63,
+      "text": "Alack, what heinous sin is it in me To be ashamed to be my father's child! But though I am a daughter to his blood, I am not to his manners. O Lorenzo, If thou keep promise, I shall end this strife, Become a Christian and thy loving wife."
+    },
+    {
+      "role": 0,
+      "start": 78.63,
+      "end": 80.5,
+      "text": "Exit."
+    }
+  ]
+}

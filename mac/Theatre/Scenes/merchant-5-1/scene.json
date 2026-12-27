@@ -1,0 +1,745 @@
+{
+  "id": "merchant-5-1",
+  "title": "Moonlight at Belmont",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Lorenzo",
+    "Jessica",
+    "Stephano",
+    "Launcelot",
+    "Portia",
+    "Nerissa",
+    "Bassanio",
+    "Antonio",
+    "Gratiano"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Aaron Elliott",
+    "Elizabeth Klett",
+    "Lucy Perry",
+    "L. Lambert Lawson",
+    "Arielle Lipshaw",
+    "Megan Kunkel",
+    "mb",
+    "David O'Connell",
+    "David Leeson"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:27.79–00:16:02.72",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 934.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.09,
+      "text": "Belmont. Avenue to Portia's house. Enter Lorenzo and Jessica."
+    },
+    {
+      "role": 1,
+      "start": 9.09,
+      "end": 28.47,
+      "text": "The moon shines bright: in such a night as this, When the sweet wind did gently kiss the trees And they did make no noise, in such a night Troilus methinks mounted the Troyan walls And sigh'd his soul toward the Grecian tents, Where Cressid lay that night."
+    },
+    {
+      "role": 2,
+      "start": 28.47,
+      "end": 38.81,
+      "text": "In such a night Did Thisbe fearfully o'ertrip the dew And saw the lion's shadow ere himself And ran dismay'd away."
+    },
+    {
+      "role": 1,
+      "start": 38.81,
+      "end": 48.7,
+      "text": "In such a night Stood Dido with a willow in her hand Upon the wild sea banks and waft her love To come again to Carthage."
+    },
+    {
+      "role": 2,
+      "start": 48.7,
+      "end": 55.39,
+      "text": "In such a night Medea gather'd the enchanted herbs That did renew old AEson."
+    },
+    {
+      "role": 1,
+      "start": 55.39,
+      "end": 65.51,
+      "text": "In such a night Did Jessica steal from the wealthy Jew And with an unthrift love did run from Venice As far as Belmont."
+    },
+    {
+      "role": 2,
+      "start": 65.51,
+      "end": 76.07,
+      "text": "In such a night Did young Lorenzo swear he loved her well, Stealing her soul with many vows of faith And ne'er a true one."
+    },
+    {
+      "role": 1,
+      "start": 76.07,
+      "end": 83.49,
+      "text": "In such a night Did pretty Jessica, like a little shrew, Slander her love, and he forgave it her."
+    },
+    {
+      "role": 2,
+      "start": 83.49,
+      "end": 90.08,
+      "text": "I would out-night you, did no body come; But, hark, I hear the footing of a man."
+    },
+    {
+      "role": 0,
+      "start": 90.08,
+      "end": 91.66,
+      "text": "Enter Stephano."
+    },
+    {
+      "role": 1,
+      "start": 91.66,
+      "end": 94.69,
+      "text": "Who comes so fast in silence of the night?"
+    },
+    {
+      "role": 3,
+      "start": 94.69,
+      "end": 95.69,
+      "text": "A friend."
+    },
+    {
+      "role": 1,
+      "start": 95.69,
+      "end": 99.35,
+      "text": "A friend! what friend? your name, I pray you, friend?"
+    },
+    {
+      "role": 3,
+      "start": 99.35,
+      "end": 110.6,
+      "text": "Stephano is my name; and I bring word My mistress will before the break of day Be here at Belmont; she doth stray about By holy crosses, where she kneels and prays For happy wedlock hours."
+    },
+    {
+      "role": 1,
+      "start": 110.6,
+      "end": 112.45,
+      "text": "Who comes with her?"
+    },
+    {
+      "role": 3,
+      "start": 112.45,
+      "end": 117.7,
+      "text": "None but a holy hermit and her maid. I pray you, is my master yet return'd?"
+    },
+    {
+      "role": 1,
+      "start": 117.7,
+      "end": 129.2,
+      "text": "He is not, nor we have not heard from him. But go we in, I pray thee, Jessica, And ceremoniously let us prepare Some welcome for the mistress of the house."
+    },
+    {
+      "role": 0,
+      "start": 129.2,
+      "end": 131.2,
+      "text": "Enter Launcelot."
+    },
+    {
+      "role": 4,
+      "start": 131.2,
+      "end": 135.12,
+      "text": "Sola, sola! wo ha, ho! sola, sola!"
+    },
+    {
+      "role": 1,
+      "start": 135.12,
+      "end": 136.55,
+      "text": "Who calls?"
+    },
+    {
+      "role": 4,
+      "start": 136.55,
+      "end": 141.47,
+      "text": "Sola! did you see Master Lorenzo? Master Lorenzo, sola, sola!"
+    },
+    {
+      "role": 1,
+      "start": 141.47,
+      "end": 143.31,
+      "text": "Leave hollaing, man: here."
+    },
+    {
+      "role": 4,
+      "start": 143.31,
+      "end": 145.15,
+      "text": "Sola! where? where?"
+    },
+    {
+      "role": 1,
+      "start": 145.15,
+      "end": 146.14,
+      "text": "Here."
+    },
+    {
+      "role": 4,
+      "start": 146.14,
+      "end": 152.03,
+      "text": "Tell him there's a post come from my master, with his horn full of good news: my master will be here ere morning."
+    },
+    {
+      "role": 0,
+      "start": 152.03,
+      "end": 153.27,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 153.27,
+      "end": 170.77,
+      "text": "Sweet soul, let's in, and there expect their coming. And yet no matter: why should we go in? My friend Stephano, signify, I pray you, Within the house, your mistress is at hand; And bring your music forth into the air."
+    },
+    {
+      "role": 0,
+      "start": 170.77,
+      "end": 172.76,
+      "text": "Exit Stephano."
+    },
+    {
+      "role": 1,
+      "start": 172.76,
+      "end": 192.19,
+      "text": "How sweet the moonlight sleeps upon this bank! Here will we sit and let the sounds of music Creep in our ears: soft stillness and the night Become the touches of sweet harmony. Sit, Jessica. Look how the floor of heaven Is thick inlaid with patines of bright gold:"
+    },
+    {
+      "role": 1,
+      "start": 192.19,
+      "end": 212.38,
+      "text": "There's not the smallest orb which thou behold'st But in his motion like an angel sings, Still quiring to the young-eyed cherubins; Such harmony is in immortal souls; But whilst this muddy vesture of decay Doth grossly close it in, we cannot hear it."
+    },
+    {
+      "role": 0,
+      "start": 212.38,
+      "end": 214.75,
+      "text": "Enter Musicians."
+    },
+    {
+      "role": 1,
+      "start": 214.75,
+      "end": 224.53,
+      "text": "Come, ho! and wake Diana with a hymn! With sweetest touches pierce your mistress' ear, And draw her home with music."
+    },
+    {
+      "role": 0,
+      "start": 224.53,
+      "end": 225.54,
+      "text": "Music."
+    },
+    {
+      "role": 2,
+      "start": 225.54,
+      "end": 228.86,
+      "text": "I am never merry when I hear sweet music."
+    },
+    {
+      "role": 1,
+      "start": 228.86,
+      "end": 250.98,
+      "text": "The reason is, your spirits are attentive: For do but note a wild and wanton herd, Or race of youthful and unhandled colts, Fetching mad bounds, bellowing and neighing loud, Which is the hot condition of their blood; If they but hear perchance a trumpet sound, Or any air of music touch their ears,"
+    },
+    {
+      "role": 1,
+      "start": 250.98,
+      "end": 273.23,
+      "text": "You shall perceive them make a mutual stand, Their savage eyes turn'd to a modest gaze By the sweet power of music: therefore the poet Did feign that Orpheus drew trees, stones and floods; Since nought so stockish, hard and full of rage, But music for the time doth change his nature."
+    },
+    {
+      "role": 1,
+      "start": 273.23,
+      "end": 296.44,
+      "text": "The man that hath no music in himself, Nor is not moved with concord of sweet sounds, Is fit for treasons, stratagems and spoils; The motions of his spirit are dull as night And his affections dark as Erebus: Let no such man be trusted. Mark the music."
+    },
+    {
+      "role": 0,
+      "start": 296.44,
+      "end": 300.33,
+      "text": "Enter Portia and Nerissa."
+    },
+    {
+      "role": 5,
+      "start": 300.33,
+      "end": 308.99,
+      "text": "That light we see is burning in my hall. How far that little candle throws his beams! So shines a good deed in a naughty world."
+    },
+    {
+      "role": 6,
+      "start": 308.99,
+      "end": 311.47,
+      "text": "When the moon shone, we did not see the candle."
+    },
+    {
+      "role": 5,
+      "start": 311.47,
+      "end": 324.55,
+      "text": "So doth the greater glory dim the less: A substitute shines brightly as a king Unto the king be by, and then his state Empties itself, as doth an inland brook Into the main of waters. Music! hark!"
+    },
+    {
+      "role": 6,
+      "start": 324.55,
+      "end": 327.12,
+      "text": "It is your music, madam, of the house."
+    },
+    {
+      "role": 5,
+      "start": 327.12,
+      "end": 332.13,
+      "text": "Nothing is good, I see, without respect: Methinks it sounds much sweeter than by day."
+    },
+    {
+      "role": 6,
+      "start": 332.13,
+      "end": 334.41,
+      "text": "Silence bestows that virtue on it, madam."
+    },
+    {
+      "role": 5,
+      "start": 334.41,
+      "end": 346.19,
+      "text": "The crow doth sing as sweetly as the lark, When neither is attended, and I think The nightingale, if she should sing by day, When every goose is cackling, would be thought No better a musician than the wren."
+    },
+    {
+      "role": 5,
+      "start": 346.19,
+      "end": 357.2,
+      "text": "How many things by season season'd are To their right praise and true perfection! Peace, ho! the moon sleeps with Endymion And would not be awaked."
+    },
+    {
+      "role": 0,
+      "start": 357.2,
+      "end": 359.39,
+      "text": "Music ceases."
+    },
+    {
+      "role": 1,
+      "start": 359.39,
+      "end": 363.82,
+      "text": "That is the voice, Or I am much deceived, of Portia."
+    },
+    {
+      "role": 5,
+      "start": 363.82,
+      "end": 367.35,
+      "text": "He knows me as the blind man knows the cuckoo, By the bad voice."
+    },
+    {
+      "role": 1,
+      "start": 367.35,
+      "end": 369.45,
+      "text": "Dear lady, welcome home."
+    },
+    {
+      "role": 5,
+      "start": 369.45,
+      "end": 375.87,
+      "text": "We have been praying for our husbands' healths, Which speed, we hope, the better for our words. Are they return'd?"
+    },
+    {
+      "role": 1,
+      "start": 375.87,
+      "end": 381.71,
+      "text": "Madam, they are not yet; But there is come a messenger before, To signify their coming."
+    },
+    {
+      "role": 5,
+      "start": 381.71,
+      "end": 390.09,
+      "text": "Go in, Nerissa; Give order to my servants that they take No note at all of our being absent hence; Nor you, Lorenzo; Jessica, nor you."
+    },
+    {
+      "role": 0,
+      "start": 390.09,
+      "end": 392.54,
+      "text": "A tucket sounds."
+    },
+    {
+      "role": 1,
+      "start": 392.54,
+      "end": 398.54,
+      "text": "Your husband is at hand; I hear his trumpet: We are no tell-tales, madam; fear you not."
+    },
+    {
+      "role": 5,
+      "start": 398.54,
+      "end": 406.2,
+      "text": "This night methinks is but the daylight sick; It looks a little paler: 'tis a day, Such as the day is when the sun is hid."
+    },
+    {
+      "role": 0,
+      "start": 406.2,
+      "end": 411.85,
+      "text": "Enter Bassanio, Antonio, Gratiano, and their followers."
+    },
+    {
+      "role": 7,
+      "start": 411.85,
+      "end": 416.67,
+      "text": "We should hold day with the Antipodes, If you would walk in absence of the sun."
+    },
+    {
+      "role": 5,
+      "start": 416.67,
+      "end": 427.87,
+      "text": "Let me give light, but let me not be light; For a light wife doth make a heavy husband, And never be Bassanio so for me: But God sort all! You are welcome home, my lord."
+    },
+    {
+      "role": 7,
+      "start": 427.87,
+      "end": 436.57,
+      "text": "I thank you, madam. Give welcome to my friend. This is the man, this is Antonio, To whom I am so infinitely bound."
+    },
+    {
+      "role": 5,
+      "start": 436.57,
+      "end": 442.05,
+      "text": "You should in all sense be much bound to him. For, as I hear, he was much bound for you."
+    },
+    {
+      "role": 8,
+      "start": 442.05,
+      "end": 444.25,
+      "text": "No more than I am well acquitted of."
+    },
+    {
+      "role": 5,
+      "start": 444.25,
+      "end": 452.61,
+      "text": "Sir, you are very welcome to our house: It must appear in other ways than words, Therefore I scant this breathing courtesy."
+    },
+    {
+      "role": 0,
+      "start": 452.61,
+      "end": 453.72,
+      "text": "To Nerissa."
+    },
+    {
+      "role": 9,
+      "start": 453.72,
+      "end": 465.45,
+      "text": "By yonder moon I swear you do me wrong; In faith, I gave it to the judge's clerk: Would he were gelt that had it, for my part, Since you do take it, love, so much at heart."
+    },
+    {
+      "role": 5,
+      "start": 465.45,
+      "end": 468.57,
+      "text": "A quarrel, ho, already! what's the matter?"
+    },
+    {
+      "role": 9,
+      "start": 468.57,
+      "end": 479.35,
+      "text": "About a hoop of gold, a paltry ring That she did give me, whose posy was For all the world like cutler's poetry Upon a knife, 'Love me, and leave me not.'"
+    },
+    {
+      "role": 6,
+      "start": 479.35,
+      "end": 487.27,
+      "text": "What talk you of the posy or the value? You swore to me, when I did give it you, That you would wear it till your hour of death And that it should lie with you in your grave:"
+    },
+    {
+      "role": 6,
+      "start": 487.27,
+      "end": 498.04,
+      "text": "Though not for me, yet for your vehement oaths, You should have been respective and have kept it. Gave it a judge's clerk! no, God's my judge, The clerk will ne'er wear hair on's face that had it."
+    },
+    {
+      "role": 9,
+      "start": 498.04,
+      "end": 500.75,
+      "text": "He will, an if he live to be a man."
+    },
+    {
+      "role": 6,
+      "start": 500.75,
+      "end": 502.79,
+      "text": "Ay, if a woman live to be a man."
+    },
+    {
+      "role": 9,
+      "start": 502.79,
+      "end": 517.28,
+      "text": "Now, by this hand, I gave it to a youth, A kind of boy, a little scrubbed boy, No higher than thyself; the judge's clerk, A prating boy, that begg'd it as a fee: I could not for my heart deny it him."
+    },
+    {
+      "role": 5,
+      "start": 517.28,
+      "end": 534.87,
+      "text": "You were to blame, I must be plain with you, To part so slightly with your wife's first gift: A thing stuck on with oaths upon your finger And so riveted with faith unto your flesh. I gave my love a ring and made him swear Never to part with it; and here he stands;"
+    },
+    {
+      "role": 5,
+      "start": 534.87,
+      "end": 548.63,
+      "text": "I dare be sworn for him he would not leave it Nor pluck it from his finger, for the wealth That the world masters. Now, in faith, Gratiano, You give your wife too unkind a cause of grief: An 'twere to me, I should be mad at it."
+    },
+    {
+      "role": 0,
+      "start": 548.63,
+      "end": 549.89,
+      "text": "Aside."
+    },
+    {
+      "role": 7,
+      "start": 549.89,
+      "end": 554.61,
+      "text": "Why, I were best to cut my left hand off And swear I lost the ring defending it."
+    },
+    {
+      "role": 9,
+      "start": 554.61,
+      "end": 570.47,
+      "text": "My Lord Bassanio gave his ring away Unto the judge that begg'd it and indeed Deserved it too; and then the boy, his clerk, That took some pains in writing, he begg'd mine; And neither man nor master would take aught But the two rings."
+    },
+    {
+      "role": 5,
+      "start": 570.47,
+      "end": 575.49,
+      "text": "What ring gave you my lord? Not that, I hope, which you received of me."
+    },
+    {
+      "role": 7,
+      "start": 575.49,
+      "end": 582.54,
+      "text": "If I could add a lie unto a fault, I would deny it; but you see my finger Hath not the ring upon it; it is gone."
+    },
+    {
+      "role": 5,
+      "start": 582.54,
+      "end": 589.23,
+      "text": "Even so void is your false heart of truth. By heaven, I will ne'er come in your bed Until I see the ring."
+    },
+    {
+      "role": 6,
+      "start": 589.23,
+      "end": 591.61,
+      "text": "Nor I in yours Till I again see mine."
+    },
+    {
+      "role": 7,
+      "start": 591.61,
+      "end": 611.71,
+      "text": "Sweet Portia, If you did know to whom I gave the ring, If you did know for whom I gave the ring And would conceive for what I gave the ring And how unwillingly I left the ring, When nought would be accepted but the ring, You would abate the strength of your displeasure."
+    },
+    {
+      "role": 5,
+      "start": 611.71,
+      "end": 621.47,
+      "text": "If you had known the virtue of the ring, Or half her worthiness that gave the ring, Or your own honour to contain the ring, You would not then have parted with the ring."
+    },
+    {
+      "role": 5,
+      "start": 621.47,
+      "end": 636.25,
+      "text": "What man is there so much unreasonable, If you had pleased to have defended it With any terms of zeal, wanted the modesty To urge the thing held as a ceremony? Nerissa teaches me what to believe: I'll die for't but some woman had the ring."
+    },
+    {
+      "role": 7,
+      "start": 636.25,
+      "end": 657.24,
+      "text": "No, by my honour, madam, by my soul, No woman had it, but a civil doctor, Which did refuse three thousand ducats of me And begg'd the ring; the which I did deny him And suffer'd him to go displeased away; Even he that did uphold the very life Of my dear friend."
+    },
+    {
+      "role": 7,
+      "start": 657.24,
+      "end": 669.89,
+      "text": "What should I say, sweet lady? I was enforced to send it after him; I was beset with shame and courtesy; My honour would not let ingratitude So much besmear it."
+    },
+    {
+      "role": 7,
+      "start": 669.89,
+      "end": 679.28,
+      "text": "Pardon me, good lady; For, by these blessed candles of the night, Had you been there, I think you would have begg'd The ring of me to give the worthy doctor."
+    },
+    {
+      "role": 5,
+      "start": 679.28,
+      "end": 694.05,
+      "text": "Let not that doctor e'er come near my house: Since he hath got the jewel that I loved, And that which you did swear to keep for me, I will become as liberal as you; I'll not deny him any thing I have, No, not my body nor my husband's bed:"
+    },
+    {
+      "role": 5,
+      "start": 694.05,
+      "end": 707.71,
+      "text": "Know him I shall, I am well sure of it: Lie not a night from home; watch me like Argus: If you do not, if I be left alone, Now, by mine honour, which is yet mine own, I'll have that doctor for my bedfellow."
+    },
+    {
+      "role": 6,
+      "start": 707.71,
+      "end": 711.99,
+      "text": "And I his clerk; therefore be well advised How you do leave me to mine own protection."
+    },
+    {
+      "role": 9,
+      "start": 711.99,
+      "end": 718.48,
+      "text": "Well, do you so; let not me take him, then; For if I do, I'll mar the young clerk's pen."
+    },
+    {
+      "role": 8,
+      "start": 718.48,
+      "end": 721.85,
+      "text": "I am the unhappy subject of these quarrels."
+    },
+    {
+      "role": 5,
+      "start": 721.85,
+      "end": 725.48,
+      "text": "Sir, grieve not you; you are welcome notwithstanding."
+    },
+    {
+      "role": 7,
+      "start": 725.48,
+      "end": 738.9,
+      "text": "Portia, forgive me this enforced wrong; And, in the hearing of these many friends, I swear to thee, even by thine own fair eyes, Wherein I see myself--"
+    },
+    {
+      "role": 5,
+      "start": 738.9,
+      "end": 747.15,
+      "text": "Mark you but that! In both my eyes he doubly sees himself; In each eye, one: swear by your double self, And there's an oath of credit."
+    },
+    {
+      "role": 7,
+      "start": 747.15,
+      "end": 754.07,
+      "text": "Nay, but hear me: Pardon this fault, and by my soul I swear I never more will break an oath with thee."
+    },
+    {
+      "role": 8,
+      "start": 754.07,
+      "end": 772.66,
+      "text": "I once did lend my body for his wealth; Which, but for him that had your husband's ring, Had quite miscarried: I dare be bound again, My soul upon the forfeit, that your lord Will never more break faith advisedly."
+    },
+    {
+      "role": 5,
+      "start": 772.66,
+      "end": 777.87,
+      "text": "Then you shall be his surety. Give him this And bid him keep it better than the other."
+    },
+    {
+      "role": 8,
+      "start": 777.87,
+      "end": 783.93,
+      "text": "Here, Lord Bassanio; swear to keep this ring."
+    },
+    {
+      "role": 7,
+      "start": 783.93,
+      "end": 786.79,
+      "text": "By heaven, it is the same I gave the doctor!"
+    },
+    {
+      "role": 5,
+      "start": 786.79,
+      "end": 792.75,
+      "text": "I had it of him: pardon me, Bassanio; For, by this ring, the doctor lay with me."
+    },
+    {
+      "role": 6,
+      "start": 792.75,
+      "end": 800.07,
+      "text": "And pardon me, my gentle Gratiano; For that same scrubbed boy, the doctor's clerk, In lieu of this last night did lie with me."
+    },
+    {
+      "role": 9,
+      "start": 800.07,
+      "end": 808.43,
+      "text": "Why, this is like the mending of highways In summer, where the ways are fair enough: What, are we cuckolds ere we have deserved it?"
+    },
+    {
+      "role": 5,
+      "start": 808.43,
+      "end": 826.55,
+      "text": "Speak not so grossly. You are all amazed: Here is a letter; read it at your leisure; It comes from Padua, from Bellario: There you shall find that Portia was the doctor, Nerissa there her clerk: Lorenzo here Shall witness I set forth as soon as you And even but now return'd;"
+    },
+    {
+      "role": 5,
+      "start": 826.55,
+      "end": 844.31,
+      "text": "I have not yet Enter'd my house. Antonio, you are welcome; And I have better news in store for you Than you expect: unseal this letter soon; There you shall find three of your argosies Are richly come to harbour suddenly: You shall not know by what strange accident I chanced on this letter."
+    },
+    {
+      "role": 8,
+      "start": 844.31,
+      "end": 847.59,
+      "text": "I am dumb."
+    },
+    {
+      "role": 7,
+      "start": 847.59,
+      "end": 852.03,
+      "text": "Were you the doctor and I knew you not?"
+    },
+    {
+      "role": 9,
+      "start": 852.03,
+      "end": 856.29,
+      "text": "Were you the clerk that is to make me cuckold?"
+    },
+    {
+      "role": 6,
+      "start": 856.29,
+      "end": 859.99,
+      "text": "Ay, but the clerk that never means to do it, Unless he live until he be a man."
+    },
+    {
+      "role": 7,
+      "start": 859.99,
+      "end": 866.93,
+      "text": "Sweet doctor, you shall be my bed-fellow: When I am absent, then lie with my wife."
+    },
+    {
+      "role": 8,
+      "start": 866.93,
+      "end": 877.03,
+      "text": "Sweet lady, you have given me life and living; For here I read for certain that my ships Are safely come to road."
+    },
+    {
+      "role": 5,
+      "start": 877.03,
+      "end": 881.33,
+      "text": "How now, Lorenzo! My clerk hath some good comforts too for you."
+    },
+    {
+      "role": 6,
+      "start": 881.33,
+      "end": 891.45,
+      "text": "Ay, and I'll give them him without a fee. There do I give to you and Jessica, From the rich Jew, a special deed of gift, After his death, of all he dies possess'd of."
+    },
+    {
+      "role": 1,
+      "start": 891.45,
+      "end": 895.29,
+      "text": "Fair ladies, you drop manna in the way Of starved people."
+    },
+    {
+      "role": 5,
+      "start": 895.29,
+      "end": 907.18,
+      "text": "It is almost morning, And yet I am sure you are not satisfied Of these events at full. Let us go in; And charge us there upon inter'gatories, And we will answer all things faithfully."
+    },
+    {
+      "role": 9,
+      "start": 907.18,
+      "end": 919.89,
+      "text": "Let it be so: the first inter'gatory That my Nerissa shall be sworn on is, Whether till the next night she had rather stay, Or go to bed now, being two hours to day:"
+    },
+    {
+      "role": 9,
+      "start": 919.89,
+      "end": 933.37,
+      "text": "But were the day come, I should wish it dark, That I were couching with the doctor's clerk. Well, while I live I'll fear no other thing So sore as keeping safe Nerissa's ring."
+    },
+    {
+      "role": 0,
+      "start": 933.37,
+      "end": 934.93,
+      "text": "Exeunt."
+    }
+  ]
+}

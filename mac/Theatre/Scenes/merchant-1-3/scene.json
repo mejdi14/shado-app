@@ -1,0 +1,421 @@
+{
+  "id": "merchant-1-3",
+  "title": "A Pound of Flesh",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "Shylock",
+    "Bassanio",
+    "Antonio"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "etk",
+    "mb",
+    "David O'Connell"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:58.54–00:25:32.42",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 573.88,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.2,
+      "text": "Venice. A public place. Enter Bassanio and Shylock."
+    },
+    {
+      "role": 1,
+      "start": 6.2,
+      "end": 9.23,
+      "text": "Three thousand ducats; well."
+    },
+    {
+      "role": 2,
+      "start": 9.23,
+      "end": 11.72,
+      "text": "Ay, sir, for three months."
+    },
+    {
+      "role": 1,
+      "start": 11.72,
+      "end": 13.97,
+      "text": "For three months; well."
+    },
+    {
+      "role": 2,
+      "start": 13.97,
+      "end": 18.69,
+      "text": "For the which, as I told you, Antonio shall be bound."
+    },
+    {
+      "role": 1,
+      "start": 18.69,
+      "end": 22.3,
+      "text": "Antonio shall become bound; well."
+    },
+    {
+      "role": 2,
+      "start": 22.3,
+      "end": 26.56,
+      "text": "May you stead me? will you pleasure me? shall I know your answer?"
+    },
+    {
+      "role": 1,
+      "start": 26.56,
+      "end": 31.48,
+      "text": "Three thousand ducats for three months and Antonio bound."
+    },
+    {
+      "role": 2,
+      "start": 31.48,
+      "end": 33.58,
+      "text": "Your answer to that."
+    },
+    {
+      "role": 1,
+      "start": 33.58,
+      "end": 35.34,
+      "text": "Antonio is a good man."
+    },
+    {
+      "role": 2,
+      "start": 35.34,
+      "end": 38.95,
+      "text": "Have you heard any imputation to the contrary?"
+    },
+    {
+      "role": 1,
+      "start": 38.95,
+      "end": 46.14,
+      "text": "Oh, no, no, no, no: my meaning in saying he is a good man is to have you understand me that he is sufficient."
+    },
+    {
+      "role": 1,
+      "start": 46.14,
+      "end": 61.79,
+      "text": "Yet his means are in supposition: he hath an argosy bound to Tripolis, another to the Indies; I understand moreover, upon the Rialto, he hath a third at Mexico, a fourth for England, and other ventures he hath, squandered abroad."
+    },
+    {
+      "role": 1,
+      "start": 61.79,
+      "end": 85.61,
+      "text": "But ships are but boards, sailors but men: there be land-rats and water-rats, water-thieves and land-thieves, I mean pirates, and then there is the peril of waters, winds and rocks. The man is, notwithstanding, sufficient. Three thousand ducats; I think I may take his bond."
+    },
+    {
+      "role": 2,
+      "start": 85.61,
+      "end": 87.7,
+      "text": "Be assured you may."
+    },
+    {
+      "role": 1,
+      "start": 87.7,
+      "end": 95.16,
+      "text": "I will be assured I may; and, that I may be assured, I will bethink me. May I speak with Antonio?"
+    },
+    {
+      "role": 2,
+      "start": 95.16,
+      "end": 98.34,
+      "text": "If it please you to dine with us."
+    },
+    {
+      "role": 1,
+      "start": 98.34,
+      "end": 105.68,
+      "text": "Yes, to smell pork; to eat of the habitation which your prophet the Nazarite conjured the devil into."
+    },
+    {
+      "role": 1,
+      "start": 105.68,
+      "end": 119.06,
+      "text": "I will buy with you, sell with you, talk with you, walk with you, and so following, but I will not eat with you, drink with you, nor pray with you. What news on the Rialto? Who is he comes here?"
+    },
+    {
+      "role": 0,
+      "start": 119.06,
+      "end": 120.8,
+      "text": "Enter Antonio."
+    },
+    {
+      "role": 2,
+      "start": 120.8,
+      "end": 123.9,
+      "text": "This is Signior Antonio."
+    },
+    {
+      "role": 0,
+      "start": 123.9,
+      "end": 124.92,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 124.92,
+      "end": 140.62,
+      "text": "How like a fawning publican he looks! I hate him for he is a Christian, But more for that in low simplicity He lends out money gratis and brings down The rate of usance here with us in Venice."
+    },
+    {
+      "role": 1,
+      "start": 140.62,
+      "end": 162.57,
+      "text": "If I can catch him once upon the hip, I will feed fat the ancient grudge I bear him. He hates our sacred nation, and he rails, Even there where merchants most do congregate, On me, my bargains and my well-won thrift, Which he calls interest. Cursed be my tribe, If I forgive him!"
+    },
+    {
+      "role": 2,
+      "start": 162.57,
+      "end": 164.47,
+      "text": "Shylock, do you hear?"
+    },
+    {
+      "role": 1,
+      "start": 164.47,
+      "end": 180.76,
+      "text": "I am debating of my present store, And, by the near guess of my memory, I cannot instantly raise up the gross Of full three thousand ducats. What of that? Tubal, a wealthy Hebrew of my tribe, Will furnish me. But soft! how many months Do you desire?"
+    },
+    {
+      "role": 0,
+      "start": 180.76,
+      "end": 182.04,
+      "text": "To Antonio."
+    },
+    {
+      "role": 1,
+      "start": 182.04,
+      "end": 187.3,
+      "text": "Rest you fair, good signior; Your worship was the last man in our mouths."
+    },
+    {
+      "role": 3,
+      "start": 187.3,
+      "end": 202.82,
+      "text": "Shylock, although I neither lend nor borrow By taking nor by giving of excess, Yet, to supply the ripe wants of my friend, I'll break a custom. Is he yet possess'd How much ye would?"
+    },
+    {
+      "role": 1,
+      "start": 202.82,
+      "end": 205.4,
+      "text": "Ay, ay, three thousand ducats."
+    },
+    {
+      "role": 3,
+      "start": 205.4,
+      "end": 207.43,
+      "text": "And for three months."
+    },
+    {
+      "role": 1,
+      "start": 207.43,
+      "end": 219.17,
+      "text": "I had forgot; three months; you told me so. Well then, your bond; and let me see; but hear you; Methought you said you neither lend nor borrow Upon advantage."
+    },
+    {
+      "role": 3,
+      "start": 219.17,
+      "end": 221.69,
+      "text": "I do never use it."
+    },
+    {
+      "role": 1,
+      "start": 221.69,
+      "end": 232.95,
+      "text": "When Jacob grazed his uncle Laban's sheep-- This Jacob from our holy Abram was, As his wise mother wrought in his behalf, The third possessor; ay, he was the third--"
+    },
+    {
+      "role": 3,
+      "start": 232.95,
+      "end": 236.1,
+      "text": "And what of him? did he take interest?"
+    },
+    {
+      "role": 1,
+      "start": 236.1,
+      "end": 253.95,
+      "text": "No, not take interest, not, as you would say, Directly interest: mark what Jacob did. When Laban and himself were compromised That all the eanlings which were streak'd and pied Should fall as Jacob's hire, the ewes, being rank, In the end of autumn turned to the rams,"
+    },
+    {
+      "role": 1,
+      "start": 253.95,
+      "end": 272.08,
+      "text": "And, when the work of generation was Between these woolly breeders in the act, The skilful shepherd peel'd me certain wands, And, in the doing of the deed of kind, He stuck them up before the fulsome ewes, Who then conceiving did in eaning time Fall parti-colour'd lambs, and those were Jacob's."
+    },
+    {
+      "role": 1,
+      "start": 272.08,
+      "end": 279.4,
+      "text": "This was a way to thrive, and he was blest: And thrift is blessing, if men steal it not."
+    },
+    {
+      "role": 3,
+      "start": 279.4,
+      "end": 295.6,
+      "text": "This was a venture, sir, that Jacob served for; A thing not in his power to bring to pass, But sway'd and fashion'd by the hand of heaven. Was this inserted to make interest good? Or is your gold and silver ewes and rams?"
+    },
+    {
+      "role": 1,
+      "start": 295.6,
+      "end": 300.86,
+      "text": "I cannot tell; I make it breed as fast: But note me, signior."
+    },
+    {
+      "role": 3,
+      "start": 300.86,
+      "end": 317.14,
+      "text": "Mark you this, Bassanio, The devil can cite Scripture for his purpose. An evil soul producing holy witness Is like a villain with a smiling cheek, A goodly apple rotten at the heart: O, what a goodly outside falsehood hath!"
+    },
+    {
+      "role": 1,
+      "start": 317.14,
+      "end": 325.12,
+      "text": "Three thousand ducats; 'tis a good round sum. Three months from twelve; then, let me see; the rate--"
+    },
+    {
+      "role": 3,
+      "start": 325.12,
+      "end": 329.31,
+      "text": "Well, Shylock, shall we be beholding to you?"
+    },
+    {
+      "role": 1,
+      "start": 329.31,
+      "end": 344.13,
+      "text": "Signior Antonio, many a time and oft In the Rialto you have rated me About my moneys and my usances: Still have I borne it with a patient shrug, For sufferance is the badge of all our tribe."
+    },
+    {
+      "role": 1,
+      "start": 344.13,
+      "end": 366.42,
+      "text": "You call me misbeliever, cut-throat dog, And spit upon my Jewish gaberdine, And all for use of that which is mine own. Well then, it now appears you need my help: Go to, then; you come to me, and you say 'Shylock, we would have moneys:' you say so;"
+    },
+    {
+      "role": 1,
+      "start": 366.42,
+      "end": 389.95,
+      "text": "You, that did void your rheum upon my beard And foot me as you spurn a stranger cur Over your threshold: moneys is your suit What should I say to you? Should I not say 'Hath a dog money? is it possible A cur can lend three thousand ducats?'"
+    },
+    {
+      "role": 1,
+      "start": 389.95,
+      "end": 408.46,
+      "text": "Or Shall I bend low and in a bondman's key, With bated breath and whispering humbleness, Say this; 'Fair sir, you spit on me on Wednesday last; You spurn'd me such a day; another time You call'd me dog; and for these courtesies I'll lend you thus much moneys'?"
+    },
+    {
+      "role": 3,
+      "start": 408.46,
+      "end": 423.06,
+      "text": "I am as like to call thee so again, To spit on thee again, to spurn thee too. If thou wilt lend this money, lend it not As to thy friends; for when did friendship take A breed for barren metal of his friend?"
+    },
+    {
+      "role": 3,
+      "start": 423.06,
+      "end": 431.16,
+      "text": "But lend it rather to thine enemy, Who, if he break, thou mayst with better face Exact the penalty."
+    },
+    {
+      "role": 1,
+      "start": 431.16,
+      "end": 449.75,
+      "text": "Why, look you, how you storm! I would be friends with you and have your love, Forget the shames that you have stain'd me with, Supply your present wants and take no doit Of usance for my moneys, and you'll not hear me: This is kind I offer."
+    },
+    {
+      "role": 2,
+      "start": 449.75,
+      "end": 451.78,
+      "text": "This were kindness."
+    },
+    {
+      "role": 1,
+      "start": 451.78,
+      "end": 457.1,
+      "text": "This kindness will I show. Go with me to a notary, seal me there Your single bond;"
+    },
+    {
+      "role": 1,
+      "start": 457.1,
+      "end": 478.08,
+      "text": "and, in a merry sport, If you repay me not on such a day, In such a place, such sum or sums as are Express'd in the condition, let the forfeit Be nominated for an equal pound Of your fair flesh, to be cut off and taken In what part of your body pleaseth me."
+    },
+    {
+      "role": 3,
+      "start": 478.08,
+      "end": 485.44,
+      "text": "Content, i' faith: I'll seal to such a bond And say there is much kindness in the Jew."
+    },
+    {
+      "role": 2,
+      "start": 485.44,
+      "end": 490.93,
+      "text": "You shall not seal to such a bond for me: I'll rather dwell in my necessity."
+    },
+    {
+      "role": 3,
+      "start": 490.93,
+      "end": 502.35,
+      "text": "Why, fear not, man; I will not forfeit it: Within these two months, that's a month before This bond expires, I do expect return Of thrice three times the value of this bond."
+    },
+    {
+      "role": 1,
+      "start": 502.35,
+      "end": 516.99,
+      "text": "O father Abram, what these Christians are, Whose own hard dealings teaches them suspect The thoughts of others! Pray you, tell me this; If he should break his day, what should I gain By the exaction of the forfeiture?"
+    },
+    {
+      "role": 1,
+      "start": 516.99,
+      "end": 537.82,
+      "text": "A pound of man's flesh taken from a man Is not so estimable, profitable neither, As flesh of muttons, beefs, or goats. I say, To buy his favour, I extend this friendship: If he will take it, so; if not, adieu; And, for my love, I pray you wrong me not."
+    },
+    {
+      "role": 3,
+      "start": 537.82,
+      "end": 541.79,
+      "text": "Yes Shylock, I will seal unto this bond."
+    },
+    {
+      "role": 1,
+      "start": 541.79,
+      "end": 554.63,
+      "text": "Then meet me forthwith at the notary's; Give him direction for this merry bond, And I will go and purse the ducats straight, See to my house, left in the fearful guard Of an unthrifty knave, and presently I will be with you."
+    },
+    {
+      "role": 3,
+      "start": 554.63,
+      "end": 556.61,
+      "text": "Hie thee, gentle Jew."
+    },
+    {
+      "role": 0,
+      "start": 556.61,
+      "end": 558.45,
+      "text": "Exit Shylock."
+    },
+    {
+      "role": 3,
+      "start": 558.45,
+      "end": 562.36,
+      "text": "The Hebrew will turn Christian: he grows kind."
+    },
+    {
+      "role": 2,
+      "start": 562.36,
+      "end": 566.2,
+      "text": "I like not fair terms and a villain's mind."
+    },
+    {
+      "role": 3,
+      "start": 566.2,
+      "end": 572.3,
+      "text": "Come on: in this there can be no dismay; My ships come home a month before the day."
+    },
+    {
+      "role": 0,
+      "start": 572.3,
+      "end": 573.88,
+      "text": "Exeunt."
+    }
+  ]
+}

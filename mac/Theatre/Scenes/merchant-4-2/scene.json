@@ -1,0 +1,115 @@
+{
+  "id": "merchant-4-2",
+  "title": "The Rings",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Portia",
+    "Gratiano",
+    "Nerissa"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Arielle Lipshaw",
+    "David Leeson",
+    "Megan Kunkel"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:25:17.86–00:26:21.36",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 63.5,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.12,
+      "text": "The same. A street. Enter Portia and Nerissa."
+    },
+    {
+      "role": 1,
+      "start": 5.12,
+      "end": 15.46,
+      "text": "Inquire the Jew's house out, give him this deed And let him sign it: we'll away to-night And be a day before our husbands home: This deed will be well welcome to Lorenzo."
+    },
+    {
+      "role": 0,
+      "start": 15.46,
+      "end": 17.45,
+      "text": "Enter Gratiano."
+    },
+    {
+      "role": 2,
+      "start": 17.45,
+      "end": 27.55,
+      "text": "Fair sir, you are well o'erta'en My Lord Bassanio upon more advice Hath sent you here this ring, and doth entreat Your company at dinner."
+    },
+    {
+      "role": 1,
+      "start": 27.55,
+      "end": 37.02,
+      "text": "That cannot be: His ring I do accept most thankfully: And so, I pray you, tell him: furthermore, I pray you, show my youth old Shylock's house."
+    },
+    {
+      "role": 2,
+      "start": 37.02,
+      "end": 38.58,
+      "text": "That will I do."
+    },
+    {
+      "role": 3,
+      "start": 38.58,
+      "end": 40.42,
+      "text": "Sir, I would speak with you."
+    },
+    {
+      "role": 0,
+      "start": 40.42,
+      "end": 42.6,
+      "text": "Aside to Portia."
+    },
+    {
+      "role": 3,
+      "start": 42.6,
+      "end": 46.45,
+      "text": "I'll see if I can get my husband's ring, Which I did make him swear to keep for ever."
+    },
+    {
+      "role": 0,
+      "start": 46.45,
+      "end": 47.57,
+      "text": "Aside to Nerissa."
+    },
+    {
+      "role": 1,
+      "start": 47.57,
+      "end": 55.76,
+      "text": "Thou mayst, I warrant. We shall have old swearing That they did give the rings away to men; But we'll outface them, and outswear them too."
+    },
+    {
+      "role": 0,
+      "start": 55.76,
+      "end": 55.76,
+      "text": "Aloud."
+    },
+    {
+      "role": 1,
+      "start": 55.76,
+      "end": 59.02,
+      "text": "Away! make haste: thou knowist where I will tarry."
+    },
+    {
+      "role": 3,
+      "start": 59.02,
+      "end": 61.91,
+      "text": "Come, good sir, will you show me to this house?"
+    },
+    {
+      "role": 0,
+      "start": 61.91,
+      "end": 63.5,
+      "text": "Exeunt."
+    }
+  ]
+}

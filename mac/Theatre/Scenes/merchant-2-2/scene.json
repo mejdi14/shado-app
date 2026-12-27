@@ -1,0 +1,533 @@
+{
+  "id": "merchant-2-2",
+  "title": "Launcelot and His Father",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Launcelot",
+    "Gobbo",
+    "Bassanio",
+    "Leonardo",
+    "Gratiano"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "L. Lambert Lawson",
+    "David Lawrence",
+    "mb",
+    "Laurie Anne Walden",
+    "David Leeson"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:05.18–00:14:03.26",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 658.08,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.32,
+      "text": "Venice. A street. Enter Launcelot."
+    },
+    {
+      "role": 1,
+      "start": 6.32,
+      "end": 25.66,
+      "text": "Certainly my conscience will serve me to run from this Jew my master. The fiend is at mine elbow and tempts me saying to me 'Gobbo, Launcelot Gobbo, good Launcelot,' or 'good Gobbo,' or good Launcelot Gobbo, use your legs, take the start, run away."
+    },
+    {
+      "role": 1,
+      "start": 25.66,
+      "end": 44.6,
+      "text": "My conscience says 'No; take heed,' honest Launcelot; take heed, honest Gobbo, or, as aforesaid, 'honest Launcelot Gobbo; do not run; scorn running with thy heels.' Well, the most courageous fiend bids me pack: 'Via!' says the fiend; 'away!'"
+    },
+    {
+      "role": 1,
+      "start": 44.6,
+      "end": 65.55,
+      "text": "says the fiend; 'for the heavens, rouse up a brave mind,' says the fiend, 'and run.' Well, my conscience, hanging about the neck of my heart, says very wisely to me 'My honest friend Launcelot, being an honest man's son,' or rather an honest woman's son;"
+    },
+    {
+      "role": 1,
+      "start": 65.55,
+      "end": 86.59,
+      "text": "for, indeed, my father did something smack, something grow to, he had a kind of taste; well, my conscience says 'Launcelot, budge not.' 'Budge,' says the fiend. 'Budge not,' says my conscience. 'Conscience,' say I, 'you counsel well;' ' Fiend,' say I, 'you counsel well:'"
+    },
+    {
+      "role": 1,
+      "start": 86.59,
+      "end": 103.38,
+      "text": "to be ruled by my conscience, I should stay with the Jew my master, who, God bless the mark, is a kind of devil; and, to run away from the Jew, I should be ruled by the fiend, who, saving your reverence, is the devil himself."
+    },
+    {
+      "role": 1,
+      "start": 103.38,
+      "end": 127.65,
+      "text": "Certainly the Jew is the very devil incarnal; and, in my conscience, my conscience is but a kind of hard conscience, to offer to counsel me to stay with the Jew. The fiend gives the more friendly counsel: I will run, fiend; my heels are at your command; I will run."
+    },
+    {
+      "role": 0,
+      "start": 127.65,
+      "end": 131.61,
+      "text": "Enter Old Gobbo, with a basket."
+    },
+    {
+      "role": 2,
+      "start": 131.61,
+      "end": 136.55,
+      "text": "Master young man, you, I pray you, which is the way to master Jew's?"
+    },
+    {
+      "role": 0,
+      "start": 136.55,
+      "end": 137.75,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 137.75,
+      "end": 148.78,
+      "text": "O heavens, this is my true-begotten father! who, being more than sand-blind, high-gravel blind, knows me not: I will try confusions with him."
+    },
+    {
+      "role": 2,
+      "start": 148.78,
+      "end": 153.38,
+      "text": "Master young gentleman, I pray you, which is the way to master Jew's?"
+    },
+    {
+      "role": 1,
+      "start": 153.38,
+      "end": 165.54,
+      "text": "Turn up on your right hand at the next turning, but, at the next turning of all, on your left; marry, at the very next turning, turn of no hand, but turn down indirectly to the Jew's house."
+    },
+    {
+      "role": 2,
+      "start": 165.54,
+      "end": 174.08,
+      "text": "By God's sonties, 'twill be a hard way to hit. Can you tell me whether one Launcelot, that dwells with him, dwell with him or no?"
+    },
+    {
+      "role": 1,
+      "start": 174.08,
+      "end": 176.38,
+      "text": "Talk you of young Master Launcelot?"
+    },
+    {
+      "role": 0,
+      "start": 176.38,
+      "end": 177.58,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 177.58,
+      "end": 183.62,
+      "text": "Mark me now; now will I raise the waters. Talk you of young Master Launcelot?"
+    },
+    {
+      "role": 2,
+      "start": 183.62,
+      "end": 193.3,
+      "text": "No master, sir, but a poor man's son: his father, though I say it, is an honest exceeding poor man and, God be thanked, well to live."
+    },
+    {
+      "role": 1,
+      "start": 193.3,
+      "end": 198.8,
+      "text": "Well, let his father be what a' will, we talk of young Master Launcelot."
+    },
+    {
+      "role": 2,
+      "start": 198.8,
+      "end": 201.1,
+      "text": "Your worship's friend and Launcelot, sir."
+    },
+    {
+      "role": 1,
+      "start": 201.1,
+      "end": 207.38,
+      "text": "But I pray you, ergo, old man, ergo, I beseech you, talk you of young Master Launcelot?"
+    },
+    {
+      "role": 2,
+      "start": 207.38,
+      "end": 209.98,
+      "text": "Of Launcelot, an't please your mastership."
+    },
+    {
+      "role": 1,
+      "start": 209.98,
+      "end": 228.52,
+      "text": "Ergo, Master Launcelot. Talk not of Master Launcelot, father; for the young gentleman, according to Fates and Destinies and such odd sayings, the Sisters Three and such branches of learning, is indeed deceased, or, as you would say in plain terms, gone to heaven."
+    },
+    {
+      "role": 2,
+      "start": 228.52,
+      "end": 233.36,
+      "text": "Marry, God forbid! the boy was the very staff of my age, my very prop."
+    },
+    {
+      "role": 1,
+      "start": 233.36,
+      "end": 238.78,
+      "text": "Do I look like a cudgel or a hovel-post, a staff or a prop? Do you know me, father?"
+    },
+    {
+      "role": 2,
+      "start": 238.78,
+      "end": 247.0,
+      "text": "Alack the day, I know you not, young gentleman: but, I pray you, tell me, is my boy, God rest his soul, alive or dead?"
+    },
+    {
+      "role": 1,
+      "start": 247.0,
+      "end": 248.7,
+      "text": "Do you not know me, father?"
+    },
+    {
+      "role": 2,
+      "start": 248.7,
+      "end": 251.96,
+      "text": "Alack, sir, I am sand-blind; I know you not."
+    },
+    {
+      "role": 1,
+      "start": 251.96,
+      "end": 259.46,
+      "text": "Nay, indeed, if you had your eyes, you might fail of the knowing me: it is a wise father that knows his own child."
+    },
+    {
+      "role": 1,
+      "start": 259.46,
+      "end": 272.28,
+      "text": "Well, old man, I will tell you news of your son: give me your blessing: truth will come to light; murder cannot be hid long; a man's son may, but at the length truth will out."
+    },
+    {
+      "role": 2,
+      "start": 272.28,
+      "end": 276.78,
+      "text": "Pray you, sir, stand up: I am sure you are not Launcelot, my boy."
+    },
+    {
+      "role": 1,
+      "start": 276.78,
+      "end": 287.34,
+      "text": "Pray you, let's have no more fooling about it, but give me your blessing: I am Launcelot, your boy that was, your son that is, your child that shall be."
+    },
+    {
+      "role": 2,
+      "start": 287.34,
+      "end": 289.35,
+      "text": "I cannot think you are my son."
+    },
+    {
+      "role": 1,
+      "start": 289.35,
+      "end": 296.9,
+      "text": "I know not what I shall think of that: but I am Launcelot, the Jew's man, and I am sure Margery your wife is my mother."
+    },
+    {
+      "role": 2,
+      "start": 296.9,
+      "end": 312.8,
+      "text": "Her name is Margery, indeed: I'll be sworn, if thou be Launcelot, thou art mine own flesh and blood. Lord worshipped might he be! what a beard hast thou got! thou hast got more hair on thy chin than Dobbin my fill-horse has on his tail."
+    },
+    {
+      "role": 1,
+      "start": 312.8,
+      "end": 321.34,
+      "text": "It should seem, then, that Dobbin's tail grows backward: I am sure he had more hair of his tail than I have of my face when I last saw him."
+    },
+    {
+      "role": 2,
+      "start": 321.34,
+      "end": 328.78,
+      "text": "Lord, how art thou changed! How dost thou and thy master agree? I have brought him a present. How 'gree you now?"
+    },
+    {
+      "role": 1,
+      "start": 328.78,
+      "end": 341.31,
+      "text": "Well, well: but, for mine own part, as I have set up my rest to run away, so I will not rest till I have run some ground. My master's a very Jew: give him a present!"
+    },
+    {
+      "role": 1,
+      "start": 341.31,
+      "end": 357.68,
+      "text": "give him a halter: I am famished in his service; you may tell every finger I have with my ribs. Father, I am glad you are come: give me your present to one Master Bassanio, who, indeed, gives rare new liveries:"
+    },
+    {
+      "role": 1,
+      "start": 357.68,
+      "end": 370.57,
+      "text": "if I serve not him, I will run as far as God has any ground. O rare fortune! here comes the man: to him, father; for I am a Jew, if I serve the Jew any longer."
+    },
+    {
+      "role": 0,
+      "start": 370.57,
+      "end": 375.97,
+      "text": "Enter Bassanio, with Leonardo and other followers."
+    },
+    {
+      "role": 3,
+      "start": 375.97,
+      "end": 387.18,
+      "text": "You may do so; but let it be so hasted that supper be ready at the farthest by five of the clock. See these letters delivered; put the liveries to making, and desire Gratiano to come anon to my lodging."
+    },
+    {
+      "role": 0,
+      "start": 387.18,
+      "end": 389.07,
+      "text": "Exit a Servant."
+    },
+    {
+      "role": 1,
+      "start": 389.07,
+      "end": 390.24,
+      "text": "To him, father."
+    },
+    {
+      "role": 2,
+      "start": 390.24,
+      "end": 391.61,
+      "text": "God bless your worship!"
+    },
+    {
+      "role": 3,
+      "start": 391.61,
+      "end": 393.82,
+      "text": "Gramercy! wouldst thou aught with me?"
+    },
+    {
+      "role": 2,
+      "start": 393.82,
+      "end": 396.19,
+      "text": "Here's my son, sir, a poor boy,--"
+    },
+    {
+      "role": 1,
+      "start": 396.19,
+      "end": 402.82,
+      "text": "Not a poor boy, sir, but the rich Jew's man; that would, sir, as my father shall specify--"
+    },
+    {
+      "role": 2,
+      "start": 402.82,
+      "end": 406.56,
+      "text": "He hath a great infection, sir, as one would say, to serve--"
+    },
+    {
+      "role": 1,
+      "start": 406.56,
+      "end": 413.91,
+      "text": "Indeed, the short and the long is, I serve the Jew, and have a desire, as my father shall specify--"
+    },
+    {
+      "role": 2,
+      "start": 413.91,
+      "end": 418.6,
+      "text": "His master and he, saving your worship's reverence, are scarce cater-cousins--"
+    },
+    {
+      "role": 1,
+      "start": 418.6,
+      "end": 428.89,
+      "text": "To be brief, the very truth is that the Jew, having done me wrong, doth cause me, as my father, being, I hope, an old man, shall frutify unto you--"
+    },
+    {
+      "role": 2,
+      "start": 428.89,
+      "end": 433.93,
+      "text": "I have here a dish of doves that I would bestow upon your worship, and my suit is--"
+    },
+    {
+      "role": 1,
+      "start": 433.93,
+      "end": 447.03,
+      "text": "In very brief, the suit is impertinent to myself, as your worship shall know by this honest old man; and, though I say it, though old man, yet poor man, my father."
+    },
+    {
+      "role": 3,
+      "start": 447.03,
+      "end": 449.51,
+      "text": "One speak for both. What would you?"
+    },
+    {
+      "role": 1,
+      "start": 449.51,
+      "end": 450.68,
+      "text": "Serve you, sir."
+    },
+    {
+      "role": 2,
+      "start": 450.68,
+      "end": 453.5,
+      "text": "That is the very defect of the matter, sir."
+    },
+    {
+      "role": 3,
+      "start": 453.5,
+      "end": 469.08,
+      "text": "I know thee well; thou hast obtain'd thy suit: Shylock thy master spoke with me this day, And hath preferr'd thee, if it be preferment To leave a rich Jew's service, to become The follower of so poor a gentleman."
+    },
+    {
+      "role": 1,
+      "start": 469.08,
+      "end": 479.22,
+      "text": "The old proverb is very well parted between my master Shylock and you, sir: you have the grace of God, sir, and he hath enough."
+    },
+    {
+      "role": 3,
+      "start": 479.22,
+      "end": 490.59,
+      "text": "Thou speak'st it well. Go, father, with thy son. Take leave of thy old master and inquire My lodging out. Give him a livery More guarded than his fellows': see it done."
+    },
+    {
+      "role": 1,
+      "start": 490.59,
+      "end": 506.19,
+      "text": "Father, in. I cannot get a service, no; I have ne'er a tongue in my head. Well, if any man in Italy have a fairer table which doth offer to swear upon a book, I shall have good fortune."
+    },
+    {
+      "role": 1,
+      "start": 506.19,
+      "end": 527.97,
+      "text": "Go to, here's a simple line of life: here's a small trifle of wives: alas, fifteen wives is nothing! eleven widows and nine maids is a simple coming-in for one man: and then to 'scape drowning thrice, and to be in peril of my life with the edge of a feather-bed; here are simple scapes."
+    },
+    {
+      "role": 1,
+      "start": 527.97,
+      "end": 538.41,
+      "text": "Well, if Fortune be a woman, she's a good wench for this gear. Father, come; I'll take my leave of the Jew in the twinkling of an eye."
+    },
+    {
+      "role": 0,
+      "start": 538.41,
+      "end": 542.33,
+      "text": "Exeunt Launcelot and Old Gobbo."
+    },
+    {
+      "role": 3,
+      "start": 542.33,
+      "end": 554.64,
+      "text": "I pray thee, good Leonardo, think on this: These things being bought and orderly bestow'd, Return in haste, for I do feast to-night My best-esteem'd acquaintance: hie thee, go."
+    },
+    {
+      "role": 4,
+      "start": 554.64,
+      "end": 557.28,
+      "text": "My best endeavours shall be done herein."
+    },
+    {
+      "role": 0,
+      "start": 557.28,
+      "end": 559.18,
+      "text": "Enter Gratiano."
+    },
+    {
+      "role": 5,
+      "start": 559.18,
+      "end": 560.49,
+      "text": "Where is your master?"
+    },
+    {
+      "role": 4,
+      "start": 560.49,
+      "end": 562.23,
+      "text": "Yonder, sir, he walks."
+    },
+    {
+      "role": 0,
+      "start": 562.23,
+      "end": 563.16,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 563.16,
+      "end": 564.58,
+      "text": "Signior Bassanio!"
+    },
+    {
+      "role": 3,
+      "start": 564.58,
+      "end": 565.7,
+      "text": "Gratiano!"
+    },
+    {
+      "role": 5,
+      "start": 565.7,
+      "end": 567.51,
+      "text": "I have a suit to you."
+    },
+    {
+      "role": 3,
+      "start": 567.51,
+      "end": 569.03,
+      "text": "You have obtain'd it."
+    },
+    {
+      "role": 5,
+      "start": 569.03,
+      "end": 573.16,
+      "text": "You must not deny me: I must go with you to Belmont."
+    },
+    {
+      "role": 3,
+      "start": 573.16,
+      "end": 591.04,
+      "text": "Why then you must. But hear thee, Gratiano; Thou art too wild, too rude and bold of voice; Parts that become thee happily enough And in such eyes as ours appear not faults; But where thou art not known, why, there they show Something too liberal."
+    },
+    {
+      "role": 3,
+      "start": 591.04,
+      "end": 604.48,
+      "text": "Pray thee, take pain To allay with some cold drops of modesty Thy skipping spirit, lest through thy wild behavior I be misconstrued in the place I go to, And lose my hopes."
+    },
+    {
+      "role": 5,
+      "start": 604.48,
+      "end": 616.31,
+      "text": "Signior Bassanio, hear me: If I do not put on a sober habit, Talk with respect and swear but now and then, Wear prayer-books in my pocket, look demurely,"
+    },
+    {
+      "role": 5,
+      "start": 616.31,
+      "end": 633.24,
+      "text": "Nay more, while grace is saying, hood mine eyes Thus with my hat, and sigh and say 'amen,' Use all the observance of civility, Like one well studied in a sad ostent To please his grandam, never trust me more."
+    },
+    {
+      "role": 3,
+      "start": 633.24,
+      "end": 635.76,
+      "text": "Well, we shall see your bearing."
+    },
+    {
+      "role": 5,
+      "start": 635.76,
+      "end": 640.52,
+      "text": "Nay, but I bar to-night: you shall not gauge me By what we do to-night."
+    },
+    {
+      "role": 3,
+      "start": 640.52,
+      "end": 651.15,
+      "text": "No, that were pity: I would entreat you rather to put on Your boldest suit of mirth, for we have friends That purpose merriment. But fare you well: I have some business."
+    },
+    {
+      "role": 5,
+      "start": 651.15,
+      "end": 656.26,
+      "text": "And I must to Lorenzo and the rest: But we will visit you at supper-time."
+    },
+    {
+      "role": 0,
+      "start": 656.26,
+      "end": 658.08,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "merchant-3-3",
+  "title": "The Gaoler and the Bond",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Shylock",
+    "Antonio",
+    "Salarino"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "etk",
+    "David O'Connell",
+    "Laurie Anne Walden"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:25:50.50–00:27:55.47",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 124.97,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.7,
+      "text": "Venice. A street. Enter Shylock, Salarino, Antonio, and Gaoler."
+    },
+    {
+      "role": 1,
+      "start": 8.7,
+      "end": 17.1,
+      "text": "Gaoler, look to him: tell not me of mercy; This is the fool that lent out money gratis: Gaoler, look to him."
+    },
+    {
+      "role": 2,
+      "start": 17.1,
+      "end": 19.0,
+      "text": "Hear me yet, good Shylock."
+    },
+    {
+      "role": 1,
+      "start": 19.0,
+      "end": 25.45,
+      "text": "I'll have my bond; speak not against my bond: I have sworn an oath that I will have my bond."
+    },
+    {
+      "role": 1,
+      "start": 25.45,
+      "end": 40.72,
+      "text": "Thou call'dst me dog before thou hadst a cause; But, since I am a dog, beware my fangs: The duke shall grant me justice. I do wonder, Thou naughty gaoler, that thou art so fond To come abroad with him at his request."
+    },
+    {
+      "role": 2,
+      "start": 40.72,
+      "end": 42.78,
+      "text": "I pray thee, hear me speak."
+    },
+    {
+      "role": 1,
+      "start": 42.78,
+      "end": 62.54,
+      "text": "I'll have my bond; I will not hear thee speak: I'll have my bond; and therefore speak no more. I'll not be made a soft and dull-eyed fool, To shake the head, relent, and sigh, and yield To Christian intercessors. Follow not; I'll have no speaking: I will have my bond."
+    },
+    {
+      "role": 0,
+      "start": 62.54,
+      "end": 63.72,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 63.72,
+      "end": 67.1,
+      "text": "It is the most impenetrable cur That ever kept with men."
+    },
+    {
+      "role": 2,
+      "start": 67.1,
+      "end": 82.99,
+      "text": "Let him alone: I'll follow him no more with bootless prayers. He seeks my life; his reason well I know: I oft deliver'd from his forfeitures Many that have at times made moan to me; Therefore he hates me."
+    },
+    {
+      "role": 3,
+      "start": 82.99,
+      "end": 86.27,
+      "text": "I am sure the duke Will never grant this forfeiture to hold."
+    },
+    {
+      "role": 2,
+      "start": 86.27,
+      "end": 102.05,
+      "text": "The duke cannot deny the course of law: For the commodity that strangers have With us in Venice, if it be denied, Will much impeach the justice of his state; Since that the trade and profit of the city Consisteth of all nations."
+    },
+    {
+      "role": 2,
+      "start": 102.05,
+      "end": 123.44,
+      "text": "Therefore, go: These griefs and losses have so bated me, That I shall hardly spare a pound of flesh To-morrow to my bloody creditor. Well, gaoler, on. Pray God, Bassanio come To see me pay his debt, and then I care not!"
+    },
+    {
+      "role": 0,
+      "start": 123.44,
+      "end": 124.97,
+      "text": "Exeunt."
+    }
+  ]
+}

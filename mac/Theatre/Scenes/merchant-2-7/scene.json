@@ -1,0 +1,161 @@
+{
+  "id": "merchant-2-7",
+  "title": "The Golden Casket",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene VII",
+  "roles": [
+    "Narrator",
+    "Portia",
+    "Morocco"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Arielle Lipshaw",
+    "Mark F. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:24:46.68–00:29:32.22",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 285.54,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.29,
+      "text": "Belmont. A room in Portia's house. Flourish of cornets. Enter Portia, with the Prince Of Morocco, and their trains."
+    },
+    {
+      "role": 1,
+      "start": 12.29,
+      "end": 19.27,
+      "text": "Go draw aside the curtains and discover The several caskets to this noble prince. Now make your choice."
+    },
+    {
+      "role": 2,
+      "start": 19.27,
+      "end": 34.87,
+      "text": "The first, of gold, who this inscription bears, 'Who chooseth me shall gain what many men desire;' The second, silver, which this promise carries, 'Who chooseth me shall get as much as he deserves;'"
+    },
+    {
+      "role": 2,
+      "start": 34.87,
+      "end": 45.54,
+      "text": "This third, dull lead, with warning all as blunt, 'Who chooseth me must give and hazard all he hath.' How shall I know if I do choose the right?"
+    },
+    {
+      "role": 1,
+      "start": 45.54,
+      "end": 51.74,
+      "text": "The one of them contains my picture, prince: If you choose that, then I am yours withal."
+    },
+    {
+      "role": 2,
+      "start": 51.74,
+      "end": 71.18,
+      "text": "Some god direct my judgment! Let me see; I will survey the inscriptions back again. What says this leaden casket? 'Who chooseth me must give and hazard all he hath.' Must give: for what? for lead? hazard for lead?"
+    },
+    {
+      "role": 2,
+      "start": 71.18,
+      "end": 91.45,
+      "text": "This casket threatens. Men that hazard all Do it in hope of fair advantages: A golden mind stoops not to shows of dross; I'll then nor give nor hazard aught for lead. What says the silver with her virgin hue? 'Who chooseth me shall get as much as he deserves.'"
+    },
+    {
+      "role": 2,
+      "start": 91.45,
+      "end": 112.36,
+      "text": "As much as he deserves! Pause there, Morocco, And weigh thy value with an even hand: If thou be'st rated by thy estimation, Thou dost deserve enough; and yet enough May not extend so far as to the lady: And yet to be afeard of my deserving Were but a weak disabling of myself."
+    },
+    {
+      "role": 2,
+      "start": 112.36,
+      "end": 133.87,
+      "text": "As much as I deserve! Why, that's the lady: I do in birth deserve her, and in fortunes, In graces and in qualities of breeding; But more than these, in love I do deserve. What if I stray'd no further, but chose here?"
+    },
+    {
+      "role": 2,
+      "start": 133.87,
+      "end": 151.43,
+      "text": "Let's see once more this saying graved in gold 'Who chooseth me shall gain what many men desire.' Why, that's the lady; all the world desires her; From the four corners of the earth they come, To kiss this shrine, this mortal-breathing saint:"
+    },
+    {
+      "role": 2,
+      "start": 151.43,
+      "end": 171.33,
+      "text": "The Hyrcanian deserts and the vasty wilds Of wide Arabia are as thoroughfares now For princes to come view fair Portia: The watery kingdom, whose ambitious head Spits in the face of heaven, is no bar To stop the foreign spirits, but they come, As o'er a brook, to see fair Portia."
+    },
+    {
+      "role": 2,
+      "start": 171.33,
+      "end": 185.06,
+      "text": "One of these three contains her heavenly picture. Is't like that lead contains her? 'Twere damnation To think so base a thought: it were too gross To rib her cerecloth in the obscure grave."
+    },
+    {
+      "role": 2,
+      "start": 185.06,
+      "end": 196.82,
+      "text": "Or shall I think in silver she's immured, Being ten times undervalued to tried gold? O sinful thought! Never so rich a gem Was set in worse than gold."
+    },
+    {
+      "role": 2,
+      "start": 196.82,
+      "end": 213.19,
+      "text": "They have in England A coin that bears the figure of an angel Stamped in gold, but that's insculp'd upon; But here an angel in a golden bed Lies all within. Deliver me the key: Here do I choose, and thrive I as I may!"
+    },
+    {
+      "role": 1,
+      "start": 213.19,
+      "end": 218.74,
+      "text": "There, take it, prince; and if my form lie there, Then I am yours."
+    },
+    {
+      "role": 0,
+      "start": 218.74,
+      "end": 222.1,
+      "text": "He unlocks the golden casket."
+    },
+    {
+      "role": 2,
+      "start": 222.1,
+      "end": 231.62,
+      "text": "O hell! what have we here? A carrion Death, within whose empty eye There is a written scroll! I'll read the writing."
+    },
+    {
+      "role": 0,
+      "start": 231.62,
+      "end": 231.62,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 231.62,
+      "end": 244.14,
+      "text": "All that glitters is not gold; Often have you heard that told: Many a man his life hath sold But my outside to behold: Gilded tombs do worms enfold."
+    },
+    {
+      "role": 2,
+      "start": 244.14,
+      "end": 271.41,
+      "text": "Had you been as wise as bold, Young in limbs, in judgment old, Your answer had not been inscroll'd: Fare you well; your suit is cold. Cold, indeed; and labour lost: Then, farewell, heat, and welcome, frost! Portia, adieu. I have too grieved a heart To take a tedious leave: thus losers part."
+    },
+    {
+      "role": 0,
+      "start": 271.41,
+      "end": 276.3,
+      "text": "Exit with his train. Flourish of cornets."
+    },
+    {
+      "role": 1,
+      "start": 276.3,
+      "end": 283.68,
+      "text": "A gentle riddance. Draw the curtains, go. Let all of his complexion choose me so."
+    },
+    {
+      "role": 0,
+      "start": 283.68,
+      "end": 285.54,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "merchant-2-8",
+  "title": "News of the Ships",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene VIII",
+  "roles": [
+    "Narrator",
+    "Salarino",
+    "Salanio"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Laurie Anne Walden",
+    "Rosalind Wills"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:29:34.37–00:31:55.85",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 141.48,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.96,
+      "text": "Venice. A street. Enter Salarino and Salanio."
+    },
+    {
+      "role": 1,
+      "start": 5.96,
+      "end": 13.75,
+      "text": "Why, man, I saw Bassanio under sail: With him is Gratiano gone along; And in their ship I am sure Lorenzo is not."
+    },
+    {
+      "role": 2,
+      "start": 13.75,
+      "end": 19.27,
+      "text": "The villain Jew with outcries raised the duke, Who went with him to search Bassanio's ship."
+    },
+    {
+      "role": 1,
+      "start": 19.27,
+      "end": 32.43,
+      "text": "He came too late, the ship was under sail: But there the duke was given to understand That in a gondola were seen together Lorenzo and his amorous Jessica: Besides, Antonio certified the duke They were not with Bassanio in his ship."
+    },
+    {
+      "role": 2,
+      "start": 32.43,
+      "end": 49.27,
+      "text": "I never heard a passion so confused, So strange, outrageous, and so variable, As the dog Jew did utter in the streets: 'My daughter! O my ducats! O my daughter! Fled with a Christian! O my Christian ducats! Justice! the law! my ducats, and my daughter!"
+    },
+    {
+      "role": 2,
+      "start": 49.27,
+      "end": 63.03,
+      "text": "A sealed bag, two sealed bags of ducats, Of double ducats, stolen from me by my daughter! And jewels, two stones, two rich and precious stones, Stolen by my daughter! Justice! find the girl; She hath the stones upon her, and the ducats.'"
+    },
+    {
+      "role": 1,
+      "start": 63.03,
+      "end": 68.69,
+      "text": "Why, all the boys in Venice follow him, Crying, his stones, his daughter, and his ducats."
+    },
+    {
+      "role": 2,
+      "start": 68.69,
+      "end": 72.27,
+      "text": "Let good Antonio look he keep his day, Or he shall pay for this."
+    },
+    {
+      "role": 1,
+      "start": 72.27,
+      "end": 86.92,
+      "text": "Marry, well remember'd. I reason'd with a Frenchman yesterday, Who told me, in the narrow seas that part The French and English, there miscarried A vessel of our country richly fraught: I thought upon Antonio when he told me; And wish'd in silence that it were not his."
+    },
+    {
+      "role": 2,
+      "start": 86.92,
+      "end": 91.84,
+      "text": "You were best to tell Antonio what you hear; Yet do not suddenly, for it may grieve him."
+    },
+    {
+      "role": 1,
+      "start": 91.84,
+      "end": 107.41,
+      "text": "A kinder gentleman treads not the earth. I saw Bassanio and Antonio part: Bassanio told him he would make some speed Of his return: he answer'd, 'Do not so; Slubber not business for my sake, Bassanio But stay the very riping of the time;"
+    },
+    {
+      "role": 1,
+      "start": 107.41,
+      "end": 119.57,
+      "text": "And for the Jew's bond which he hath of me, Let it not enter in your mind of love: Be merry, and employ your chiefest thoughts To courtship and such fair ostents of love As shall conveniently become you there:'"
+    },
+    {
+      "role": 1,
+      "start": 119.57,
+      "end": 130.8,
+      "text": "And even there, his eye being big with tears, Turning his face, he put his hand behind him, And with affection wondrous sensible He wrung Bassanio's hand; and so they parted."
+    },
+    {
+      "role": 2,
+      "start": 130.8,
+      "end": 138.36,
+      "text": "I think he only loves the world for him. I pray thee, let us go and find him out And quicken his embraced heaviness With some delight or other."
+    },
+    {
+      "role": 1,
+      "start": 138.36,
+      "end": 139.45,
+      "text": "Do we so."
+    },
+    {
+      "role": 0,
+      "start": 139.45,
+      "end": 141.48,
+      "text": "Exeunt."
+    }
+  ]
+}

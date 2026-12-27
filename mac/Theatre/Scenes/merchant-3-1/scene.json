@@ -1,0 +1,359 @@
+{
+  "id": "merchant-3-1",
+  "title": "Shylock and Tubal",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Salanio",
+    "Salarino",
+    "Shylock",
+    "Servant",
+    "Tubal"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "Rosalind Wills",
+    "Laurie Anne Walden",
+    "etk",
+    "Joshua B. Christensen",
+    "Carolyn Frances"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:29.67–00:07:40.60",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 430.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.5,
+      "text": "Venice. A street. Enter Salanio and Salarino."
+    },
+    {
+      "role": 1,
+      "start": 6.5,
+      "end": 8.53,
+      "text": "Now, what news on the Rialto?"
+    },
+    {
+      "role": 2,
+      "start": 8.53,
+      "end": 17.01,
+      "text": "Why, yet it lives there uncheck'd that Antonio hath a ship of rich lading wrecked on the narrow seas; the Goodwins, I think they call the place;"
+    },
+    {
+      "role": 2,
+      "start": 17.01,
+      "end": 25.77,
+      "text": "a very dangerous flat and fatal, where the carcasses of many a tall ship lie buried, as they say, if my gossip Report be an honest woman of her word."
+    },
+    {
+      "role": 1,
+      "start": 25.77,
+      "end": 32.62,
+      "text": "I would she were as lying a gossip in that as ever knapped ginger or made her neighbours believe she wept for the death of a third husband."
+    },
+    {
+      "role": 1,
+      "start": 32.62,
+      "end": 44.66,
+      "text": "But it is true, without any slips of prolixity or crossing the plain highway of talk, that the good Antonio, the honest Antonio,--O that I had a title good enough to keep his name company!--"
+    },
+    {
+      "role": 2,
+      "start": 44.66,
+      "end": 46.17,
+      "text": "Come, the full stop."
+    },
+    {
+      "role": 1,
+      "start": 46.17,
+      "end": 50.51,
+      "text": "Ha! what sayest thou? Why, the end is, he hath lost a ship."
+    },
+    {
+      "role": 2,
+      "start": 50.51,
+      "end": 53.11,
+      "text": "I would it might prove the end of his losses."
+    },
+    {
+      "role": 1,
+      "start": 53.11,
+      "end": 59.17,
+      "text": "Let me say 'amen' betimes, lest the devil cross my prayer, for here he comes in the likeness of a Jew."
+    },
+    {
+      "role": 0,
+      "start": 59.17,
+      "end": 61.03,
+      "text": "Enter Shylock."
+    },
+    {
+      "role": 1,
+      "start": 61.03,
+      "end": 61.03,
+      "text": "How now, Shylock! what news among the merchants?"
+    },
+    {
+      "role": 3,
+      "start": 61.03,
+      "end": 67.23,
+      "text": "You know, none so well, none so well as you, of my daughter's flight."
+    },
+    {
+      "role": 2,
+      "start": 67.23,
+      "end": 71.91,
+      "text": "That's certain: I, for my part, knew the tailor that made the wings she flew withal."
+    },
+    {
+      "role": 1,
+      "start": 71.91,
+      "end": 78.25,
+      "text": "And Shylock, for his own part, knew the bird was fledged; and then it is the complexion of them all to leave the dam."
+    },
+    {
+      "role": 3,
+      "start": 78.25,
+      "end": 80.63,
+      "text": "She is damned for it."
+    },
+    {
+      "role": 1,
+      "start": 80.63,
+      "end": 83.09,
+      "text": "That's certain, if the devil may be her judge."
+    },
+    {
+      "role": 3,
+      "start": 83.09,
+      "end": 86.89,
+      "text": "My own flesh and blood to rebel!"
+    },
+    {
+      "role": 1,
+      "start": 86.89,
+      "end": 90.51,
+      "text": "Out upon it, old carrion! rebels it at these years?"
+    },
+    {
+      "role": 3,
+      "start": 90.51,
+      "end": 94.81,
+      "text": "I say, my daughter is my flesh and blood."
+    },
+    {
+      "role": 2,
+      "start": 94.81,
+      "end": 107.83,
+      "text": "There is more difference between thy flesh and hers than between jet and ivory; more between your bloods than there is between red wine and rhenish. But tell us, do you hear whether Antonio have had any loss at sea or no?"
+    },
+    {
+      "role": 3,
+      "start": 107.83,
+      "end": 117.93,
+      "text": "There I have another bad match: a bankrupt, a prodigal, who dare scarce show his head on the Rialto; a beggar, that was used to come so smug upon the mart;"
+    },
+    {
+      "role": 3,
+      "start": 117.93,
+      "end": 132.01,
+      "text": "let him look to his bond: he was wont to call me usurer; let him look to his bond: he was wont to lend money for a Christian courtesy; let him look to his bond."
+    },
+    {
+      "role": 2,
+      "start": 132.01,
+      "end": 136.95,
+      "text": "Why, I am sure, if he forfeit, thou wilt not take his flesh: what's that good for?"
+    },
+    {
+      "role": 3,
+      "start": 136.95,
+      "end": 161.25,
+      "text": "To bait fish withal: if it will feed nothing else, it will feed my revenge. He hath disgraced me, and hindered me half a million; laughed at my losses, mocked at my gains, scorned my nation, thwarted my bargains, cooled my friends, heated mine enemies; and what's his reason?"
+    },
+    {
+      "role": 3,
+      "start": 161.25,
+      "end": 187.64,
+      "text": "I am a Jew. Hath not a Jew eyes? hath not a Jew hands, organs, dimensions, senses, affections, passions? fed with the same food, hurt with the same weapons, subject to the same diseases, healed by the same means, warmed and cooled by the same winter and summer, as a Christian is?"
+    },
+    {
+      "role": 3,
+      "start": 187.64,
+      "end": 206.86,
+      "text": "If you prick us, do we not bleed? if you tickle us, do we not laugh? if you poison us, do we not die? and if you wrong us, shall we not revenge? If we are like you in the rest, we will resemble you in that."
+    },
+    {
+      "role": 3,
+      "start": 206.86,
+      "end": 229.55,
+      "text": "If a Jew wrong a Christian, what is his humility? Revenge. If a Christian wrong a Jew, what should his sufferance be by Christian example? Why, revenge. The villany you teach me, I will execute, and it shall go hard but I will better the instruction."
+    },
+    {
+      "role": 0,
+      "start": 229.55,
+      "end": 231.6,
+      "text": "Enter a Servant."
+    },
+    {
+      "role": 4,
+      "start": 231.6,
+      "end": 236.91,
+      "text": "Gentlemen, my master Antonio is at his house and desires to speak with you both."
+    },
+    {
+      "role": 2,
+      "start": 236.91,
+      "end": 238.81,
+      "text": "We have been up and down to seek him."
+    },
+    {
+      "role": 0,
+      "start": 238.81,
+      "end": 240.61,
+      "text": "Enter Tubal."
+    },
+    {
+      "role": 1,
+      "start": 240.61,
+      "end": 246.06,
+      "text": "Here comes another of the tribe: a third cannot be matched, unless the devil himself turn Jew."
+    },
+    {
+      "role": 0,
+      "start": 246.06,
+      "end": 250.85,
+      "text": "Exeunt Salanio, Salarino, and Servant."
+    },
+    {
+      "role": 3,
+      "start": 250.85,
+      "end": 256.01,
+      "text": "How now, Tubal! what news from Genoa? hast thou found my daughter?"
+    },
+    {
+      "role": 5,
+      "start": 256.01,
+      "end": 261.57,
+      "text": "I often came where I did hear of her, but cannot find her."
+    },
+    {
+      "role": 3,
+      "start": 261.57,
+      "end": 285.83,
+      "text": "Why, there, there, there, there! a diamond gone, cost me two thousand ducats in Frankfort! The curse never fell upon our nation till now; I never felt it till now: two thousand ducats in that; and other precious, precious jewels."
+    },
+    {
+      "role": 3,
+      "start": 285.83,
+      "end": 304.15,
+      "text": "I would my daughter were dead at my foot, and the jewels in her ear! would she were hearsed at my foot, and the ducats in her coffin! No news of them? Why, so: and I know not what's spent in the search: why, thou loss upon loss!"
+    },
+    {
+      "role": 3,
+      "start": 304.15,
+      "end": 320.74,
+      "text": "the thief gone with so much, and so much to find the thief; and no satisfaction, no revenge: nor no in luck stirring but what lights on my shoulders; no sighs but of my breathing; no tears but of my shedding."
+    },
+    {
+      "role": 5,
+      "start": 320.74,
+      "end": 327.75,
+      "text": "Yes, other men have ill luck too: Antonio, as I heard in Genoa,--"
+    },
+    {
+      "role": 3,
+      "start": 327.75,
+      "end": 331.21,
+      "text": "What, what, what? ill luck, ill luck?"
+    },
+    {
+      "role": 5,
+      "start": 331.21,
+      "end": 335.23,
+      "text": "Hath an argosy cast away, coming from Tripolis."
+    },
+    {
+      "role": 3,
+      "start": 335.23,
+      "end": 340.4,
+      "text": "I thank God, I thank God. Is't true, is't true?"
+    },
+    {
+      "role": 5,
+      "start": 340.4,
+      "end": 343.49,
+      "text": "I spoke with some of the sailors that escaped the wreck."
+    },
+    {
+      "role": 3,
+      "start": 343.49,
+      "end": 351.5,
+      "text": "I thank thee, good Tubal: good news, good news! ha, ha! where? in Genoa?"
+    },
+    {
+      "role": 5,
+      "start": 351.5,
+      "end": 358.98,
+      "text": "Your daughter spent in Genoa, as I heard, in one night fourscore ducats."
+    },
+    {
+      "role": 3,
+      "start": 358.98,
+      "end": 369.92,
+      "text": "Thou stickest a dagger in me: I shall never see my gold again: fourscore ducats at a sitting! fourscore ducats!"
+    },
+    {
+      "role": 5,
+      "start": 369.92,
+      "end": 378.21,
+      "text": "There came divers of Antonio's creditors in my company to Venice, that swear he cannot choose but break."
+    },
+    {
+      "role": 3,
+      "start": 378.21,
+      "end": 384.06,
+      "text": "I am very glad of it: I'll plague him; I'll torture him: I am glad of it."
+    },
+    {
+      "role": 5,
+      "start": 384.06,
+      "end": 389.75,
+      "text": "One of them showed me a ring that he had of your daughter for a monkey."
+    },
+    {
+      "role": 3,
+      "start": 389.75,
+      "end": 405.85,
+      "text": "Out upon her! Thou torturest me, Tubal: it was my turquoise; I had it of Leah when I was a bachelor: I would not have given it for a wilderness of monkeys."
+    },
+    {
+      "role": 5,
+      "start": 405.85,
+      "end": 409.6,
+      "text": "But Antonio is certainly undone."
+    },
+    {
+      "role": 3,
+      "start": 409.6,
+      "end": 418.54,
+      "text": "Nay, that's true, that's very true. Go, Tubal, fee me an officer; bespeak him a fortnight before."
+    },
+    {
+      "role": 3,
+      "start": 418.54,
+      "end": 429.21,
+      "text": "I will have the heart of him, if he forfeit; for, were he out of Venice, I can make what merchandise I will. Go, go, Tubal, and meet me at our synagogue; go, good Tubal; at our synagogue, Tubal."
+    },
+    {
+      "role": 0,
+      "start": 429.21,
+      "end": 430.93,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "id": "merchant-1-1",
+  "title": "Antonio’s Promise",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Antonio",
+    "Salarino",
+    "Salanio",
+    "Bassanio",
+    "Lorenzo",
+    "Gratiano"
+  ],
+  "readers": [
+    "Dennis Sayers",
+    "David O'Connell",
+    "Laurie Anne Walden",
+    "Rosalind Wills",
+    "mb",
+    "Aaron Elliott",
+    "David Leeson"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:26.44–00:09:47.58",
+  "textURL": "https://shakespeare.mit.edu/merchant/full.html",
+  "duration": 561.14,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.4,
+      "text": "Venice. A street. Enter Antonio, Salarino, and Salanio."
+    },
+    {
+      "role": 1,
+      "start": 8.4,
+      "end": 16.18,
+      "text": "In sooth, I know not why I am so sad: It wearies me; you say it wearies you;"
+    },
+    {
+      "role": 1,
+      "start": 16.18,
+      "end": 30.24,
+      "text": "But how I caught it, found it, or came by it, What stuff 'tis made of, whereof it is born, I am to learn; And such a want-wit sadness makes of me, That I have much ado to know myself."
+    },
+    {
+      "role": 2,
+      "start": 30.24,
+      "end": 47.14,
+      "text": "Your mind is tossing on the ocean; There, where your argosies with portly sail, Like signiors and rich burghers on the flood, Or, as it were, the pageants of the sea, Do overpeer the petty traffickers, That curtsy to them, do them reverence, As they fly by them with their woven wings."
+    },
+    {
+      "role": 3,
+      "start": 47.14,
+      "end": 52.72,
+      "text": "Believe me, sir, had I such venture forth, The better part of my affections would Be with my hopes abroad."
+    },
+    {
+      "role": 3,
+      "start": 52.72,
+      "end": 64.08,
+      "text": "I should be still Plucking the grass, to know where sits the wind, Peering in maps for ports and piers and roads; And every object that might make me fear Misfortune to my ventures, out of doubt Would make me sad."
+    },
+    {
+      "role": 2,
+      "start": 64.08,
+      "end": 70.54,
+      "text": "My wind cooling my broth Would blow me to an ague, when I thought What harm a wind too great at sea might do."
+    },
+    {
+      "role": 2,
+      "start": 70.54,
+      "end": 81.83,
+      "text": "I should not see the sandy hour-glass run, But I should think of shallows and of flats, And see my wealthy Andrew dock'd in sand, Vailing her high-top lower than her ribs To kiss her burial."
+    },
+    {
+      "role": 2,
+      "start": 81.83,
+      "end": 99.92,
+      "text": "Should I go to church And see the holy edifice of stone, And not bethink me straight of dangerous rocks, Which touching but my gentle vessel's side, Would scatter all her spices on the stream, Enrobe the roaring waters with my silks, And, in a word, but even now worth this, And now worth nothing?"
+    },
+    {
+      "role": 2,
+      "start": 99.92,
+      "end": 111.22,
+      "text": "Shall I have the thought To think on this, and shall I lack the thought That such a thing bechanced would make me sad? But tell not me; I know, Antonio Is sad to think upon his merchandise."
+    },
+    {
+      "role": 1,
+      "start": 111.22,
+      "end": 125.38,
+      "text": "Believe me, no: I thank my fortune for it, My ventures are not in one bottom trusted, Nor to one place; nor is my whole estate Upon the fortune of this present year: Therefore my merchandise makes me not sad."
+    },
+    {
+      "role": 2,
+      "start": 125.38,
+      "end": 127.17,
+      "text": "Why, then you are in love."
+    },
+    {
+      "role": 1,
+      "start": 127.17,
+      "end": 128.92,
+      "text": "Fie, fie!"
+    },
+    {
+      "role": 2,
+      "start": 128.92,
+      "end": 139.5,
+      "text": "Not in love neither? Then let us say you are sad, Because you are not merry: and 'twere as easy For you to laugh and leap and say you are merry, Because you are not sad."
+    },
+    {
+      "role": 2,
+      "start": 139.5,
+      "end": 156.82,
+      "text": "Now, by two-headed Janus, Nature hath framed strange fellows in her time: Some that will evermore peep through their eyes And laugh like parrots at a bag-piper, And other of such vinegar aspect That they'll not show their teeth in way of smile, Though Nestor swear the jest be laughable."
+    },
+    {
+      "role": 0,
+      "start": 156.82,
+      "end": 161.4,
+      "text": "Enter Bassanio, Lorenzo, and Gratiano."
+    },
+    {
+      "role": 3,
+      "start": 161.4,
+      "end": 168.76,
+      "text": "Here comes Bassanio, your most noble kinsman, Gratiano and Lorenzo. Fare ye well: We leave you now with better company."
+    },
+    {
+      "role": 2,
+      "start": 168.76,
+      "end": 173.28,
+      "text": "I would have stay'd till I had made you merry, If worthier friends had not prevented me."
+    },
+    {
+      "role": 1,
+      "start": 173.28,
+      "end": 181.0,
+      "text": "Your worth is very dear in my regard. I take it, your own business calls on you And you embrace the occasion to depart."
+    },
+    {
+      "role": 2,
+      "start": 181.0,
+      "end": 182.88,
+      "text": "Good morrow, my good lords."
+    },
+    {
+      "role": 4,
+      "start": 182.88,
+      "end": 189.91,
+      "text": "Good signiors both, when shall we laugh? say, when? You grow exceeding strange: must it be so?"
+    },
+    {
+      "role": 2,
+      "start": 189.91,
+      "end": 192.55,
+      "text": "We'll make our leisures to attend on yours."
+    },
+    {
+      "role": 0,
+      "start": 192.55,
+      "end": 196.18,
+      "text": "Exeunt Salarino and Salanio."
+    },
+    {
+      "role": 5,
+      "start": 196.18,
+      "end": 206.45,
+      "text": "My Lord Bassanio, since you have found Antonio, We two will leave you: but at dinner-time, I pray you, have in mind where we must meet."
+    },
+    {
+      "role": 4,
+      "start": 206.45,
+      "end": 208.42,
+      "text": "I will not fail you."
+    },
+    {
+      "role": 6,
+      "start": 208.42,
+      "end": 220.24,
+      "text": "You look not well, Signior Antonio; You have too much respect upon the world: They lose it that do buy it with much care: Believe me, you are marvellously changed."
+    },
+    {
+      "role": 1,
+      "start": 220.24,
+      "end": 229.34,
+      "text": "I hold the world but as the world, Gratiano; A stage where every man must play a part, And mine a sad one."
+    },
+    {
+      "role": 6,
+      "start": 229.34,
+      "end": 239.96,
+      "text": "Let me play the fool: With mirth and laughter let old wrinkles come, And let my liver rather heat with wine Than my heart cool with mortifying groans."
+    },
+    {
+      "role": 6,
+      "start": 239.96,
+      "end": 256.32,
+      "text": "Why should a man, whose blood is warm within, Sit like his grandsire cut in alabaster? Sleep when he wakes and creep into the jaundice By being peevish? I tell thee what, Antonio-- I love thee, and it is my love that speaks--"
+    },
+    {
+      "role": 6,
+      "start": 256.32,
+      "end": 277.31,
+      "text": "There are a sort of men whose visages Do cream and mantle like a standing pond, And do a wilful stillness entertain, With purpose to be dress'd in an opinion Of wisdom, gravity, profound conceit, As who should say 'I am Sir Oracle, And when I ope my lips let no dog bark!'"
+    },
+    {
+      "role": 6,
+      "start": 277.31,
+      "end": 292.62,
+      "text": "O my Antonio, I do know of these That therefore only are reputed wise For saying nothing; when, I am very sure, If they should speak, would almost damn those ears, Which, hearing them, would call their brothers fools."
+    },
+    {
+      "role": 6,
+      "start": 292.62,
+      "end": 306.49,
+      "text": "I'll tell thee more of this another time: But fish not, with this melancholy bait, For this fool gudgeon, this opinion. Come, good Lorenzo. Fare ye well awhile: I'll end my exhortation after dinner."
+    },
+    {
+      "role": 5,
+      "start": 306.49,
+      "end": 314.12,
+      "text": "Well, we will leave you then till dinner-time: I must be one of these same dumb wise men, For Gratiano never lets me speak."
+    },
+    {
+      "role": 6,
+      "start": 314.12,
+      "end": 320.42,
+      "text": "Well, keep me company but two years moe, Thou shalt not know the sound of thine own tongue."
+    },
+    {
+      "role": 1,
+      "start": 320.42,
+      "end": 323.81,
+      "text": "Farewell: I'll grow a talker for this gear."
+    },
+    {
+      "role": 6,
+      "start": 323.81,
+      "end": 331.38,
+      "text": "Thanks, i' faith, for silence is only commendable In a neat's tongue dried and a maid not vendible."
+    },
+    {
+      "role": 0,
+      "start": 331.38,
+      "end": 335.1,
+      "text": "Exeunt Gratiano and Lorenzo."
+    },
+    {
+      "role": 1,
+      "start": 335.1,
+      "end": 337.3,
+      "text": "Is that any thing now?"
+    },
+    {
+      "role": 4,
+      "start": 337.3,
+      "end": 352.4,
+      "text": "Gratiano speaks an infinite deal of nothing, more than any man in all Venice. His reasons are as two grains of wheat hid in two bushels of chaff: you shall seek all day ere you find them, and when you have them, they are not worth the search."
+    },
+    {
+      "role": 1,
+      "start": 352.4,
+      "end": 362.78,
+      "text": "Well, tell me now what lady is the same To whom you swore a secret pilgrimage, That you to-day promised to tell me of?"
+    },
+    {
+      "role": 4,
+      "start": 362.78,
+      "end": 376.22,
+      "text": "'Tis not unknown to you, Antonio, How much I have disabled mine estate, By something showing a more swelling port Than my faint means would grant continuance:"
+    },
+    {
+      "role": 4,
+      "start": 376.22,
+      "end": 389.48,
+      "text": "Nor do I now make moan to be abridged From such a noble rate; but my chief care Is to come fairly off from the great debts Wherein my time something too prodigal Hath left me gaged."
+    },
+    {
+      "role": 4,
+      "start": 389.48,
+      "end": 401.8,
+      "text": "To you, Antonio, I owe the most, in money and in love, And from your love I have a warranty To unburden all my plots and purposes How to get clear of all the debts I owe."
+    },
+    {
+      "role": 1,
+      "start": 401.8,
+      "end": 416.91,
+      "text": "I pray you, good Bassanio, let me know it; And if it stand, as you yourself still do, Within the eye of honour, be assured, My purse, my person, my extremest means, Lie all unlock'd to your occasions."
+    },
+    {
+      "role": 4,
+      "start": 416.91,
+      "end": 440.15,
+      "text": "In my school-days, when I had lost one shaft, I shot his fellow of the self-same flight The self-same way with more advised watch, To find the other forth, and by adventuring both I oft found both: I urge this childhood proof, Because what follows is pure innocence. I owe you much, and,"
+    },
+    {
+      "role": 4,
+      "start": 440.15,
+      "end": 458.72,
+      "text": "like a wilful youth, That which I owe is lost; but if you please To shoot another arrow that self way Which you did shoot the first, I do not doubt, As I will watch the aim, or to find both Or bring your latter hazard back again And thankfully rest debtor for the first."
+    },
+    {
+      "role": 1,
+      "start": 458.72,
+      "end": 473.26,
+      "text": "You know me well, and herein spend but time To wind about my love with circumstance; And out of doubt you do me now more wrong In making question of my uttermost Than if you had made waste of all I have:"
+    },
+    {
+      "role": 1,
+      "start": 473.26,
+      "end": 483.48,
+      "text": "Then do but say to me what I should do That in your knowledge may by me be done, And I am prest unto it: therefore, speak."
+    },
+    {
+      "role": 4,
+      "start": 483.48,
+      "end": 504.4,
+      "text": "In Belmont is a lady richly left; And she is fair, and, fairer than that word, Of wondrous virtues: sometimes from her eyes I did receive fair speechless messages: Her name is Portia, nothing undervalued To Cato's daughter, Brutus' Portia:"
+    },
+    {
+      "role": 4,
+      "start": 504.4,
+      "end": 521.88,
+      "text": "Nor is the wide world ignorant of her worth, For the four winds blow in from every coast Renowned suitors, and her sunny locks Hang on her temples like a golden fleece; Which makes her seat of Belmont Colchos' strand, And many Jasons come in quest of her."
+    },
+    {
+      "role": 4,
+      "start": 521.88,
+      "end": 533.72,
+      "text": "O my Antonio, had I but the means To hold a rival place with one of them, I have a mind presages me such thrift, That I should questionless be fortunate!"
+    },
+    {
+      "role": 1,
+      "start": 533.72,
+      "end": 549.85,
+      "text": "Thou know'st that all my fortunes are at sea; Neither have I money nor commodity To raise a present sum: therefore go forth; Try what my credit can in Venice do: That shall be rack'd, even to the uttermost, To furnish thee to Belmont, to fair Portia."
+    },
+    {
+      "role": 1,
+      "start": 549.85,
+      "end": 559.1,
+      "text": "Go, presently inquire, and so will I, Where money is, and I no question make To have it of my trust or for my sake."
+    },
+    {
+      "role": 0,
+      "start": 559.1,
+      "end": 561.14,
+      "text": "Exeunt."
+    }
+  ]
+}
