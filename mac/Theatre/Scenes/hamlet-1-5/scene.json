@@ -1,0 +1,617 @@
+{
+  "id": "hamlet-1-5",
+  "title": "The Ghost’s Command",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Hamlet",
+    "Ghost",
+    "Horatio",
+    "Marcellus",
+    "Horatio & Marcellus",
+    "Narrator"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "Bob Gonzalez",
+    "Robert Hoffman",
+    "Kristingj",
+    "Robert Hoffman & Kristingj",
+    "Cynthia Moyer"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:38:01.85–00:49:19.36",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.1.5.html",
+  "duration": 677.51,
+  "lines": [
+    {
+      "role": 5,
+      "start": 0.0,
+      "end": 6.76,
+      "text": "Scene V. Another part of the platform. Enter Ghost and Hamlet."
+    },
+    {
+      "role": 0,
+      "start": 6.76,
+      "end": 10.97,
+      "text": "Where wilt thou lead me? Speak; I'll go no further."
+    },
+    {
+      "role": 1,
+      "start": 10.97,
+      "end": 13.62,
+      "text": "Mark me."
+    },
+    {
+      "role": 0,
+      "start": 13.62,
+      "end": 14.73,
+      "text": "I will."
+    },
+    {
+      "role": 1,
+      "start": 14.73,
+      "end": 24.25,
+      "text": "My hour is almost come, when I to sulphurous and tormenting flames must render up myself."
+    },
+    {
+      "role": 0,
+      "start": 24.25,
+      "end": 26.21,
+      "text": "Alas, poor ghost!"
+    },
+    {
+      "role": 1,
+      "start": 26.21,
+      "end": 31.79,
+      "text": "Pity me not, but lend thy serious hearing to what I shall unfold."
+    },
+    {
+      "role": 0,
+      "start": 31.79,
+      "end": 34.23,
+      "text": "Speak; I am bound to hear."
+    },
+    {
+      "role": 1,
+      "start": 34.23,
+      "end": 38.87,
+      "text": "So art thou to revenge, when thou shalt hear."
+    },
+    {
+      "role": 0,
+      "start": 38.87,
+      "end": 39.71,
+      "text": "What?"
+    },
+    {
+      "role": 1,
+      "start": 39.71,
+      "end": 56.01,
+      "text": "I am thy father's spirit, doom'd for a certain term to walk the night, and for the day confined to fast in fires, till the foul crimes done in my days of nature are burnt and purged away."
+    },
+    {
+      "role": 1,
+      "start": 56.01,
+      "end": 68.31,
+      "text": "But that I am forbid to tell the secrets of my prison-house, I could a tale unfold whose lightest word would harrow up thy soul, freeze thy young blood,"
+    },
+    {
+      "role": 1,
+      "start": 68.31,
+      "end": 82.46,
+      "text": "make thy two eyes, like stars, start from their spheres, thy knotted and combined locks to part and each particular hair to stand on end, like quills upon the fretful porpentine:"
+    },
+    {
+      "role": 1,
+      "start": 82.46,
+      "end": 101.01,
+      "text": "but this eternal blazon must not be to ears of flesh and blood. List, list, O, list! If thou didst ever thy dear father love—"
+    },
+    {
+      "role": 0,
+      "start": 101.01,
+      "end": 102.51,
+      "text": "O God!"
+    },
+    {
+      "role": 1,
+      "start": 102.51,
+      "end": 108.05,
+      "text": "Revenge his foul and most unnatural murder."
+    },
+    {
+      "role": 0,
+      "start": 108.05,
+      "end": 109.12,
+      "text": "Murder!"
+    },
+    {
+      "role": 1,
+      "start": 109.12,
+      "end": 118.74,
+      "text": "Murder most foul, as in the best it is; but this most foul, strange and unnatural."
+    },
+    {
+      "role": 0,
+      "start": 118.74,
+      "end": 126.12,
+      "text": "Haste me to know't, that I, with wings as swift as meditation or the thoughts of love, may sweep to my revenge."
+    },
+    {
+      "role": 1,
+      "start": 126.12,
+      "end": 138.6,
+      "text": "I find thee apt; and duller shouldst thou be than the fat weed that roots itself in ease on Lethe wharf, wouldst thou not stir in this."
+    },
+    {
+      "role": 1,
+      "start": 138.6,
+      "end": 146.58,
+      "text": "Now, Hamlet, hear: 'Tis given out that, sleeping in my orchard, a serpent stung me;"
+    },
+    {
+      "role": 1,
+      "start": 146.58,
+      "end": 163.58,
+      "text": "so the whole ear of Denmark is by a forged process of my death rankly abused: but know, thou noble youth, the serpent that did sting thy father's life now wears his crown."
+    },
+    {
+      "role": 0,
+      "start": 163.58,
+      "end": 166.57,
+      "text": "O my prophetic soul! My uncle!"
+    },
+    {
+      "role": 1,
+      "start": 166.57,
+      "end": 175.38,
+      "text": "Ay, that incestuous, that adulterate beast, with witchcraft of his wit, with traitorous gifts—"
+    },
+    {
+      "role": 1,
+      "start": 175.38,
+      "end": 192.55,
+      "text": "O wicked wit and gifts, that have the power so to seduce!—won to his shameful lust the will of my most seeming-virtuous queen: O Hamlet, what a falling-off was there!"
+    },
+    {
+      "role": 1,
+      "start": 192.55,
+      "end": 209.08,
+      "text": "From me, whose love was of that dignity that it went hand in hand even with the vow I made to her in marriage, and to decline upon a wretch whose natural gifts were poor to those of mine!"
+    },
+    {
+      "role": 1,
+      "start": 209.08,
+      "end": 220.75,
+      "text": "But virtue, as it never will be moved, though lewdness court it in a shape of heaven, so lust, though to a radiant angel link'd,"
+    },
+    {
+      "role": 1,
+      "start": 220.75,
+      "end": 231.27,
+      "text": "will sate itself in a celestial bed, and prey on garbage. But, soft! Methinks I scent the morning air; brief let me be."
+    },
+    {
+      "role": 1,
+      "start": 231.27,
+      "end": 248.99,
+      "text": "Sleeping within my orchard, my custom always of the afternoon, upon my secure hour thy uncle stole, with juice of cursed hebenon in a vial, and in the porches of my ears did pour the leperous distilment;"
+    },
+    {
+      "role": 1,
+      "start": 248.99,
+      "end": 263.24,
+      "text": "whose effect holds such an enmity with blood of man that swift as quicksilver it courses through the natural gates and alleys of the body, and with a sudden vigour doth posset and curd,"
+    },
+    {
+      "role": 1,
+      "start": 263.24,
+      "end": 281.08,
+      "text": "like eager droppings into milk, the thin and wholesome blood: so did it mine; and a most instant tetter bark'd about, most lazar-like, with vile and loathsome crust, all my smooth body."
+    },
+    {
+      "role": 1,
+      "start": 281.08,
+      "end": 294.88,
+      "text": "Thus was I, sleeping, by a brother's hand of life, of crown, of queen, at once dispatch'd: cut off even in the blossoms of my sin,"
+    },
+    {
+      "role": 1,
+      "start": 294.88,
+      "end": 306.33,
+      "text": "unhousel'd, disappointed, unanel'd, no reckoning made, but sent to my account with all my imperfections on my head:"
+    },
+    {
+      "role": 1,
+      "start": 306.33,
+      "end": 319.47,
+      "text": "O, horrible! O, horrible! Most horrible! If thou hast nature in thee, bear it not;"
+    },
+    {
+      "role": 1,
+      "start": 319.47,
+      "end": 332.54,
+      "text": "let not the royal bed of Denmark be a couch for luxury and damned incest. But, howsoever thou pursuest this act, taint not thy mind,"
+    },
+    {
+      "role": 1,
+      "start": 332.54,
+      "end": 346.2,
+      "text": "nor let thy soul contrive against thy mother aught: leave her to heaven and to those thorns that in her bosom lodge, to prick and sting her. Fare thee well at once!"
+    },
+    {
+      "role": 1,
+      "start": 346.2,
+      "end": 364.93,
+      "text": "The glow-worm shows the matin to be near, and 'gins to pale his uneffectual fire: adieu, adieu! Hamlet, remember me."
+    },
+    {
+      "role": 5,
+      "start": 364.93,
+      "end": 366.27,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 366.27,
+      "end": 375.6,
+      "text": "O all you host of heaven! O earth! What else? And shall I couple hell? O, fie!"
+    },
+    {
+      "role": 0,
+      "start": 375.6,
+      "end": 390.04,
+      "text": "Hold, hold, my heart; and you, my sinews, grow not instant old, but bear me stiffly up. Remember thee! Ay, thou poor ghost, while memory holds a seat in this distracted globe."
+    },
+    {
+      "role": 0,
+      "start": 390.04,
+      "end": 403.18,
+      "text": "Remember thee! Yea, from the table of my memory I'll wipe away all trivial fond records, all saws of books, all forms, all pressures past, that youth and observation copied there;"
+    },
+    {
+      "role": 0,
+      "start": 403.18,
+      "end": 414.87,
+      "text": "and thy commandment all alone shall live within the book and volume of my brain, unmix'd with baser matter: yes, by heaven! O most pernicious woman!"
+    },
+    {
+      "role": 0,
+      "start": 414.87,
+      "end": 429.18,
+      "text": "O villain, villain, smiling, damned villain! My tables—meet it is I set it down, that one may smile, and smile, and be a villain; at least I'm sure it may be so in Denmark:"
+    },
+    {
+      "role": 5,
+      "start": 429.18,
+      "end": 430.35,
+      "text": "Writing."
+    },
+    {
+      "role": 0,
+      "start": 430.35,
+      "end": 440.22,
+      "text": "So, uncle, there you are. Now to my word; it is 'Adieu, adieu! Remember me.' I have sworn 't."
+    },
+    {
+      "role": 4,
+      "start": 440.22,
+      "end": 443.2,
+      "text": "My lord, my lord, my lord—"
+    },
+    {
+      "role": 3,
+      "start": 443.2,
+      "end": 444.42,
+      "text": "Lord Hamlet—"
+    },
+    {
+      "role": 2,
+      "start": 444.42,
+      "end": 446.18,
+      "text": "Heaven secure him!"
+    },
+    {
+      "role": 0,
+      "start": 446.18,
+      "end": 447.38,
+      "text": "So be it!"
+    },
+    {
+      "role": 2,
+      "start": 447.38,
+      "end": 449.71,
+      "text": "Hillo, ho, ho, my lord!"
+    },
+    {
+      "role": 0,
+      "start": 449.71,
+      "end": 452.27,
+      "text": "Hillo, ho, ho, boy! Come, bird, come."
+    },
+    {
+      "role": 5,
+      "start": 452.27,
+      "end": 455.61,
+      "text": "Enter Horatio and Marcellus."
+    },
+    {
+      "role": 3,
+      "start": 455.61,
+      "end": 457.72,
+      "text": "How is't, my noble lord?"
+    },
+    {
+      "role": 2,
+      "start": 457.72,
+      "end": 459.41,
+      "text": "What news, my lord?"
+    },
+    {
+      "role": 0,
+      "start": 459.41,
+      "end": 460.98,
+      "text": "O, wonderful!"
+    },
+    {
+      "role": 2,
+      "start": 460.98,
+      "end": 462.79,
+      "text": "Good my lord, tell it."
+    },
+    {
+      "role": 0,
+      "start": 462.79,
+      "end": 464.59,
+      "text": "No; you'll reveal it."
+    },
+    {
+      "role": 2,
+      "start": 464.59,
+      "end": 466.68,
+      "text": "Not I, my lord, by heaven."
+    },
+    {
+      "role": 3,
+      "start": 466.68,
+      "end": 468.18,
+      "text": "Nor I, my lord."
+    },
+    {
+      "role": 0,
+      "start": 468.18,
+      "end": 472.81,
+      "text": "How say you, then; would heart of man once think it? But you'll be secret?"
+    },
+    {
+      "role": 4,
+      "start": 472.81,
+      "end": 474.89,
+      "text": "Ay, by heaven, my lord."
+    },
+    {
+      "role": 0,
+      "start": 474.89,
+      "end": 479.12,
+      "text": "There's ne'er a villain dwelling in all Denmark but he's an arrant knave."
+    },
+    {
+      "role": 2,
+      "start": 479.12,
+      "end": 483.07,
+      "text": "There needs no ghost, my lord, come from the grave to tell us this."
+    },
+    {
+      "role": 0,
+      "start": 483.07,
+      "end": 489.95,
+      "text": "Why, right; you are i' the right; and so, without more circumstance at all, I hold it fit that we shake hands and part:"
+    },
+    {
+      "role": 0,
+      "start": 489.95,
+      "end": 498.68,
+      "text": "you, as your business and desire shall point you; for every man has business and desire, such as it is; and for mine own poor part, look you, I'll go pray."
+    },
+    {
+      "role": 2,
+      "start": 498.68,
+      "end": 501.91,
+      "text": "These are but wild and whirling words, my lord."
+    },
+    {
+      "role": 0,
+      "start": 501.91,
+      "end": 505.91,
+      "text": "I'm sorry they offend you, heartily; yes, 'faith heartily."
+    },
+    {
+      "role": 2,
+      "start": 505.91,
+      "end": 508.06,
+      "text": "There's no offence, my lord."
+    },
+    {
+      "role": 0,
+      "start": 508.06,
+      "end": 516.96,
+      "text": "Yes, by Saint Patrick, but there is, Horatio, and much offence too. Touching this vision here, it is an honest ghost, that let me tell you:"
+    },
+    {
+      "role": 0,
+      "start": 516.96,
+      "end": 528.13,
+      "text": "for your desire to know what is between us, O'ermaster 't as you may. And now, good friends, as you are friends, scholars and soldiers, give me one poor request."
+    },
+    {
+      "role": 2,
+      "start": 528.13,
+      "end": 530.27,
+      "text": "What is't, my lord? We will."
+    },
+    {
+      "role": 0,
+      "start": 530.27,
+      "end": 533.22,
+      "text": "Never make known what you have seen to-night."
+    },
+    {
+      "role": 4,
+      "start": 533.22,
+      "end": 535.17,
+      "text": "My lord, we will not."
+    },
+    {
+      "role": 0,
+      "start": 535.17,
+      "end": 536.58,
+      "text": "Nay, but swear't."
+    },
+    {
+      "role": 2,
+      "start": 536.58,
+      "end": 538.84,
+      "text": "In faith, my lord, not I."
+    },
+    {
+      "role": 3,
+      "start": 538.84,
+      "end": 540.95,
+      "text": "Nor I, my lord, in faith."
+    },
+    {
+      "role": 0,
+      "start": 540.95,
+      "end": 542.43,
+      "text": "Upon my sword."
+    },
+    {
+      "role": 3,
+      "start": 542.43,
+      "end": 545.11,
+      "text": "We have sworn, my lord, already."
+    },
+    {
+      "role": 0,
+      "start": 545.11,
+      "end": 547.45,
+      "text": "Indeed, upon my sword, indeed."
+    },
+    {
+      "role": 1,
+      "start": 547.45,
+      "end": 549.79,
+      "text": "Swear."
+    },
+    {
+      "role": 0,
+      "start": 549.79,
+      "end": 557.97,
+      "text": "Ah, ha, boy! Say'st thou so? Art thou there, truepenny? Come on—you hear this fellow in the cellarage—consent to swear."
+    },
+    {
+      "role": 2,
+      "start": 557.97,
+      "end": 560.07,
+      "text": "Propose the oath, my lord."
+    },
+    {
+      "role": 0,
+      "start": 560.07,
+      "end": 564.57,
+      "text": "Never to speak of this that you have seen, swear by my sword."
+    },
+    {
+      "role": 1,
+      "start": 564.57,
+      "end": 567.12,
+      "text": "Swear."
+    },
+    {
+      "role": 0,
+      "start": 567.12,
+      "end": 578.87,
+      "text": "Hic et ubique? Then we'll shift our ground. Come hither, gentlemen, and lay your hands again upon my sword: never to speak of this that you have heard, swear by my sword."
+    },
+    {
+      "role": 1,
+      "start": 578.87,
+      "end": 581.97,
+      "text": "Swear."
+    },
+    {
+      "role": 0,
+      "start": 581.97,
+      "end": 589.94,
+      "text": "Well said, old mole! Canst work i' the earth so fast? A worthy pioner! Once more remove, good friends."
+    },
+    {
+      "role": 2,
+      "start": 589.94,
+      "end": 594.58,
+      "text": "O day and night, but this is wondrous strange!"
+    },
+    {
+      "role": 0,
+      "start": 594.58,
+      "end": 602.24,
+      "text": "And therefore as a stranger give it welcome. There are more things in heaven and earth, Horatio, than are dreamt of in your philosophy."
+    },
+    {
+      "role": 0,
+      "start": 602.24,
+      "end": 613.94,
+      "text": "But come; here, as before, never, so help you mercy, how strange or odd soe'er I bear myself, as I perchance hereafter shall think meet to put an antic disposition on,"
+    },
+    {
+      "role": 0,
+      "start": 613.94,
+      "end": 628.1,
+      "text": "that you, at such times seeing me, never shall, with arms encumber'd thus, or this headshake, or by pronouncing of some doubtful phrase, as 'Well, well, we know,' or 'We could, an if we would,'"
+    },
+    {
+      "role": 0,
+      "start": 628.1,
+      "end": 642.86,
+      "text": "or 'If we list to speak,' or 'There be, an if they might,' or such ambiguous giving out, to note that you know aught of me: this not to do, so grace and mercy at your most need help you, Swear."
+    },
+    {
+      "role": 1,
+      "start": 642.86,
+      "end": 645.42,
+      "text": "Swear."
+    },
+    {
+      "role": 0,
+      "start": 645.42,
+      "end": 648.57,
+      "text": "Rest, rest, perturbed spirit!"
+    },
+    {
+      "role": 5,
+      "start": 648.57,
+      "end": 650.03,
+      "text": "They swear."
+    },
+    {
+      "role": 0,
+      "start": 650.03,
+      "end": 662.13,
+      "text": "So, gentlemen, with all my love I do commend me to you: and what so poor a man as Hamlet is may do, to express his love and friending to you, God willing, shall not lack."
+    },
+    {
+      "role": 0,
+      "start": 662.13,
+      "end": 675.59,
+      "text": "Let us go in together; and still your fingers on your lips, I pray. The time is out of joint: O cursed spite, that ever I was born to set it right! Nay, come, let's go together."
+    },
+    {
+      "role": 5,
+      "start": 675.59,
+      "end": 677.51,
+      "text": "Exeunt."
+    }
+  ]
+}
