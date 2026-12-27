@@ -28,15 +28,18 @@ struct TheatreCover: View {
 
     private let scene: TheatreScene?
     private let ensemble: [String]?
+    private let fullLength: Bool
 
     init(play: TheatreGallery.Entry) {
         scene = play.scene
         ensemble = Self.ensembles[play.id]
+        fullLength = false
     }
 
-    init(scene: TheatreScene?) {
+    init(scene: TheatreScene?, fullLength: Bool = false) {
         self.scene = scene
         ensemble = nil
+        self.fullLength = fullLength
     }
 
     private func leads(_ scene: TheatreScene) -> [String] {
@@ -58,8 +61,8 @@ struct TheatreCover: View {
         return roles.prefix(5).map { TheatreStagePlayer($0, blocking: blocking) }.filter { $0.image != nil }
     }
 
-    // Positions on a 160 × 90 sheet. Vary the crop with the size of the
-    // ensemble, and overlap sleeves while leaving faces clear.
+    // Positions on a 160 × 90 sheet. The café poster extends the same
+    // composition to 160 × 160 to show both figures down to their shoes.
     private typealias Mark = (x: CGFloat, top: CGFloat, height: CGFloat, depth: Double)
     private func marks(_ count: Int) -> [Mark] {
         switch count {
@@ -95,7 +98,7 @@ struct TheatreCover: View {
             .frame(width: space.size.width, height: space.size.height)
             .clipped()
         }
-        .aspectRatio(16.0 / 9, contentMode: .fit)
+        .aspectRatio(fullLength ? 1 : 16.0 / 9, contentMode: .fit)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(cast.map(\.name).joined(separator: ", "))
     }

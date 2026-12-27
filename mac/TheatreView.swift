@@ -109,21 +109,28 @@ private struct TheatreStage: View {
                     .lineLimit(2).help(scene.title)
             }
             Spacer(minLength: 4)
-            if scene.isCafe, let artwork = rehearsal.artwork {
+            if scene.isCafe {
                 Button {
                     rehearsal.interrupt()
                     showingPoster = true
                 } label: {
-                    Label("View poster", systemImage: "photo")
+                    HStack(spacing: 6) {
+                        Image(systemName: "photo")
+                        if size.width >= 560 { Text("View poster") }
+                    }
                 }
                 .buttonStyle(PillStyle())
+                .accessibilityLabel("View poster")
+                .help("View poster")
                 .disabled(rehearsal.locked)
                 .sheet(isPresented: $showingPoster) {
-                    let height = min(size.height - 144, artwork.size.height)
+                    let width = max(160, min(520, size.width - 80, size.height - 230))
                     VStack(spacing: 16) {
-                        Image(nsImage: artwork).resizable().interpolation(.high).scaledToFit()
-                            .frame(width: height * artwork.size.width / artwork.size.height, height: height)
-                            .accessibilityLabel("Scenes of Café Life poster. A dog and five people, including a seated newspaper reader, drawn in ink and watercolor.")
+                        Text(scene.play).font(.system(size: 24, weight: .semibold)).accessibilityAddTraits(.isHeader)
+                        TheatreCover(scene: scene, fullLength: true)
+                            .frame(width: width)
+                            .accessibilityLabel("Sam in a striped shirt and apron beside Jo in a red checked coat.")
+                        Text(scene.title).font(.system(size: 16, weight: .medium))
                         Button("Done") { showingPoster = false }
                             .buttonStyle(PillStyle(primary: true))
                             .keyboardShortcut(.cancelAction)
@@ -464,7 +471,6 @@ private struct TheatreCredits: View {
                     Divider()
                     if scene.isCafe {
                         Text("Synthetic voices · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
-                        Text("Artwork supplied with the play.")
                     } else {
                         Text("LibriVox recording · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
                         Text(verbatim: recording.sourceRange)

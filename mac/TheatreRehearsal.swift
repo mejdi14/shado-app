@@ -6,7 +6,6 @@ import Combine
     enum Phase { case idle, scene, model, take, requesting, recording, finished }
 
     @Published private(set) var scene: TheatreScene
-    private(set) var artwork: NSImage?
     private(set) var cast: TheatreCast
     let limit = 34
     @Published private(set) var part: String?
@@ -34,7 +33,6 @@ import Combine
         scene = selection.scene
         cast = TheatreCast(selection.scene)
         play = selection.play
-        artwork = TheatreScene.artwork(selection.scene.artworkID)
         index = selection.line
         part = selection.part
         scope = selection.scope
@@ -94,7 +92,6 @@ import Combine
         leave()
         index = 0
         position = 0
-        if scene.artworkID != target.artworkID { artwork = TheatreScene.artwork(target.artworkID) }
         scene = target
         cast = TheatreCast(target)
         savePosition()

@@ -39,11 +39,11 @@ On Mac Home and in the browser library, **Practice progress** shows how many cur
 
 ## Theatre (Mac app)
 
-Choose **Theatre** in the sidebar for 20 full plays, each with a separate recorded two-person excerpt, and one original café scene. The gallery lists titles alphabetically, ignoring “A”, “An” and “The”.
+Choose **Theatre** in the sidebar for 20 full plays, each with a separate recorded two-person excerpt, and one original café scene. The gallery lists titles alphabetically, ignoring “A”, “An” and “The”. Each cover shows the play’s paper cast. Open a play to see the excerpt pair and the leading speakers in each scene.
 
 - **Shakespeare** — *As You Like It*, *Hamlet*, *Julius Caesar*, *Macbeth*, *The Merchant of Venice*, *A Midsummer Night’s Dream*, *Much Ado About Nothing*, *Romeo and Juliet*, *The Tempest* and *Twelfth Night*.
 - **Other playwrights** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
-- **Original comedy** — *Scenes of Café Life*. In **The Regular**, Sam and Jo talk about Jo’s dog and a café regular who does the crossword. Choose **View poster** in the scene to see the full illustration and lettering.
+- **Original comedy** — *Scenes of Café Life*. In **The Regular**, Sam and Jo talk about Jo’s dog and a café regular who does the crossword. Choose **View poster** in the scene to see Sam and Jo in full.
 
 ### Listening and resuming
 
@@ -73,7 +73,7 @@ Scripts, artwork and recordings are bundled for offline rehearsal. Open **Scene 
 
 If a recording is missing, incomplete or doesn’t match the script, the scene is marked **Text only**. Press **Space** to advance one cue at a time, or choose a role to record and replay your own takes. Continuous listening is available for acts and plays with recordings for every scene. Other recorded scenes and excerpts can still be opened separately. Rebuild the app with the complete Theatre files to restore missing content.
 
-*Scenes of Café Life* uses synthetic voices and a supplied poster. The other recordings come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
+*Scenes of Café Life* uses synthetic voices. The other recordings come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 
 ## Voice Training (Mac app)
 
