@@ -1,0 +1,597 @@
+{
+  "id": "asyoulike-4-1",
+  "title": "A Lesson in Wooing",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Jaques",
+    "Rosalind",
+    "Orlando",
+    "Celia"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Elizabeth Klett",
+    "Rosalind Wills",
+    "mb",
+    "Philippa"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.19–00:09:46.81",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 569.62,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.19,
+      "text": "The forest. Enter Rosalind, Celia, and Jaques."
+    },
+    {
+      "role": 1,
+      "start": 4.19,
+      "end": 8.73,
+      "text": "I prithee, pretty youth, let me be better acquainted with thee."
+    },
+    {
+      "role": 2,
+      "start": 8.73,
+      "end": 10.81,
+      "text": "They say you are a melancholy fellow."
+    },
+    {
+      "role": 1,
+      "start": 10.81,
+      "end": 15.17,
+      "text": "I am so; I do love it better than laughing."
+    },
+    {
+      "role": 2,
+      "start": 15.17,
+      "end": 21.79,
+      "text": "Those that are in extremity of either are abominable fellows and betray themselves to every modern censure worse than drunkards."
+    },
+    {
+      "role": 1,
+      "start": 21.79,
+      "end": 25.01,
+      "text": "Why, 'tis good to be sad and say nothing."
+    },
+    {
+      "role": 2,
+      "start": 25.01,
+      "end": 27.37,
+      "text": "Why then, 'tis good to be a post."
+    },
+    {
+      "role": 1,
+      "start": 27.37,
+      "end": 48.25,
+      "text": "I have neither the scholar's melancholy, which is emulation, nor the musician's, which is fantastical, nor the courtier's, which is proud, nor the soldier's, which is ambitious, nor the lawyer's, which is politic, nor the lady's, which is nice, nor the lover's, which is all these:"
+    },
+    {
+      "role": 1,
+      "start": 48.25,
+      "end": 64.46,
+      "text": "but it is a melancholy of mine own, compounded of many simples, extracted from many objects, and indeed the sundry's contemplation of my travels, in which my often rumination wraps me m a most humorous sadness."
+    },
+    {
+      "role": 2,
+      "start": 64.46,
+      "end": 76.21,
+      "text": "A traveller! By my faith, you have great reason to be sad: I fear you have sold your own lands to see other men's; then, to have seen much and to have nothing, is to have rich eyes and poor hands."
+    },
+    {
+      "role": 1,
+      "start": 76.21,
+      "end": 79.12,
+      "text": "Yes, I have gained my experience."
+    },
+    {
+      "role": 2,
+      "start": 79.12,
+      "end": 87.18,
+      "text": "And your experience makes you sad: I had rather have a fool to make me merry than experience to make me sad; and to travel for it too!"
+    },
+    {
+      "role": 0,
+      "start": 87.18,
+      "end": 88.91,
+      "text": "Enter Orlando."
+    },
+    {
+      "role": 3,
+      "start": 88.91,
+      "end": 91.49,
+      "text": "Good day and happiness, dear Rosalind!"
+    },
+    {
+      "role": 1,
+      "start": 91.49,
+      "end": 95.23,
+      "text": "Nay, then, God be wi' you, an you talk in blank verse."
+    },
+    {
+      "role": 0,
+      "start": 95.23,
+      "end": 96.31,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 96.31,
+      "end": 110.33,
+      "text": "Farewell, Monsieur Traveller: look you lisp and wear strange suits, disable all the benefits of your own country, be out of love with your nativity and almost chide God for making you that countenance you are, or I will scarce think you have swam in a gondola."
+    },
+    {
+      "role": 2,
+      "start": 110.33,
+      "end": 118.09,
+      "text": "Why, how now, Orlando! where have you been all this while? You a lover! An you serve me such another trick, never come in my sight more."
+    },
+    {
+      "role": 3,
+      "start": 118.09,
+      "end": 121.45,
+      "text": "My fair Rosalind, I come within an hour of my promise."
+    },
+    {
+      "role": 2,
+      "start": 121.45,
+      "end": 135.92,
+      "text": "Break an hour's promise in love! He that will divide a minute into a thousand parts and break but a part of the thousandth part of a minute in the affairs of love, it may be said of him that Cupid hath clapped him o' the shoulder, but I'll warrant him heart-whole."
+    },
+    {
+      "role": 3,
+      "start": 135.92,
+      "end": 138.22,
+      "text": "Pardon me, dear Rosalind."
+    },
+    {
+      "role": 2,
+      "start": 138.22,
+      "end": 143.19,
+      "text": "Nay, an you be so tardy, come no more in my sight: I had as lief be wooed of a snail."
+    },
+    {
+      "role": 3,
+      "start": 143.19,
+      "end": 144.55,
+      "text": "Of a snail?"
+    },
+    {
+      "role": 2,
+      "start": 144.55,
+      "end": 154.65,
+      "text": "Ay, of a snail; for though he comes slowly, he carries his house on his head; a better jointure, I think, than you make a woman: besides he brings his destiny with him."
+    },
+    {
+      "role": 3,
+      "start": 154.65,
+      "end": 155.81,
+      "text": "What's that?"
+    },
+    {
+      "role": 2,
+      "start": 155.81,
+      "end": 164.95,
+      "text": "Why, horns, which such as you are fain to be beholding to your wives for: but he comes armed in his fortune and prevents the slander of his wife."
+    },
+    {
+      "role": 3,
+      "start": 164.95,
+      "end": 169.57,
+      "text": "Virtue is no horn-maker; and my Rosalind is virtuous."
+    },
+    {
+      "role": 2,
+      "start": 169.57,
+      "end": 171.47,
+      "text": "And I am your Rosalind."
+    },
+    {
+      "role": 4,
+      "start": 171.47,
+      "end": 175.95,
+      "text": "It pleases him to call you so; but he hath a Rosalind of a better leer than you."
+    },
+    {
+      "role": 2,
+      "start": 175.95,
+      "end": 186.5,
+      "text": "Come, woo me, woo me, for now I am in a holiday humour and like enough to consent. What would you say to me now, an I were your very very Rosalind?"
+    },
+    {
+      "role": 3,
+      "start": 186.5,
+      "end": 188.4,
+      "text": "I would kiss before I spoke."
+    },
+    {
+      "role": 2,
+      "start": 188.4,
+      "end": 203.5,
+      "text": "Nay, you were better speak first, and when you were gravelled for lack of matter, you might take occasion to kiss. Very good orators, when they are out, they will spit; and for lovers lacking--God warn us!--matter, the cleanliest shift is to kiss."
+    },
+    {
+      "role": 3,
+      "start": 203.5,
+      "end": 205.99,
+      "text": "How if the kiss be denied?"
+    },
+    {
+      "role": 2,
+      "start": 205.99,
+      "end": 208.9,
+      "text": "Then she puts you to entreaty, and there begins new matter."
+    },
+    {
+      "role": 3,
+      "start": 208.9,
+      "end": 212.53,
+      "text": "Who could be out, being before his beloved mistress?"
+    },
+    {
+      "role": 2,
+      "start": 212.53,
+      "end": 217.75,
+      "text": "Marry, that should you, if I were your mistress, or I should think my honesty ranker than my wit."
+    },
+    {
+      "role": 3,
+      "start": 217.75,
+      "end": 219.31,
+      "text": "What, of my suit?"
+    },
+    {
+      "role": 2,
+      "start": 219.31,
+      "end": 224.97,
+      "text": "Not out of your apparel, and yet out of your suit. Am not I your Rosalind?"
+    },
+    {
+      "role": 3,
+      "start": 224.97,
+      "end": 229.77,
+      "text": "I take some joy to say you are, because I would be talking of her."
+    },
+    {
+      "role": 2,
+      "start": 229.77,
+      "end": 234.33,
+      "text": "Well in her person I say I will not have you."
+    },
+    {
+      "role": 3,
+      "start": 234.33,
+      "end": 237.37,
+      "text": "Then in mine own person I die."
+    },
+    {
+      "role": 2,
+      "start": 237.37,
+      "end": 248.57,
+      "text": "No, faith, die by attorney. The poor world is almost six thousand years old, and in all this time there was not any man died in his own person, videlicit, in a love-cause."
+    },
+    {
+      "role": 2,
+      "start": 248.57,
+      "end": 261.57,
+      "text": "Troilus had his brains dashed out with a Grecian club; yet he did what he could to die before, and he is one of the patterns of love. Leander, he would have lived many a fair year, though Hero had turned nun, if it had not been for a hot midsummer night;"
+    },
+    {
+      "role": 2,
+      "start": 261.57,
+      "end": 278.85,
+      "text": "for, good youth, he went but forth to wash him in the Hellespont and being taken with the cramp was drowned and the foolish coroners of that age found it was 'Hero of Sestos.' But these are all lies: men have died from time to time and worms have eaten them, but not for love."
+    },
+    {
+      "role": 3,
+      "start": 278.85,
+      "end": 285.25,
+      "text": "I would not have my right Rosalind of this mind, for, I protest, her frown might kill me."
+    },
+    {
+      "role": 2,
+      "start": 285.25,
+      "end": 295.61,
+      "text": "By this hand, it will not kill a fly. But come, now I will be your Rosalind in a more coming-on disposition, and ask me what you will. I will grant it."
+    },
+    {
+      "role": 3,
+      "start": 295.61,
+      "end": 297.69,
+      "text": "Then love me, Rosalind."
+    },
+    {
+      "role": 2,
+      "start": 297.69,
+      "end": 301.41,
+      "text": "Yes, faith, will I, Fridays and Saturdays and all."
+    },
+    {
+      "role": 3,
+      "start": 301.41,
+      "end": 303.02,
+      "text": "And wilt thou have me?"
+    },
+    {
+      "role": 2,
+      "start": 303.02,
+      "end": 305.14,
+      "text": "Ay, and twenty such."
+    },
+    {
+      "role": 3,
+      "start": 305.14,
+      "end": 306.46,
+      "text": "What sayest thou?"
+    },
+    {
+      "role": 2,
+      "start": 306.46,
+      "end": 307.57,
+      "text": "Are you not good?"
+    },
+    {
+      "role": 3,
+      "start": 307.57,
+      "end": 308.75,
+      "text": "I hope so."
+    },
+    {
+      "role": 2,
+      "start": 308.75,
+      "end": 316.88,
+      "text": "Why then, can one desire too much of a good thing? Come, sister, you shall be the priest and marry us. Give me your hand, Orlando. What do you say, sister?"
+    },
+    {
+      "role": 3,
+      "start": 316.88,
+      "end": 318.76,
+      "text": "Pray thee, marry us."
+    },
+    {
+      "role": 4,
+      "start": 318.76,
+      "end": 320.75,
+      "text": "I cannot say the words."
+    },
+    {
+      "role": 2,
+      "start": 320.75,
+      "end": 323.84,
+      "text": "You must begin, 'Will you, Orlando--'"
+    },
+    {
+      "role": 4,
+      "start": 323.84,
+      "end": 328.52,
+      "text": "Go to. Will you, Orlando, have to wife this Rosalind?"
+    },
+    {
+      "role": 3,
+      "start": 328.52,
+      "end": 329.93,
+      "text": "I will."
+    },
+    {
+      "role": 2,
+      "start": 329.93,
+      "end": 331.1,
+      "text": "Ay, but when?"
+    },
+    {
+      "role": 3,
+      "start": 331.1,
+      "end": 333.37,
+      "text": "Why now; as fast as she can marry us."
+    },
+    {
+      "role": 2,
+      "start": 333.37,
+      "end": 336.58,
+      "text": "Then you must say 'I take thee, Rosalind, for wife.'"
+    },
+    {
+      "role": 3,
+      "start": 336.58,
+      "end": 341.19,
+      "text": "I take thee, Rosalind, for wife."
+    },
+    {
+      "role": 2,
+      "start": 341.19,
+      "end": 350.47,
+      "text": "I might ask you for your commission; but I do take thee, Orlando, for my husband: there's a girl goes before the priest; and certainly a woman's thought runs before her actions."
+    },
+    {
+      "role": 3,
+      "start": 350.47,
+      "end": 353.67,
+      "text": "So do all thoughts; they are winged."
+    },
+    {
+      "role": 2,
+      "start": 353.67,
+      "end": 358.39,
+      "text": "Now tell me how long you would have her after you have possessed her."
+    },
+    {
+      "role": 3,
+      "start": 358.39,
+      "end": 361.1,
+      "text": "For ever and a day."
+    },
+    {
+      "role": 2,
+      "start": 361.1,
+      "end": 375.07,
+      "text": "Say 'a day,' without the 'ever.' No, no, Orlando; men are April when they woo, December when they wed: maids are May when they are maids, but the sky changes when they are wives."
+    },
+    {
+      "role": 2,
+      "start": 375.07,
+      "end": 386.79,
+      "text": "I will be more jealous of thee than a Barbary cock-pigeon over his hen, more clamorous than a parrot against rain, more new-fangled than an ape, more giddy in my desires than a monkey:"
+    },
+    {
+      "role": 2,
+      "start": 386.79,
+      "end": 397.03,
+      "text": "I will weep for nothing, like Diana in the fountain, and I will do that when you are disposed to be merry; I will laugh like a hyen, and that when thou art inclined to sleep."
+    },
+    {
+      "role": 3,
+      "start": 397.03,
+      "end": 399.35,
+      "text": "But will my Rosalind do so?"
+    },
+    {
+      "role": 2,
+      "start": 399.35,
+      "end": 401.77,
+      "text": "By my life, she will do as I do."
+    },
+    {
+      "role": 3,
+      "start": 401.77,
+      "end": 403.75,
+      "text": "O, but she is wise."
+    },
+    {
+      "role": 2,
+      "start": 403.75,
+      "end": 415.29,
+      "text": "Or else she could not have the wit to do this: the wiser, the waywarder: make the doors upon a woman's wit and it will out at the casement; shut that and 'twill out at the key-hole; stop that, 'twill fly with the smoke out at the chimney."
+    },
+    {
+      "role": 3,
+      "start": 415.29,
+      "end": 420.05,
+      "text": "A man that had a wife with such a wit, he might say 'Wit, whither wilt?'"
+    },
+    {
+      "role": 2,
+      "start": 420.05,
+      "end": 425.11,
+      "text": "Nay, you might keep that cheque for it till you met your wife's wit going to your neighbour's bed."
+    },
+    {
+      "role": 3,
+      "start": 425.11,
+      "end": 428.29,
+      "text": "And what wit could wit have to excuse that?"
+    },
+    {
+      "role": 2,
+      "start": 428.29,
+      "end": 442.13,
+      "text": "Marry, to say she came to seek you there. You shall never take her without her answer, unless you take her without her tongue. O, that woman that cannot make her fault her husband's occasion, let her never nurse her child herself, for she will breed it like a fool!"
+    },
+    {
+      "role": 3,
+      "start": 442.13,
+      "end": 445.42,
+      "text": "For these two hours, Rosalind, I will leave thee."
+    },
+    {
+      "role": 2,
+      "start": 445.42,
+      "end": 449.19,
+      "text": "Alas! dear love, I cannot lack thee two hours."
+    },
+    {
+      "role": 3,
+      "start": 449.19,
+      "end": 454.25,
+      "text": "I must attend the duke at dinner: by two o'clock I will be with thee again."
+    },
+    {
+      "role": 2,
+      "start": 454.25,
+      "end": 468.07,
+      "text": "Ay, go your ways, go your ways; I knew what you would prove: my friends told me as much, and I thought no less: that flattering tongue of yours won me: 'tis but one cast away, and so, come, death! Two o'clock is your hour?"
+    },
+    {
+      "role": 3,
+      "start": 468.07,
+      "end": 470.22,
+      "text": "Ay, sweet Rosalind."
+    },
+    {
+      "role": 2,
+      "start": 470.22,
+      "end": 482.06,
+      "text": "By my troth, and in good earnest, and so God mend me, and by all pretty oaths that are not dangerous, if you break one jot of your promise or come one minute behind your hour,"
+    },
+    {
+      "role": 2,
+      "start": 482.06,
+      "end": 498.91,
+      "text": "I will think you the most pathetical break-promise and the most hollow lover and the most unworthy of her you call Rosalind that may be chosen out of the gross band of the unfaithful: therefore beware my censure and keep your promise."
+    },
+    {
+      "role": 3,
+      "start": 498.91,
+      "end": 504.07,
+      "text": "With no less religion than if thou wert indeed my Rosalind: so adieu."
+    },
+    {
+      "role": 2,
+      "start": 504.07,
+      "end": 510.36,
+      "text": "Well, Time is the old justice that examines all such offenders, and let Time try: adieu."
+    },
+    {
+      "role": 0,
+      "start": 510.36,
+      "end": 512.34,
+      "text": "Exit Orlando."
+    },
+    {
+      "role": 4,
+      "start": 512.34,
+      "end": 523.71,
+      "text": "You have simply misused our sex in your love-prate: we must have your doublet and hose plucked over your head, and show the world what the bird hath done to her own nest."
+    },
+    {
+      "role": 2,
+      "start": 523.71,
+      "end": 537.55,
+      "text": "O coz, coz, coz, my pretty little coz, that thou didst know how many fathom deep I am in love! But it cannot be sounded: my affection hath an unknown bottom, like the bay of Portugal."
+    },
+    {
+      "role": 4,
+      "start": 537.55,
+      "end": 542.89,
+      "text": "Or rather, bottomless, that as fast as you pour affection in, it runs out."
+    },
+    {
+      "role": 2,
+      "start": 542.89,
+      "end": 559.07,
+      "text": "No, that same wicked bastard of Venus that was begot of thought, conceived of spleen and born of madness, that blind rascally boy that abuses every one's eyes because his own are out, let him be judge how deep I am in love."
+    },
+    {
+      "role": 2,
+      "start": 559.07,
+      "end": 566.25,
+      "text": "I'll tell thee, Aliena, I cannot be out of the sight of Orlando: I'll go find a shadow and sigh till he come."
+    },
+    {
+      "role": 4,
+      "start": 566.25,
+      "end": 567.95,
+      "text": "And I'll sleep."
+    },
+    {
+      "role": 0,
+      "start": 567.95,
+      "end": 569.62,
+      "text": "Exeunt."
+    }
+  ]
+}

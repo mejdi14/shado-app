@@ -1,0 +1,1069 @@
+{
+  "id": "asyoulike-3-2",
+  "title": "Verses on the Trees",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Orlando",
+    "Corin",
+    "Touchstone",
+    "Rosalind",
+    "Celia",
+    "Jaques"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "mb",
+    "Sibella Denton",
+    "Mark F. Smith",
+    "Rosalind Wills",
+    "Philippa",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:12.92–00:20:54.64",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 1181.72,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.66,
+      "text": "The forest. Enter Orlando, with a paper."
+    },
+    {
+      "role": 1,
+      "start": 3.66,
+      "end": 17.42,
+      "text": "Hang there, my verse, in witness of my love: And thou, thrice-crowned queen of night, survey With thy chaste eye, from thy pale sphere above, Thy huntress' name that my full life doth sway."
+    },
+    {
+      "role": 1,
+      "start": 17.42,
+      "end": 38.06,
+      "text": "O Rosalind! these trees shall be my books And in their barks my thoughts I'll character; That every eye which in this forest looks Shall see thy virtue witness'd every where. Run, run, Orlando; carve on every tree The fair, the chaste and unexpressive she."
+    },
+    {
+      "role": 0,
+      "start": 38.06,
+      "end": 41.82,
+      "text": "Exit. Enter Corin and Touchstone."
+    },
+    {
+      "role": 2,
+      "start": 41.82,
+      "end": 45.45,
+      "text": "And how like you this shepherd's life, Master Touchstone?"
+    },
+    {
+      "role": 3,
+      "start": 45.45,
+      "end": 61.64,
+      "text": "Truly, shepherd, in respect of itself, it is a good life, but in respect that it is a shepherd's life, it is naught. In respect that it is solitary, I like it very well; but in respect that it is private, it is a very vile life."
+    },
+    {
+      "role": 3,
+      "start": 61.64,
+      "end": 70.47,
+      "text": "Now, in respect it is in the fields, it pleaseth me well; but in respect it is not in the court, it is tedious."
+    },
+    {
+      "role": 3,
+      "start": 70.47,
+      "end": 83.04,
+      "text": "As is it a spare life, look you, it fits my humour well; but as there is no more plenty in it, it goes much against my stomach. Hast any philosophy in thee, shepherd?"
+    },
+    {
+      "role": 2,
+      "start": 83.04,
+      "end": 95.18,
+      "text": "No more but that I know the more one sickens the worse at ease he is; and that he that wants money, means and content is without three good friends; that the property of rain is to wet and fire to burn;"
+    },
+    {
+      "role": 2,
+      "start": 95.18,
+      "end": 107.36,
+      "text": "that good pasture makes fat sheep, and that a great cause of the night is lack of the sun; that he that hath learned no wit by nature nor art may complain of good breeding or comes of a very dull kindred."
+    },
+    {
+      "role": 3,
+      "start": 107.36,
+      "end": 111.99,
+      "text": "Such a one is a natural philosopher. Wast ever in court, shepherd?"
+    },
+    {
+      "role": 2,
+      "start": 111.99,
+      "end": 113.31,
+      "text": "No, truly."
+    },
+    {
+      "role": 3,
+      "start": 113.31,
+      "end": 115.19,
+      "text": "Then thou art damned."
+    },
+    {
+      "role": 2,
+      "start": 115.19,
+      "end": 116.76,
+      "text": "Nay, I hope."
+    },
+    {
+      "role": 3,
+      "start": 116.76,
+      "end": 121.88,
+      "text": "Truly, thou art damned like an ill-roasted egg, all on one side."
+    },
+    {
+      "role": 2,
+      "start": 121.88,
+      "end": 124.4,
+      "text": "For not being at court? Your reason."
+    },
+    {
+      "role": 3,
+      "start": 124.4,
+      "end": 140.49,
+      "text": "Why, if thou never wast at court, thou never sawest good manners; if thou never sawest good manners, then thy manners must be wicked; and wickedness is sin, and sin is damnation. Thou art in a parlous state, shepherd."
+    },
+    {
+      "role": 2,
+      "start": 140.49,
+      "end": 156.9,
+      "text": "Not a whit, Touchstone: those that are good manners at the court are as ridiculous in the country as the behavior of the country is most mockable at the court. You told me you salute not at the court, but you kiss your hands: that courtesy would be uncleanly, if courtiers were shepherds."
+    },
+    {
+      "role": 3,
+      "start": 156.9,
+      "end": 160.56,
+      "text": "Instance, briefly; come, instance."
+    },
+    {
+      "role": 2,
+      "start": 160.56,
+      "end": 164.94,
+      "text": "Why, we are still handling our ewes, and their fells, you know, are greasy."
+    },
+    {
+      "role": 3,
+      "start": 164.94,
+      "end": 178.18,
+      "text": "Why, do not your courtier's hands sweat? and is not the grease of a mutton as wholesome as the sweat of a man? Shallow, shallow. A better instance, I say; come."
+    },
+    {
+      "role": 2,
+      "start": 178.18,
+      "end": 180.4,
+      "text": "Besides, our hands are hard."
+    },
+    {
+      "role": 3,
+      "start": 180.4,
+      "end": 187.22,
+      "text": "Your lips will feel them the sooner. Shallow again. A more sounder instance, come."
+    },
+    {
+      "role": 2,
+      "start": 187.22,
+      "end": 194.96,
+      "text": "And they are often tarred over with the surgery of our sheep: and would you have us kiss tar? The courtier's hands are perfumed with civet."
+    },
+    {
+      "role": 3,
+      "start": 194.96,
+      "end": 211.85,
+      "text": "Most shallow man! thou worms-meat, in respect of a good piece of flesh indeed! Learn of the wise, and perpend: civet is of a baser birth than tar, the very uncleanly flux of a cat. Mend the instance, shepherd."
+    },
+    {
+      "role": 2,
+      "start": 211.85,
+      "end": 214.86,
+      "text": "You have too courtly a wit for me: I'll rest."
+    },
+    {
+      "role": 3,
+      "start": 214.86,
+      "end": 223.48,
+      "text": "Wilt thou rest damned? God help thee, shallow man! God make incision in thee! thou art raw."
+    },
+    {
+      "role": 2,
+      "start": 223.48,
+      "end": 239.26,
+      "text": "Sir, I am a true labourer: I earn that I eat, get that I wear, owe no man hate, envy no man's happiness, glad of other men's good, content with my harm, and the greatest of my pride is to see my ewes graze and my lambs suck."
+    },
+    {
+      "role": 3,
+      "start": 239.26,
+      "end": 257.58,
+      "text": "That is another simple sin in you, to bring the ewes and the rams together and to offer to get your living by the copulation of cattle; to be bawd to a bell-wether, and to betray a she-lamb of a twelvemonth to a crooked-pated, old, cuckoldly ram, out of all reasonable match."
+    },
+    {
+      "role": 3,
+      "start": 257.58,
+      "end": 266.34,
+      "text": "If thou beest not damned for this, the devil himself will have no shepherds; I cannot see else how thou shouldst 'scape."
+    },
+    {
+      "role": 2,
+      "start": 266.34,
+      "end": 270.27,
+      "text": "Here comes young Master Ganymede, my new mistress's brother."
+    },
+    {
+      "role": 0,
+      "start": 270.27,
+      "end": 273.21,
+      "text": "Enter Rosalind, with a paper, reading."
+    },
+    {
+      "role": 4,
+      "start": 273.21,
+      "end": 297.72,
+      "text": "From the east to western Ind, No jewel is like Rosalind. Her worth, being mounted on the wind, Through all the world bears Rosalind. All the pictures fairest lined Are but black to Rosalind. Let no fair be kept in mind But the fair of Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 297.72,
+      "end": 306.32,
+      "text": "I'll rhyme you so eight years together, dinners and suppers and sleeping-hours excepted: it is the right butter-women's rank to market."
+    },
+    {
+      "role": 4,
+      "start": 306.32,
+      "end": 307.78,
+      "text": "Out, fool!"
+    },
+    {
+      "role": 3,
+      "start": 307.78,
+      "end": 327.22,
+      "text": "For a taste: If a hart do lack a hind, Let him seek out Rosalind. If the cat will after kind, So be sure will Rosalind. Winter garments must be lined, So must slender Rosalind. They that reap must sheaf and bind; Then to cart with Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 327.22,
+      "end": 342.53,
+      "text": "Sweetest nut hath sourest rind, Such a nut is Rosalind. He that sweetest rose will find Must find love's prick and Rosalind. This is the very false gallop of verses: why do you infect yourself with them?"
+    },
+    {
+      "role": 4,
+      "start": 342.53,
+      "end": 346.61,
+      "text": "Peace, you dull fool! I found them on a tree."
+    },
+    {
+      "role": 3,
+      "start": 346.61,
+      "end": 349.57,
+      "text": "Truly, the tree yields bad fruit."
+    },
+    {
+      "role": 4,
+      "start": 349.57,
+      "end": 358.9,
+      "text": "I'll graff it with you, and then I shall graff it with a medlar: then it will be the earliest fruit i' the country; for you'll be rotten ere you be half ripe, and that's the right virtue of the medlar."
+    },
+    {
+      "role": 3,
+      "start": 358.9,
+      "end": 363.72,
+      "text": "You have said; but whether wisely or no, let the forest judge."
+    },
+    {
+      "role": 0,
+      "start": 363.72,
+      "end": 366.16,
+      "text": "Enter Celia, with a writing."
+    },
+    {
+      "role": 4,
+      "start": 366.16,
+      "end": 369.4,
+      "text": "Peace! Here comes my sister, reading: stand aside."
+    },
+    {
+      "role": 0,
+      "start": 369.4,
+      "end": 370.79,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 370.79,
+      "end": 392.73,
+      "text": "Why should this a desert be? For it is unpeopled? No: Tongues I'll hang on every tree, That shall civil sayings show: Some, how brief the life of man Runs his erring pilgrimage, That the stretching of a span Buckles in his sum of age;"
+    },
+    {
+      "role": 5,
+      "start": 392.73,
+      "end": 412.84,
+      "text": "Some, of violated vows 'Twixt the souls of friend and friend: But upon the fairest boughs, Or at every sentence end, Will I Rosalinda write, Teaching all that read to know The quintessence of every sprite Heaven would in little show."
+    },
+    {
+      "role": 5,
+      "start": 412.84,
+      "end": 434.7,
+      "text": "Therefore Heaven Nature charged That one body should be fill'd With all graces wide-enlarged: Nature presently distill'd Helen's cheek, but not her heart, Cleopatra's majesty, Atalanta's better part, Sad Lucretia's modesty."
+    },
+    {
+      "role": 5,
+      "start": 434.7,
+      "end": 455.42,
+      "text": "Thus Rosalind of many parts By heavenly synod was devised, Of many faces, eyes and hearts, To have the touches dearest prized. Heaven would that she these gifts should have, And I to live and die her slave."
+    },
+    {
+      "role": 4,
+      "start": 455.42,
+      "end": 465.16,
+      "text": "O most gentle pulpiter! what tedious homily of love have you wearied your parishioners withal, and never cried 'Have patience, good people!'"
+    },
+    {
+      "role": 5,
+      "start": 465.16,
+      "end": 470.62,
+      "text": "How now! back, friends! Shepherd, go off a little. Go with him, sirrah."
+    },
+    {
+      "role": 3,
+      "start": 470.62,
+      "end": 478.01,
+      "text": "Come, shepherd, let us make an honourable retreat; though not with bag and baggage, yet with scrip and scrippage."
+    },
+    {
+      "role": 0,
+      "start": 478.01,
+      "end": 480.58,
+      "text": "Exeunt Corin and Touchstone."
+    },
+    {
+      "role": 5,
+      "start": 480.58,
+      "end": 482.88,
+      "text": "Didst thou hear these verses?"
+    },
+    {
+      "role": 4,
+      "start": 482.88,
+      "end": 488.54,
+      "text": "O, yes, I heard them all, and more too; for some of them had in them more feet than the verses would bear."
+    },
+    {
+      "role": 5,
+      "start": 488.54,
+      "end": 491.39,
+      "text": "That's no matter: the feet might bear the verses."
+    },
+    {
+      "role": 4,
+      "start": 491.39,
+      "end": 498.78,
+      "text": "Ay, but the feet were lame and could not bear themselves without the verse and therefore stood lamely in the verse."
+    },
+    {
+      "role": 5,
+      "start": 498.78,
+      "end": 504.39,
+      "text": "But didst thou hear without wondering how thy name should be hanged and carved upon these trees?"
+    },
+    {
+      "role": 4,
+      "start": 504.39,
+      "end": 516.05,
+      "text": "I was seven of the nine days out of the wonder before you came; for look here what I found on a palm-tree. I was never so be-rhymed since Pythagoras' time, that I was an Irish rat, which I can hardly remember."
+    },
+    {
+      "role": 5,
+      "start": 516.05,
+      "end": 518.13,
+      "text": "Trow you who hath done this?"
+    },
+    {
+      "role": 4,
+      "start": 518.13,
+      "end": 520.54,
+      "text": "Is it a man?"
+    },
+    {
+      "role": 5,
+      "start": 520.54,
+      "end": 525.37,
+      "text": "And a chain, that you once wore, about his neck. Change you colour?"
+    },
+    {
+      "role": 4,
+      "start": 525.37,
+      "end": 526.64,
+      "text": "I prithee, who?"
+    },
+    {
+      "role": 5,
+      "start": 526.64,
+      "end": 534.78,
+      "text": "O Lord, Lord! it is a hard matter for friends to meet; but mountains may be removed with earthquakes and so encounter."
+    },
+    {
+      "role": 4,
+      "start": 534.78,
+      "end": 536.18,
+      "text": "Nay, but who is it?"
+    },
+    {
+      "role": 5,
+      "start": 536.18,
+      "end": 537.75,
+      "text": "Is it possible?"
+    },
+    {
+      "role": 4,
+      "start": 537.75,
+      "end": 542.75,
+      "text": "Nay, I prithee now with most petitionary vehemence, tell me who it is."
+    },
+    {
+      "role": 5,
+      "start": 542.75,
+      "end": 551.35,
+      "text": "O wonderful, wonderful, and most wonderful wonderful! and yet again wonderful, and after that, out of all hooping!"
+    },
+    {
+      "role": 4,
+      "start": 551.35,
+      "end": 565.39,
+      "text": "Good my complexion! dost thou think, though I am caparisoned like a man, I have a doublet and hose in my disposition? One inch of delay more is a South-sea of discovery; I prithee, tell me who is it quickly, and speak apace."
+    },
+    {
+      "role": 4,
+      "start": 565.39,
+      "end": 579.36,
+      "text": "I would thou couldst stammer, that thou mightst pour this concealed man out of thy mouth, as wine comes out of a narrow-mouthed bottle, either too much at once, or none at all. I prithee, take the cork out of thy mouth that may drink thy tidings."
+    },
+    {
+      "role": 5,
+      "start": 579.36,
+      "end": 582.08,
+      "text": "So you may put a man in your belly."
+    },
+    {
+      "role": 4,
+      "start": 582.08,
+      "end": 587.84,
+      "text": "Is he of God's making? What manner of man? Is his head worth a hat, or his chin worth a beard?"
+    },
+    {
+      "role": 5,
+      "start": 587.84,
+      "end": 590.31,
+      "text": "Nay, he hath but a little beard."
+    },
+    {
+      "role": 4,
+      "start": 590.31,
+      "end": 597.92,
+      "text": "Why, God will send more, if the man will be thankful: let me stay the growth of his beard, if thou delay me not the knowledge of his chin."
+    },
+    {
+      "role": 5,
+      "start": 597.92,
+      "end": 603.78,
+      "text": "It is young Orlando, that tripped up the wrestler's heels and your heart both in an instant."
+    },
+    {
+      "role": 4,
+      "start": 603.78,
+      "end": 608.39,
+      "text": "Nay, but the devil take mocking: speak, sad brow and true maid."
+    },
+    {
+      "role": 5,
+      "start": 608.39,
+      "end": 611.2,
+      "text": "I' faith, coz, 'tis he."
+    },
+    {
+      "role": 4,
+      "start": 611.2,
+      "end": 612.78,
+      "text": "Orlando?"
+    },
+    {
+      "role": 5,
+      "start": 612.78,
+      "end": 614.72,
+      "text": "Orlando."
+    },
+    {
+      "role": 4,
+      "start": 614.72,
+      "end": 624.52,
+      "text": "Alas the day! what shall I do with my doublet and hose? What did he when thou sawest him? What said he? How looked he? Wherein went he?"
+    },
+    {
+      "role": 4,
+      "start": 624.52,
+      "end": 631.04,
+      "text": "What makes him here? Did he ask for me? Where remains he? How parted he with thee? and when shalt thou see him again? Answer me in one word."
+    },
+    {
+      "role": 5,
+      "start": 631.04,
+      "end": 642.28,
+      "text": "You must borrow me Gargantua's mouth first: 'tis a word too great for any mouth of this age's size. To say ay and no to these particulars is more than to answer in a catechism."
+    },
+    {
+      "role": 4,
+      "start": 642.28,
+      "end": 648.7,
+      "text": "But doth he know that I am in this forest and in man's apparel? Looks he as freshly as he did the day he wrestled?"
+    },
+    {
+      "role": 5,
+      "start": 648.7,
+      "end": 662.3,
+      "text": "It is as easy to count atomies as to resolve the propositions of a lover; but take a taste of my finding him, and relish it with good observance. I found him under a tree, like a dropped acorn."
+    },
+    {
+      "role": 4,
+      "start": 662.3,
+      "end": 666.83,
+      "text": "It may well be called Jove's tree, when it drops forth such fruit."
+    },
+    {
+      "role": 5,
+      "start": 666.83,
+      "end": 669.13,
+      "text": "Give me audience, good madam."
+    },
+    {
+      "role": 4,
+      "start": 669.13,
+      "end": 670.04,
+      "text": "Proceed."
+    },
+    {
+      "role": 5,
+      "start": 670.04,
+      "end": 674.52,
+      "text": "There lay he, stretched along, like a wounded knight."
+    },
+    {
+      "role": 4,
+      "start": 674.52,
+      "end": 678.09,
+      "text": "Though it be pity to see such a sight, it well becomes the ground."
+    },
+    {
+      "role": 5,
+      "start": 678.09,
+      "end": 684.54,
+      "text": "Cry 'holla' to thy tongue, I prithee; it curvets unseasonably. He was furnished like a hunter."
+    },
+    {
+      "role": 4,
+      "start": 684.54,
+      "end": 688.72,
+      "text": "O, ominous! he comes to kill my heart."
+    },
+    {
+      "role": 5,
+      "start": 688.72,
+      "end": 693.41,
+      "text": "I would sing my song without a burden: thou bringest me out of tune."
+    },
+    {
+      "role": 4,
+      "start": 693.41,
+      "end": 698.68,
+      "text": "Do you not know I am a woman? when I think, I must speak. Sweet, say on."
+    },
+    {
+      "role": 5,
+      "start": 698.68,
+      "end": 703.34,
+      "text": "You bring me out. Soft! comes he not here?"
+    },
+    {
+      "role": 0,
+      "start": 703.34,
+      "end": 705.71,
+      "text": "Enter Orlando and Jaques."
+    },
+    {
+      "role": 4,
+      "start": 705.71,
+      "end": 708.62,
+      "text": "'Tis he: slink by, and note him."
+    },
+    {
+      "role": 6,
+      "start": 708.62,
+      "end": 714.54,
+      "text": "I thank you for your company; but, good faith, I had as lief have been myself alone."
+    },
+    {
+      "role": 1,
+      "start": 714.54,
+      "end": 719.85,
+      "text": "And so had I; but yet, for fashion sake, I thank you too for your society."
+    },
+    {
+      "role": 6,
+      "start": 719.85,
+      "end": 723.72,
+      "text": "God be wi' you: let's meet as little as we can."
+    },
+    {
+      "role": 1,
+      "start": 723.72,
+      "end": 726.46,
+      "text": "I do desire we may be better strangers."
+    },
+    {
+      "role": 6,
+      "start": 726.46,
+      "end": 731.81,
+      "text": "I pray you, mar no more trees with writing love-songs in their barks."
+    },
+    {
+      "role": 1,
+      "start": 731.81,
+      "end": 736.43,
+      "text": "I pray you, mar no more of my verses with reading them ill-favouredly."
+    },
+    {
+      "role": 6,
+      "start": 736.43,
+      "end": 739.16,
+      "text": "Rosalind is your love's name?"
+    },
+    {
+      "role": 1,
+      "start": 739.16,
+      "end": 741.06,
+      "text": "Yes, just."
+    },
+    {
+      "role": 6,
+      "start": 741.06,
+      "end": 743.47,
+      "text": "I do not like her name."
+    },
+    {
+      "role": 1,
+      "start": 743.47,
+      "end": 746.63,
+      "text": "There was no thought of pleasing you when she was christened."
+    },
+    {
+      "role": 6,
+      "start": 746.63,
+      "end": 749.28,
+      "text": "What stature is she of?"
+    },
+    {
+      "role": 1,
+      "start": 749.28,
+      "end": 752.74,
+      "text": "Just as high as my heart."
+    },
+    {
+      "role": 6,
+      "start": 752.74,
+      "end": 760.79,
+      "text": "You are full of pretty answers. Have you not been acquainted with goldsmiths' wives, and conned them out of rings?"
+    },
+    {
+      "role": 1,
+      "start": 760.79,
+      "end": 767.42,
+      "text": "Not so; but I answer you right painted cloth, from whence you have studied your questions."
+    },
+    {
+      "role": 6,
+      "start": 767.42,
+      "end": 779.24,
+      "text": "You have a nimble wit: I think 'twas made of Atalanta's heels. Will you sit down with me? and we two will rail against our mistress the world and all our misery."
+    },
+    {
+      "role": 1,
+      "start": 779.24,
+      "end": 784.8,
+      "text": "I will chide no breather in the world but myself, against whom I know most faults."
+    },
+    {
+      "role": 6,
+      "start": 784.8,
+      "end": 787.74,
+      "text": "The worst fault you have is to be in love."
+    },
+    {
+      "role": 1,
+      "start": 787.74,
+      "end": 793.78,
+      "text": "'Tis a fault I will not change for your best virtue. I am weary of you."
+    },
+    {
+      "role": 6,
+      "start": 793.78,
+      "end": 797.62,
+      "text": "By my troth, I was seeking for a fool when I found you."
+    },
+    {
+      "role": 1,
+      "start": 797.62,
+      "end": 802.24,
+      "text": "He is drowned in the brook: look but in, and you shall see him."
+    },
+    {
+      "role": 6,
+      "start": 802.24,
+      "end": 804.6,
+      "text": "There I shall see mine own figure."
+    },
+    {
+      "role": 1,
+      "start": 804.6,
+      "end": 807.49,
+      "text": "Which I take to be either a fool or a cipher."
+    },
+    {
+      "role": 6,
+      "start": 807.49,
+      "end": 812.54,
+      "text": "I'll tarry no longer with you: farewell, good Signior Love."
+    },
+    {
+      "role": 1,
+      "start": 812.54,
+      "end": 817.3,
+      "text": "I am glad of your departure: adieu, good Monsieur Melancholy."
+    },
+    {
+      "role": 0,
+      "start": 817.3,
+      "end": 819.3,
+      "text": "Exit Jaques."
+    },
+    {
+      "role": 0,
+      "start": 819.3,
+      "end": 821.4,
+      "text": "Aside to Celia."
+    },
+    {
+      "role": 4,
+      "start": 821.4,
+      "end": 828.91,
+      "text": "I will speak to him, like a saucy lackey and under that habit play the knave with him. Do you hear, forester?"
+    },
+    {
+      "role": 1,
+      "start": 828.91,
+      "end": 831.72,
+      "text": "Very well: what would you?"
+    },
+    {
+      "role": 4,
+      "start": 831.72,
+      "end": 834.01,
+      "text": "I pray you, what is't o'clock?"
+    },
+    {
+      "role": 1,
+      "start": 834.01,
+      "end": 838.26,
+      "text": "You should ask me what time o' day: there's no clock in the forest."
+    },
+    {
+      "role": 4,
+      "start": 838.26,
+      "end": 845.78,
+      "text": "Then there is no true lover in the forest; else sighing every minute and groaning every hour would detect the lazy foot of Time as well as a clock."
+    },
+    {
+      "role": 1,
+      "start": 845.78,
+      "end": 850.66,
+      "text": "And why not the swift foot of Time? had not that been as proper?"
+    },
+    {
+      "role": 4,
+      "start": 850.66,
+      "end": 862.04,
+      "text": "By no means, sir: Time travels in divers paces with divers persons. I'll tell you who Time ambles withal, who Time trots withal, who Time gallops withal and who he stands still withal."
+    },
+    {
+      "role": 1,
+      "start": 862.04,
+      "end": 865.81,
+      "text": "I prithee, who doth he trot withal?"
+    },
+    {
+      "role": 4,
+      "start": 865.81,
+      "end": 876.02,
+      "text": "Marry, he trots hard with a young maid between the contract of her marriage and the day it is solemnized: if the interim be but a se'nnight, Time's pace is so hard that it seems the length of seven year."
+    },
+    {
+      "role": 1,
+      "start": 876.02,
+      "end": 878.46,
+      "text": "Who ambles Time withal?"
+    },
+    {
+      "role": 4,
+      "start": 878.46,
+      "end": 885.06,
+      "text": "With a priest that lacks Latin and a rich man that hath not the gout, for the one sleeps easily because he cannot study,"
+    },
+    {
+      "role": 4,
+      "start": 885.06,
+      "end": 895.14,
+      "text": "and the other lives merrily because he feels no pain, the one lacking the burden of lean and wasteful learning, the other knowing no burden of heavy tedious penury; these Time ambles withal."
+    },
+    {
+      "role": 1,
+      "start": 895.14,
+      "end": 897.4,
+      "text": "Who doth he gallop withal?"
+    },
+    {
+      "role": 4,
+      "start": 897.4,
+      "end": 903.87,
+      "text": "With a thief to the gallows, for though he go as softly as foot can fall, he thinks himself too soon there."
+    },
+    {
+      "role": 1,
+      "start": 903.87,
+      "end": 906.32,
+      "text": "Who stays it still withal?"
+    },
+    {
+      "role": 4,
+      "start": 906.32,
+      "end": 914.3,
+      "text": "With lawyers in the vacation, for they sleep between term and term and then they perceive not how Time moves."
+    },
+    {
+      "role": 1,
+      "start": 914.3,
+      "end": 916.49,
+      "text": "Where dwell you, pretty youth?"
+    },
+    {
+      "role": 4,
+      "start": 916.49,
+      "end": 922.61,
+      "text": "With this shepherdess, my sister; here in the skirts of the forest, like fringe upon a petticoat."
+    },
+    {
+      "role": 1,
+      "start": 922.61,
+      "end": 924.64,
+      "text": "Are you native of this place?"
+    },
+    {
+      "role": 4,
+      "start": 924.64,
+      "end": 927.31,
+      "text": "As the cony that you see dwell where she is kindled."
+    },
+    {
+      "role": 1,
+      "start": 927.31,
+      "end": 932.74,
+      "text": "Your accent is something finer than you could purchase in so removed a dwelling."
+    },
+    {
+      "role": 4,
+      "start": 932.74,
+      "end": 943.46,
+      "text": "I have been told so of many: but indeed an old religious uncle of mine taught me to speak, who was in his youth an inland man; one that knew courtship too well, for there he fell in love."
+    },
+    {
+      "role": 4,
+      "start": 943.46,
+      "end": 954.0,
+      "text": "I have heard him read many lectures against it, and I thank God I am not a woman, to be touched with so many giddy offences as he hath generally taxed their whole sex withal."
+    },
+    {
+      "role": 1,
+      "start": 954.0,
+      "end": 958.56,
+      "text": "Can you remember any of the principal evils that he laid to the charge of women?"
+    },
+    {
+      "role": 4,
+      "start": 958.56,
+      "end": 966.49,
+      "text": "There were none principal; they were all like one another as half-pence are, every one fault seeming monstrous till his fellow fault came to match it."
+    },
+    {
+      "role": 1,
+      "start": 966.49,
+      "end": 968.6,
+      "text": "I prithee, recount some of them."
+    },
+    {
+      "role": 4,
+      "start": 968.6,
+      "end": 978.81,
+      "text": "No, I will not cast away my physic but on those that are sick. There is a man haunts the forest, that abuses our young plants with carving 'Rosalind' on their barks;"
+    },
+    {
+      "role": 4,
+      "start": 978.81,
+      "end": 991.74,
+      "text": "hangs odes upon hawthorns and elegies on brambles, all, forsooth, deifying the name of Rosalind: if I could meet that fancy-monger I would give him some good counsel, for he seems to have the quotidian of love upon him."
+    },
+    {
+      "role": 1,
+      "start": 991.74,
+      "end": 997.58,
+      "text": "I am he that is so love-shaked: I pray you tell me your remedy."
+    },
+    {
+      "role": 4,
+      "start": 997.58,
+      "end": 1004.78,
+      "text": "There is none of my uncle's marks upon you: he taught me how to know a man in love; in which cage of rushes I am sure you are not prisoner."
+    },
+    {
+      "role": 1,
+      "start": 1004.78,
+      "end": 1006.32,
+      "text": "What were his marks?"
+    },
+    {
+      "role": 4,
+      "start": 1006.32,
+      "end": 1022.99,
+      "text": "A lean cheek, which you have not, a blue eye and sunken, which you have not, an unquestionable spirit, which you have not, a beard neglected, which you have not; but I pardon you for that, for simply your having in beard is a younger brother's revenue:"
+    },
+    {
+      "role": 4,
+      "start": 1022.99,
+      "end": 1039.3,
+      "text": "then your hose should be ungartered, your bonnet unbanded, your sleeve unbuttoned, your shoe untied and every thing about you demonstrating a careless desolation; but you are no such man; you are rather point-device in your accoutrements as loving yourself than seeming the lover of any other."
+    },
+    {
+      "role": 1,
+      "start": 1039.3,
+      "end": 1044.07,
+      "text": "Fair youth, I would I could make thee believe I love."
+    },
+    {
+      "role": 4,
+      "start": 1044.07,
+      "end": 1055.76,
+      "text": "Me believe it! you may as soon make her that you love believe it; which, I warrant, she is apter to do than to confess she does: that is one of the points in the which women still give the lie to their consciences."
+    },
+    {
+      "role": 4,
+      "start": 1055.76,
+      "end": 1061.98,
+      "text": "But, in good sooth, are you he that hangs the verses on the trees, wherein Rosalind is so admired?"
+    },
+    {
+      "role": 1,
+      "start": 1061.98,
+      "end": 1070.86,
+      "text": "I swear to thee, youth, by the white hand of Rosalind, I am that he, that unfortunate he."
+    },
+    {
+      "role": 4,
+      "start": 1070.86,
+      "end": 1074.16,
+      "text": "But are you so much in love as your rhymes speak?"
+    },
+    {
+      "role": 1,
+      "start": 1074.16,
+      "end": 1077.9,
+      "text": "Neither rhyme nor reason can express how much."
+    },
+    {
+      "role": 4,
+      "start": 1077.9,
+      "end": 1094.26,
+      "text": "Love is merely a madness, and, I tell you, deserves as well a dark house and a whip as madmen do: and the reason why they are not so punished and cured is, that the lunacy is so ordinary that the whippers are in love too. Yet I profess curing it by counsel."
+    },
+    {
+      "role": 1,
+      "start": 1094.26,
+      "end": 1096.57,
+      "text": "Did you ever cure any so?"
+    },
+    {
+      "role": 4,
+      "start": 1096.57,
+      "end": 1115.28,
+      "text": "Yes, one, and in this manner. He was to imagine me his love, his mistress; and I set him every day to woo me: at which time would I, being but a moonish youth, grieve, be effeminate, changeable, longing and liking, proud, fantastical, apish, shallow,"
+    },
+    {
+      "role": 4,
+      "start": 1115.28,
+      "end": 1128.35,
+      "text": "inconstant, full of tears, full of smiles, for every passion something and for no passion truly any thing, as boys and women are for the most part cattle of this colour; would now like him, now loathe him; then entertain him, then forswear him;"
+    },
+    {
+      "role": 4,
+      "start": 1128.35,
+      "end": 1141.68,
+      "text": "now weep for him, then spit at him; that I drave my suitor from his mad humour of love to a living humour of madness; which was, to forswear the full stream of the world, and to live in a nook merely monastic."
+    },
+    {
+      "role": 4,
+      "start": 1141.68,
+      "end": 1151.71,
+      "text": "And thus I cured him; and this way will I take upon me to wash your liver as clean as a sound sheep's heart, that there shall not be one spot of love in't."
+    },
+    {
+      "role": 1,
+      "start": 1151.71,
+      "end": 1154.05,
+      "text": "I would not be cured, youth."
+    },
+    {
+      "role": 4,
+      "start": 1154.05,
+      "end": 1159.54,
+      "text": "I would cure you, if you would but call me Rosalind and come every day to my cote and woo me."
+    },
+    {
+      "role": 1,
+      "start": 1159.54,
+      "end": 1165.2,
+      "text": "Now, by the faith of my love, I will: tell me where it is."
+    },
+    {
+      "role": 4,
+      "start": 1165.2,
+      "end": 1171.34,
+      "text": "Go with me to it and I'll show it you and by the way you shall tell me where in the forest you live. Will you go?"
+    },
+    {
+      "role": 1,
+      "start": 1171.34,
+      "end": 1173.98,
+      "text": "With all my heart, good youth."
+    },
+    {
+      "role": 4,
+      "start": 1173.98,
+      "end": 1179.98,
+      "text": "Nay you must call me Rosalind. Come, sister, will you go?"
+    },
+    {
+      "role": 0,
+      "start": 1179.98,
+      "end": 1181.72,
+      "text": "Exeunt."
+    }
+  ]
+}

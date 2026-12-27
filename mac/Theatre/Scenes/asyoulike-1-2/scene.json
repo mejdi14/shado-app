@@ -1,0 +1,831 @@
+{
+  "id": "asyoulike-1-2",
+  "title": "The Wrestling Match",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Celia",
+    "Rosalind",
+    "Touchstone",
+    "Le Beau",
+    "Duke Frederick",
+    "Orlando",
+    "Charles"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Philippa",
+    "Rosalind Wills",
+    "Mark F. Smith",
+    "Simon Larois",
+    "Chugosh",
+    "mb",
+    "Leon Mire"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:16.88–00:22:39.12",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 802.24,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Lawn before the Duke's palace. Enter Celia and Rosalind."
+    },
+    {
+      "role": 1,
+      "start": 4.4,
+      "end": 8.01,
+      "text": "I pray thee, Rosalind, sweet my coz, be merry."
+    },
+    {
+      "role": 2,
+      "start": 8.01,
+      "end": 18.56,
+      "text": "Dear Celia, I show more mirth than I am mistress of; and would you yet I were merrier? Unless you could teach me to forget a banished father, you must not learn me how to remember any extraordinary pleasure."
+    },
+    {
+      "role": 1,
+      "start": 18.56,
+      "end": 22.76,
+      "text": "Herein I see thou lovest me not with the full weight that I love thee."
+    },
+    {
+      "role": 1,
+      "start": 22.76,
+      "end": 38.58,
+      "text": "If my uncle, thy banished father, had banished thy uncle, the duke my father, so thou hadst been still with me, I could have taught my love to take thy father for mine: so wouldst thou, if the truth of thy love to me were so righteously tempered as mine is to thee."
+    },
+    {
+      "role": 2,
+      "start": 38.58,
+      "end": 42.74,
+      "text": "Well, I will forget the condition of my estate, to rejoice in yours."
+    },
+    {
+      "role": 1,
+      "start": 42.74,
+      "end": 56.9,
+      "text": "You know my father hath no child but I, nor none is like to have: and, truly, when he dies, thou shalt be his heir, for what he hath taken away from thy father perforce, I will render thee again in affection;"
+    },
+    {
+      "role": 1,
+      "start": 56.9,
+      "end": 66.9,
+      "text": "by mine honour, I will; and when I break that oath, let me turn monster: therefore, my sweet Rose, my dear Rose, be merry."
+    },
+    {
+      "role": 2,
+      "start": 66.9,
+      "end": 74.99,
+      "text": "From henceforth I will, coz, and devise sports. Let me see; what think you of falling in love?"
+    },
+    {
+      "role": 1,
+      "start": 74.99,
+      "end": 86.66,
+      "text": "Marry, I prithee, do, to make sport withal: but love no man in good earnest; nor no further in sport neither than with safety of a pure blush thou mayst in honour come off again."
+    },
+    {
+      "role": 2,
+      "start": 86.66,
+      "end": 88.38,
+      "text": "What shall be our sport, then?"
+    },
+    {
+      "role": 1,
+      "start": 88.38,
+      "end": 96.03,
+      "text": "Let us sit and mock the good housewife Fortune from her wheel, that her gifts may henceforth be bestowed equally."
+    },
+    {
+      "role": 2,
+      "start": 96.03,
+      "end": 103.32,
+      "text": "I would we could do so, for her benefits are mightily misplaced, and the bountiful blind woman doth most mistake in her gifts to women."
+    },
+    {
+      "role": 1,
+      "start": 103.32,
+      "end": 110.98,
+      "text": "'Tis true; for those that she makes fair she scarce makes honest, and those that she makes honest she makes very ill-favouredly."
+    },
+    {
+      "role": 2,
+      "start": 110.98,
+      "end": 118.3,
+      "text": "Nay, now thou goest from Fortune's office to Nature's: Fortune reigns in gifts of the world, not in the lineaments of Nature."
+    },
+    {
+      "role": 0,
+      "start": 118.3,
+      "end": 120.1,
+      "text": "Enter Touchstone."
+    },
+    {
+      "role": 1,
+      "start": 120.1,
+      "end": 134.42,
+      "text": "No? when Nature hath made a fair creature, may she not by Fortune fall into the fire? Though Nature hath given us wit to flout at Fortune, hath not Fortune sent in this fool to cut off the argument?"
+    },
+    {
+      "role": 2,
+      "start": 134.42,
+      "end": 140.96,
+      "text": "Indeed, there is Fortune too hard for Nature, when Fortune makes Nature's natural the cutter-off of Nature's wit."
+    },
+    {
+      "role": 1,
+      "start": 140.96,
+      "end": 159.33,
+      "text": "Peradventure this is not Fortune's work neither, but Nature's; who perceiveth our natural wits too dull to reason of such goddesses and hath sent this natural for our whetstone; for always the dulness of the fool is the whetstone of the wits. How now, wit! whither wander you?"
+    },
+    {
+      "role": 3,
+      "start": 159.33,
+      "end": 162.16,
+      "text": "Mistress, you must come away to your father."
+    },
+    {
+      "role": 1,
+      "start": 162.16,
+      "end": 163.6,
+      "text": "Were you made the messenger?"
+    },
+    {
+      "role": 3,
+      "start": 163.6,
+      "end": 167.36,
+      "text": "No, by mine honour, but I was bid to come for you."
+    },
+    {
+      "role": 2,
+      "start": 167.36,
+      "end": 169.19,
+      "text": "Where learned you that oath, fool?"
+    },
+    {
+      "role": 3,
+      "start": 169.19,
+      "end": 184.17,
+      "text": "Of a certain knight that swore by his honour they were good pancakes and swore by his honour the mustard was naught: now I'll stand to it, the pancakes were naught and the mustard was good, and yet was not the knight forsworn."
+    },
+    {
+      "role": 1,
+      "start": 184.17,
+      "end": 187.15,
+      "text": "How prove you that, in the great heap of your knowledge?"
+    },
+    {
+      "role": 2,
+      "start": 187.15,
+      "end": 189.6,
+      "text": "Ay, marry, now unmuzzle your wisdom."
+    },
+    {
+      "role": 3,
+      "start": 189.6,
+      "end": 196.45,
+      "text": "Stand you both forth now: stroke your chins, and swear by your beards that I am a knave."
+    },
+    {
+      "role": 1,
+      "start": 196.45,
+      "end": 199.99,
+      "text": "By our beards, if we had them, thou art."
+    },
+    {
+      "role": 3,
+      "start": 199.99,
+      "end": 218.8,
+      "text": "By my knavery, if I had it, then I were; but if you swear by that that is not, you are not forsworn: no more was this knight swearing by his honour, for he never had any; or if he had, he had sworn it away before ever he saw those pancakes or that mustard."
+    },
+    {
+      "role": 1,
+      "start": 218.8,
+      "end": 220.7,
+      "text": "Prithee, who is't that thou meanest?"
+    },
+    {
+      "role": 3,
+      "start": 220.7,
+      "end": 223.68,
+      "text": "One that old Frederick, your father, loves."
+    },
+    {
+      "role": 1,
+      "start": 223.68,
+      "end": 231.23,
+      "text": "My father's love is enough to honour him: enough! speak no more of him; you'll be whipped for taxation one of these days."
+    },
+    {
+      "role": 3,
+      "start": 231.23,
+      "end": 237.02,
+      "text": "The more pity, that fools may not speak wisely what wise men do foolishly."
+    },
+    {
+      "role": 1,
+      "start": 237.02,
+      "end": 248.47,
+      "text": "By my troth, thou sayest true; for since the little wit that fools have was silenced, the little foolery that wise men have makes a great show. Here comes Monsieur Le Beau."
+    },
+    {
+      "role": 2,
+      "start": 248.47,
+      "end": 250.38,
+      "text": "With his mouth full of news."
+    },
+    {
+      "role": 1,
+      "start": 250.38,
+      "end": 253.98,
+      "text": "Which he will put on us, as pigeons feed their young."
+    },
+    {
+      "role": 2,
+      "start": 253.98,
+      "end": 256.16,
+      "text": "Then shall we be news-crammed."
+    },
+    {
+      "role": 1,
+      "start": 256.16,
+      "end": 259.05,
+      "text": "All the better; we shall be the more marketable."
+    },
+    {
+      "role": 0,
+      "start": 259.05,
+      "end": 260.62,
+      "text": "Enter Le Beau."
+    },
+    {
+      "role": 1,
+      "start": 260.62,
+      "end": 263.22,
+      "text": "Bon jour, Monsieur Le Beau: what's the news?"
+    },
+    {
+      "role": 4,
+      "start": 263.22,
+      "end": 267.2,
+      "text": "Fair princess, you have lost much good sport."
+    },
+    {
+      "role": 1,
+      "start": 267.2,
+      "end": 269.43,
+      "text": "Sport! of what colour?"
+    },
+    {
+      "role": 4,
+      "start": 269.43,
+      "end": 272.78,
+      "text": "What colour, madam! how shall I answer you?"
+    },
+    {
+      "role": 2,
+      "start": 272.78,
+      "end": 274.74,
+      "text": "As wit and fortune will."
+    },
+    {
+      "role": 3,
+      "start": 274.74,
+      "end": 277.08,
+      "text": "Or as the Destinies decree."
+    },
+    {
+      "role": 1,
+      "start": 277.08,
+      "end": 280.18,
+      "text": "Well said: that was laid on with a trowel."
+    },
+    {
+      "role": 3,
+      "start": 280.18,
+      "end": 282.66,
+      "text": "Nay, if I keep not my rank,--"
+    },
+    {
+      "role": 2,
+      "start": 282.66,
+      "end": 284.44,
+      "text": "Thou losest thy old smell."
+    },
+    {
+      "role": 4,
+      "start": 284.44,
+      "end": 290.58,
+      "text": "You amaze me, ladies: I would have told you of good wrestling, which you have lost the sight of."
+    },
+    {
+      "role": 2,
+      "start": 290.58,
+      "end": 293.04,
+      "text": "You tell us the manner of the wrestling."
+    },
+    {
+      "role": 4,
+      "start": 293.04,
+      "end": 302.73,
+      "text": "I will tell you the beginning; and, if it please your ladyships, you may see the end; for the best is yet to do; and here, where you are, they are coming to perform it."
+    },
+    {
+      "role": 1,
+      "start": 302.73,
+      "end": 305.56,
+      "text": "Well, the beginning, that is dead and buried."
+    },
+    {
+      "role": 4,
+      "start": 305.56,
+      "end": 309.44,
+      "text": "There comes an old man and his three sons,--"
+    },
+    {
+      "role": 1,
+      "start": 309.44,
+      "end": 312.18,
+      "text": "I could match this beginning with an old tale."
+    },
+    {
+      "role": 4,
+      "start": 312.18,
+      "end": 316.18,
+      "text": "Three proper young men, of excellent growth and presence."
+    },
+    {
+      "role": 2,
+      "start": 316.18,
+      "end": 320.52,
+      "text": "With bills on their necks, 'Be it known unto all men by these presents.'"
+    },
+    {
+      "role": 4,
+      "start": 320.52,
+      "end": 334.8,
+      "text": "The eldest of the three wrestled with Charles, the duke's wrestler; which Charles in a moment threw him and broke three of his ribs, that there is little hope of life in him: so he served the second, and so the third."
+    },
+    {
+      "role": 4,
+      "start": 334.8,
+      "end": 343.37,
+      "text": "Yonder they lie; the poor old man, their father, making such pitiful dole over them that all the beholders take his part with weeping."
+    },
+    {
+      "role": 2,
+      "start": 343.37,
+      "end": 344.63,
+      "text": "Alas!"
+    },
+    {
+      "role": 3,
+      "start": 344.63,
+      "end": 348.61,
+      "text": "But what is the sport, monsieur, that the ladies have lost?"
+    },
+    {
+      "role": 4,
+      "start": 348.61,
+      "end": 350.59,
+      "text": "Why, this that I speak of."
+    },
+    {
+      "role": 3,
+      "start": 350.59,
+      "end": 358.06,
+      "text": "Thus men may grow wiser every day: it is the first time that ever I heard breaking of ribs was sport for ladies."
+    },
+    {
+      "role": 1,
+      "start": 358.06,
+      "end": 359.83,
+      "text": "Or I, I promise thee."
+    },
+    {
+      "role": 2,
+      "start": 359.83,
+      "end": 368.97,
+      "text": "But is there any else longs to see this broken music in his sides? is there yet another dotes upon rib-breaking? Shall we see this wrestling, cousin?"
+    },
+    {
+      "role": 4,
+      "start": 368.97,
+      "end": 375.44,
+      "text": "You must, if you stay here; for here is the place appointed for the wrestling, and they are ready to perform it."
+    },
+    {
+      "role": 1,
+      "start": 375.44,
+      "end": 379.46,
+      "text": "Yonder, sure, they are coming: let us now stay and see it."
+    },
+    {
+      "role": 0,
+      "start": 379.46,
+      "end": 385.43,
+      "text": "Flourish. Enter Duke Frederick, Lords, Orlando, Charles, and Attendants."
+    },
+    {
+      "role": 5,
+      "start": 385.43,
+      "end": 391.84,
+      "text": "Come on: since the youth will not be entreated, his own peril on his forwardness."
+    },
+    {
+      "role": 2,
+      "start": 391.84,
+      "end": 393.72,
+      "text": "Is yonder the man?"
+    },
+    {
+      "role": 4,
+      "start": 393.72,
+      "end": 395.43,
+      "text": "Even he, madam."
+    },
+    {
+      "role": 1,
+      "start": 395.43,
+      "end": 399.39,
+      "text": "Alas, he is too young! yet he looks successfully."
+    },
+    {
+      "role": 5,
+      "start": 399.39,
+      "end": 404.19,
+      "text": "How now, daughter and cousin! are you crept hither to see the wrestling?"
+    },
+    {
+      "role": 2,
+      "start": 404.19,
+      "end": 407.05,
+      "text": "Ay, my liege, so please you give us leave."
+    },
+    {
+      "role": 5,
+      "start": 407.05,
+      "end": 421.82,
+      "text": "You will take little delight in it, I can tell you; there is such odds in the man. In pity of the challenger's youth I would fain dissuade him, but he will not be entreated. Speak to him, ladies; see if you can move him."
+    },
+    {
+      "role": 1,
+      "start": 421.82,
+      "end": 423.85,
+      "text": "Call him hither, good Monsieur Le Beau."
+    },
+    {
+      "role": 5,
+      "start": 423.85,
+      "end": 426.42,
+      "text": "Do so: I'll not be by."
+    },
+    {
+      "role": 4,
+      "start": 426.42,
+      "end": 430.17,
+      "text": "Monsieur the challenger, the princesses call for you."
+    },
+    {
+      "role": 6,
+      "start": 430.17,
+      "end": 432.82,
+      "text": "I attend them with all respect and duty."
+    },
+    {
+      "role": 2,
+      "start": 432.82,
+      "end": 436.27,
+      "text": "Young man, have you challenged Charles the wrestler?"
+    },
+    {
+      "role": 6,
+      "start": 436.27,
+      "end": 443.68,
+      "text": "No, fair princess; he is the general challenger: I come but in, as others do, to try with him the strength of my youth."
+    },
+    {
+      "role": 1,
+      "start": 443.68,
+      "end": 459.74,
+      "text": "Young gentleman, your spirits are too bold for your years. You have seen cruel proof of this man's strength: if you saw yourself with your eyes or knew yourself with your judgment, the fear of your adventure would counsel you to a more equal enterprise."
+    },
+    {
+      "role": 1,
+      "start": 459.74,
+      "end": 464.74,
+      "text": "We pray you, for your own sake, to embrace your own safety and give over this attempt."
+    },
+    {
+      "role": 2,
+      "start": 464.74,
+      "end": 471.57,
+      "text": "Do, young sir; your reputation shall not therefore be misprised: we will make it our suit to the duke that the wrestling might not go forward."
+    },
+    {
+      "role": 6,
+      "start": 471.57,
+      "end": 490.36,
+      "text": "I beseech you, punish me not with your hard thoughts; wherein I confess me much guilty, to deny so fair and excellent ladies any thing. But let your fair eyes and gentle wishes go with me to my trial: wherein if I be foiled, there is but one shamed that was never gracious;"
+    },
+    {
+      "role": 6,
+      "start": 490.36,
+      "end": 508.59,
+      "text": "if killed, but one dead that was willing to be so: I shall do my friends no wrong, for I have none to lament me, the world no injury, for in it I have nothing; only in the world I fill up a place, which may be better supplied when I have made it empty."
+    },
+    {
+      "role": 2,
+      "start": 508.59,
+      "end": 511.76,
+      "text": "The little strength that I have, I would it were with you."
+    },
+    {
+      "role": 1,
+      "start": 511.76,
+      "end": 513.82,
+      "text": "And mine, to eke out hers."
+    },
+    {
+      "role": 2,
+      "start": 513.82,
+      "end": 516.77,
+      "text": "Fare you well: pray heaven I be deceived in you!"
+    },
+    {
+      "role": 1,
+      "start": 516.77,
+      "end": 518.92,
+      "text": "Your heart's desires be with you!"
+    },
+    {
+      "role": 7,
+      "start": 518.92,
+      "end": 524.63,
+      "text": "Come, where is this young gallant that is so desirous to lie with his mother earth?"
+    },
+    {
+      "role": 6,
+      "start": 524.63,
+      "end": 529.24,
+      "text": "Ready, sir; but his will hath in it a more modest working."
+    },
+    {
+      "role": 5,
+      "start": 529.24,
+      "end": 532.02,
+      "text": "You shall try but one fall."
+    },
+    {
+      "role": 7,
+      "start": 532.02,
+      "end": 539.59,
+      "text": "No, I warrant your grace, you shall not entreat him to a second, that have so mightily persuaded him from a first."
+    },
+    {
+      "role": 6,
+      "start": 539.59,
+      "end": 545.66,
+      "text": "An you mean to mock me after, you should not have mocked me before: but come your ways."
+    },
+    {
+      "role": 2,
+      "start": 545.66,
+      "end": 548.24,
+      "text": "Now Hercules be thy speed, young man!"
+    },
+    {
+      "role": 1,
+      "start": 548.24,
+      "end": 552.5,
+      "text": "I would I were invisible, to catch the strong fellow by the leg."
+    },
+    {
+      "role": 0,
+      "start": 552.5,
+      "end": 553.88,
+      "text": "They wrestle."
+    },
+    {
+      "role": 2,
+      "start": 553.88,
+      "end": 555.76,
+      "text": "O excellent young man!"
+    },
+    {
+      "role": 1,
+      "start": 555.76,
+      "end": 559.44,
+      "text": "If I had a thunderbolt in mine eye, I can tell who should down."
+    },
+    {
+      "role": 0,
+      "start": 559.44,
+      "end": 562.35,
+      "text": "Shout. Charles is thrown."
+    },
+    {
+      "role": 5,
+      "start": 562.35,
+      "end": 564.46,
+      "text": "No more, no more."
+    },
+    {
+      "role": 6,
+      "start": 564.46,
+      "end": 569.03,
+      "text": "Yes, I beseech your grace: I am not yet well breathed."
+    },
+    {
+      "role": 5,
+      "start": 569.03,
+      "end": 570.93,
+      "text": "How dost thou, Charles?"
+    },
+    {
+      "role": 4,
+      "start": 570.93,
+      "end": 573.13,
+      "text": "He cannot speak, my lord."
+    },
+    {
+      "role": 5,
+      "start": 573.13,
+      "end": 576.96,
+      "text": "Bear him away. What is thy name, young man?"
+    },
+    {
+      "role": 6,
+      "start": 576.96,
+      "end": 582.46,
+      "text": "Orlando, my liege; the youngest son of Sir Rowland de Boys."
+    },
+    {
+      "role": 5,
+      "start": 582.46,
+      "end": 597.56,
+      "text": "I would thou hadst been son to some man else: The world esteem'd thy father honourable, But I did find him still mine enemy: Thou shouldst have better pleased me with this deed, Hadst thou descended from another house."
+    },
+    {
+      "role": 5,
+      "start": 597.56,
+      "end": 604.13,
+      "text": "But fare thee well; thou art a gallant youth: I would thou hadst told me of another father."
+    },
+    {
+      "role": 0,
+      "start": 604.13,
+      "end": 607.82,
+      "text": "Exeunt Duke Frederick, train, and Le Beau."
+    },
+    {
+      "role": 1,
+      "start": 607.82,
+      "end": 611.11,
+      "text": "Were I my father, coz, would I do this?"
+    },
+    {
+      "role": 6,
+      "start": 611.11,
+      "end": 619.77,
+      "text": "I am more proud to be Sir Rowland's son, His youngest son; and would not change that calling, To be adopted heir to Frederick."
+    },
+    {
+      "role": 2,
+      "start": 619.77,
+      "end": 630.65,
+      "text": "My father loved Sir Rowland as his soul, And all the world was of my father's mind: Had I before known this young man his son, I should have given him tears unto entreaties, Ere he should thus have ventured."
+    },
+    {
+      "role": 1,
+      "start": 630.65,
+      "end": 649.81,
+      "text": "Gentle cousin, Let us go thank him and encourage him: My father's rough and envious disposition Sticks me at heart. Sir, you have well deserved: If you do keep your promises in love But justly, as you have exceeded all promise, Your mistress shall be happy."
+    },
+    {
+      "role": 2,
+      "start": 649.81,
+      "end": 650.88,
+      "text": "Gentleman,"
+    },
+    {
+      "role": 0,
+      "start": 650.88,
+      "end": 652.92,
+      "text": "Giving him a chain from her neck."
+    },
+    {
+      "role": 2,
+      "start": 652.92,
+      "end": 660.72,
+      "text": "Wear this for me, one out of suits with fortune, That could give more, but that her hand lacks means. Shall we go, coz?"
+    },
+    {
+      "role": 1,
+      "start": 660.72,
+      "end": 663.53,
+      "text": "Ay. Fare you well, fair gentleman."
+    },
+    {
+      "role": 6,
+      "start": 663.53,
+      "end": 675.96,
+      "text": "Can I not say, I thank you? My better parts Are all thrown down, and that which here stands up Is but a quintain, a mere lifeless block."
+    },
+    {
+      "role": 2,
+      "start": 675.96,
+      "end": 686.45,
+      "text": "He calls us back: my pride fell with my fortunes; I'll ask him what he would. Did you call, sir? Sir, you have wrestled well and overthrown More than your enemies."
+    },
+    {
+      "role": 1,
+      "start": 686.45,
+      "end": 688.04,
+      "text": "Will you go, coz?"
+    },
+    {
+      "role": 2,
+      "start": 688.04,
+      "end": 690.86,
+      "text": "Have with you. Fare you well."
+    },
+    {
+      "role": 0,
+      "start": 690.86,
+      "end": 693.6,
+      "text": "Exeunt Rosalind and Celia."
+    },
+    {
+      "role": 6,
+      "start": 693.6,
+      "end": 709.75,
+      "text": "What passion hangs these weights upon my tongue? I cannot speak to her, yet she urged conference. O poor Orlando, thou art overthrown! Or Charles or something weaker masters thee."
+    },
+    {
+      "role": 0,
+      "start": 709.75,
+      "end": 711.98,
+      "text": "Re-enter Le Beau."
+    },
+    {
+      "role": 4,
+      "start": 711.98,
+      "end": 731.7,
+      "text": "Good sir, I do in friendship counsel you To leave this place. Albeit you have deserved High commendation, true applause and love, Yet such is now the duke's condition That he misconstrues all that you have done. The duke is humorous; what he is indeed, More suits you to conceive than I to speak of."
+    },
+    {
+      "role": 6,
+      "start": 731.7,
+      "end": 740.08,
+      "text": "I thank you, sir: and, pray you, tell me this: Which of the two was daughter of the duke That here was at the wrestling?"
+    },
+    {
+      "role": 4,
+      "start": 740.08,
+      "end": 757.15,
+      "text": "Neither his daughter, if we judge by manners; But yet indeed the lesser is his daughter The other is daughter to the banish'd duke, And here detain'd by her usurping uncle, To keep his daughter company; whose loves Are dearer than the natural bond of sisters."
+    },
+    {
+      "role": 4,
+      "start": 757.15,
+      "end": 771.65,
+      "text": "But I can tell you that of late this duke Hath ta'en displeasure 'gainst his gentle niece, Grounded upon no other argument But that the people praise her for her virtues And pity her for her good father's sake;"
+    },
+    {
+      "role": 4,
+      "start": 771.65,
+      "end": 785.32,
+      "text": "And, on my life, his malice 'gainst the lady Will suddenly break forth. Sir, fare you well: Hereafter, in a better world than this, I shall desire more love and knowledge of you."
+    },
+    {
+      "role": 6,
+      "start": 785.32,
+      "end": 789.05,
+      "text": "I rest much bounden to you: fare you well."
+    },
+    {
+      "role": 0,
+      "start": 789.05,
+      "end": 790.84,
+      "text": "Exit Le Beau."
+    },
+    {
+      "role": 6,
+      "start": 790.84,
+      "end": 800.81,
+      "text": "Thus must I from the smoke into the smother; From tyrant duke unto a tyrant brother: But heavenly Rosalind!"
+    },
+    {
+      "role": 0,
+      "start": 800.81,
+      "end": 802.24,
+      "text": "Exit."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "asyoulike-5-3",
+  "title": "The Pages’ Song",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene III",
+  "roles": [
+    "Narrator",
+    "Touchstone",
+    "Audrey",
+    "First Page",
+    "Second Page",
+    "First Page & Second Page"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Mark F. Smith",
+    "Mindy H",
+    "Ruth Golding",
+    "David O'Connell",
+    "Ruth Golding & David O'Connell"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:38.08–00:14:05.32",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 267.24,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.42,
+      "text": "The forest. Enter Touchstone and Audrey."
+    },
+    {
+      "role": 1,
+      "start": 3.42,
+      "end": 8.27,
+      "text": "To-morrow is the joyful day, Audrey; to-morrow will we be married."
+    },
+    {
+      "role": 2,
+      "start": 8.27,
+      "end": 19.82,
+      "text": "I do desire it with all my heart; and I hope it is no dishonest desire to desire to be a woman of the world. Here comes two of the banished duke's pages."
+    },
+    {
+      "role": 0,
+      "start": 19.82,
+      "end": 22.32,
+      "text": "Enter two Pages."
+    },
+    {
+      "role": 3,
+      "start": 22.32,
+      "end": 25.17,
+      "text": "Well met, honest gentleman."
+    },
+    {
+      "role": 1,
+      "start": 25.17,
+      "end": 30.32,
+      "text": "By my troth, well met. Come, sit, sit, and a song."
+    },
+    {
+      "role": 4,
+      "start": 30.32,
+      "end": 33.05,
+      "text": "We are for you: sit i' the middle."
+    },
+    {
+      "role": 3,
+      "start": 33.05,
+      "end": 44.21,
+      "text": "Shall we clap into't roundly, without hawking or spitting or saying we are hoarse, which are the only prologues to a bad voice?"
+    },
+    {
+      "role": 4,
+      "start": 44.21,
+      "end": 48.78,
+      "text": "I'faith, i'faith; and both in a tune, like two gipsies on a horse."
+    },
+    {
+      "role": 0,
+      "start": 48.78,
+      "end": 48.78,
+      "text": "Song."
+    },
+    {
+      "role": 5,
+      "start": 48.78,
+      "end": 96.12,
+      "text": "It was a lover and his lass, With a hey, and a ho, and a hey nonino, That o'er the green corn-field did pass In the spring time, the only pretty ring time, When birds do sing, hey ding a ding, ding: Sweet lovers love the spring."
+    },
+    {
+      "role": 5,
+      "start": 96.12,
+      "end": 190.68,
+      "text": "Between the acres of the rye, With a hey, and a ho, and a hey nonino These pretty country folks would lie, In spring time, &c. This carol they began that hour, With a hey, and a ho, and a hey nonino, How that a life was but a flower In spring time, &c."
+    },
+    {
+      "role": 5,
+      "start": 190.68,
+      "end": 240.21,
+      "text": "And therefore take the present time, With a hey, and a ho, and a hey nonino; For love is crowned with the prime In spring time, &c."
+    },
+    {
+      "role": 1,
+      "start": 240.21,
+      "end": 248.66,
+      "text": "Truly, young gentlemen, though there was no great matter in the ditty, yet the note was very untuneable."
+    },
+    {
+      "role": 3,
+      "start": 248.66,
+      "end": 255.45,
+      "text": "You are deceived, sir: we kept time, we lost not our time."
+    },
+    {
+      "role": 1,
+      "start": 255.45,
+      "end": 265.88,
+      "text": "By my troth, yes; I count it but time lost to hear such a foolish song. God be wi' you; and God mend your voices! Come, Audrey."
+    },
+    {
+      "role": 0,
+      "start": 265.88,
+      "end": 267.24,
+      "text": "Exeunt."
+    }
+  ]
+}

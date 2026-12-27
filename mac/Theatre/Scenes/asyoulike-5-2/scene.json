@@ -1,0 +1,443 @@
+{
+  "id": "asyoulike-5-2",
+  "title": "A Promise for Tomorrow",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "Orlando",
+    "Oliver",
+    "Rosalind",
+    "Phebe",
+    "Silvius"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "mb",
+    "Larysa Jaworski",
+    "Rosalind Wills",
+    "Charlene V. Smith",
+    "David Nicol"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:37.44–00:09:36.72",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 359.28,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "text": "The forest. Enter Orlando and Oliver."
+    },
+    {
+      "role": 1,
+      "start": 3.5,
+      "end": 16.44,
+      "text": "Is't possible that on so little acquaintance you should like her? that but seeing you should love her? and loving woo? and, wooing, she should grant? and will you persever to enjoy her?"
+    },
+    {
+      "role": 2,
+      "start": 16.44,
+      "end": 30.18,
+      "text": "Neither call the giddiness of it in question, the poverty of her, the small acquaintance, my sudden wooing, nor her sudden consenting; but say with me, I love Aliena; say with her that she loves me;"
+    },
+    {
+      "role": 2,
+      "start": 30.18,
+      "end": 43.48,
+      "text": "consent with both that we may enjoy each other: it shall be to your good; for my father's house and all the revenue that was old Sir Rowland's will I estate upon you, and here live and die a shepherd."
+    },
+    {
+      "role": 1,
+      "start": 43.48,
+      "end": 55.38,
+      "text": "You have my consent. Let your wedding be to-morrow: thither will I invite the duke and all's contented followers. Go you and prepare Aliena; for look you, here comes my Rosalind."
+    },
+    {
+      "role": 0,
+      "start": 55.38,
+      "end": 57.14,
+      "text": "Enter Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 57.14,
+      "end": 58.91,
+      "text": "God save you, brother."
+    },
+    {
+      "role": 2,
+      "start": 58.91,
+      "end": 61.2,
+      "text": "And you, fair sister."
+    },
+    {
+      "role": 0,
+      "start": 61.2,
+      "end": 62.4,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 62.4,
+      "end": 68.15,
+      "text": "O, my dear Orlando, how it grieves me to see thee wear thy heart in a scarf!"
+    },
+    {
+      "role": 1,
+      "start": 68.15,
+      "end": 69.21,
+      "text": "It is my arm."
+    },
+    {
+      "role": 3,
+      "start": 69.21,
+      "end": 72.45,
+      "text": "I thought thy heart had been wounded with the claws of a lion."
+    },
+    {
+      "role": 1,
+      "start": 72.45,
+      "end": 75.14,
+      "text": "Wounded it is, but with the eyes of a lady."
+    },
+    {
+      "role": 3,
+      "start": 75.14,
+      "end": 79.48,
+      "text": "Did your brother tell you how I counterfeited to swoon when he showed me your handkerchief?"
+    },
+    {
+      "role": 1,
+      "start": 79.48,
+      "end": 81.82,
+      "text": "Ay, and greater wonders than that."
+    },
+    {
+      "role": 3,
+      "start": 81.82,
+      "end": 92.23,
+      "text": "O, I know where you are: nay, 'tis true: there was never any thing so sudden but the fight of two rams and Caesar's thrasonical brag of 'I came, saw, and overcame:'"
+    },
+    {
+      "role": 3,
+      "start": 92.23,
+      "end": 104.68,
+      "text": "for your brother and my sister no sooner met but they looked, no sooner looked but they loved, no sooner loved but they sighed, no sooner sighed but they asked one another the reason, no sooner knew the reason but they sought the remedy;"
+    },
+    {
+      "role": 3,
+      "start": 104.68,
+      "end": 116.92,
+      "text": "and in these degrees have they made a pair of stairs to marriage which they will climb incontinent, or else be incontinent before marriage: they are in the very wrath of love and they will together; clubs cannot part them."
+    },
+    {
+      "role": 1,
+      "start": 116.92,
+      "end": 126.7,
+      "text": "They shall be married to-morrow, and I will bid the duke to the nuptial. But, O, how bitter a thing it is to look into happiness through another man's eyes!"
+    },
+    {
+      "role": 1,
+      "start": 126.7,
+      "end": 135.09,
+      "text": "By so much the more shall I to-morrow be at the height of heart-heaviness, by how much I shall think my brother happy in having what he wishes for."
+    },
+    {
+      "role": 3,
+      "start": 135.09,
+      "end": 138.55,
+      "text": "Why then, to-morrow I cannot serve your turn for Rosalind?"
+    },
+    {
+      "role": 1,
+      "start": 138.55,
+      "end": 141.58,
+      "text": "I can live no longer by thinking."
+    },
+    {
+      "role": 3,
+      "start": 141.58,
+      "end": 157.22,
+      "text": "I will weary you then no longer with idle talking. Know of me then, for now I speak to some purpose, that I know you are a gentleman of good conceit: I speak not this that you should bear a good opinion of my knowledge, insomuch I say I know you are;"
+    },
+    {
+      "role": 3,
+      "start": 157.22,
+      "end": 170.3,
+      "text": "neither do I labour for a greater esteem than may in some little measure draw a belief from you, to do yourself good and not to grace me. Believe then, if you please, that I can do strange things:"
+    },
+    {
+      "role": 3,
+      "start": 170.3,
+      "end": 186.08,
+      "text": "I have, since I was three year old, conversed with a magician, most profound in his art and yet not damnable. If you do love Rosalind so near the heart as your gesture cries it out, when your brother marries Aliena, shall you marry her:"
+    },
+    {
+      "role": 3,
+      "start": 186.08,
+      "end": 199.33,
+      "text": "I know into what straits of fortune she is driven; and it is not impossible to me, if it appear not inconvenient to you, to set her before your eyes tomorrow human as she is and without any danger."
+    },
+    {
+      "role": 1,
+      "start": 199.33,
+      "end": 201.8,
+      "text": "Speakest thou in sober meanings?"
+    },
+    {
+      "role": 3,
+      "start": 201.8,
+      "end": 213.78,
+      "text": "By my life, I do; which I tender dearly, though I say I am a magician. Therefore, put you in your best array: bid your friends; for if you will be married to-morrow, you shall, and to Rosalind, if you will."
+    },
+    {
+      "role": 0,
+      "start": 213.78,
+      "end": 216.18,
+      "text": "Enter Silvius and Phebe."
+    },
+    {
+      "role": 3,
+      "start": 216.18,
+      "end": 219.72,
+      "text": "Look, here comes a lover of mine and a lover of hers."
+    },
+    {
+      "role": 4,
+      "start": 219.72,
+      "end": 224.52,
+      "text": "Youth, you have done me much ungentleness, To show the letter that I writ to you."
+    },
+    {
+      "role": 3,
+      "start": 224.52,
+      "end": 235.56,
+      "text": "I care not if I have: it is my study To seem despiteful and ungentle to you: You are there followed by a faithful shepherd; Look upon him, love him; he worships you."
+    },
+    {
+      "role": 4,
+      "start": 235.56,
+      "end": 238.98,
+      "text": "Good shepherd, tell this youth what 'tis to love."
+    },
+    {
+      "role": 5,
+      "start": 238.98,
+      "end": 243.9,
+      "text": "It is to be all made of sighs and tears; And so am I for Phebe."
+    },
+    {
+      "role": 4,
+      "start": 243.9,
+      "end": 245.51,
+      "text": "And I for Ganymede."
+    },
+    {
+      "role": 1,
+      "start": 245.51,
+      "end": 247.42,
+      "text": "And I for Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 247.42,
+      "end": 250.08,
+      "text": "And I for no woman."
+    },
+    {
+      "role": 5,
+      "start": 250.08,
+      "end": 255.43,
+      "text": "It is to be all made of faith and service; And so am I for Phebe."
+    },
+    {
+      "role": 4,
+      "start": 255.43,
+      "end": 256.96,
+      "text": "And I for Ganymede."
+    },
+    {
+      "role": 1,
+      "start": 256.96,
+      "end": 258.49,
+      "text": "And I for Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 258.49,
+      "end": 260.99,
+      "text": "And I for no woman."
+    },
+    {
+      "role": 5,
+      "start": 260.99,
+      "end": 279.15,
+      "text": "It is to be all made of fantasy, All made of passion and all made of wishes, All adoration, duty, and observance, All humbleness, all patience and impatience, All purity, all trial, all observance; And so am I for Phebe."
+    },
+    {
+      "role": 4,
+      "start": 279.15,
+      "end": 281.36,
+      "text": "And so am I for Ganymede."
+    },
+    {
+      "role": 1,
+      "start": 281.36,
+      "end": 283.67,
+      "text": "And so am I for Rosalind."
+    },
+    {
+      "role": 3,
+      "start": 283.67,
+      "end": 286.42,
+      "text": "And so am I for no woman."
+    },
+    {
+      "role": 4,
+      "start": 286.42,
+      "end": 289.06,
+      "text": "If this be so, why blame you me to love you?"
+    },
+    {
+      "role": 5,
+      "start": 289.06,
+      "end": 291.98,
+      "text": "If this be so, why blame you me to love you?"
+    },
+    {
+      "role": 1,
+      "start": 291.98,
+      "end": 296.22,
+      "text": "If this be so, why blame you me to love you?"
+    },
+    {
+      "role": 3,
+      "start": 296.22,
+      "end": 299.64,
+      "text": "Who do you speak to, 'Why blame you me to love you?'"
+    },
+    {
+      "role": 1,
+      "start": 299.64,
+      "end": 303.56,
+      "text": "To her that is not here, nor doth not hear."
+    },
+    {
+      "role": 3,
+      "start": 303.56,
+      "end": 307.68,
+      "text": "Pray you, no more of this; 'tis like the howling of Irish wolves against the moon."
+    },
+    {
+      "role": 0,
+      "start": 307.68,
+      "end": 309.13,
+      "text": "To Silvius."
+    },
+    {
+      "role": 3,
+      "start": 309.13,
+      "end": 311.54,
+      "text": "I will help you, if I can:"
+    },
+    {
+      "role": 0,
+      "start": 311.54,
+      "end": 312.84,
+      "text": "To Phebe."
+    },
+    {
+      "role": 3,
+      "start": 312.84,
+      "end": 317.78,
+      "text": "I would love you, if I could. To-morrow meet me all together."
+    },
+    {
+      "role": 0,
+      "start": 317.78,
+      "end": 319.02,
+      "text": "To Phebe."
+    },
+    {
+      "role": 3,
+      "start": 319.02,
+      "end": 324.48,
+      "text": "I will marry you, if ever I marry woman, and I'll be married to-morrow:"
+    },
+    {
+      "role": 0,
+      "start": 324.48,
+      "end": 325.62,
+      "text": "To Orlando."
+    },
+    {
+      "role": 3,
+      "start": 325.62,
+      "end": 330.86,
+      "text": "I will satisfy you, if ever I satisfied man, and you shall be married to-morrow:"
+    },
+    {
+      "role": 0,
+      "start": 330.86,
+      "end": 332.28,
+      "text": "To Silvius."
+    },
+    {
+      "role": 3,
+      "start": 332.28,
+      "end": 338.01,
+      "text": "I will content you, if what pleases you contents you, and you shall be married to-morrow."
+    },
+    {
+      "role": 0,
+      "start": 338.01,
+      "end": 339.37,
+      "text": "To Orlando."
+    },
+    {
+      "role": 3,
+      "start": 339.37,
+      "end": 341.3,
+      "text": "As you love Rosalind, meet:"
+    },
+    {
+      "role": 0,
+      "start": 341.3,
+      "end": 342.65,
+      "text": "To Silvius."
+    },
+    {
+      "role": 3,
+      "start": 342.65,
+      "end": 353.35,
+      "text": "as you love Phebe, meet: and as I love no woman, I'll meet. So fare you well: I have left you commands."
+    },
+    {
+      "role": 5,
+      "start": 353.35,
+      "end": 355.76,
+      "text": "I'll not fail, if I live."
+    },
+    {
+      "role": 4,
+      "start": 355.76,
+      "end": 356.84,
+      "text": "Nor I."
+    },
+    {
+      "role": 1,
+      "start": 356.84,
+      "end": 357.85,
+      "text": "Nor I."
+    },
+    {
+      "role": 0,
+      "start": 357.85,
+      "end": 359.28,
+      "text": "Exeunt."
+    }
+  ]
+}

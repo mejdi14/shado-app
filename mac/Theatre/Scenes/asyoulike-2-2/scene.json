@@ -1,0 +1,67 @@
+{
+  "id": "asyoulike-2-2",
+  "title": "The Flight from Court",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Duke Frederick",
+    "First Lord",
+    "Second Lord"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Chugosh",
+    "Mirza",
+    "David Lawrence"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:49.21–00:04:52.74",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 63.53,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.35,
+      "text": "A room in the palace. Enter Duke Frederick, with Lords."
+    },
+    {
+      "role": 1,
+      "start": 4.35,
+      "end": 13.25,
+      "text": "Can it be possible that no man saw them? It cannot be: some villains of my court Are of consent and sufferance in this."
+    },
+    {
+      "role": 2,
+      "start": 13.25,
+      "end": 24.06,
+      "text": "I cannot hear of any that did see her. The ladies, her attendants of her chamber, Saw her abed, and in the morning early They found the bed untreasured of their mistress."
+    },
+    {
+      "role": 3,
+      "start": 24.06,
+      "end": 30.45,
+      "text": "My lord, the roynish clown, at whom so oft Your grace was wont to laugh, is also missing."
+    },
+    {
+      "role": 3,
+      "start": 30.45,
+      "end": 47.61,
+      "text": "Hisperia, the princess' gentlewoman, Confesses that she secretly o'erheard Your daughter and her cousin much commend The parts and graces of the wrestler That did but lately foil the sinewy Charles; And she believes, wherever they are gone, That youth is surely in their company."
+    },
+    {
+      "role": 1,
+      "start": 47.61,
+      "end": 62.0,
+      "text": "Send to his brother; fetch that gallant hither; If he be absent, bring his brother to me; I'll make him find him: do this suddenly, And let not search and inquisition quail To bring again these foolish runaways."
+    },
+    {
+      "role": 0,
+      "start": 62.0,
+      "end": 63.53,
+      "text": "Exeunt."
+    }
+  ]
+}

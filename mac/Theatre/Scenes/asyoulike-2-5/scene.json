@@ -1,0 +1,169 @@
+{
+  "id": "asyoulike-2-5",
+  "title": "Under the Greenwood Tree",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene V",
+  "roles": [
+    "Narrator",
+    "Amiens",
+    "Jaques",
+    "All"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Cecelia Prior",
+    "Elizabeth Klett",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:13:36.80–00:15:44.02, 00:15:45.65–00:15:49.69, 00:15:44.02–00:15:45.65, 00:15:49.69–00:17:04.60",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 207.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.56,
+      "text": "The Forest. Enter Amiens, Jaques, and others. Song."
+    },
+    {
+      "role": 1,
+      "start": 5.56,
+      "end": 37.81,
+      "text": "Under the greenwood tree Who loves to lie with me, And turn his merry note Unto the sweet bird's throat, Come hither, come hither, come hither: Here shall he see No enemy But winter and rough weather."
+    },
+    {
+      "role": 2,
+      "start": 37.81,
+      "end": 41.34,
+      "text": "More, more, I prithee, more."
+    },
+    {
+      "role": 1,
+      "start": 41.34,
+      "end": 44.42,
+      "text": "It will make you melancholy, Monsieur Jaques."
+    },
+    {
+      "role": 2,
+      "start": 44.42,
+      "end": 58.16,
+      "text": "I thank it. More, I prithee, more. I can suck melancholy out of a song, as a weasel sucks eggs. More, I prithee, more."
+    },
+    {
+      "role": 1,
+      "start": 58.16,
+      "end": 61.42,
+      "text": "My voice is ragged: I know I cannot please you."
+    },
+    {
+      "role": 2,
+      "start": 61.42,
+      "end": 72.78,
+      "text": "I do not desire you to please me; I do desire you to sing. Come, more; another stanzo: call you 'em stanzos?"
+    },
+    {
+      "role": 1,
+      "start": 72.78,
+      "end": 74.9,
+      "text": "What you will, Monsieur Jaques."
+    },
+    {
+      "role": 2,
+      "start": 74.9,
+      "end": 80.31,
+      "text": "Nay, I care not for their names; they owe me nothing. Will you sing?"
+    },
+    {
+      "role": 1,
+      "start": 80.31,
+      "end": 83.48,
+      "text": "More at your request than to please myself."
+    },
+    {
+      "role": 2,
+      "start": 83.48,
+      "end": 103.78,
+      "text": "Well then, if ever I thank any man, I'll thank you; but that they call compliment is like the encounter of two dog-apes, and when a man thanks me heartily, methinks I have given him a penny and he renders me the beggarly thanks. Come, sing; and you that will not, hold your tongues."
+    },
+    {
+      "role": 1,
+      "start": 103.78,
+      "end": 111.14,
+      "text": "Well, I'll end the song. Sirs, cover the while; the duke will drink under this tree. He hath been all this day to look you."
+    },
+    {
+      "role": 2,
+      "start": 111.14,
+      "end": 126.31,
+      "text": "And I have been all this day to avoid him. He is too disputable for my company: I think of as many matters as he, but I give heaven thanks and make no boast of them. Come, warble, come."
+    },
+    {
+      "role": 0,
+      "start": 126.31,
+      "end": 127.22,
+      "text": "Song."
+    },
+    {
+      "role": 1,
+      "start": 127.22,
+      "end": 131.26,
+      "text": "Who doth ambition shun"
+    },
+    {
+      "role": 0,
+      "start": 131.26,
+      "end": 132.89,
+      "text": "All together here."
+    },
+    {
+      "role": 3,
+      "start": 132.89,
+      "end": 158.94,
+      "text": "And loves to live i' the sun, Seeking the food he eats And pleased with what he gets, Come hither, come hither, come hither: Here shall he see No enemy But winter and rough weather."
+    },
+    {
+      "role": 2,
+      "start": 158.94,
+      "end": 164.49,
+      "text": "I'll give you a verse to this note that I made yesterday in despite of my invention."
+    },
+    {
+      "role": 1,
+      "start": 164.49,
+      "end": 165.68,
+      "text": "And I'll sing it."
+    },
+    {
+      "role": 2,
+      "start": 165.68,
+      "end": 187.22,
+      "text": "Thus it goes:-- If it do come to pass That any man turn ass, Leaving his wealth and ease, A stubborn will to please, Ducdame, ducdame, ducdame: Here shall he see Gross fools as he, An if he will come to me."
+    },
+    {
+      "role": 1,
+      "start": 187.22,
+      "end": 189.8,
+      "text": "What's that 'ducdame'?"
+    },
+    {
+      "role": 2,
+      "start": 189.8,
+      "end": 202.7,
+      "text": "'Tis a Greek invocation, to call fools into a circle. I'll go sleep, if I can; if I cannot, I'll rail against all the first-born of Egypt."
+    },
+    {
+      "role": 1,
+      "start": 202.7,
+      "end": 205.67,
+      "text": "And I'll go seek the duke: his banquet is prepared."
+    },
+    {
+      "role": 0,
+      "start": 205.67,
+      "end": 207.8,
+      "text": "Exeunt severally."
+    }
+  ]
+}

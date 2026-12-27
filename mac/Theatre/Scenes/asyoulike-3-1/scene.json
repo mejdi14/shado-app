@@ -1,0 +1,59 @@
+{
+  "id": "asyoulike-3-1",
+  "title": "Oliver’s Orders",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Duke Frederick",
+    "Oliver"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Chugosh",
+    "Larysa Jaworski"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.39–00:01:11.56",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 54.17,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.58,
+      "text": "A room in the palace. Enter Duke Frederick, Lords, and Oliver."
+    },
+    {
+      "role": 1,
+      "start": 4.58,
+      "end": 19.87,
+      "text": "Not see him since? Sir, sir, that cannot be: But were I not the better part made mercy, I should not seek an absent argument Of my revenge, thou present. But look to it: Find out thy brother, wheresoe'er he is; Seek him with candle;"
+    },
+    {
+      "role": 1,
+      "start": 19.87,
+      "end": 35.81,
+      "text": "bring him dead or living Within this twelvemonth, or turn thou no more To seek a living in our territory. Thy lands and all things that thou dost call thine Worth seizure do we seize into our hands, Till thou canst quit thee by thy brothers mouth Of what we think against thee."
+    },
+    {
+      "role": 2,
+      "start": 35.81,
+      "end": 42.02,
+      "text": "O that your highness knew my heart in this! I never loved my brother in my life."
+    },
+    {
+      "role": 1,
+      "start": 42.02,
+      "end": 52.63,
+      "text": "More villain thou. Well, push him out of doors; And let my officers of such a nature Make an extent upon his house and lands: Do this expediently and turn him going."
+    },
+    {
+      "role": 0,
+      "start": 52.63,
+      "end": 54.17,
+      "text": "Exeunt."
+    }
+  ]
+}

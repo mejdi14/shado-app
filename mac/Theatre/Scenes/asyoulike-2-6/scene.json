@@ -1,0 +1,59 @@
+{
+  "id": "asyoulike-2-6",
+  "title": "Adam Grows Faint",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene VI",
+  "roles": [
+    "Narrator",
+    "Adam",
+    "Orlando"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Brian Edwards",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:17:05.94–00:18:12.29",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/full.html",
+  "duration": 66.35,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.28,
+      "text": "The forest. Enter Orlando and Adam."
+    },
+    {
+      "role": 1,
+      "start": 3.28,
+      "end": 12.48,
+      "text": "Dear master, I can go no further. O, I die for food! Here lie I down, and measure out my grave. Farewell, kind master."
+    },
+    {
+      "role": 2,
+      "start": 12.48,
+      "end": 30.98,
+      "text": "Why, how now, Adam! no greater heart in thee? Live a little; comfort a little; cheer thyself a little. If this uncouth forest yield any thing savage, I will either be food for it or bring it for food to thee. Thy conceit is nearer death than thy powers."
+    },
+    {
+      "role": 2,
+      "start": 30.98,
+      "end": 48.85,
+      "text": "For my sake be comfortable; hold death awhile at the arm's end: I will here be with thee presently; and if I bring thee not something to eat, I will give thee leave to die: but if thou diest before I come, thou art a mocker of my labour. Well said!"
+    },
+    {
+      "role": 2,
+      "start": 48.85,
+      "end": 64.67,
+      "text": "thou lookest cheerly, and I'll be with thee quickly. Yet thou liest in the bleak air: come, I will bear thee to some shelter; and thou shalt not die for lack of a dinner, if there live any thing in this desert. Cheerly, good Adam!"
+    },
+    {
+      "role": 0,
+      "start": 64.67,
+      "end": 66.35,
+      "text": "Exeunt."
+    }
+  ]
+}
