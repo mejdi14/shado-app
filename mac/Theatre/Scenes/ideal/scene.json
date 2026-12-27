@@ -1,0 +1,81 @@
+{
+  "id": "ideal",
+  "title": "Engaged by Lunch",
+  "play": "An Ideal Husband",
+  "author": "Oscar Wilde",
+  "act": "Act IV",
+  "roles": [
+    "Lord Goring",
+    "Lord Caversham"
+  ],
+  "readers": [
+    "John Gonzalez",
+    "Linton"
+  ],
+  "sourceURL": "https://librivox.org/an-ideal-husband-by-oscar-wilde/",
+  "sourceRange": "01:31.36–01:37.53, 01:40.36–01:59.53, 02:00.96–02:05.66, 02:07.57–02:24.55",
+  "textURL": "https://www.gutenberg.org/ebooks/885",
+  "duration": 47.02,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 6.17,
+      "text": "Well, sir, what are you doing here? Wasting your time as usual, I suppose?"
+    },
+    {
+      "role": 0,
+      "start": 6.17,
+      "end": 15.55,
+      "text": "My dear father, when one pays a visit, it is for the purpose of wasting other people’s time, not one’s own."
+    },
+    {
+      "role": 1,
+      "start": 15.55,
+      "end": 19.33,
+      "text": "Have you been thinking over what I spoke to you about last night?"
+    },
+    {
+      "role": 0,
+      "start": 19.33,
+      "end": 22.54,
+      "text": "I have been thinking of nothing else."
+    },
+    {
+      "role": 1,
+      "start": 22.54,
+      "end": 25.34,
+      "text": "Engaged to be married yet?"
+    },
+    {
+      "role": 0,
+      "start": 25.34,
+      "end": 30.04,
+      "text": "Not yet, but I hope to be before lunchtime."
+    },
+    {
+      "role": 1,
+      "start": 30.04,
+      "end": 34.82,
+      "text": "You can have till dinnertime if it would be of any convenience to you."
+    },
+    {
+      "role": 0,
+      "start": 34.82,
+      "end": 39.89,
+      "text": "Thanks awfully, but I think I’d sooner be engaged before lunch."
+    },
+    {
+      "role": 1,
+      "start": 39.89,
+      "end": 44.58,
+      "text": "Humph! Never know when you are serious or not."
+    },
+    {
+      "role": 0,
+      "start": 44.58,
+      "end": 47.02,
+      "text": "Neither do I, father."
+    }
+  ]
+}
