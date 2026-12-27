@@ -1,0 +1,351 @@
+{
+  "id": "cyrano-3-5",
+  "title": "Christian Speaks for Himself",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene V",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Duenna",
+    "Christian",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "gloriana",
+    "catrose",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:15:39.09–00:17:47.61",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 128.52,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.51,
+      "text": "Christian, Roxane, the duenna."
+    },
+    {
+      "role": 0,
+      "start": 4.51,
+      "end": 10.67,
+      "text": "Coming out of Clomire's house, with a company of friends, whom she leaves. Bows and good-byes."
+    },
+    {
+      "role": 1,
+      "start": 10.67,
+      "end": 14.57,
+      "text": "Barthenoide!—Alcandre!—Gremione!—"
+    },
+    {
+      "role": 0,
+      "start": 14.57,
+      "end": 16.31,
+      "text": "Bitterly disappointed."
+    },
+    {
+      "role": 2,
+      "start": 16.31,
+      "end": 19.37,
+      "text": "We've missed the speech upon the Tender Passion!"
+    },
+    {
+      "role": 0,
+      "start": 19.37,
+      "end": 21.15,
+      "text": "Goes into Roxane's house."
+    },
+    {
+      "role": 0,
+      "start": 21.15,
+      "end": 22.36,
+      "text": "Still bowing."
+    },
+    {
+      "role": 1,
+      "start": 22.36,
+      "end": 24.26,
+      "text": "Urimedonte—adieu!"
+    },
+    {
+      "role": 0,
+      "start": 24.26,
+      "end": 31.41,
+      "text": "All bow to Roxane and to each other, and then separate, going up different streets. Roxane suddenly seeing Christian."
+    },
+    {
+      "role": 1,
+      "start": 31.41,
+      "end": 32.19,
+      "text": "You!"
+    },
+    {
+      "role": 0,
+      "start": 32.19,
+      "end": 33.31,
+      "text": "She goes to him."
+    },
+    {
+      "role": 1,
+      "start": 33.31,
+      "end": 39.67,
+      "text": "Evening falls. Let's sit. Speak on. I listen."
+    },
+    {
+      "role": 0,
+      "start": 39.67,
+      "end": 42.7,
+      "text": "Sits by her on the bench. A silence."
+    },
+    {
+      "role": 3,
+      "start": 42.7,
+      "end": 44.28,
+      "text": "Oh! I love you!"
+    },
+    {
+      "role": 0,
+      "start": 44.28,
+      "end": 45.77,
+      "text": "Shutting her eyes."
+    },
+    {
+      "role": 1,
+      "start": 45.77,
+      "end": 48.22,
+      "text": "Ay, speak to me of love."
+    },
+    {
+      "role": 3,
+      "start": 48.22,
+      "end": 49.49,
+      "text": "I love thee!"
+    },
+    {
+      "role": 1,
+      "start": 49.49,
+      "end": 52.44,
+      "text": "That's The theme! But vary it."
+    },
+    {
+      "role": 3,
+      "start": 52.44,
+      "end": 53.22,
+      "text": "I…"
+    },
+    {
+      "role": 1,
+      "start": 53.22,
+      "end": 54.41,
+      "text": "Vary it!"
+    },
+    {
+      "role": 3,
+      "start": 54.41,
+      "end": 55.91,
+      "text": "I love you so!"
+    },
+    {
+      "role": 1,
+      "start": 55.91,
+      "end": 58.85,
+      "text": "Oh! without doubt!—and then?…"
+    },
+    {
+      "role": 3,
+      "start": 58.85,
+      "end": 67.67,
+      "text": "And then—I should be—oh!—so glad—so glad If you would love me!—Roxane, tell me so!"
+    },
+    {
+      "role": 0,
+      "start": 67.67,
+      "end": 69.24,
+      "text": "With a little grimace."
+    },
+    {
+      "role": 1,
+      "start": 69.24,
+      "end": 75.17,
+      "text": "I hoped for cream,—you give me gruel! Say How love possesses you?"
+    },
+    {
+      "role": 3,
+      "start": 75.17,
+      "end": 76.45,
+      "text": "Oh utterly!"
+    },
+    {
+      "role": 1,
+      "start": 76.45,
+      "end": 80.2,
+      "text": "Come, come!… unknot those tangled sentiments!"
+    },
+    {
+      "role": 3,
+      "start": 80.2,
+      "end": 81.7,
+      "text": "Your throat I'd kiss it!"
+    },
+    {
+      "role": 1,
+      "start": 81.7,
+      "end": 82.72,
+      "text": "Christian!"
+    },
+    {
+      "role": 3,
+      "start": 82.72,
+      "end": 83.82,
+      "text": "I love thee!"
+    },
+    {
+      "role": 0,
+      "start": 83.82,
+      "end": 85.06,
+      "text": "Half-rising."
+    },
+    {
+      "role": 1,
+      "start": 85.06,
+      "end": 85.97,
+      "text": "Again!"
+    },
+    {
+      "role": 0,
+      "start": 85.97,
+      "end": 87.86,
+      "text": "Eagerly, detaining her."
+    },
+    {
+      "role": 3,
+      "start": 87.86,
+      "end": 89.42,
+      "text": "No, no! I love thee not!"
+    },
+    {
+      "role": 0,
+      "start": 89.42,
+      "end": 90.94,
+      "text": "Reseating herself."
+    },
+    {
+      "role": 1,
+      "start": 90.94,
+      "end": 91.8,
+      "text": "'Tis well!"
+    },
+    {
+      "role": 3,
+      "start": 91.8,
+      "end": 93.41,
+      "text": "But I adore thee!"
+    },
+    {
+      "role": 0,
+      "start": 93.41,
+      "end": 95.53,
+      "text": "Rising, and going further off."
+    },
+    {
+      "role": 1,
+      "start": 95.53,
+      "end": 96.37,
+      "text": "Oh!"
+    },
+    {
+      "role": 3,
+      "start": 96.37,
+      "end": 98.15,
+      "text": "I am grown stupid!"
+    },
+    {
+      "role": 0,
+      "start": 98.15,
+      "end": 98.15,
+      "text": "Dryly."
+    },
+    {
+      "role": 1,
+      "start": 98.15,
+      "end": 103.25,
+      "text": "And that displeases me, almost as much As 'twould displease me if you grew ill-favored."
+    },
+    {
+      "role": 3,
+      "start": 103.25,
+      "end": 103.71,
+      "text": "But…"
+    },
+    {
+      "role": 1,
+      "start": 103.71,
+      "end": 106.55,
+      "text": "Rally your poor eloquence that's flown!"
+    },
+    {
+      "role": 3,
+      "start": 106.55,
+      "end": 107.28,
+      "text": "I…"
+    },
+    {
+      "role": 1,
+      "start": 107.28,
+      "end": 110.47,
+      "text": "Yes, you love me, that I know. Adieu."
+    },
+    {
+      "role": 0,
+      "start": 110.47,
+      "end": 112.51,
+      "text": "She goes toward her house."
+    },
+    {
+      "role": 3,
+      "start": 112.51,
+      "end": 114.76,
+      "text": "Oh, go not yet! I'd tell you—"
+    },
+    {
+      "role": 0,
+      "start": 114.76,
+      "end": 115.9,
+      "text": "Opening the door."
+    },
+    {
+      "role": 1,
+      "start": 115.9,
+      "end": 120.5,
+      "text": "You adore me? I've heard it very oft. No!—Go away!"
+    },
+    {
+      "role": 3,
+      "start": 120.5,
+      "end": 121.71,
+      "text": "But I would fain…"
+    },
+    {
+      "role": 0,
+      "start": 121.71,
+      "end": 123.78,
+      "text": "She shuts the door in his face."
+    },
+    {
+      "role": 0,
+      "start": 123.78,
+      "end": 126.14,
+      "text": "Who has re-entered unseen."
+    },
+    {
+      "role": 4,
+      "start": 126.14,
+      "end": 128.52,
+      "text": "I' faith! It is successful!"
+    }
+  ]
+}

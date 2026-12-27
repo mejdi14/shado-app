@@ -1,0 +1,173 @@
+{
+  "id": "cyrano-2-5",
+  "title": "A Treat for the Duenna",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene V",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Duenna"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "gloriana"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:16:10.43–00:17:40.14",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 89.71,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.13,
+      "text": "Cyrano, Roxane, the duenna."
+    },
+    {
+      "role": 1,
+      "start": 4.13,
+      "end": 11.0,
+      "text": "Ah! if I see but the faint glimmer of hope, then I draw out my letter!"
+    },
+    {
+      "role": 0,
+      "start": 11.0,
+      "end": 18.04,
+      "text": "Roxane, masked, followed by the duenna, appears at the glass pane of the door. He opens quickly."
+    },
+    {
+      "role": 1,
+      "start": 18.04,
+      "end": 18.78,
+      "text": "Enter!…"
+    },
+    {
+      "role": 0,
+      "start": 18.78,
+      "end": 20.61,
+      "text": "Walking up to the duenna."
+    },
+    {
+      "role": 1,
+      "start": 20.61,
+      "end": 22.3,
+      "text": "Two words with you, Duenna."
+    },
+    {
+      "role": 2,
+      "start": 22.3,
+      "end": 24.9,
+      "text": "Four, Sir, an it like you."
+    },
+    {
+      "role": 1,
+      "start": 24.9,
+      "end": 28.41,
+      "text": "Are you fond of sweet things?"
+    },
+    {
+      "role": 2,
+      "start": 28.41,
+      "end": 31.98,
+      "text": "Ay, I could eat myself sick on them!"
+    },
+    {
+      "role": 0,
+      "start": 31.98,
+      "end": 34.49,
+      "text": "Catching up some of the paper bags from the counter."
+    },
+    {
+      "role": 1,
+      "start": 34.49,
+      "end": 39.6,
+      "text": "Good. See you these two sonnets of Monsieur Beuserade…"
+    },
+    {
+      "role": 2,
+      "start": 39.6,
+      "end": 40.54,
+      "text": "Hey?"
+    },
+    {
+      "role": 1,
+      "start": 40.54,
+      "end": 43.89,
+      "text": "…Which I fill for you with cream cakes!"
+    },
+    {
+      "role": 0,
+      "start": 43.89,
+      "end": 45.59,
+      "text": "Changing her expression."
+    },
+    {
+      "role": 2,
+      "start": 45.59,
+      "end": 46.64,
+      "text": "Ha."
+    },
+    {
+      "role": 1,
+      "start": 46.64,
+      "end": 50.92,
+      "text": "What say you to the cake they call a little puff?"
+    },
+    {
+      "role": 2,
+      "start": 50.92,
+      "end": 55.69,
+      "text": "If made with cream, Sir, I love them passing well."
+    },
+    {
+      "role": 1,
+      "start": 55.69,
+      "end": 69.12,
+      "text": "Here I plunge six for your eating into the bosom of a poem by Saint Amant! And in these verses of Chapelain I glide a lighter morsel. Stay, love you hot cakes?"
+    },
+    {
+      "role": 2,
+      "start": 69.12,
+      "end": 71.96,
+      "text": "Ay, to the core of my heart!"
+    },
+    {
+      "role": 0,
+      "start": 71.96,
+      "end": 74.1,
+      "text": "Filling her arms with the bags."
+    },
+    {
+      "role": 1,
+      "start": 74.1,
+      "end": 76.93,
+      "text": "Pleasure me then; go eat them all in the street."
+    },
+    {
+      "role": 2,
+      "start": 76.93,
+      "end": 77.95,
+      "text": "But…"
+    },
+    {
+      "role": 0,
+      "start": 77.95,
+      "end": 79.19,
+      "text": "Pushing her out."
+    },
+    {
+      "role": 1,
+      "start": 79.19,
+      "end": 82.56,
+      "text": "And come not back till the very last crumb be eaten!"
+    },
+    {
+      "role": 0,
+      "start": 82.56,
+      "end": 89.71,
+      "text": "He shuts the door, comes down toward Roxane, and, uncovering, stands at a respectful distance from her."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "cyrano-3-7",
+  "title": "The Friar Loses His Way",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene VII",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Friar",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "Trevedhek",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:29:37.31–00:30:13.48",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 36.17,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.39,
+      "text": "Cyrano, Christian, a capuchin friar."
+    },
+    {
+      "role": 0,
+      "start": 5.39,
+      "end": 6.63,
+      "text": "To the friar."
+    },
+    {
+      "role": 1,
+      "start": 6.63,
+      "end": 9.49,
+      "text": "What do you, playing at Diogenes?"
+    },
+    {
+      "role": 2,
+      "start": 9.49,
+      "end": 12.54,
+      "text": "I seek the house of Madame…"
+    },
+    {
+      "role": 3,
+      "start": 12.54,
+      "end": 14.37,
+      "text": "Oh! plague take him!"
+    },
+    {
+      "role": 2,
+      "start": 14.37,
+      "end": 16.65,
+      "text": "Madeleine Robin…"
+    },
+    {
+      "role": 3,
+      "start": 16.65,
+      "end": 17.74,
+      "text": "What would he?…"
+    },
+    {
+      "role": 0,
+      "start": 17.74,
+      "end": 19.8,
+      "text": "Pointing to a street at the back."
+    },
+    {
+      "role": 1,
+      "start": 19.8,
+      "end": 21.86,
+      "text": "This way! Straight on…"
+    },
+    {
+      "role": 2,
+      "start": 21.86,
+      "end": 28.83,
+      "text": "I thank you, and, in your intention Will tell my rosary to its last bead."
+    },
+    {
+      "role": 0,
+      "start": 28.83,
+      "end": 29.99,
+      "text": "He goes out."
+    },
+    {
+      "role": 1,
+      "start": 29.99,
+      "end": 34.22,
+      "text": "Good luck! My blessings rest upon your cowl!"
+    },
+    {
+      "role": 0,
+      "start": 34.22,
+      "end": 36.17,
+      "text": "He goes back to Christian."
+    }
+  ]
+}

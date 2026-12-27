@@ -1,0 +1,739 @@
+{
+  "id": "cyrano-1-3",
+  "title": "Montfleury Takes the Stage",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "First Marquis",
+    "Second Marquis",
+    "De Guiche",
+    "Christian",
+    "Pickpocket",
+    "Audience",
+    "Burgher",
+    "Cries of Delight",
+    "Laughter and Cries",
+    "Le Bret",
+    "Spectator",
+    "Murmurs",
+    "Page",
+    "Marquis",
+    "Another Marquis",
+    "Ragueneau",
+    "Pit",
+    "Montfleury",
+    "Cyrano",
+    "Different Voices",
+    "Cuigy"
+  ],
+  "readers": [
+    "balaonspace",
+    "MrsHand",
+    "LibriVox cast",
+    "alanmapstone",
+    "catrose",
+    "dlolso21",
+    "LibriVox cast",
+    "rf",
+    "LibriVox cast",
+    "LibriVox cast",
+    "Algy Pug",
+    "Availle",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibbyG",
+    "LibriVox cast",
+    "BeniaminoMassimo",
+    "Adamski",
+    "LibriVox cast",
+    "arnaldo4455"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:17:51.05–00:23:59.64",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 368.59,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.16,
+      "text": "The same, all but Lignière. De Guiche, Valvert, then Montfleury."
+    },
+    {
+      "role": 0,
+      "start": 7.16,
+      "end": 15.63,
+      "text": "Watching De Guiche, who comes down from Roxane's box, and crosses the pit surrounded by obsequious noblemen, among them the Viscount de Valvert."
+    },
+    {
+      "role": 1,
+      "start": 15.63,
+      "end": 17.8,
+      "text": "He pays a fine court, your De Guiche!"
+    },
+    {
+      "role": 2,
+      "start": 17.8,
+      "end": 19.33,
+      "text": "Faugh!… Another Gascon!"
+    },
+    {
+      "role": 1,
+      "start": 19.33,
+      "end": 26.38,
+      "text": "Ay, but the cold, supple Gascon—that is the stuff success is made of! Believe me, we had best make our bow to him."
+    },
+    {
+      "role": 0,
+      "start": 26.38,
+      "end": 28.18,
+      "text": "They go toward De Guiche."
+    },
+    {
+      "role": 2,
+      "start": 28.18,
+      "end": 34.71,
+      "text": "What fine ribbons! How call you the color, Count de Guiche? 'Kiss me, my darling,' or 'Timid Fawn?'"
+    },
+    {
+      "role": 3,
+      "start": 34.71,
+      "end": 37.91,
+      "text": "'Tis the color called 'Sick Spaniard.'"
+    },
+    {
+      "role": 1,
+      "start": 37.91,
+      "end": 44.31,
+      "text": "'Faith! The color speaks truth, for, thanks to your valor, things will soon go ill for Spain in Flanders."
+    },
+    {
+      "role": 3,
+      "start": 44.31,
+      "end": 46.93,
+      "text": "I go on the stage! Will you come?"
+    },
+    {
+      "role": 0,
+      "start": 46.93,
+      "end": 53.86,
+      "text": "He goes toward the stage, followed by the marquises and gentlemen. Turning, he calls."
+    },
+    {
+      "role": 3,
+      "start": 53.86,
+      "end": 56.45,
+      "text": "Come you Valvert!"
+    },
+    {
+      "role": 0,
+      "start": 56.45,
+      "end": 59.69,
+      "text": "Who is watching and listening, starts on hearing this name."
+    },
+    {
+      "role": 4,
+      "start": 59.69,
+      "end": 63.56,
+      "text": "The Viscount! Ah! I will throw full in his face my…"
+    },
+    {
+      "role": 0,
+      "start": 63.56,
+      "end": 70.32,
+      "text": "He puts his hand in his pocket, and finds there the hand of a pickpocket who is about to rob him. He turns round."
+    },
+    {
+      "role": 4,
+      "start": 70.32,
+      "end": 71.13,
+      "text": "Hey?"
+    },
+    {
+      "role": 5,
+      "start": 71.13,
+      "end": 72.22,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 72.22,
+      "end": 73.6,
+      "text": "Holding him tightly."
+    },
+    {
+      "role": 4,
+      "start": 73.6,
+      "end": 75.43,
+      "text": "I was looking for a glove."
+    },
+    {
+      "role": 0,
+      "start": 75.43,
+      "end": 77.02,
+      "text": "Smiling piteously."
+    },
+    {
+      "role": 5,
+      "start": 77.02,
+      "end": 78.88,
+      "text": "And you find a hand."
+    },
+    {
+      "role": 0,
+      "start": 78.88,
+      "end": 81.75,
+      "text": "Changing his tone, quickly and in a whisper."
+    },
+    {
+      "role": 5,
+      "start": 81.75,
+      "end": 85.59,
+      "text": "Let me but go, and I will deliver you a secret."
+    },
+    {
+      "role": 0,
+      "start": 85.59,
+      "end": 87.08,
+      "text": "Still holding him."
+    },
+    {
+      "role": 4,
+      "start": 87.08,
+      "end": 87.97,
+      "text": "What is it?"
+    },
+    {
+      "role": 5,
+      "start": 87.97,
+      "end": 90.79,
+      "text": "Lignière… he who has just left you…"
+    },
+    {
+      "role": 0,
+      "start": 90.79,
+      "end": 91.87,
+      "text": "Same play."
+    },
+    {
+      "role": 4,
+      "start": 91.87,
+      "end": 92.73,
+      "text": "Well?"
+    },
+    {
+      "role": 5,
+      "start": 92.73,
+      "end": 101.42,
+      "text": "His life is in peril. A song writ by him has given offense in high places—and a hundred men—I am of them—are posted to-night…"
+    },
+    {
+      "role": 4,
+      "start": 101.42,
+      "end": 103.72,
+      "text": "A hundred men! By whom posted?"
+    },
+    {
+      "role": 5,
+      "start": 103.72,
+      "end": 105.95,
+      "text": "I may not say—a secret…"
+    },
+    {
+      "role": 0,
+      "start": 105.95,
+      "end": 107.55,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 4,
+      "start": 107.55,
+      "end": 108.84,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 108.84,
+      "end": 110.19,
+      "text": "With great dignity."
+    },
+    {
+      "role": 5,
+      "start": 110.19,
+      "end": 111.38,
+      "text": "…Of the profession."
+    },
+    {
+      "role": 4,
+      "start": 111.38,
+      "end": 112.57,
+      "text": "Where are they posted?"
+    },
+    {
+      "role": 5,
+      "start": 112.57,
+      "end": 116.77,
+      "text": "At the Porte de Nesle. On his way homeward. Warn him."
+    },
+    {
+      "role": 0,
+      "start": 116.77,
+      "end": 118.86,
+      "text": "Letting go of his wrists."
+    },
+    {
+      "role": 4,
+      "start": 118.86,
+      "end": 120.41,
+      "text": "But where can I find him?"
+    },
+    {
+      "role": 5,
+      "start": 120.41,
+      "end": 131.72,
+      "text": "Run round to all the taverns—The Golden Wine Press, the Pine Cone, The Belt that Bursts, The Two Torches, The Three Funnels, and at each leave a word that shall put him on his guard."
+    },
+    {
+      "role": 4,
+      "start": 131.72,
+      "end": 135.84,
+      "text": "Good—I fly! Ah, the scoundrels! A hundred men 'gainst one!"
+    },
+    {
+      "role": 0,
+      "start": 135.84,
+      "end": 138.19,
+      "text": "Looking lovingly at Roxane."
+    },
+    {
+      "role": 4,
+      "start": 138.19,
+      "end": 139.95,
+      "text": "Ah, to leave her!…"
+    },
+    {
+      "role": 0,
+      "start": 139.95,
+      "end": 141.84,
+      "text": "Looking with rage at Valvert."
+    },
+    {
+      "role": 4,
+      "start": 141.84,
+      "end": 145.47,
+      "text": "and him!… But save Lignière I must!"
+    },
+    {
+      "role": 0,
+      "start": 145.47,
+      "end": 162.62,
+      "text": "He hurries out. De Guiche, the viscount, the marquises, have all disappeared behind the curtain to take their places on the benches placed on the stage. The pit is quite full; the galleries and boxes are also crowded."
+    },
+    {
+      "role": 6,
+      "start": 162.62,
+      "end": 163.48,
+      "text": "Begin!"
+    },
+    {
+      "role": 0,
+      "start": 163.48,
+      "end": 167.54,
+      "text": "Whose wig is drawn up on the end of a string by a page in the upper gallery."
+    },
+    {
+      "role": 7,
+      "start": 167.54,
+      "end": 168.84,
+      "text": "My wig!"
+    },
+    {
+      "role": 8,
+      "start": 168.84,
+      "end": 172.49,
+      "text": "He is bald! Bravo, pages—ha! ha! ha!…"
+    },
+    {
+      "role": 0,
+      "start": 172.49,
+      "end": 174.69,
+      "text": "Furious, shaking his fist."
+    },
+    {
+      "role": 7,
+      "start": 174.69,
+      "end": 175.96,
+      "text": "Young villain!"
+    },
+    {
+      "role": 0,
+      "start": 175.96,
+      "end": 175.96,
+      "text": "Beginning very loud, and dying gradually away."
+    },
+    {
+      "role": 9,
+      "start": 175.96,
+      "end": 180.16,
+      "text": "Ha! ha! ha! ha! ha! ha!"
+    },
+    {
+      "role": 0,
+      "start": 180.16,
+      "end": 182.06,
+      "text": "Total silence."
+    },
+    {
+      "role": 0,
+      "start": 182.06,
+      "end": 182.06,
+      "text": "Astonished."
+    },
+    {
+      "role": 10,
+      "start": 182.06,
+      "end": 184.25,
+      "text": "What means this sudden silence?…"
+    },
+    {
+      "role": 0,
+      "start": 184.25,
+      "end": 187.77,
+      "text": "A spectator says something to him in a low voice."
+    },
+    {
+      "role": 10,
+      "start": 187.77,
+      "end": 188.87,
+      "text": "Is't true?"
+    },
+    {
+      "role": 11,
+      "start": 188.87,
+      "end": 191.68,
+      "text": "I have just heard it on good authority."
+    },
+    {
+      "role": 0,
+      "start": 191.68,
+      "end": 193.82,
+      "text": "Spreading through the hall."
+    },
+    {
+      "role": 12,
+      "start": 193.82,
+      "end": 203.54,
+      "text": "Hush! Is it he? No! Ay, I say! In the box with the bars in front! The Cardinal! The Cardinal! The Cardinal!"
+    },
+    {
+      "role": 13,
+      "start": 203.54,
+      "end": 206.67,
+      "text": "The devil! We shall have to behave ourselves…"
+    },
+    {
+      "role": 0,
+      "start": 206.67,
+      "end": 213.54,
+      "text": "A knock is heard upon the stage. Every one is motionless. A pause."
+    },
+    {
+      "role": 0,
+      "start": 213.54,
+      "end": 215.39,
+      "text": "In the silence, behind the curtain."
+    },
+    {
+      "role": 14,
+      "start": 215.39,
+      "end": 217.19,
+      "text": "Snuff that candle!"
+    },
+    {
+      "role": 0,
+      "start": 217.19,
+      "end": 219.6,
+      "text": "Putting his head through the opening in the curtain."
+    },
+    {
+      "role": 15,
+      "start": 219.6,
+      "end": 220.45,
+      "text": "A chair!"
+    },
+    {
+      "role": 0,
+      "start": 220.45,
+      "end": 230.96,
+      "text": "A chair is passed from hand to hand, over the heads of the spectators. The marquis takes it and disappears, after blowing some kisses to the boxes."
+    },
+    {
+      "role": 11,
+      "start": 230.96,
+      "end": 232.36,
+      "text": "Silence!"
+    },
+    {
+      "role": 0,
+      "start": 232.36,
+      "end": 250.7,
+      "text": "Three knocks are heard on the stage. The curtain opens in the centre Tableau. The marquises in insolent attitudes seated on each side of the stage. The scene represents a pastoral landscape. Four little lusters light the stage; the violins play softly."
+    },
+    {
+      "role": 0,
+      "start": 250.7,
+      "end": 253.33,
+      "text": "In a low voice to Ragueneau."
+    },
+    {
+      "role": 10,
+      "start": 253.33,
+      "end": 255.58,
+      "text": "Montfleury comes on the scene?"
+    },
+    {
+      "role": 0,
+      "start": 255.58,
+      "end": 255.58,
+      "text": "Also in a low voice."
+    },
+    {
+      "role": 16,
+      "start": 255.58,
+      "end": 257.81,
+      "text": "Ay, 'tis he who begins."
+    },
+    {
+      "role": 10,
+      "start": 257.81,
+      "end": 259.75,
+      "text": "Cyrano is not here."
+    },
+    {
+      "role": 16,
+      "start": 259.75,
+      "end": 261.6,
+      "text": "I have lost my wager."
+    },
+    {
+      "role": 10,
+      "start": 261.6,
+      "end": 262.89,
+      "text": "'Tis all the better!"
+    },
+    {
+      "role": 0,
+      "start": 262.89,
+      "end": 277.04,
+      "text": "An air on the drone-pipes is heard, and Montfleury enters, enormously stout, in an Arcadian shepherd's dress, a hat wreathed with roses drooping over one ear, blowing into a ribboned drone pipe."
+    },
+    {
+      "role": 0,
+      "start": 277.04,
+      "end": 278.18,
+      "text": "Applauding."
+    },
+    {
+      "role": 17,
+      "start": 278.18,
+      "end": 283.51,
+      "text": "Bravo, Montfleury! Montfleury!"
+    },
+    {
+      "role": 0,
+      "start": 283.51,
+      "end": 285.83,
+      "text": "After bowing low, begins the part of Phedon."
+    },
+    {
+      "role": 18,
+      "start": 285.83,
+      "end": 297.73,
+      "text": "'Heureux qui loin des cours, dans un lieu solitaire, Se prescrit a soi-meme un exil volontaire, Et qui, lorsque Zephire a souffle sur les bois…'"
+    },
+    {
+      "role": 0,
+      "start": 297.73,
+      "end": 298.93,
+      "text": "From the middle of the pit."
+    },
+    {
+      "role": 19,
+      "start": 298.93,
+      "end": 302.65,
+      "text": "Villain! Did I not forbid you to show your face here for month?"
+    },
+    {
+      "role": 0,
+      "start": 302.65,
+      "end": 306.58,
+      "text": "General stupor. Every one turns round. Murmurs."
+    },
+    {
+      "role": 20,
+      "start": 306.58,
+      "end": 309.59,
+      "text": "Hey?—What?—What is't?…"
+    },
+    {
+      "role": 0,
+      "start": 309.59,
+      "end": 311.91,
+      "text": "The people stand up in the boxes to look."
+    },
+    {
+      "role": 21,
+      "start": 311.91,
+      "end": 312.63,
+      "text": "'Tis he!"
+    },
+    {
+      "role": 0,
+      "start": 312.63,
+      "end": 312.63,
+      "text": "Terrified."
+    },
+    {
+      "role": 10,
+      "start": 312.63,
+      "end": 313.77,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 19,
+      "start": 313.77,
+      "end": 318.13,
+      "text": "King of clowns! Leave the stage this instant!"
+    },
+    {
+      "role": 0,
+      "start": 318.13,
+      "end": 318.13,
+      "text": "Indignantly."
+    },
+    {
+      "role": 6,
+      "start": 318.13,
+      "end": 319.33,
+      "text": "Oh!"
+    },
+    {
+      "role": 18,
+      "start": 319.33,
+      "end": 320.03,
+      "text": "But…"
+    },
+    {
+      "role": 19,
+      "start": 320.03,
+      "end": 322.8,
+      "text": "Do you dare defy me?"
+    },
+    {
+      "role": 0,
+      "start": 322.8,
+      "end": 324.53,
+      "text": "From the pit and the boxes."
+    },
+    {
+      "role": 20,
+      "start": 324.53,
+      "end": 328.91,
+      "text": "Peace! Enough!—Play on, Montfleury—fear nothing!"
+    },
+    {
+      "role": 0,
+      "start": 328.91,
+      "end": 330.54,
+      "text": "In a trembling voice."
+    },
+    {
+      "role": 18,
+      "start": 330.54,
+      "end": 333.98,
+      "text": "'Heureux qui loin des cours, dans un lieu sol—'"
+    },
+    {
+      "role": 0,
+      "start": 333.98,
+      "end": 335.29,
+      "text": "More fiercely."
+    },
+    {
+      "role": 19,
+      "start": 335.29,
+      "end": 340.12,
+      "text": "Well! Chief of all the blackguards, must I come and give you a taste of my cane?"
+    },
+    {
+      "role": 0,
+      "start": 340.12,
+      "end": 344.29,
+      "text": "A hand holding a cane starts up over the heads of the spectators."
+    },
+    {
+      "role": 0,
+      "start": 344.29,
+      "end": 346.56,
+      "text": "In a voice that trembles more and more."
+    },
+    {
+      "role": 18,
+      "start": 346.56,
+      "end": 348.3,
+      "text": "'Heureux qui…'"
+    },
+    {
+      "role": 0,
+      "start": 348.3,
+      "end": 349.6,
+      "text": "The cane is shaken."
+    },
+    {
+      "role": 19,
+      "start": 349.6,
+      "end": 351.06,
+      "text": "Off the stage!"
+    },
+    {
+      "role": 17,
+      "start": 351.06,
+      "end": 352.66,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 352.66,
+      "end": 353.52,
+      "text": "Choking."
+    },
+    {
+      "role": 18,
+      "start": 353.52,
+      "end": 355.41,
+      "text": "'Heureux qui loin des cours…'"
+    },
+    {
+      "role": 0,
+      "start": 355.41,
+      "end": 365.21,
+      "text": "Appearing suddenly in the pit, standing on a chair, his arms crossed, his beaver cocked fiercely, his mustache bristling, his nose terrible to see."
+    },
+    {
+      "role": 19,
+      "start": 365.21,
+      "end": 367.39,
+      "text": "Ah! I shall be angry in a minute!…"
+    },
+    {
+      "role": 0,
+      "start": 367.39,
+      "end": 368.59,
+      "text": "Sensation."
+    }
+  ]
+}

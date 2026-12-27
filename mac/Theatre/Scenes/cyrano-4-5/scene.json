@@ -1,0 +1,567 @@
+{
+  "id": "cyrano-4-5",
+  "title": "Roxane Arrives",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene V",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "Roxane",
+    "Cyrano",
+    "Christian",
+    "First Cadet",
+    "Le Bret",
+    "Carbon de Castel-Jaloux",
+    "All",
+    "Cadet",
+    "Another Cadet"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "musicalheart1",
+    "Adamski",
+    "catrose",
+    "DSayers",
+    "Algy Pug",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:21:30.72–00:25:52.63",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 261.91,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.15,
+      "text": "The same. Roxane."
+    },
+    {
+      "role": 1,
+      "start": 3.15,
+      "end": 6.43,
+      "text": "On the King's service! You?"
+    },
+    {
+      "role": 2,
+      "start": 6.43,
+      "end": 9.84,
+      "text": "Ay,—King Love's! What other king?"
+    },
+    {
+      "role": 3,
+      "start": 9.84,
+      "end": 11.23,
+      "text": "Great God!"
+    },
+    {
+      "role": 0,
+      "start": 11.23,
+      "end": 13.21,
+      "text": "Rushing forward."
+    },
+    {
+      "role": 4,
+      "start": 13.21,
+      "end": 14.36,
+      "text": "Why have you come?"
+    },
+    {
+      "role": 2,
+      "start": 14.36,
+      "end": 16.87,
+      "text": "This siege—'tis too long!"
+    },
+    {
+      "role": 4,
+      "start": 16.87,
+      "end": 17.96,
+      "text": "But why?…"
+    },
+    {
+      "role": 2,
+      "start": 17.96,
+      "end": 19.43,
+      "text": "I will tell you all!"
+    },
+    {
+      "role": 0,
+      "start": 19.43,
+      "end": 26.16,
+      "text": "Who, at the sound of her voice, has stood still, rooted to the ground, afraid to raise his eyes."
+    },
+    {
+      "role": 3,
+      "start": 26.16,
+      "end": 28.66,
+      "text": "My God! dare I look at her?"
+    },
+    {
+      "role": 1,
+      "start": 28.66,
+      "end": 30.46,
+      "text": "You cannot remain here!"
+    },
+    {
+      "role": 0,
+      "start": 30.46,
+      "end": 30.46,
+      "text": "Merrily."
+    },
+    {
+      "role": 2,
+      "start": 30.46,
+      "end": 34.38,
+      "text": "But I say yes! Who will push a drum hither for me?"
+    },
+    {
+      "role": 0,
+      "start": 34.38,
+      "end": 37.29,
+      "text": "She seats herself on the drum they roll forward."
+    },
+    {
+      "role": 2,
+      "start": 37.29,
+      "end": 39.48,
+      "text": "So! I thank you."
+    },
+    {
+      "role": 0,
+      "start": 39.48,
+      "end": 39.48,
+      "text": "She laughs."
+    },
+    {
+      "role": 2,
+      "start": 39.48,
+      "end": 42.81,
+      "text": "My carriage was fired at"
+    },
+    {
+      "role": 0,
+      "start": 42.81,
+      "end": 42.81,
+      "text": "Proudly."
+    },
+    {
+      "role": 2,
+      "start": 42.81,
+      "end": 52.09,
+      "text": "by the patrol! Look! would you not think 'twas made of a pumpkin, like Cinderella's chariot in the tale,—and the footmen out of rats?"
+    },
+    {
+      "role": 0,
+      "start": 52.09,
+      "end": 54.85,
+      "text": "Sending a kiss with her lips to Christian."
+    },
+    {
+      "role": 2,
+      "start": 54.85,
+      "end": 56.03,
+      "text": "Good-morrow!"
+    },
+    {
+      "role": 0,
+      "start": 56.03,
+      "end": 57.76,
+      "text": "Examining them all."
+    },
+    {
+      "role": 2,
+      "start": 57.76,
+      "end": 63.52,
+      "text": "You look not merry, any of you! Ah! know you that 'tis a long road to get to Arras?"
+    },
+    {
+      "role": 0,
+      "start": 63.52,
+      "end": 64.92,
+      "text": "Seeing Cyrano."
+    },
+    {
+      "role": 2,
+      "start": 64.92,
+      "end": 67.0,
+      "text": "Cousin, delighted!"
+    },
+    {
+      "role": 0,
+      "start": 67.0,
+      "end": 68.26,
+      "text": "Coming up to her."
+    },
+    {
+      "role": 3,
+      "start": 68.26,
+      "end": 70.75,
+      "text": "But how, in Heaven's name?…"
+    },
+    {
+      "role": 2,
+      "start": 70.75,
+      "end": 79.46,
+      "text": "How found I the way to the army? It was simple enough, for I had but to pass on and on, as far as I saw the country laid waste."
+    },
+    {
+      "role": 2,
+      "start": 79.46,
+      "end": 90.14,
+      "text": "Ah, what horrors were there! Had I not seen, then I could never have believed it! Well, gentlemen, if such be the service of your King, I would fainer serve mine!"
+    },
+    {
+      "role": 3,
+      "start": 90.14,
+      "end": 95.44,
+      "text": "But 'tis sheer madness! Where in the fiend's name did you get through?"
+    },
+    {
+      "role": 2,
+      "start": 95.44,
+      "end": 98.6,
+      "text": "Where? Through the Spanish lines."
+    },
+    {
+      "role": 5,
+      "start": 98.6,
+      "end": 102.66,
+      "text": "—For subtle craft, give me a woman!"
+    },
+    {
+      "role": 1,
+      "start": 102.66,
+      "end": 106.56,
+      "text": "But how did you pass through their lines?"
+    },
+    {
+      "role": 6,
+      "start": 106.56,
+      "end": 108.5,
+      "text": "Faith! that must have been a hard matter!…"
+    },
+    {
+      "role": 2,
+      "start": 108.5,
+      "end": 125.4,
+      "text": "None too hard. I but drove quietly forward in my carriage, and when some hidalgo of haughty mien would have stayed me, lo! I showed at the window my sweetest smile, and these Senors being (with no disrespect to you) the most gallant gentlemen in the world,—I passed on!"
+    },
+    {
+      "role": 7,
+      "start": 125.4,
+      "end": 133.23,
+      "text": "True, that smile is a passport! But you must have been asked frequently to give an account of where you were going, Madame?"
+    },
+    {
+      "role": 2,
+      "start": 133.23,
+      "end": 150.32,
+      "text": "Yes, frequently. Then I would answer, 'I go to see my lover.' At that word the very fiercest Spaniard of them all would gravely shut the carriage-door, and, with a gesture that a king might envy, make signal to his men to lower the muskets leveled at me;—"
+    },
+    {
+      "role": 2,
+      "start": 150.32,
+      "end": 161.71,
+      "text": "then, with melancholy but withal very graceful dignity—his beaver held to the wind that the plumes might flutter bravely, he would bow low, saying to me, 'Pass on, Senorita!'"
+    },
+    {
+      "role": 4,
+      "start": 161.71,
+      "end": 162.96,
+      "text": "But, Roxane…"
+    },
+    {
+      "role": 2,
+      "start": 162.96,
+      "end": 169.8,
+      "text": "Forgive me that I said, 'my lover!' But bethink you, had I said 'my husband,' not one of them had let me pass!"
+    },
+    {
+      "role": 4,
+      "start": 169.8,
+      "end": 170.12,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 170.12,
+      "end": 171.38,
+      "text": "What ails you?"
+    },
+    {
+      "role": 1,
+      "start": 171.38,
+      "end": 173.36,
+      "text": "You must leave this place!"
+    },
+    {
+      "role": 2,
+      "start": 173.36,
+      "end": 173.97,
+      "text": "I?"
+    },
+    {
+      "role": 3,
+      "start": 173.97,
+      "end": 175.63,
+      "text": "And that instantly!"
+    },
+    {
+      "role": 6,
+      "start": 175.63,
+      "end": 177.28,
+      "text": "No time to lose."
+    },
+    {
+      "role": 4,
+      "start": 177.28,
+      "end": 178.47,
+      "text": "Indeed, you must."
+    },
+    {
+      "role": 2,
+      "start": 178.47,
+      "end": 180.16,
+      "text": "But wherefore must I?"
+    },
+    {
+      "role": 0,
+      "start": 180.16,
+      "end": 181.31,
+      "text": "Embarrassed."
+    },
+    {
+      "role": 4,
+      "start": 181.31,
+      "end": 182.16,
+      "text": "'Tis that…"
+    },
+    {
+      "role": 0,
+      "start": 182.16,
+      "end": 183.02,
+      "text": "The same."
+    },
+    {
+      "role": 3,
+      "start": 183.02,
+      "end": 184.74,
+      "text": "—In three quarters of an hour…"
+    },
+    {
+      "role": 0,
+      "start": 184.74,
+      "end": 184.74,
+      "text": "The same."
+    },
+    {
+      "role": 1,
+      "start": 184.74,
+      "end": 185.77,
+      "text": "—Or for…"
+    },
+    {
+      "role": 0,
+      "start": 185.77,
+      "end": 185.77,
+      "text": "The same."
+    },
+    {
+      "role": 7,
+      "start": 185.77,
+      "end": 186.83,
+      "text": "It were best…"
+    },
+    {
+      "role": 0,
+      "start": 186.83,
+      "end": 186.83,
+      "text": "The same."
+    },
+    {
+      "role": 6,
+      "start": 186.83,
+      "end": 187.79,
+      "text": "You might…"
+    },
+    {
+      "role": 2,
+      "start": 187.79,
+      "end": 190.9,
+      "text": "You are going to fight?—I stay here."
+    },
+    {
+      "role": 8,
+      "start": 190.9,
+      "end": 192.52,
+      "text": "No, no!"
+    },
+    {
+      "role": 2,
+      "start": 192.52,
+      "end": 194.16,
+      "text": "He is my husband!"
+    },
+    {
+      "role": 0,
+      "start": 194.16,
+      "end": 196.82,
+      "text": "She throws herself into Christian's arms."
+    },
+    {
+      "role": 2,
+      "start": 196.82,
+      "end": 198.53,
+      "text": "They shall kill us both together!"
+    },
+    {
+      "role": 4,
+      "start": 198.53,
+      "end": 200.01,
+      "text": "Why do you look at me thus?"
+    },
+    {
+      "role": 2,
+      "start": 200.01,
+      "end": 201.45,
+      "text": "I will tell you why!"
+    },
+    {
+      "role": 0,
+      "start": 201.45,
+      "end": 202.54,
+      "text": "In despair."
+    },
+    {
+      "role": 1,
+      "start": 202.54,
+      "end": 204.99,
+      "text": "'Tis a post of mortal danger!"
+    },
+    {
+      "role": 0,
+      "start": 204.99,
+      "end": 206.09,
+      "text": "Turning round."
+    },
+    {
+      "role": 2,
+      "start": 206.09,
+      "end": 207.23,
+      "text": "Mortal danger!"
+    },
+    {
+      "role": 3,
+      "start": 207.23,
+      "end": 209.19,
+      "text": "Proof enough, that he has put us here!"
+    },
+    {
+      "role": 0,
+      "start": 209.19,
+      "end": 209.95,
+      "text": "To De Guiche."
+    },
+    {
+      "role": 2,
+      "start": 209.95,
+      "end": 212.24,
+      "text": "So, Sir, you would have made a widow of me?"
+    },
+    {
+      "role": 1,
+      "start": 212.24,
+      "end": 214.16,
+      "text": "Nay, on my oath…"
+    },
+    {
+      "role": 2,
+      "start": 214.16,
+      "end": 221.31,
+      "text": "I will not go! I am reckless now, and I shall not stir from here!—Besides, 'tis amusing!"
+    },
+    {
+      "role": 3,
+      "start": 221.31,
+      "end": 225.61,
+      "text": "Oh-ho! So our precieuse is a heroine!"
+    },
+    {
+      "role": 2,
+      "start": 225.61,
+      "end": 228.44,
+      "text": "Monsieur de Bergerac, I am your cousin."
+    },
+    {
+      "role": 9,
+      "start": 228.44,
+      "end": 230.02,
+      "text": "We will defend you well!"
+    },
+    {
+      "role": 0,
+      "start": 230.02,
+      "end": 231.62,
+      "text": "More and more excited."
+    },
+    {
+      "role": 2,
+      "start": 231.62,
+      "end": 233.9,
+      "text": "I have no fear of that, my friends!"
+    },
+    {
+      "role": 0,
+      "start": 233.9,
+      "end": 235.09,
+      "text": "In ecstasy."
+    },
+    {
+      "role": 10,
+      "start": 235.09,
+      "end": 239.46,
+      "text": "The whole camp smells sweet of orris-root!"
+    },
+    {
+      "role": 2,
+      "start": 239.46,
+      "end": 243.76,
+      "text": "And, by good luck, I have chosen a hat that will suit well with the battlefield!"
+    },
+    {
+      "role": 0,
+      "start": 243.76,
+      "end": 245.1,
+      "text": "Looking at De Guiche."
+    },
+    {
+      "role": 2,
+      "start": 245.1,
+      "end": 250.07,
+      "text": "But were it not wisest that the Count retire? They may begin the attack."
+    },
+    {
+      "role": 1,
+      "start": 250.07,
+      "end": 259.7,
+      "text": "That is not to be brooked! I go to inspect the cannon, and shall return. You have still time—think better of it!"
+    },
+    {
+      "role": 2,
+      "start": 259.7,
+      "end": 260.49,
+      "text": "Never!"
+    },
+    {
+      "role": 0,
+      "start": 260.49,
+      "end": 261.91,
+      "text": "De Guiche goes out."
+    }
+  ]
+}

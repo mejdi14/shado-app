@@ -1,0 +1,267 @@
+{
+  "id": "cyrano-4-2",
+  "title": "The Hungry Cadets",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Carbon de Castel-Jaloux",
+    "First Cadet",
+    "Second Cadet",
+    "Cadets",
+    "Third Cadet",
+    "Fourth Cadet",
+    "Another Cadet",
+    "Sportsman",
+    "Angler",
+    "All"
+  ],
+  "readers": [
+    "balaonspace",
+    "ToddHW",
+    "ElleyKat (First Gascon) & LibriVox cast",
+    "gloriana",
+    "LibriVox cast",
+    "msfry",
+    "LibriVox cast",
+    "LibriVox cast",
+    "ElleyKat (First Gascon)",
+    "wib66 (Second Gascon)",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:04:16.43–00:06:23.28",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 126.85,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.95,
+      "text": "The same, all but Cyrano. The day is breaking in a rosy light. The town of Arras is golden in the horizon."
+    },
+    {
+      "role": 0,
+      "start": 9.95,
+      "end": 23.37,
+      "text": "The report of cannon is heard in the distance, followed immediately by the beating of drums far away to the left. Other drums are heard much nearer. Sounds of stirring in the camp. Voices of officers in the distance."
+    },
+    {
+      "role": 0,
+      "start": 23.37,
+      "end": 23.37,
+      "text": "Sighing."
+    },
+    {
+      "role": 1,
+      "start": 23.37,
+      "end": 24.69,
+      "text": "The reveille!"
+    },
+    {
+      "role": 0,
+      "start": 24.69,
+      "end": 27.44,
+      "text": "The cadets move and stretch themselves."
+    },
+    {
+      "role": 1,
+      "start": 27.44,
+      "end": 34.58,
+      "text": "Nourishing sleep! Thou art at an end!… I know well what will be their first cry!"
+    },
+    {
+      "role": 0,
+      "start": 34.58,
+      "end": 36.87,
+      "text": "Sitting up."
+    },
+    {
+      "role": 2,
+      "start": 36.87,
+      "end": 38.98,
+      "text": "I am so hungry!"
+    },
+    {
+      "role": 3,
+      "start": 38.98,
+      "end": 40.84,
+      "text": "I am dying of hunger."
+    },
+    {
+      "role": 4,
+      "start": 40.84,
+      "end": 41.47,
+      "text": "Oh!"
+    },
+    {
+      "role": 1,
+      "start": 41.47,
+      "end": 43.06,
+      "text": "Up with you!"
+    },
+    {
+      "role": 5,
+      "start": 43.06,
+      "end": 44.46,
+      "text": "—Cannot move a limb."
+    },
+    {
+      "role": 6,
+      "start": 44.46,
+      "end": 46.83,
+      "text": "Nor can I."
+    },
+    {
+      "role": 0,
+      "start": 46.83,
+      "end": 49.61,
+      "text": "Looking at himself in a bit of armor."
+    },
+    {
+      "role": 2,
+      "start": 49.61,
+      "end": 56.7,
+      "text": "My tongue is yellow. The air at this season of the year is hard to digest."
+    },
+    {
+      "role": 7,
+      "start": 56.7,
+      "end": 59.39,
+      "text": "My coronet for a bit of Chester!"
+    },
+    {
+      "role": 7,
+      "start": 59.39,
+      "end": 67.14,
+      "text": "If none can furnish to my gaster wherewith to make a pint of chyle, I shall retire to my tent—like Achilles!"
+    },
+    {
+      "role": 7,
+      "start": 67.14,
+      "end": 71.17,
+      "text": "Oh! something! were it but a crust!"
+    },
+    {
+      "role": 0,
+      "start": 71.17,
+      "end": 74.08,
+      "text": "Going to the tent and calling softly."
+    },
+    {
+      "role": 1,
+      "start": 74.08,
+      "end": 74.95,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 4,
+      "start": 74.95,
+      "end": 77.25,
+      "text": "We are dying!"
+    },
+    {
+      "role": 0,
+      "start": 77.25,
+      "end": 80.97,
+      "text": "Continuing to speak under his breath at the opening of the tent."
+    },
+    {
+      "role": 1,
+      "start": 80.97,
+      "end": 86.91,
+      "text": "Come to my aid, you, who have the art of quick retort and gay jest. Come, hearten them up."
+    },
+    {
+      "role": 0,
+      "start": 86.91,
+      "end": 90.82,
+      "text": "Rushing toward another who is munching something."
+    },
+    {
+      "role": 3,
+      "start": 90.82,
+      "end": 92.38,
+      "text": "What are you crunching there?"
+    },
+    {
+      "role": 2,
+      "start": 92.38,
+      "end": 99.85,
+      "text": "Cannon-wads soaked in axle-grease! 'Tis poor hunting round about Arras!"
+    },
+    {
+      "role": 0,
+      "start": 99.85,
+      "end": 100.58,
+      "text": "Entering."
+    },
+    {
+      "role": 8,
+      "start": 100.58,
+      "end": 103.45,
+      "text": "I have been after game."
+    },
+    {
+      "role": 0,
+      "start": 103.45,
+      "end": 104.4,
+      "text": "Following him."
+    },
+    {
+      "role": 9,
+      "start": 104.4,
+      "end": 106.05,
+      "text": "And I after fish."
+    },
+    {
+      "role": 0,
+      "start": 106.05,
+      "end": 107.99,
+      "text": "Rushing to the two newcomers."
+    },
+    {
+      "role": 10,
+      "start": 107.99,
+      "end": 113.57,
+      "text": "Well! what have you brought?—a pheasant?—a carp?—Come, show us quick!"
+    },
+    {
+      "role": 9,
+      "start": 113.57,
+      "end": 114.76,
+      "text": "A gudgeon!"
+    },
+    {
+      "role": 8,
+      "start": 114.76,
+      "end": 116.07,
+      "text": "A sparrow!"
+    },
+    {
+      "role": 0,
+      "start": 116.07,
+      "end": 117.82,
+      "text": "Beside themselves."
+    },
+    {
+      "role": 4,
+      "start": 117.82,
+      "end": 122.09,
+      "text": "'Tis more than can be borne! We will mutiny!"
+    },
+    {
+      "role": 1,
+      "start": 122.09,
+      "end": 124.82,
+      "text": "Cyrano! Come to my help."
+    },
+    {
+      "role": 0,
+      "start": 124.82,
+      "end": 126.85,
+      "text": "The daylight has now come."
+    }
+  ]
+}

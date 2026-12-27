@@ -1,0 +1,307 @@
+{
+  "id": "cyrano-4-9",
+  "title": "Christian Demands the Truth",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene IX",
+  "roles": [
+    "Narrator",
+    "Christian",
+    "Cyrano",
+    "Roxane"
+  ],
+  "readers": [
+    "balaonspace",
+    "catrose",
+    "Adamski",
+    "musicalheart1"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:41:19.86–00:43:24.43",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 124.57,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Christian, Cyrano. At back Roxane talking to Carbon and some cadets."
+    },
+    {
+      "role": 0,
+      "start": 6.4,
+      "end": 8.33,
+      "text": "Calling toward Cyrano's tent."
+    },
+    {
+      "role": 1,
+      "start": 8.33,
+      "end": 9.28,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 9.28,
+      "end": 10.98,
+      "text": "Reappearing, fully armed."
+    },
+    {
+      "role": 2,
+      "start": 10.98,
+      "end": 13.11,
+      "text": "What? Why so pale?"
+    },
+    {
+      "role": 1,
+      "start": 13.11,
+      "end": 14.42,
+      "text": "She does not love me!"
+    },
+    {
+      "role": 2,
+      "start": 14.42,
+      "end": 14.9,
+      "text": "What?"
+    },
+    {
+      "role": 1,
+      "start": 14.9,
+      "end": 16.21,
+      "text": "'Tis you she loves!"
+    },
+    {
+      "role": 2,
+      "start": 16.21,
+      "end": 16.77,
+      "text": "No!"
+    },
+    {
+      "role": 1,
+      "start": 16.77,
+      "end": 18.96,
+      "text": "—For she loves me only for my soul!"
+    },
+    {
+      "role": 2,
+      "start": 18.96,
+      "end": 19.91,
+      "text": "Truly?"
+    },
+    {
+      "role": 1,
+      "start": 19.91,
+      "end": 27.65,
+      "text": "Yes! Thus—you see, that soul is you,… Therefore, 'tis you she loves!—And you—love her!"
+    },
+    {
+      "role": 2,
+      "start": 27.65,
+      "end": 28.4,
+      "text": "I?"
+    },
+    {
+      "role": 1,
+      "start": 28.4,
+      "end": 29.86,
+      "text": "Oh, I know it!"
+    },
+    {
+      "role": 2,
+      "start": 29.86,
+      "end": 31.46,
+      "text": "Ay, 'tis true!"
+    },
+    {
+      "role": 1,
+      "start": 31.46,
+      "end": 33.17,
+      "text": "You love To madness!"
+    },
+    {
+      "role": 2,
+      "start": 33.17,
+      "end": 34.86,
+      "text": "Ay! and worse!"
+    },
+    {
+      "role": 1,
+      "start": 34.86,
+      "end": 36.28,
+      "text": "Then tell her so!"
+    },
+    {
+      "role": 2,
+      "start": 36.28,
+      "end": 37.15,
+      "text": "No!"
+    },
+    {
+      "role": 1,
+      "start": 37.15,
+      "end": 38.26,
+      "text": "And why not?"
+    },
+    {
+      "role": 2,
+      "start": 38.26,
+      "end": 40.55,
+      "text": "Look at my face!—be answered!"
+    },
+    {
+      "role": 1,
+      "start": 40.55,
+      "end": 43.02,
+      "text": "She'd love me—were I ugly."
+    },
+    {
+      "role": 2,
+      "start": 43.02,
+      "end": 44.17,
+      "text": "Said she so?"
+    },
+    {
+      "role": 1,
+      "start": 44.17,
+      "end": 45.67,
+      "text": "Ay! in those words!"
+    },
+    {
+      "role": 2,
+      "start": 45.67,
+      "end": 55.78,
+      "text": "I'm glad she told you that! But pooh!—believe it not! I am well pleased She thought to tell you. Take it not for truth. Never grow ugly:—she'd reproach me then!"
+    },
+    {
+      "role": 1,
+      "start": 55.78,
+      "end": 57.68,
+      "text": "That I intend discovering!"
+    },
+    {
+      "role": 2,
+      "start": 57.68,
+      "end": 59.0,
+      "text": "No! I beg!"
+    },
+    {
+      "role": 1,
+      "start": 59.0,
+      "end": 63.23,
+      "text": "Ay! she shall choose between us!—Tell her all!"
+    },
+    {
+      "role": 2,
+      "start": 63.23,
+      "end": 66.73,
+      "text": "No! no! I will not have it! Spare me this!"
+    },
+    {
+      "role": 1,
+      "start": 66.73,
+      "end": 72.46,
+      "text": "Because my face is haply fair, shall I Destroy your happiness? 'Twere too unjust!"
+    },
+    {
+      "role": 2,
+      "start": 72.46,
+      "end": 82.01,
+      "text": "And I,—because by Nature's freak I have The gift to say—all that perchance you feel. Shall I be fatal to your happiness?"
+    },
+    {
+      "role": 1,
+      "start": 82.01,
+      "end": 83.37,
+      "text": "Tell all!"
+    },
+    {
+      "role": 2,
+      "start": 83.37,
+      "end": 85.85,
+      "text": "It is ill done to tempt me thus!"
+    },
+    {
+      "role": 1,
+      "start": 85.85,
+      "end": 90.99,
+      "text": "Too long I've borne about within myself A rival to myself—I'll make an end!"
+    },
+    {
+      "role": 2,
+      "start": 90.99,
+      "end": 91.96,
+      "text": "Christian!"
+    },
+    {
+      "role": 1,
+      "start": 91.96,
+      "end": 98.78,
+      "text": "Our union, without witness—secret—Clandestine—can be easily dissolved If we survive."
+    },
+    {
+      "role": 2,
+      "start": 98.78,
+      "end": 101.34,
+      "text": "My God!—he still persists!"
+    },
+    {
+      "role": 1,
+      "start": 101.34,
+      "end": 111.74,
+      "text": "I will be loved myself—or not at all!—I'll go see what they do—there, at the end Of the post: speak to her, and then let her choose One of us two!"
+    },
+    {
+      "role": 2,
+      "start": 111.74,
+      "end": 112.94,
+      "text": "It will be you."
+    },
+    {
+      "role": 1,
+      "start": 112.94,
+      "end": 113.8,
+      "text": "Pray God!"
+    },
+    {
+      "role": 0,
+      "start": 113.8,
+      "end": 114.8,
+      "text": "He calls."
+    },
+    {
+      "role": 1,
+      "start": 114.8,
+      "end": 115.76,
+      "text": "Roxane!"
+    },
+    {
+      "role": 2,
+      "start": 115.76,
+      "end": 117.29,
+      "text": "No! no!"
+    },
+    {
+      "role": 0,
+      "start": 117.29,
+      "end": 118.58,
+      "text": "Coming up quickly."
+    },
+    {
+      "role": 3,
+      "start": 118.58,
+      "end": 119.26,
+      "text": "What?"
+    },
+    {
+      "role": 1,
+      "start": 119.26,
+      "end": 121.73,
+      "text": "Cyrano has things Important for your ear…"
+    },
+    {
+      "role": 0,
+      "start": 121.73,
+      "end": 124.57,
+      "text": "She hastens to Cyrano. Christian goes out."
+    }
+  ]
+}

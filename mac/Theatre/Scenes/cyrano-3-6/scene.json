@@ -1,0 +1,937 @@
+{
+  "id": "cyrano-3-6",
+  "title": "Under the Balcony",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene VI",
+  "roles": [
+    "Narrator",
+    "Christian",
+    "Cyrano",
+    "Pages",
+    "First Page",
+    "Second Page",
+    "Roxane"
+  ],
+  "readers": [
+    "balaonspace",
+    "catrose",
+    "Adamski",
+    "Tortilla, LydiaCW & lezer",
+    "Tortilla",
+    "LydiaCW",
+    "musicalheart1"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:17:47.61–00:29:37.31",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 709.7,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.12,
+      "text": "Christian, Cyrano, two pages."
+    },
+    {
+      "role": 1,
+      "start": 4.12,
+      "end": 5.7,
+      "text": "Come to my aid!"
+    },
+    {
+      "role": 2,
+      "start": 5.7,
+      "end": 6.74,
+      "text": "Not I!"
+    },
+    {
+      "role": 1,
+      "start": 6.74,
+      "end": 10.1,
+      "text": "But I shall die, Unless at once I win back her fair favor."
+    },
+    {
+      "role": 2,
+      "start": 10.1,
+      "end": 14.98,
+      "text": "And how can I, at once, i' th' devil's name, Lesson you in…"
+    },
+    {
+      "role": 0,
+      "start": 14.98,
+      "end": 16.23,
+      "text": "Seizing his arm."
+    },
+    {
+      "role": 1,
+      "start": 16.23,
+      "end": 17.57,
+      "text": "Oh, she is there!"
+    },
+    {
+      "role": 0,
+      "start": 17.57,
+      "end": 20.18,
+      "text": "The window of the balcony is now lighted up."
+    },
+    {
+      "role": 0,
+      "start": 20.18,
+      "end": 20.18,
+      "text": "Moved."
+    },
+    {
+      "role": 2,
+      "start": 20.18,
+      "end": 21.1,
+      "text": "Her window!"
+    },
+    {
+      "role": 1,
+      "start": 21.1,
+      "end": 22.55,
+      "text": "Oh! I shall die!"
+    },
+    {
+      "role": 2,
+      "start": 22.55,
+      "end": 23.66,
+      "text": "Speak lower!"
+    },
+    {
+      "role": 0,
+      "start": 23.66,
+      "end": 23.66,
+      "text": "In a whisper."
+    },
+    {
+      "role": 1,
+      "start": 23.66,
+      "end": 24.92,
+      "text": "I shall die!"
+    },
+    {
+      "role": 2,
+      "start": 24.92,
+      "end": 26.43,
+      "text": "The night is dark…"
+    },
+    {
+      "role": 1,
+      "start": 26.43,
+      "end": 27.16,
+      "text": "Well!"
+    },
+    {
+      "role": 2,
+      "start": 27.16,
+      "end": 36.67,
+      "text": "All can be repaired. Although you merit not. Stand there, poor wretch! Fronting the balcony! I'll go beneath And prompt your words to you…"
+    },
+    {
+      "role": 1,
+      "start": 36.67,
+      "end": 37.42,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 37.42,
+      "end": 40.37,
+      "text": "Hold your tongue!"
+    },
+    {
+      "role": 0,
+      "start": 40.37,
+      "end": 42.63,
+      "text": "Reappearing at back—to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 42.63,
+      "end": 43.29,
+      "text": "Ho!"
+    },
+    {
+      "role": 2,
+      "start": 43.29,
+      "end": 43.97,
+      "text": "Hush!"
+    },
+    {
+      "role": 0,
+      "start": 43.97,
+      "end": 46.31,
+      "text": "He signs to them to speak softly."
+    },
+    {
+      "role": 0,
+      "start": 46.31,
+      "end": 47.82,
+      "text": "In a low voice."
+    },
+    {
+      "role": 4,
+      "start": 47.82,
+      "end": 50.77,
+      "text": "We've played the serenade you bade To Montfleury!"
+    },
+    {
+      "role": 0,
+      "start": 50.77,
+      "end": 50.77,
+      "text": "Quickly, in a low voice."
+    },
+    {
+      "role": 2,
+      "start": 50.77,
+      "end": 59.4,
+      "text": "Go! lurk in ambush there, One at this street corner, and one at that; And if a passer-by should here intrude, Play you a tune!"
+    },
+    {
+      "role": 5,
+      "start": 59.4,
+      "end": 61.27,
+      "text": "What tune, Sir Gassendist?"
+    },
+    {
+      "role": 2,
+      "start": 61.27,
+      "end": 65.61,
+      "text": "Gay, if a woman comes,—for a man, sad!"
+    },
+    {
+      "role": 0,
+      "start": 65.61,
+      "end": 69.59,
+      "text": "The pages disappear, one at each street corner. To Christian."
+    },
+    {
+      "role": 2,
+      "start": 69.59,
+      "end": 70.7,
+      "text": "Call her!"
+    },
+    {
+      "role": 1,
+      "start": 70.7,
+      "end": 71.82,
+      "text": "Roxane!"
+    },
+    {
+      "role": 0,
+      "start": 71.82,
+      "end": 74.55,
+      "text": "Picking up stones and throwing them at the window."
+    },
+    {
+      "role": 2,
+      "start": 74.55,
+      "end": 76.86,
+      "text": "Some pebbles! wait awhile!"
+    },
+    {
+      "role": 0,
+      "start": 76.86,
+      "end": 78.61,
+      "text": "Half-opening the casement."
+    },
+    {
+      "role": 6,
+      "start": 78.61,
+      "end": 79.65,
+      "text": "Who calls me?"
+    },
+    {
+      "role": 1,
+      "start": 79.65,
+      "end": 80.46,
+      "text": "I!"
+    },
+    {
+      "role": 6,
+      "start": 80.46,
+      "end": 81.67,
+      "text": "Who's that?"
+    },
+    {
+      "role": 1,
+      "start": 81.67,
+      "end": 82.5,
+      "text": "Christian!"
+    },
+    {
+      "role": 0,
+      "start": 82.5,
+      "end": 82.5,
+      "text": "Disdainfully."
+    },
+    {
+      "role": 6,
+      "start": 82.5,
+      "end": 84.16,
+      "text": "Oh! you?"
+    },
+    {
+      "role": 1,
+      "start": 84.16,
+      "end": 85.52,
+      "text": "I would speak with you."
+    },
+    {
+      "role": 0,
+      "start": 85.52,
+      "end": 87.75,
+      "text": "Under the balcony—to Christian."
+    },
+    {
+      "role": 2,
+      "start": 87.75,
+      "end": 91.04,
+      "text": "Good. Speak soft and low."
+    },
+    {
+      "role": 6,
+      "start": 91.04,
+      "end": 93.58,
+      "text": "No, you speak stupidly!"
+    },
+    {
+      "role": 1,
+      "start": 93.58,
+      "end": 94.94,
+      "text": "Oh, pity me!"
+    },
+    {
+      "role": 6,
+      "start": 94.94,
+      "end": 97.71,
+      "text": "No! you love me no more!"
+    },
+    {
+      "role": 0,
+      "start": 97.71,
+      "end": 99.3,
+      "text": "Prompted by Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 99.3,
+      "end": 106.35,
+      "text": "You say—Great Heaven! I love no more?—when—I—love more and more!"
+    },
+    {
+      "role": 0,
+      "start": 106.35,
+      "end": 109.75,
+      "text": "Who was about to shut the casement, pausing."
+    },
+    {
+      "role": 6,
+      "start": 109.75,
+      "end": 114.97,
+      "text": "Hold! 'tis a trifle better! ay, a trifle!"
+    },
+    {
+      "role": 0,
+      "start": 114.97,
+      "end": 116.12,
+      "text": "Same play."
+    },
+    {
+      "role": 1,
+      "start": 116.12,
+      "end": 126.96,
+      "text": "Love grew apace, rocked by the anxious beating… Of this poor heart, which the cruel wanton boy… Took for a cradle!"
+    },
+    {
+      "role": 0,
+      "start": 126.96,
+      "end": 128.9,
+      "text": "Coming out on to the balcony."
+    },
+    {
+      "role": 6,
+      "start": 128.9,
+      "end": 137.98,
+      "text": "That is better! But An if you deem that Cupid be so cruel You should have stifled baby-love in's cradle!"
+    },
+    {
+      "role": 0,
+      "start": 137.98,
+      "end": 139.18,
+      "text": "Same play."
+    },
+    {
+      "role": 1,
+      "start": 139.18,
+      "end": 147.84,
+      "text": "Ah, Madame, I assayed, but all in vain This… new-born babe is a young… Hercules!"
+    },
+    {
+      "role": 6,
+      "start": 147.84,
+      "end": 149.52,
+      "text": "Still better!"
+    },
+    {
+      "role": 0,
+      "start": 149.52,
+      "end": 150.51,
+      "text": "Same play."
+    },
+    {
+      "role": 1,
+      "start": 150.51,
+      "end": 156.77,
+      "text": "Thus he strangled in my heart The… serpents twain, of… Pride… and Doubt!"
+    },
+    {
+      "role": 0,
+      "start": 156.77,
+      "end": 158.71,
+      "text": "Leaning over the balcony."
+    },
+    {
+      "role": 6,
+      "start": 158.71,
+      "end": 166.21,
+      "text": "Well said!—But why so faltering? Has mental palsy Seized on your faculty imaginative?"
+    },
+    {
+      "role": 0,
+      "start": 166.21,
+      "end": 170.18,
+      "text": "Drawing Christian under the balcony, and slipping into his place."
+    },
+    {
+      "role": 2,
+      "start": 170.18,
+      "end": 173.17,
+      "text": "Give place! This waxes critical!…"
+    },
+    {
+      "role": 6,
+      "start": 173.17,
+      "end": 176.15,
+      "text": "To-day… Your words are hesitating."
+    },
+    {
+      "role": 0,
+      "start": 176.15,
+      "end": 178.55,
+      "text": "Imitating Christian—in a whisper."
+    },
+    {
+      "role": 2,
+      "start": 178.55,
+      "end": 184.24,
+      "text": "Night has come… In the dusk they grope their way to find your ear."
+    },
+    {
+      "role": 6,
+      "start": 184.24,
+      "end": 186.82,
+      "text": "But my words find no such impediment."
+    },
+    {
+      "role": 2,
+      "start": 186.82,
+      "end": 207.96,
+      "text": "They find their way at once? Small wonder that! For 'tis within my heart they find their home; Bethink how large my heart, how small your ear! And,—from fair heights descending, words fall fast, But mine must mount, Madame, and that takes time!"
+    },
+    {
+      "role": 6,
+      "start": 207.96,
+      "end": 211.35,
+      "text": "Meseems that your last words have learned to climb."
+    },
+    {
+      "role": 2,
+      "start": 211.35,
+      "end": 215.71,
+      "text": "With practice such gymnastic grows less hard!"
+    },
+    {
+      "role": 6,
+      "start": 215.71,
+      "end": 218.95,
+      "text": "In truth, I seem to speak from distant heights!"
+    },
+    {
+      "role": 2,
+      "start": 218.95,
+      "end": 226.86,
+      "text": "True, far above; at such a height 'twere death If a hard word from you fell on my heart."
+    },
+    {
+      "role": 0,
+      "start": 226.86,
+      "end": 227.91,
+      "text": "Moving."
+    },
+    {
+      "role": 6,
+      "start": 227.91,
+      "end": 229.13,
+      "text": "I will come down…"
+    },
+    {
+      "role": 0,
+      "start": 229.13,
+      "end": 229.13,
+      "text": "Hastily."
+    },
+    {
+      "role": 2,
+      "start": 229.13,
+      "end": 229.91,
+      "text": "No!"
+    },
+    {
+      "role": 0,
+      "start": 229.91,
+      "end": 232.16,
+      "text": "Showing him the bench under the balcony."
+    },
+    {
+      "role": 6,
+      "start": 232.16,
+      "end": 233.73,
+      "text": "Mount then on the bench!"
+    },
+    {
+      "role": 0,
+      "start": 233.73,
+      "end": 235.34,
+      "text": "Starting back alarmed."
+    },
+    {
+      "role": 2,
+      "start": 235.34,
+      "end": 235.96,
+      "text": "No!"
+    },
+    {
+      "role": 6,
+      "start": 235.96,
+      "end": 237.65,
+      "text": "How, you will not?"
+    },
+    {
+      "role": 0,
+      "start": 237.65,
+      "end": 239.17,
+      "text": "More and more moved."
+    },
+    {
+      "role": 2,
+      "start": 239.17,
+      "end": 247.73,
+      "text": "Stay awhile! 'Tis sweet,… The rare occasion, when our hearts can speak Our selves unseen, unseeing!"
+    },
+    {
+      "role": 6,
+      "start": 247.73,
+      "end": 249.59,
+      "text": "Why—unseen?"
+    },
+    {
+      "role": 2,
+      "start": 249.59,
+      "end": 270.26,
+      "text": "Ay, it is sweet! Half hidden,—half revealed—You see the dark folds of my shrouding cloak, And I, the glimmering whiteness of your dress: I but a shadow—you a radiance fair! Know you what such a moment holds for me? If ever I were eloquent…"
+    },
+    {
+      "role": 6,
+      "start": 270.26,
+      "end": 271.3,
+      "text": "You were!"
+    },
+    {
+      "role": 2,
+      "start": 271.3,
+      "end": 277.8,
+      "text": "Yet never till to-night my speech has sprung Straight from my heart as now it springs."
+    },
+    {
+      "role": 6,
+      "start": 277.8,
+      "end": 278.86,
+      "text": "Why not?"
+    },
+    {
+      "role": 2,
+      "start": 278.86,
+      "end": 281.19,
+      "text": "Till now I spoke haphazard…"
+    },
+    {
+      "role": 6,
+      "start": 281.19,
+      "end": 282.12,
+      "text": "What?"
+    },
+    {
+      "role": 2,
+      "start": 282.12,
+      "end": 290.09,
+      "text": "Your eyes Have beams that turn men dizzy!—But to-night Methinks I shall find speech for the first time!"
+    },
+    {
+      "role": 6,
+      "start": 290.09,
+      "end": 293.74,
+      "text": "'Tis true, your voice rings with a tone that's new."
+    },
+    {
+      "role": 0,
+      "start": 293.74,
+      "end": 294.79,
+      "text": "Coming nearer, passionately."
+    },
+    {
+      "role": 2,
+      "start": 294.79,
+      "end": 301.7,
+      "text": "Ay, a new tone! In the tender, sheltering dusk I dare to be myself for once,—at last!"
+    },
+    {
+      "role": 0,
+      "start": 301.7,
+      "end": 303.51,
+      "text": "He stops, falters."
+    },
+    {
+      "role": 2,
+      "start": 303.51,
+      "end": 309.99,
+      "text": "What say I? I know not!—Oh, pardon me—It thrills me,—'tis so sweet, so novel…"
+    },
+    {
+      "role": 6,
+      "start": 309.99,
+      "end": 312.19,
+      "text": "How? So novel?"
+    },
+    {
+      "role": 0,
+      "start": 312.19,
+      "end": 315.63,
+      "text": "Off his balance, trying to find the thread of his sentence."
+    },
+    {
+      "role": 2,
+      "start": 315.63,
+      "end": 321.29,
+      "text": "Ay,—to be at last sincere; Till now, my chilled heart, fearing to be mocked…"
+    },
+    {
+      "role": 6,
+      "start": 321.29,
+      "end": 323.75,
+      "text": "Mocked, and for what?"
+    },
+    {
+      "role": 2,
+      "start": 323.75,
+      "end": 341.92,
+      "text": "For its mad beating!—Ay, My heart has clothed itself with witty words, To shroud itself from curious eyes:—impelled At times to aim at a star, I stay my hand, And, fearing ridicule,—cull a wild flower!"
+    },
+    {
+      "role": 6,
+      "start": 341.92,
+      "end": 343.98,
+      "text": "A wild flower's sweet."
+    },
+    {
+      "role": 2,
+      "start": 343.98,
+      "end": 347.37,
+      "text": "Ay, but to-night—the star!"
+    },
+    {
+      "role": 6,
+      "start": 347.37,
+      "end": 350.76,
+      "text": "Oh! never have you spoken thus before!"
+    },
+    {
+      "role": 2,
+      "start": 350.76,
+      "end": 372.65,
+      "text": "If, leaving Cupid's arrows, quivers, torches, We turned to seek for sweeter—fresher things! Instead of sipping in a pygmy glass Dull fashionable waters,—did we try How the soul slakes its thirst in fearless draught By drinking from the river's flooding brim!"
+    },
+    {
+      "role": 6,
+      "start": 372.65,
+      "end": 373.98,
+      "text": "But wit?…"
+    },
+    {
+      "role": 2,
+      "start": 373.98,
+      "end": 390.09,
+      "text": "If I have used it to arrest you At the first starting,—now, 'twould be an outrage, An insult—to the perfumed Night—to Nature—To speak fine words that garnish vain love-letters! Look up but at her stars!"
+    },
+    {
+      "role": 2,
+      "start": 390.09,
+      "end": 410.86,
+      "text": "The quiet Heaven Will ease our hearts of all things artificial; I fear lest, 'midst the alchemy we're skilled in The truth of sentiment dissolve and vanish,—The soul exhausted by these empty pastimes, The gain of fine things be the loss of all things!"
+    },
+    {
+      "role": 6,
+      "start": 410.86,
+      "end": 412.92,
+      "text": "But wit? I say…"
+    },
+    {
+      "role": 2,
+      "start": 412.92,
+      "end": 436.92,
+      "text": "In love 'tis crime,—'tis hateful! Turning frank loving into subtle fencing! At last the moment comes, inevitable,——Oh, woe for those who never know that moment! When feeling love exists in us, ennobling, Each well-weighed word is futile and soul-saddening!"
+    },
+    {
+      "role": 6,
+      "start": 436.92,
+      "end": 443.51,
+      "text": "Well, if that moment's come for us—suppose it! What words would serve you?"
+    },
+    {
+      "role": 2,
+      "start": 443.51,
+      "end": 457.15,
+      "text": "All, all, all, whatever That came to me, e'en as they came, I'd fling them In a wild cluster, not a careful bouquet. I love thee! I am mad!"
+    },
+    {
+      "role": 2,
+      "start": 457.15,
+      "end": 469.55,
+      "text": "I love, I stifle! Thy name is in my heart as in a sheep-bell, And as I ever tremble, thinking of thee, Ever the bell shakes, ever thy name ringeth!"
+    },
+    {
+      "role": 2,
+      "start": 469.55,
+      "end": 482.48,
+      "text": "All things of thine I mind, for I love all things; I know that last year on the twelfth of May-month, To walk abroad, one day you changed your hair-plaits!"
+    },
+    {
+      "role": 2,
+      "start": 482.48,
+      "end": 503.24,
+      "text": "I am so used to take your hair for daylight That,—like as when the eye stares on the sun's disk, One sees long after a red blot on all things—So, when I quit thy beams, my dazzled vision Sees upon all things a blonde stain imprinted."
+    },
+    {
+      "role": 0,
+      "start": 503.24,
+      "end": 503.24,
+      "text": "Agitated."
+    },
+    {
+      "role": 6,
+      "start": 503.24,
+      "end": 505.27,
+      "text": "Why, this is love indeed!…"
+    },
+    {
+      "role": 2,
+      "start": 505.27,
+      "end": 527.44,
+      "text": "Ay, true, the feeling Which fills me, terrible and jealous, truly Love,—which is ever sad amid its transports! Love,—and yet, strangely, not a selfish passion! I for your joy would gladly lay mine own down,—E'en though you never were to know it,—"
+    },
+    {
+      "role": 2,
+      "start": 527.44,
+      "end": 549.92,
+      "text": "never!—If but at times I might—far off and lonely,—Hear some gay echo of the joy I bought you! Each glance of thine awakes in me a virtue,—A novel, unknown valor. Dost begin, sweet, To understand? So late, dost understand me?"
+    },
+    {
+      "role": 2,
+      "start": 549.92,
+      "end": 578.69,
+      "text": "Feel'st thou my soul, here, through the darkness mounting? Too fair the night! Too fair, too fair the moment! That I should speak thus, and that you should hearken! Too fair! In moments when my hopes rose proudest, I never hoped such guerdon. Naught is left me But to die now!"
+    },
+    {
+      "role": 2,
+      "start": 578.69,
+      "end": 601.82,
+      "text": "Have words of mine the power To make you tremble,—throned there in the branches? Ay, like a leaf among the leaves, you tremble! You tremble! For I feel,—an if you will it, Or will it not,—your hand's beloved trembling Thrill through the branches, down your sprays of jasmine!"
+    },
+    {
+      "role": 0,
+      "start": 601.82,
+      "end": 605.2,
+      "text": "He kisses passionately one of the hanging tendrils."
+    },
+    {
+      "role": 6,
+      "start": 605.2,
+      "end": 614.59,
+      "text": "Ay! I am trembling, weeping!—I am thine! Thou hast conquered all of me!"
+    },
+    {
+      "role": 2,
+      "start": 614.59,
+      "end": 627.55,
+      "text": "Then let death come! 'Tis I, 'tis I myself, who conquered thee! One thing, but one, I dare to ask—"
+    },
+    {
+      "role": 0,
+      "start": 627.55,
+      "end": 628.93,
+      "text": "Under the balcony."
+    },
+    {
+      "role": 1,
+      "start": 628.93,
+      "end": 629.71,
+      "text": "A kiss!"
+    },
+    {
+      "role": 0,
+      "start": 629.71,
+      "end": 631.01,
+      "text": "Drawing back."
+    },
+    {
+      "role": 6,
+      "start": 631.01,
+      "end": 631.84,
+      "text": "What?"
+    },
+    {
+      "role": 2,
+      "start": 631.84,
+      "end": 632.57,
+      "text": "Oh!"
+    },
+    {
+      "role": 6,
+      "start": 632.57,
+      "end": 633.69,
+      "text": "You ask…?"
+    },
+    {
+      "role": 2,
+      "start": 633.69,
+      "end": 634.5,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 634.5,
+      "end": 636.29,
+      "text": "To Christian, whispering."
+    },
+    {
+      "role": 2,
+      "start": 636.29,
+      "end": 638.56,
+      "text": "Fool! you go too quick!"
+    },
+    {
+      "role": 1,
+      "start": 638.56,
+      "end": 641.46,
+      "text": "Since she is moved thus—I will profit by it!"
+    },
+    {
+      "role": 0,
+      "start": 641.46,
+      "end": 642.52,
+      "text": "To Roxane."
+    },
+    {
+      "role": 2,
+      "start": 642.52,
+      "end": 651.32,
+      "text": "My words sprang thoughtlessly, but now I see—Shame on me!—I was too presumptuous."
+    },
+    {
+      "role": 0,
+      "start": 651.32,
+      "end": 652.71,
+      "text": "A little chilled."
+    },
+    {
+      "role": 6,
+      "start": 652.71,
+      "end": 654.4,
+      "text": "How quickly you withdraw."
+    },
+    {
+      "role": 2,
+      "start": 654.4,
+      "end": 666.15,
+      "text": "Yes, I withdraw Without withdrawing! Hurt I modesty? If so—the kiss I asked—oh, grant it not."
+    },
+    {
+      "role": 0,
+      "start": 666.15,
+      "end": 668.77,
+      "text": "To Cyrano, pulling him by his cloak."
+    },
+    {
+      "role": 1,
+      "start": 668.77,
+      "end": 669.66,
+      "text": "Why?"
+    },
+    {
+      "role": 2,
+      "start": 669.66,
+      "end": 672.19,
+      "text": "Silence, Christian! Hush!"
+    },
+    {
+      "role": 0,
+      "start": 672.19,
+      "end": 673.41,
+      "text": "Leaning over."
+    },
+    {
+      "role": 6,
+      "start": 673.41,
+      "end": 674.63,
+      "text": "What whisper you?"
+    },
+    {
+      "role": 2,
+      "start": 674.63,
+      "end": 680.65,
+      "text": "I chid myself for my too bold advances; Said, 'Silence, Christian!'"
+    },
+    {
+      "role": 0,
+      "start": 680.65,
+      "end": 682.4,
+      "text": "The lutes begin to play."
+    },
+    {
+      "role": 2,
+      "start": 682.4,
+      "end": 686.03,
+      "text": "Hark! Wait awhile,… Steps come!"
+    },
+    {
+      "role": 0,
+      "start": 686.03,
+      "end": 693.63,
+      "text": "Roxane shuts the window. Cyrano listens to the lutes, one of which plays a merry, the other a melancholy, tune."
+    },
+    {
+      "role": 2,
+      "start": 693.63,
+      "end": 703.13,
+      "text": "Why, they play sad—then gay—then sad! What? Neither man nor woman?—oh! a monk!"
+    },
+    {
+      "role": 0,
+      "start": 703.13,
+      "end": 709.7,
+      "text": "Enter a capuchin friar, with a lantern. He goes from house to house, looking at every door."
+    }
+  ]
+}

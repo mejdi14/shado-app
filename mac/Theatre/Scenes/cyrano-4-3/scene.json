@@ -1,0 +1,483 @@
+{
+  "id": "cyrano-4-3",
+  "title": "A Tune from Gascony",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "First Cadet",
+    "Third Cadet",
+    "Another Cadet",
+    "Cries from All",
+    "Carbon de Castel-Jaloux",
+    "Cadets",
+    "Cadet",
+    "Second Cadet",
+    "Le Bret"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "DSayers",
+    "msfry",
+    "LibriVox cast",
+    "LibriVox cast",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "gloriana",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:06:23.28–00:12:29.26",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 365.98,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.75,
+      "text": "The same. Cyrano."
+    },
+    {
+      "role": 0,
+      "start": 3.75,
+      "end": 10.03,
+      "text": "Appearing from the tent, very calm, with a pen stuck behind his ear and a book in his hand."
+    },
+    {
+      "role": 1,
+      "start": 10.03,
+      "end": 11.22,
+      "text": "What is wrong?"
+    },
+    {
+      "role": 0,
+      "start": 11.22,
+      "end": 13.73,
+      "text": "Silence. To the first cadet."
+    },
+    {
+      "role": 1,
+      "start": 13.73,
+      "end": 18.55,
+      "text": "Why drag you your legs so sorrowfully?"
+    },
+    {
+      "role": 2,
+      "start": 18.55,
+      "end": 22.9,
+      "text": "I have something in my heels which weighs them down."
+    },
+    {
+      "role": 1,
+      "start": 22.9,
+      "end": 24.56,
+      "text": "And what may that be?"
+    },
+    {
+      "role": 2,
+      "start": 24.56,
+      "end": 26.31,
+      "text": "My stomach!"
+    },
+    {
+      "role": 1,
+      "start": 26.31,
+      "end": 28.08,
+      "text": "So have I, 'faith!"
+    },
+    {
+      "role": 2,
+      "start": 28.08,
+      "end": 30.83,
+      "text": "It must be in your way?"
+    },
+    {
+      "role": 1,
+      "start": 30.83,
+      "end": 33.37,
+      "text": "Nay, I am all the taller."
+    },
+    {
+      "role": 3,
+      "start": 33.37,
+      "end": 35.22,
+      "text": "My stomach's hollow."
+    },
+    {
+      "role": 1,
+      "start": 35.22,
+      "end": 38.84,
+      "text": "'Faith, 'twill make a fine drum to sound the assault."
+    },
+    {
+      "role": 4,
+      "start": 38.84,
+      "end": 41.56,
+      "text": "I have a ringing in my ears."
+    },
+    {
+      "role": 1,
+      "start": 41.56,
+      "end": 45.96,
+      "text": "No, no, 'tis false; a hungry stomach has no ears."
+    },
+    {
+      "role": 4,
+      "start": 45.96,
+      "end": 49.5,
+      "text": "Oh, to eat something—something oily!"
+    },
+    {
+      "role": 0,
+      "start": 49.5,
+      "end": 53.21,
+      "text": "Pulling off the cadet's helmet and holding it out to him."
+    },
+    {
+      "role": 1,
+      "start": 53.21,
+      "end": 55.24,
+      "text": "Behold your salad!"
+    },
+    {
+      "role": 4,
+      "start": 55.24,
+      "end": 58.05,
+      "text": "What, in God's name, can we devour?"
+    },
+    {
+      "role": 0,
+      "start": 58.05,
+      "end": 60.77,
+      "text": "Throwing him the book which he is carrying."
+    },
+    {
+      "role": 1,
+      "start": 60.77,
+      "end": 62.07,
+      "text": "The 'Iliad'."
+    },
+    {
+      "role": 4,
+      "start": 62.07,
+      "end": 65.68,
+      "text": "The first minister in Paris has his four meals a day!"
+    },
+    {
+      "role": 1,
+      "start": 65.68,
+      "end": 68.87,
+      "text": "'Twere courteous an he sent you a few partridges!"
+    },
+    {
+      "role": 4,
+      "start": 68.87,
+      "end": 71.71,
+      "text": "And why not? with wine, too!"
+    },
+    {
+      "role": 1,
+      "start": 71.71,
+      "end": 74.77,
+      "text": "A little Burgundy. Richelieu, s'il vous plait!"
+    },
+    {
+      "role": 4,
+      "start": 74.77,
+      "end": 77.23,
+      "text": "He could send it by one of his friars."
+    },
+    {
+      "role": 1,
+      "start": 77.23,
+      "end": 81.15,
+      "text": "Ay! by His Eminence Joseph himself."
+    },
+    {
+      "role": 4,
+      "start": 81.15,
+      "end": 83.48,
+      "text": "I am as ravenous as an ogre!"
+    },
+    {
+      "role": 1,
+      "start": 83.48,
+      "end": 85.05,
+      "text": "Eat your patience, then."
+    },
+    {
+      "role": 0,
+      "start": 85.05,
+      "end": 86.77,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 2,
+      "start": 86.77,
+      "end": 89.75,
+      "text": "Always your pointed word!"
+    },
+    {
+      "role": 1,
+      "start": 89.75,
+      "end": 115.6,
+      "text": "Ay, pointed words! I would fain die thus, some soft summer eve, Making a pointed word for a good cause.—To make a soldier's end by soldier's sword, Wielded by some brave adversary—die On blood-stained turf, not on a fever-bed, A point upon my lips, a point within my heart."
+    },
+    {
+      "role": 5,
+      "start": 115.6,
+      "end": 118.01,
+      "text": "I'm hungry!"
+    },
+    {
+      "role": 0,
+      "start": 118.01,
+      "end": 119.56,
+      "text": "Crossing his arms."
+    },
+    {
+      "role": 1,
+      "start": 119.56,
+      "end": 134.01,
+      "text": "All your thoughts of meat and drink! Bertrand the fifer!—you were shepherd once,—Draw from its double leathern case your fife, Play to these greedy, guzzling soldiers."
+    },
+    {
+      "role": 1,
+      "start": 134.01,
+      "end": 160.01,
+      "text": "Play Old country airs with plaintive rhythm recurring, Where lurk sweet echoes of the dear home-voices, Each note of which calls like a little sister, Those airs slow, slow ascending, as the smoke-wreaths Rise from the hearthstones of our native hamlets, Their music strikes the ear like Gascon patois!…"
+    },
+    {
+      "role": 0,
+      "start": 160.01,
+      "end": 163.84,
+      "text": "The old man seats himself, and gets his flute ready."
+    },
+    {
+      "role": 1,
+      "start": 163.84,
+      "end": 188.03,
+      "text": "Your flute was now a warrior in durance; But on its stem your fingers are a-dancing A bird-like minuet! O flute! Remember That flutes were made of reeds first, not laburnum; Make us a music pastoral days recalling—The soul-time of your youth, in country pastures!…"
+    },
+    {
+      "role": 0,
+      "start": 188.03,
+      "end": 191.9,
+      "text": "The old man begins to play the airs of Languedoc."
+    },
+    {
+      "role": 1,
+      "start": 191.9,
+      "end": 208.69,
+      "text": "Hark to the music, Gascons!…'Tis no longer The piercing fife of camp—but 'neath his fingers The flute of the woods! No more the call to combat, 'Tis now the love-song of the wandering goat-herds!…"
+    },
+    {
+      "role": 1,
+      "start": 208.69,
+      "end": 226.17,
+      "text": "Hark!…'tis the valley, the wet landes, the forest, The sunburnt shepherd-boy with scarlet beret, The dusk of evening on the Dordogne river,—'Tis Gascony! Hark, Gascons, to the music!"
+    },
+    {
+      "role": 0,
+      "start": 226.17,
+      "end": 238.04,
+      "text": "The cadets sit with bowed heads; their eyes have a far-off look as if dreaming, and they surreptitiously wipe away their tears with their cuffs and the corner of their cloaks."
+    },
+    {
+      "role": 0,
+      "start": 238.04,
+      "end": 239.8,
+      "text": "To Cyrano in a whisper."
+    },
+    {
+      "role": 6,
+      "start": 239.8,
+      "end": 241.44,
+      "text": "But you make them weep!"
+    },
+    {
+      "role": 1,
+      "start": 241.44,
+      "end": 254.82,
+      "text": "Ay, for homesickness. A nobler pain than hunger,—'tis of the soul, not of the body! I am well pleased to see their pain change its viscera. Heart-ache is better than stomach-ache."
+    },
+    {
+      "role": 6,
+      "start": 254.82,
+      "end": 258.55,
+      "text": "But you weaken their courage by playing thus on their heart-strings!"
+    },
+    {
+      "role": 0,
+      "start": 258.55,
+      "end": 261.28,
+      "text": "Making a sign to a drummer to approach."
+    },
+    {
+      "role": 1,
+      "start": 261.28,
+      "end": 268.9,
+      "text": "Not I. The hero that sleeps in Gascon blood is ever ready to awake in them. 'Twould suffice…"
+    },
+    {
+      "role": 0,
+      "start": 268.9,
+      "end": 271.53,
+      "text": "He makes a signal; the drum beats."
+    },
+    {
+      "role": 0,
+      "start": 271.53,
+      "end": 273.88,
+      "text": "Stand up and rush to take arms."
+    },
+    {
+      "role": 7,
+      "start": 273.88,
+      "end": 275.83,
+      "text": "What? What is it?"
+    },
+    {
+      "role": 0,
+      "start": 275.83,
+      "end": 276.85,
+      "text": "Smiling."
+    },
+    {
+      "role": 1,
+      "start": 276.85,
+      "end": 288.46,
+      "text": "You see! One roll of the drum is enough! Good-by dreams, regrets, native land, love… All that the pipe called forth the drum has chased away!"
+    },
+    {
+      "role": 0,
+      "start": 288.46,
+      "end": 290.82,
+      "text": "Looking toward the back of the stage."
+    },
+    {
+      "role": 8,
+      "start": 290.82,
+      "end": 293.2,
+      "text": "Ho! here comes Monsieur de Guiche."
+    },
+    {
+      "role": 0,
+      "start": 293.2,
+      "end": 294.04,
+      "text": "Muttering."
+    },
+    {
+      "role": 7,
+      "start": 294.04,
+      "end": 296.74,
+      "text": "Ugh!… Ugh!…"
+    },
+    {
+      "role": 0,
+      "start": 296.74,
+      "end": 297.71,
+      "text": "Smiling."
+    },
+    {
+      "role": 1,
+      "start": 297.71,
+      "end": 299.44,
+      "text": "A flattering welcome!"
+    },
+    {
+      "role": 2,
+      "start": 299.44,
+      "end": 301.48,
+      "text": "We are sick to death of him!"
+    },
+    {
+      "role": 9,
+      "start": 301.48,
+      "end": 306.13,
+      "text": "—With his lace collar over his armor, playing the fine gentleman!"
+    },
+    {
+      "role": 4,
+      "start": 306.13,
+      "end": 308.55,
+      "text": "As if one wore linen over steel!"
+    },
+    {
+      "role": 2,
+      "start": 308.55,
+      "end": 311.72,
+      "text": "It were good for a bandage had he boils on his neck."
+    },
+    {
+      "role": 9,
+      "start": 311.72,
+      "end": 313.84,
+      "text": "Another plotting courtier!"
+    },
+    {
+      "role": 4,
+      "start": 313.84,
+      "end": 316.16,
+      "text": "His uncle's own nephew!"
+    },
+    {
+      "role": 6,
+      "start": 316.16,
+      "end": 318.43,
+      "text": "For all that—a Gascon."
+    },
+    {
+      "role": 2,
+      "start": 318.43,
+      "end": 327.51,
+      "text": "Ay, false Gascon!… trust him not… Gascons should ever be crack-brained… Naught more dangerous than a rational Gascon."
+    },
+    {
+      "role": 10,
+      "start": 327.51,
+      "end": 329.61,
+      "text": "How pale he is!"
+    },
+    {
+      "role": 4,
+      "start": 329.61,
+      "end": 338.93,
+      "text": "Oh! he is hungry, just like us poor devils; but under his cuirass, with its fine gilt nails, his stomach-ache glitters brave in the sun."
+    },
+    {
+      "role": 0,
+      "start": 338.93,
+      "end": 339.75,
+      "text": "Hurriedly."
+    },
+    {
+      "role": 1,
+      "start": 339.75,
+      "end": 344.4,
+      "text": "Let us not seem to suffer either! Out with your cards, pipes, and dice…"
+    },
+    {
+      "role": 0,
+      "start": 344.4,
+      "end": 351.76,
+      "text": "All begin spreading out the games on the drums, the stools, the ground, and on their cloaks, and light long pipes."
+    },
+    {
+      "role": 1,
+      "start": 351.76,
+      "end": 354.29,
+      "text": "And I shall read Descartes."
+    },
+    {
+      "role": 0,
+      "start": 354.29,
+      "end": 365.98,
+      "text": "He walks up and down, reading a little book which he has drawn from his pocket. Tableau. Enter De Guiche. All appear absorbed and happy. He is very pale. He goes up to Carbon."
+    }
+  ]
+}

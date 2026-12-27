@@ -1,0 +1,167 @@
+{
+  "id": "cyrano-2-11",
+  "title": "The Musketeer’s Mistake",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene XI",
+  "roles": [
+    "Narrator",
+    "Cadet",
+    "Cadets",
+    "Musketeer",
+    "Carbon de Castel-Jaloux",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "ElleyKat (First Gascon)",
+    "LibriVox cast",
+    "dotandtittle",
+    "ToddHW",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:50:21.75–00:51:24.59",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 62.84,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.82,
+      "text": "Cyrano, Christian, the Gascons, the musketeer, Lise."
+    },
+    {
+      "role": 0,
+      "start": 6.82,
+      "end": 9.01,
+      "text": "Half opening the door."
+    },
+    {
+      "role": 1,
+      "start": 9.01,
+      "end": 12.55,
+      "text": "Naught here!… The silence of the grave! I dare not look…"
+    },
+    {
+      "role": 0,
+      "start": 12.55,
+      "end": 13.86,
+      "text": "He puts his head in."
+    },
+    {
+      "role": 1,
+      "start": 13.86,
+      "end": 14.7,
+      "text": "Why?…"
+    },
+    {
+      "role": 0,
+      "start": 14.7,
+      "end": 18.53,
+      "text": "Entering, and seeing Cyrano and Christian embracing."
+    },
+    {
+      "role": 2,
+      "start": 18.53,
+      "end": 19.7,
+      "text": "Oh!…"
+    },
+    {
+      "role": 1,
+      "start": 19.7,
+      "end": 21.32,
+      "text": "This passes all!"
+    },
+    {
+      "role": 0,
+      "start": 21.32,
+      "end": 22.85,
+      "text": "Consternation."
+    },
+    {
+      "role": 0,
+      "start": 22.85,
+      "end": 24.99,
+      "text": "Mockingly."
+    },
+    {
+      "role": 3,
+      "start": 24.99,
+      "end": 25.74,
+      "text": "Ho, ho!…"
+    },
+    {
+      "role": 4,
+      "start": 25.74,
+      "end": 31.4,
+      "text": "Our demon has become a saint? Struck on one nostril—lo! he turns the other!"
+    },
+    {
+      "role": 3,
+      "start": 31.4,
+      "end": 34.76,
+      "text": "Then we may speak about his nose, henceforth!…"
+    },
+    {
+      "role": 0,
+      "start": 34.76,
+      "end": 36.8,
+      "text": "Calling to Lise, boastfully."
+    },
+    {
+      "role": 3,
+      "start": 36.8,
+      "end": 39.22,
+      "text": "—Ah, Lise, see here!"
+    },
+    {
+      "role": 0,
+      "start": 39.22,
+      "end": 41.49,
+      "text": "Sniffing ostentatiously."
+    },
+    {
+      "role": 3,
+      "start": 41.49,
+      "end": 44.47,
+      "text": "O heavens!… what a stink!…"
+    },
+    {
+      "role": 0,
+      "start": 44.47,
+      "end": 45.88,
+      "text": "Going up to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 45.88,
+      "end": 51.85,
+      "text": "You, sir, without a doubt have sniffed it up!—What is the smell I notice here?"
+    },
+    {
+      "role": 0,
+      "start": 51.85,
+      "end": 53.3,
+      "text": "Cuffing his head."
+    },
+    {
+      "role": 5,
+      "start": 53.3,
+      "end": 54.65,
+      "text": "Clove-heads."
+    },
+    {
+      "role": 0,
+      "start": 54.65,
+      "end": 61.63,
+      "text": "General delight. The cadets have found the old Cyrano again! They turn somersaults."
+    },
+    {
+      "role": 0,
+      "start": 61.63,
+      "end": 62.84,
+      "text": "Curtain."
+    }
+  ]
+}

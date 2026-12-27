@@ -1,0 +1,755 @@
+{
+  "id": "cyrano-4-6",
+  "title": "A Feast in the Carriage",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene VI",
+  "roles": [
+    "Narrator",
+    "Christian",
+    "Roxane",
+    "First Cadet",
+    "All",
+    "Carbon de Castel-Jaloux",
+    "Baron de Peyrescous",
+    "Baron Hillot",
+    "Cadet",
+    "Another Cadet",
+    "Cadets",
+    "Cyrano",
+    "Ragueneau",
+    "Third Cadet",
+    "Le Bret"
+  ],
+  "readers": [
+    "balaonspace",
+    "catrose",
+    "musicalheart1",
+    "DSayers",
+    "LibriVox cast",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "ElleyKat (First Gascon) & LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "Adamski",
+    "LibbyG",
+    "msfry",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:25:52.63–00:32:35.21",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 402.58,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.54,
+      "text": "The same, all but De Guiche."
+    },
+    {
+      "role": 0,
+      "start": 4.54,
+      "end": 5.17,
+      "text": "Entreatingly."
+    },
+    {
+      "role": 1,
+      "start": 5.17,
+      "end": 6.04,
+      "text": "Roxane!"
+    },
+    {
+      "role": 2,
+      "start": 6.04,
+      "end": 6.94,
+      "text": "No!"
+    },
+    {
+      "role": 0,
+      "start": 6.94,
+      "end": 8.87,
+      "text": "To the others."
+    },
+    {
+      "role": 3,
+      "start": 8.87,
+      "end": 10.26,
+      "text": "She stays!"
+    },
+    {
+      "role": 0,
+      "start": 10.26,
+      "end": 13.89,
+      "text": "Hurrying, hustling each other, tidying themselves."
+    },
+    {
+      "role": 4,
+      "start": 13.89,
+      "end": 24.04,
+      "text": "A comb!—Soap!—My uniform is torn!—A needle!—A ribbon!—Lend your mirror!—My cuffs!—Your curling-iron!—A razor!…"
+    },
+    {
+      "role": 0,
+      "start": 24.04,
+      "end": 26.28,
+      "text": "To Cyrano, who still pleads with her."
+    },
+    {
+      "role": 2,
+      "start": 26.28,
+      "end": 29.59,
+      "text": "No! Naught shall make me stir from this spot!"
+    },
+    {
+      "role": 0,
+      "start": 29.59,
+      "end": 39.82,
+      "text": "Who, like the others, has been buckling, dusting, brushing his hat, settling his plume, and drawing on his cuffs, advances to Roxane, and ceremoniously."
+    },
+    {
+      "role": 5,
+      "start": 39.82,
+      "end": 49.13,
+      "text": "It is perchance more seemly, since things are thus, that I present to you some of these gentlemen who are about to have the honor of dying before your eyes."
+    },
+    {
+      "role": 0,
+      "start": 49.13,
+      "end": 55.42,
+      "text": "Roxane bows, and stands leaning on Christian's arm, while Carbon introduces the cadets to her."
+    },
+    {
+      "role": 5,
+      "start": 55.42,
+      "end": 58.21,
+      "text": "Baron de Peyrescous de Colignac!"
+    },
+    {
+      "role": 0,
+      "start": 58.21,
+      "end": 59.77,
+      "text": "With a low reverence."
+    },
+    {
+      "role": 6,
+      "start": 59.77,
+      "end": 60.93,
+      "text": "Madame…"
+    },
+    {
+      "role": 0,
+      "start": 60.93,
+      "end": 61.99,
+      "text": "Continuing."
+    },
+    {
+      "role": 5,
+      "start": 61.99,
+      "end": 78.46,
+      "text": "Baron de Casterac de Cahuzac,—Vidame de Malgouyre Estressac Lésbas d'Escarabiot, Chevalier d'Antignac-Juzet, Baron Hillot de Blagnac-Salechan de Castel Crabioules…"
+    },
+    {
+      "role": 2,
+      "start": 78.46,
+      "end": 80.84,
+      "text": "But how many names have you each?"
+    },
+    {
+      "role": 7,
+      "start": 80.84,
+      "end": 82.15,
+      "text": "Scores!"
+    },
+    {
+      "role": 0,
+      "start": 82.15,
+      "end": 83.06,
+      "text": "To Roxane."
+    },
+    {
+      "role": 5,
+      "start": 83.06,
+      "end": 85.63,
+      "text": "Pray, open the hand that holds your kerchief."
+    },
+    {
+      "role": 0,
+      "start": 85.63,
+      "end": 88.59,
+      "text": "Opens her hand, and the handkerchief falls."
+    },
+    {
+      "role": 2,
+      "start": 88.59,
+      "end": 89.17,
+      "text": "Why?"
+    },
+    {
+      "role": 0,
+      "start": 89.17,
+      "end": 91.9,
+      "text": "The whole company start forward to pick it up."
+    },
+    {
+      "role": 0,
+      "start": 91.9,
+      "end": 92.99,
+      "text": "Quickly raising it."
+    },
+    {
+      "role": 5,
+      "start": 92.99,
+      "end": 99.23,
+      "text": "My company had no flag. But now, by my faith, they will have the fairest in all the camp!"
+    },
+    {
+      "role": 0,
+      "start": 99.23,
+      "end": 100.05,
+      "text": "Smiling."
+    },
+    {
+      "role": 2,
+      "start": 100.05,
+      "end": 101.55,
+      "text": "'Tis somewhat small."
+    },
+    {
+      "role": 0,
+      "start": 101.55,
+      "end": 104.71,
+      "text": "Tying the handkerchief on the staff of his lance."
+    },
+    {
+      "role": 5,
+      "start": 104.71,
+      "end": 108.32,
+      "text": "But—'tis of lace!"
+    },
+    {
+      "role": 0,
+      "start": 108.32,
+      "end": 109.09,
+      "text": "To the rest."
+    },
+    {
+      "role": 8,
+      "start": 109.09,
+      "end": 116.49,
+      "text": "I could die happy, having seen so sweet a face, if I had something in my stomach—were it but a nut!"
+    },
+    {
+      "role": 0,
+      "start": 116.49,
+      "end": 117.78,
+      "text": "Who has overheard, indignantly."
+    },
+    {
+      "role": 5,
+      "start": 117.78,
+      "end": 121.69,
+      "text": "Shame on you! What, talk of eating when a lovely woman!…"
+    },
+    {
+      "role": 2,
+      "start": 121.69,
+      "end": 133.34,
+      "text": "But your camp air is keen; I myself am famished. Pasties, cold fricassée, old wines—there is my bill of fare? Pray bring it all here."
+    },
+    {
+      "role": 0,
+      "start": 133.34,
+      "end": 134.69,
+      "text": "Consternation."
+    },
+    {
+      "role": 8,
+      "start": 134.69,
+      "end": 136.02,
+      "text": "All that?"
+    },
+    {
+      "role": 9,
+      "start": 136.02,
+      "end": 139.35,
+      "text": "But where on earth find it?"
+    },
+    {
+      "role": 0,
+      "start": 139.35,
+      "end": 139.35,
+      "text": "Quietly."
+    },
+    {
+      "role": 2,
+      "start": 139.35,
+      "end": 140.66,
+      "text": "In my carriage."
+    },
+    {
+      "role": 4,
+      "start": 140.66,
+      "end": 142.02,
+      "text": "How?"
+    },
+    {
+      "role": 2,
+      "start": 142.02,
+      "end": 153.0,
+      "text": "Now serve up—carve! Look a little closer at my coachman, gentlemen, and you will recognize a man most welcome. All the sauces can be sent to table hot, if we will!"
+    },
+    {
+      "role": 0,
+      "start": 153.0,
+      "end": 155.07,
+      "text": "Rushing pellmell to the carriage."
+    },
+    {
+      "role": 10,
+      "start": 155.07,
+      "end": 156.96,
+      "text": "'Tis Ragueneau!"
+    },
+    {
+      "role": 0,
+      "start": 156.96,
+      "end": 158.28,
+      "text": "Acclamations."
+    },
+    {
+      "role": 10,
+      "start": 158.28,
+      "end": 160.72,
+      "text": "Oh, oh!"
+    },
+    {
+      "role": 0,
+      "start": 160.72,
+      "end": 162.17,
+      "text": "Looking after them."
+    },
+    {
+      "role": 2,
+      "start": 162.17,
+      "end": 163.21,
+      "text": "Poor fellows!"
+    },
+    {
+      "role": 0,
+      "start": 163.21,
+      "end": 164.47,
+      "text": "Kissing her hand."
+    },
+    {
+      "role": 11,
+      "start": 164.47,
+      "end": 165.99,
+      "text": "Kind fairy!"
+    },
+    {
+      "role": 0,
+      "start": 165.99,
+      "end": 170.21,
+      "text": "Standing on the box like a quack doctor at a fair."
+    },
+    {
+      "role": 12,
+      "start": 170.21,
+      "end": 171.1,
+      "text": "Gentlemen!…"
+    },
+    {
+      "role": 0,
+      "start": 171.1,
+      "end": 172.39,
+      "text": "General delight."
+    },
+    {
+      "role": 10,
+      "start": 172.39,
+      "end": 175.96,
+      "text": "Bravo! bravo!"
+    },
+    {
+      "role": 12,
+      "start": 175.96,
+      "end": 181.74,
+      "text": "…The Spaniards, gazing on a lady so dainty fair, overlooked the fare so dainty!…"
+    },
+    {
+      "role": 0,
+      "start": 181.74,
+      "end": 182.92,
+      "text": "Applause."
+    },
+    {
+      "role": 0,
+      "start": 182.92,
+      "end": 184.99,
+      "text": "In a whisper to Christian."
+    },
+    {
+      "role": 11,
+      "start": 184.99,
+      "end": 186.8,
+      "text": "Hark, Christian!"
+    },
+    {
+      "role": 12,
+      "start": 186.8,
+      "end": 190.14,
+      "text": "…And, occupied with gallantry, perceived not—"
+    },
+    {
+      "role": 0,
+      "start": 190.14,
+      "end": 193.82,
+      "text": "He draws a plate from under the seat, and holds it up."
+    },
+    {
+      "role": 12,
+      "start": 193.82,
+      "end": 195.2,
+      "text": "—The galantine!…"
+    },
+    {
+      "role": 0,
+      "start": 195.2,
+      "end": 198.97,
+      "text": "Applause. The galantine passes from hand to hand."
+    },
+    {
+      "role": 0,
+      "start": 198.97,
+      "end": 200.88,
+      "text": "Still whispering to Christian."
+    },
+    {
+      "role": 11,
+      "start": 200.88,
+      "end": 202.61,
+      "text": "Prythee, one word!"
+    },
+    {
+      "role": 12,
+      "start": 202.61,
+      "end": 208.01,
+      "text": "And Venus so attracted their eyes that Diana could secretly pass by with—"
+    },
+    {
+      "role": 0,
+      "start": 208.01,
+      "end": 210.32,
+      "text": "He holds up a shoulder of mutton."
+    },
+    {
+      "role": 12,
+      "start": 210.32,
+      "end": 211.26,
+      "text": "—her fawn!"
+    },
+    {
+      "role": 0,
+      "start": 211.26,
+      "end": 216.01,
+      "text": "Enthusiasm. Twenty hands are held out to seize the shoulder of mutton."
+    },
+    {
+      "role": 0,
+      "start": 216.01,
+      "end": 217.98,
+      "text": "In a low whisper to Christian."
+    },
+    {
+      "role": 11,
+      "start": 217.98,
+      "end": 219.61,
+      "text": "I must speak to you!"
+    },
+    {
+      "role": 0,
+      "start": 219.61,
+      "end": 223.02,
+      "text": "To the cadets, who come down, their arms laden with food."
+    },
+    {
+      "role": 2,
+      "start": 223.02,
+      "end": 224.48,
+      "text": "Put it all on the ground!"
+    },
+    {
+      "role": 0,
+      "start": 224.48,
+      "end": 231.15,
+      "text": "She lays all out on the grass, aided by the two imperturbable lackeys who were behind the carriage."
+    },
+    {
+      "role": 0,
+      "start": 231.15,
+      "end": 234.51,
+      "text": "To Christian, just as Cyrano is drawing him apart."
+    },
+    {
+      "role": 2,
+      "start": 234.51,
+      "end": 236.41,
+      "text": "Come, make yourself of use!"
+    },
+    {
+      "role": 0,
+      "start": 236.41,
+      "end": 240.74,
+      "text": "Christian comes to help her. Cyrano's uneasiness increases."
+    },
+    {
+      "role": 12,
+      "start": 240.74,
+      "end": 242.28,
+      "text": "Truffled peacock!"
+    },
+    {
+      "role": 0,
+      "start": 242.28,
+      "end": 244.92,
+      "text": "Radiant, coming down, cutting a big slice of ham."
+    },
+    {
+      "role": 3,
+      "start": 244.92,
+      "end": 254.06,
+      "text": "By the mass! We shall not brave the last hazard without having had a gullet-full!—"
+    },
+    {
+      "role": 0,
+      "start": 254.06,
+      "end": 257.13,
+      "text": "Quickly correcting himself on seeing Roxane."
+    },
+    {
+      "role": 3,
+      "start": 257.13,
+      "end": 261.75,
+      "text": "—Pardon! A Balthazar feast!"
+    },
+    {
+      "role": 0,
+      "start": 261.75,
+      "end": 264.31,
+      "text": "Throwing down the carriage cushions."
+    },
+    {
+      "role": 12,
+      "start": 264.31,
+      "end": 266.54,
+      "text": "The cushions are stuffed with ortolans!"
+    },
+    {
+      "role": 0,
+      "start": 266.54,
+      "end": 273.61,
+      "text": "Hubbub. They tear open and turn out the contents of the cushions. Bursts of laughter—merriment."
+    },
+    {
+      "role": 13,
+      "start": 273.61,
+      "end": 276.08,
+      "text": "Ah! Viedaze!"
+    },
+    {
+      "role": 0,
+      "start": 276.08,
+      "end": 279.02,
+      "text": "Throwing down to the cadets bottles of red wine."
+    },
+    {
+      "role": 12,
+      "start": 279.02,
+      "end": 280.57,
+      "text": "Flasks of rubies!—"
+    },
+    {
+      "role": 0,
+      "start": 280.57,
+      "end": 281.68,
+      "text": "And white wine."
+    },
+    {
+      "role": 12,
+      "start": 281.68,
+      "end": 283.25,
+      "text": "—Flasks of topaz!"
+    },
+    {
+      "role": 0,
+      "start": 283.25,
+      "end": 286.44,
+      "text": "Throwing a folded tablecloth at Cyrano's head."
+    },
+    {
+      "role": 2,
+      "start": 286.44,
+      "end": 289.67,
+      "text": "Unfold me that napkin!—Come, come! be nimble!"
+    },
+    {
+      "role": 0,
+      "start": 289.67,
+      "end": 291.09,
+      "text": "Waving a lantern."
+    },
+    {
+      "role": 12,
+      "start": 291.09,
+      "end": 293.86,
+      "text": "Each of the carriage-lamps is a little larder!"
+    },
+    {
+      "role": 0,
+      "start": 293.86,
+      "end": 298.02,
+      "text": "In a low voice to Christian, as they arrange the cloth together."
+    },
+    {
+      "role": 11,
+      "start": 298.02,
+      "end": 300.88,
+      "text": "I must speak with you ere you speak to her."
+    },
+    {
+      "role": 12,
+      "start": 300.88,
+      "end": 303.36,
+      "text": "My whip-handle is an Arles sausage!"
+    },
+    {
+      "role": 0,
+      "start": 303.36,
+      "end": 305.48,
+      "text": "Pouring out wine, helping."
+    },
+    {
+      "role": 2,
+      "start": 305.48,
+      "end": 315.15,
+      "text": "Since we are to die, let the rest of the army shift for itself. All for the Gascons! And mark! if De Guiche comes, let no one invite him!"
+    },
+    {
+      "role": 0,
+      "start": 315.15,
+      "end": 317.15,
+      "text": "Going from one to the other."
+    },
+    {
+      "role": 2,
+      "start": 317.15,
+      "end": 326.23,
+      "text": "There! there! You have time enough! Do not eat too fast!—Drink a little.—Why are you crying?"
+    },
+    {
+      "role": 3,
+      "start": 326.23,
+      "end": 331.39,
+      "text": "It is all so good!…"
+    },
+    {
+      "role": 2,
+      "start": 331.39,
+      "end": 349.46,
+      "text": "Tut!—Red or white?—Some bread for Monsieur de Carbon!—a knife! Pass your plate!—a little of the crust? Some more? Let me help you!—Some champagne?—A wing?"
+    },
+    {
+      "role": 0,
+      "start": 349.46,
+      "end": 355.35,
+      "text": "Who follows her, his arms laden with dishes, helping her to wait on everybody."
+    },
+    {
+      "role": 11,
+      "start": 355.35,
+      "end": 357.25,
+      "text": "How I worship her!"
+    },
+    {
+      "role": 0,
+      "start": 357.25,
+      "end": 358.82,
+      "text": "Going up to Christian."
+    },
+    {
+      "role": 2,
+      "start": 358.82,
+      "end": 359.73,
+      "text": "What will you?"
+    },
+    {
+      "role": 1,
+      "start": 359.73,
+      "end": 360.5,
+      "text": "Nothing."
+    },
+    {
+      "role": 2,
+      "start": 360.5,
+      "end": 365.65,
+      "text": "Nay, nay, take this biscuit, steeped in muscat; come!… but two drops!"
+    },
+    {
+      "role": 0,
+      "start": 365.65,
+      "end": 367.2,
+      "text": "Trying to detain her."
+    },
+    {
+      "role": 1,
+      "start": 367.2,
+      "end": 368.99,
+      "text": "Oh! tell me why you came?"
+    },
+    {
+      "role": 2,
+      "start": 368.99,
+      "end": 374.57,
+      "text": "Wait; my first duty is to these poor fellows.—Hush! In a few minutes…"
+    },
+    {
+      "role": 0,
+      "start": 374.57,
+      "end": 380.11,
+      "text": "Who had gone up to pass a loaf on the end of a lance to the sentry on the rampart."
+    },
+    {
+      "role": 14,
+      "start": 380.11,
+      "end": 381.04,
+      "text": "De Guiche!"
+    },
+    {
+      "role": 11,
+      "start": 381.04,
+      "end": 387.8,
+      "text": "Quick! hide flasks, plates, pie-dishes, game-baskets! Hurry!—Let us all look unconscious!"
+    },
+    {
+      "role": 0,
+      "start": 387.8,
+      "end": 388.68,
+      "text": "To Ragueneau."
+    },
+    {
+      "role": 11,
+      "start": 388.68,
+      "end": 391.17,
+      "text": "Up on your seat!—Is everything covered up?"
+    },
+    {
+      "role": 0,
+      "start": 391.17,
+      "end": 402.58,
+      "text": "In an instant all has been pushed into the tents, or hidden under doublets, cloaks, and beavers. De Guiche enters hurriedly—stops suddenly, sniffing the air. Silence."
+    }
+  ]
+}

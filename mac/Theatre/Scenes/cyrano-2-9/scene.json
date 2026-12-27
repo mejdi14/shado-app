@@ -1,0 +1,655 @@
+{
+  "id": "cyrano-2-9",
+  "title": "Christian Tests Cyrano",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene IX",
+  "roles": [
+    "Narrator",
+    "First Cadet",
+    "Cyrano",
+    "Christian",
+    "Another Cadet",
+    "Carbon de Castel-Jaloux",
+    "All",
+    "Cadet",
+    "Second Cadet",
+    "Ragueneau"
+  ],
+  "readers": [
+    "balaonspace",
+    "msfry (Third Cadet) & LibriVox cast",
+    "Adamski",
+    "catrose",
+    "LibriVox cast",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "gloriana",
+    "LibbyG"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:40:33.59–00:46:04.10",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 330.51,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.41,
+      "text": "Cyrano, Le Bret, the cadets, Christian de Neuvillette."
+    },
+    {
+      "role": 0,
+      "start": 6.41,
+      "end": 8.55,
+      "text": "Seated at a table, glass in hand."
+    },
+    {
+      "role": 1,
+      "start": 8.55,
+      "end": 9.29,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 9.29,
+      "end": 10.82,
+      "text": "Cyrano turns round."
+    },
+    {
+      "role": 1,
+      "start": 10.82,
+      "end": 11.73,
+      "text": "The story!"
+    },
+    {
+      "role": 2,
+      "start": 11.73,
+      "end": 12.85,
+      "text": "In its time!"
+    },
+    {
+      "role": 0,
+      "start": 12.85,
+      "end": 17.02,
+      "text": "He goes up on Le Bret's arm. They talk in low voices."
+    },
+    {
+      "role": 0,
+      "start": 17.02,
+      "end": 18.83,
+      "text": "Rising and coming down."
+    },
+    {
+      "role": 1,
+      "start": 18.83,
+      "end": 22.47,
+      "text": "The story of the fray! 'Twill lesson well"
+    },
+    {
+      "role": 0,
+      "start": 22.47,
+      "end": 25.64,
+      "text": "He stops before the table where Christian is seated."
+    },
+    {
+      "role": 1,
+      "start": 25.64,
+      "end": 27.48,
+      "text": "This timid young apprentice!"
+    },
+    {
+      "role": 0,
+      "start": 27.48,
+      "end": 28.64,
+      "text": "Raising his head."
+    },
+    {
+      "role": 3,
+      "start": 28.64,
+      "end": 30.01,
+      "text": "'Prentice! Who?"
+    },
+    {
+      "role": 4,
+      "start": 30.01,
+      "end": 32.53,
+      "text": "This sickly Northern greenhorn!"
+    },
+    {
+      "role": 3,
+      "start": 32.53,
+      "end": 33.56,
+      "text": "Sickly!"
+    },
+    {
+      "role": 0,
+      "start": 33.56,
+      "end": 33.56,
+      "text": "Mockingly."
+    },
+    {
+      "role": 1,
+      "start": 33.56,
+      "end": 48.17,
+      "text": "Hark! Monsieur de Neuvillette, this in your ear: There's somewhat here, one no more dares to name, Than to say 'rope' to one whose sire was hanged!"
+    },
+    {
+      "role": 3,
+      "start": 48.17,
+      "end": 49.65,
+      "text": "What may that be?"
+    },
+    {
+      "role": 0,
+      "start": 49.65,
+      "end": 49.65,
+      "text": "In a terrible voice."
+    },
+    {
+      "role": 4,
+      "start": 49.65,
+      "end": 50.69,
+      "text": "See here!"
+    },
+    {
+      "role": 0,
+      "start": 50.69,
+      "end": 54.61,
+      "text": "He puts his finger three times, mysteriously, on his nose."
+    },
+    {
+      "role": 4,
+      "start": 54.61,
+      "end": 56.61,
+      "text": "Do you understand?"
+    },
+    {
+      "role": 3,
+      "start": 56.61,
+      "end": 58.32,
+      "text": "Oh! 'tis the…"
+    },
+    {
+      "role": 4,
+      "start": 58.32,
+      "end": 62.37,
+      "text": "Hush! oh, never breathe that word, Unless you'd reckon with him yonder!"
+    },
+    {
+      "role": 0,
+      "start": 62.37,
+      "end": 66.84,
+      "text": "He points to Cyrano, who is talking with Le Bret."
+    },
+    {
+      "role": 0,
+      "start": 66.84,
+      "end": 71.6,
+      "text": "Who has meanwhile come up noiselessly to sit on the table—whispering behind him."
+    },
+    {
+      "role": 4,
+      "start": 71.6,
+      "end": 77.37,
+      "text": "Hark! He put two snuffling men to death, in rage, For the sole reason they spoke through their nose!"
+    },
+    {
+      "role": 0,
+      "start": 77.37,
+      "end": 82.21,
+      "text": "In a hollow voice, darting on all-fours from under the table, where he had crept."
+    },
+    {
+      "role": 4,
+      "start": 82.21,
+      "end": 88.19,
+      "text": "And if you would not perish in flower o' youth,—Oh, mention not the fatal cartilage!"
+    },
+    {
+      "role": 0,
+      "start": 88.19,
+      "end": 89.96,
+      "text": "Clapping him on the shoulder."
+    },
+    {
+      "role": 4,
+      "start": 89.96,
+      "end": 96.21,
+      "text": "A word? A gesture! For the indiscreet His handkerchief may prove his winding-sheet!"
+    },
+    {
+      "role": 0,
+      "start": 96.21,
+      "end": 107.39,
+      "text": "Silence. All, with crossed arms, look at Christian. He rises and goes over to Carbon de Castel-Jaloux, who is talking to an officer, and feigns to see nothing."
+    },
+    {
+      "role": 3,
+      "start": 107.39,
+      "end": 108.49,
+      "text": "Captain!"
+    },
+    {
+      "role": 0,
+      "start": 108.49,
+      "end": 111.4,
+      "text": "Turning and looking at him from head to foot."
+    },
+    {
+      "role": 5,
+      "start": 111.4,
+      "end": 112.17,
+      "text": "Sir!"
+    },
+    {
+      "role": 3,
+      "start": 112.17,
+      "end": 114.99,
+      "text": "Pray, what skills it best to do To Southerners who swagger?…"
+    },
+    {
+      "role": 5,
+      "start": 114.99,
+      "end": 118.73,
+      "text": "Give them proof That one may be a Northerner, yet brave!"
+    },
+    {
+      "role": 0,
+      "start": 118.73,
+      "end": 120.36,
+      "text": "He turns his back on him."
+    },
+    {
+      "role": 3,
+      "start": 120.36,
+      "end": 121.3,
+      "text": "I thank you."
+    },
+    {
+      "role": 0,
+      "start": 121.3,
+      "end": 122.34,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 122.34,
+      "end": 124.35,
+      "text": "Now the tale!"
+    },
+    {
+      "role": 6,
+      "start": 124.35,
+      "end": 125.93,
+      "text": "The tale!"
+    },
+    {
+      "role": 0,
+      "start": 125.93,
+      "end": 127.34,
+      "text": "Coming toward them."
+    },
+    {
+      "role": 2,
+      "start": 127.34,
+      "end": 128.35,
+      "text": "The tale?…"
+    },
+    {
+      "role": 0,
+      "start": 128.35,
+      "end": 134.87,
+      "text": "All bring their stools up, and group round him, listening eagerly. Christian is astride a chair."
+    },
+    {
+      "role": 2,
+      "start": 134.87,
+      "end": 152.44,
+      "text": "Well! I went all alone to meet the band. The moon was shining, clock-like, full i' th' sky, When, suddenly, some careful clockwright passed A cloud of cotton-wool across the case That held this silver watch."
+    },
+    {
+      "role": 2,
+      "start": 152.44,
+      "end": 163.8,
+      "text": "And, presto! heigh! The night was inky black, and all the quays Were hidden in the murky dark. Gadsooks! One could see nothing further…"
+    },
+    {
+      "role": 3,
+      "start": 163.8,
+      "end": 165.65,
+      "text": "Than one's nose!"
+    },
+    {
+      "role": 0,
+      "start": 165.65,
+      "end": 173.73,
+      "text": "Silence. All slowly rise, looking in terror at Cyrano, who has stopped—dumfounded. Pause."
+    },
+    {
+      "role": 2,
+      "start": 173.73,
+      "end": 176.22,
+      "text": "Who on God's earth is that?"
+    },
+    {
+      "role": 0,
+      "start": 176.22,
+      "end": 176.22,
+      "text": "Whispering."
+    },
+    {
+      "role": 7,
+      "start": 176.22,
+      "end": 178.62,
+      "text": "It is a man Who joined to-day."
+    },
+    {
+      "role": 0,
+      "start": 178.62,
+      "end": 180.97,
+      "text": "Making a step toward Christian."
+    },
+    {
+      "role": 2,
+      "start": 180.97,
+      "end": 182.39,
+      "text": "To-day?"
+    },
+    {
+      "role": 0,
+      "start": 182.39,
+      "end": 182.39,
+      "text": "In a low voice."
+    },
+    {
+      "role": 5,
+      "start": 182.39,
+      "end": 185.95,
+      "text": "Yes… his name is The Baron de Neuvil…"
+    },
+    {
+      "role": 0,
+      "start": 185.95,
+      "end": 187.34,
+      "text": "Checking himself."
+    },
+    {
+      "role": 2,
+      "start": 187.34,
+      "end": 189.34,
+      "text": "Good! It is well…"
+    },
+    {
+      "role": 0,
+      "start": 189.34,
+      "end": 193.95,
+      "text": "He turns pale, flushes, makes as if to fall on Christian."
+    },
+    {
+      "role": 2,
+      "start": 193.95,
+      "end": 194.86,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 194.86,
+      "end": 196.31,
+      "text": "He controls himself."
+    },
+    {
+      "role": 2,
+      "start": 196.31,
+      "end": 197.8,
+      "text": "What said I?…"
+    },
+    {
+      "role": 0,
+      "start": 197.8,
+      "end": 199.38,
+      "text": "With a burst of rage."
+    },
+    {
+      "role": 2,
+      "start": 199.38,
+      "end": 200.63,
+      "text": "MORDIOUS!…"
+    },
+    {
+      "role": 0,
+      "start": 200.63,
+      "end": 202.62,
+      "text": "Then continues calmly."
+    },
+    {
+      "role": 2,
+      "start": 202.62,
+      "end": 203.73,
+      "text": "That it was dark."
+    },
+    {
+      "role": 0,
+      "start": 203.73,
+      "end": 208.0,
+      "text": "Astonishment. The cadets reseat themselves, staring at him."
+    },
+    {
+      "role": 2,
+      "start": 208.0,
+      "end": 216.3,
+      "text": "On I went, thinking, 'For a knavish cause I may provoke some great man, some great prince, Who certainly could break'…"
+    },
+    {
+      "role": 3,
+      "start": 216.3,
+      "end": 217.36,
+      "text": "My nose!…"
+    },
+    {
+      "role": 0,
+      "start": 217.36,
+      "end": 220.89,
+      "text": "Every one starts up. Christian balances on his chair."
+    },
+    {
+      "role": 0,
+      "start": 220.89,
+      "end": 222.48,
+      "text": "In a choked voice."
+    },
+    {
+      "role": 2,
+      "start": 222.48,
+      "end": 229.46,
+      "text": "…'My teeth! Who would break my teeth, and I, imprudent-like, Was poking…'"
+    },
+    {
+      "role": 3,
+      "start": 229.46,
+      "end": 230.65,
+      "text": "My nose!…"
+    },
+    {
+      "role": 2,
+      "start": 230.65,
+      "end": 238.22,
+      "text": "'My finger,… in the crack Between the tree and bark! He may prove strong And rap me…'"
+    },
+    {
+      "role": 3,
+      "start": 238.22,
+      "end": 239.63,
+      "text": "Over the nose…"
+    },
+    {
+      "role": 0,
+      "start": 239.63,
+      "end": 241.09,
+      "text": "Wiping his forehead."
+    },
+    {
+      "role": 2,
+      "start": 241.09,
+      "end": 253.18,
+      "text": "…'O' th' knuckles! Ay,' But I cried, 'Forward, Gascon! Duty calls! On, Cyrano!' And thus I ventured on… When, from the shadow, came…"
+    },
+    {
+      "role": 3,
+      "start": 253.18,
+      "end": 254.61,
+      "text": "A crack o' th' nose."
+    },
+    {
+      "role": 2,
+      "start": 254.61,
+      "end": 257.07,
+      "text": "I parry it—find myself…"
+    },
+    {
+      "role": 3,
+      "start": 257.07,
+      "end": 258.62,
+      "text": "Nose to nose…"
+    },
+    {
+      "role": 0,
+      "start": 258.62,
+      "end": 260.07,
+      "text": "Bounding on to him."
+    },
+    {
+      "role": 2,
+      "start": 260.07,
+      "end": 261.36,
+      "text": "Heaven and earth!"
+    },
+    {
+      "role": 0,
+      "start": 261.36,
+      "end": 268.11,
+      "text": "All the Gascons leap up to see, but when he is close to Christian he controls himself and continues."
+    },
+    {
+      "role": 2,
+      "start": 268.11,
+      "end": 271.97,
+      "text": "…With a hundred brawling sots, Who stank…"
+    },
+    {
+      "role": 3,
+      "start": 271.97,
+      "end": 273.23,
+      "text": "A noseful…"
+    },
+    {
+      "role": 0,
+      "start": 273.23,
+      "end": 274.75,
+      "text": "White, but smiling."
+    },
+    {
+      "role": 2,
+      "start": 274.75,
+      "end": 280.36,
+      "text": "Onions, brandy-cups! I leapt out, head well down…"
+    },
+    {
+      "role": 3,
+      "start": 280.36,
+      "end": 281.65,
+      "text": "Nosing the wind!"
+    },
+    {
+      "role": 2,
+      "start": 281.65,
+      "end": 289.11,
+      "text": "I charge!—gore two, impale one—run him through, One aims at me—Paf! and I parry…"
+    },
+    {
+      "role": 3,
+      "start": 289.11,
+      "end": 289.63,
+      "text": "Pif!"
+    },
+    {
+      "role": 0,
+      "start": 289.63,
+      "end": 290.75,
+      "text": "Bursting out."
+    },
+    {
+      "role": 2,
+      "start": 290.75,
+      "end": 293.29,
+      "text": "Great God! Out! all of you!"
+    },
+    {
+      "role": 0,
+      "start": 293.29,
+      "end": 295.02,
+      "text": "The cadets rush to the doors."
+    },
+    {
+      "role": 1,
+      "start": 295.02,
+      "end": 297.78,
+      "text": "The tiger wakes!"
+    },
+    {
+      "role": 2,
+      "start": 297.78,
+      "end": 301.84,
+      "text": "Every man, out! Leave me alone with him!"
+    },
+    {
+      "role": 8,
+      "start": 301.84,
+      "end": 306.67,
+      "text": "We shall find him minced fine, minced into hash In a big pasty!"
+    },
+    {
+      "role": 9,
+      "start": 306.67,
+      "end": 310.99,
+      "text": "I am turning pale, And curl up, like a napkin, limp and white!"
+    },
+    {
+      "role": 5,
+      "start": 310.99,
+      "end": 312.34,
+      "text": "Let us be gone."
+    },
+    {
+      "role": 4,
+      "start": 312.34,
+      "end": 314.19,
+      "text": "He will not leave a crumb!"
+    },
+    {
+      "role": 4,
+      "start": 314.19,
+      "end": 316.9,
+      "text": "I die of fright to think what will pass here!"
+    },
+    {
+      "role": 0,
+      "start": 316.9,
+      "end": 318.23,
+      "text": "Shutting door right."
+    },
+    {
+      "role": 4,
+      "start": 318.23,
+      "end": 321.13,
+      "text": "Something too horrible!"
+    },
+    {
+      "role": 0,
+      "start": 321.13,
+      "end": 330.51,
+      "text": "All have gone out by different doors, some by the staircase. Cyrano and Christian are face to face, looking at each other for a moment."
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+  "id": "cyrano-2-7",
+  "title": "The Cadets and De Guiche",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene VII",
+  "roles": [
+    "Narrator",
+    "Ragueneau",
+    "Cyrano",
+    "Carbon de Castel-Jaloux",
+    "Voice",
+    "Cadets",
+    "First Cadet",
+    "Second Cadet",
+    "Third Cadet",
+    "Several Gascons",
+    "Le Bret",
+    "Burgher",
+    "Crowd",
+    "People",
+    "Young Marquis",
+    "Another Marquis",
+    "Man of Letters",
+    "Poet",
+    "Someone",
+    "Cuigy",
+    "De Guiche",
+    "Cadet",
+    "All",
+    "Brissaille",
+    "Porter"
+  ],
+  "readers": [
+    "balaonspace",
+    "LibbyG",
+    "Adamski",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "DSayers",
+    "ElleyKat (First Gascon)",
+    "msfry",
+    "LibriVox cast",
+    "Algy Pug",
+    "rf",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "Trevedhek (Gazetteer)",
+    "LibriVox cast",
+    "LibriVox cast",
+    "arnaldo4455",
+    "alanmapstone",
+    "LibriVox cast",
+    "LibriVox cast",
+    "Kristingj",
+    "patrickjeaton"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:24:34.31–00:34:31.24",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 596.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.83,
+      "text": "Cyrano, Ragueneau, poets, Carbon de Castel-Jaloux, the cadets, a crowd, then De Guiche."
+    },
+    {
+      "role": 1,
+      "start": 9.83,
+      "end": 11.19,
+      "text": "Can we come in?"
+    },
+    {
+      "role": 0,
+      "start": 11.19,
+      "end": 12.6,
+      "text": "Without stirring."
+    },
+    {
+      "role": 2,
+      "start": 12.6,
+      "end": 13.37,
+      "text": "Yes…"
+    },
+    {
+      "role": 0,
+      "start": 13.37,
+      "end": 25.45,
+      "text": "Ragueneau signs to his friends, and they come in. At the same time, by door at back, enters Carbon de Castel-Jaloux, in Captain's uniform. He makes gestures of surprise on seeing Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 25.45,
+      "end": 26.82,
+      "text": "Here he is!"
+    },
+    {
+      "role": 0,
+      "start": 26.82,
+      "end": 28.15,
+      "text": "Raising his head."
+    },
+    {
+      "role": 2,
+      "start": 28.15,
+      "end": 28.8,
+      "text": "Captain!…"
+    },
+    {
+      "role": 0,
+      "start": 28.8,
+      "end": 28.8,
+      "text": "Delightedly."
+    },
+    {
+      "role": 3,
+      "start": 28.8,
+      "end": 34.02,
+      "text": "Our hero! We heard all! Thirty or more Of my cadets are there!…"
+    },
+    {
+      "role": 0,
+      "start": 34.02,
+      "end": 35.32,
+      "text": "Shrinking back."
+    },
+    {
+      "role": 2,
+      "start": 35.32,
+      "end": 36.15,
+      "text": "But…"
+    },
+    {
+      "role": 0,
+      "start": 36.15,
+      "end": 37.83,
+      "text": "Trying to draw him away."
+    },
+    {
+      "role": 3,
+      "start": 37.83,
+      "end": 41.29,
+      "text": "Come with me! They will not rest until they see you!"
+    },
+    {
+      "role": 2,
+      "start": 41.29,
+      "end": 42.1,
+      "text": "No!"
+    },
+    {
+      "role": 3,
+      "start": 42.1,
+      "end": 44.61,
+      "text": "They're drinking opposite, at The Bear's Head."
+    },
+    {
+      "role": 2,
+      "start": 44.61,
+      "end": 45.32,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 45.32,
+      "end": 49.69,
+      "text": "Going to the door and calling across the street in a voice of thunder."
+    },
+    {
+      "role": 3,
+      "start": 49.69,
+      "end": 54.28,
+      "text": "He won't come! The hero's in the sulks!"
+    },
+    {
+      "role": 0,
+      "start": 54.28,
+      "end": 55.07,
+      "text": "Outside."
+    },
+    {
+      "role": 4,
+      "start": 55.07,
+      "end": 57.24,
+      "text": "Ah! Sandious!"
+    },
+    {
+      "role": 0,
+      "start": 57.24,
+      "end": 61.72,
+      "text": "Tumult outside. Noise of boots and swords is heard approaching."
+    },
+    {
+      "role": 0,
+      "start": 61.72,
+      "end": 63.16,
+      "text": "Rubbing his hands."
+    },
+    {
+      "role": 3,
+      "start": 63.16,
+      "end": 64.88,
+      "text": "They are running 'cross the street!"
+    },
+    {
+      "role": 0,
+      "start": 64.88,
+      "end": 65.84,
+      "text": "Entering."
+    },
+    {
+      "role": 5,
+      "start": 65.84,
+      "end": 70.8,
+      "text": "Mille dious! Capdedious! Pocapdedious!"
+    },
+    {
+      "role": 0,
+      "start": 70.8,
+      "end": 72.3,
+      "text": "Drawing back startled."
+    },
+    {
+      "role": 1,
+      "start": 72.3,
+      "end": 74.87,
+      "text": "Gentlemen, are you all from Gascony?"
+    },
+    {
+      "role": 5,
+      "start": 74.87,
+      "end": 76.03,
+      "text": "All!"
+    },
+    {
+      "role": 0,
+      "start": 76.03,
+      "end": 78.14,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 6,
+      "start": 78.14,
+      "end": 79.24,
+      "text": "Bravo!"
+    },
+    {
+      "role": 2,
+      "start": 79.24,
+      "end": 81.21,
+      "text": "Baron!"
+    },
+    {
+      "role": 0,
+      "start": 81.21,
+      "end": 82.51,
+      "text": "Shaking his hands."
+    },
+    {
+      "role": 7,
+      "start": 82.51,
+      "end": 83.24,
+      "text": "Vivat!"
+    },
+    {
+      "role": 2,
+      "start": 83.24,
+      "end": 83.9,
+      "text": "Baron!"
+    },
+    {
+      "role": 8,
+      "start": 83.9,
+      "end": 85.81,
+      "text": "Come! I must embrace you!"
+    },
+    {
+      "role": 2,
+      "start": 85.81,
+      "end": 85.81,
+      "text": "Baron!"
+    },
+    {
+      "role": 9,
+      "start": 85.81,
+      "end": 88.49,
+      "text": "We'll embrace Him, all in turn!"
+    },
+    {
+      "role": 0,
+      "start": 88.49,
+      "end": 90.54,
+      "text": "Not knowing whom to reply to."
+    },
+    {
+      "role": 2,
+      "start": 90.54,
+      "end": 92.91,
+      "text": "Baron!… Baron!… I beg…"
+    },
+    {
+      "role": 1,
+      "start": 92.91,
+      "end": 94.64,
+      "text": "Are you all Barons, Sirs?"
+    },
+    {
+      "role": 5,
+      "start": 94.64,
+      "end": 97.01,
+      "text": "Ay, every one!"
+    },
+    {
+      "role": 1,
+      "start": 97.01,
+      "end": 97.95,
+      "text": "Is it true?…"
+    },
+    {
+      "role": 6,
+      "start": 97.95,
+      "end": 104.11,
+      "text": "Ay—why, you could build a tower With nothing but our coronets, my friend!"
+    },
+    {
+      "role": 0,
+      "start": 104.11,
+      "end": 107.38,
+      "text": "Entering, and running up to Cyrano."
+    },
+    {
+      "role": 10,
+      "start": 107.38,
+      "end": 112.89,
+      "text": "They're looking for you! Here's a crazy mob Led by the men who followed you last night…"
+    },
+    {
+      "role": 0,
+      "start": 112.89,
+      "end": 112.89,
+      "text": "Alarmed."
+    },
+    {
+      "role": 2,
+      "start": 112.89,
+      "end": 115.24,
+      "text": "What! Have you told them where to find me?"
+    },
+    {
+      "role": 0,
+      "start": 115.24,
+      "end": 116.68,
+      "text": "Rubbing his hands."
+    },
+    {
+      "role": 10,
+      "start": 116.68,
+      "end": 117.64,
+      "text": "Yes!"
+    },
+    {
+      "role": 0,
+      "start": 117.64,
+      "end": 120.81,
+      "text": "Entering, followed by a group of men."
+    },
+    {
+      "role": 11,
+      "start": 120.81,
+      "end": 123.91,
+      "text": "Sir, all the Marais is a-coming here!"
+    },
+    {
+      "role": 0,
+      "start": 123.91,
+      "end": 129.69,
+      "text": "Outside the street has filled with people. Chaises a porteurs and carriages have drawn up."
+    },
+    {
+      "role": 0,
+      "start": 129.69,
+      "end": 132.98,
+      "text": "In a low voice, smiling, to Cyrano."
+    },
+    {
+      "role": 10,
+      "start": 132.98,
+      "end": 134.49,
+      "text": "And Roxane?"
+    },
+    {
+      "role": 0,
+      "start": 134.49,
+      "end": 135.31,
+      "text": "Quickly."
+    },
+    {
+      "role": 2,
+      "start": 135.31,
+      "end": 136.09,
+      "text": "Hush!"
+    },
+    {
+      "role": 0,
+      "start": 136.09,
+      "end": 137.57,
+      "text": "Calling outside."
+    },
+    {
+      "role": 12,
+      "start": 137.57,
+      "end": 139.26,
+      "text": "Cyrano!…"
+    },
+    {
+      "role": 0,
+      "start": 139.26,
+      "end": 143.8,
+      "text": "A crowd rush into the shop, pushing one another. Acclamations."
+    },
+    {
+      "role": 0,
+      "start": 143.8,
+      "end": 145.61,
+      "text": "Standing on a table."
+    },
+    {
+      "role": 1,
+      "start": 145.61,
+      "end": 150.9,
+      "text": "Lo! my shop Invaded! They break all! Magnificent!"
+    },
+    {
+      "role": 0,
+      "start": 150.9,
+      "end": 150.9,
+      "text": "Crowding round Cyrano."
+    },
+    {
+      "role": 13,
+      "start": 150.9,
+      "end": 153.84,
+      "text": "My friend!… my friend…"
+    },
+    {
+      "role": 2,
+      "start": 153.84,
+      "end": 157.18,
+      "text": "Meseems that yesterday I had not all these friends!"
+    },
+    {
+      "role": 0,
+      "start": 157.18,
+      "end": 158.19,
+      "text": "Delighted."
+    },
+    {
+      "role": 10,
+      "start": 158.19,
+      "end": 160.03,
+      "text": "Success!"
+    },
+    {
+      "role": 0,
+      "start": 160.03,
+      "end": 162.68,
+      "text": "Hurrying up with his hands held out."
+    },
+    {
+      "role": 14,
+      "start": 162.68,
+      "end": 164.91,
+      "text": "My friend, Didst thou but know…"
+    },
+    {
+      "role": 2,
+      "start": 164.91,
+      "end": 171.42,
+      "text": "Thou!… Marry!… thou!… Pray when Did we herd swine together, you and I!"
+    },
+    {
+      "role": 15,
+      "start": 171.42,
+      "end": 175.52,
+      "text": "I would present you, Sir, to some fair dames Who in my carriage yonder…"
+    },
+    {
+      "role": 0,
+      "start": 175.52,
+      "end": 176.53,
+      "text": "Coldly."
+    },
+    {
+      "role": 2,
+      "start": 176.53,
+      "end": 180.88,
+      "text": "Ah! and who Will first present you, Sir, to me?"
+    },
+    {
+      "role": 0,
+      "start": 180.88,
+      "end": 180.88,
+      "text": "Astonished."
+    },
+    {
+      "role": 10,
+      "start": 180.88,
+      "end": 181.91,
+      "text": "What's wrong?"
+    },
+    {
+      "role": 2,
+      "start": 181.91,
+      "end": 182.63,
+      "text": "Hush!"
+    },
+    {
+      "role": 0,
+      "start": 182.63,
+      "end": 185.12,
+      "text": "With writing-board."
+    },
+    {
+      "role": 16,
+      "start": 185.12,
+      "end": 186.88,
+      "text": "A few details?…"
+    },
+    {
+      "role": 2,
+      "start": 186.88,
+      "end": 187.49,
+      "text": "No."
+    },
+    {
+      "role": 0,
+      "start": 187.49,
+      "end": 188.93,
+      "text": "Nudging his elbow."
+    },
+    {
+      "role": 10,
+      "start": 188.93,
+      "end": 193.0,
+      "text": "'Tis Theophrast, Renaudet,… of the 'Court Gazette'!"
+    },
+    {
+      "role": 2,
+      "start": 193.0,
+      "end": 194.12,
+      "text": "Who cares?"
+    },
+    {
+      "role": 10,
+      "start": 194.12,
+      "end": 199.74,
+      "text": "This paper—but it is of great importance!… They say it will be an immense success!"
+    },
+    {
+      "role": 0,
+      "start": 199.74,
+      "end": 201.06,
+      "text": "Advancing."
+    },
+    {
+      "role": 17,
+      "start": 201.06,
+      "end": 201.9,
+      "text": "Sir…"
+    },
+    {
+      "role": 2,
+      "start": 201.9,
+      "end": 202.95,
+      "text": "What, another!"
+    },
+    {
+      "role": 17,
+      "start": 202.95,
+      "end": 207.13,
+      "text": "…Pray permit I make A pentacrostic on your name…"
+    },
+    {
+      "role": 0,
+      "start": 207.13,
+      "end": 208.8,
+      "text": "Also advancing."
+    },
+    {
+      "role": 18,
+      "start": 208.8,
+      "end": 210.11,
+      "text": "Pray, Sir…"
+    },
+    {
+      "role": 2,
+      "start": 210.11,
+      "end": 211.72,
+      "text": "Enough! Enough!"
+    },
+    {
+      "role": 0,
+      "start": 211.72,
+      "end": 224.43,
+      "text": "A movement in the crowd. De Guiche appears, escorted by officers. Cuigy, Brissaille, the officers who went with Cyrano the night before. Cuigy comes rapidly up to Cyrano."
+    },
+    {
+      "role": 0,
+      "start": 224.43,
+      "end": 224.43,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 19,
+      "start": 224.43,
+      "end": 226.02,
+      "text": "Here is Monsieur de Guiche?"
+    },
+    {
+      "role": 0,
+      "start": 226.02,
+      "end": 228.47,
+      "text": "A murmur—every one makes way."
+    },
+    {
+      "role": 19,
+      "start": 228.47,
+      "end": 230.76,
+      "text": "He comes from the Marshal of Gassion!"
+    },
+    {
+      "role": 0,
+      "start": 230.76,
+      "end": 232.5,
+      "text": "Bowing to Cyrano."
+    },
+    {
+      "role": 20,
+      "start": 232.5,
+      "end": 239.16,
+      "text": "…Who would express his admiration, Sir, For your new exploit noised so loud abroad."
+    },
+    {
+      "role": 12,
+      "start": 239.16,
+      "end": 241.17,
+      "text": "Bravo!"
+    },
+    {
+      "role": 0,
+      "start": 241.17,
+      "end": 242.18,
+      "text": "Bowing."
+    },
+    {
+      "role": 2,
+      "start": 242.18,
+      "end": 245.25,
+      "text": "The Marshal is a judge of valor."
+    },
+    {
+      "role": 20,
+      "start": 245.25,
+      "end": 250.73,
+      "text": "He could not have believed the thing, unless These gentlemen had sworn they witnessed it."
+    },
+    {
+      "role": 19,
+      "start": 250.73,
+      "end": 252.78,
+      "text": "With our own eyes!"
+    },
+    {
+      "role": 0,
+      "start": 252.78,
+      "end": 256.07,
+      "text": "Aside to Cyrano, who has an absent air."
+    },
+    {
+      "role": 10,
+      "start": 256.07,
+      "end": 257.66,
+      "text": "But… you…"
+    },
+    {
+      "role": 2,
+      "start": 257.66,
+      "end": 258.56,
+      "text": "Hush!"
+    },
+    {
+      "role": 10,
+      "start": 258.56,
+      "end": 260.66,
+      "text": "But… You suffer?"
+    },
+    {
+      "role": 0,
+      "start": 260.66,
+      "end": 261.75,
+      "text": "Starting."
+    },
+    {
+      "role": 2,
+      "start": 261.75,
+      "end": 263.91,
+      "text": "Before this rabble?—I?…"
+    },
+    {
+      "role": 0,
+      "start": 263.91,
+      "end": 268.64,
+      "text": "He draws himself up, twirls his mustache, and throws back his shoulders."
+    },
+    {
+      "role": 2,
+      "start": 268.64,
+      "end": 270.65,
+      "text": "Wait!… You shall see!"
+    },
+    {
+      "role": 0,
+      "start": 270.65,
+      "end": 273.79,
+      "text": "To whom Cuigy has spoken in a low voice."
+    },
+    {
+      "role": 20,
+      "start": 273.79,
+      "end": 281.3,
+      "text": "In feats of arms, already your career Abounded.—You serve with those crazy pates Of Gascons?"
+    },
+    {
+      "role": 2,
+      "start": 281.3,
+      "end": 283.01,
+      "text": "Ay, with the Cadets."
+    },
+    {
+      "role": 0,
+      "start": 283.01,
+      "end": 283.01,
+      "text": "In a terrible voice."
+    },
+    {
+      "role": 21,
+      "start": 283.01,
+      "end": 284.35,
+      "text": "With us!"
+    },
+    {
+      "role": 0,
+      "start": 284.35,
+      "end": 288.01,
+      "text": "Looking at the cadets, ranged behind Cyrano."
+    },
+    {
+      "role": 20,
+      "start": 288.01,
+      "end": 294.36,
+      "text": "Ah!… All these gentlemen of haughty mien, Are they the famous?…"
+    },
+    {
+      "role": 3,
+      "start": 294.36,
+      "end": 295.29,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 2,
+      "start": 295.29,
+      "end": 296.53,
+      "text": "Ay, Captain!"
+    },
+    {
+      "role": 3,
+      "start": 296.53,
+      "end": 301.54,
+      "text": "Since all my company's assembled here, Pray favor me,—present them to my lord!"
+    },
+    {
+      "role": 0,
+      "start": 301.54,
+      "end": 304.13,
+      "text": "Making two steps toward De Guiche."
+    },
+    {
+      "role": 2,
+      "start": 304.13,
+      "end": 308.27,
+      "text": "My Lord de Guiche, permit that I present—"
+    },
+    {
+      "role": 0,
+      "start": 308.27,
+      "end": 310.07,
+      "text": "Pointing to the cadets."
+    },
+    {
+      "role": 2,
+      "start": 310.07,
+      "end": 333.64,
+      "text": "The bold Cadets of Gascony, Of Carbon of Castel-Jaloux! Brawling and swaggering boastfully, The bold Cadets of Gascony! Spouting of Armory, Heraldry, Their veins a-brimming with blood so blue, The bold Cadets of Gascony, Of Carbon of Castel-Jaloux:"
+    },
+    {
+      "role": 2,
+      "start": 333.64,
+      "end": 356.33,
+      "text": "Eagle-eye, and spindle-shanks, Fierce mustache, and wolfish tooth! Slash-the-rabble and scatter-their-ranks; Eagle-eye and spindle-shanks, With a flaming feather that gayly pranks, Hiding the holes in their hats, forsooth! Eagle-eye and spindle-shanks, Fierce mustache, and wolfish tooth!"
+    },
+    {
+      "role": 2,
+      "start": 356.33,
+      "end": 378.14,
+      "text": "'Pink-your-Doublet' and 'Slit-your-Trunk' Are their gentlest sobriquets; With Fame and Glory their soul is drunk! 'Pink-your-Doublet' and 'Slit-your-Trunk,' In brawl and skirmish they show their spunk, Give rendezvous in broil and fray; 'Pink-your-Doublet' and 'Slit-your-Trunk' Are their gentlest sobriquets!"
+    },
+    {
+      "role": 2,
+      "start": 378.14,
+      "end": 406.08,
+      "text": "What, ho! Cadets of Gascony! All jealous lovers are sport for you! O Woman! dear divinity! What, ho! Cadets of Gascony! Whom scowling husbands quake to see. Blow, 'taratara,' and cry 'Cuckoo.' What, ho! Cadets of Gascony! Husbands and lovers are game for you!"
+    },
+    {
+      "role": 0,
+      "start": 406.08,
+      "end": 411.59,
+      "text": "Seated with haughty carelessness in an armchair brought quickly by Ragueneau."
+    },
+    {
+      "role": 20,
+      "start": 411.59,
+      "end": 416.41,
+      "text": "A poet! 'Tis the fashion of the hour!—Will you be mine?"
+    },
+    {
+      "role": 2,
+      "start": 416.41,
+      "end": 418.71,
+      "text": "No, Sir,—no man's!"
+    },
+    {
+      "role": 20,
+      "start": 418.71,
+      "end": 425.1,
+      "text": "Last night Your fancy pleased my uncle Richelieu. I'll gladly say a word to him for you."
+    },
+    {
+      "role": 0,
+      "start": 425.1,
+      "end": 425.1,
+      "text": "Overjoyed."
+    },
+    {
+      "role": 10,
+      "start": 425.1,
+      "end": 426.52,
+      "text": "Great Heavens!"
+    },
+    {
+      "role": 20,
+      "start": 426.52,
+      "end": 430.36,
+      "text": "I imagine you have rhymed Five acts, or so?"
+    },
+    {
+      "role": 0,
+      "start": 430.36,
+      "end": 431.96,
+      "text": "In Cyrano's ear."
+    },
+    {
+      "role": 10,
+      "start": 431.96,
+      "end": 436.66,
+      "text": "Your play!—your 'Agrippine!' You'll see it staged at last!"
+    },
+    {
+      "role": 20,
+      "start": 436.66,
+      "end": 438.01,
+      "text": "Take them to him."
+    },
+    {
+      "role": 0,
+      "start": 438.01,
+      "end": 440.69,
+      "text": "Beginning to be tempted and attracted."
+    },
+    {
+      "role": 2,
+      "start": 440.69,
+      "end": 442.58,
+      "text": "In sooth,—I would…"
+    },
+    {
+      "role": 20,
+      "start": 442.58,
+      "end": 448.76,
+      "text": "He is a critic skilled: He may correct a line or two, at most."
+    },
+    {
+      "role": 0,
+      "start": 448.76,
+      "end": 451.16,
+      "text": "Whose face stiffens at once."
+    },
+    {
+      "role": 2,
+      "start": 451.16,
+      "end": 458.62,
+      "text": "Impossible! My blood congeals to think That other hand should change a comma's dot."
+    },
+    {
+      "role": 20,
+      "start": 458.62,
+      "end": 464.22,
+      "text": "But when a verse approves itself to him He pays it dear, good friend."
+    },
+    {
+      "role": 2,
+      "start": 464.22,
+      "end": 473.26,
+      "text": "He pays less dear Than I myself; when a verse pleases me I pay myself, and sing it to myself!"
+    },
+    {
+      "role": 20,
+      "start": 473.26,
+      "end": 475.15,
+      "text": "You are proud."
+    },
+    {
+      "role": 2,
+      "start": 475.15,
+      "end": 478.64,
+      "text": "Really? You have noticed that?"
+    },
+    {
+      "role": 0,
+      "start": 478.64,
+      "end": 485.28,
+      "text": "Entering, with a string of old battered plumed beaver hats, full of holes, slung on his sword."
+    },
+    {
+      "role": 21,
+      "start": 485.28,
+      "end": 492.83,
+      "text": "See, Cyrano,—this morning, on the quay What strange bright-feathered game we caught! The hats O' the fugitives…"
+    },
+    {
+      "role": 3,
+      "start": 492.83,
+      "end": 494.48,
+      "text": "'Spolia opima!'"
+    },
+    {
+      "role": 0,
+      "start": 494.48,
+      "end": 494.48,
+      "text": "Laughing."
+    },
+    {
+      "role": 22,
+      "start": 494.48,
+      "end": 496.7,
+      "text": "Ah! ah! ah!"
+    },
+    {
+      "role": 19,
+      "start": 496.7,
+      "end": 500.81,
+      "text": "He who laid that ambush, 'faith! Must curse and swear!"
+    },
+    {
+      "role": 23,
+      "start": 500.81,
+      "end": 501.95,
+      "text": "Who was it?"
+    },
+    {
+      "role": 20,
+      "start": 501.95,
+      "end": 503.74,
+      "text": "I myself."
+    },
+    {
+      "role": 0,
+      "start": 503.74,
+      "end": 505.62,
+      "text": "The laughter stops."
+    },
+    {
+      "role": 20,
+      "start": 505.62,
+      "end": 514.6,
+      "text": "I charged them—work too dirty for my sword, To punish and chastise a rhymster sot."
+    },
+    {
+      "role": 0,
+      "start": 514.6,
+      "end": 516.66,
+      "text": "Constrained silence."
+    },
+    {
+      "role": 0,
+      "start": 516.66,
+      "end": 520.82,
+      "text": "In a low voice, to Cyrano, showing him the beavers."
+    },
+    {
+      "role": 21,
+      "start": 520.82,
+      "end": 525.8,
+      "text": "What do with them? They're full of grease!—a stew?"
+    },
+    {
+      "role": 0,
+      "start": 525.8,
+      "end": 531.09,
+      "text": "Taking the sword and, with a salute, dropping the hats at De Guiche's feet."
+    },
+    {
+      "role": 2,
+      "start": 531.09,
+      "end": 536.31,
+      "text": "Sir, pray be good enough to render them Back to your friends."
+    },
+    {
+      "role": 0,
+      "start": 536.31,
+      "end": 538.07,
+      "text": "Rising, sharply."
+    },
+    {
+      "role": 20,
+      "start": 538.07,
+      "end": 541.07,
+      "text": "My chair there—quick!—I go!"
+    },
+    {
+      "role": 0,
+      "start": 541.07,
+      "end": 543.2,
+      "text": "To Cyrano passionately."
+    },
+    {
+      "role": 20,
+      "start": 543.2,
+      "end": 545.71,
+      "text": "As to you, sirrah!…"
+    },
+    {
+      "role": 0,
+      "start": 545.71,
+      "end": 546.53,
+      "text": "In the street."
+    },
+    {
+      "role": 4,
+      "start": 546.53,
+      "end": 548.54,
+      "text": "Porters for my lord De Guiche!"
+    },
+    {
+      "role": 0,
+      "start": 548.54,
+      "end": 551.23,
+      "text": "Who has controlled himself—smiling."
+    },
+    {
+      "role": 20,
+      "start": 551.23,
+      "end": 553.81,
+      "text": "Have you read 'Don Quixote'?"
+    },
+    {
+      "role": 2,
+      "start": 553.81,
+      "end": 559.42,
+      "text": "I have! And doff my hat at th' mad knight-errant's name."
+    },
+    {
+      "role": 20,
+      "start": 559.42,
+      "end": 561.68,
+      "text": "I counsel you to study…"
+    },
+    {
+      "role": 0,
+      "start": 561.68,
+      "end": 563.26,
+      "text": "Appearing at back."
+    },
+    {
+      "role": 24,
+      "start": 563.26,
+      "end": 564.56,
+      "text": "My lord's chair!"
+    },
+    {
+      "role": 20,
+      "start": 564.56,
+      "end": 566.63,
+      "text": "…The windmill chapter!"
+    },
+    {
+      "role": 0,
+      "start": 566.63,
+      "end": 567.61,
+      "text": "Bowing."
+    },
+    {
+      "role": 2,
+      "start": 567.61,
+      "end": 569.43,
+      "text": "Chapter the Thirteenth."
+    },
+    {
+      "role": 20,
+      "start": 569.43,
+      "end": 573.31,
+      "text": "For when one tilts 'gainst windmills—it may chance…"
+    },
+    {
+      "role": 2,
+      "start": 573.31,
+      "end": 577.34,
+      "text": "Tilt I 'gainst those who change with every breeze?"
+    },
+    {
+      "role": 20,
+      "start": 577.34,
+      "end": 583.62,
+      "text": "…That windmill sails may sweep you with their arm Down—in the mire!…"
+    },
+    {
+      "role": 2,
+      "start": 583.62,
+      "end": 587.02,
+      "text": "Or upward—to the stars!"
+    },
+    {
+      "role": 0,
+      "start": 587.02,
+      "end": 596.93,
+      "text": "De Guiche goes out, and mounts into his chair. The other lords go away whispering together. Le Bret goes to the door with them. The crowd disperses."
+    }
+  ]
+}

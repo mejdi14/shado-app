@@ -1,0 +1,429 @@
+{
+  "id": "cyrano-2-3",
+  "title": "Cyrano Writes a Letter",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Ragueneau",
+    "Lise",
+    "Musketeer"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "LibbyG",
+    "JoFriday21",
+    "dotandtittle"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:06:51.59–00:09:48.78",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 177.19,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.03,
+      "text": "Ragueneau, Lise, Cyrano, then the musketeer."
+    },
+    {
+      "role": 1,
+      "start": 5.03,
+      "end": 6.11,
+      "text": "What's o'clock?"
+    },
+    {
+      "role": 0,
+      "start": 6.11,
+      "end": 7.62,
+      "text": "Bowing low."
+    },
+    {
+      "role": 2,
+      "start": 7.62,
+      "end": 8.6,
+      "text": "Six o'clock."
+    },
+    {
+      "role": 0,
+      "start": 8.6,
+      "end": 10.02,
+      "text": "With emotion."
+    },
+    {
+      "role": 1,
+      "start": 10.02,
+      "end": 12.11,
+      "text": "In one hour's time!"
+    },
+    {
+      "role": 0,
+      "start": 12.11,
+      "end": 14.41,
+      "text": "He paces up and down the shop."
+    },
+    {
+      "role": 0,
+      "start": 14.41,
+      "end": 15.83,
+      "text": "Following him."
+    },
+    {
+      "role": 2,
+      "start": 15.83,
+      "end": 17.76,
+      "text": "Bravo! I saw…"
+    },
+    {
+      "role": 1,
+      "start": 17.76,
+      "end": 20.12,
+      "text": "Well, what saw you, then?"
+    },
+    {
+      "role": 2,
+      "start": 20.12,
+      "end": 21.36,
+      "text": "Your combat!…"
+    },
+    {
+      "role": 1,
+      "start": 21.36,
+      "end": 22.02,
+      "text": "Which?"
+    },
+    {
+      "role": 2,
+      "start": 22.02,
+      "end": 23.86,
+      "text": "That in the Burgundy Hotel, 'faith!"
+    },
+    {
+      "role": 0,
+      "start": 23.86,
+      "end": 23.86,
+      "text": "Contemptuously."
+    },
+    {
+      "role": 1,
+      "start": 23.86,
+      "end": 25.43,
+      "text": "Ah!… the duel!"
+    },
+    {
+      "role": 0,
+      "start": 25.43,
+      "end": 25.43,
+      "text": "Admiringly."
+    },
+    {
+      "role": 2,
+      "start": 25.43,
+      "end": 27.48,
+      "text": "Ay! the duel in verse!…"
+    },
+    {
+      "role": 3,
+      "start": 27.48,
+      "end": 29.52,
+      "text": "He can talk of naught else!"
+    },
+    {
+      "role": 1,
+      "start": 29.52,
+      "end": 31.6,
+      "text": "Well! Good! let be!"
+    },
+    {
+      "role": 0,
+      "start": 31.6,
+      "end": 34.91,
+      "text": "Making passes with a spit that he catches up."
+    },
+    {
+      "role": 2,
+      "start": 34.91,
+      "end": 40.72,
+      "text": "'At the envoi's end, I touch!… At the envoi's end, I touch!'…'Tis fine, fine!"
+    },
+    {
+      "role": 0,
+      "start": 40.72,
+      "end": 40.72,
+      "text": "With increasing enthusiasm."
+    },
+    {
+      "role": 2,
+      "start": 40.72,
+      "end": 42.76,
+      "text": "'At the envoi's end—'"
+    },
+    {
+      "role": 1,
+      "start": 42.76,
+      "end": 45.44,
+      "text": "What hour is it now, Ragueneau?"
+    },
+    {
+      "role": 0,
+      "start": 45.44,
+      "end": 49.19,
+      "text": "Stopping short in the act of thrusting to look at the clock."
+    },
+    {
+      "role": 2,
+      "start": 49.19,
+      "end": 52.09,
+      "text": "Five minutes after six!…'I touch!'"
+    },
+    {
+      "role": 0,
+      "start": 52.09,
+      "end": 53.67,
+      "text": "He straightens himself."
+    },
+    {
+      "role": 2,
+      "start": 53.67,
+      "end": 55.72,
+      "text": "…Oh! to write a ballade!"
+    },
+    {
+      "role": 0,
+      "start": 55.72,
+      "end": 61.31,
+      "text": "To Cyrano, who, as he passes by the counter, has absently shaken hands with her."
+    },
+    {
+      "role": 3,
+      "start": 61.31,
+      "end": 62.92,
+      "text": "What's wrong with your hand?"
+    },
+    {
+      "role": 1,
+      "start": 62.92,
+      "end": 65.16,
+      "text": "Naught; a slight cut."
+    },
+    {
+      "role": 2,
+      "start": 65.16,
+      "end": 66.69,
+      "text": "Have you been in some danger?"
+    },
+    {
+      "role": 1,
+      "start": 66.69,
+      "end": 67.93,
+      "text": "None in the world."
+    },
+    {
+      "role": 0,
+      "start": 67.93,
+      "end": 69.95,
+      "text": "Shaking her finger at him."
+    },
+    {
+      "role": 3,
+      "start": 69.95,
+      "end": 73.07,
+      "text": "Methinks you speak not the truth in saying that!"
+    },
+    {
+      "role": 1,
+      "start": 73.07,
+      "end": 79.64,
+      "text": "Did you see my nose quiver when I spoke? 'Faith, it must have been a monstrous lie that should move it!"
+    },
+    {
+      "role": 0,
+      "start": 79.64,
+      "end": 81.21,
+      "text": "Changing his tone."
+    },
+    {
+      "role": 1,
+      "start": 81.21,
+      "end": 87.74,
+      "text": "I wait some one here. Leave us alone, and disturb us for naught an it were not for crack of doom!"
+    },
+    {
+      "role": 2,
+      "start": 87.74,
+      "end": 90.35,
+      "text": "But 'tis impossible; my poets are coming…"
+    },
+    {
+      "role": 0,
+      "start": 90.35,
+      "end": 90.35,
+      "text": "Ironically."
+    },
+    {
+      "role": 3,
+      "start": 90.35,
+      "end": 92.98,
+      "text": "Oh, ay, for their first meal o' the day!"
+    },
+    {
+      "role": 1,
+      "start": 92.98,
+      "end": 98.35,
+      "text": "Prythee, take them aside when I shall make you sign to do so… What's o'clock?"
+    },
+    {
+      "role": 2,
+      "start": 98.35,
+      "end": 99.91,
+      "text": "Ten minutes after six."
+    },
+    {
+      "role": 0,
+      "start": 99.91,
+      "end": 105.1,
+      "text": "Nervously seating himself at Ragueneau's table, and drawing some paper toward him."
+    },
+    {
+      "role": 1,
+      "start": 105.1,
+      "end": 105.94,
+      "text": "A pen!…"
+    },
+    {
+      "role": 0,
+      "start": 105.94,
+      "end": 108.73,
+      "text": "Giving him the one from behind his ear."
+    },
+    {
+      "role": 2,
+      "start": 108.73,
+      "end": 110.7,
+      "text": "Here—a swan's quill."
+    },
+    {
+      "role": 0,
+      "start": 110.7,
+      "end": 116.03,
+      "text": "With fierce mustache, enters, and in a stentorian voice."
+    },
+    {
+      "role": 4,
+      "start": 116.03,
+      "end": 116.96,
+      "text": "Good-day!"
+    },
+    {
+      "role": 0,
+      "start": 116.96,
+      "end": 119.1,
+      "text": "Lise goes up to him quickly."
+    },
+    {
+      "role": 0,
+      "start": 119.1,
+      "end": 120.36,
+      "text": "Turning round."
+    },
+    {
+      "role": 1,
+      "start": 120.36,
+      "end": 121.28,
+      "text": "Who's that?"
+    },
+    {
+      "role": 2,
+      "start": 121.28,
+      "end": 126.63,
+      "text": "'Tis a friend of my wife—a terrible warrior—at least so says he himself."
+    },
+    {
+      "role": 0,
+      "start": 126.63,
+      "end": 130.13,
+      "text": "Taking up the pen, and motioning Ragueneau away."
+    },
+    {
+      "role": 1,
+      "start": 130.13,
+      "end": 130.87,
+      "text": "Hush!"
+    },
+    {
+      "role": 0,
+      "start": 130.87,
+      "end": 131.99,
+      "text": "To himself."
+    },
+    {
+      "role": 1,
+      "start": 131.99,
+      "end": 136.73,
+      "text": "I will write, fold it, give it her, and fly!"
+    },
+    {
+      "role": 0,
+      "start": 136.73,
+      "end": 138.11,
+      "text": "Throws down the pen."
+    },
+    {
+      "role": 1,
+      "start": 138.11,
+      "end": 144.52,
+      "text": "Coward!… But strike me dead if I dare to speak to her,… ay, even one single word!"
+    },
+    {
+      "role": 0,
+      "start": 144.52,
+      "end": 145.57,
+      "text": "To Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 145.57,
+      "end": 146.5,
+      "text": "What time is it?"
+    },
+    {
+      "role": 2,
+      "start": 146.5,
+      "end": 148.35,
+      "text": "A quarter after six!…"
+    },
+    {
+      "role": 0,
+      "start": 148.35,
+      "end": 150.18,
+      "text": "Striking his breast."
+    },
+    {
+      "role": 1,
+      "start": 150.18,
+      "end": 157.89,
+      "text": "Ay—a single word of all those here! here! But writing, 'tis easier done…"
+    },
+    {
+      "role": 0,
+      "start": 157.89,
+      "end": 159.45,
+      "text": "He takes up the pen."
+    },
+    {
+      "role": 1,
+      "start": 159.45,
+      "end": 176.03,
+      "text": "Go to, I will write it, that love-letter! Oh! I have writ it and rewrit it in my own mind so oft that it lies there ready for pen and ink; and if I lay but my soul by my letter-sheet, 'tis naught to do but to copy from it."
+    },
+    {
+      "role": 0,
+      "start": 176.03,
+      "end": 177.19,
+      "text": "He writes. Through the glass of the door the silhouettes of their figures move uncertainly and hesitatingly."
+    }
+  ]
+}

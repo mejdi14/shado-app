@@ -1,0 +1,447 @@
+{
+  "id": "cyrano-2-1",
+  "title": "The Poet’s Pastry Shop",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "First Pastry-Cook",
+    "Second Pastry-Cook",
+    "Third Pastry-Cook",
+    "Fourth Pastry-Cook",
+    "Fifth Pastry-Cook",
+    "Ragueneau",
+    "Cook",
+    "Another Apprentice",
+    "Apprentice",
+    "Lise"
+  ],
+  "readers": [
+    "balaonspace",
+    "BeniaminoMassimo",
+    "patrickjeaton",
+    "Tortilla",
+    "LydiaCW",
+    "lezer",
+    "LibbyG",
+    "WoollyBee",
+    "LibriVox cast",
+    "MrsHand",
+    "JoFriday21"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:00:18.94–00:05:27.65",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 308.71,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.68,
+      "text": "Ragueneau's cook and pastry-shop. A large kitchen at the corner of the Rue St. Honore and the Rue de l'Arbre Sec, which are seen in the background through the glass door, in the gray dawn."
+    },
+    {
+      "role": 0,
+      "start": 10.68,
+      "end": 26.44,
+      "text": "On the left, in the foreground, a counter, surmounted by a stand in forged iron, on which are hung geese, ducks, and water peacocks. In great china vases are tall bouquets of simple flowers, principally yellow sunflowers."
+    },
+    {
+      "role": 0,
+      "start": 26.44,
+      "end": 38.51,
+      "text": "On the same side, farther back, an immense open fireplace, in front of which, between monster firedogs, on each of which hangs a little saucepan; the roasts are dripping into the pans."
+    },
+    {
+      "role": 0,
+      "start": 38.51,
+      "end": 40.7,
+      "text": "On the right, foreground with door."
+    },
+    {
+      "role": 0,
+      "start": 40.7,
+      "end": 61.14,
+      "text": "Farther back, staircase leading to a little room under the roof, the entrance of which is visible through the open shutter. In this room a table is laid. A small Flemish luster is alight. It is a place for eating and drinking. A wooden gallery, continuing the staircase, apparently leads to other similar little rooms."
+    },
+    {
+      "role": 0,
+      "start": 61.14,
+      "end": 70.53,
+      "text": "In the middle of the shop an iron hoop is suspended from the ceiling by a string with which it can be drawn up and down, and big game is hung around it."
+    },
+    {
+      "role": 0,
+      "start": 70.53,
+      "end": 82.38,
+      "text": "The ovens in the darkness under the stairs give forth a red glow. The copper pans shine. The spits are turning. Heaps of food formed into pyramids. Hams suspended."
+    },
+    {
+      "role": 0,
+      "start": 82.38,
+      "end": 95.12,
+      "text": "It is the busy hour of the morning. Bustle and hurry of scullions, fat cooks, and diminutive apprentices, their caps profusely decorated with cock's feathers and wings of guinea-fowl."
+    },
+    {
+      "role": 0,
+      "start": 95.12,
+      "end": 100.2,
+      "text": "On metal and wicker plates they are bringing in piles of cakes and tarts."
+    },
+    {
+      "role": 0,
+      "start": 100.2,
+      "end": 108.18,
+      "text": "Tables laden with rolls and dishes of food. Other tables surrounded with chairs are ready for the consumers."
+    },
+    {
+      "role": 0,
+      "start": 108.18,
+      "end": 116.1,
+      "text": "A small table in a corner covered with papers, at which Ragueneau is seated writing on the rising of the curtain."
+    },
+    {
+      "role": 0,
+      "start": 116.1,
+      "end": 128.65,
+      "text": "Ragueneau, pastry-cooks, then Lise. Ragueneau is writing, with an inspired air, at a small table, and counting on his fingers."
+    },
+    {
+      "role": 0,
+      "start": 128.65,
+      "end": 131.08,
+      "text": "Bringing in an elaborate fancy dish."
+    },
+    {
+      "role": 1,
+      "start": 131.08,
+      "end": 134.32,
+      "text": "Fruits in nougat!"
+    },
+    {
+      "role": 0,
+      "start": 134.32,
+      "end": 135.83,
+      "text": "Bringing another dish."
+    },
+    {
+      "role": 2,
+      "start": 135.83,
+      "end": 138.1,
+      "text": "Custard!"
+    },
+    {
+      "role": 0,
+      "start": 138.1,
+      "end": 141.94,
+      "text": "Bringing a roast, decorated with feathers."
+    },
+    {
+      "role": 3,
+      "start": 141.94,
+      "end": 143.53,
+      "text": "Peacock!"
+    },
+    {
+      "role": 0,
+      "start": 143.53,
+      "end": 146.33,
+      "text": "Bringing a batch of cakes on a slab."
+    },
+    {
+      "role": 4,
+      "start": 146.33,
+      "end": 149.19,
+      "text": "Rissoles!"
+    },
+    {
+      "role": 0,
+      "start": 149.19,
+      "end": 151.13,
+      "text": "Bringing a sort of pie-dish."
+    },
+    {
+      "role": 5,
+      "start": 151.13,
+      "end": 152.11,
+      "text": "Beef jelly!"
+    },
+    {
+      "role": 0,
+      "start": 152.11,
+      "end": 155.25,
+      "text": "Ceasing to write, and raising his head."
+    },
+    {
+      "role": 6,
+      "start": 155.25,
+      "end": 169.2,
+      "text": "Aurora's silver rays begin to glint e'en now on the copper pans, and thou, O Ragueneau! must perforce stifle in thy breast the God of Song! Anon shall come the hour of the lute!—now 'tis the hour of the oven!"
+    },
+    {
+      "role": 0,
+      "start": 169.2,
+      "end": 171.68,
+      "text": "He rises. To a cook."
+    },
+    {
+      "role": 6,
+      "start": 171.68,
+      "end": 174.56,
+      "text": "You, make that sauce longer, 'tis too short!"
+    },
+    {
+      "role": 7,
+      "start": 174.56,
+      "end": 175.89,
+      "text": "How much too short?"
+    },
+    {
+      "role": 6,
+      "start": 175.89,
+      "end": 177.37,
+      "text": "Three feet."
+    },
+    {
+      "role": 0,
+      "start": 177.37,
+      "end": 179.12,
+      "text": "He passes on farther."
+    },
+    {
+      "role": 7,
+      "start": 179.12,
+      "end": 180.72,
+      "text": "What means he?"
+    },
+    {
+      "role": 0,
+      "start": 180.72,
+      "end": 182.5,
+      "text": "Showing a dish to Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 182.5,
+      "end": 183.47,
+      "text": "The tart!"
+    },
+    {
+      "role": 2,
+      "start": 183.47,
+      "end": 184.73,
+      "text": "The pie!"
+    },
+    {
+      "role": 0,
+      "start": 184.73,
+      "end": 185.93,
+      "text": "Before the fire."
+    },
+    {
+      "role": 6,
+      "start": 185.93,
+      "end": 191.16,
+      "text": "My muse, retire, lest thy bright eyes be reddened by the fagot's blaze!"
+    },
+    {
+      "role": 0,
+      "start": 191.16,
+      "end": 193.48,
+      "text": "To a cook, showing him some loaves."
+    },
+    {
+      "role": 6,
+      "start": 193.48,
+      "end": 199.32,
+      "text": "You have put the cleft o' th' loaves in the wrong place; know you not that the coesura should be between the hemistiches?"
+    },
+    {
+      "role": 0,
+      "start": 199.32,
+      "end": 202.49,
+      "text": "To another, showing him an unfinished pasty."
+    },
+    {
+      "role": 6,
+      "start": 202.49,
+      "end": 205.0,
+      "text": "To this palace of paste you must add the roof…"
+    },
+    {
+      "role": 0,
+      "start": 205.0,
+      "end": 209.54,
+      "text": "To a young apprentice, who, seated on the ground, is spitting the fowls."
+    },
+    {
+      "role": 6,
+      "start": 209.54,
+      "end": 225.56,
+      "text": "And you, as you put on your lengthy spit the modest fowl and the superb turkey, my son, alternate them, as the old Malherbe loved well to alternate his long lines of verse with the short ones; thus shall your roasts, in strophes, turn before the flame!"
+    },
+    {
+      "role": 0,
+      "start": 225.56,
+      "end": 228.61,
+      "text": "Also coming up with a tray covered by a napkin."
+    },
+    {
+      "role": 8,
+      "start": 228.61,
+      "end": 233.68,
+      "text": "Master, I bethought me erewhile of your tastes, and made this, which will please you, I hope."
+    },
+    {
+      "role": 0,
+      "start": 233.68,
+      "end": 238.44,
+      "text": "He uncovers the tray, and shows a large lyre made of pastry."
+    },
+    {
+      "role": 0,
+      "start": 238.44,
+      "end": 238.44,
+      "text": "Enchanted."
+    },
+    {
+      "role": 6,
+      "start": 238.44,
+      "end": 239.58,
+      "text": "A lyre!"
+    },
+    {
+      "role": 9,
+      "start": 239.58,
+      "end": 241.24,
+      "text": "'Tis of brioche pastry."
+    },
+    {
+      "role": 0,
+      "start": 241.24,
+      "end": 241.24,
+      "text": "Touched."
+    },
+    {
+      "role": 6,
+      "start": 241.24,
+      "end": 242.89,
+      "text": "With conserved fruits."
+    },
+    {
+      "role": 9,
+      "start": 242.89,
+      "end": 244.77,
+      "text": "The strings, see, are of sugar."
+    },
+    {
+      "role": 0,
+      "start": 244.77,
+      "end": 246.22,
+      "text": "Giving him a coin."
+    },
+    {
+      "role": 6,
+      "start": 246.22,
+      "end": 247.69,
+      "text": "Go, drink my health!"
+    },
+    {
+      "role": 0,
+      "start": 247.69,
+      "end": 249.4,
+      "text": "Seeing Lise enter."
+    },
+    {
+      "role": 6,
+      "start": 249.4,
+      "end": 253.78,
+      "text": "Hush! My wife. Bustle, pass on, and hide that money!"
+    },
+    {
+      "role": 0,
+      "start": 253.78,
+      "end": 256.93,
+      "text": "To Lise, showing her the lyre, with a conscious look."
+    },
+    {
+      "role": 6,
+      "start": 256.93,
+      "end": 258.23,
+      "text": "Is it not beautiful?"
+    },
+    {
+      "role": 10,
+      "start": 258.23,
+      "end": 260.07,
+      "text": "'Tis passing silly!"
+    },
+    {
+      "role": 0,
+      "start": 260.07,
+      "end": 262.54,
+      "text": "She puts a pile of papers on the counter."
+    },
+    {
+      "role": 6,
+      "start": 262.54,
+      "end": 264.63,
+      "text": "Bags? Good. I thank you."
+    },
+    {
+      "role": 0,
+      "start": 264.63,
+      "end": 265.92,
+      "text": "He looks at them."
+    },
+    {
+      "role": 6,
+      "start": 265.92,
+      "end": 278.43,
+      "text": "Heavens! my cherished leaves! The poems of my friends! Torn, dismembered, to make bags for holding biscuits and cakes!… Ah, 'tis the old tale again… Orpheus and the Bacchantes!"
+    },
+    {
+      "role": 0,
+      "start": 278.43,
+      "end": 278.43,
+      "text": "Dryly."
+    },
+    {
+      "role": 10,
+      "start": 278.43,
+      "end": 287.8,
+      "text": "And am I not free to turn at last to some use the sole thing that your wretched scribblers of halting lines leave behind them by way of payment?"
+    },
+    {
+      "role": 6,
+      "start": 287.8,
+      "end": 292.83,
+      "text": "Groveling ant!… Insult not the divine grasshoppers, the sweet singers!"
+    },
+    {
+      "role": 10,
+      "start": 292.83,
+      "end": 300.36,
+      "text": "Before you were the sworn comrade of all that crew, my friend, you did not call your wife ant and Bacchante!"
+    },
+    {
+      "role": 6,
+      "start": 300.36,
+      "end": 303.28,
+      "text": "To turn fair verse to such a use!"
+    },
+    {
+      "role": 10,
+      "start": 303.28,
+      "end": 305.38,
+      "text": "'Faith, 'tis all it's good for."
+    },
+    {
+      "role": 6,
+      "start": 305.38,
+      "end": 308.71,
+      "text": "Pray then, madam, to what use would you degrade prose?"
+    }
+  ]
+}

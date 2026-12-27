@@ -1,0 +1,707 @@
+{
+  "id": "cyrano-2-4",
+  "title": "The Poets and the Tartlets",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Lise",
+    "First Poet",
+    "Second Poet",
+    "Third Poet",
+    "Fourth Poet",
+    "Fifth Poet",
+    "Ragueneau",
+    "Cyrano",
+    "Musketeer",
+    "Poets",
+    "Poet"
+  ],
+  "readers": [
+    "balaonspace",
+    "JoFriday21",
+    "calebkuester",
+    "Algy Pug",
+    "Algy Pug",
+    "readbyme",
+    "dlolso21",
+    "LibbyG",
+    "Adamski",
+    "dotandtittle",
+    "LibriVox cast",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:09:48.78–00:16:10.43",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 381.65,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.49,
+      "text": "Ragueneau, Lise, the musketeer. Cyrano at the little table writing. The poets, dressed in black, their stockings ungartered, and covered with mud."
+    },
+    {
+      "role": 0,
+      "start": 12.49,
+      "end": 12.49,
+      "text": "Entering, to Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 12.49,
+      "end": 16.94,
+      "text": "Here they come, your mud-bespattered friends!"
+    },
+    {
+      "role": 0,
+      "start": 16.94,
+      "end": 19.24,
+      "text": "Entering, to Ragueneau."
+    },
+    {
+      "role": 2,
+      "start": 19.24,
+      "end": 21.52,
+      "text": "Brother in art!…"
+    },
+    {
+      "role": 0,
+      "start": 21.52,
+      "end": 25.2,
+      "text": "To Ragueneau, shaking his hands."
+    },
+    {
+      "role": 3,
+      "start": 25.2,
+      "end": 26.86,
+      "text": "Dear brother!"
+    },
+    {
+      "role": 4,
+      "start": 26.86,
+      "end": 31.03,
+      "text": "High soaring eagle among pastry-cooks!"
+    },
+    {
+      "role": 0,
+      "start": 31.03,
+      "end": 31.03,
+      "text": "He sniffs."
+    },
+    {
+      "role": 4,
+      "start": 31.03,
+      "end": 34.92,
+      "text": "Marry! it smells good here in your eyrie!"
+    },
+    {
+      "role": 5,
+      "start": 34.92,
+      "end": 38.26,
+      "text": "'Tis at Phoebus' own rays that thy roasts turn!"
+    },
+    {
+      "role": 6,
+      "start": 38.26,
+      "end": 41.9,
+      "text": "Apollo among master-cooks—"
+    },
+    {
+      "role": 0,
+      "start": 41.9,
+      "end": 44.58,
+      "text": "Whom they surround and embrace."
+    },
+    {
+      "role": 7,
+      "start": 44.58,
+      "end": 47.69,
+      "text": "Ah! how quick a man feels at his ease with them!…"
+    },
+    {
+      "role": 2,
+      "start": 47.69,
+      "end": 52.41,
+      "text": "We were stayed by the mob; they are crowded all round the Porte de Nesle!…"
+    },
+    {
+      "role": 3,
+      "start": 52.41,
+      "end": 61.14,
+      "text": "Eight bleeding brigand carcasses strew the pavements there—all slit open with sword-gashes!"
+    },
+    {
+      "role": 0,
+      "start": 61.14,
+      "end": 62.63,
+      "text": "Raising his head a minute."
+    },
+    {
+      "role": 8,
+      "start": 62.63,
+      "end": 65.82,
+      "text": "Eight?… hold, methought seven."
+    },
+    {
+      "role": 0,
+      "start": 65.82,
+      "end": 67.51,
+      "text": "He goes on writing."
+    },
+    {
+      "role": 0,
+      "start": 67.51,
+      "end": 68.67,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 7,
+      "start": 68.67,
+      "end": 71.25,
+      "text": "Know you who might be the hero of the fray?"
+    },
+    {
+      "role": 0,
+      "start": 71.25,
+      "end": 72.29,
+      "text": "Carelessly."
+    },
+    {
+      "role": 8,
+      "start": 72.29,
+      "end": 73.3,
+      "text": "Not I."
+    },
+    {
+      "role": 0,
+      "start": 73.3,
+      "end": 74.72,
+      "text": "To the musketeer."
+    },
+    {
+      "role": 1,
+      "start": 74.72,
+      "end": 76.62,
+      "text": "And you? Know you?"
+    },
+    {
+      "role": 0,
+      "start": 76.62,
+      "end": 78.33,
+      "text": "Twirling his mustache."
+    },
+    {
+      "role": 9,
+      "start": 78.33,
+      "end": 79.6,
+      "text": "Maybe!"
+    },
+    {
+      "role": 0,
+      "start": 79.6,
+      "end": 84.42,
+      "text": "Writing a little way off:—he is heard murmuring a word from time to time."
+    },
+    {
+      "role": 8,
+      "start": 84.42,
+      "end": 86.14,
+      "text": "'I love thee!'"
+    },
+    {
+      "role": 2,
+      "start": 86.14,
+      "end": 92.42,
+      "text": "'Twas one man, say they all, ay, swear to it, one man who, single-handed, put the whole band to the rout!"
+    },
+    {
+      "role": 3,
+      "start": 92.42,
+      "end": 98.94,
+      "text": "'Twas a strange sight!—pikes and cudgels strewed thick upon the ground."
+    },
+    {
+      "role": 0,
+      "start": 98.94,
+      "end": 99.8,
+      "text": "Writing."
+    },
+    {
+      "role": 8,
+      "start": 99.8,
+      "end": 101.58,
+      "text": "…'Thine eyes'…"
+    },
+    {
+      "role": 4,
+      "start": 101.58,
+      "end": 105.5,
+      "text": "And they were picking up hats all the way to the Quai d'Orfevres!"
+    },
+    {
+      "role": 2,
+      "start": 105.5,
+      "end": 109.03,
+      "text": "Sapristi! but he must have been a ferocious…"
+    },
+    {
+      "role": 0,
+      "start": 109.03,
+      "end": 110.1,
+      "text": "Same play."
+    },
+    {
+      "role": 8,
+      "start": 110.1,
+      "end": 112.11,
+      "text": "…'Thy lips'…"
+    },
+    {
+      "role": 2,
+      "start": 112.11,
+      "end": 116.49,
+      "text": "'Twas a parlous fearsome giant that was the author of such exploits!"
+    },
+    {
+      "role": 0,
+      "start": 116.49,
+      "end": 117.63,
+      "text": "Same play."
+    },
+    {
+      "role": 8,
+      "start": 117.63,
+      "end": 121.01,
+      "text": "…'And when I see thee come, I faint for fear.'"
+    },
+    {
+      "role": 0,
+      "start": 121.01,
+      "end": 122.63,
+      "text": "Filching a cake."
+    },
+    {
+      "role": 3,
+      "start": 122.63,
+      "end": 126.11,
+      "text": "What hast rhymed of late, Ragueneau?"
+    },
+    {
+      "role": 0,
+      "start": 126.11,
+      "end": 127.44,
+      "text": "Same play."
+    },
+    {
+      "role": 8,
+      "start": 127.44,
+      "end": 129.65,
+      "text": "…'Who worships thee'…"
+    },
+    {
+      "role": 0,
+      "start": 129.65,
+      "end": 135.93,
+      "text": "He stops, just as he is about to sign, and gets up, slipping the letter into his doublet."
+    },
+    {
+      "role": 8,
+      "start": 135.93,
+      "end": 138.7,
+      "text": "No need I sign, since I give it her myself."
+    },
+    {
+      "role": 0,
+      "start": 138.7,
+      "end": 140.14,
+      "text": "To second poet."
+    },
+    {
+      "role": 7,
+      "start": 140.14,
+      "end": 142.2,
+      "text": "I have put a recipe into verse."
+    },
+    {
+      "role": 0,
+      "start": 142.2,
+      "end": 145.33,
+      "text": "Seating himself by a plate of cream-puffs."
+    },
+    {
+      "role": 4,
+      "start": 145.33,
+      "end": 148.85,
+      "text": "Go to! Let us hear these verses!"
+    },
+    {
+      "role": 0,
+      "start": 148.85,
+      "end": 151.27,
+      "text": "Looking at a cake which he has taken."
+    },
+    {
+      "role": 5,
+      "start": 151.27,
+      "end": 153.45,
+      "text": "Its cap is all a' one side!"
+    },
+    {
+      "role": 0,
+      "start": 153.45,
+      "end": 155.63,
+      "text": "He makes one bite of the top."
+    },
+    {
+      "role": 2,
+      "start": 155.63,
+      "end": 163.11,
+      "text": "See how this gingerbread woos the famished rhymer with its almond eyes, and its eyebrows of angelica!"
+    },
+    {
+      "role": 0,
+      "start": 163.11,
+      "end": 164.2,
+      "text": "He takes it."
+    },
+    {
+      "role": 3,
+      "start": 164.2,
+      "end": 165.53,
+      "text": "We listen."
+    },
+    {
+      "role": 0,
+      "start": 165.53,
+      "end": 167.8,
+      "text": "Squeezing a cream-puff gently."
+    },
+    {
+      "role": 4,
+      "start": 167.8,
+      "end": 171.95,
+      "text": "How it laughs! Till its very cream runs over!"
+    },
+    {
+      "role": 0,
+      "start": 171.95,
+      "end": 174.88,
+      "text": "Biting a bit off the great lyre of pastry."
+    },
+    {
+      "role": 3,
+      "start": 174.88,
+      "end": 181.67,
+      "text": "This is the first time in my life that ever I drew any means of nourishing me from the lyre!"
+    },
+    {
+      "role": 0,
+      "start": 181.67,
+      "end": 188.93,
+      "text": "Who has put himself ready for reciting, cleared his throat, settled his cap, struck an attitude."
+    },
+    {
+      "role": 7,
+      "start": 188.93,
+      "end": 191.34,
+      "text": "A recipe in verse!…"
+    },
+    {
+      "role": 0,
+      "start": 191.34,
+      "end": 193.67,
+      "text": "To first, nudging him."
+    },
+    {
+      "role": 3,
+      "start": 193.67,
+      "end": 195.6,
+      "text": "You are breakfasting?"
+    },
+    {
+      "role": 0,
+      "start": 195.6,
+      "end": 196.56,
+      "text": "To second."
+    },
+    {
+      "role": 2,
+      "start": 196.56,
+      "end": 198.97,
+      "text": "And you dining, methinks."
+    },
+    {
+      "role": 7,
+      "start": 198.97,
+      "end": 202.67,
+      "text": "How almond tartlets are made."
+    },
+    {
+      "role": 7,
+      "start": 202.67,
+      "end": 216.41,
+      "text": "Beat your eggs up, light and quick; Froth them thick; Mingle with them while you beat Juice of lemon, essence fine; Then combine The burst milk of almonds sweet."
+    },
+    {
+      "role": 7,
+      "start": 216.41,
+      "end": 240.53,
+      "text": "Circle with a custard paste The slim waist Of your tartlet-molds; the top With a skillful finger print, Nick and dint, Round their edge, then, drop by drop, In its little dainty bed Your cream shed: In the oven place each mold: Reappearing, softly browned, The renowned Almond tartlets you behold!"
+    },
+    {
+      "role": 0,
+      "start": 240.53,
+      "end": 242.47,
+      "text": "With mouths crammed full."
+    },
+    {
+      "role": 10,
+      "start": 242.47,
+      "end": 245.98,
+      "text": "Exquisite! Delicious!"
+    },
+    {
+      "role": 0,
+      "start": 245.98,
+      "end": 246.78,
+      "text": "Choking."
+    },
+    {
+      "role": 11,
+      "start": 246.78,
+      "end": 247.52,
+      "text": "Homph!"
+    },
+    {
+      "role": 0,
+      "start": 247.52,
+      "end": 249.48,
+      "text": "They go up, eating."
+    },
+    {
+      "role": 0,
+      "start": 249.48,
+      "end": 252.54,
+      "text": "Who has been watching, goes toward Ragueneau."
+    },
+    {
+      "role": 8,
+      "start": 252.54,
+      "end": 256.16,
+      "text": "Lulled by your voice, did you see how they were stuffing themselves?"
+    },
+    {
+      "role": 0,
+      "start": 256.16,
+      "end": 258.55,
+      "text": "In a low voice, smiling."
+    },
+    {
+      "role": 7,
+      "start": 258.55,
+      "end": 275.59,
+      "text": "Oh, ay! I see well enough, but I never will seem to look, fearing to distress them; thus I gain a double pleasure when I recite to them my poems; for I leave those poor fellows who have not breakfasted free to eat, even while I gratify my own dearest foible, see you?"
+    },
+    {
+      "role": 0,
+      "start": 275.59,
+      "end": 277.6,
+      "text": "Clapping him on the shoulder."
+    },
+    {
+      "role": 8,
+      "start": 277.6,
+      "end": 280.53,
+      "text": "Friend, I like you right well!…"
+    },
+    {
+      "role": 0,
+      "start": 280.53,
+      "end": 286.91,
+      "text": "Ragueneau goes after his friends. Cyrano follows him with his eyes, then, rather sharply."
+    },
+    {
+      "role": 8,
+      "start": 286.91,
+      "end": 288.6,
+      "text": "Ho there! Lise!"
+    },
+    {
+      "role": 0,
+      "start": 288.6,
+      "end": 294.48,
+      "text": "Lise, who is talking tenderly to the musketeer, starts, and comes down toward Cyrano."
+    },
+    {
+      "role": 8,
+      "start": 294.48,
+      "end": 297.98,
+      "text": "So this fine captain is laying siege to you?"
+    },
+    {
+      "role": 0,
+      "start": 297.98,
+      "end": 299.05,
+      "text": "Offended."
+    },
+    {
+      "role": 1,
+      "start": 299.05,
+      "end": 305.44,
+      "text": "One haughty glance of my eye can conquer any man that should dare venture aught 'gainst my virtue."
+    },
+    {
+      "role": 8,
+      "start": 305.44,
+      "end": 310.19,
+      "text": "Pooh! Conquering eyes, methinks, are oft conquered eyes."
+    },
+    {
+      "role": 0,
+      "start": 310.19,
+      "end": 312.06,
+      "text": "Choking with anger."
+    },
+    {
+      "role": 1,
+      "start": 312.06,
+      "end": 312.85,
+      "text": "But—"
+    },
+    {
+      "role": 0,
+      "start": 312.85,
+      "end": 314.22,
+      "text": "Incisively."
+    },
+    {
+      "role": 8,
+      "start": 314.22,
+      "end": 323.56,
+      "text": "I like Ragueneau well, and so—mark me, Dame Lise—I permit not that he be rendered a laughing-stock by any…"
+    },
+    {
+      "role": 1,
+      "start": 323.56,
+      "end": 324.18,
+      "text": "But…"
+    },
+    {
+      "role": 0,
+      "start": 324.18,
+      "end": 328.14,
+      "text": "Who has raised his voice so as to be heard by the gallant."
+    },
+    {
+      "role": 8,
+      "start": 328.14,
+      "end": 330.23,
+      "text": "A word to the wise…"
+    },
+    {
+      "role": 0,
+      "start": 330.23,
+      "end": 335.79,
+      "text": "He bows to the musketeer, and goes to the doorway to watch, after looking at the clock."
+    },
+    {
+      "role": 0,
+      "start": 335.79,
+      "end": 340.25,
+      "text": "To the musketeer, who has merely bowed in answer to Cyrano's bow."
+    },
+    {
+      "role": 1,
+      "start": 340.25,
+      "end": 345.34,
+      "text": "How now? Is this your courage?… Why turn you not a jest on his nose?"
+    },
+    {
+      "role": 9,
+      "start": 345.34,
+      "end": 349.65,
+      "text": "On his nose?… ay, ay… his nose."
+    },
+    {
+      "role": 0,
+      "start": 349.65,
+      "end": 353.14,
+      "text": "He goes quickly farther away; Lise follows him."
+    },
+    {
+      "role": 0,
+      "start": 353.14,
+      "end": 356.99,
+      "text": "From the doorway, signing to Ragueneau to draw the poets away."
+    },
+    {
+      "role": 8,
+      "start": 356.99,
+      "end": 357.82,
+      "text": "Hist!…"
+    },
+    {
+      "role": 0,
+      "start": 357.82,
+      "end": 359.96,
+      "text": "Showing them the door on the right."
+    },
+    {
+      "role": 7,
+      "start": 359.96,
+      "end": 361.8,
+      "text": "We shall be more private there…"
+    },
+    {
+      "role": 0,
+      "start": 361.8,
+      "end": 363.19,
+      "text": "Impatiently."
+    },
+    {
+      "role": 8,
+      "start": 363.19,
+      "end": 364.14,
+      "text": "Hist! Hist!…"
+    },
+    {
+      "role": 0,
+      "start": 364.14,
+      "end": 365.76,
+      "text": "Drawing them farther."
+    },
+    {
+      "role": 7,
+      "start": 365.76,
+      "end": 367.96,
+      "text": "To read poetry, 'tis better here…"
+    },
+    {
+      "role": 0,
+      "start": 367.96,
+      "end": 370.6,
+      "text": "Despairingly, with his mouth full."
+    },
+    {
+      "role": 2,
+      "start": 370.6,
+      "end": 373.2,
+      "text": "What! leave the cakes?…"
+    },
+    {
+      "role": 3,
+      "start": 373.2,
+      "end": 376.14,
+      "text": "Never! Let's take them with us!"
+    },
+    {
+      "role": 0,
+      "start": 376.14,
+      "end": 381.65,
+      "text": "They all follow Ragueneau in procession, after sweeping all the cakes off the trays."
+    }
+  ]
+}

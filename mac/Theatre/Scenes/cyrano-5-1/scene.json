@@ -1,0 +1,351 @@
+{
+  "id": "cyrano-5-1",
+  "title": "The Sisters of the Holy Cross",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Sister Martha",
+    "Mother Marguerite",
+    "Sister Claire",
+    "Sisters"
+  ],
+  "readers": [
+    "balaonspace",
+    "hggarrett",
+    "gloriana",
+    "JoFriday21",
+    "SweetPea & CaprishaPage"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_06_rostand_64kb.mp3",
+  "sourceRange": "00:00:19.27–00:04:18.78",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 239.51,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 22.34,
+      "text": "Fifteen years later, in 1655. Park of the Sisters of the Holy Cross in Paris. Magnificent trees. On the left the house: broad steps on to which open several doors. An enormous plane tree in the middle of the stage, standing alone. On the right, among big boxwood trees, a semicircular stone bench."
+    },
+    {
+      "role": 0,
+      "start": 22.34,
+      "end": 38.14,
+      "text": "The whole background of the stage is crossed by an alley of chestnut trees leading on the right hand to the door of a chapel seen through the branches. Through the double row of trees of this alley are seen lawns, other alleys, clusters of trees, winding of the park, the sky."
+    },
+    {
+      "role": 0,
+      "start": 38.14,
+      "end": 49.01,
+      "text": "The chapel opens by a little side door on to a colonnade which is wreathed with autumn leaves, and is lost to view a little farther on in the right-hand foreground behind the boxwood."
+    },
+    {
+      "role": 0,
+      "start": 49.01,
+      "end": 57.4,
+      "text": "It is autumn. All the foliage is red against the fresh green of the lawns. The green boxwood and yews stand out dark."
+    },
+    {
+      "role": 0,
+      "start": 57.4,
+      "end": 60.25,
+      "text": "Under each tree a patch of yellow leaves."
+    },
+    {
+      "role": 0,
+      "start": 60.25,
+      "end": 67.47,
+      "text": "The stage is strewn with dead leaves, which rustle under foot in the alleys, and half cover the steps and benches."
+    },
+    {
+      "role": 0,
+      "start": 67.47,
+      "end": 75.28,
+      "text": "Between the benches on the right hand and the tree a large embroidery frame, in front of which a little chair has been set."
+    },
+    {
+      "role": 0,
+      "start": 75.28,
+      "end": 79.98,
+      "text": "Baskets full of skeins and balls of wool. A tapestry begun."
+    },
+    {
+      "role": 0,
+      "start": 79.98,
+      "end": 87.44,
+      "text": "At the rising of the curtains nuns are walking to and fro in the park; some are seated on the bench around an older Sister."
+    },
+    {
+      "role": 0,
+      "start": 87.44,
+      "end": 88.95,
+      "text": "The leaves are falling."
+    },
+    {
+      "role": 0,
+      "start": 88.95,
+      "end": 96.45,
+      "text": "Mother Marguerite, Sister Martha, Sister Claire, other sisters."
+    },
+    {
+      "role": 0,
+      "start": 96.45,
+      "end": 98.03,
+      "text": "To Mother Marguerite."
+    },
+    {
+      "role": 1,
+      "start": 98.03,
+      "end": 102.81,
+      "text": "Sister Claire glanced in the mirror, once—nay, twice, to see if her coif suited."
+    },
+    {
+      "role": 0,
+      "start": 102.81,
+      "end": 104.11,
+      "text": "To Sister Claire."
+    },
+    {
+      "role": 2,
+      "start": 104.11,
+      "end": 105.67,
+      "text": "'Tis not well."
+    },
+    {
+      "role": 3,
+      "start": 105.67,
+      "end": 109.3,
+      "text": "But I saw Sister Martha take a plum Out of the tart."
+    },
+    {
+      "role": 0,
+      "start": 109.3,
+      "end": 110.6,
+      "text": "To Sister Martha."
+    },
+    {
+      "role": 2,
+      "start": 110.6,
+      "end": 113.2,
+      "text": "That was ill done, my sister."
+    },
+    {
+      "role": 3,
+      "start": 113.2,
+      "end": 114.66,
+      "text": "A little glance!"
+    },
+    {
+      "role": 1,
+      "start": 114.66,
+      "end": 116.43,
+      "text": "And such a little plum!"
+    },
+    {
+      "role": 2,
+      "start": 116.43,
+      "end": 119.0,
+      "text": "I shall tell this to Monsieur Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 119.0,
+      "end": 121.86,
+      "text": "Nay, prithee do not!—he will mock!"
+    },
+    {
+      "role": 1,
+      "start": 121.86,
+      "end": 123.66,
+      "text": "He'll say we nuns are vain!"
+    },
+    {
+      "role": 3,
+      "start": 123.66,
+      "end": 125.04,
+      "text": "And greedy!"
+    },
+    {
+      "role": 0,
+      "start": 125.04,
+      "end": 126.02,
+      "text": "Smiling."
+    },
+    {
+      "role": 2,
+      "start": 126.02,
+      "end": 128.04,
+      "text": "Ay, and kind!"
+    },
+    {
+      "role": 3,
+      "start": 128.04,
+      "end": 135.8,
+      "text": "Is it not true, pray, Mother Marguerite, That he has come, each week, on Saturday For ten years, to the convent?"
+    },
+    {
+      "role": 2,
+      "start": 135.8,
+      "end": 149.99,
+      "text": "Ay! and more! Ever since—fourteen years ago—the day His cousin brought here, 'midst our woolen coifs, The worldly mourning of her widow's veil, Like a blackbird's wing among the convent doves!"
+    },
+    {
+      "role": 1,
+      "start": 149.99,
+      "end": 155.32,
+      "text": "He only has the skill to turn her mind From grief—unsoftened yet by Time—unhealed!"
+    },
+    {
+      "role": 4,
+      "start": 155.32,
+      "end": 164.48,
+      "text": "He is so droll!—It's cheerful when he comes!—He teases us!—But we all like him well!——We make him pasties of angelica!"
+    },
+    {
+      "role": 1,
+      "start": 164.48,
+      "end": 166.5,
+      "text": "But, he is not a faithful Catholic!"
+    },
+    {
+      "role": 3,
+      "start": 166.5,
+      "end": 168.0,
+      "text": "We will convert him!"
+    },
+    {
+      "role": 4,
+      "start": 168.0,
+      "end": 169.65,
+      "text": "Yes! Yes!"
+    },
+    {
+      "role": 2,
+      "start": 169.65,
+      "end": 177.04,
+      "text": "I forbid, My daughters, you attempt that subject. Nay, Weary him not—he might less oft come here!"
+    },
+    {
+      "role": 1,
+      "start": 177.04,
+      "end": 178.27,
+      "text": "But… God…"
+    },
+    {
+      "role": 2,
+      "start": 178.27,
+      "end": 180.99,
+      "text": "Nay, never fear! God knows him well!"
+    },
+    {
+      "role": 1,
+      "start": 180.99,
+      "end": 186.55,
+      "text": "But—every Saturday, when he arrives, He tells me, 'Sister, I eat meat on Friday!'"
+    },
+    {
+      "role": 2,
+      "start": 186.55,
+      "end": 193.33,
+      "text": "Ah! says he so? Well, the last time he came Food had not passed his lips for two whole days!"
+    },
+    {
+      "role": 1,
+      "start": 193.33,
+      "end": 194.21,
+      "text": "Mother!"
+    },
+    {
+      "role": 2,
+      "start": 194.21,
+      "end": 195.49,
+      "text": "He's poor."
+    },
+    {
+      "role": 1,
+      "start": 195.49,
+      "end": 197.13,
+      "text": "Who told you so, dear Mother?"
+    },
+    {
+      "role": 2,
+      "start": 197.13,
+      "end": 198.42,
+      "text": "Monsieur Le Bret."
+    },
+    {
+      "role": 1,
+      "start": 198.42,
+      "end": 199.85,
+      "text": "None help him?"
+    },
+    {
+      "role": 2,
+      "start": 199.85,
+      "end": 201.5,
+      "text": "He permits not."
+    },
+    {
+      "role": 0,
+      "start": 201.5,
+      "end": 215.34,
+      "text": "In an alley at the back Roxane appears, dressed in black, with a widow's coif and veil. De Guiche, imposing-looking and visibly aged, walks by her side. They saunter slowly. Mother Marguerite rises."
+    },
+    {
+      "role": 2,
+      "start": 215.34,
+      "end": 219.99,
+      "text": "'Tis time we go in; Madame Madeleine Walks in the garden with a visitor."
+    },
+    {
+      "role": 0,
+      "start": 219.99,
+      "end": 222.31,
+      "text": "To Sister Claire, in a low voice."
+    },
+    {
+      "role": 1,
+      "start": 222.31,
+      "end": 223.63,
+      "text": "The Marshal of Grammont?"
+    },
+    {
+      "role": 0,
+      "start": 223.63,
+      "end": 224.78,
+      "text": "Looking at him."
+    },
+    {
+      "role": 3,
+      "start": 224.78,
+      "end": 226.12,
+      "text": "'Tis he, I think."
+    },
+    {
+      "role": 1,
+      "start": 226.12,
+      "end": 228.56,
+      "text": "'Tis many months now since he came to see her."
+    },
+    {
+      "role": 4,
+      "start": 228.56,
+      "end": 231.72,
+      "text": "He is so busy!—The Court,—the camp!…"
+    },
+    {
+      "role": 3,
+      "start": 231.72,
+      "end": 232.95,
+      "text": "The world!"
+    },
+    {
+      "role": 0,
+      "start": 232.95,
+      "end": 239.51,
+      "text": "They go out. De Guiche and Roxane come forward in silence, and stop close to the embroidery frame."
+    }
+  ]
+}

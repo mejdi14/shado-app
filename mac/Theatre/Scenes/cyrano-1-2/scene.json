@@ -1,0 +1,1099 @@
+{
+  "id": "cyrano-1-2",
+  "title": "Christian Sees Roxane",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Cuigy",
+    "Brissaille",
+    "Lignière",
+    "Audience",
+    "First Marquis",
+    "Christian",
+    "Buffet-Girl",
+    "Violinists",
+    "Second Marquis",
+    "Young Man",
+    "Burgher",
+    "First Violin",
+    "Cries",
+    "Ragueneau",
+    "Le Bret"
+  ],
+  "readers": [
+    "balaonspace",
+    "arnaldo4455",
+    "Kristingj",
+    "gloriana",
+    "LibriVox cast",
+    "MrsHand",
+    "catrose",
+    "ElleyKat",
+    "LibriVox cast",
+    "LibriVox cast",
+    "dotandtittle",
+    "rf",
+    "WoollyBee",
+    "LibriVox cast",
+    "LibbyG",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:08:09.27–00:17:51.05",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 581.78,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.85,
+      "text": "The same. Christian, Lignière, then Ragueneau and Le Bret."
+    },
+    {
+      "role": 1,
+      "start": 4.85,
+      "end": 6.0,
+      "text": "Lignière!"
+    },
+    {
+      "role": 0,
+      "start": 6.0,
+      "end": 6.0,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 6.0,
+      "end": 7.57,
+      "text": "Not drunk as yet?"
+    },
+    {
+      "role": 0,
+      "start": 7.57,
+      "end": 9.18,
+      "text": "Aside to Christian."
+    },
+    {
+      "role": 3,
+      "start": 9.18,
+      "end": 10.37,
+      "text": "I may introduce you?"
+    },
+    {
+      "role": 0,
+      "start": 10.37,
+      "end": 12.13,
+      "text": "Christian nods in assent."
+    },
+    {
+      "role": 3,
+      "start": 12.13,
+      "end": 13.78,
+      "text": "Baron de Neuvillette."
+    },
+    {
+      "role": 0,
+      "start": 13.78,
+      "end": 14.74,
+      "text": "Bows."
+    },
+    {
+      "role": 0,
+      "start": 14.74,
+      "end": 19.79,
+      "text": "Applauding as the first luster is lighted and drawn up."
+    },
+    {
+      "role": 4,
+      "start": 19.79,
+      "end": 20.45,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 20.45,
+      "end": 22.54,
+      "text": "To Brissaille, looking at Christian."
+    },
+    {
+      "role": 1,
+      "start": 22.54,
+      "end": 24.09,
+      "text": "'Tis a pretty fellow!"
+    },
+    {
+      "role": 0,
+      "start": 24.09,
+      "end": 26.05,
+      "text": "Who has overheard."
+    },
+    {
+      "role": 5,
+      "start": 26.05,
+      "end": 27.46,
+      "text": "Pooh!"
+    },
+    {
+      "role": 0,
+      "start": 27.46,
+      "end": 29.02,
+      "text": "Introducing them to Christian."
+    },
+    {
+      "role": 3,
+      "start": 29.02,
+      "end": 32.63,
+      "text": "My lords De Cuigy. De Brissaille…"
+    },
+    {
+      "role": 0,
+      "start": 32.63,
+      "end": 33.22,
+      "text": "Bowing."
+    },
+    {
+      "role": 6,
+      "start": 33.22,
+      "end": 34.21,
+      "text": "Delighted!…"
+    },
+    {
+      "role": 0,
+      "start": 34.21,
+      "end": 36.01,
+      "text": "To second."
+    },
+    {
+      "role": 5,
+      "start": 36.01,
+      "end": 40.36,
+      "text": "He is not ill to look at, but certes, he is not costumed in the latest mode."
+    },
+    {
+      "role": 0,
+      "start": 40.36,
+      "end": 41.93,
+      "text": "To Cuigy."
+    },
+    {
+      "role": 3,
+      "start": 41.93,
+      "end": 44.09,
+      "text": "This gentleman comes from Touraine."
+    },
+    {
+      "role": 6,
+      "start": 44.09,
+      "end": 49.42,
+      "text": "Yes, I have scarce been twenty days in Paris; tomorrow I join the Guards, in the Cadets."
+    },
+    {
+      "role": 0,
+      "start": 49.42,
+      "end": 52.26,
+      "text": "Watching the people who are coming into the boxes."
+    },
+    {
+      "role": 5,
+      "start": 52.26,
+      "end": 54.17,
+      "text": "There is the wife of the Chief-Justice."
+    },
+    {
+      "role": 7,
+      "start": 54.17,
+      "end": 55.87,
+      "text": "Oranges, milk…"
+    },
+    {
+      "role": 0,
+      "start": 55.87,
+      "end": 57.37,
+      "text": "Tuning up."
+    },
+    {
+      "role": 8,
+      "start": 57.37,
+      "end": 58.6,
+      "text": "La—la—"
+    },
+    {
+      "role": 0,
+      "start": 58.6,
+      "end": 62.48,
+      "text": "To Christian, pointing to the hall, which is filling fast."
+    },
+    {
+      "role": 1,
+      "start": 62.48,
+      "end": 63.71,
+      "text": "'Tis crowded."
+    },
+    {
+      "role": 6,
+      "start": 63.71,
+      "end": 65.1,
+      "text": "Yes, indeed."
+    },
+    {
+      "role": 5,
+      "start": 65.1,
+      "end": 66.55,
+      "text": "All the great world!"
+    },
+    {
+      "role": 0,
+      "start": 66.55,
+      "end": 75.35,
+      "text": "They recognize and name the different elegantly dressed ladies who enter the boxes, bowing low to them. The ladies send smiles in answer."
+    },
+    {
+      "role": 9,
+      "start": 75.35,
+      "end": 76.84,
+      "text": "Madame de Guemenee."
+    },
+    {
+      "role": 1,
+      "start": 76.84,
+      "end": 78.67,
+      "text": "Madame de Bois-Dauphin."
+    },
+    {
+      "role": 5,
+      "start": 78.67,
+      "end": 80.06,
+      "text": "Adored by us all!"
+    },
+    {
+      "role": 2,
+      "start": 80.06,
+      "end": 81.48,
+      "text": "Madame de Chavigny…"
+    },
+    {
+      "role": 9,
+      "start": 81.48,
+      "end": 83.69,
+      "text": "Who sports with our poor hearts!…"
+    },
+    {
+      "role": 3,
+      "start": 83.69,
+      "end": 87.89,
+      "text": "Ha! so Monsieur de Corneille has come back from Rouen!"
+    },
+    {
+      "role": 0,
+      "start": 87.89,
+      "end": 88.81,
+      "text": "To his father."
+    },
+    {
+      "role": 10,
+      "start": 88.81,
+      "end": 90.35,
+      "text": "Is the Academy here?"
+    },
+    {
+      "role": 11,
+      "start": 90.35,
+      "end": 108.0,
+      "text": "Oh, ay, I see several of them. There is Boudu, Boissat, and Cureau de la Chambre, Porcheres, Colomby, Bourzeys, Bourdon, Arbaud… all names that will live! 'Tis fine!"
+    },
+    {
+      "role": 5,
+      "start": 108.0,
+      "end": 116.23,
+      "text": "Attention! Here come our precieuses; Barthenoide, Urimedonte, Cassandace, Felixerie…"
+    },
+    {
+      "role": 9,
+      "start": 116.23,
+      "end": 121.17,
+      "text": "Ah! How exquisite their fancy names are! Do you know them all, Marquis?"
+    },
+    {
+      "role": 5,
+      "start": 121.17,
+      "end": 123.76,
+      "text": "Ay, Marquis, I do, every one!"
+    },
+    {
+      "role": 0,
+      "start": 123.76,
+      "end": 125.52,
+      "text": "Drawing Christian aside."
+    },
+    {
+      "role": 3,
+      "start": 125.52,
+      "end": 132.52,
+      "text": "Friend, I but came here to give you pleasure. The lady comes not. I will betake me again to my pet vice."
+    },
+    {
+      "role": 0,
+      "start": 132.52,
+      "end": 132.52,
+      "text": "Persuasively."
+    },
+    {
+      "role": 6,
+      "start": 132.52,
+      "end": 142.61,
+      "text": "No, no! You, who are ballad-maker to Court and City alike, can tell me better than any who the lady is for whom I die of love. Stay yet awhile."
+    },
+    {
+      "role": 0,
+      "start": 142.61,
+      "end": 144.91,
+      "text": "Striking his bow on the desk."
+    },
+    {
+      "role": 12,
+      "start": 144.91,
+      "end": 147.09,
+      "text": "Gentlemen violinists!"
+    },
+    {
+      "role": 0,
+      "start": 147.09,
+      "end": 148.32,
+      "text": "He raises his bow."
+    },
+    {
+      "role": 7,
+      "start": 148.32,
+      "end": 150.55,
+      "text": "Macaroons, lemon-drink…"
+    },
+    {
+      "role": 0,
+      "start": 150.55,
+      "end": 152.48,
+      "text": "The violins begin to play."
+    },
+    {
+      "role": 6,
+      "start": 152.48,
+      "end": 165.15,
+      "text": "Ah! I fear me she is coquettish, and over nice and fastidious! I, who am so poor of wit, how dare I speak to her—how address her?"
+    },
+    {
+      "role": 6,
+      "start": 165.15,
+      "end": 178.19,
+      "text": "This language that they speak to-day—ay, and write—confounds me; I am but an honest soldier, and timid withal. She has ever her place, there, on the right—the empty box, see you!"
+    },
+    {
+      "role": 0,
+      "start": 178.19,
+      "end": 180.59,
+      "text": "Making as if to go."
+    },
+    {
+      "role": 3,
+      "start": 180.59,
+      "end": 181.69,
+      "text": "I must go."
+    },
+    {
+      "role": 0,
+      "start": 181.69,
+      "end": 182.77,
+      "text": "Detaining him."
+    },
+    {
+      "role": 6,
+      "start": 182.77,
+      "end": 184.34,
+      "text": "Nay, stay."
+    },
+    {
+      "role": 3,
+      "start": 184.34,
+      "end": 191.6,
+      "text": "I cannot. D'Assoucy waits me at the tavern, and here one dies of thirst."
+    },
+    {
+      "role": 0,
+      "start": 191.6,
+      "end": 193.4,
+      "text": "Passing before him with a tray."
+    },
+    {
+      "role": 7,
+      "start": 193.4,
+      "end": 194.17,
+      "text": "Orange drink?"
+    },
+    {
+      "role": 3,
+      "start": 194.17,
+      "end": 194.92,
+      "text": "Ugh!"
+    },
+    {
+      "role": 7,
+      "start": 194.92,
+      "end": 195.64,
+      "text": "Milk?"
+    },
+    {
+      "role": 3,
+      "start": 195.64,
+      "end": 196.29,
+      "text": "Pah!"
+    },
+    {
+      "role": 7,
+      "start": 196.29,
+      "end": 197.12,
+      "text": "Rivesalte?"
+    },
+    {
+      "role": 3,
+      "start": 197.12,
+      "end": 197.76,
+      "text": "Stay."
+    },
+    {
+      "role": 0,
+      "start": 197.76,
+      "end": 198.74,
+      "text": "To Christian."
+    },
+    {
+      "role": 3,
+      "start": 198.74,
+      "end": 203.12,
+      "text": "I will remain awhile.—Let me taste this rivesalte."
+    },
+    {
+      "role": 0,
+      "start": 203.12,
+      "end": 206.05,
+      "text": "He sits by the buffet; the girl pours some out for him."
+    },
+    {
+      "role": 0,
+      "start": 206.05,
+      "end": 210.27,
+      "text": "From all the audience, at the entrance of a plump little man, joyously excited."
+    },
+    {
+      "role": 13,
+      "start": 210.27,
+      "end": 212.7,
+      "text": "Ah! Ragueneau!"
+    },
+    {
+      "role": 0,
+      "start": 212.7,
+      "end": 213.56,
+      "text": "To Christian."
+    },
+    {
+      "role": 3,
+      "start": 213.56,
+      "end": 216.78,
+      "text": "'Tis the famous tavern-keeper Ragueneau."
+    },
+    {
+      "role": 0,
+      "start": 216.78,
+      "end": 220.58,
+      "text": "Dressed in the Sunday clothes of a pastry-cook, going up quickly to Lignière."
+    },
+    {
+      "role": 14,
+      "start": 220.58,
+      "end": 223.11,
+      "text": "Sir, have you seen Monsieur de Cyrano?"
+    },
+    {
+      "role": 0,
+      "start": 223.11,
+      "end": 224.86,
+      "text": "Introducing him to Christian."
+    },
+    {
+      "role": 3,
+      "start": 224.86,
+      "end": 227.98,
+      "text": "The pastry-cook of the actors and the poets!"
+    },
+    {
+      "role": 0,
+      "start": 227.98,
+      "end": 228.92,
+      "text": "Overcome."
+    },
+    {
+      "role": 14,
+      "start": 228.92,
+      "end": 230.86,
+      "text": "You do me too great honor…"
+    },
+    {
+      "role": 3,
+      "start": 230.86,
+      "end": 234.64,
+      "text": "Nay, hold your peace, Maecenas that you are!"
+    },
+    {
+      "role": 14,
+      "start": 234.64,
+      "end": 236.77,
+      "text": "True, these gentlemen employ me…"
+    },
+    {
+      "role": 3,
+      "start": 236.77,
+      "end": 240.76,
+      "text": "On credit! He is himself a poet of a pretty talent…"
+    },
+    {
+      "role": 14,
+      "start": 240.76,
+      "end": 241.96,
+      "text": "So they tell me."
+    },
+    {
+      "role": 3,
+      "start": 241.96,
+      "end": 243.89,
+      "text": "—Mad after poetry!"
+    },
+    {
+      "role": 14,
+      "start": 243.89,
+      "end": 246.85,
+      "text": "'Tis true that, for a little ode…"
+    },
+    {
+      "role": 3,
+      "start": 246.85,
+      "end": 248.27,
+      "text": "You give a tart…"
+    },
+    {
+      "role": 14,
+      "start": 248.27,
+      "end": 249.92,
+      "text": "Oh!—a tartlet!"
+    },
+    {
+      "role": 3,
+      "start": 249.92,
+      "end": 258.15,
+      "text": "Brave fellow! He would fain fain excuse himself!—And for a triolet, now, did you not give in exchange…"
+    },
+    {
+      "role": 14,
+      "start": 258.15,
+      "end": 259.55,
+      "text": "Some little rolls!"
+    },
+    {
+      "role": 0,
+      "start": 259.55,
+      "end": 260.6,
+      "text": "Severely."
+    },
+    {
+      "role": 3,
+      "start": 260.6,
+      "end": 265.32,
+      "text": "They were milk-rolls! And as for the theater, which you love?"
+    },
+    {
+      "role": 14,
+      "start": 265.32,
+      "end": 267.21,
+      "text": "Oh! to distraction!"
+    },
+    {
+      "role": 3,
+      "start": 267.21,
+      "end": 275.51,
+      "text": "How pay you your tickets, ha?—with cakes. Your place, to-night, come tell me in my ear, what did it cost you?"
+    },
+    {
+      "role": 14,
+      "start": 275.51,
+      "end": 278.57,
+      "text": "Four custards, and fifteen cream-puffs."
+    },
+    {
+      "role": 0,
+      "start": 278.57,
+      "end": 280.69,
+      "text": "He looks around on all sides."
+    },
+    {
+      "role": 14,
+      "start": 280.69,
+      "end": 284.23,
+      "text": "Monsieur de Cyrano is not here? 'Tis strange."
+    },
+    {
+      "role": 3,
+      "start": 284.23,
+      "end": 285.34,
+      "text": "Why so?"
+    },
+    {
+      "role": 14,
+      "start": 285.34,
+      "end": 287.1,
+      "text": "Montfleury plays!"
+    },
+    {
+      "role": 3,
+      "start": 287.1,
+      "end": 294.29,
+      "text": "Ay, 'tis true that that old wine-barrel is to take Phedon's part to-night; but what matter is that to Cyrano?"
+    },
+    {
+      "role": 14,
+      "start": 294.29,
+      "end": 304.08,
+      "text": "How? Know you not? He has got a hot hate for Montfleury, and so!—has forbid him strictly to show his face on the stage for one whole month."
+    },
+    {
+      "role": 0,
+      "start": 304.08,
+      "end": 305.95,
+      "text": "Drinking his fourth glass."
+    },
+    {
+      "role": 3,
+      "start": 305.95,
+      "end": 306.7,
+      "text": "Well?"
+    },
+    {
+      "role": 14,
+      "start": 306.7,
+      "end": 308.25,
+      "text": "Montfleury will play!"
+    },
+    {
+      "role": 1,
+      "start": 308.25,
+      "end": 310.09,
+      "text": "He can not hinder that."
+    },
+    {
+      "role": 14,
+      "start": 310.09,
+      "end": 313.04,
+      "text": "Oh! oh! that I have come to see!"
+    },
+    {
+      "role": 5,
+      "start": 313.04,
+      "end": 314.75,
+      "text": "Who is this Cyrano?"
+    },
+    {
+      "role": 1,
+      "start": 314.75,
+      "end": 317.84,
+      "text": "A fellow well skilled in all tricks of fence."
+    },
+    {
+      "role": 9,
+      "start": 317.84,
+      "end": 319.41,
+      "text": "Is he of noble birth?"
+    },
+    {
+      "role": 1,
+      "start": 319.41,
+      "end": 323.82,
+      "text": "Ay, noble enough. He is a cadet in the Guards."
+    },
+    {
+      "role": 0,
+      "start": 323.82,
+      "end": 328.53,
+      "text": "Pointing to a gentleman who is going up and down the hall as if searching for some one."
+    },
+    {
+      "role": 1,
+      "start": 328.53,
+      "end": 332.72,
+      "text": "But 'tis his friend Le Bret, yonder, who can best tell you."
+    },
+    {
+      "role": 0,
+      "start": 332.72,
+      "end": 333.74,
+      "text": "He calls him."
+    },
+    {
+      "role": 1,
+      "start": 333.74,
+      "end": 334.67,
+      "text": "Le Bret!"
+    },
+    {
+      "role": 0,
+      "start": 334.67,
+      "end": 336.44,
+      "text": "Le Bret comes towards them."
+    },
+    {
+      "role": 1,
+      "start": 336.44,
+      "end": 338.47,
+      "text": "Seek you for De Bergerac?"
+    },
+    {
+      "role": 15,
+      "start": 338.47,
+      "end": 341.01,
+      "text": "Ay, I am uneasy…"
+    },
+    {
+      "role": 1,
+      "start": 341.01,
+      "end": 344.01,
+      "text": "Is it not true that he is the strangest of men?"
+    },
+    {
+      "role": 0,
+      "start": 344.01,
+      "end": 344.01,
+      "text": "Tenderly."
+    },
+    {
+      "role": 15,
+      "start": 344.01,
+      "end": 347.83,
+      "text": "True, that he is the choicest of earthly beings!"
+    },
+    {
+      "role": 14,
+      "start": 347.83,
+      "end": 348.77,
+      "text": "Poet!"
+    },
+    {
+      "role": 1,
+      "start": 348.77,
+      "end": 349.55,
+      "text": "Soldier!"
+    },
+    {
+      "role": 2,
+      "start": 349.55,
+      "end": 350.46,
+      "text": "Philosopher!"
+    },
+    {
+      "role": 15,
+      "start": 350.46,
+      "end": 351.77,
+      "text": "Musician!"
+    },
+    {
+      "role": 3,
+      "start": 351.77,
+      "end": 354.57,
+      "text": "And of how fantastic a presence!"
+    },
+    {
+      "role": 14,
+      "start": 354.57,
+      "end": 374.15,
+      "text": "Marry, 'twould puzzle even our grim painter Philippe de Champaigne to portray him! Methinks, whimsical, wild, comical as he is, only Jacques Callot, now dead and gone, had succeeded better, and had made of him the maddest fighter of all his visored crew—with his triple-plumed beaver and six-pointed doublet—"
+    },
+    {
+      "role": 14,
+      "start": 374.15,
+      "end": 393.13,
+      "text": "the sword-point sticking up 'neath his mantle like an insolent cocktail! He's prouder than all the fierce Artabans of whom Gascony has ever been and will ever be the prolific Alma Mater! Above his Toby ruff he carries a nose!—ah, good my lords, what a nose is his!"
+    },
+    {
+      "role": 14,
+      "start": 393.13,
+      "end": 406.86,
+      "text": "When one sees it one is fain to cry aloud, 'Nay! 'tis too much! He plays a joke on us!' Then one laughs, says 'He will anon take it off.' But no!—Monsieur de Bergerac always keeps it on."
+    },
+    {
+      "role": 0,
+      "start": 406.86,
+      "end": 408.43,
+      "text": "Throwing back his head."
+    },
+    {
+      "role": 15,
+      "start": 408.43,
+      "end": 413.42,
+      "text": "He keeps it on—and cleaves in two any man who dares remark on it!"
+    },
+    {
+      "role": 0,
+      "start": 413.42,
+      "end": 413.42,
+      "text": "Proudly."
+    },
+    {
+      "role": 14,
+      "start": 413.42,
+      "end": 417.08,
+      "text": "His sword—'tis one half of the Fates' shears!"
+    },
+    {
+      "role": 0,
+      "start": 417.08,
+      "end": 418.66,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 5,
+      "start": 418.66,
+      "end": 419.87,
+      "text": "He will not come!"
+    },
+    {
+      "role": 14,
+      "start": 419.87,
+      "end": 423.79,
+      "text": "I say he will! and I wager a fowl—a la Ragueneau."
+    },
+    {
+      "role": 0,
+      "start": 423.79,
+      "end": 423.79,
+      "text": "Laughing."
+    },
+    {
+      "role": 5,
+      "start": 423.79,
+      "end": 425.47,
+      "text": "Good!"
+    },
+    {
+      "role": 0,
+      "start": 425.47,
+      "end": 440.59,
+      "text": "Murmurs of admiration in hall. Roxane has just appeared in her box. She seats herself in front, the duenna at the back. Christian, who is paying the buffet-girl, does not see her entrance."
+    },
+    {
+      "role": 0,
+      "start": 440.59,
+      "end": 440.59,
+      "text": "With little cries of joy."
+    },
+    {
+      "role": 9,
+      "start": 440.59,
+      "end": 446.14,
+      "text": "Ah, gentlemen! she is fearfully—terribly—ravishing!"
+    },
+    {
+      "role": 5,
+      "start": 446.14,
+      "end": 449.83,
+      "text": "When one looks at her one thinks of a peach smiling at a strawberry!"
+    },
+    {
+      "role": 9,
+      "start": 449.83,
+      "end": 455.76,
+      "text": "And what freshness! A man approaching her too near might chance to get a bad chill at the heart!"
+    },
+    {
+      "role": 0,
+      "start": 455.76,
+      "end": 459.66,
+      "text": "Raising his head, sees Roxane, and catches Lignière by the arm."
+    },
+    {
+      "role": 6,
+      "start": 459.66,
+      "end": 460.59,
+      "text": "'Tis she!"
+    },
+    {
+      "role": 3,
+      "start": 460.59,
+      "end": 463.17,
+      "text": "Ah! is it she?"
+    },
+    {
+      "role": 6,
+      "start": 463.17,
+      "end": 465.91,
+      "text": "Ay, tell me quick—I am afraid."
+    },
+    {
+      "role": 0,
+      "start": 465.91,
+      "end": 468.18,
+      "text": "Tasting his rivesalte in sips."
+    },
+    {
+      "role": 3,
+      "start": 468.18,
+      "end": 475.54,
+      "text": "Magdaleine Robin—Roxane, so called! A subtle wit—a precieuse."
+    },
+    {
+      "role": 6,
+      "start": 475.54,
+      "end": 477.26,
+      "text": "Woe is me!"
+    },
+    {
+      "role": 3,
+      "start": 477.26,
+      "end": 482.83,
+      "text": "Free. An orphan. The cousin of Cyrano, of whom we were now speaking."
+    },
+    {
+      "role": 0,
+      "start": 482.83,
+      "end": 491.71,
+      "text": "At this moment an elegant nobleman, with blue ribbon across his breast, enters the box, and talks with Roxane, standing."
+    },
+    {
+      "role": 0,
+      "start": 491.71,
+      "end": 491.71,
+      "text": "Starting."
+    },
+    {
+      "role": 6,
+      "start": 491.71,
+      "end": 493.59,
+      "text": "Who is yonder man?"
+    },
+    {
+      "role": 0,
+      "start": 493.59,
+      "end": 495.99,
+      "text": "Who is becoming tipsy, winking at him."
+    },
+    {
+      "role": 3,
+      "start": 495.99,
+      "end": 513.24,
+      "text": "Ha! ha! Count de Guiche. Enamored of her. But wedded to the niece of Armand de Richelieu. Would fain marry Roxane to a certain sorry fellow, one Monsieur de Valvert, a viscount—and—accommodating!"
+    },
+    {
+      "role": 3,
+      "start": 513.24,
+      "end": 532.1,
+      "text": "She will none of that bargain; but De Guiche is powerful, and can persecute the daughter of a plain untitled gentleman. More by token, I myself have exposed this cunning plan of his to the world, in a song which… Ho! he must rage at me! The end hit home… Listen!"
+    },
+    {
+      "role": 0,
+      "start": 532.1,
+      "end": 536.09,
+      "text": "He gets up staggering, and raises his glass, ready to sing."
+    },
+    {
+      "role": 6,
+      "start": 536.09,
+      "end": 537.68,
+      "text": "No. Good-night."
+    },
+    {
+      "role": 3,
+      "start": 537.68,
+      "end": 538.93,
+      "text": "Where go you?"
+    },
+    {
+      "role": 6,
+      "start": 538.93,
+      "end": 540.22,
+      "text": "To Monsieur de Valvert!"
+    },
+    {
+      "role": 3,
+      "start": 540.22,
+      "end": 543.7,
+      "text": "Have a care! It is he who will kill you"
+    },
+    {
+      "role": 0,
+      "start": 543.7,
+      "end": 545.84,
+      "text": "Showing him Roxane by a look."
+    },
+    {
+      "role": 3,
+      "start": 545.84,
+      "end": 549.82,
+      "text": "Stay where you are—she is looking at you."
+    },
+    {
+      "role": 6,
+      "start": 549.82,
+      "end": 550.92,
+      "text": "It is true!"
+    },
+    {
+      "role": 0,
+      "start": 550.92,
+      "end": 559.24,
+      "text": "He stands looking at her. The group of pickpockets seeing him thus, head in air and open-mouthed, draw near to him."
+    },
+    {
+      "role": 3,
+      "start": 559.24,
+      "end": 565.54,
+      "text": "'Tis I who am going. I am athirst! And they expect me—in the taverns!"
+    },
+    {
+      "role": 0,
+      "start": 565.54,
+      "end": 567.08,
+      "text": "He goes out, reeling."
+    },
+    {
+      "role": 0,
+      "start": 567.08,
+      "end": 572.05,
+      "text": "Who has been all round the hall, coming back to Ragueneau reassured."
+    },
+    {
+      "role": 15,
+      "start": 572.05,
+      "end": 573.97,
+      "text": "No sign of Cyrano."
+    },
+    {
+      "role": 0,
+      "start": 573.97,
+      "end": 573.97,
+      "text": "Incredulously."
+    },
+    {
+      "role": 14,
+      "start": 573.97,
+      "end": 575.14,
+      "text": "All the same…"
+    },
+    {
+      "role": 15,
+      "start": 575.14,
+      "end": 579.37,
+      "text": "A hope is left to me—that he has not seen the playbill!"
+    },
+    {
+      "role": 4,
+      "start": 579.37,
+      "end": 581.78,
+      "text": "Begin, begin!"
+    }
+  ]
+}

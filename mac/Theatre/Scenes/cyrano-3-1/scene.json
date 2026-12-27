@@ -1,0 +1,635 @@
+{
+  "id": "cyrano-3-1",
+  "title": "Outside Roxane’s House",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Ragueneau",
+    "Duenna",
+    "Roxane",
+    "Cyrano",
+    "First Page"
+  ],
+  "readers": [
+    "balaonspace",
+    "LibbyG",
+    "gloriana",
+    "musicalheart1",
+    "Adamski",
+    "Tortilla"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:00:23.75–00:07:46.17",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 442.42,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 17.52,
+      "text": "A small square in the old Marais. Old houses. A perspective of little streets. On the right Roxane's house and the wall of her garden overhung with thick foliage. Window and balcony over the door. A bench in front."
+    },
+    {
+      "role": 0,
+      "start": 17.52,
+      "end": 31.17,
+      "text": "From the bench and the stones jutting out of the wall it is easy to climb to the balcony. In front of an old house in the same style of brick and stone. The knocker of this door is bandaged with linen like a sore thumb."
+    },
+    {
+      "role": 0,
+      "start": 31.17,
+      "end": 35.48,
+      "text": "At the rising of the curtain the duenna is seated on the bench."
+    },
+    {
+      "role": 0,
+      "start": 35.48,
+      "end": 38.58,
+      "text": "The window on Roxane's balcony is wide open."
+    },
+    {
+      "role": 0,
+      "start": 38.58,
+      "end": 47.25,
+      "text": "Ragueneau is standing near the door in a sort of livery. He has just finished relating something to the duenna, and is wiping his eyes."
+    },
+    {
+      "role": 0,
+      "start": 47.25,
+      "end": 55.11,
+      "text": "Ragueneau, the duenna. Then Roxane, Cyrano, and two pages."
+    },
+    {
+      "role": 1,
+      "start": 55.11,
+      "end": 70.86,
+      "text": "—And then, off she went, with a musketeer! Deserted and ruined too, I would make an end of all, and so hanged myself. My last breath was drawn:—then in comes Monsieur de Bergerac! He cuts me down, and begs his cousin to take me for her steward."
+    },
+    {
+      "role": 2,
+      "start": 70.86,
+      "end": 74.48,
+      "text": "Well, but how came it about that you were thus ruined?"
+    },
+    {
+      "role": 1,
+      "start": 74.48,
+      "end": 85.55,
+      "text": "Oh! Lise loved the warriors, and I loved the poets! What cakes there were that Apollo chanced to leave were quickly snapped up by Mars. Thus ruin was not long a-coming."
+    },
+    {
+      "role": 0,
+      "start": 85.55,
+      "end": 88.44,
+      "text": "Rising, and calling up to the open window."
+    },
+    {
+      "role": 2,
+      "start": 88.44,
+      "end": 92.97,
+      "text": "Roxane, are you ready? They wait for us!"
+    },
+    {
+      "role": 0,
+      "start": 92.97,
+      "end": 93.78,
+      "text": "From the window."
+    },
+    {
+      "role": 3,
+      "start": 93.78,
+      "end": 96.0,
+      "text": "I will but put me on a cloak!"
+    },
+    {
+      "role": 0,
+      "start": 96.0,
+      "end": 98.81,
+      "text": "To Ragueneau, showing him the door opposite."
+    },
+    {
+      "role": 2,
+      "start": 98.81,
+      "end": 108.64,
+      "text": "They wait us there opposite, at Clomire's house. She receives them all there to-day—the precieuses, the poets; they read a discourse on the Tender Passion."
+    },
+    {
+      "role": 1,
+      "start": 108.64,
+      "end": 109.85,
+      "text": "The Tender Passion?"
+    },
+    {
+      "role": 0,
+      "start": 109.85,
+      "end": 109.85,
+      "text": "In a mincing voice."
+    },
+    {
+      "role": 2,
+      "start": 109.85,
+      "end": 112.19,
+      "text": "Ay, indeed!"
+    },
+    {
+      "role": 0,
+      "start": 112.19,
+      "end": 113.82,
+      "text": "Calling up to the window."
+    },
+    {
+      "role": 2,
+      "start": 113.82,
+      "end": 118.72,
+      "text": "Roxane, an you come not down quickly, we shall miss the discourse on the Tender Passion!"
+    },
+    {
+      "role": 3,
+      "start": 118.72,
+      "end": 120.8,
+      "text": "I come! I come!"
+    },
+    {
+      "role": 0,
+      "start": 120.8,
+      "end": 123.72,
+      "text": "A sound of stringed instruments approaching."
+    },
+    {
+      "role": 0,
+      "start": 123.72,
+      "end": 126.79,
+      "text": "Behind the scenes, singing."
+    },
+    {
+      "role": 4,
+      "start": 126.79,
+      "end": 128.62,
+      "text": "La, la, la, la!"
+    },
+    {
+      "role": 0,
+      "start": 128.62,
+      "end": 128.62,
+      "text": "Surprised."
+    },
+    {
+      "role": 2,
+      "start": 128.62,
+      "end": 130.42,
+      "text": "They serenade us?"
+    },
+    {
+      "role": 0,
+      "start": 130.42,
+      "end": 133.01,
+      "text": "Followed by two pages with arch-lutes."
+    },
+    {
+      "role": 4,
+      "start": 133.01,
+      "end": 137.45,
+      "text": "I tell you they are demi-semi-quavers, demi-semi-fool!"
+    },
+    {
+      "role": 0,
+      "start": 137.45,
+      "end": 138.51,
+      "text": "Ironically."
+    },
+    {
+      "role": 5,
+      "start": 138.51,
+      "end": 145.03,
+      "text": "You know then, Sir, to distinguish between semi-quavers and demi-semi-quavers?"
+    },
+    {
+      "role": 4,
+      "start": 145.03,
+      "end": 148.04,
+      "text": "Is not every disciple of Gassendi a musician?"
+    },
+    {
+      "role": 0,
+      "start": 148.04,
+      "end": 149.69,
+      "text": "Playing and singing."
+    },
+    {
+      "role": 5,
+      "start": 149.69,
+      "end": 151.5,
+      "text": "La, la!"
+    },
+    {
+      "role": 0,
+      "start": 151.5,
+      "end": 155.0,
+      "text": "Snatching the lute from him, and going on with the phrase."
+    },
+    {
+      "role": 4,
+      "start": 155.0,
+      "end": 159.59,
+      "text": "In proof of which, I can continue! La, la, la, la!"
+    },
+    {
+      "role": 0,
+      "start": 159.59,
+      "end": 161.17,
+      "text": "Appearing on the balcony."
+    },
+    {
+      "role": 3,
+      "start": 161.17,
+      "end": 162.68,
+      "text": "What? 'Tis you?"
+    },
+    {
+      "role": 0,
+      "start": 162.68,
+      "end": 164.97,
+      "text": "Going on with the air, and singing to it."
+    },
+    {
+      "role": 4,
+      "start": 164.97,
+      "end": 174.28,
+      "text": "'Tis I, who come to serenade your lilies, and pay my devoir to your ro-o-oses!"
+    },
+    {
+      "role": 3,
+      "start": 174.28,
+      "end": 175.84,
+      "text": "I am coming down!"
+    },
+    {
+      "role": 0,
+      "start": 175.84,
+      "end": 177.63,
+      "text": "She leaves the balcony."
+    },
+    {
+      "role": 0,
+      "start": 177.63,
+      "end": 179.36,
+      "text": "Pointing to the pages."
+    },
+    {
+      "role": 2,
+      "start": 179.36,
+      "end": 181.95,
+      "text": "How come these two virtuosi here?"
+    },
+    {
+      "role": 4,
+      "start": 181.95,
+      "end": 206.19,
+      "text": "'Tis for a wager I won of D'Assoucy. We were disputing a nice point in grammar; contradictions raged hotly—''Tis so!' 'Nay, 'tis so!' when suddenly he shows me these two long-shanks, whom he takes about with him as an escort, and who are skillful in scratching lute-strings with their skinny claws!"
+    },
+    {
+      "role": 4,
+      "start": 206.19,
+      "end": 232.03,
+      "text": "'I will wager you a day's music,' says he!—And lost it! Thus, see you, till Phoebus' chariot starts once again, these lute-twangers are at my heels, seeing all I do, hearing all I say, and accompanying all with melody. 'Twas pleasant at the first, but i' faith, I begin to weary of it already!"
+    },
+    {
+      "role": 0,
+      "start": 232.03,
+      "end": 233.56,
+      "text": "To the musicians."
+    },
+    {
+      "role": 4,
+      "start": 233.56,
+      "end": 239.02,
+      "text": "Ho there! go serenade Montfleury for me! Play a dance to him!"
+    },
+    {
+      "role": 0,
+      "start": 239.02,
+      "end": 242.36,
+      "text": "The pages go toward the door. To the duenna."
+    },
+    {
+      "role": 4,
+      "start": 242.36,
+      "end": 248.54,
+      "text": "I have come, as is my wont, nightly, to ask Roxane whether…"
+    },
+    {
+      "role": 0,
+      "start": 248.54,
+      "end": 250.82,
+      "text": "To the pages, who are going out."
+    },
+    {
+      "role": 4,
+      "start": 250.82,
+      "end": 254.67,
+      "text": "Play a long time,—and play out of tune!"
+    },
+    {
+      "role": 0,
+      "start": 254.67,
+      "end": 255.87,
+      "text": "To the duenna."
+    },
+    {
+      "role": 4,
+      "start": 255.87,
+      "end": 261.18,
+      "text": "…Whether her soul's elected is ever the same, ever faultless!"
+    },
+    {
+      "role": 0,
+      "start": 261.18,
+      "end": 262.87,
+      "text": "Coming out of the house."
+    },
+    {
+      "role": 3,
+      "start": 262.87,
+      "end": 269.5,
+      "text": "Ah! How handsome he is, how brilliant a wit! And—how well I love him!"
+    },
+    {
+      "role": 0,
+      "start": 269.5,
+      "end": 270.63,
+      "text": "Smiling."
+    },
+    {
+      "role": 4,
+      "start": 270.63,
+      "end": 273.21,
+      "text": "Christian has so brilliant a wit?"
+    },
+    {
+      "role": 3,
+      "start": 273.21,
+      "end": 275.83,
+      "text": "Brighter than even your own, cousin!"
+    },
+    {
+      "role": 4,
+      "start": 275.83,
+      "end": 278.17,
+      "text": "Be it so, with all my heart!"
+    },
+    {
+      "role": 3,
+      "start": 278.17,
+      "end": 298.94,
+      "text": "Ah! methinks 'twere impossible that there could breathe a man on this earth skilled to say as sweetly as he all the pretty nothings that mean so much—that mean all! At times his mind seems far away, the Muse says naught—and then, presto! he speaks—bewitchingly! enchantingly!"
+    },
+    {
+      "role": 0,
+      "start": 298.94,
+      "end": 300.21,
+      "text": "Incredulously."
+    },
+    {
+      "role": 4,
+      "start": 300.21,
+      "end": 301.76,
+      "text": "No, no!"
+    },
+    {
+      "role": 3,
+      "start": 301.76,
+      "end": 310.53,
+      "text": "Fie! That is ill said! But lo! men are ever thus! Because he is fair to see, you would have it that he must be dull of speech."
+    },
+    {
+      "role": 4,
+      "start": 310.53,
+      "end": 314.04,
+      "text": "He hath an eloquent tongue in telling his love?"
+    },
+    {
+      "role": 3,
+      "start": 314.04,
+      "end": 321.98,
+      "text": "In telling his love? why, 'tis not simple telling, 'tis dissertation, 'tis analysis!"
+    },
+    {
+      "role": 4,
+      "start": 321.98,
+      "end": 323.53,
+      "text": "How is he with the pen?"
+    },
+    {
+      "role": 3,
+      "start": 323.53,
+      "end": 326.12,
+      "text": "Still better! Listen,—here:—"
+    },
+    {
+      "role": 0,
+      "start": 326.12,
+      "end": 327.16,
+      "text": "Reciting."
+    },
+    {
+      "role": 3,
+      "start": 327.16,
+      "end": 332.38,
+      "text": "'The more of my poor heart you take The larger grows my heart!'"
+    },
+    {
+      "role": 0,
+      "start": 332.38,
+      "end": 334.21,
+      "text": "Triumphantly to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 334.21,
+      "end": 336.18,
+      "text": "How like you those lines?"
+    },
+    {
+      "role": 4,
+      "start": 336.18,
+      "end": 336.76,
+      "text": "Pooh!"
+    },
+    {
+      "role": 3,
+      "start": 336.76,
+      "end": 348.12,
+      "text": "And thus it goes on… 'And, since some target I must show For Cupid's cruel dart, Oh, if mine own you deign to keep, Then give me your sweet heart!'"
+    },
+    {
+      "role": 4,
+      "start": 348.12,
+      "end": 355.39,
+      "text": "Lord! first he has too much, then anon not enough! How much heart does the fellow want?"
+    },
+    {
+      "role": 3,
+      "start": 355.39,
+      "end": 359.38,
+      "text": "You would vex a saint!… But 'tis your jealousy."
+    },
+    {
+      "role": 0,
+      "start": 359.38,
+      "end": 360.38,
+      "text": "Starting."
+    },
+    {
+      "role": 4,
+      "start": 360.38,
+      "end": 361.34,
+      "text": "What mean you?"
+    },
+    {
+      "role": 3,
+      "start": 361.34,
+      "end": 382.09,
+      "text": "Ay, your poet's jealousy! Hark now, if this again be not tender-sweet?—'My heart to yours sounds but one cry: If kisses fast could flee By letter, then with your sweet lips My letters read should be! If kisses could be writ with ink, If kisses fast could flee!'"
+    },
+    {
+      "role": 0,
+      "start": 382.09,
+      "end": 384.96,
+      "text": "Smiling approvingly in spite of himself."
+    },
+    {
+      "role": 4,
+      "start": 384.96,
+      "end": 389.48,
+      "text": "Ha! those last lines are,—hm!… hm!…"
+    },
+    {
+      "role": 0,
+      "start": 389.48,
+      "end": 392.07,
+      "text": "Correcting himself—contemptuously."
+    },
+    {
+      "role": 4,
+      "start": 392.07,
+      "end": 393.64,
+      "text": "—They are paltry enough!"
+    },
+    {
+      "role": 3,
+      "start": 393.64,
+      "end": 394.8,
+      "text": "And this…"
+    },
+    {
+      "role": 0,
+      "start": 394.8,
+      "end": 395.96,
+      "text": "Enchanted."
+    },
+    {
+      "role": 4,
+      "start": 395.96,
+      "end": 398.18,
+      "text": "Then you have his letters by heart?"
+    },
+    {
+      "role": 3,
+      "start": 398.18,
+      "end": 399.69,
+      "text": "Every one of them!"
+    },
+    {
+      "role": 4,
+      "start": 399.69,
+      "end": 403.63,
+      "text": "By all oaths that can be sworn,—'tis flattering!"
+    },
+    {
+      "role": 3,
+      "start": 403.63,
+      "end": 406.19,
+      "text": "They are the lines of a master!"
+    },
+    {
+      "role": 0,
+      "start": 406.19,
+      "end": 407.23,
+      "text": "Modestly."
+    },
+    {
+      "role": 4,
+      "start": 407.23,
+      "end": 409.48,
+      "text": "Come, nay… a master?…"
+    },
+    {
+      "role": 3,
+      "start": 409.48,
+      "end": 412.22,
+      "text": "Ay, I say it—a master!"
+    },
+    {
+      "role": 4,
+      "start": 412.22,
+      "end": 415.04,
+      "text": "Good—be it so."
+    },
+    {
+      "role": 0,
+      "start": 415.04,
+      "end": 416.19,
+      "text": "Coming down quickly."
+    },
+    {
+      "role": 2,
+      "start": 416.19,
+      "end": 418.08,
+      "text": "Here comes Monsieur de Guiche!"
+    },
+    {
+      "role": 0,
+      "start": 418.08,
+      "end": 420.73,
+      "text": "To Cyrano, pushing him toward the house."
+    },
+    {
+      "role": 2,
+      "start": 420.73,
+      "end": 425.68,
+      "text": "In with you! 'twere best he see you not; it might perchance put him on the scent…"
+    },
+    {
+      "role": 0,
+      "start": 425.68,
+      "end": 426.64,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 426.64,
+      "end": 437.49,
+      "text": "Ay, of my own dear secret! He loves me, and is powerful, and, if he knew, then all were lost! Marry! he could well deal a deathblow to my love!"
+    },
+    {
+      "role": 0,
+      "start": 437.49,
+      "end": 439.0,
+      "text": "Entering the house."
+    },
+    {
+      "role": 4,
+      "start": 439.0,
+      "end": 440.92,
+      "text": "Good! good!"
+    },
+    {
+      "role": 0,
+      "start": 440.92,
+      "end": 442.42,
+      "text": "De Guiche appears."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "cyrano-2-2",
+  "title": "Two Children and a Sonnet",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Ragueneau",
+    "First Child",
+    "Second Child",
+    "Lise"
+  ],
+  "readers": [
+    "balaonspace",
+    "LibbyG",
+    "ElleyKat",
+    "ShiNeko",
+    "JoFriday21"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:05:27.65–00:06:51.59",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 83.94,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.22,
+      "text": "The same. Two children, who have just trotted into the shop."
+    },
+    {
+      "role": 1,
+      "start": 4.22,
+      "end": 5.72,
+      "text": "What would you, little ones?"
+    },
+    {
+      "role": 2,
+      "start": 5.72,
+      "end": 7.38,
+      "text": "Three pies."
+    },
+    {
+      "role": 0,
+      "start": 7.38,
+      "end": 8.57,
+      "text": "Serving them."
+    },
+    {
+      "role": 1,
+      "start": 8.57,
+      "end": 10.85,
+      "text": "See, hot and well browned."
+    },
+    {
+      "role": 3,
+      "start": 10.85,
+      "end": 14.33,
+      "text": "If it please you, Sir, will you wrap them up for us?"
+    },
+    {
+      "role": 0,
+      "start": 14.33,
+      "end": 15.2,
+      "text": "Aside, distressed."
+    },
+    {
+      "role": 1,
+      "start": 15.2,
+      "end": 17.05,
+      "text": "Alas! one of my bags!"
+    },
+    {
+      "role": 0,
+      "start": 17.05,
+      "end": 18.17,
+      "text": "To the children."
+    },
+    {
+      "role": 1,
+      "start": 18.17,
+      "end": 19.91,
+      "text": "What? Must I wrap them up?"
+    },
+    {
+      "role": 0,
+      "start": 19.91,
+      "end": 24.65,
+      "text": "He takes a bag, and just as he is about to put in the pies, he reads."
+    },
+    {
+      "role": 1,
+      "start": 24.65,
+      "end": 29.02,
+      "text": "'Ulysses thus, on leaving fair Penelope…' Not that one!"
+    },
+    {
+      "role": 0,
+      "start": 29.02,
+      "end": 34.58,
+      "text": "He puts it aside, and takes another, and as he is about to put in the pies, he reads."
+    },
+    {
+      "role": 1,
+      "start": 34.58,
+      "end": 37.97,
+      "text": "'The gold-locked Phoebus…' Nay, nor that one!…"
+    },
+    {
+      "role": 0,
+      "start": 37.97,
+      "end": 39.09,
+      "text": "Same play."
+    },
+    {
+      "role": 0,
+      "start": 39.09,
+      "end": 39.09,
+      "text": "Impatiently."
+    },
+    {
+      "role": 4,
+      "start": 39.09,
+      "end": 40.96,
+      "text": "What are you dallying for?"
+    },
+    {
+      "role": 1,
+      "start": 40.96,
+      "end": 42.15,
+      "text": "Here! here! here"
+    },
+    {
+      "role": 0,
+      "start": 42.15,
+      "end": 43.54,
+      "text": "He chooses a third, resignedly."
+    },
+    {
+      "role": 1,
+      "start": 43.54,
+      "end": 46.47,
+      "text": "The sonnet to Phillis!… but 'tis hard to part with it!"
+    },
+    {
+      "role": 4,
+      "start": 46.47,
+      "end": 49.27,
+      "text": "By good luck he has made up his mind at last!"
+    },
+    {
+      "role": 0,
+      "start": 49.27,
+      "end": 51.23,
+      "text": "Shrugging her shoulders."
+    },
+    {
+      "role": 4,
+      "start": 51.23,
+      "end": 52.35,
+      "text": "Nicodemus!"
+    },
+    {
+      "role": 0,
+      "start": 52.35,
+      "end": 57.04,
+      "text": "She mounts on a chair, and begins to range plates on a dresser."
+    },
+    {
+      "role": 0,
+      "start": 57.04,
+      "end": 63.11,
+      "text": "Taking advantage of the moment she turns her back, calls back the children, who are already at the door."
+    },
+    {
+      "role": 1,
+      "start": 63.11,
+      "end": 68.5,
+      "text": "Hist! children!… render me back the sonnet to Phillis, and you shall have six pies instead of three."
+    },
+    {
+      "role": 0,
+      "start": 68.5,
+      "end": 73.22,
+      "text": "The children give him back the bag, seize the cakes quickly, and go out."
+    },
+    {
+      "role": 0,
+      "start": 73.22,
+      "end": 76.53,
+      "text": "Smoothing out the paper, begins to declaim."
+    },
+    {
+      "role": 1,
+      "start": 76.53,
+      "end": 81.67,
+      "text": "'Phillis!…' On that sweet name a smear of butter! 'Phillis!…'"
+    },
+    {
+      "role": 0,
+      "start": 81.67,
+      "end": 83.94,
+      "text": "Cyrano enters hurriedly."
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "id": "cyrano-5-2",
+  "title": "A Warning from De Guiche",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "Roxane",
+    "Le Bret",
+    "Sister",
+    "Ragueneau"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "musicalheart1",
+    "Algy Pug",
+    "SweetPea",
+    "LibbyG"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_06_rostand_64kb.mp3",
+  "sourceRange": "00:04:18.78–00:09:42.00",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 323.22,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.22,
+      "text": "Roxane; the Duke de Grammont, formerly Count de Guiche. Then Le Bret and Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 7.22,
+      "end": 14.22,
+      "text": "And you stay here still—ever vainly fair, Ever in weeds?"
+    },
+    {
+      "role": 2,
+      "start": 14.22,
+      "end": 14.91,
+      "text": "Ever."
+    },
+    {
+      "role": 1,
+      "start": 14.91,
+      "end": 16.49,
+      "text": "Still faithful?"
+    },
+    {
+      "role": 2,
+      "start": 16.49,
+      "end": 17.54,
+      "text": "Still."
+    },
+    {
+      "role": 0,
+      "start": 17.54,
+      "end": 18.95,
+      "text": "After a pause."
+    },
+    {
+      "role": 1,
+      "start": 18.95,
+      "end": 20.43,
+      "text": "Am I forgiven?"
+    },
+    {
+      "role": 2,
+      "start": 20.43,
+      "end": 22.71,
+      "text": "Ay, since I am here."
+    },
+    {
+      "role": 0,
+      "start": 22.71,
+      "end": 24.15,
+      "text": "Another pause."
+    },
+    {
+      "role": 1,
+      "start": 24.15,
+      "end": 26.94,
+      "text": "His was a soul, you say?…"
+    },
+    {
+      "role": 2,
+      "start": 26.94,
+      "end": 29.37,
+      "text": "Ah!—when you knew him!"
+    },
+    {
+      "role": 1,
+      "start": 29.37,
+      "end": 38.63,
+      "text": "Ah, may be!… I, perchance, too little knew him! …And his last letter, ever next your heart?"
+    },
+    {
+      "role": 2,
+      "start": 38.63,
+      "end": 41.65,
+      "text": "Hung from this chain, a gentle scapulary."
+    },
+    {
+      "role": 1,
+      "start": 41.65,
+      "end": 45.28,
+      "text": "And, dead, you love him still?"
+    },
+    {
+      "role": 2,
+      "start": 45.28,
+      "end": 54.6,
+      "text": "At times,—meseems He is but partly dead—our hearts still speak, As if his love, still living, wrapped me round!"
+    },
+    {
+      "role": 0,
+      "start": 54.6,
+      "end": 56.31,
+      "text": "After another pause."
+    },
+    {
+      "role": 1,
+      "start": 56.31,
+      "end": 58.38,
+      "text": "Cyrano comes to see you?"
+    },
+    {
+      "role": 2,
+      "start": 58.38,
+      "end": 76.7,
+      "text": "Often, ay. Dear, kind old friend! We call him my 'Gazette.' He never fails to come: beneath this tree They place his chair, if it be fine:—I wait, I broider;—the clock strikes;—at the last stroke I hear,—"
+    },
+    {
+      "role": 2,
+      "start": 76.7,
+      "end": 89.86,
+      "text": "for now I never turn to look—Too sure to hear his cane tap down the steps; He seats himself:—with gentle raillery He mocks my tapestry that's never done; He tells me all the gossip of the week…"
+    },
+    {
+      "role": 0,
+      "start": 89.86,
+      "end": 92.0,
+      "text": "Le Bret appears on the steps."
+    },
+    {
+      "role": 2,
+      "start": 92.0,
+      "end": 93.45,
+      "text": "Why, here's Le Bret!"
+    },
+    {
+      "role": 0,
+      "start": 93.45,
+      "end": 95.09,
+      "text": "Le Bret descends."
+    },
+    {
+      "role": 2,
+      "start": 95.09,
+      "end": 96.72,
+      "text": "How goes it with our friend?"
+    },
+    {
+      "role": 3,
+      "start": 96.72,
+      "end": 99.09,
+      "text": "Ill!—very ill."
+    },
+    {
+      "role": 1,
+      "start": 99.09,
+      "end": 99.86,
+      "text": "How?"
+    },
+    {
+      "role": 0,
+      "start": 99.86,
+      "end": 100.78,
+      "text": "To the Duke."
+    },
+    {
+      "role": 2,
+      "start": 100.78,
+      "end": 101.93,
+      "text": "He exaggerates!"
+    },
+    {
+      "role": 3,
+      "start": 101.93,
+      "end": 118.01,
+      "text": "All that I prophesied: desertion, want!… His letters now make him fresh enemies!—Attacking the sham nobles, sham devout, Sham brave,—the thieving authors,—all the world!"
+    },
+    {
+      "role": 2,
+      "start": 118.01,
+      "end": 122.63,
+      "text": "Ah! but his sword still holds them all in check; None get the better of him."
+    },
+    {
+      "role": 0,
+      "start": 122.63,
+      "end": 123.91,
+      "text": "Shaking his head."
+    },
+    {
+      "role": 1,
+      "start": 123.91,
+      "end": 125.53,
+      "text": "Time will show!"
+    },
+    {
+      "role": 3,
+      "start": 125.53,
+      "end": 152.69,
+      "text": "Ah, but I fear for him—not man's attack,—Solitude—hunger—cold December days, That wolf-like steal into his chamber drear:—Lo! the assassins that I fear for him! Each day he tightens by one hole his belt: That poor nose—tinted like old ivory: He has retained one shabby suit of serge."
+    },
+    {
+      "role": 1,
+      "start": 152.69,
+      "end": 160.61,
+      "text": "Ay, there is one who has no prize of Fortune!—Yet is not to be pitied!"
+    },
+    {
+      "role": 0,
+      "start": 160.61,
+      "end": 162.07,
+      "text": "With a bitter smile."
+    },
+    {
+      "role": 3,
+      "start": 162.07,
+      "end": 164.02,
+      "text": "My Lord Marshal!…"
+    },
+    {
+      "role": 1,
+      "start": 164.02,
+      "end": 174.11,
+      "text": "Pity him not! He has lived out his vows, Free in his thoughts, as in his actions free!"
+    },
+    {
+      "role": 0,
+      "start": 174.11,
+      "end": 175.51,
+      "text": "In the same tone."
+    },
+    {
+      "role": 3,
+      "start": 175.51,
+      "end": 176.97,
+      "text": "My Lord!…"
+    },
+    {
+      "role": 0,
+      "start": 176.97,
+      "end": 176.97,
+      "text": "Haughtily."
+    },
+    {
+      "role": 1,
+      "start": 176.97,
+      "end": 185.45,
+      "text": "True! I have all, and he has naught;… Yet I were proud to take his hand!"
+    },
+    {
+      "role": 0,
+      "start": 185.45,
+      "end": 186.93,
+      "text": "Bowing to Roxane."
+    },
+    {
+      "role": 1,
+      "start": 186.93,
+      "end": 187.86,
+      "text": "Adieu!"
+    },
+    {
+      "role": 2,
+      "start": 187.86,
+      "end": 189.12,
+      "text": "I go with you."
+    },
+    {
+      "role": 0,
+      "start": 189.12,
+      "end": 193.16,
+      "text": "The Duke bows to Le Bret, and goes with Roxane toward the steps."
+    },
+    {
+      "role": 0,
+      "start": 193.16,
+      "end": 195.07,
+      "text": "Pausing, while she goes up."
+    },
+    {
+      "role": 1,
+      "start": 195.07,
+      "end": 215.41,
+      "text": "Ay, true,—I envy him. Look you, when life is brimful of success—Though the past hold no action foul—one feels A thousand self-disgusts, of which the sum Is not remorse, but a dim, vague unrest;"
+    },
+    {
+      "role": 1,
+      "start": 215.41,
+      "end": 242.18,
+      "text": "And, as one mounts the steps of worldly fame, The Duke's furred mantles trail within their folds A sound of dead illusions, vain regrets, A rustle—scarce a whisper—like as when, Mounting the terrace steps, by your mourning robe Sweeps in its train the dying autumn leaves."
+    },
+    {
+      "role": 0,
+      "start": 242.18,
+      "end": 242.18,
+      "text": "Ironically."
+    },
+    {
+      "role": 2,
+      "start": 242.18,
+      "end": 243.72,
+      "text": "You are pensive?"
+    },
+    {
+      "role": 1,
+      "start": 243.72,
+      "end": 245.78,
+      "text": "True! I am!"
+    },
+    {
+      "role": 0,
+      "start": 245.78,
+      "end": 248.16,
+      "text": "As he is going out, suddenly."
+    },
+    {
+      "role": 1,
+      "start": 248.16,
+      "end": 249.56,
+      "text": "Monsieur Le Bret!"
+    },
+    {
+      "role": 0,
+      "start": 249.56,
+      "end": 250.47,
+      "text": "To Roxane."
+    },
+    {
+      "role": 1,
+      "start": 250.47,
+      "end": 252.91,
+      "text": "A word, with your permission?"
+    },
+    {
+      "role": 0,
+      "start": 252.91,
+      "end": 255.46,
+      "text": "He goes to Le Bret, and in a low voice."
+    },
+    {
+      "role": 1,
+      "start": 255.46,
+      "end": 273.76,
+      "text": "True, that none Dare to attack your friend;—but many hate him; Yesterday, at the Queen's card-play, 'twas said 'That Cyrano may die—by accident!' Let him stay in—be prudent!"
+    },
+    {
+      "role": 0,
+      "start": 273.76,
+      "end": 275.64,
+      "text": "Raising his arms to heaven."
+    },
+    {
+      "role": 3,
+      "start": 275.64,
+      "end": 280.87,
+      "text": "Prudent! He!… He's coming here. I'll warn him—but!…"
+    },
+    {
+      "role": 0,
+      "start": 280.87,
+      "end": 284.91,
+      "text": "Who has stayed on the steps, to a sister who comes toward her."
+    },
+    {
+      "role": 2,
+      "start": 284.91,
+      "end": 285.81,
+      "text": "What is it?"
+    },
+    {
+      "role": 4,
+      "start": 285.81,
+      "end": 287.72,
+      "text": "Ragueneau would see you, Madame."
+    },
+    {
+      "role": 2,
+      "start": 287.72,
+      "end": 288.65,
+      "text": "Let him come."
+    },
+    {
+      "role": 0,
+      "start": 288.65,
+      "end": 290.35,
+      "text": "To the Duke and Le Bret."
+    },
+    {
+      "role": 2,
+      "start": 290.35,
+      "end": 298.08,
+      "text": "He comes to tell his troubles. Having been An author (save the mark!)—poor fellow—now By turns he's singer…"
+    },
+    {
+      "role": 3,
+      "start": 298.08,
+      "end": 299.51,
+      "text": "Bathing-man…"
+    },
+    {
+      "role": 2,
+      "start": 299.51,
+      "end": 300.7,
+      "text": "Then actor…"
+    },
+    {
+      "role": 3,
+      "start": 300.7,
+      "end": 301.68,
+      "text": "Beadle…"
+    },
+    {
+      "role": 2,
+      "start": 301.68,
+      "end": 302.91,
+      "text": "Wig-maker…"
+    },
+    {
+      "role": 3,
+      "start": 302.91,
+      "end": 304.52,
+      "text": "Teacher of the lute…"
+    },
+    {
+      "role": 2,
+      "start": 304.52,
+      "end": 307.79,
+      "text": "What will he be to-day, by chance?"
+    },
+    {
+      "role": 0,
+      "start": 307.79,
+      "end": 309.05,
+      "text": "Entering hurriedly."
+    },
+    {
+      "role": 5,
+      "start": 309.05,
+      "end": 310.09,
+      "text": "Ah! Madame!"
+    },
+    {
+      "role": 0,
+      "start": 310.09,
+      "end": 311.33,
+      "text": "He sees Le Bret."
+    },
+    {
+      "role": 5,
+      "start": 311.33,
+      "end": 313.07,
+      "text": "Ah! you here, Sir!"
+    },
+    {
+      "role": 0,
+      "start": 313.07,
+      "end": 314.03,
+      "text": "Smiling."
+    },
+    {
+      "role": 2,
+      "start": 314.03,
+      "end": 317.54,
+      "text": "Tell all your miseries To him; I will return anon."
+    },
+    {
+      "role": 5,
+      "start": 317.54,
+      "end": 318.49,
+      "text": "But, Madame…"
+    },
+    {
+      "role": 0,
+      "start": 318.49,
+      "end": 323.22,
+      "text": "Roxane goes out with the Duke. Ragueneau goes toward Le Bret."
+    }
+  ]
+}

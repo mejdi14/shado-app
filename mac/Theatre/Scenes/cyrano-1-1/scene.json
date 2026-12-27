@@ -1,0 +1,827 @@
+{
+  "id": "cyrano-1-1",
+  "title": "The Hôtel de Bourgogne",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Doorkeeper",
+    "First Trooper",
+    "Second Trooper",
+    "First Lackey",
+    "Second Lackey",
+    "Guardsman",
+    "One of the Fencers",
+    "Card Player",
+    "Shop-Girl",
+    "Man",
+    "Burgher",
+    "Young Man",
+    "Pages",
+    "First Page",
+    "Second Page",
+    "Pickpocket",
+    "Third Page",
+    "Spectator",
+    "Someone",
+    "Page",
+    "Buffet-Girl",
+    "Falsetto Voice",
+    "First Marquis",
+    "Cuigy",
+    "Second Marquis",
+    "Audience"
+  ],
+  "readers": [
+    "balaonspace",
+    "calebkuester",
+    "Norman",
+    "Rapunzelina",
+    "Algy Pug",
+    "Algy Pug",
+    "takenote61",
+    "LibriVox cast",
+    "LibriVox cast",
+    "ShiNeko",
+    "Bassaga",
+    "rf",
+    "dotandtittle",
+    "Tortilla, LydiaCW & lezer",
+    "Tortilla",
+    "LydiaCW",
+    "dlolso21",
+    "lezer",
+    "Availle",
+    "LibriVox cast",
+    "LibriVox cast",
+    "ElleyKat",
+    "LibriVox cast",
+    "MrsHand",
+    "arnaldo4455",
+    "LibriVox cast",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:00:28.27–00:08:09.27",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 461.0,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.04,
+      "text": "The hall of the Hotel de Bourgogne, in 1640. A sort of tennis-court arranged and decorated for a theatrical performance."
+    },
+    {
+      "role": 0,
+      "start": 9.04,
+      "end": 22.07,
+      "text": "The hall is oblong and seen obliquely, so that one of its sides forms the back of the right foreground, and meeting the left background makes an angle with the stage, which is partly visible."
+    },
+    {
+      "role": 0,
+      "start": 22.07,
+      "end": 42.04,
+      "text": "On both sides of the stage are benches. The curtain is composed of two tapestries which can be drawn aside. Above a harlequin's mantle are the royal arms. There are broad steps from the stage to the hall; on either side of these steps are the places for the violinists. Footlights."
+    },
+    {
+      "role": 0,
+      "start": 42.04,
+      "end": 53.46,
+      "text": "Two rows, one over the other, of side galleries: the highest divided into boxes. No seats in the pit of the hall, which is the real stage of the theater;"
+    },
+    {
+      "role": 0,
+      "start": 53.46,
+      "end": 73.61,
+      "text": "at the back of the pit, i.e., on the right foreground, some benches forming steps, and underneath, a staircase which leads to the upper seats. An improvised buffet ornamented with little lusters, vases, glasses, plates of tarts, cakes, bottles, etc."
+    },
+    {
+      "role": 0,
+      "start": 73.61,
+      "end": 90.85,
+      "text": "The entrance to the theater is in the center of the background, under the gallery of the boxes. A large door, half open to let in the spectators. On the panels of this door, in different corners, and over the buffet, red placards bearing the words, 'La Clorise.'"
+    },
+    {
+      "role": 0,
+      "start": 90.85,
+      "end": 103.54,
+      "text": "At the rising of the curtain the hall is in semi-darkness, and still empty. The lusters are lowered in the middle of the pit ready to be lighted."
+    },
+    {
+      "role": 0,
+      "start": 103.54,
+      "end": 123.1,
+      "text": "The public, arriving by degrees. Troopers, burghers, lackeys, pages, a pickpocket, the doorkeeper, etc., followed by the marquises. Cuigy, Brissaille, the buffet-girl, the violinists, etc."
+    },
+    {
+      "role": 0,
+      "start": 123.1,
+      "end": 129.48,
+      "text": "A confusion of loud voices is heard outside the door. A trooper enters hastily."
+    },
+    {
+      "role": 0,
+      "start": 129.48,
+      "end": 131.57,
+      "text": "Following him."
+    },
+    {
+      "role": 1,
+      "start": 131.57,
+      "end": 133.51,
+      "text": "Hollo! You there! Your money!"
+    },
+    {
+      "role": 2,
+      "start": 133.51,
+      "end": 135.01,
+      "text": "I enter gratis."
+    },
+    {
+      "role": 1,
+      "start": 135.01,
+      "end": 135.77,
+      "text": "Why?"
+    },
+    {
+      "role": 2,
+      "start": 135.77,
+      "end": 139.94,
+      "text": "Why? I am of the King's Household Cavalry, 'faith!"
+    },
+    {
+      "role": 0,
+      "start": 139.94,
+      "end": 141.92,
+      "text": "To another trooper who enters."
+    },
+    {
+      "role": 1,
+      "start": 141.92,
+      "end": 142.8,
+      "text": "And you?"
+    },
+    {
+      "role": 3,
+      "start": 142.8,
+      "end": 144.03,
+      "text": "I pay nothing."
+    },
+    {
+      "role": 1,
+      "start": 144.03,
+      "end": 144.92,
+      "text": "How so?"
+    },
+    {
+      "role": 3,
+      "start": 144.92,
+      "end": 146.29,
+      "text": "I am a musketeer."
+    },
+    {
+      "role": 0,
+      "start": 146.29,
+      "end": 146.29,
+      "text": "To the second."
+    },
+    {
+      "role": 2,
+      "start": 146.29,
+      "end": 152.6,
+      "text": "The play will not begin till two. The pit is empty. Come, a bout with the foils to pass the time."
+    },
+    {
+      "role": 0,
+      "start": 152.6,
+      "end": 156.25,
+      "text": "They fence with the foils they have brought."
+    },
+    {
+      "role": 0,
+      "start": 156.25,
+      "end": 159.35,
+      "text": "Entering."
+    },
+    {
+      "role": 4,
+      "start": 159.35,
+      "end": 160.67,
+      "text": "Pst… Flanquin…!"
+    },
+    {
+      "role": 0,
+      "start": 160.67,
+      "end": 161.67,
+      "text": "Already there."
+    },
+    {
+      "role": 5,
+      "start": 161.67,
+      "end": 163.72,
+      "text": "Champagne?…"
+    },
+    {
+      "role": 0,
+      "start": 163.72,
+      "end": 167.18,
+      "text": "Showing him cards and dice which he takes from his doublet."
+    },
+    {
+      "role": 4,
+      "start": 167.18,
+      "end": 169.8,
+      "text": "See, here be cards and dice."
+    },
+    {
+      "role": 0,
+      "start": 169.8,
+      "end": 171.66,
+      "text": "He seats himself on the floor."
+    },
+    {
+      "role": 4,
+      "start": 171.66,
+      "end": 172.92,
+      "text": "Let's play."
+    },
+    {
+      "role": 0,
+      "start": 172.92,
+      "end": 174.41,
+      "text": "Doing the same."
+    },
+    {
+      "role": 5,
+      "start": 174.41,
+      "end": 179.04,
+      "text": "Good; I am with you, villain!"
+    },
+    {
+      "role": 0,
+      "start": 179.04,
+      "end": 183.59,
+      "text": "Taking from his pocket a candle-end, which he lights, and sticks on the floor."
+    },
+    {
+      "role": 4,
+      "start": 183.59,
+      "end": 187.63,
+      "text": "I made free to provide myself with light at my master's expense!"
+    },
+    {
+      "role": 0,
+      "start": 187.63,
+      "end": 190.95,
+      "text": "To a shop-girl who advances."
+    },
+    {
+      "role": 6,
+      "start": 190.95,
+      "end": 193.73,
+      "text": "'Twas prettily done to come before the lights were lit!"
+    },
+    {
+      "role": 0,
+      "start": 193.73,
+      "end": 197.11,
+      "text": "He takes her round the waist."
+    },
+    {
+      "role": 0,
+      "start": 197.11,
+      "end": 198.35,
+      "text": "Receiving a thrust."
+    },
+    {
+      "role": 7,
+      "start": 198.35,
+      "end": 199.18,
+      "text": "A hit!"
+    },
+    {
+      "role": 8,
+      "start": 199.18,
+      "end": 200.59,
+      "text": "Clubs!"
+    },
+    {
+      "role": 0,
+      "start": 200.59,
+      "end": 201.92,
+      "text": "Following the girl."
+    },
+    {
+      "role": 6,
+      "start": 201.92,
+      "end": 203.78,
+      "text": "A kiss!"
+    },
+    {
+      "role": 0,
+      "start": 203.78,
+      "end": 205.36,
+      "text": "Struggling to free herself."
+    },
+    {
+      "role": 9,
+      "start": 205.36,
+      "end": 206.74,
+      "text": "They're looking!"
+    },
+    {
+      "role": 0,
+      "start": 206.74,
+      "end": 208.75,
+      "text": "Drawing her to a dark corner."
+    },
+    {
+      "role": 6,
+      "start": 208.75,
+      "end": 211.19,
+      "text": "No fear! No one can see!"
+    },
+    {
+      "role": 0,
+      "start": 211.19,
+      "end": 215.3,
+      "text": "Sitting on the ground with others, who have brought their provisions."
+    },
+    {
+      "role": 10,
+      "start": 215.3,
+      "end": 218.85,
+      "text": "By coming early, one can eat in comfort."
+    },
+    {
+      "role": 0,
+      "start": 218.85,
+      "end": 219.98,
+      "text": "Conducting his son."
+    },
+    {
+      "role": 11,
+      "start": 219.98,
+      "end": 222.14,
+      "text": "Let us sit here, son."
+    },
+    {
+      "role": 8,
+      "start": 222.14,
+      "end": 223.61,
+      "text": "Triple ace!"
+    },
+    {
+      "role": 0,
+      "start": 223.61,
+      "end": 227.76,
+      "text": "Taking a bottle from under his cloak, and also seating himself on the floor."
+    },
+    {
+      "role": 10,
+      "start": 227.76,
+      "end": 230.09,
+      "text": "A tippler may well quaff his Burgundy"
+    },
+    {
+      "role": 0,
+      "start": 230.09,
+      "end": 230.95,
+      "text": "He drinks."
+    },
+    {
+      "role": 10,
+      "start": 230.95,
+      "end": 232.73,
+      "text": "in the Burgundy Hotel!"
+    },
+    {
+      "role": 0,
+      "start": 232.73,
+      "end": 233.78,
+      "text": "To his son."
+    },
+    {
+      "role": 11,
+      "start": 233.78,
+      "end": 238.01,
+      "text": "'Faith! A man might think he had fallen in a bad house here!"
+    },
+    {
+      "role": 0,
+      "start": 238.01,
+      "end": 240.11,
+      "text": "He points with his cane to the drunkard."
+    },
+    {
+      "role": 11,
+      "start": 240.11,
+      "end": 241.46,
+      "text": "What with topers!"
+    },
+    {
+      "role": 0,
+      "start": 241.46,
+      "end": 244.34,
+      "text": "One of the fencers in breaking off, jostles him."
+    },
+    {
+      "role": 11,
+      "start": 244.34,
+      "end": 245.23,
+      "text": "brawlers!"
+    },
+    {
+      "role": 0,
+      "start": 245.23,
+      "end": 247.82,
+      "text": "He stumbles into the midst of the card-players."
+    },
+    {
+      "role": 11,
+      "start": 247.82,
+      "end": 250.12,
+      "text": "gamblers!"
+    },
+    {
+      "role": 0,
+      "start": 250.12,
+      "end": 252.36,
+      "text": "Behind him, still teasing the shop-girl."
+    },
+    {
+      "role": 6,
+      "start": 252.36,
+      "end": 254.65,
+      "text": "Come, one kiss!"
+    },
+    {
+      "role": 0,
+      "start": 254.65,
+      "end": 256.43,
+      "text": "Hurriedly pulling his son away."
+    },
+    {
+      "role": 11,
+      "start": 256.43,
+      "end": 264.83,
+      "text": "By all the holies! And this, my boy, is the theater where they played Rotrou erewhile."
+    },
+    {
+      "role": 12,
+      "start": 264.83,
+      "end": 267.38,
+      "text": "Ay, and Corneille!"
+    },
+    {
+      "role": 0,
+      "start": 267.38,
+      "end": 274.6,
+      "text": "Hand-in-hand, enter dancing the farandole, and singing."
+    },
+    {
+      "role": 13,
+      "start": 274.6,
+      "end": 278.42,
+      "text": "Tra' a la, la, la, la, la, la, la, lere…"
+    },
+    {
+      "role": 0,
+      "start": 278.42,
+      "end": 281.19,
+      "text": "Sternly, to the pages."
+    },
+    {
+      "role": 1,
+      "start": 281.19,
+      "end": 284.23,
+      "text": "You pages there, none of your tricks!…"
+    },
+    {
+      "role": 0,
+      "start": 284.23,
+      "end": 284.23,
+      "text": "With an air of wounded dignity."
+    },
+    {
+      "role": 14,
+      "start": 284.23,
+      "end": 287.27,
+      "text": "Oh, sir!—such a suspicion!…"
+    },
+    {
+      "role": 0,
+      "start": 287.27,
+      "end": 291.58,
+      "text": "Briskly, to the second page, the moment the doorkeeper's back is turned."
+    },
+    {
+      "role": 14,
+      "start": 291.58,
+      "end": 292.53,
+      "text": "Have you string?"
+    },
+    {
+      "role": 15,
+      "start": 292.53,
+      "end": 294.11,
+      "text": "Ay, and a fish-hook with it."
+    },
+    {
+      "role": 14,
+      "start": 294.11,
+      "end": 297.88,
+      "text": "We can angle for wigs, then, up there i' th' gallery."
+    },
+    {
+      "role": 0,
+      "start": 297.88,
+      "end": 301.39,
+      "text": "Gathering about him some evil-looking youths."
+    },
+    {
+      "role": 16,
+      "start": 301.39,
+      "end": 309.28,
+      "text": "Hark ye, young cut-purses, lend an ear, while I give you your first lesson in thieving."
+    },
+    {
+      "role": 0,
+      "start": 309.28,
+      "end": 311.61,
+      "text": "Calling up to others in the top galleries."
+    },
+    {
+      "role": 15,
+      "start": 311.61,
+      "end": 313.74,
+      "text": "You there! Have you peashooters?"
+    },
+    {
+      "role": 0,
+      "start": 313.74,
+      "end": 315.54,
+      "text": "From above."
+    },
+    {
+      "role": 17,
+      "start": 315.54,
+      "end": 318.12,
+      "text": "Ay, have we, and peas withal!"
+    },
+    {
+      "role": 0,
+      "start": 318.12,
+      "end": 320.61,
+      "text": "He blows, and peppers them with peas."
+    },
+    {
+      "role": 0,
+      "start": 320.61,
+      "end": 322.68,
+      "text": "To his father."
+    },
+    {
+      "role": 12,
+      "start": 322.68,
+      "end": 325.61,
+      "text": "What piece do they give us?"
+    },
+    {
+      "role": 11,
+      "start": 325.61,
+      "end": 326.73,
+      "text": "'Clorise.'"
+    },
+    {
+      "role": 12,
+      "start": 326.73,
+      "end": 328.66,
+      "text": "Who may the author be?"
+    },
+    {
+      "role": 11,
+      "start": 328.66,
+      "end": 331.93,
+      "text": "Master Balthazar Baro. It is a play!…"
+    },
+    {
+      "role": 0,
+      "start": 331.93,
+      "end": 335.27,
+      "text": "He goes arm-in-arm with his son."
+    },
+    {
+      "role": 0,
+      "start": 335.27,
+      "end": 336.35,
+      "text": "To his pupils."
+    },
+    {
+      "role": 16,
+      "start": 336.35,
+      "end": 341.33,
+      "text": "Have a care, above all, of the lace knee-ruffles—cut them off!"
+    },
+    {
+      "role": 0,
+      "start": 341.33,
+      "end": 345.29,
+      "text": "To another, showing him a corner in the gallery."
+    },
+    {
+      "role": 18,
+      "start": 345.29,
+      "end": 348.35,
+      "text": "I was up there, the first night of the 'Cid.'"
+    },
+    {
+      "role": 0,
+      "start": 348.35,
+      "end": 351.13,
+      "text": "Making with his fingers the gesture of filching."
+    },
+    {
+      "role": 16,
+      "start": 351.13,
+      "end": 352.92,
+      "text": "Thus for watches—"
+    },
+    {
+      "role": 0,
+      "start": 352.92,
+      "end": 354.98,
+      "text": "Coming down again with his son."
+    },
+    {
+      "role": 11,
+      "start": 354.98,
+      "end": 359.22,
+      "text": "Ah! You shall presently see some renowned actors…"
+    },
+    {
+      "role": 0,
+      "start": 359.22,
+      "end": 363.86,
+      "text": "Making the gestures of one who pulls something stealthily, with little jerks."
+    },
+    {
+      "role": 16,
+      "start": 363.86,
+      "end": 366.13,
+      "text": "Thus for handkerchiefs—"
+    },
+    {
+      "role": 11,
+      "start": 366.13,
+      "end": 367.45,
+      "text": "Montfleury…"
+    },
+    {
+      "role": 0,
+      "start": 367.45,
+      "end": 369.17,
+      "text": "Shouting from the upper gallery."
+    },
+    {
+      "role": 19,
+      "start": 369.17,
+      "end": 371.2,
+      "text": "Light up, below there!"
+    },
+    {
+      "role": 11,
+      "start": 371.2,
+      "end": 377.4,
+      "text": "…Bellerose, L'Epy, La Beaupre, Jodelet!"
+    },
+    {
+      "role": 0,
+      "start": 377.4,
+      "end": 378.12,
+      "text": "In the pit."
+    },
+    {
+      "role": 20,
+      "start": 378.12,
+      "end": 380.09,
+      "text": "Here comes the buffet-girl!"
+    },
+    {
+      "role": 0,
+      "start": 380.09,
+      "end": 383.24,
+      "text": "Taking her place behind the buffet."
+    },
+    {
+      "role": 21,
+      "start": 383.24,
+      "end": 387.35,
+      "text": "Oranges, milk, raspberry-water, cedar bitters!"
+    },
+    {
+      "role": 0,
+      "start": 387.35,
+      "end": 389.96,
+      "text": "A hubbub outside the door is heard."
+    },
+    {
+      "role": 22,
+      "start": 389.96,
+      "end": 393.26,
+      "text": "Make place, brutes!"
+    },
+    {
+      "role": 0,
+      "start": 393.26,
+      "end": 394.28,
+      "text": "Astonished."
+    },
+    {
+      "role": 4,
+      "start": 394.28,
+      "end": 396.98,
+      "text": "The Marquises!—in the pit?…"
+    },
+    {
+      "role": 5,
+      "start": 396.98,
+      "end": 400.98,
+      "text": "Oh! only for a minute or two!"
+    },
+    {
+      "role": 0,
+      "start": 400.98,
+      "end": 403.85,
+      "text": "Enter a band of young marquises."
+    },
+    {
+      "role": 0,
+      "start": 403.85,
+      "end": 407.09,
+      "text": "Seeing that the hall is half empty."
+    },
+    {
+      "role": 23,
+      "start": 407.09,
+      "end": 415.36,
+      "text": "What now! So we make our entrance like a pack of woolen-drapers! Peaceably, without disturbing the folk, or treading on their toes!—Oh, fie! Fie!"
+    },
+    {
+      "role": 0,
+      "start": 415.36,
+      "end": 419.13,
+      "text": "Recognizing some other gentlemen who have entered a little before him."
+    },
+    {
+      "role": 23,
+      "start": 419.13,
+      "end": 420.85,
+      "text": "Cuigy! Brissaille!"
+    },
+    {
+      "role": 0,
+      "start": 420.85,
+      "end": 422.63,
+      "text": "Greetings and embraces."
+    },
+    {
+      "role": 24,
+      "start": 422.63,
+      "end": 427.08,
+      "text": "True to our word!… Troth, we are here before the candles are lit."
+    },
+    {
+      "role": 23,
+      "start": 427.08,
+      "end": 430.69,
+      "text": "Ay, indeed! Enough! I am of an ill humor."
+    },
+    {
+      "role": 25,
+      "start": 430.69,
+      "end": 435.71,
+      "text": "Nay, nay, Marquis! see, for your consolation, they are coming to light up!"
+    },
+    {
+      "role": 0,
+      "start": 435.71,
+      "end": 437.92,
+      "text": "Welcoming the entrance of the lighter."
+    },
+    {
+      "role": 26,
+      "start": 437.92,
+      "end": 439.8,
+      "text": "Ah!…"
+    },
+    {
+      "role": 0,
+      "start": 439.8,
+      "end": 461.0,
+      "text": "They form in groups round the lusters as they are lit. Some people have taken their seats in the galleries. Lignière, a distinguished-looking roue, with disordered shirt-front arm-in-arm with christian de Neuvillette. Christian, who is dressed elegantly, but rather behind the fashion, seems preoccupied, and keeps looking at the boxes."
+    }
+  ]
+}
