@@ -29,13 +29,24 @@ Choose **Try the guided sample** to practise with a built-in Mac voice. Listen t
 
 On Mac and in the browser, open **Take history** from the practice card to replay recordings for the session and review their saved feedback. Each take shows its date, recording speed and original phrase text and timing. Compare attempts from the same phrase version and speed. Older feedback still linked to a phrase appears as a **Legacy take**. Audio files without a saved phrase link remain on disk. Mobile shows the latest feedback for the current phrase version.
 
-On Mac, Shadow Studio reopens the last session at its selected phrase and remembers the selected phrase for each session. From Home or Voice Training, choose **Continue** in the sidebar to return to the displayed session and phrase. If the saved phrase changed and can no longer be matched, the session opens at phrase one. **Re-split phrases** also starts the session at phrase one.
+On Mac, Shadow Studio reopens the last session at its selected phrase and remembers the selected phrase for each session. From Home, Voice Training or Theatre, choose **Continue** in the sidebar to return to the displayed session and phrase. If the saved phrase changed and can no longer be matched, the session opens at phrase one. **Re-split phrases** also starts the session at phrase one.
 
 In the browser, Shadow Studio reopens the last session and remembers the selected phrase for each lesson in that browser. Use **Continue** in Your library to return to the displayed lesson and phrase. If a saved phrase cannot be matched, the session starts at phrase one. Re-splitting also starts at phrase one. If the last session has been deleted, choose a different session from Your library.
 
 On Mac and mobile Home and in the browser library, search session titles and filter by language or phrase progress. Sort by newest added, recently practised, title, or the share of phrases practised. **Recently practised** uses the date of the latest linked take and puts sessions with no dated take last. **Reset** clears your search and filters and restores newest-first sorting.
 
 On Mac Home and in the browser library, **Practice progress** shows how many current phrases have a successful take and lists up to five recently practised sessions. Recorded practice time adds the audio duration of saved takes with duration metadata, including repeat takes and takes for earlier phrase versions. It covers takes saved with this version, and the summary shows how many linked takes have a duration. Older linked takes can still contribute to recency if they have a date. Unlinked older recordings and Voice Training drills are outside the summary.
+
+## Theatre (Mac app)
+
+Choose **Theatre** in the sidebar and open one of ten illustrated scenes. Select **Listen** to hear both actors, or use **Choose a role** to take either part. Playback pauses for each of your lines. If your character speaks first, you can rehearse immediately. Changing roles restarts the scene.
+
+- Press **Space** to play, pause or continue after your line. You can speak without recording.
+- Use **←** and **→** to move between lines and **M** to replay the original delivery.
+- Press **R** to start or stop recording your line, then **L** to listen back. Each take stops after 34 seconds. Recording again replaces that line’s previous take.
+- Press **Esc** to return to the gallery. Leaving a scene clears its takes. They stay on this Mac and are excluded from practice history, scores and backups.
+
+The app bundles the dialogue, illustrations and audio for offline rehearsal. Open **Scene credits** with the information button for the play, readers, recording source, excerpt times and text source. The audio excerpts come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 
 ## Voice Training (Mac app)
 
