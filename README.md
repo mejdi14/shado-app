@@ -47,9 +47,9 @@ Choose **Theatre** in the sidebar for 20 full plays, each with a separate record
 
 ### Listening and resuming
 
-Choose **Listen to whole play** to start at the beginning. Use **Go to act** to find an act, then listen through it or open one scene. An act without scene divisions appears as one scene. **Recorded excerpt** opens a shorter rehearsal.
+With no roles selected, choose **Listen to whole play** to start at the beginning with the microphone off. Use **Go to act** to find an act, then listen through it or open one scene. An act without scene divisions appears as one scene. **Recorded excerpt** opens a shorter rehearsal.
 
-The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Listening skips 1,314 unspoken cues, including 82 cast lines. Use the arrow keys to read them or take the role to rehearse them.
+The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Playback skips 1,314 unspoken cues, including 82 cast lines. You can read them with the arrow keys. Unspoken cues do not open the microphone or count toward your turns in recorded scenes.
 
 Paper figures enter and leave on a clear stage. The current speakers move with the recording. Turn on Reduce Motion in macOS to keep the figures still.
 
@@ -57,23 +57,27 @@ Narration and offstage calls appear to the side of the cast. The narrator figure
 
 *Hamlet* begins with five illustrated, recorded scenes (47:23, 410 cues including narration). **Listen through Act I** stops after Scene V. **Rich Gifts** is the separate Hamlet and Ophelia excerpt from Act III.
 
-Each full play keeps its own bookmark. **Resume** returns to the start of the saved cue with your role or listening mode. Finishing a scene moves the bookmark to the next scene. Finishing the final scene clears it. Excerpts and the café scene leave bookmarks alone.
+Each full play keeps its own bookmark. The bookmark remembers your roles and whether you were playing a scene, an act or the whole play. You can change or clear those roles before choosing **Resume** to return to the saved cue. Finishing a scene moves the bookmark to the next scene. Finishing the final scene clears it. Excerpts and the café scene leave bookmarks alone.
 
 ### Rehearsal controls
 
-Open a scene and select **Listen** to hear the full cast. **Choose a role** lets you take a character, the narrator or a group. You can search longer cast lists. Choosing a part ends continuous listening and restarts the scene. Playback waits for your lines, including shared cues that name your character. If you speak first, you can rehearse immediately.
+On a play’s page, open **Choose roles**, search for one or more characters, the narrator or a group, then select **Done**. Choose **Rehearse whole play**, rehearse an act, or open a scene and press **Play**. You can also choose roles on stage, including in an excerpt or the café scene. Changing roles on stage resets the current scene to its first cue. Choosing roles alone leaves the microphone off.
 
-- Press **Space** to play, pause or continue after your line. You can speak without recording.
-- Use **←** and **→** to move between cues and **M** to hear the current cue when it has a recording.
-- Use **⌥←** and **⌥→** to change scenes in a full play. During rehearsal, advance manually when ready. Your role carries over. If it has no lines in the new scene, you hear the full cast.
-- Press **R** to start or stop recording your line, then **L** to listen back. Each take stops after 34 seconds. Recording again replaces that line’s previous take.
+During playback, the cast stops before your line and the microphone opens automatically. Allow microphone access if macOS asks. When you see **Recording**, say your line. After the app detects speech and then about **1.1 seconds of quiet**, it closes the microphone and the cast continues. If you have consecutive lines, the microphone opens for a new take on each line. A shared line counts as one turn even if you play both speakers.
+
+If the app detects no speech for **10 seconds**, it pauses on that line. Press **Play** to retry or **Skip line** to move on. Each take lasts at most **34 seconds**, including the wait for speech. The app uses sound levels, so background noise can keep a turn open and a long pause can end it early.
+
+- Press **Space** to play or pause, including during recording. Playing again on your line starts a fresh take. Choose **Continue** to move on if you already have a take.
+- Use **←** and **→** to move between cues while paused. Press **M** to hear a recorded line, **R** to start or stop a manual take on your line and **L** to listen back. A new usable take replaces the previous one for that line.
+- Use **⌥←** and **⌥→** to change scenes in a full play. Your roles carry over. If none have spoken lines in a recorded scene, you hear the full cast. Act and whole-play rehearsals advance between scenes automatically.
+- To hear the full cast without recording, open the role picker, choose **Clear · Listen only**, then start playback.
 - Press **Esc** to go back one screen. Leaving or switching scenes clears your takes. They stay on this Mac and are excluded from practice history, scores and backups.
 
 ### Sources and availability
 
 Scripts, artwork and recordings are bundled for offline rehearsal. Open **Scene credits** with the information button for the cast, readers and sources. The scripts use the credited editions and translations, including their editorial ellipses.
 
-If a recording is missing, incomplete or doesn’t match the script, the scene is marked **Text only**. Press **Space** to advance one cue at a time, or choose a role to record and replay your own takes. Continuous listening is available for acts and plays with recordings for every scene. Other recorded scenes and excerpts can still be opened separately. Rebuild the app with the complete Theatre files to restore missing content.
+If a recording is missing, incomplete or doesn’t match the script, the scene is marked **Text only**. Press **Space** to advance one cue at a time. Choose roles and use **R** and **L** to record and replay your own lines manually. Automatic recording is off in text-only scenes. Continuous playback is available for acts and plays with recordings for every scene. Other recorded scenes and excerpts can still be opened separately. Rebuild the app with the complete Theatre files to restore missing content.
 
 *Scenes of Café Life* uses synthetic voices. The other recordings come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 

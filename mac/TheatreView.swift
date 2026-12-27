@@ -311,7 +311,7 @@ private struct TheatreStage: View {
                 if rehearsal.phase == .recording {
                     HStack(spacing: 6) {
                         Image(systemName: "mic.fill").foregroundStyle(Color.rec)
-                        Text("Recording · \(rehearsal.seconds) of \(rehearsal.limit)s · Space to pause").monospacedDigit()
+                        Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause").monospacedDigit()
                     }
                 } else if rehearsal.phase == .requesting {
                     Text("Checking microphone access…")
@@ -319,9 +319,9 @@ private struct TheatreStage: View {
                     Text(rehearsal.myTurn ? "Text only. Press R to record your line or Space to continue." :
                          "Text only. Use the arrow keys to read or choose roles to record your lines.")
                 } else if !rehearsal.parts.isEmpty && rehearsal.selectedRoles.isEmpty {
-                    Text("Your roles have no lines in this scene. You’ll hear the full cast.")
+                    Text("Your roles have no spoken lines in this scene. You’ll hear the full cast.")
                 } else if rehearsal.myTurn {
-                    Text("Play records your line automatically. Use R for a manual take and L to listen back. Takes clear when you leave this scene.")
+                    Text("Play records your line automatically. Press R for a manual take or L to listen back. Takes clear when you leave this scene.")
                 } else if !rehearsal.canReplay {
                     Text("This cue is unspoken. Playback skips it.")
                 } else if rehearsal.parts.isEmpty {
@@ -440,9 +440,13 @@ struct TheatreRolePicker: View {
                     .font(.system(size: 12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
             }
             Text(recorded
-                 ? "Choose as many as you like. During playback, your mic automatically records your lines on this Mac."
-                 : "Choose one or more roles. Press R on your lines to record a take on this Mac.")
+                 ? "Choose one or more roles. During playback, your mic automatically records your lines on this Mac. Unspoken cues are skipped."
+                 : "Press R on your lines to record a take on this Mac. Press Space to continue reading.")
                 .font(.system(size: 12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+            if recorded {
+                Text("Your turn ends after \(TheatreRehearsal.trailingSilence, specifier: "%.1f") seconds of quiet. If you don’t start within \(TheatreRehearsal.speechTimeout) seconds, playback pauses. Takes last up to \(TheatreRehearsal.limit) seconds.")
+                    .font(.system(size: 12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+            }
             TextField("Find a role", text: $search)
                 .textFieldStyle(.roundedBorder)
             ScrollView {

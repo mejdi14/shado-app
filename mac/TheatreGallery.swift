@@ -6,9 +6,14 @@ struct TheatreCast {
     private(set) var roles: [String: Set<Int>] = [:]
     private(set) var counts: [String: Int] = [:]
 
-    init(_ scene: TheatreScene) {
+    init(_ scene: TheatreScene, includeUnspoken: Bool = false) {
         var countsByRole = Array(repeating: 0, count: scene.roles.count)
-        for cue in scene.lines { countsByRole[cue.role] += 1 }
+        // Recorded rehearsals skip silent cues. Paper covers and text-only scenes use the full script.
+        if let recording = scene.recording, !includeUnspoken {
+            for cue in recording.lines where cue.spoken { countsByRole[cue.role] += 1 }
+        } else {
+            for cue in scene.lines { countsByRole[cue.role] += 1 }
+        }
         for index in scene.roles.indices where countsByRole[index] > 0 {
             let name = scene.roles[index]
             let members = Self.namedSpeakers(for: name)

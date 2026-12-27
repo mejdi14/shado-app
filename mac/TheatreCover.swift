@@ -43,7 +43,7 @@ struct TheatreCover: View {
     }
 
     private func leads(_ scene: TheatreScene) -> [String] {
-        let cast = TheatreCast(scene)
+        let cast = TheatreCast(scene, includeUnspoken: true)
         // Shared lines already count for each performer. Don't also draw the
         // group label, which can resolve to the same image as its first member.
         let ranked = cast.parts.filter { part in

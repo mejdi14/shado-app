@@ -7,7 +7,9 @@ import Combine
 
     @Published private(set) var scene: TheatreScene
     private(set) var cast: TheatreCast
-    let limit = 34
+    static let limit = 34
+    static let trailingSilence = 1.1
+    static let speechTimeout = 10
     @Published private(set) var parts: Set<String>
     let play: TheatrePlay?
     @Published private(set) var scope: TheatreScope
@@ -363,7 +365,7 @@ import Combine
         do {
             let mic = try AVAudioRecorder(url: url, settings: settings)
             mic.isMeteringEnabled = automatic
-            guard mic.record(forDuration: Double(limit)) else { throw MicrophoneProblem.failed }
+            guard mic.record(forDuration: Double(Self.limit)) else { throw MicrophoneProblem.failed }
             recorder = mic
             meter = automatic ? SpeechMeter() : nil
             seconds = 0
@@ -390,7 +392,7 @@ import Combine
                     session.finishRecording(.resume)
                 case .silent:
                     session.finishRecording(.discard)
-                    session.message = "No speech detected. Press Play to retry or skip this line."
+                    session.message = "No speech detected in \(Self.speechTimeout) seconds. Press Play to retry or choose \(session.hasTake ? "Continue" : "Skip line")."
                 case .waiting, nil:
                     break
                 }
@@ -424,7 +426,7 @@ import Combine
             return
         }
         // An early device stop is an interruption, never a cue to reopen the mic.
-        guard !stopped || audio.duration >= Double(limit) - 0.1 else {
+        guard !stopped || audio.duration >= Double(Self.limit) - 0.1 else {
             message = "Recording stopped early. Check your microphone and try again."
             return
         }
@@ -467,7 +469,7 @@ import Combine
     }
 }
 
-private struct SpeechMeter {
+@MainActor private struct SpeechMeter {
     enum Result { case waiting, finished, silent }
 
     private var noiseFloor: Float = -60
@@ -486,7 +488,7 @@ private struct SpeechMeter {
         if let lastVoice {
             // A lower release threshold keeps quiet syllables and brief pauses in the take.
             if level > threshold - 4 { self.lastVoice = time }
-            else if time - lastVoice >= 1.1 { return .finished }
+            else if time - lastVoice >= TheatreRehearsal.trailingSilence { return .finished }
         } else {
             // Require sustained energy across several 40 ms polls, not a single click.
             if level > threshold {
@@ -496,7 +498,7 @@ private struct SpeechMeter {
                 onsetSamples = max(0, onsetSamples - 2)
                 noiseFloor += (level - noiseFloor) * (level < noiseFloor ? 0.2 : 0.04)
             }
-            if !heardSpeech && time >= 10 { return .silent }
+            if !heardSpeech && time >= Double(TheatreRehearsal.speechTimeout) { return .silent }
         }
         return .waiting
     }
