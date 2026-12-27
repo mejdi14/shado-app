@@ -1,0 +1,99 @@
+{
+  "id": "cherry",
+  "title": "The Auction",
+  "play": "The Cherry Orchard",
+  "author": "Anton Chekhov",
+  "act": "Act II",
+  "roles": [
+    "Ranevskaya",
+    "Lopakhin"
+  ],
+  "readers": [
+    "Ruth Golding",
+    "Andy Minter"
+  ],
+  "sourceURL": "https://librivox.org/the-cherry-orchard-by-anton-chekhov/",
+  "sourceRange": "08:23.04–08:32.43, 08:46.88–09:34.41, 09:36.42–09:41.55, 09:47.47–10:11.32",
+  "textURL": "https://www.gutenberg.org/ebooks/7986",
+  "duration": 85.9,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 6.05,
+      "text": "That rich man Deriganov is preparing to buy your estate. They say he’ll come to the sale himself."
+    },
+    {
+      "role": 0,
+      "start": 6.05,
+      "end": 7.31,
+      "text": "Where did you hear that?"
+    },
+    {
+      "role": 1,
+      "start": 7.31,
+      "end": 9.39,
+      "text": "They say so in town."
+    },
+    {
+      "role": 1,
+      "start": 9.39,
+      "end": 17.72,
+      "text": "You must excuse my saying so, but I’ve never met such frivolous people as you before, or anybody so unbusinesslike and peculiar."
+    },
+    {
+      "role": 1,
+      "start": 17.72,
+      "end": 24.92,
+      "text": "Here I am telling you in plain language that your estate will be sold, and you don’t seem to understand."
+    },
+    {
+      "role": 0,
+      "start": 24.92,
+      "end": 27.79,
+      "text": "What are we to do? Tell us, what?"
+    },
+    {
+      "role": 1,
+      "start": 27.79,
+      "end": 43.67,
+      "text": "I tell you every day. I say the same thing every day. Both the cherry orchard and the land must be leased off for villas and at once, immediately! The auction is staring you in the face. Understand?"
+    },
+    {
+      "role": 1,
+      "start": 43.67,
+      "end": 50.44,
+      "text": "Once you do definitely make up your minds to the villas, then you’ll have as much money as you want and you’ll be saved."
+    },
+    {
+      "role": 0,
+      "start": 50.44,
+      "end": 56.92,
+      "text": "Villas and villa residents. It’s so vulgar, excuse me."
+    },
+    {
+      "role": 1,
+      "start": 56.92,
+      "end": 62.05,
+      "text": "I must cry or yell or faint. I can’t stand it! You’re too much for me!"
+    },
+    {
+      "role": 0,
+      "start": 62.05,
+      "end": 71.16,
+      "text": "No, don’t go away. Do stop. Be a dear. Please. Perhaps we’ll find some way out."
+    },
+    {
+      "role": 1,
+      "start": 71.16,
+      "end": 73.77,
+      "text": "What’s the good of trying to think?"
+    },
+    {
+      "role": 0,
+      "start": 73.77,
+      "end": 85.9,
+      "text": "Please don’t go away. It’s nicer when you’re here. I keep on waiting for something to happen, as if the house is going to collapse over our heads."
+    }
+  ]
+}
