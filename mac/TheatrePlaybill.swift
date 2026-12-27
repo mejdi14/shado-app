@@ -5,10 +5,9 @@ struct TheatrePlaybill: View {
 
     private var accent: Color {
         switch scene.id {
-        case "scandal", "cherry", "asyoulike": return .rose
+        case "scandal", "cherry", "asyoulike": return .rec
         case "stoops", "caesar", "merchant": return .warn
-        case "seagull", "tempest": return .pitch
-        default: return .violet
+        default: return .pitch
         }
     }
 

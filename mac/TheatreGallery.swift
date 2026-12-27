@@ -46,19 +46,23 @@ struct TheatreScene: Decodable, Identifiable {
 }
 
 struct TheatreArtwork: View {
+    let scene: TheatreScene?
     let image: NSImage?
 
     var body: some View {
         Group {
             if let image {
                 Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
+                    .accessibilityHidden(true)
+            } else if let scene {
+                TheatrePlaybill(scene: scene)
             } else {
                 Image(systemName: "theatermasks").font(.system(size: 48, weight: .light))
                     .foregroundStyle(.secondary)
+                    .accessibilityHidden(true)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .accessibilityHidden(true)
     }
 }
 
@@ -77,15 +81,25 @@ struct TheatreGallery: View {
     }
 
     private static let plays = [
-        Entry("earnest", "The Importance of Being Earnest"),
+        Entry("asyoulike", "As You Like It"),
+        Entry("cherry", "The Cherry Orchard"),
+        Entry("cyrano", "Cyrano de Bergerac"),
         Entry("doll", "A Doll’s House"),
-        Entry("pygmalion", "Pygmalion"),
-        Entry("windermere", "Lady Windermere’s Fan"),
-        Entry("ideal", "An Ideal Husband"),
         Entry("hamlet", "Hamlet"),
+        Entry("ideal", "An Ideal Husband"),
+        Entry("earnest", "The Importance of Being Earnest"),
+        Entry("caesar", "Julius Caesar"),
+        Entry("windermere", "Lady Windermere’s Fan"),
         Entry("macbeth", "Macbeth"),
-        Entry("romeo", "Romeo and Juliet"),
+        Entry("merchant", "The Merchant of Venice"),
+        Entry("dream", "A Midsummer Night’s Dream"),
         Entry("ado", "Much Ado About Nothing"),
+        Entry("pygmalion", "Pygmalion"),
+        Entry("romeo", "Romeo and Juliet"),
+        Entry("scandal", "The School for Scandal"),
+        Entry("seagull", "The Seagull"),
+        Entry("stoops", "She Stoops to Conquer"),
+        Entry("tempest", "The Tempest"),
         Entry("twelfth", "Twelfth Night")
     ]
 
@@ -118,12 +132,12 @@ struct TheatreGallery: View {
             if let scene, ready { open(scene) }
         } label: {
             VStack(alignment: .leading, spacing: 7) {
-                TheatreArtwork(image: entry.art)
+                TheatreArtwork(scene: scene, image: entry.art)
                     .aspectRatio(16.0 / 9, contentMode: .fit).padding(.bottom, 6)
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(scene?.title ?? entry.fallback).font(.system(size: 16, weight: .semibold))
-                        if let scene, ready { Text(scene.play).font(.system(size: 13)) }
+                        Text(scene?.play ?? entry.fallback).font(.system(size: 16, weight: .semibold))
+                        if let scene, ready { Text(scene.title).font(.system(size: 13)) }
                     }
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(minHeight: 58, alignment: .topLeading)

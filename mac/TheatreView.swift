@@ -34,7 +34,7 @@ private struct TheatreStage: View {
             let compact = space.size.height < 720
             VStack(spacing: compact ? 14 : 22) {
                 header.fixedSize(horizontal: false, vertical: true)
-                TheatreArtwork(image: rehearsal.artwork)
+                TheatreArtwork(scene: scene, image: rehearsal.artwork)
                     .frame(minHeight: 108, maxHeight: space.size.height * 0.51)
                     .layoutPriority(-1)
                 caption(compact: compact)

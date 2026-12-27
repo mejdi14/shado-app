@@ -12,7 +12,10 @@ cp mac/cmudict.dict mac/CMUDICT-LICENSE.txt mac/voice-workshop-head.jpg mac/voic
 mkdir -p "$APP/Contents/Resources/Theatre/Scenes" || exit 1
 for scene in mac/Theatre/Scenes/*(/); do
   dest="$APP/Contents/Resources/Theatre/Scenes/${scene:t}"
-  mkdir -p "$dest" && cp "$scene"/{audio.mp3,scene.png,scene.json} "$dest/" || exit 1
+  mkdir -p "$dest" && cp "$scene"/{audio.mp3,scene.json} "$dest/" || exit 1
+  if [[ -f "$scene/scene.png" ]]; then
+    cp "$scene/scene.png" "$dest/" || exit 1
+  fi
 done
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>

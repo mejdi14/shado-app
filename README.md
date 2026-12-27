@@ -39,7 +39,12 @@ On Mac Home and in the browser library, **Practice progress** shows how many cur
 
 ## Theatre (Mac app)
 
-Choose **Theatre** in the sidebar and open one of ten illustrated scenes. Select **Listen** to hear both actors, or use **Choose a role** to take either part. Playback pauses for each of your lines. If your character speaks first, you can rehearse immediately. Changing roles restarts the scene.
+Choose **Theatre** in the sidebar to browse 20 plays, each with a two-person scene. The gallery lists plays alphabetically, ignoring “A”, “An” and “The”. Ten scenes have full illustrations and ten have playbills showing the two roles.
+
+- **Shakespeare** — *As You Like It*, *Hamlet*, *Julius Caesar*, *Macbeth*, *The Merchant of Venice*, *A Midsummer Night’s Dream*, *Much Ado About Nothing*, *Romeo and Juliet*, *The Tempest* and *Twelfth Night*.
+- **Other playwrights** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
+
+Open a scene and select **Listen** to hear both actors, or use **Choose a role** to take either part. Playback pauses for each of your lines. If your character speaks first, you can rehearse immediately. Changing roles restarts the scene.
 
 - Press **Space** to play, pause or continue after your line. You can speak without recording.
 - Use **←** and **→** to move between lines and **M** to replay the original delivery.
