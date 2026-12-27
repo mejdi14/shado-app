@@ -39,17 +39,27 @@ On Mac Home and in the browser library, **Practice progress** shows how many cur
 
 ## Theatre (Mac app)
 
-Choose **Theatre** in the sidebar to browse 20 plays, each with a two-person scene. The gallery lists plays alphabetically, ignoring “A”, “An” and “The”. Ten scenes have full illustrations and ten have playbills showing the two roles.
+Choose **Theatre** in the sidebar to browse 20 plays. Every play has a two-person scene, and *Hamlet* also includes all five illustrated scenes of Act I. The gallery lists plays alphabetically, ignoring “A”, “An” and “The”.
 
 - **Shakespeare** — *As You Like It*, *Hamlet*, *Julius Caesar*, *Macbeth*, *The Merchant of Venice*, *A Midsummer Night’s Dream*, *Much Ado About Nothing*, *Romeo and Juliet*, *The Tempest* and *Twelfth Night*.
 - **Other playwrights** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
 
-Open a scene and select **Listen** to hear both actors, or use **Choose a role** to take either part. Playback pauses for each of your lines. If your character speaks first, you can rehearse immediately. Changing roles restarts the scene.
+### Hamlet
+
+Select **Listen through Act I** to play all five scenes in order (47:23, 410 cues including narration). You can also open a single scene or choose **Rich Gifts** under **Excerpt** for the short Hamlet and Ophelia exchange from Act III.
+
+Choosing a role stops continuous listening and restarts the current scene. You can play the narrator, an individual character or a group. If you play Marcellus, for example, playback pauses for his solo lines and any lines he shares with others. **Previous scene** and **Next scene** keep your role. If your character has no lines in a scene, you hear the full cast. During rehearsal, advance to the next scene yourself when you're ready.
+
+**Resume** returns to the start of the last saved Act I cue with your role or listening mode. Finishing a scene moves the bookmark to the next one. Finishing Scene V clears it. Opening **Rich Gifts** leaves the bookmark alone.
+
+### Rehearsal controls
+
+Open a scene and select **Listen** to hear the full cast, or use **Choose a role** to take a part. Playback pauses for each of your lines. If your character speaks first, you can rehearse immediately. Changing roles restarts the scene.
 
 - Press **Space** to play, pause or continue after your line. You can speak without recording.
 - Use **←** and **→** to move between lines and **M** to replay the original delivery.
 - Press **R** to start or stop recording your line, then **L** to listen back. Each take stops after 34 seconds. Recording again replaces that line’s previous take.
-- Press **Esc** to return to the gallery. Leaving a scene clears its takes. They stay on this Mac and are excluded from practice history, scores and backups.
+- Press **Esc** to go back one screen. Leaving or switching scenes clears your takes. They stay on this Mac and are excluded from practice history, scores and backups.
 
 The app bundles the dialogue, illustrations and audio for offline rehearsal. Open **Scene credits** with the information button for the play, readers, recording source, excerpt times and text source. The audio excerpts come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 

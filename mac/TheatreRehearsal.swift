@@ -5,10 +5,12 @@ import Combine
 @MainActor final class TheatreRehearsal: ObservableObject {
     enum Phase { case idle, scene, model, take, requesting, recording, finished }
 
-    let scene: TheatreScene
-    let artwork: NSImage?
+    @Published private(set) var scene: TheatreScene
+    private(set) var artwork: NSImage?
+    private(set) var cast: TheatreCast
     let limit = 34
-    @Published private(set) var role: Int?
+    @Published private(set) var part: String?
+    @Published private(set) var continuous: Bool
     @Published private(set) var index = 0
     @Published private(set) var phase: Phase = .idle
     @Published private(set) var seconds = 0
@@ -24,21 +26,89 @@ import Combine
     private var timer: Task<Void, Never>?
     private var permission: Task<Void, Never>?
 
-    init(scene: TheatreScene) {
-        self.scene = scene
-        artwork = TheatreScene.artwork(scene.id)
+    private var autoplay: Bool
+
+    init(_ selection: TheatreSelection) {
+        scene = selection.scene
+        cast = TheatreCast(selection.scene)
+        artwork = TheatreScene.artwork(selection.scene.id)
+        index = selection.line
+        part = selection.part
+        continuous = selection.continuous
+        autoplay = selection.autoplay
+        position = index == 0 ? 0 : line.start
     }
 
+    var sceneIndex: Int? { Hamlet.index(of: scene) }
+    var selectedRoles: Set<Int> { part.flatMap { cast.roles[$0] } ?? [] }
     var line: TheatreScene.Line { scene.lines[index] }
-    var myTurn: Bool { role == line.role && phase != .finished }
+    var myTurn: Bool { selectedRoles.contains(line.role) && phase != .finished }
     var hasTake: Bool { takes[index] != nil }
     var locked: Bool { phase == .requesting || phase == .recording }
     var last: Bool { index == scene.lines.count - 1 }
 
-    func choose(_ part: Int?) {
-        guard !locked, part != role else { return }
-        role = part
+    func open(enabled: Bool) {
+        guard autoplay else { return }
+        autoplay = false
+        if enabled, NSApp.isActive, !myTurn { toggle() }
+    }
+
+    func choose(_ name: String?) {
+        guard !locked, name != part else { return }
+        if let name, cast.roles[name] == nil { return }
+        part = name
+        // Rehearsal uses explicit scene changes so the learner can review the final take.
+        continuous = false
         move(to: 0)
+    }
+
+    func adjacent(_ offset: Int) -> TheatreScene? {
+        guard let sceneIndex, Hamlet.scenes.indices.contains(sceneIndex + offset) else { return nil }
+        return Hamlet.scenes[sceneIndex + offset].available
+    }
+
+    func changeScene(_ offset: Int) {
+        guard !locked, let target = adjacent(offset) else { return }
+        let playing = continuous && phase == .scene
+        switchTo(target)
+        if playing { toggle() }
+    }
+
+    private func switchTo(_ target: TheatreScene) {
+        leave()
+        index = 0
+        position = 0
+        scene = target
+        cast = TheatreCast(target)
+        artwork = TheatreScene.artwork(target.id)
+        savePosition()
+        announcePracticeStatus("\(target.act). \(target.title)")
+    }
+
+    private func savePosition() {
+        guard sceneIndex != nil else { return }
+        Hamlet.remember(scene, line: index, part: part, continuous: continuous)
+    }
+
+    private func complete() {
+        index = scene.lines.count - 1
+        if let next = adjacent(1) {
+            if continuous {
+                switchTo(next)
+                if NSApp.isActive { toggle() }
+                return
+            }
+            Hamlet.remember(next, line: 0, part: part, continuous: false)
+        } else if let sceneIndex {
+            if sceneIndex == Hamlet.scenes.indices.last {
+                Hamlet.clearResume()
+            } else {
+                continuous = false
+                message = "The next scene is unavailable. Return to Hamlet to choose another scene."
+            }
+        }
+        phase = .finished
+        announcePracticeStatus(continuous ? "Act I complete." : "Scene complete.")
     }
 
     func move(to target: Int) {
@@ -46,6 +116,7 @@ import Combine
         stopAudio()
         index = target
         position = target == 0 ? 0 : line.start
+        savePosition()
     }
 
     func toggle() {
@@ -55,17 +126,21 @@ import Combine
             stopAudio()
             return
         case .finished:
-            move(to: 0)
+            if continuous, let first = Hamlet.scenes.first?.available { switchTo(first) }
+            else { move(to: 0) }
             if myTurn { return }
         case .idle:
             if myTurn {
-                guard !last else { phase = .finished; return }
+                guard !last else { complete(); return }
                 move(to: index + 1)
                 if myTurn { return }
             }
         default: return
         }
-        let cue = scene.lines.indices.dropFirst(index).first { scene.lines[$0].role == role }
+        let roles = selectedRoles
+        let cue = roles.isEmpty ? nil : scene.lines.indices.dropFirst(index).first {
+            roles.contains(scene.lines[$0].role)
+        }
         play(from: position, until: cue.map { scene.lines[$0].start }, nextCue: cue, model: false)
     }
 
@@ -110,19 +185,22 @@ import Combine
             playbackID = id
             engine = output
             phase = model ? .model : .scene
+            savePosition()
             node.scheduleSegment(file, startingFrame: first, frameCount: count, at: nil,
                                  completionCallbackType: .dataPlayedBack) { [weak self] _ in
                 Task { @MainActor in
                     guard let self, self.playbackID == id else { return }
+                    guard self.engine?.isRunning == true else {
+                        self.interrupt()
+                        return
+                    }
                     self.stopAudio()
                     if model { return }
                     if let nextCue {
                         self.move(to: nextCue)
                         announcePracticeStatus("Your line as \(self.scene.roles[self.line.role]). \(self.line.text)")
                     } else {
-                        self.index = self.scene.lines.count - 1
-                        self.phase = .finished
-                        announcePracticeStatus("Scene complete.")
+                        self.complete()
                     }
                 }
             }
@@ -141,6 +219,7 @@ import Combine
                 while session.index + 1 < boundary,
                       session.scene.lines[session.index + 1].start <= session.position {
                     session.index += 1
+                    session.savePosition()
                 }
             }
         } catch {
@@ -177,6 +256,7 @@ import Combine
         if phase == .recording { finishRecording(); return }
         guard phase == .idle, myTurn else { return }
         stopAudio()
+        savePosition()
         phase = .requesting
         permission = Task { [weak self] in
             do {

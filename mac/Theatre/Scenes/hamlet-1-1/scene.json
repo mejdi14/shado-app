@@ -1,0 +1,567 @@
+{
+  "id": "hamlet-1-1",
+  "title": "The Midnight Watch",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Horatio",
+    "Marcellus",
+    "Bernardo",
+    "Francisco",
+    "Narrator"
+  ],
+  "readers": [
+    "Robert Hoffman",
+    "Kristingj",
+    "Ernst Pattynama",
+    "Martin Geeson",
+    "Cynthia Moyer"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:56.16–00:11:14.19",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.1.1.html",
+  "duration": 558.03,
+  "lines": [
+    {
+      "role": 4,
+      "start": 0.0,
+      "end": 12.13,
+      "text": "Act I. Scene I. Elsinore. A platform before the castle. Francisco at his post. Enter to him Bernardo."
+    },
+    {
+      "role": 2,
+      "start": 12.13,
+      "end": 13.26,
+      "text": "Who's there?"
+    },
+    {
+      "role": 3,
+      "start": 13.26,
+      "end": 18.53,
+      "text": "Nay, answer me: stand, and unfold yourself."
+    },
+    {
+      "role": 2,
+      "start": 18.53,
+      "end": 19.98,
+      "text": "Long live the king!"
+    },
+    {
+      "role": 3,
+      "start": 19.98,
+      "end": 21.28,
+      "text": "Bernardo?"
+    },
+    {
+      "role": 2,
+      "start": 21.28,
+      "end": 22.06,
+      "text": "He."
+    },
+    {
+      "role": 3,
+      "start": 22.06,
+      "end": 25.53,
+      "text": "You come most carefully upon your hour."
+    },
+    {
+      "role": 2,
+      "start": 25.53,
+      "end": 29.03,
+      "text": "'Tis now struck twelve; get thee to bed, Francisco."
+    },
+    {
+      "role": 3,
+      "start": 29.03,
+      "end": 37.31,
+      "text": "For this relief much thanks: 'tis bitter cold, and I am sick at heart."
+    },
+    {
+      "role": 2,
+      "start": 37.31,
+      "end": 38.95,
+      "text": "Have you had quiet guard?"
+    },
+    {
+      "role": 3,
+      "start": 38.95,
+      "end": 41.37,
+      "text": "Not a mouse stirring."
+    },
+    {
+      "role": 2,
+      "start": 41.37,
+      "end": 47.93,
+      "text": "Well, good night. If you do meet Horatio and Marcellus, the rivals of my watch, bid them make haste."
+    },
+    {
+      "role": 3,
+      "start": 47.93,
+      "end": 52.24,
+      "text": "I think I hear them. Stand, ho! Who's there?"
+    },
+    {
+      "role": 4,
+      "start": 52.24,
+      "end": 55.07,
+      "text": "Enter Horatio and Marcellus."
+    },
+    {
+      "role": 0,
+      "start": 55.07,
+      "end": 56.7,
+      "text": "Friends to this ground."
+    },
+    {
+      "role": 1,
+      "start": 56.7,
+      "end": 58.71,
+      "text": "And liegemen to the Dane."
+    },
+    {
+      "role": 3,
+      "start": 58.71,
+      "end": 60.48,
+      "text": "Give you good night."
+    },
+    {
+      "role": 1,
+      "start": 60.48,
+      "end": 64.59,
+      "text": "O, farewell, honest soldier: who hath relieved you?"
+    },
+    {
+      "role": 3,
+      "start": 64.59,
+      "end": 69.08,
+      "text": "Bernardo has my place. Give you good night."
+    },
+    {
+      "role": 4,
+      "start": 69.08,
+      "end": 70.01,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 70.01,
+      "end": 72.2,
+      "text": "Holla! Bernardo!"
+    },
+    {
+      "role": 2,
+      "start": 72.2,
+      "end": 74.65,
+      "text": "Say, what, is Horatio there?"
+    },
+    {
+      "role": 0,
+      "start": 74.65,
+      "end": 75.84,
+      "text": "A piece of him."
+    },
+    {
+      "role": 2,
+      "start": 75.84,
+      "end": 79.01,
+      "text": "Welcome, Horatio: welcome, good Marcellus."
+    },
+    {
+      "role": 1,
+      "start": 79.01,
+      "end": 82.13,
+      "text": "What, has this thing appear'd again to-night?"
+    },
+    {
+      "role": 2,
+      "start": 82.13,
+      "end": 83.72,
+      "text": "I have seen nothing."
+    },
+    {
+      "role": 1,
+      "start": 83.72,
+      "end": 92.96,
+      "text": "Horatio says 'tis but our fantasy, and will not let belief take hold of him touching this dreaded sight, twice seen of us:"
+    },
+    {
+      "role": 1,
+      "start": 92.96,
+      "end": 102.9,
+      "text": "therefore I have entreated him along with us to watch the minutes of this night; that if again this apparition come, he may approve our eyes and speak to it."
+    },
+    {
+      "role": 0,
+      "start": 102.9,
+      "end": 105.07,
+      "text": "Tush, tush, 'twill not appear."
+    },
+    {
+      "role": 2,
+      "start": 105.07,
+      "end": 113.91,
+      "text": "Sit down awhile; and let us once again assail your ears, that are so fortified against our story what we have two nights seen."
+    },
+    {
+      "role": 0,
+      "start": 113.91,
+      "end": 118.49,
+      "text": "Well, sit we down, and let us hear Bernardo speak of this."
+    },
+    {
+      "role": 2,
+      "start": 118.49,
+      "end": 130.96,
+      "text": "Last night of all, when yond same star that's westward from the pole had made his course to illume that part of heaven where now it burns, Marcellus and myself, the bell then beating one—"
+    },
+    {
+      "role": 4,
+      "start": 130.96,
+      "end": 132.42,
+      "text": "Enter Ghost."
+    },
+    {
+      "role": 1,
+      "start": 132.42,
+      "end": 136.61,
+      "text": "Peace, break thee off; look, where it comes again!"
+    },
+    {
+      "role": 2,
+      "start": 136.61,
+      "end": 139.97,
+      "text": "In the same figure, like the king that's dead."
+    },
+    {
+      "role": 1,
+      "start": 139.97,
+      "end": 143.34,
+      "text": "Thou art a scholar; speak to it, Horatio."
+    },
+    {
+      "role": 2,
+      "start": 143.34,
+      "end": 146.71,
+      "text": "Looks it not like the king? Mark it, Horatio."
+    },
+    {
+      "role": 0,
+      "start": 146.71,
+      "end": 150.87,
+      "text": "Most like: it harrows me with fear and wonder."
+    },
+    {
+      "role": 2,
+      "start": 150.87,
+      "end": 152.37,
+      "text": "It would be spoke to."
+    },
+    {
+      "role": 1,
+      "start": 152.37,
+      "end": 154.16,
+      "text": "Question it, Horatio."
+    },
+    {
+      "role": 0,
+      "start": 154.16,
+      "end": 167.83,
+      "text": "What art thou that usurp'st this time of night, together with that fair and warlike form in which the majesty of buried Denmark did sometimes march? By heaven I charge thee, speak!"
+    },
+    {
+      "role": 1,
+      "start": 167.83,
+      "end": 169.08,
+      "text": "It is offended."
+    },
+    {
+      "role": 2,
+      "start": 169.08,
+      "end": 171.25,
+      "text": "See, it stalks away!"
+    },
+    {
+      "role": 0,
+      "start": 171.25,
+      "end": 175.96,
+      "text": "Stay! Speak, speak! I charge thee, speak!"
+    },
+    {
+      "role": 4,
+      "start": 175.96,
+      "end": 177.65,
+      "text": "Exit Ghost."
+    },
+    {
+      "role": 1,
+      "start": 177.65,
+      "end": 179.83,
+      "text": "'Tis gone, and will not answer."
+    },
+    {
+      "role": 2,
+      "start": 179.83,
+      "end": 187.72,
+      "text": "How now, Horatio! You tremble and look pale: is not this something more than fantasy? What think you on't?"
+    },
+    {
+      "role": 0,
+      "start": 187.72,
+      "end": 195.4,
+      "text": "Before my God, I might not this believe without the sensible and true avouch of mine own eyes."
+    },
+    {
+      "role": 1,
+      "start": 195.4,
+      "end": 197.36,
+      "text": "Is it not like the king?"
+    },
+    {
+      "role": 0,
+      "start": 197.36,
+      "end": 214.41,
+      "text": "As thou art to thyself: such was the very armour he had on when he the ambitious Norway combated; so frown'd he once, when, in an angry parle, he smote the sledded Polacks on the ice. 'Tis strange."
+    },
+    {
+      "role": 1,
+      "start": 214.41,
+      "end": 221.64,
+      "text": "Thus twice before, and jump at this dead hour, with martial stalk hath he gone by our watch."
+    },
+    {
+      "role": 0,
+      "start": 221.64,
+      "end": 232.85,
+      "text": "In what particular thought to work I know not; but in the gross and scope of my opinion, this bodes some strange eruption to our state."
+    },
+    {
+      "role": 1,
+      "start": 232.85,
+      "end": 242.68,
+      "text": "Good now, sit down, and tell me, he that knows, why this same strict and most observant watch so nightly toils the subject of the land,"
+    },
+    {
+      "role": 1,
+      "start": 242.68,
+      "end": 255.74,
+      "text": "and why such daily cast of brazen cannon, and foreign mart for implements of war; why such impress of shipwrights, whose sore task does not divide the Sunday from the week;"
+    },
+    {
+      "role": 1,
+      "start": 255.74,
+      "end": 264.44,
+      "text": "what might be toward, that this sweaty haste doth make the night joint-labourer with the day: who is't that can inform me?"
+    },
+    {
+      "role": 0,
+      "start": 264.44,
+      "end": 276.46,
+      "text": "That can I; at least, the whisper goes so. Our last king, whose image even but now appear'd to us, was, as you know, by Fortinbras of Norway,"
+    },
+    {
+      "role": 0,
+      "start": 276.46,
+      "end": 286.47,
+      "text": "thereto prick'd on by a most emulate pride, dared to the combat; in which our valiant Hamlet—for so this side of our known world esteem'd him—"
+    },
+    {
+      "role": 0,
+      "start": 286.47,
+      "end": 299.39,
+      "text": "did slay this Fortinbras; who by a seal'd compact, well ratified by law and heraldry, did forfeit, with his life, all those his lands which he stood seized of, to the conqueror:"
+    },
+    {
+      "role": 0,
+      "start": 299.39,
+      "end": 307.65,
+      "text": "against the which, a moiety competent was gaged by our king; which had return'd to the inheritance of Fortinbras, had he been vanquisher;"
+    },
+    {
+      "role": 0,
+      "start": 307.65,
+      "end": 318.31,
+      "text": "as, by the same covenant, and carriage of the article design'd, his fell to Hamlet. Now, sir, young Fortinbras, of unimproved mettle hot and full,"
+    },
+    {
+      "role": 0,
+      "start": 318.31,
+      "end": 329.6,
+      "text": "hath in the skirts of Norway here and there shark'd up a list of lawless resolutes, for food and diet, to some enterprise that hath a stomach in't; which is no other—"
+    },
+    {
+      "role": 0,
+      "start": 329.6,
+      "end": 339.76,
+      "text": "as it doth well appear unto our state—but to recover of us, by strong hand and terms compulsatory, those foresaid lands so by his father lost:"
+    },
+    {
+      "role": 0,
+      "start": 339.76,
+      "end": 349.51,
+      "text": "and this, I take it, is the main motive of our preparations, the source of this our watch and the chief head of this post-haste and romage in the land."
+    },
+    {
+      "role": 2,
+      "start": 349.51,
+      "end": 360.78,
+      "text": "I think it be no other but e'en so: well may it sort that this portentous figure comes armed through our watch; so like the king that was and is the question of these wars."
+    },
+    {
+      "role": 0,
+      "start": 360.78,
+      "end": 370.09,
+      "text": "A mote it is to trouble the mind's eye. In the most high and palmy state of Rome, a little ere the mightiest Julius fell,"
+    },
+    {
+      "role": 0,
+      "start": 370.09,
+      "end": 382.39,
+      "text": "the graves stood tenantless and the sheeted dead did squeak and gibber in the Roman streets: as stars with trains of fire and dews of blood, disasters in the sun;"
+    },
+    {
+      "role": 0,
+      "start": 382.39,
+      "end": 392.53,
+      "text": "and the moist star upon whose influence Neptune's empire stands was sick almost to doomsday with eclipse: and even the like precurse of fierce events,"
+    },
+    {
+      "role": 0,
+      "start": 392.53,
+      "end": 405.0,
+      "text": "as harbingers preceding still the fates and prologue to the omen coming on, have heaven and earth together demonstrated unto our climatures and countrymen. But soft, behold! Lo, where it comes again!"
+    },
+    {
+      "role": 4,
+      "start": 405.0,
+      "end": 407.13,
+      "text": "Re-enter Ghost."
+    },
+    {
+      "role": 0,
+      "start": 407.13,
+      "end": 421.78,
+      "text": "I'll cross it, though it blast me. Stay, illusion! If thou hast any sound, or use of voice, speak to me: if there be any good thing to be done, that may to thee do ease and grace to me, speak to me:"
+    },
+    {
+      "role": 4,
+      "start": 421.78,
+      "end": 423.68,
+      "text": "Cock crows."
+    },
+    {
+      "role": 0,
+      "start": 423.68,
+      "end": 429.88,
+      "text": "If thou art privy to thy country's fate, which, happily, foreknowing may avoid, O, speak!"
+    },
+    {
+      "role": 0,
+      "start": 429.88,
+      "end": 443.67,
+      "text": "Or if thou hast uphoarded in thy life extorted treasure in the womb of earth, for which, they say, you spirits oft walk in death, speak of it: stay, and speak! Stop it, Marcellus."
+    },
+    {
+      "role": 1,
+      "start": 443.67,
+      "end": 446.25,
+      "text": "Shall I strike at it with my partisan?"
+    },
+    {
+      "role": 0,
+      "start": 446.25,
+      "end": 448.43,
+      "text": "Do, if it will not stand."
+    },
+    {
+      "role": 2,
+      "start": 448.43,
+      "end": 449.38,
+      "text": "'Tis here!"
+    },
+    {
+      "role": 0,
+      "start": 449.38,
+      "end": 450.63,
+      "text": "'Tis here!"
+    },
+    {
+      "role": 1,
+      "start": 450.63,
+      "end": 451.76,
+      "text": "'Tis gone!"
+    },
+    {
+      "role": 4,
+      "start": 451.76,
+      "end": 453.4,
+      "text": "Exit Ghost."
+    },
+    {
+      "role": 1,
+      "start": 453.4,
+      "end": 465.28,
+      "text": "We do it wrong, being so majestical, to offer it the show of violence; for it is, as the air, invulnerable, and our vain blows malicious mockery."
+    },
+    {
+      "role": 2,
+      "start": 465.28,
+      "end": 467.8,
+      "text": "It was about to speak, when the cock crew."
+    },
+    {
+      "role": 0,
+      "start": 467.8,
+      "end": 481.12,
+      "text": "And then it started like a guilty thing upon a fearful summons. I have heard, the cock, that is the trumpet to the morn, doth with his lofty and shrill-sounding throat awake the god of day;"
+    },
+    {
+      "role": 0,
+      "start": 481.12,
+      "end": 494.59,
+      "text": "and, at his warning, whether in sea or fire, in earth or air, the extravagant and erring spirit hies to his confine: and of the truth herein this present object made probation."
+    },
+    {
+      "role": 1,
+      "start": 494.59,
+      "end": 506.47,
+      "text": "It faded on the crowing of the cock. Some say that ever 'gainst that season comes wherein our Saviour's birth is celebrated, the bird of dawning singeth all night long:"
+    },
+    {
+      "role": 1,
+      "start": 506.47,
+      "end": 521.45,
+      "text": "and then, they say, no spirit dares stir abroad; the nights are wholesome; then no planets strike, no fairy takes, nor witch hath power to charm, so hallow'd and so gracious is the time."
+    },
+    {
+      "role": 0,
+      "start": 521.45,
+      "end": 533.47,
+      "text": "So have I heard and do in part believe it. But, look, the morn, in russet mantle clad, walks o'er the dew of yon high eastward hill: break we our watch up;"
+    },
+    {
+      "role": 0,
+      "start": 533.47,
+      "end": 544.03,
+      "text": "and by my advice, let us impart what we have seen to-night unto young Hamlet; for, upon my life, this spirit, dumb to us, will speak to him."
+    },
+    {
+      "role": 0,
+      "start": 544.03,
+      "end": 549.91,
+      "text": "Do you consent we shall acquaint him with it, as needful in our loves, fitting our duty?"
+    },
+    {
+      "role": 1,
+      "start": 549.91,
+      "end": 556.54,
+      "text": "Let's do't, I pray; and I this morning know where we shall find him most conveniently."
+    },
+    {
+      "role": 4,
+      "start": 556.54,
+      "end": 558.03,
+      "text": "Exeunt."
+    }
+  ]
+}

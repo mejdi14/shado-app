@@ -1,0 +1,765 @@
+{
+  "id": "hamlet-1-2",
+  "title": "A Son in Mourning",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Claudius",
+    "Hamlet",
+    "Horatio",
+    "Gertrude",
+    "Laertes",
+    "Polonius",
+    "Marcellus",
+    "Marcellus & Bernardo",
+    "Cornelius & Voltimand",
+    "Horatio, Marcellus & Bernardo",
+    "Narrator"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Arielle Lipshaw",
+    "Robert Hoffman",
+    "Amy Gramour",
+    "Nathanial W.C. Higgins",
+    "Algy Pug",
+    "Kristingj",
+    "Kristingj & Ernst Pattynama",
+    "Martin Geeson & David Lawrence",
+    "Robert Hoffman & Kristingj & Ernst Pattynama",
+    "Cynthia Moyer"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:11:14.19–00:25:23.28",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.1.2.html",
+  "duration": 849.09,
+  "lines": [
+    {
+      "role": 10,
+      "start": 0.0,
+      "end": 15.31,
+      "text": "Scene II. A room of state in the castle. Enter King Claudius, Queen Gertrude, Hamlet, Polonius, Laertes, Voltimand, Cornelius, Lords, and Attendants."
+    },
+    {
+      "role": 0,
+      "start": 15.31,
+      "end": 28.47,
+      "text": "Though yet of Hamlet our dear brother's death the memory be green, and that it us befitted to bear our hearts in grief and our whole kingdom to be contracted in one brow of woe,"
+    },
+    {
+      "role": 0,
+      "start": 28.47,
+      "end": 38.59,
+      "text": "yet so far hath discretion fought with nature that we with wisest sorrow think on him, together with remembrance of ourselves."
+    },
+    {
+      "role": 0,
+      "start": 38.59,
+      "end": 51.31,
+      "text": "Therefore our sometime sister, now our queen, the imperial jointress to this warlike state, have we, as 'twere with a defeated joy—"
+    },
+    {
+      "role": 0,
+      "start": 51.31,
+      "end": 63.24,
+      "text": "with an auspicious and a dropping eye, with mirth in funeral and with dirge in marriage, in equal scale weighing delight and dole—taken to wife:"
+    },
+    {
+      "role": 0,
+      "start": 63.24,
+      "end": 71.9,
+      "text": "nor have we herein barr'd your better wisdoms, which have freely gone with this affair along. For all, our thanks."
+    },
+    {
+      "role": 0,
+      "start": 71.9,
+      "end": 87.9,
+      "text": "Now follows, that you know, young Fortinbras, holding a weak supposal of our worth, or thinking by our late dear brother's death our state to be disjoint and out of frame, colleagued with the dream of his advantage,"
+    },
+    {
+      "role": 0,
+      "start": 87.9,
+      "end": 99.76,
+      "text": "he hath not fail'd to pester us with message, importing the surrender of those lands lost by his father, with all bonds of law, to our most valiant brother."
+    },
+    {
+      "role": 0,
+      "start": 99.76,
+      "end": 109.58,
+      "text": "So much for him. Now for ourself and for this time of meeting: thus much the business is: we have here writ to Norway,"
+    },
+    {
+      "role": 0,
+      "start": 109.58,
+      "end": 119.06,
+      "text": "uncle of young Fortinbras—who, impotent and bed-rid, scarcely hears of this his nephew's purpose—to suppress his further gait herein;"
+    },
+    {
+      "role": 0,
+      "start": 119.06,
+      "end": 133.93,
+      "text": "in that the levies, the lists and full proportions, are all made out of his subject: and we here dispatch you, good Cornelius, and you, Voltimand, for bearers of this greeting to old Norway;"
+    },
+    {
+      "role": 0,
+      "start": 133.93,
+      "end": 145.8,
+      "text": "giving to you no further personal power to business with the king, more than the scope of these delated articles allow. Farewell, and let your haste commend your duty."
+    },
+    {
+      "role": 8,
+      "start": 145.8,
+      "end": 149.84,
+      "text": "In that and all things will we show our duty."
+    },
+    {
+      "role": 0,
+      "start": 149.84,
+      "end": 152.95,
+      "text": "We doubt it nothing: heartily farewell."
+    },
+    {
+      "role": 10,
+      "start": 152.95,
+      "end": 156.07,
+      "text": "Exeunt Voltimand and Cornelius."
+    },
+    {
+      "role": 0,
+      "start": 156.07,
+      "end": 167.78,
+      "text": "And now, Laertes, what's the news with you? You told us of some suit; what is't, Laertes? You cannot speak of reason to the Dane, and loose your voice:"
+    },
+    {
+      "role": 0,
+      "start": 167.78,
+      "end": 184.39,
+      "text": "what wouldst thou beg, Laertes, that shall not be my offer, not thy asking? The head is not more native to the heart, the hand more instrumental to the mouth, than is the throne of Denmark to thy father. What wouldst thou have, Laertes?"
+    },
+    {
+      "role": 4,
+      "start": 184.39,
+      "end": 192.73,
+      "text": "My dread lord, your leave and favour to return to France; from whence though willingly I came to Denmark, to show my duty in your coronation,"
+    },
+    {
+      "role": 4,
+      "start": 192.73,
+      "end": 201.1,
+      "text": "yet now, I must confess, that duty done, my thoughts and wishes bend again toward France and bow them to your gracious leave and pardon."
+    },
+    {
+      "role": 0,
+      "start": 201.1,
+      "end": 204.77,
+      "text": "Have you your father's leave? What says Polonius?"
+    },
+    {
+      "role": 5,
+      "start": 204.77,
+      "end": 220.06,
+      "text": "He hath, my lord, wrung from me my slow leave by laboursome petition, and at last upon his will I seal'd my hard consent: I do beseech you, give him leave to go."
+    },
+    {
+      "role": 0,
+      "start": 220.06,
+      "end": 232.84,
+      "text": "Take thy fair hour, Laertes; time be thine, and thy best graces spend it at thy will! But now, my cousin Hamlet, and my son—"
+    },
+    {
+      "role": 10,
+      "start": 232.84,
+      "end": 233.91,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 233.91,
+      "end": 237.12,
+      "text": "A little more than kin, and less than kind."
+    },
+    {
+      "role": 0,
+      "start": 237.12,
+      "end": 240.69,
+      "text": "How is it that the clouds still hang on you?"
+    },
+    {
+      "role": 1,
+      "start": 240.69,
+      "end": 243.67,
+      "text": "Not so, my lord; I am too much i' the sun."
+    },
+    {
+      "role": 3,
+      "start": 243.67,
+      "end": 249.59,
+      "text": "Good Hamlet, cast thy nighted colour off, and let thine eye look like a friend on Denmark."
+    },
+    {
+      "role": 3,
+      "start": 249.59,
+      "end": 262.11,
+      "text": "Do not for ever with thy vailed lids seek for thy noble father in the dust: thou know'st 'tis common; all that lives must die, passing through nature to eternity."
+    },
+    {
+      "role": 1,
+      "start": 262.11,
+      "end": 264.71,
+      "text": "Ay, madam, it is common."
+    },
+    {
+      "role": 3,
+      "start": 264.71,
+      "end": 267.99,
+      "text": "If it be, why seems it so particular with thee?"
+    },
+    {
+      "role": 1,
+      "start": 267.99,
+      "end": 282.58,
+      "text": "Seems, madam! Nay it is; I know not 'seems.' 'Tis not alone my inky cloak, good mother, nor customary suits of solemn black, nor windy suspiration of forced breath, no,"
+    },
+    {
+      "role": 1,
+      "start": 282.58,
+      "end": 293.22,
+      "text": "nor the fruitful river in the eye, nor the dejected 'havior of the visage, together with all forms, moods, shapes of grief, that can denote me truly:"
+    },
+    {
+      "role": 1,
+      "start": 293.22,
+      "end": 303.89,
+      "text": "these indeed seem, for they are actions that a man might play: but I have that within which passeth show; these but the trappings and the suits of woe."
+    },
+    {
+      "role": 0,
+      "start": 303.89,
+      "end": 315.19,
+      "text": "'Tis sweet and commendable in your nature, Hamlet, to give these mourning duties to your father: but, you must know, your father lost a father;"
+    },
+    {
+      "role": 0,
+      "start": 315.19,
+      "end": 331.18,
+      "text": "that father lost, lost his, and the survivor bound in filial obligation for some term to do obsequious sorrow: but to persever in obstinate condolement is a course of impious stubbornness;"
+    },
+    {
+      "role": 0,
+      "start": 331.18,
+      "end": 343.35,
+      "text": "'tis unmanly grief; it shows a will most incorrect to heaven, a heart unfortified, a mind impatient, an understanding simple and unschool'd:"
+    },
+    {
+      "role": 0,
+      "start": 343.35,
+      "end": 356.41,
+      "text": "for what we know must be and is as common as any the most vulgar thing to sense, why should we in our peevish opposition take it to heart? Fie! 'tis a fault to heaven,"
+    },
+    {
+      "role": 0,
+      "start": 356.41,
+      "end": 371.31,
+      "text": "a fault against the dead, a fault to nature, to reason most absurd: whose common theme is death of fathers, and who still hath cried, from the first corse till he that died to-day, 'This must be so.'"
+    },
+    {
+      "role": 0,
+      "start": 371.31,
+      "end": 385.19,
+      "text": "We pray you, throw to earth this unprevailing woe, and think of us as of a father: for let the world take note, you are the most immediate to our throne;"
+    },
+    {
+      "role": 0,
+      "start": 385.19,
+      "end": 399.38,
+      "text": "and with no less nobility of love than that which dearest father bears his son, do I impart toward you. For your intent in going back to school in Wittenberg, it is most retrograde to our desire:"
+    },
+    {
+      "role": 0,
+      "start": 399.38,
+      "end": 409.9,
+      "text": "and we beseech you, bend you to remain here, in the cheer and comfort of our eye, our chiefest courtier, cousin, and our son."
+    },
+    {
+      "role": 3,
+      "start": 409.9,
+      "end": 416.83,
+      "text": "Let not thy mother lose her prayers, Hamlet: I pray thee, stay with us; go not to Wittenberg."
+    },
+    {
+      "role": 1,
+      "start": 416.83,
+      "end": 419.7,
+      "text": "I shall in all my best obey you, madam."
+    },
+    {
+      "role": 0,
+      "start": 419.7,
+      "end": 432.15,
+      "text": "Why, 'tis a loving and a fair reply: be as ourself in Denmark. Madam, come; this gentle and unforced accord of Hamlet sits smiling to my heart:"
+    },
+    {
+      "role": 0,
+      "start": 432.15,
+      "end": 447.09,
+      "text": "in grace whereof, no jocund health that Denmark drinks to-day, but the great cannon to the clouds shall tell, and the king's rouse the heavens all bruit again, re-speaking earthly thunder. Come away."
+    },
+    {
+      "role": 10,
+      "start": 447.09,
+      "end": 449.55,
+      "text": "Exeunt all but Hamlet."
+    },
+    {
+      "role": 1,
+      "start": 449.55,
+      "end": 463.48,
+      "text": "O, that this too too solid flesh would melt thaw and resolve itself into a dew! Or that the Everlasting had not fix'd his canon 'gainst self-slaughter! O God!"
+    },
+    {
+      "role": 1,
+      "start": 463.48,
+      "end": 476.57,
+      "text": "God! How weary, stale, flat and unprofitable, seem to me all the uses of this world! Fie on't! Ah fie! 'tis an unweeded garden, that grows to seed;"
+    },
+    {
+      "role": 1,
+      "start": 476.57,
+      "end": 488.28,
+      "text": "things rank and gross in nature possess it merely. That it should come to this! But two months dead: nay, not so much, not two: so excellent a king;"
+    },
+    {
+      "role": 1,
+      "start": 488.28,
+      "end": 501.11,
+      "text": "that was, to this, Hyperion to a satyr; so loving to my mother that he might not beteem the winds of heaven visit her face too roughly. Heaven and earth! Must I remember?"
+    },
+    {
+      "role": 1,
+      "start": 501.11,
+      "end": 513.05,
+      "text": "why, she would hang on him, as if increase of appetite had grown by what it fed on: and yet, within a month—let me not think on't—Frailty, thy name is woman!—"
+    },
+    {
+      "role": 1,
+      "start": 513.05,
+      "end": 523.9,
+      "text": "a little month, or ere those shoes were old with which she follow'd my poor father's body, like Niobe, all tears—why she, even she—O, God!"
+    },
+    {
+      "role": 1,
+      "start": 523.9,
+      "end": 535.86,
+      "text": "a beast, that wants discourse of reason, would have mourn'd longer—married with my uncle, my father's brother, but no more like my father than I to Hercules:"
+    },
+    {
+      "role": 1,
+      "start": 535.86,
+      "end": 546.34,
+      "text": "within a month: ere yet the salt of most unrighteous tears had left the flushing in her galled eyes, she married. O, most wicked speed,"
+    },
+    {
+      "role": 1,
+      "start": 546.34,
+      "end": 558.68,
+      "text": "to post with such dexterity to incestuous sheets! It is not nor it cannot come to good: but break, my heart; for I must hold my tongue."
+    },
+    {
+      "role": 10,
+      "start": 558.68,
+      "end": 563.5,
+      "text": "Enter Horatio, Marcellus, and Bernardo."
+    },
+    {
+      "role": 2,
+      "start": 563.5,
+      "end": 565.32,
+      "text": "Hail to your lordship!"
+    },
+    {
+      "role": 1,
+      "start": 565.32,
+      "end": 570.6,
+      "text": "I am glad to see you well: Horatio—or I do forget myself."
+    },
+    {
+      "role": 2,
+      "start": 570.6,
+      "end": 574.05,
+      "text": "The same, my lord, and your poor servant ever."
+    },
+    {
+      "role": 1,
+      "start": 574.05,
+      "end": 581.0,
+      "text": "Sir, my good friend; I'll change that name with you: and what make you from Wittenberg, Horatio? Marcellus?"
+    },
+    {
+      "role": 6,
+      "start": 581.0,
+      "end": 582.34,
+      "text": "My good lord—"
+    },
+    {
+      "role": 1,
+      "start": 582.34,
+      "end": 588.67,
+      "text": "I am very glad to see you. Good even, sir. But what, in faith, make you from Wittenberg?"
+    },
+    {
+      "role": 2,
+      "start": 588.67,
+      "end": 591.18,
+      "text": "A truant disposition, good my lord."
+    },
+    {
+      "role": 1,
+      "start": 591.18,
+      "end": 605.18,
+      "text": "I would not hear your enemy say so, nor shall you do mine ear that violence, to make it truster of your own report against yourself: I know you are no truant. But what is your affair in Elsinore? We'll teach you to drink deep ere you depart."
+    },
+    {
+      "role": 2,
+      "start": 605.18,
+      "end": 608.24,
+      "text": "My lord, I came to see your father's funeral."
+    },
+    {
+      "role": 1,
+      "start": 608.24,
+      "end": 614.01,
+      "text": "I pray thee, do not mock me, fellow-student; I think it was to see my mother's wedding."
+    },
+    {
+      "role": 2,
+      "start": 614.01,
+      "end": 617.21,
+      "text": "Indeed, my lord, it follow'd hard upon."
+    },
+    {
+      "role": 1,
+      "start": 617.21,
+      "end": 633.18,
+      "text": "Thrift, thrift, Horatio! The funeral baked meats did coldly furnish forth the marriage tables. Would I had met my dearest foe in heaven or ever I had seen that day, Horatio! My father!—methinks I see my father."
+    },
+    {
+      "role": 2,
+      "start": 633.18,
+      "end": 634.51,
+      "text": "Where, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 634.51,
+      "end": 637.07,
+      "text": "In my mind's eye, Horatio."
+    },
+    {
+      "role": 2,
+      "start": 637.07,
+      "end": 640.28,
+      "text": "I saw him once; he was a goodly king."
+    },
+    {
+      "role": 1,
+      "start": 640.28,
+      "end": 646.36,
+      "text": "He was a man, take him for all in all, I shall not look upon his like again."
+    },
+    {
+      "role": 2,
+      "start": 646.36,
+      "end": 649.92,
+      "text": "My lord, I think I saw him yesternight."
+    },
+    {
+      "role": 1,
+      "start": 649.92,
+      "end": 651.3,
+      "text": "Saw? Who?"
+    },
+    {
+      "role": 2,
+      "start": 651.3,
+      "end": 653.55,
+      "text": "My lord, the king your father."
+    },
+    {
+      "role": 1,
+      "start": 653.55,
+      "end": 655.24,
+      "text": "The king my father!"
+    },
+    {
+      "role": 2,
+      "start": 655.24,
+      "end": 662.99,
+      "text": "Season your admiration for awhile with an attent ear, till I may deliver, upon the witness of these gentlemen, this marvel to you."
+    },
+    {
+      "role": 1,
+      "start": 662.99,
+      "end": 665.02,
+      "text": "For God's love, let me hear."
+    },
+    {
+      "role": 2,
+      "start": 665.02,
+      "end": 673.96,
+      "text": "Two nights together had these gentlemen, Marcellus and Bernardo, on their watch, in the dead vast and middle of the night, been thus encounter'd."
+    },
+    {
+      "role": 2,
+      "start": 673.96,
+      "end": 684.89,
+      "text": "A figure like your father, armed at point exactly, cap-a-pe, appears before them, and with solemn march goes slow and stately by them:"
+    },
+    {
+      "role": 2,
+      "start": 684.89,
+      "end": 697.85,
+      "text": "thrice he walk'd by their oppress'd and fear-surprised eyes, within his truncheon's length; whilst they, distilled almost to jelly with the act of fear, stand dumb and speak not to him."
+    },
+    {
+      "role": 2,
+      "start": 697.85,
+      "end": 707.73,
+      "text": "This to me in dreadful secrecy impart they did; and I with them the third night kept the watch; where, as they had deliver'd, both in time,"
+    },
+    {
+      "role": 2,
+      "start": 707.73,
+      "end": 717.22,
+      "text": "form of the thing, each word made true and good, the apparition comes: I knew your father; these hands are not more like."
+    },
+    {
+      "role": 1,
+      "start": 717.22,
+      "end": 718.73,
+      "text": "But where was this?"
+    },
+    {
+      "role": 6,
+      "start": 718.73,
+      "end": 721.72,
+      "text": "My lord, upon the platform where we watch'd."
+    },
+    {
+      "role": 1,
+      "start": 721.72,
+      "end": 723.17,
+      "text": "Did you not speak to it?"
+    },
+    {
+      "role": 2,
+      "start": 723.17,
+      "end": 732.01,
+      "text": "My lord, I did; but answer made it none: yet once methought it lifted up its head and did address itself to motion, like as it would speak;"
+    },
+    {
+      "role": 2,
+      "start": 732.01,
+      "end": 738.95,
+      "text": "but even then the morning cock crew loud, and at the sound it shrunk in haste away, and vanish'd from our sight."
+    },
+    {
+      "role": 1,
+      "start": 738.95,
+      "end": 740.72,
+      "text": "'Tis very strange."
+    },
+    {
+      "role": 2,
+      "start": 740.72,
+      "end": 747.44,
+      "text": "As I do live, my honour'd lord, 'tis true; and we did think it writ down in our duty to let you know of it."
+    },
+    {
+      "role": 1,
+      "start": 747.44,
+      "end": 752.49,
+      "text": "Indeed, indeed, sirs, but this troubles me. Hold you the watch to-night?"
+    },
+    {
+      "role": 7,
+      "start": 752.49,
+      "end": 754.19,
+      "text": "We do, my lord."
+    },
+    {
+      "role": 1,
+      "start": 754.19,
+      "end": 755.32,
+      "text": "Arm'd, say you?"
+    },
+    {
+      "role": 7,
+      "start": 755.32,
+      "end": 756.88,
+      "text": "Arm'd, my lord."
+    },
+    {
+      "role": 1,
+      "start": 756.88,
+      "end": 758.15,
+      "text": "From top to toe?"
+    },
+    {
+      "role": 7,
+      "start": 758.15,
+      "end": 760.26,
+      "text": "My lord, from head to foot."
+    },
+    {
+      "role": 1,
+      "start": 760.26,
+      "end": 762.03,
+      "text": "Then saw you not his face?"
+    },
+    {
+      "role": 2,
+      "start": 762.03,
+      "end": 764.53,
+      "text": "O, yes, my lord; he wore his beaver up."
+    },
+    {
+      "role": 1,
+      "start": 764.53,
+      "end": 766.14,
+      "text": "What, look'd he frowningly?"
+    },
+    {
+      "role": 2,
+      "start": 766.14,
+      "end": 768.87,
+      "text": "A countenance more in sorrow than in anger."
+    },
+    {
+      "role": 1,
+      "start": 768.87,
+      "end": 770.21,
+      "text": "Pale or red?"
+    },
+    {
+      "role": 2,
+      "start": 770.21,
+      "end": 772.36,
+      "text": "Nay, very pale."
+    },
+    {
+      "role": 1,
+      "start": 772.36,
+      "end": 774.38,
+      "text": "And fix'd his eyes upon you?"
+    },
+    {
+      "role": 2,
+      "start": 774.38,
+      "end": 775.67,
+      "text": "Most constantly."
+    },
+    {
+      "role": 1,
+      "start": 775.67,
+      "end": 777.23,
+      "text": "I would I had been there."
+    },
+    {
+      "role": 2,
+      "start": 777.23,
+      "end": 779.1,
+      "text": "It would have much amazed you."
+    },
+    {
+      "role": 1,
+      "start": 779.1,
+      "end": 782.27,
+      "text": "Very like, very like. Stay'd it long?"
+    },
+    {
+      "role": 2,
+      "start": 782.27,
+      "end": 785.0,
+      "text": "While one with moderate haste might tell a hundred."
+    },
+    {
+      "role": 7,
+      "start": 785.0,
+      "end": 787.11,
+      "text": "Longer, longer."
+    },
+    {
+      "role": 2,
+      "start": 787.11,
+      "end": 788.54,
+      "text": "Not when I saw't."
+    },
+    {
+      "role": 1,
+      "start": 788.54,
+      "end": 790.71,
+      "text": "His beard was grizzled—no?"
+    },
+    {
+      "role": 2,
+      "start": 790.71,
+      "end": 794.47,
+      "text": "It was, as I have seen it in his life, a sable silver'd."
+    },
+    {
+      "role": 1,
+      "start": 794.47,
+      "end": 797.6,
+      "text": "I will watch to-night; perchance 'twill walk again."
+    },
+    {
+      "role": 2,
+      "start": 797.6,
+      "end": 799.02,
+      "text": "I warrant it will."
+    },
+    {
+      "role": 1,
+      "start": 799.02,
+      "end": 811.02,
+      "text": "If it assume my noble father's person, I'll speak to it, though hell itself should gape and bid me hold my peace. I pray you all, if you have hitherto conceal'd this sight, let it be tenable in your silence still;"
+    },
+    {
+      "role": 1,
+      "start": 811.02,
+      "end": 822.93,
+      "text": "and whatsoever else shall hap to-night, give it an understanding, but no tongue: I will requite your loves. So, fare you well: upon the platform, 'twixt eleven and twelve, I'll visit you."
+    },
+    {
+      "role": 9,
+      "start": 822.93,
+      "end": 824.86,
+      "text": "Our duty to your honour."
+    },
+    {
+      "role": 1,
+      "start": 824.86,
+      "end": 827.95,
+      "text": "Your loves, as mine to you: farewell."
+    },
+    {
+      "role": 10,
+      "start": 827.95,
+      "end": 830.15,
+      "text": "Exeunt all but Hamlet."
+    },
+    {
+      "role": 1,
+      "start": 830.15,
+      "end": 847.72,
+      "text": "My father's spirit in arms! All is not well; I doubt some foul play: would the night were come! Till then sit still, my soul: foul deeds will rise, though all the earth o'erwhelm them, to men's eyes."
+    },
+    {
+      "role": 10,
+      "start": 847.72,
+      "end": 849.09,
+      "text": "Exit."
+    }
+  ]
+}
