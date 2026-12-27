@@ -9,11 +9,19 @@ struct TheatreStageBlocking {
     let cue: String
     let speakers: Set<String>
     let merchant: MerchantBlocking?
+    let narratorReader: String?
 
     init(scene: TheatreScene, index: Int) {
         playID = scene.id.hasPrefix("hamlet-1-") ? "hamlet" : scene.artworkID
         excerpt = scene.id == playID
         cue = scene.roles[scene.lines[index].role]
+        if let recording = scene.recording,
+           let narrator = recording.roles.firstIndex(of: "Narrator"),
+           recording.readers.indices.contains(narrator) {
+            narratorReader = recording.readers[narrator].trimmingCharacters(in: .whitespacesAndNewlines)
+        } else {
+            narratorReader = nil
+        }
         merchant = MerchantBlocking(scene: scene, index: index)
         if let merchant {
             company = merchant.players
