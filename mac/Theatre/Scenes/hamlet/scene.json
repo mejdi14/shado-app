@@ -1,0 +1,111 @@
+{
+  "id": "hamlet",
+  "title": "Rich Gifts",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Hamlet",
+    "Ophelia"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "Miss Avarice"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:05:27.95–00:07:02.75",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.3.1.html",
+  "duration": 94.8,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 4.81,
+      "text": "Good my lord, how does your honour for this many a day?"
+    },
+    {
+      "role": 0,
+      "start": 4.81,
+      "end": 9.95,
+      "text": "I humbly thank you. Well, well, well."
+    },
+    {
+      "role": 1,
+      "start": 9.95,
+      "end": 20.77,
+      "text": "My lord, I have remembrances of yours that I have longed long to redeliver. I pray you, now receive them."
+    },
+    {
+      "role": 0,
+      "start": 20.77,
+      "end": 24.01,
+      "text": "No, not I! I never gave you aught."
+    },
+    {
+      "role": 1,
+      "start": 24.01,
+      "end": 46.06,
+      "text": "My honoured lord, you know right well you did, and with them words of so sweet breath composed as made the things more rich. Their perfume lost, take these again, for to the noble mind rich gifts wax poor when givers prove unkind. There, my lord."
+    },
+    {
+      "role": 0,
+      "start": 46.06,
+      "end": 48.8,
+      "text": "Ha, ha! Are you honest?"
+    },
+    {
+      "role": 1,
+      "start": 48.8,
+      "end": 50.2,
+      "text": "My lord?"
+    },
+    {
+      "role": 0,
+      "start": 50.2,
+      "end": 51.56,
+      "text": "Are you fair?"
+    },
+    {
+      "role": 1,
+      "start": 51.56,
+      "end": 53.8,
+      "text": "What means your lordship?"
+    },
+    {
+      "role": 0,
+      "start": 53.8,
+      "end": 58.85,
+      "text": "That if you be honest and fair, your honesty should admit no discourse to your beauty."
+    },
+    {
+      "role": 1,
+      "start": 58.85,
+      "end": 63.54,
+      "text": "Could beauty, my lord, have better commerce than with honesty?"
+    },
+    {
+      "role": 0,
+      "start": 63.54,
+      "end": 80.24,
+      "text": "Ay, truly, for the power of beauty will sooner transform honesty from what it is to a bawd than the force of honesty can translate beauty into his likeness. This was sometime a paradox, but now the time gives it proof. I did love you once."
+    },
+    {
+      "role": 1,
+      "start": 80.24,
+      "end": 83.78,
+      "text": "Indeed, my lord, you made me believe so."
+    },
+    {
+      "role": 0,
+      "start": 83.78,
+      "end": 92.56,
+      "text": "You should not have believed me, for virtue cannot so inoculate our old stock but we shall relish of it. I loved you not."
+    },
+    {
+      "role": 1,
+      "start": 92.56,
+      "end": 94.8,
+      "text": "I was the more deceived."
+    }
+  ]
+}

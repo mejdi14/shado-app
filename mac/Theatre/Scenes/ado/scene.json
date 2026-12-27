@@ -1,0 +1,87 @@
+{
+  "id": "ado",
+  "title": "Lady Disdain",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Beatrice",
+    "Benedick"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_01_shakespeare_64kb.mp3",
+  "sourceRange": "00:07:07.26–00:08:33.01",
+  "textURL": "https://shakespeare.mit.edu/much_ado/much_ado.1.1.html",
+  "duration": 85.75,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.56,
+      "text": "I wonder that you will still be talking, Signior Benedick. Nobody marks you."
+    },
+    {
+      "role": 1,
+      "start": 5.56,
+      "end": 9.77,
+      "text": "What, my dear Lady Disdain! Are you yet living?"
+    },
+    {
+      "role": 0,
+      "start": 9.77,
+      "end": 20.97,
+      "text": "Is it possible disdain should die while she hath such meet food to feed it as Signior Benedick? Courtesy itself must convert to disdain if you come in her presence."
+    },
+    {
+      "role": 1,
+      "start": 20.97,
+      "end": 37.69,
+      "text": "Then is courtesy a turncoat. But it is certain I am loved of all ladies, only you excepted. And I would I could find in my heart that I had not a hard heart, for truly, I love none."
+    },
+    {
+      "role": 0,
+      "start": 37.69,
+      "end": 53.77,
+      "text": "A dear happiness to women! They would else have been troubled with a pernicious suitor. I thank God and my cold blood, I am of your humour for that. I had rather hear my dog bark at a crow than a man swear he loves me."
+    },
+    {
+      "role": 1,
+      "start": 53.77,
+      "end": 61.04,
+      "text": "God keep your ladyship still in that mind! So some gentleman or other may ’scape a predestinate scratched face."
+    },
+    {
+      "role": 0,
+      "start": 61.04,
+      "end": 64.75,
+      "text": "Scratching could not make it worse, an ’twere such a face as yours were."
+    },
+    {
+      "role": 1,
+      "start": 64.75,
+      "end": 67.96,
+      "text": "You are a rare parrot-teacher."
+    },
+    {
+      "role": 0,
+      "start": 67.96,
+      "end": 70.83,
+      "text": "A bird of my tongue is better than a beast of yours."
+    },
+    {
+      "role": 1,
+      "start": 70.83,
+      "end": 79.7,
+      "text": "I would my horse had the speed of your tongue, and so good a continuer. But keep your way, i’ God’s name, I’ve done."
+    },
+    {
+      "role": 0,
+      "start": 79.7,
+      "end": 85.75,
+      "text": "Oh, you always end with a jade’s trick. I know you of old."
+    }
+  ]
+}

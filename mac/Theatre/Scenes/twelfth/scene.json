@@ -1,0 +1,87 @@
+{
+  "id": "twelfth",
+  "title": "A Willow Cabin",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Viola (Cesario)",
+    "Olivia"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:28:59.40–00:30:56.66",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/twelfth_night.1.5.html",
+  "duration": 117.26,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.6,
+      "text": "My lord and master loves you. O, such love could be but recompensed, though you were crowned the nonpareil of beauty!"
+    },
+    {
+      "role": 1,
+      "start": 9.6,
+      "end": 11.44,
+      "text": "How does he love me?"
+    },
+    {
+      "role": 0,
+      "start": 11.44,
+      "end": 20.75,
+      "text": "With adorations, fertile tears, with groans that thunder love, with sighs of fire."
+    },
+    {
+      "role": 1,
+      "start": 20.75,
+      "end": 43.83,
+      "text": "Your lord does know my mind. I cannot love him. Yet I suppose him virtuous, know him noble, of great estate, of fresh and stainless youth, in voices well divulged, free, learned and valiant, and in dimension and the shape of nature a gracious person. But yet I cannot love him! He might have took his answer long ago."
+    },
+    {
+      "role": 0,
+      "start": 43.83,
+      "end": 54.47,
+      "text": "If I did love you in my master’s flame, with such a suffering, such a deadly life, in your denial I would find no sense. I would not understand it."
+    },
+    {
+      "role": 1,
+      "start": 54.47,
+      "end": 57.16,
+      "text": "Why, what would you?"
+    },
+    {
+      "role": 0,
+      "start": 57.16,
+      "end": 72.89,
+      "text": "Make me a willow cabin at your gate, and call upon my soul within the house. Write loyal cantons of contemned love and sing them loud, even in the dead of night."
+    },
+    {
+      "role": 0,
+      "start": 72.89,
+      "end": 91.83,
+      "text": "Halloo your name to the reverberate hills and make the babbling gossip of the air cry out “Olivia!” O, you should not rest between the elements of air and earth, but you should pity me!"
+    },
+    {
+      "role": 1,
+      "start": 91.83,
+      "end": 96.38,
+      "text": "You might do much. What is your parentage?"
+    },
+    {
+      "role": 0,
+      "start": 96.38,
+      "end": 100.93,
+      "text": "Above my fortunes, yet my state is well. I am a gentleman."
+    },
+    {
+      "role": 1,
+      "start": 100.93,
+      "end": 117.26,
+      "text": "Get you to your lord. I cannot love him. Let him send no more, unless, perchance, you come to me again to tell me how he takes it. Fare you well. I thank you for your pains. Spend this for me."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "macbeth",
+  "title": "Sleep No More",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Macbeth",
+    "Lady Macbeth"
+  ],
+  "readers": [
+    "Mark F. Smith",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:05:15.48–00:05:39.05, 00:05:41.05–00:07:05.19",
+  "textURL": "https://shakespeare.mit.edu/macbeth/macbeth.2.2.html",
+  "duration": 107.71,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 1.81,
+      "text": "My husband!"
+    },
+    {
+      "role": 0,
+      "start": 1.81,
+      "end": 6.28,
+      "text": "I have done the deed. Didst thou not hear a noise?"
+    },
+    {
+      "role": 1,
+      "start": 6.28,
+      "end": 10.9,
+      "text": "I heard the owl scream and the crickets cry. Did not you speak?"
+    },
+    {
+      "role": 0,
+      "start": 10.9,
+      "end": 11.94,
+      "text": "When?"
+    },
+    {
+      "role": 1,
+      "start": 11.94,
+      "end": 13.02,
+      "text": "Now."
+    },
+    {
+      "role": 0,
+      "start": 13.02,
+      "end": 14.68,
+      "text": "As I descended?"
+    },
+    {
+      "role": 1,
+      "start": 14.68,
+      "end": 16.0,
+      "text": "Ay."
+    },
+    {
+      "role": 0,
+      "start": 16.0,
+      "end": 19.18,
+      "text": "Hark! Who lies in the second chamber?"
+    },
+    {
+      "role": 1,
+      "start": 19.18,
+      "end": 20.85,
+      "text": "Donalbain."
+    },
+    {
+      "role": 0,
+      "start": 20.85,
+      "end": 23.57,
+      "text": "This is a sorry sight."
+    },
+    {
+      "role": 1,
+      "start": 23.57,
+      "end": 26.95,
+      "text": "A foolish thought, to say a sorry sight."
+    },
+    {
+      "role": 0,
+      "start": 26.95,
+      "end": 39.08,
+      "text": "There’s one did laugh in his sleep, and one cried “Murder!” that they did wake each other. I stood and heard them. But they did say their prayers and addressed them again to sleep."
+    },
+    {
+      "role": 1,
+      "start": 39.08,
+      "end": 41.75,
+      "text": "There are two lodged together."
+    },
+    {
+      "role": 0,
+      "start": 41.75,
+      "end": 55.25,
+      "text": "One cried “God bless us!” and “Amen” the other, as they had seen me with these hangman’s hands. Listening their fear, I could not say “Amen” when they did say “God bless us!”"
+    },
+    {
+      "role": 1,
+      "start": 55.25,
+      "end": 58.46,
+      "text": "Consider it not so deeply."
+    },
+    {
+      "role": 0,
+      "start": 58.46,
+      "end": 66.18,
+      "text": "But wherefore could I not pronounce “Amen”? I had most need of blessing, and “Amen” stuck in my throat."
+    },
+    {
+      "role": 1,
+      "start": 66.18,
+      "end": 71.03,
+      "text": "These deeds must not be thought after these ways. So it will make us mad."
+    },
+    {
+      "role": 0,
+      "start": 71.03,
+      "end": 93.57,
+      "text": "Methought I heard a voice cry “Sleep no more! Macbeth does murder sleep,” the innocent sleep, sleep that knits up the ravelled sleeve of care, the death of each day’s life, sore labour’s bath, balm of hurt minds, great nature’s second course, chief nourisher in life’s feast—"
+    },
+    {
+      "role": 1,
+      "start": 93.57,
+      "end": 95.88,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 0,
+      "start": 95.88,
+      "end": 107.71,
+      "text": "Still it cried “Sleep no more!” to all the house. “Glamis hath murdered sleep, and therefore Cawdor shall sleep no more. Macbeth shall sleep no more.”"
+    }
+  ]
+}
