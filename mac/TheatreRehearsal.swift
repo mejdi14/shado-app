@@ -8,7 +8,7 @@ import Combine
     @Published private(set) var scene: TheatreScene
     private(set) var cast: TheatreCast
     let limit = 34
-    @Published private(set) var part: String?
+    @Published private(set) var parts: Set<String>
     let play: TheatrePlay?
     @Published private(set) var scope: TheatreScope
     @Published private(set) var index = 0
@@ -23,6 +23,7 @@ import Combine
     private var playbackID: UUID?
     private var player: AVAudioPlayer?
     private var recorder: AVAudioRecorder?
+    private var meter: SpeechMeter?
     private var takes: [Int: Data] = [:]
     private var timer: Task<Void, Never>?
     private var permission: Task<Void, Never>?
@@ -34,7 +35,7 @@ import Combine
         cast = TheatreCast(selection.scene)
         play = selection.play
         index = selection.line
-        part = selection.part
+        parts = selection.parts
         scope = selection.scope
         autoplay = selection.autoplay
         position = index == 0 ? 0 : scene.recording?.lines[index].start ?? 0
@@ -52,10 +53,23 @@ import Combine
         case .play: return "Play"
         }
     }
-    var selectedRoles: Set<Int> { part.flatMap { cast.roles[$0] } ?? [] }
+    var selectedRoles: Set<Int> {
+        parts.reduce(into: Set<Int>()) { roles, name in
+            if let matches = cast.roles[name] { roles.formUnion(matches) }
+        }
+    }
     var line: TheatreScene.Line { scene.lines[index] }
     var canReplay: Bool { scene.recording?.lines[index].spoken == true }
-    var myTurn: Bool { selectedRoles.contains(line.role) && phase != .finished }
+    var myTurn: Bool {
+        phase != .finished && (canReplay || scene.recording == nil) && selectedRoles.contains(line.role)
+    }
+    var learner: String? {
+        guard myTurn else { return nil }
+        let cue = scene.roles[line.role]
+        if parts.contains(cue) { return cue }
+        let members = TheatreCast.namedSpeakers(for: cue).filter(parts.contains)
+        return members.count == 1 ? members.first : cue
+    }
     var hasTake: Bool { takes[index] != nil }
     var locked: Bool { phase == .requesting || phase == .recording }
     var last: Bool { index == scene.lines.count - 1 }
@@ -63,15 +77,12 @@ import Combine
     func open(enabled: Bool) {
         guard autoplay else { return }
         autoplay = false
-        if enabled, NSApp.isActive, !myTurn { toggle() }
+        if enabled { perform() }
     }
 
-    func choose(_ name: String?) {
-        guard !locked, name != part else { return }
-        if let name, cast.roles[name] == nil { return }
-        part = name
-        // Rehearsal uses explicit scene changes so the learner can review the final take.
-        scope = .scene
+    func choose(_ parts: Set<String>) {
+        guard !locked, parts != self.parts else { return }
+        self.parts = parts
         move(to: 0)
     }
 
@@ -82,10 +93,10 @@ import Combine
 
     func changeScene(_ offset: Int) {
         guard !locked, let target = adjacent(offset) else { return }
-        let playing = scope != .scene && phase == .scene
+        let listening = parts.isEmpty && scope != .scene && phase == .scene
         if scope == .act, act?.scenes.contains(where: { $0.id == target.id }) != true { scope = .scene }
         switchTo(target)
-        if playing { toggle() }
+        if listening { perform() }
     }
 
     private func switchTo(_ target: TheatreScene) {
@@ -99,7 +110,7 @@ import Combine
     }
 
     private func savePosition() {
-        play?.remember(scene, line: index, part: part, scope: scope)
+        play?.remember(scene, line: index, parts: parts, scope: scope)
     }
 
     private func complete() {
@@ -108,10 +119,10 @@ import Combine
             if let next = adjacent(1) {
                 if scope == .play || (scope == .act && act?.scenes.last?.id != scene.id) {
                     switchTo(next)
-                    if NSApp.isActive { toggle() }
+                    perform()
                     return
                 }
-                play.remember(next, line: 0, part: part, scope: scope)
+                play.remember(next, line: 0, parts: parts, scope: scope)
             } else if sceneIndex == play.scenes.indices.last {
                 play.clearResume()
             } else {
@@ -131,10 +142,9 @@ import Combine
     }
 
     func toggle() {
-        guard !locked else { return }
         switch phase {
-        case .scene, .model, .take:
-            stopAudio()
+        case .scene, .model, .take, .requesting, .recording:
+            interrupt()
             return
         case .finished:
             switch scope {
@@ -147,34 +157,44 @@ import Combine
             case .scene:
                 move(to: 0)
             }
-            if myTurn || scene.recording == nil { return }
         case .idle:
-            if myTurn || scene.recording == nil {
-                guard !last else { complete(); return }
-                move(to: index + 1)
-                if myTurn { announceTurn(); return }
-            }
-        default: return
+            if scene.recording == nil { advance(); return }
         }
-        guard let recording = scene.recording else { return }
-        let roles = selectedRoles
-        let cue = roles.isEmpty ? nil : scene.lines.indices[index...].first {
-            roles.contains(scene.lines[$0].role)
-        }
-        // A run of unspoken directions can share a timestamp with the next reader
-        // or with the learner. Never schedule an empty segment to reach that turn.
-        let boundary = cue ?? scene.lines.count
-        guard let first = (index..<boundary).first(where: { recording.lines[$0].spoken }) else {
-            if let cue {
-                move(to: cue)
-                announceTurn()
-            } else {
-                complete()
-            }
+        perform()
+    }
+
+    func skip() {
+        guard myTurn, !locked else { return }
+        stopAudio()
+        advance()
+    }
+
+    private func advance() {
+        guard !last else { complete(); return }
+        move(to: index + 1)
+        if scene.recording != nil { perform() }
+        else if myTurn { announceTurn() }
+    }
+
+    // Only an explicit play action or a continuing performance can start an automatic take.
+    private func perform() {
+        guard phase == .idle, NSApp.isActive, let recording = scene.recording else { return }
+        // Silent directions can share a timestamp with the next speaker.
+        guard let first = recording.lines.indices[index...].first(where: { recording.lines[$0].spoken }) else {
+            complete()
             return
         }
         if first != index { move(to: first) }
-        let end = cue.map { recording.lines[$0].start } ?? recording.lines[boundary - 1].end
+        let roles = selectedRoles
+        let cue = roles.isEmpty ? nil : recording.lines.indices[first...].first {
+            recording.lines[$0].spoken && roles.contains(recording.lines[$0].role)
+        }
+        if cue == first {
+            announceTurn()
+            beginRecording(automatic: true)
+            return
+        }
+        let end = cue.map { recording.lines[$0].start } ?? recording.lines[recording.lines.count - 1].end
         play(from: position, until: end, nextCue: cue, model: false)
     }
 
@@ -229,16 +249,16 @@ import Combine
                                  completionCallbackType: .dataPlayedBack) { [weak self] _ in
                 Task { @MainActor in
                     guard let self, self.playbackID == id else { return }
-                    guard self.engine?.isRunning == true else {
+                    guard self.engine?.isRunning == true, NSApp.isActive else {
                         self.interrupt()
                         return
                     }
-                    self.stopAudio()
-                    if model { return }
+                    if model { self.stopAudio(); return }
                     if let nextCue {
                         self.move(to: nextCue)
-                        self.announceTurn()
+                        self.perform()
                     } else {
+                        self.stopAudio()
                         self.complete()
                     }
                 }
@@ -280,12 +300,16 @@ import Combine
             while !Task.isCancelled {
                 try? await Task.sleep(nanoseconds: 40_000_000)
                 guard !Task.isCancelled, let self else { return }
+                guard NSApp.isActive else { self.interrupt(); return }
                 update(self)
             }
         }
     }
 
     private func stopAudio() {
+        autoplay = false
+        permission?.cancel()
+        permission = nil
         timer?.cancel()
         timer = nil
         playbackID = nil
@@ -300,30 +324,36 @@ import Combine
     }
 
     func record() {
-        if phase == .recording { finishRecording(); return }
-        guard phase == .idle, myTurn else { return }
+        if phase == .recording { finishRecording(.review); return }
+        beginRecording(automatic: false)
+    }
+
+    private func beginRecording(automatic: Bool) {
+        guard phase == .idle, myTurn, NSApp.isActive else { return }
         stopAudio()
         savePosition()
         phase = .requesting
         permission = Task { [weak self] in
+            guard !Task.isCancelled, self?.phase == .requesting else { return }
             do {
                 try await MicrophoneProblem.checkInput()
                 guard !Task.isCancelled, let self, self.phase == .requesting else { return }
+                self.permission = nil
                 guard NSApp.isActive else {
-                    self.phase = .idle
-                    self.message = "Press Record again when you’re ready."
+                    self.interrupt()
                     return
                 }
-                try self.startRecording()
+                try self.startRecording(automatic: automatic)
             } catch {
-                guard !Task.isCancelled, let self else { return }
+                guard !Task.isCancelled, let self, self.phase == .requesting else { return }
+                self.permission = nil
                 self.phase = .idle
                 self.microphoneProblem = error as? MicrophoneProblem ?? .failed
             }
         }
     }
 
-    private func startRecording() throws {
+    private func startRecording(automatic: Bool) throws {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("theatre-\(UUID().uuidString).wav")
         let settings: [String: Any] = [
             AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: 16000,
@@ -332,14 +362,38 @@ import Combine
         ]
         do {
             let mic = try AVAudioRecorder(url: url, settings: settings)
+            mic.isMeteringEnabled = automatic
             guard mic.record(forDuration: Double(limit)) else { throw MicrophoneProblem.failed }
             recorder = mic
+            meter = automatic ? SpeechMeter() : nil
             seconds = 0
             phase = .recording
+            let started = ProcessInfo.processInfo.systemUptime
             watch { session in
-                guard mic.isRecording else { session.finishRecording(); return }
-                let time = Int(mic.currentTime)
-                if time != session.seconds { session.seconds = time }
+                guard session.recorder === mic else { return }
+                guard mic.isRecording else {
+                    session.finishRecording(automatic ? .resume : .review)
+                    return
+                }
+                let time = mic.currentTime
+                // A disconnected input can stop delivering frames before the recorder's duration limit.
+                if ProcessInfo.processInfo.systemUptime - started > time + 2 {
+                    session.finishRecording(.discard)
+                    session.microphoneProblem = .unavailable
+                    return
+                }
+                if Int(time) != session.seconds { session.seconds = Int(time) }
+                guard automatic else { return }
+                mic.updateMeters()
+                switch session.meter?.update(mic.averagePower(forChannel: 0), at: time) {
+                case .finished:
+                    session.finishRecording(.resume)
+                case .silent:
+                    session.finishRecording(.discard)
+                    session.message = "No speech detected. Press Play to retry or skip this line."
+                case .waiting, nil:
+                    break
+                }
             }
         } catch {
             try? FileManager.default.removeItem(at: url)
@@ -347,21 +401,36 @@ import Combine
         }
     }
 
-    private func finishRecording(discard: Bool = false) {
+    private enum TakeAction { case discard, review, resume }
+
+    private func finishRecording(_ action: TakeAction) {
         guard let mic = recorder else { return }
+        let stopped = !mic.isRecording
+        let usable = meter?.heardSpeech ?? true
         mic.stop()
         recorder = nil
+        meter = nil
         stopAudio()
         defer { try? FileManager.default.removeItem(at: mic.url) }
-        guard !discard else { return }
+        guard action != .discard else { return }
+        guard usable else {
+            if stopped { microphoneProblem = .unavailable }
+            return
+        }
         // Keep only the most recent usable take for each line, in this scene’s memory.
         guard let data = try? Data(contentsOf: mic.url), let audio = try? AVAudioPlayer(data: data),
               audio.duration > 0.1 else {
             message = "The microphone didn’t capture a line. Try recording again."
             return
         }
+        // An early device stop is an interruption, never a cue to reopen the mic.
+        guard !stopped || audio.duration >= Double(limit) - 0.1 else {
+            message = "Recording stopped early. Check your microphone and try again."
+            return
+        }
         takes[index] = data
-        announcePracticeStatus("Take ready. Press L to listen back.")
+        if action == .resume { advance() }
+        else { announcePracticeStatus("Take ready. Press L to listen back.") }
     }
 
     func listenBack() {
@@ -380,23 +449,55 @@ import Combine
     }
 
     func interrupt() {
+        autoplay = false
         if phase == .requesting {
-            permission?.cancel()
-            permission = nil
-            phase = .idle
-            message = "Press Record again when you’re ready."
+            stopAudio()
+            message = "Microphone check interrupted. Try again when you’re ready."
         } else if phase == .recording {
-            finishRecording()
+            finishRecording(.review)
         } else if phase == .scene || phase == .model || phase == .take {
             stopAudio()
         }
     }
 
     func leave() {
-        permission?.cancel()
-        permission = nil
-        finishRecording(discard: true)
-        stopAudio()
+        if recorder != nil { finishRecording(.discard) }
+        else { stopAudio() }
         takes.removeAll()
+    }
+}
+
+private struct SpeechMeter {
+    enum Result { case waiting, finished, silent }
+
+    private var noiseFloor: Float = -60
+    private var onsetSamples = 0
+    private var lastVoice: TimeInterval?
+    var heardSpeech: Bool { lastVoice != nil }
+
+    mutating func update(_ power: Float, at time: TimeInterval) -> Result {
+        // Ignore the recorder starting up. Use the first few samples to estimate
+        // room noise, leaving headroom for someone who starts speaking immediately.
+        guard time >= 0.06 else { return .waiting }
+        let level = max(-70, power)
+        if time < 0.2 { noiseFloor = max(noiseFloor, min(-42, level)) }
+        let threshold = max(-48, noiseFloor + 9)
+
+        if let lastVoice {
+            // A lower release threshold keeps quiet syllables and brief pauses in the take.
+            if level > threshold - 4 { self.lastVoice = time }
+            else if time - lastVoice >= 1.1 { return .finished }
+        } else {
+            // Require sustained energy across several 40 ms polls, not a single click.
+            if level > threshold {
+                onsetSamples += 1
+                if onsetSamples >= 4 { lastVoice = time }
+            } else {
+                onsetSamples = max(0, onsetSamples - 2)
+                noiseFloor += (level - noiseFloor) * (level < noiseFloor ? 0.2 : 0.04)
+            }
+            if !heardSpeech && time >= 10 { return .silent }
+        }
+        return .waiting
     }
 }
