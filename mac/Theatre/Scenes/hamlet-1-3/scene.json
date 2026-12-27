@@ -1,0 +1,343 @@
+{
+  "id": "hamlet-1-3",
+  "title": "Advice Before Departure",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Polonius",
+    "Laertes",
+    "Ophelia",
+    "Narrator"
+  ],
+  "readers": [
+    "Algy Pug",
+    "Nathanial W.C. Higgins",
+    "Miss Avarice",
+    "Cynthia Moyer"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:25:23.28–00:33:11.43",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.1.3.html",
+  "duration": 468.15,
+  "lines": [
+    {
+      "role": 3,
+      "start": 0.0,
+      "end": 6.88,
+      "text": "Scene III. A room in Polonius' house. Enter Laertes and Ophelia."
+    },
+    {
+      "role": 1,
+      "start": 6.88,
+      "end": 16.93,
+      "text": "My necessaries are embark'd: farewell: and, sister, as the winds give benefit and convoy is assistant, do not sleep, but let me hear from you."
+    },
+    {
+      "role": 2,
+      "start": 16.93,
+      "end": 18.81,
+      "text": "Do you doubt that?"
+    },
+    {
+      "role": 1,
+      "start": 18.81,
+      "end": 33.52,
+      "text": "For Hamlet and the trifling of his favour, hold it a fashion and a toy in blood, a violet in the youth of primy nature, forward, not permanent, sweet, not lasting, the perfume and suppliance of a minute; No more."
+    },
+    {
+      "role": 2,
+      "start": 33.52,
+      "end": 35.23,
+      "text": "No more but so?"
+    },
+    {
+      "role": 1,
+      "start": 35.23,
+      "end": 45.67,
+      "text": "Think it no more; for nature, crescent, does not grow alone in thews and bulk, but, as this temple waxes, the inward service of the mind and soul grows wide withal."
+    },
+    {
+      "role": 1,
+      "start": 45.67,
+      "end": 55.63,
+      "text": "Perhaps he loves you now, and now no soil nor cautel doth besmirch the virtue of his will: but you must fear, his greatness weigh'd, his will is not his own;"
+    },
+    {
+      "role": 1,
+      "start": 55.63,
+      "end": 66.61,
+      "text": "for he himself is subject to his birth: he may not, as unvalued persons do, carve for himself; for on his choice depends the safety and health of this whole state;"
+    },
+    {
+      "role": 1,
+      "start": 66.61,
+      "end": 73.55,
+      "text": "and therefore must his choice be circumscribed unto the voice and yielding of that body whereof he is the head."
+    },
+    {
+      "role": 1,
+      "start": 73.55,
+      "end": 85.74,
+      "text": "Then if he says he loves you, it fits your wisdom so far to believe it as he in his particular act and place may give his saying deed; which is no further than the main voice of Denmark goes withal."
+    },
+    {
+      "role": 1,
+      "start": 85.74,
+      "end": 96.5,
+      "text": "Then weigh what loss your honour may sustain, if with too credent ear you list his songs, or lose your heart, or your chaste treasure open to his unmaster'd importunity."
+    },
+    {
+      "role": 1,
+      "start": 96.5,
+      "end": 107.25,
+      "text": "Fear it, Ophelia, fear it, my dear sister, and keep you in the rear of your affection, out of the shot and danger of desire. The chariest maid is prodigal enough,"
+    },
+    {
+      "role": 1,
+      "start": 107.25,
+      "end": 119.19,
+      "text": "if she unmask her beauty to the moon: virtue itself 'scapes not calumnious strokes: the canker galls the infants of the spring, too oft before their buttons be disclosed,"
+    },
+    {
+      "role": 1,
+      "start": 119.19,
+      "end": 130.69,
+      "text": "and in the morn and liquid dew of youth contagious blastments are most imminent. Be wary then; best safety lies in fear: youth to itself rebels, though none else near."
+    },
+    {
+      "role": 2,
+      "start": 130.69,
+      "end": 141.71,
+      "text": "I shall the effect of this good lesson keep, as watchman to my heart. But, good my brother, do not, as some ungracious pastors do,"
+    },
+    {
+      "role": 2,
+      "start": 141.71,
+      "end": 153.45,
+      "text": "show me the steep and thorny way to heaven; whiles, like a puff'd and reckless libertine, himself the primrose path of dalliance treads, and recks not his own rede."
+    },
+    {
+      "role": 1,
+      "start": 153.45,
+      "end": 158.84,
+      "text": "O, fear me not. I stay too long: but here my father comes."
+    },
+    {
+      "role": 3,
+      "start": 158.84,
+      "end": 160.56,
+      "text": "Enter Polonius."
+    },
+    {
+      "role": 1,
+      "start": 160.56,
+      "end": 165.84,
+      "text": "A double blessing is a double grace, occasion smiles upon a second leave."
+    },
+    {
+      "role": 0,
+      "start": 165.84,
+      "end": 176.45,
+      "text": "Yet here, Laertes! Aboard, aboard, for shame! The wind sits in the shoulder of your sail, and you are stay'd for."
+    },
+    {
+      "role": 0,
+      "start": 176.45,
+      "end": 190.76,
+      "text": "There; my blessing with thee! And these few precepts in thy memory see thou character. Give thy thoughts no tongue, nor any unproportioned thought his act."
+    },
+    {
+      "role": 0,
+      "start": 190.76,
+      "end": 203.15,
+      "text": "Be thou familiar, but by no means vulgar. Those friends thou hast, and their adoption tried, grapple them to thy soul with hoops of steel;"
+    },
+    {
+      "role": 0,
+      "start": 203.15,
+      "end": 217.52,
+      "text": "but do not dull thy palm with entertainment of each new-hatch'd, unfledged comrade. Beware of entrance to a quarrel, but being in, bear't that the opposed may beware of thee."
+    },
+    {
+      "role": 0,
+      "start": 217.52,
+      "end": 232.69,
+      "text": "Give every man thy ear, but few thy voice; take each man's censure, but reserve thy judgment. Costly thy habit as thy purse can buy, but not express'd in fancy; rich,"
+    },
+    {
+      "role": 0,
+      "start": 232.69,
+      "end": 245.06,
+      "text": "not gaudy; for the apparel oft proclaims the man, and they in France of the best rank and station are of a most select and generous chief in that."
+    },
+    {
+      "role": 0,
+      "start": 245.06,
+      "end": 256.25,
+      "text": "Neither a borrower nor a lender be; for loan oft loses both itself and friend, and borrowing dulls the edge of husbandry."
+    },
+    {
+      "role": 0,
+      "start": 256.25,
+      "end": 272.68,
+      "text": "This above all: to thine ownself be true, and it must follow, as the night the day, thou canst not then be false to any man. Farewell: my blessing season this in thee!"
+    },
+    {
+      "role": 1,
+      "start": 272.68,
+      "end": 275.25,
+      "text": "Most humbly do I take my leave, my lord."
+    },
+    {
+      "role": 0,
+      "start": 275.25,
+      "end": 279.64,
+      "text": "The time invites you; go; your servants tend."
+    },
+    {
+      "role": 1,
+      "start": 279.64,
+      "end": 283.17,
+      "text": "Farewell, Ophelia; and remember well what I have said to you."
+    },
+    {
+      "role": 2,
+      "start": 283.17,
+      "end": 287.54,
+      "text": "'Tis in my memory lock'd, and you yourself shall keep the key of it."
+    },
+    {
+      "role": 1,
+      "start": 287.54,
+      "end": 288.53,
+      "text": "Farewell."
+    },
+    {
+      "role": 3,
+      "start": 288.53,
+      "end": 289.61,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 289.61,
+      "end": 293.73,
+      "text": "What is't, Ophelia, he hath said to you?"
+    },
+    {
+      "role": 2,
+      "start": 293.73,
+      "end": 297.63,
+      "text": "So please you, something touching the Lord Hamlet."
+    },
+    {
+      "role": 0,
+      "start": 297.63,
+      "end": 313.5,
+      "text": "Marry, well bethought: 'Tis told me, he hath very oft of late given private time to you; and you yourself have of your audience been most free and bounteous: if it be so,"
+    },
+    {
+      "role": 0,
+      "start": 313.5,
+      "end": 329.65,
+      "text": "as so 'tis put on me, and that in way of caution, I must tell you, you do not understand yourself so clearly as it behoves my daughter and your honour. What is between you? Give me up the truth."
+    },
+    {
+      "role": 2,
+      "start": 329.65,
+      "end": 334.64,
+      "text": "He hath, my lord, of late made many tenders of his affection to me."
+    },
+    {
+      "role": 0,
+      "start": 334.64,
+      "end": 347.49,
+      "text": "Affection! Pooh! You speak like a green girl, unsifted in such perilous circumstance. Do you believe his tenders, as you call them?"
+    },
+    {
+      "role": 2,
+      "start": 347.49,
+      "end": 350.25,
+      "text": "I do not know, my lord, what I should think."
+    },
+    {
+      "role": 0,
+      "start": 350.25,
+      "end": 363.0,
+      "text": "Marry, I'll teach you: think yourself a baby; that you have ta'en these tenders for true pay, which are not sterling. Tender yourself more dearly;"
+    },
+    {
+      "role": 0,
+      "start": 363.0,
+      "end": 370.77,
+      "text": "or—not to crack the wind of the poor phrase, running it thus—you'll tender me a fool."
+    },
+    {
+      "role": 2,
+      "start": 370.77,
+      "end": 375.87,
+      "text": "My lord, he hath importuned me with love in honourable fashion."
+    },
+    {
+      "role": 0,
+      "start": 375.87,
+      "end": 381.27,
+      "text": "Ay, fashion you may call it; go to, go to."
+    },
+    {
+      "role": 2,
+      "start": 381.27,
+      "end": 387.27,
+      "text": "And hath given countenance to his speech, my lord, with almost all the holy vows of heaven."
+    },
+    {
+      "role": 0,
+      "start": 387.27,
+      "end": 399.96,
+      "text": "Ay, springes to catch woodcocks. I do know, when the blood burns, how prodigal the soul lends the tongue vows: these blazes, daughter,"
+    },
+    {
+      "role": 0,
+      "start": 399.96,
+      "end": 409.19,
+      "text": "giving more light than heat, extinct in both, even in their promise, as it is a-making, you must not take for fire."
+    },
+    {
+      "role": 0,
+      "start": 409.19,
+      "end": 419.33,
+      "text": "From this time be somewhat scanter of your maiden presence; set your entreatments at a higher rate than a command to parley."
+    },
+    {
+      "role": 0,
+      "start": 419.33,
+      "end": 432.89,
+      "text": "For Lord Hamlet, believe so much in him, that he is young and with a larger tether may he walk than may be given you: in few, Ophelia, do not believe his vows;"
+    },
+    {
+      "role": 0,
+      "start": 432.89,
+      "end": 447.43,
+      "text": "for they are brokers, not of that dye which their investments show, but mere implorators of unholy suits, breathing like sanctified and pious bawds, the better to beguile."
+    },
+    {
+      "role": 0,
+      "start": 447.43,
+      "end": 464.29,
+      "text": "This is for all: I would not, in plain terms, from this time forth, have you so slander any moment leisure, as to give words or talk with the Lord Hamlet. Look to't, I charge you: come your ways."
+    },
+    {
+      "role": 2,
+      "start": 464.29,
+      "end": 466.69,
+      "text": "I shall obey, my lord."
+    },
+    {
+      "role": 3,
+      "start": 466.69,
+      "end": 468.15,
+      "text": "Exeunt."
+    }
+  ]
+}
