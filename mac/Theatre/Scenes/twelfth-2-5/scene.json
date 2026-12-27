@@ -1,0 +1,683 @@
+{
+  "id": "twelfth-2-5",
+  "title": "The Letter in the Garden",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene V",
+  "roles": [
+    "Narrator",
+    "Sir Toby Belch",
+    "Fabian",
+    "Sir Andrew",
+    "Maria",
+    "Malvolio"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Bruce Pirie",
+    "Allison Walker Elders",
+    "mb",
+    "Amanda Friday",
+    "Timothy Ferguson"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:23:59.22–00:24:37.23, 00:24:39.30–00:24:40.88, 00:24:37.23–00:24:39.30, 00:24:40.88–00:34:48.03",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 648.81,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.74,
+      "text": "Olivia's garden. Enter Sir Toby Belch, Sir Andrew, and Fabian."
+    },
+    {
+      "role": 1,
+      "start": 5.74,
+      "end": 8.08,
+      "text": "Come thy ways, Signior Fabian."
+    },
+    {
+      "role": 2,
+      "start": 8.08,
+      "end": 13.42,
+      "text": "Nay, I'll come: if I lose a scruple of this sport, let me be boiled to death with melancholy."
+    },
+    {
+      "role": 1,
+      "start": 13.42,
+      "end": 19.58,
+      "text": "Wouldst thou not be glad to have the niggardly rascally sheep-biter come by some notable shame?"
+    },
+    {
+      "role": 2,
+      "start": 19.58,
+      "end": 25.58,
+      "text": "I would exult, man: you know, he brought me out o' favour with my lady about a bear-baiting here."
+    },
+    {
+      "role": 1,
+      "start": 25.58,
+      "end": 33.1,
+      "text": "To anger him we'll have the bear again; and we will fool him black and blue: shall we not, Sir Andrew?"
+    },
+    {
+      "role": 3,
+      "start": 33.1,
+      "end": 36.35,
+      "text": "An we do not, it is pity of our lives."
+    },
+    {
+      "role": 1,
+      "start": 36.35,
+      "end": 38.01,
+      "text": "Here comes the little villain."
+    },
+    {
+      "role": 0,
+      "start": 38.01,
+      "end": 39.59,
+      "text": "Enter Maria."
+    },
+    {
+      "role": 1,
+      "start": 39.59,
+      "end": 41.66,
+      "text": "How now, my metal of India!"
+    },
+    {
+      "role": 4,
+      "start": 41.66,
+      "end": 50.62,
+      "text": "Get ye all three into the box-tree: Malvolio's coming down this walk: he has been yonder i' the sun practising behavior to his own shadow this half hour:"
+    },
+    {
+      "role": 4,
+      "start": 50.62,
+      "end": 59.82,
+      "text": "observe him, for the love of mockery; for I know this letter will make a contemplative idiot of him. Close, in the name of jesting! Lie thou there,"
+    },
+    {
+      "role": 0,
+      "start": 59.82,
+      "end": 61.67,
+      "text": "Throws down a letter."
+    },
+    {
+      "role": 4,
+      "start": 61.67,
+      "end": 64.74,
+      "text": "for here comes the trout that must be caught with tickling."
+    },
+    {
+      "role": 0,
+      "start": 64.74,
+      "end": 67.5,
+      "text": "Exit. Enter Malvolio."
+    },
+    {
+      "role": 5,
+      "start": 67.5,
+      "end": 89.45,
+      "text": "'Tis but fortune; all is fortune. Maria once told me she did affect me: and I have heard herself come thus near, that, should she fancy, it should be one of my complexion. Besides, she uses me with a more exalted respect than any one else that follows her. What should I think on't?"
+    },
+    {
+      "role": 1,
+      "start": 89.45,
+      "end": 91.98,
+      "text": "Here's an overweening rogue!"
+    },
+    {
+      "role": 2,
+      "start": 91.98,
+      "end": 99.48,
+      "text": "O, peace! Contemplation makes a rare turkey-cock of him: how he jets under his advanced plumes!"
+    },
+    {
+      "role": 3,
+      "start": 99.48,
+      "end": 103.49,
+      "text": "'Slight, I could so beat the rogue!"
+    },
+    {
+      "role": 1,
+      "start": 103.49,
+      "end": 104.85,
+      "text": "Peace, I say."
+    },
+    {
+      "role": 5,
+      "start": 104.85,
+      "end": 108.04,
+      "text": "To be Count Malvolio!"
+    },
+    {
+      "role": 1,
+      "start": 108.04,
+      "end": 109.99,
+      "text": "Ah, rogue!"
+    },
+    {
+      "role": 3,
+      "start": 109.99,
+      "end": 112.48,
+      "text": "Pistol him, pistol him."
+    },
+    {
+      "role": 1,
+      "start": 112.48,
+      "end": 114.19,
+      "text": "Peace, peace!"
+    },
+    {
+      "role": 5,
+      "start": 114.19,
+      "end": 120.62,
+      "text": "There is example for't; the lady of the Strachy married the yeoman of the wardrobe."
+    },
+    {
+      "role": 3,
+      "start": 120.62,
+      "end": 123.19,
+      "text": "Fie on him, Jezebel!"
+    },
+    {
+      "role": 2,
+      "start": 123.19,
+      "end": 128.19,
+      "text": "O, peace! now he's deeply in: look how imagination blows him."
+    },
+    {
+      "role": 5,
+      "start": 128.19,
+      "end": 133.74,
+      "text": "Having been three months married to her, sitting in my state,--"
+    },
+    {
+      "role": 1,
+      "start": 133.74,
+      "end": 136.85,
+      "text": "O, for a stone-bow, to hit him in the eye!"
+    },
+    {
+      "role": 5,
+      "start": 136.85,
+      "end": 146.12,
+      "text": "Calling my officers about me, in my branched velvet gown; having come from a day-bed, where I have left Olivia sleeping,--"
+    },
+    {
+      "role": 1,
+      "start": 146.12,
+      "end": 148.76,
+      "text": "Fire and brimstone!"
+    },
+    {
+      "role": 2,
+      "start": 148.76,
+      "end": 150.85,
+      "text": "O, peace, peace!"
+    },
+    {
+      "role": 5,
+      "start": 150.85,
+      "end": 165.47,
+      "text": "And then to have the humour of state; and after a demure travel of regard, telling them I know my place as I would they should do theirs, to for my kinsman Toby,--"
+    },
+    {
+      "role": 1,
+      "start": 165.47,
+      "end": 167.56,
+      "text": "Bolts and shackles!"
+    },
+    {
+      "role": 2,
+      "start": 167.56,
+      "end": 170.41,
+      "text": "O peace, peace, peace! now, now."
+    },
+    {
+      "role": 5,
+      "start": 170.41,
+      "end": 186.95,
+      "text": "Seven of my people, with an obedient start, make out for him: I frown the while; and perchance wind up watch, or play with my--some rich jewel. Toby approaches; courtesies there to me,--"
+    },
+    {
+      "role": 1,
+      "start": 186.95,
+      "end": 189.18,
+      "text": "Shall this fellow live?"
+    },
+    {
+      "role": 2,
+      "start": 189.18,
+      "end": 192.8,
+      "text": "Though our silence be drawn from us with cars, yet peace."
+    },
+    {
+      "role": 5,
+      "start": 192.8,
+      "end": 203.24,
+      "text": "I extend my hand to him thus, quenching my familiar smile with an austere regard of control,--"
+    },
+    {
+      "role": 1,
+      "start": 203.24,
+      "end": 206.29,
+      "text": "And does not Toby take you a blow o' the lips then?"
+    },
+    {
+      "role": 5,
+      "start": 206.29,
+      "end": 213.93,
+      "text": "Saying, 'Cousin Toby, my fortunes having cast me on your niece give me this prerogative of speech,'--"
+    },
+    {
+      "role": 1,
+      "start": 213.93,
+      "end": 215.43,
+      "text": "What, what?"
+    },
+    {
+      "role": 5,
+      "start": 215.43,
+      "end": 218.56,
+      "text": "'You must amend your drunkenness.'"
+    },
+    {
+      "role": 1,
+      "start": 218.56,
+      "end": 220.14,
+      "text": "Out, scab!"
+    },
+    {
+      "role": 2,
+      "start": 220.14,
+      "end": 224.21,
+      "text": "Nay, patience, or we break the sinews of our plot."
+    },
+    {
+      "role": 5,
+      "start": 224.21,
+      "end": 228.56,
+      "text": "'Besides, you waste the treasure of your time with a foolish knight,'--"
+    },
+    {
+      "role": 3,
+      "start": 228.56,
+      "end": 230.66,
+      "text": "That's me, I warrant you."
+    },
+    {
+      "role": 5,
+      "start": 230.66,
+      "end": 232.84,
+      "text": "'One Sir Andrew,'--"
+    },
+    {
+      "role": 3,
+      "start": 232.84,
+      "end": 236.42,
+      "text": "I knew 'twas I; for many do call me fool."
+    },
+    {
+      "role": 5,
+      "start": 236.42,
+      "end": 238.28,
+      "text": "What employment have we here?"
+    },
+    {
+      "role": 0,
+      "start": 238.28,
+      "end": 240.0,
+      "text": "Taking up the letter."
+    },
+    {
+      "role": 2,
+      "start": 240.0,
+      "end": 242.64,
+      "text": "Now is the woodcock near the gin."
+    },
+    {
+      "role": 1,
+      "start": 242.64,
+      "end": 248.22,
+      "text": "O, peace! and the spirit of humour intimate reading aloud to him!"
+    },
+    {
+      "role": 5,
+      "start": 248.22,
+      "end": 264.34,
+      "text": "By my life, this is my lady's hand these be her very C's, her U's and her T's and thus makes she her great P's. It is, in contempt of question, her hand."
+    },
+    {
+      "role": 3,
+      "start": 264.34,
+      "end": 270.24,
+      "text": "Her C's, her U's and her T's: why that?"
+    },
+    {
+      "role": 0,
+      "start": 270.24,
+      "end": 271.32,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 271.32,
+      "end": 289.13,
+      "text": "'To the unknown beloved, this, and my good wishes:'--her very phrases! By your leave, wax. Soft! and the impressure her Lucrece, with which she uses to seal: 'tis my lady. To whom should this be?"
+    },
+    {
+      "role": 2,
+      "start": 289.13,
+      "end": 291.94,
+      "text": "This wins him, liver and all."
+    },
+    {
+      "role": 0,
+      "start": 291.94,
+      "end": 293.06,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 293.06,
+      "end": 309.32,
+      "text": "Jove knows I love: But who? Lips, do not move; No man must know. 'No man must know.' What follows? the numbers altered! 'No man must know:' if this should be thee, Malvolio?"
+    },
+    {
+      "role": 1,
+      "start": 309.32,
+      "end": 311.64,
+      "text": "Marry, hang thee, brock!"
+    },
+    {
+      "role": 0,
+      "start": 311.64,
+      "end": 312.66,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 312.66,
+      "end": 326.46,
+      "text": "I may command where I adore; But silence, like a Lucrece knife, With bloodless stroke my heart doth gore: M, O, A, I, doth sway my life."
+    },
+    {
+      "role": 2,
+      "start": 326.46,
+      "end": 328.37,
+      "text": "A fustian riddle!"
+    },
+    {
+      "role": 1,
+      "start": 328.37,
+      "end": 330.9,
+      "text": "Excellent wench, say I."
+    },
+    {
+      "role": 5,
+      "start": 330.9,
+      "end": 337.44,
+      "text": "'M, O, A, I, doth sway my life.' Nay, but first, let me see, let me see, let me see."
+    },
+    {
+      "role": 2,
+      "start": 337.44,
+      "end": 340.24,
+      "text": "What dish o' poison has she dressed him!"
+    },
+    {
+      "role": 1,
+      "start": 340.24,
+      "end": 343.41,
+      "text": "And with what wing the staniel cheques at it!"
+    },
+    {
+      "role": 5,
+      "start": 343.41,
+      "end": 365.66,
+      "text": "'I may command where I adore.' Why, she may command me: I serve her; she is my lady. Why, this is evident to any formal capacity; there is no obstruction in this: and the end,--what should that alphabetical position portend? If I could make that resemble something in me,--Softly! M, O, A, I,--"
+    },
+    {
+      "role": 1,
+      "start": 365.66,
+      "end": 370.13,
+      "text": "O, ay, make up that: he is now at a cold scent."
+    },
+    {
+      "role": 2,
+      "start": 370.13,
+      "end": 375.26,
+      "text": "Sowter will cry upon't for all this, though it be as rank as a fox."
+    },
+    {
+      "role": 5,
+      "start": 375.26,
+      "end": 380.68,
+      "text": "M,--Malvolio; M,--why, that begins my name."
+    },
+    {
+      "role": 2,
+      "start": 380.68,
+      "end": 385.22,
+      "text": "Did not I say he would work it out? the cur is excellent at faults."
+    },
+    {
+      "role": 5,
+      "start": 385.22,
+      "end": 393.74,
+      "text": "M,--but then there is no consonancy in the sequel; that suffers under probation A should follow but O does."
+    },
+    {
+      "role": 2,
+      "start": 393.74,
+      "end": 396.22,
+      "text": "And O shall end, I hope."
+    },
+    {
+      "role": 1,
+      "start": 396.22,
+      "end": 399.84,
+      "text": "Ay, or I'll cudgel him, and make him cry O!"
+    },
+    {
+      "role": 5,
+      "start": 399.84,
+      "end": 402.52,
+      "text": "And then I comes behind."
+    },
+    {
+      "role": 2,
+      "start": 402.52,
+      "end": 408.94,
+      "text": "Ay, an you had any eye behind you, you might see more detraction at your heels than fortunes before you."
+    },
+    {
+      "role": 5,
+      "start": 408.94,
+      "end": 422.46,
+      "text": "M, O, A, I; this simulation is not as the former: and yet, to crush this a little, it would bow to me, for every one of these letters are in my name. Soft! here follows prose."
+    },
+    {
+      "role": 0,
+      "start": 422.46,
+      "end": 423.54,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 423.54,
+      "end": 435.8,
+      "text": "'If this fall into thy hand, revolve. In my stars I am above thee; but be not afraid of greatness: some are born great, some achieve greatness, and some have greatness thrust upon 'em."
+    },
+    {
+      "role": 5,
+      "start": 435.8,
+      "end": 449.71,
+      "text": "Thy Fates open their hands; let thy blood and spirit embrace them; and, to inure thyself to what thou art like to be, cast thy humble slough and appear fresh."
+    },
+    {
+      "role": 5,
+      "start": 449.71,
+      "end": 472.22,
+      "text": "Be opposite with a kinsman, surly with servants; let thy tongue tang arguments of state; put thyself into the trick of singularity: she thus advises thee that sighs for thee. Remember who commended thy yellow stockings, and wished to see thee ever cross-gartered: I say, remember."
+    },
+    {
+      "role": 5,
+      "start": 472.22,
+      "end": 497.22,
+      "text": "Go to, thou art made, if thou desirest to be so; if not, let me see thee a steward still, the fellow of servants, and not worthy to touch Fortune's fingers. Farewell. She that would alter services with thee, THE FORTUNATE-UNHAPPY.' Daylight and champaign discovers not more: this is open."
+    },
+    {
+      "role": 5,
+      "start": 497.22,
+      "end": 517.14,
+      "text": "I will be proud, I will read politic authors, I will baffle Sir Toby, I will wash off gross acquaintance, I will be point-devise the very man. I do not now fool myself, to let imagination jade me; for every reason excites to this, that my lady loves me."
+    },
+    {
+      "role": 5,
+      "start": 517.14,
+      "end": 531.12,
+      "text": "She did commend my yellow stockings of late, she did praise my leg being cross-gartered; and in this she manifests herself to my love, and with a kind of injunction drives me to these habits of her liking."
+    },
+    {
+      "role": 5,
+      "start": 531.12,
+      "end": 547.83,
+      "text": "I thank my stars I am happy. I will be strange, stout, in yellow stockings, and cross-gartered, even with the swiftness of putting on. Jove and my stars be praised! Here is yet a postscript."
+    },
+    {
+      "role": 0,
+      "start": 547.83,
+      "end": 547.83,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 547.83,
+      "end": 568.76,
+      "text": "'Thou canst not choose but know who I am. If thou entertainest my love, let it appear in thy smiling; thy smiles become thee well; therefore in my presence still smile, dear my sweet, I prithee.' Jove, I thank thee: I will smile; I will do everything that thou wilt have me."
+    },
+    {
+      "role": 0,
+      "start": 568.76,
+      "end": 569.86,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 569.86,
+      "end": 575.24,
+      "text": "I will not give my part of this sport for a pension of thousands to be paid from the Sophy."
+    },
+    {
+      "role": 1,
+      "start": 575.24,
+      "end": 578.57,
+      "text": "I could marry this wench for this device."
+    },
+    {
+      "role": 3,
+      "start": 578.57,
+      "end": 581.04,
+      "text": "So could I too."
+    },
+    {
+      "role": 1,
+      "start": 581.04,
+      "end": 584.99,
+      "text": "And ask no other dowry with her but such another jest."
+    },
+    {
+      "role": 3,
+      "start": 584.99,
+      "end": 587.38,
+      "text": "Nor I neither."
+    },
+    {
+      "role": 2,
+      "start": 587.38,
+      "end": 589.9,
+      "text": "Here comes my noble gull-catcher."
+    },
+    {
+      "role": 0,
+      "start": 589.9,
+      "end": 591.75,
+      "text": "Re-enter Maria."
+    },
+    {
+      "role": 1,
+      "start": 591.75,
+      "end": 594.66,
+      "text": "Wilt thou set thy foot o' my neck?"
+    },
+    {
+      "role": 3,
+      "start": 594.66,
+      "end": 597.63,
+      "text": "Or o' mine either?"
+    },
+    {
+      "role": 1,
+      "start": 597.63,
+      "end": 602.1,
+      "text": "Shall I play my freedom at traytrip, and become thy bond-slave?"
+    },
+    {
+      "role": 3,
+      "start": 602.1,
+      "end": 605.14,
+      "text": "I' faith, or I either?"
+    },
+    {
+      "role": 1,
+      "start": 605.14,
+      "end": 610.7,
+      "text": "Why, thou hast put him in such a dream, that when the image of it leaves him he must run mad."
+    },
+    {
+      "role": 4,
+      "start": 610.7,
+      "end": 613.76,
+      "text": "Nay, but say true; does it work upon him?"
+    },
+    {
+      "role": 1,
+      "start": 613.76,
+      "end": 616.66,
+      "text": "Like aqua-vitae with a midwife."
+    },
+    {
+      "role": 4,
+      "start": 616.66,
+      "end": 628.39,
+      "text": "If you will then see the fruits of the sport, mark his first approach before my lady: he will come to her in yellow stockings, and 'tis a colour she abhors, and cross-gartered, a fashion she detests;"
+    },
+    {
+      "role": 4,
+      "start": 628.39,
+      "end": 640.41,
+      "text": "and he will smile upon her, which will now be so unsuitable to her disposition, being addicted to a melancholy as she is, that it cannot but turn him into a notable contempt. If you will see it, follow me."
+    },
+    {
+      "role": 1,
+      "start": 640.41,
+      "end": 645.19,
+      "text": "To the gates of Tartar, thou most excellent devil of wit!"
+    },
+    {
+      "role": 3,
+      "start": 645.19,
+      "end": 646.94,
+      "text": "I'll make one too."
+    },
+    {
+      "role": 0,
+      "start": 646.94,
+      "end": 648.81,
+      "text": "Exeunt."
+    }
+  ]
+}

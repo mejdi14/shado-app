@@ -1,0 +1,131 @@
+{
+  "id": "twelfth-2-1",
+  "title": "Sebastian and Antonio",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Antonio",
+    "Sebastian"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Ernst Pattynama",
+    "Caprisha Page"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.57–00:03:06.18",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 168.61,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.99,
+      "text": "The sea-coast. Enter Antonio and Sebastian."
+    },
+    {
+      "role": 1,
+      "start": 4.99,
+      "end": 9.15,
+      "text": "Will you stay no longer? nor will you not that I go with you?"
+    },
+    {
+      "role": 2,
+      "start": 9.15,
+      "end": 30.68,
+      "text": "By your patience, no. My stars shine darkly over me: the malignancy of my fate might perhaps distemper yours; therefore I shall crave of you your leave that I may bear my evils alone: it were a bad recompense for your love, to lay any of them on you."
+    },
+    {
+      "role": 1,
+      "start": 30.68,
+      "end": 33.26,
+      "text": "Let me yet know of you whither you are bound."
+    },
+    {
+      "role": 2,
+      "start": 33.26,
+      "end": 53.06,
+      "text": "No, sooth, sir: my determinate voyage is mere extravagancy. But I perceive in you so excellent a touch of modesty, that you will not extort from me what I am willing to keep in; therefore it charges me in manners the rather to express myself."
+    },
+    {
+      "role": 2,
+      "start": 53.06,
+      "end": 66.1,
+      "text": "You must know of me then, Antonio, my name is Sebastian, which I called Roderigo. My father was that Sebastian of Messaline, whom I know you have heard of."
+    },
+    {
+      "role": 2,
+      "start": 66.1,
+      "end": 84.62,
+      "text": "He left behind him myself and a sister, both born in an hour: if the heavens had been pleased, would we had so ended! but you, sir, altered that; for some hour before you took me from the breach of the sea was my sister drowned."
+    },
+    {
+      "role": 1,
+      "start": 84.62,
+      "end": 86.43,
+      "text": "Alas the day!"
+    },
+    {
+      "role": 2,
+      "start": 86.43,
+      "end": 103.49,
+      "text": "A lady, sir, though it was said she much resembled me, was yet of many accounted beautiful: but, though I could not with such estimable wonder overfar believe that, yet thus far I will boldly publish her;"
+    },
+    {
+      "role": 2,
+      "start": 103.49,
+      "end": 116.47,
+      "text": "she bore a mind that envy could not but call fair. She is drowned already, sir, with salt water, though I seem to drown her remembrance again with more."
+    },
+    {
+      "role": 1,
+      "start": 116.47,
+      "end": 119.42,
+      "text": "Pardon me, sir, your bad entertainment."
+    },
+    {
+      "role": 2,
+      "start": 119.42,
+      "end": 122.45,
+      "text": "O good Antonio, forgive me your trouble."
+    },
+    {
+      "role": 1,
+      "start": 122.45,
+      "end": 126.74,
+      "text": "If you will not murder me for my love, let me be your servant."
+    },
+    {
+      "role": 2,
+      "start": 126.74,
+      "end": 134.14,
+      "text": "If you will not undo what you have done, that is, kill him whom you have recovered, desire it not."
+    },
+    {
+      "role": 2,
+      "start": 134.14,
+      "end": 150.44,
+      "text": "Fare ye well at once: my bosom is full of kindness, and I am yet so near the manners of my mother, that upon the least occasion more mine eyes will tell tales of me. I am bound to the Count Orsino's court: farewell."
+    },
+    {
+      "role": 0,
+      "start": 150.44,
+      "end": 151.21,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 151.21,
+      "end": 166.93,
+      "text": "The gentleness of all the gods go with thee! I have many enemies in Orsino's court, Else would I very shortly see thee there. But, come what may, I do adore thee so, That danger shall seem sport, and I will go."
+    },
+    {
+      "role": 0,
+      "start": 166.93,
+      "end": 168.61,
+      "text": "Exit."
+    }
+  ]
+}

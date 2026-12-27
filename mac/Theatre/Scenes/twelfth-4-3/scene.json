@@ -1,0 +1,89 @@
+{
+  "id": "twelfth-4-3",
+  "title": "A Secret Marriage",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Sebastian",
+    "Olivia"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Caprisha Page",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:09:32.44–00:11:44.08",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 131.64,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Olivia's garden. Enter Sebastian."
+    },
+    {
+      "role": 1,
+      "start": 3.6,
+      "end": 22.42,
+      "text": "This is the air; that is the glorious sun; This pearl she gave me, I do feel't and see't; And though 'tis wonder that enwraps me thus, Yet 'tis not madness. Where's Antonio, then?"
+    },
+    {
+      "role": 1,
+      "start": 22.42,
+      "end": 41.22,
+      "text": "I could not find him at the Elephant: Yet there he was; and there I found this credit, That he did range the town to seek me out. His counsel now might do me golden service; For though my soul disputes well with my sense,"
+    },
+    {
+      "role": 1,
+      "start": 41.22,
+      "end": 65.54,
+      "text": "That this may be some error, but no madness, Yet doth this accident and flood of fortune So far exceed all instance, all discourse, That I am ready to distrust mine eyes And wrangle with my reason that persuades me To any other trust but that I am mad Or else the lady's mad;"
+    },
+    {
+      "role": 1,
+      "start": 65.54,
+      "end": 86.74,
+      "text": "yet, if 'twere so, She could not sway her house, command her followers, Take and give back affairs and their dispatch With such a smooth, discreet and stable bearing As I perceive she does: there's something in't That is deceiveable. But here the lady comes."
+    },
+    {
+      "role": 0,
+      "start": 86.74,
+      "end": 89.16,
+      "text": "Enter Olivia and Priest."
+    },
+    {
+      "role": 2,
+      "start": 89.16,
+      "end": 107.01,
+      "text": "Blame not this haste of mine. If you mean well, Now go with me and with this holy man Into the chantry by: there, before him, And underneath that consecrated roof, Plight me the full assurance of your faith; That my most jealous and too doubtful soul May live at peace."
+    },
+    {
+      "role": 2,
+      "start": 107.01,
+      "end": 116.04,
+      "text": "He shall conceal it Whiles you are willing it shall come to note, What time we will our celebration keep According to my birth. What do you say?"
+    },
+    {
+      "role": 1,
+      "start": 116.04,
+      "end": 122.78,
+      "text": "I'll follow this good man, and go with you; And, having sworn truth, ever will be true."
+    },
+    {
+      "role": 2,
+      "start": 122.78,
+      "end": 129.73,
+      "text": "Then lead the way, good father; and heavens so shine, That they may fairly note this act of mine!"
+    },
+    {
+      "role": 0,
+      "start": 129.73,
+      "end": 131.64,
+      "text": "Exeunt."
+    }
+  ]
+}

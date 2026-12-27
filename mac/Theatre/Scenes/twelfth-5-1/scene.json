@@ -1,0 +1,1093 @@
+{
+  "id": "twelfth-5-1",
+  "title": "The Twins Reunited",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Fabian",
+    "Feste (Clown)",
+    "Orsino",
+    "Viola",
+    "First Officer",
+    "Antonio",
+    "Olivia",
+    "Priest",
+    "Sir Andrew",
+    "Sir Toby Belch",
+    "Sebastian",
+    "Malvolio"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Allison Walker Elders",
+    "Chris Marcellus",
+    "Algy Pug",
+    "Elizabeth Klett",
+    "Charlotte Duckett",
+    "Ernst Pattynama",
+    "Arielle Lipshaw",
+    "Grace Garrett",
+    "mb",
+    "Bruce Pirie",
+    "Caprisha Page",
+    "Timothy Ferguson"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.30–00:16:07.62, 00:16:08.86–00:16:10.51, 00:16:07.62–00:16:08.86, 00:16:10.51–00:22:21.04",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 1323.74,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.9,
+      "text": "Before Olivia's house. Enter Clown and Fabian."
+    },
+    {
+      "role": 1,
+      "start": 4.9,
+      "end": 8.51,
+      "text": "Now, as thou lovest me, let me see his letter."
+    },
+    {
+      "role": 2,
+      "start": 8.51,
+      "end": 11.19,
+      "text": "Good Master Fabian, grant me another request."
+    },
+    {
+      "role": 1,
+      "start": 11.19,
+      "end": 12.23,
+      "text": "Any thing."
+    },
+    {
+      "role": 2,
+      "start": 12.23,
+      "end": 13.94,
+      "text": "Do not desire to see this letter."
+    },
+    {
+      "role": 1,
+      "start": 13.94,
+      "end": 18.69,
+      "text": "This is, to give a dog, and in recompense desire my dog again."
+    },
+    {
+      "role": 0,
+      "start": 18.69,
+      "end": 23.14,
+      "text": "Enter Duke Orsino, Viola, Curio, and Lords."
+    },
+    {
+      "role": 3,
+      "start": 23.14,
+      "end": 26.94,
+      "text": "Belong you to the Lady Olivia, friends?"
+    },
+    {
+      "role": 2,
+      "start": 26.94,
+      "end": 29.36,
+      "text": "Ay, sir; we are some of her trappings."
+    },
+    {
+      "role": 3,
+      "start": 29.36,
+      "end": 33.78,
+      "text": "I know thee well; how dost thou, my good fellow?"
+    },
+    {
+      "role": 2,
+      "start": 33.78,
+      "end": 37.28,
+      "text": "Truly, sir, the better for my foes and the worse for my friends."
+    },
+    {
+      "role": 3,
+      "start": 37.28,
+      "end": 41.25,
+      "text": "Just the contrary; the better for thy friends."
+    },
+    {
+      "role": 2,
+      "start": 41.25,
+      "end": 43.24,
+      "text": "No, sir, the worse."
+    },
+    {
+      "role": 3,
+      "start": 43.24,
+      "end": 44.88,
+      "text": "How can that be?"
+    },
+    {
+      "role": 2,
+      "start": 44.88,
+      "end": 55.62,
+      "text": "Marry, sir, they praise me and make an ass of me; now my foes tell me plainly I am an ass: so that by my foes, sir I profit in the knowledge of myself, and by my friends, I am abused:"
+    },
+    {
+      "role": 2,
+      "start": 55.62,
+      "end": 64.67,
+      "text": "so that, conclusions to be as kisses, if your four negatives make your two affirmatives why then, the worse for my friends and the better for my foes."
+    },
+    {
+      "role": 3,
+      "start": 64.67,
+      "end": 66.7,
+      "text": "Why, this is excellent."
+    },
+    {
+      "role": 2,
+      "start": 66.7,
+      "end": 70.7,
+      "text": "By my troth, sir, no; though it please you to be one of my friends."
+    },
+    {
+      "role": 3,
+      "start": 70.7,
+      "end": 74.58,
+      "text": "Thou shalt not be the worse for me: there's gold."
+    },
+    {
+      "role": 2,
+      "start": 74.58,
+      "end": 78.26,
+      "text": "But that it would be double-dealing, sir, I would you could make it another."
+    },
+    {
+      "role": 3,
+      "start": 78.26,
+      "end": 81.46,
+      "text": "O, you give me ill counsel."
+    },
+    {
+      "role": 2,
+      "start": 81.46,
+      "end": 86.45,
+      "text": "Put your grace in your pocket, sir, for this once, and let your flesh and blood obey it."
+    },
+    {
+      "role": 3,
+      "start": 86.45,
+      "end": 92.52,
+      "text": "Well, I will be so much a sinner, to be a double-dealer: there's another."
+    },
+    {
+      "role": 2,
+      "start": 92.52,
+      "end": 106.7,
+      "text": "Primo, secundo, tertio, is a good play; and the old saying is, the third pays for all: the triplex, sir, is a good tripping measure; or the bells of Saint Bennet, sir, may put you in mind; one, two, three."
+    },
+    {
+      "role": 3,
+      "start": 106.7,
+      "end": 118.93,
+      "text": "You can fool no more money out of me at this throw: if you will let your lady know I am here to speak with her, and bring her along with you, it may awake my bounty further."
+    },
+    {
+      "role": 2,
+      "start": 118.93,
+      "end": 131.68,
+      "text": "Marry, sir, lullaby to your bounty till I come again. I go, sir; but I would not have you to think that my desire of having is the sin of covetousness: but, as you say, sir, let your bounty take a nap, I will awake it anon."
+    },
+    {
+      "role": 0,
+      "start": 131.68,
+      "end": 132.88,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 132.88,
+      "end": 135.59,
+      "text": "Here comes the man, sir, that did rescue me."
+    },
+    {
+      "role": 0,
+      "start": 135.59,
+      "end": 138.24,
+      "text": "Enter Antonio and Officers."
+    },
+    {
+      "role": 3,
+      "start": 138.24,
+      "end": 155.34,
+      "text": "That face of his I do remember well; Yet, when I saw it last, it was besmear'd As black as Vulcan in the smoke of war: A bawbling vessel was he captain of, For shallow draught and bulk unprizable;"
+    },
+    {
+      "role": 3,
+      "start": 155.34,
+      "end": 168.28,
+      "text": "With which such scathful grapple did he make With the most noble bottom of our fleet, That very envy and the tongue of loss Cried fame and honour on him. What's the matter?"
+    },
+    {
+      "role": 5,
+      "start": 168.28,
+      "end": 182.46,
+      "text": "Orsino, this is that Antonio That took the Phoenix and her fraught from Candy; And this is he that did the Tiger board, When your young nephew Titus lost his leg: Here in the streets, desperate of shame and state, In private brabble did we apprehend him."
+    },
+    {
+      "role": 4,
+      "start": 182.46,
+      "end": 192.18,
+      "text": "He did me kindness, sir, drew on my side; But in conclusion put strange speech upon me: I know not what 'twas but distraction."
+    },
+    {
+      "role": 3,
+      "start": 192.18,
+      "end": 206.57,
+      "text": "Notable pirate! thou salt-water thief! What foolish boldness brought thee to their mercies, Whom thou, in terms so bloody and so dear, Hast made thine enemies?"
+    },
+    {
+      "role": 6,
+      "start": 206.57,
+      "end": 232.87,
+      "text": "Orsino, noble sir, Be pleased that I shake off these names you give me: Antonio never yet was thief or pirate, Though I confess, on base and ground enough, Orsino's enemy. A witchcraft drew me hither: That most ingrateful boy there by your side, From the rude sea's enraged and foamy mouth Did I redeem;"
+    },
+    {
+      "role": 6,
+      "start": 232.87,
+      "end": 254.16,
+      "text": "a wreck past hope he was: His life I gave him and did thereto add My love, without retention or restraint, All his in dedication; for his sake Did I expose myself, pure for his love, Into the danger of this adverse town; Drew to defend him when he was beset:"
+    },
+    {
+      "role": 6,
+      "start": 254.16,
+      "end": 273.3,
+      "text": "Where being apprehended, his false cunning, Not meaning to partake with me in danger, Taught him to face me out of his acquaintance, And grew a twenty years removed thing While one would wink; denied me mine own purse, Which I had recommended to his use Not half an hour before."
+    },
+    {
+      "role": 4,
+      "start": 273.3,
+      "end": 275.14,
+      "text": "How can this be?"
+    },
+    {
+      "role": 3,
+      "start": 275.14,
+      "end": 277.61,
+      "text": "When came he to this town?"
+    },
+    {
+      "role": 6,
+      "start": 277.61,
+      "end": 286.96,
+      "text": "To-day, my lord; and for three months before, No interim, not a minute's vacancy, Both day and night did we keep company."
+    },
+    {
+      "role": 0,
+      "start": 286.96,
+      "end": 289.54,
+      "text": "Enter Olivia and Attendants."
+    },
+    {
+      "role": 3,
+      "start": 289.54,
+      "end": 305.46,
+      "text": "Here comes the countess: now heaven walks on earth. But for thee, fellow; fellow, thy words are madness: Three months this youth hath tended upon me; But more of that anon. Take him aside."
+    },
+    {
+      "role": 7,
+      "start": 305.46,
+      "end": 315.2,
+      "text": "What would my lord, but that he may not have, Wherein Olivia may seem serviceable? Cesario, you do not keep promise with me."
+    },
+    {
+      "role": 4,
+      "start": 315.2,
+      "end": 316.14,
+      "text": "Madam!"
+    },
+    {
+      "role": 3,
+      "start": 316.14,
+      "end": 317.97,
+      "text": "Gracious Olivia,--"
+    },
+    {
+      "role": 7,
+      "start": 317.97,
+      "end": 320.88,
+      "text": "What do you say, Cesario? Good my lord,--"
+    },
+    {
+      "role": 4,
+      "start": 320.88,
+      "end": 323.9,
+      "text": "My lord would speak; my duty hushes me."
+    },
+    {
+      "role": 7,
+      "start": 323.9,
+      "end": 330.45,
+      "text": "If it be aught to the old tune, my lord, It is as fat and fulsome to mine ear As howling after music."
+    },
+    {
+      "role": 3,
+      "start": 330.45,
+      "end": 332.87,
+      "text": "Still so cruel?"
+    },
+    {
+      "role": 7,
+      "start": 332.87,
+      "end": 335.04,
+      "text": "Still so constant, lord."
+    },
+    {
+      "role": 3,
+      "start": 335.04,
+      "end": 350.74,
+      "text": "What, to perverseness? you uncivil lady, To whose ingrate and unauspicious altars My soul the faithfull'st offerings hath breathed out That e'er devotion tender'd! What shall I do?"
+    },
+    {
+      "role": 7,
+      "start": 350.74,
+      "end": 353.66,
+      "text": "Even what it please my lord, that shall become him."
+    },
+    {
+      "role": 3,
+      "start": 353.66,
+      "end": 366.4,
+      "text": "Why should I not, had I the heart to do it, Like to the Egyptian thief at point of death, Kill what I love?--a savage jealousy That sometimes savours nobly."
+    },
+    {
+      "role": 3,
+      "start": 366.4,
+      "end": 381.96,
+      "text": "But hear me this: Since you to non-regardance cast my faith, And that I partly know the instrument That screws me from my true place in your favour, Live you the marble-breasted tyrant still;"
+    },
+    {
+      "role": 3,
+      "start": 381.96,
+      "end": 396.48,
+      "text": "But this your minion, whom I know you love, And whom, by heaven I swear, I tender dearly, Him will I tear out of that cruel eye, Where he sits crowned in his master's spite."
+    },
+    {
+      "role": 3,
+      "start": 396.48,
+      "end": 407.48,
+      "text": "Come, boy, with me; my thoughts are ripe in mischief: I'll sacrifice the lamb that I do love, To spite a raven's heart within a dove."
+    },
+    {
+      "role": 4,
+      "start": 407.48,
+      "end": 414.47,
+      "text": "And I, most jocund, apt and willingly, To do you rest, a thousand deaths would die."
+    },
+    {
+      "role": 7,
+      "start": 414.47,
+      "end": 416.38,
+      "text": "Where goes Cesario?"
+    },
+    {
+      "role": 4,
+      "start": 416.38,
+      "end": 429.56,
+      "text": "After him I love More than I love these eyes, more than my life, More, by all mores, than e'er I shall love wife. If I do feign, you witnesses above Punish my life for tainting of my love!"
+    },
+    {
+      "role": 7,
+      "start": 429.56,
+      "end": 433.86,
+      "text": "Ay me, detested! how am I beguiled!"
+    },
+    {
+      "role": 4,
+      "start": 433.86,
+      "end": 436.69,
+      "text": "Who does beguile you? who does do you wrong?"
+    },
+    {
+      "role": 7,
+      "start": 436.69,
+      "end": 441.89,
+      "text": "Hast thou forgot thyself? is it so long? Call forth the holy father."
+    },
+    {
+      "role": 3,
+      "start": 441.89,
+      "end": 443.8,
+      "text": "Come, away!"
+    },
+    {
+      "role": 7,
+      "start": 443.8,
+      "end": 448.25,
+      "text": "Whither, my lord? Cesario, husband, stay."
+    },
+    {
+      "role": 3,
+      "start": 448.25,
+      "end": 449.56,
+      "text": "Husband!"
+    },
+    {
+      "role": 7,
+      "start": 449.56,
+      "end": 452.32,
+      "text": "Ay, husband: can he that deny?"
+    },
+    {
+      "role": 3,
+      "start": 452.32,
+      "end": 454.52,
+      "text": "Her husband, sirrah!"
+    },
+    {
+      "role": 4,
+      "start": 454.52,
+      "end": 457.48,
+      "text": "No, my lord, not I."
+    },
+    {
+      "role": 7,
+      "start": 457.48,
+      "end": 470.24,
+      "text": "Alas, it is the baseness of thy fear That makes thee strangle thy propriety: Fear not, Cesario; take thy fortunes up; Be that thou know'st thou art, and then thou art As great as that thou fear'st."
+    },
+    {
+      "role": 0,
+      "start": 470.24,
+      "end": 471.66,
+      "text": "Enter Priest."
+    },
+    {
+      "role": 7,
+      "start": 471.66,
+      "end": 485.96,
+      "text": "O, welcome, father! Father, I charge thee, by thy reverence, Here to unfold, though lately we intended To keep in darkness what occasion now Reveals before 'tis ripe, what thou dost know Hath newly pass'd between this youth and me."
+    },
+    {
+      "role": 8,
+      "start": 485.96,
+      "end": 496.49,
+      "text": "A contract of eternal bond of love, Confirm'd by mutual joinder of your hands, Attested by the holy close of lips, Strengthen'd by interchangement of your rings;"
+    },
+    {
+      "role": 8,
+      "start": 496.49,
+      "end": 507.04,
+      "text": "And all the ceremony of this compact Seal'd in my function, by my testimony: Since when, my watch hath told me, toward my grave I have travell'd but two hours."
+    },
+    {
+      "role": 3,
+      "start": 507.04,
+      "end": 528.86,
+      "text": "O thou dissembling cub! what wilt thou be When time hath sow'd a grizzle on thy case? Or will not else thy craft so quickly grow, That thine own trip shall be thine overthrow? Farewell, and take her; but direct thy feet Where thou and I henceforth may never meet."
+    },
+    {
+      "role": 4,
+      "start": 528.86,
+      "end": 531.05,
+      "text": "My lord, I do protest--"
+    },
+    {
+      "role": 7,
+      "start": 531.05,
+      "end": 536.11,
+      "text": "O, do not swear! Hold little faith, though thou hast too much fear."
+    },
+    {
+      "role": 0,
+      "start": 536.11,
+      "end": 537.72,
+      "text": "Enter Sir Andrew."
+    },
+    {
+      "role": 9,
+      "start": 537.72,
+      "end": 543.52,
+      "text": "For the love of God, a surgeon! Send one presently to Sir Toby."
+    },
+    {
+      "role": 7,
+      "start": 543.52,
+      "end": 544.74,
+      "text": "What's the matter?"
+    },
+    {
+      "role": 9,
+      "start": 544.74,
+      "end": 557.04,
+      "text": "He has broke my head across and has given Sir Toby a bloody coxcomb too: for the love of God, your help! I had rather than forty pound I were at home."
+    },
+    {
+      "role": 7,
+      "start": 557.04,
+      "end": 559.12,
+      "text": "Who has done this, Sir Andrew?"
+    },
+    {
+      "role": 9,
+      "start": 559.12,
+      "end": 567.86,
+      "text": "The count's gentleman, one Cesario: we took him for a coward, but he's the very devil incardinate."
+    },
+    {
+      "role": 3,
+      "start": 567.86,
+      "end": 570.95,
+      "text": "My gentleman, Cesario?"
+    },
+    {
+      "role": 9,
+      "start": 570.95,
+      "end": 579.48,
+      "text": "'Od's lifelings, here he is! You broke my head for nothing; and that that I did, I was set on to do't by Sir Toby."
+    },
+    {
+      "role": 4,
+      "start": 579.48,
+      "end": 588.54,
+      "text": "Why do you speak to me? I never hurt you: You drew your sword upon me without cause; But I bespoke you fair, and hurt you not."
+    },
+    {
+      "role": 9,
+      "start": 588.54,
+      "end": 595.77,
+      "text": "If a bloody coxcomb be a hurt, you have hurt me: I think you set nothing by a bloody coxcomb."
+    },
+    {
+      "role": 0,
+      "start": 595.77,
+      "end": 598.4,
+      "text": "Enter Sir Toby Belch and Clown."
+    },
+    {
+      "role": 9,
+      "start": 598.4,
+      "end": 609.49,
+      "text": "Here comes Sir Toby halting; you shall hear more: but if he had not been in drink, he would have tickled you othergates than he did."
+    },
+    {
+      "role": 3,
+      "start": 609.49,
+      "end": 613.3,
+      "text": "How now, gentleman! how is't with you?"
+    },
+    {
+      "role": 10,
+      "start": 613.3,
+      "end": 620.08,
+      "text": "That's all one: has hurt me, and there's the end on't. Sot, didst see Dick surgeon, sot?"
+    },
+    {
+      "role": 2,
+      "start": 620.08,
+      "end": 625.25,
+      "text": "O, he's drunk, Sir Toby, an hour agone; his eyes were set at eight i' the morning."
+    },
+    {
+      "role": 10,
+      "start": 625.25,
+      "end": 631.36,
+      "text": "Then he's a rogue, and a passy measures panyn: I hate a drunken rogue."
+    },
+    {
+      "role": 7,
+      "start": 631.36,
+      "end": 635.5,
+      "text": "Away with him! Who hath made this havoc with them?"
+    },
+    {
+      "role": 9,
+      "start": 635.5,
+      "end": 641.64,
+      "text": "I'll help you, Sir Toby, because well be dressed together."
+    },
+    {
+      "role": 10,
+      "start": 641.64,
+      "end": 651.79,
+      "text": "Will you help? an ass-head and a coxcomb and a knave, a thin-faced knave, a gull!"
+    },
+    {
+      "role": 7,
+      "start": 651.79,
+      "end": 655.09,
+      "text": "Get him to bed, and let his hurt be look'd to."
+    },
+    {
+      "role": 0,
+      "start": 655.09,
+      "end": 661.14,
+      "text": "Exeunt Clown, Fabian, Sir Toby Belch, and Sir Andrew. Enter Sebastian."
+    },
+    {
+      "role": 11,
+      "start": 661.14,
+      "end": 671.21,
+      "text": "I am sorry, madam, I have hurt your kinsman: But, had it been the brother of my blood, I must have done no less with wit and safety."
+    },
+    {
+      "role": 11,
+      "start": 671.21,
+      "end": 682.94,
+      "text": "You throw a strange regard upon me, and by that I do perceive it hath offended you: Pardon me, sweet one, even for the vows We made each other but so late ago."
+    },
+    {
+      "role": 3,
+      "start": 682.94,
+      "end": 693.44,
+      "text": "One face, one voice, one habit, and two persons, A natural perspective, that is and is not!"
+    },
+    {
+      "role": 11,
+      "start": 693.44,
+      "end": 700.98,
+      "text": "Antonio, O my dear Antonio! How have the hours rack'd and tortured me, Since I have lost thee!"
+    },
+    {
+      "role": 6,
+      "start": 700.98,
+      "end": 702.64,
+      "text": "Sebastian are you?"
+    },
+    {
+      "role": 11,
+      "start": 702.64,
+      "end": 704.8,
+      "text": "Fear'st thou that, Antonio?"
+    },
+    {
+      "role": 6,
+      "start": 704.8,
+      "end": 714.72,
+      "text": "How have you made division of yourself? An apple, cleft in two, is not more twin Than these two creatures. Which is Sebastian?"
+    },
+    {
+      "role": 7,
+      "start": 714.72,
+      "end": 716.71,
+      "text": "Most wonderful!"
+    },
+    {
+      "role": 11,
+      "start": 716.71,
+      "end": 735.93,
+      "text": "Do I stand there? I never had a brother; Nor can there be that deity in my nature, Of here and every where. I had a sister, Whom the blind waves and surges have devour'd. Of charity, what kin are you to me? What countryman? what name? what parentage?"
+    },
+    {
+      "role": 4,
+      "start": 735.93,
+      "end": 753.21,
+      "text": "Of Messaline: Sebastian was my father; Such a Sebastian was my brother too, So went he suited to his watery tomb: If spirits can assume both form and suit You come to fright us."
+    },
+    {
+      "role": 11,
+      "start": 753.21,
+      "end": 773.46,
+      "text": "A spirit I am indeed; But am in that dimension grossly clad Which from the womb I did participate. Were you a woman, as the rest goes even, I should my tears let fall upon your cheek, And say 'Thrice-welcome, drowned Viola!'"
+    },
+    {
+      "role": 4,
+      "start": 773.46,
+      "end": 776.02,
+      "text": "My father had a mole upon his brow."
+    },
+    {
+      "role": 11,
+      "start": 776.02,
+      "end": 777.82,
+      "text": "And so had mine."
+    },
+    {
+      "role": 4,
+      "start": 777.82,
+      "end": 783.04,
+      "text": "And died that day when Viola from her birth Had number'd thirteen years."
+    },
+    {
+      "role": 11,
+      "start": 783.04,
+      "end": 792.12,
+      "text": "O, that record is lively in my soul! He finished indeed his mortal act That day that made my sister thirteen years."
+    },
+    {
+      "role": 4,
+      "start": 792.12,
+      "end": 807.38,
+      "text": "If nothing lets to make us happy both But this my masculine usurp'd attire, Do not embrace me till each circumstance Of place, time, fortune, do cohere and jump That I am Viola:"
+    },
+    {
+      "role": 4,
+      "start": 807.38,
+      "end": 824.78,
+      "text": "which to confirm, I'll bring you to a captain in this town, Where lie my maiden weeds; by whose gentle help I was preserved to serve this noble count. All the occurrence of my fortune since Hath been between this lady and this lord."
+    },
+    {
+      "role": 0,
+      "start": 824.78,
+      "end": 826.1,
+      "text": "To Olivia."
+    },
+    {
+      "role": 11,
+      "start": 826.1,
+      "end": 844.36,
+      "text": "So comes it, lady, you have been mistook: But nature to her bias drew in that. You would have been contracted to a maid; Nor are you therein, by my life, deceived, You are betroth'd both to a maid and man."
+    },
+    {
+      "role": 3,
+      "start": 844.36,
+      "end": 855.58,
+      "text": "Be not amazed; right noble is his blood. If this be so, as yet the glass seems true, I shall have share in this most happy wreck."
+    },
+    {
+      "role": 0,
+      "start": 855.58,
+      "end": 856.92,
+      "text": "To Viola."
+    },
+    {
+      "role": 3,
+      "start": 856.92,
+      "end": 863.32,
+      "text": "Boy, thou hast said to me a thousand times Thou never shouldst love woman like to me."
+    },
+    {
+      "role": 4,
+      "start": 863.32,
+      "end": 873.44,
+      "text": "And all those sayings will I overswear; And those swearings keep as true in soul As doth that orbed continent the fire That severs day from night."
+    },
+    {
+      "role": 3,
+      "start": 873.44,
+      "end": 878.88,
+      "text": "Give me thy hand; And let me see thee in thy woman's weeds."
+    },
+    {
+      "role": 4,
+      "start": 878.88,
+      "end": 890.7,
+      "text": "The captain that did bring me first on shore Hath my maid's garments: he upon some action Is now in durance, at Malvolio's suit, A gentleman, and follower of my lady's."
+    },
+    {
+      "role": 7,
+      "start": 890.7,
+      "end": 900.46,
+      "text": "He shall enlarge him: fetch Malvolio hither: And yet, alas, now I remember me, They say, poor gentleman, he's much distract."
+    },
+    {
+      "role": 0,
+      "start": 900.46,
+      "end": 904.08,
+      "text": "Re-enter Clown with a letter, and Fabian."
+    },
+    {
+      "role": 7,
+      "start": 904.08,
+      "end": 910.29,
+      "text": "A most extracting frenzy of mine own From my remembrance clearly banish'd his. How does he, sirrah?"
+    },
+    {
+      "role": 2,
+      "start": 910.29,
+      "end": 923.88,
+      "text": "Truly, madam, he holds Belzebub at the staves's end as well as a man in his case may do: has here writ a letter to you; I should have given't you to-day morning, but as a madman's epistles are no gospels, so it skills not much when they are delivered."
+    },
+    {
+      "role": 7,
+      "start": 923.88,
+      "end": 925.62,
+      "text": "Open't, and read it."
+    },
+    {
+      "role": 2,
+      "start": 925.62,
+      "end": 930.76,
+      "text": "Look then to be well edified when the fool delivers the madman."
+    },
+    {
+      "role": 0,
+      "start": 930.76,
+      "end": 930.76,
+      "text": "Reads."
+    },
+    {
+      "role": 2,
+      "start": 930.76,
+      "end": 933.55,
+      "text": "'By the Lord, madam,'--"
+    },
+    {
+      "role": 7,
+      "start": 933.55,
+      "end": 935.24,
+      "text": "How now! art thou mad?"
+    },
+    {
+      "role": 2,
+      "start": 935.24,
+      "end": 941.46,
+      "text": "No, madam, I do but read madness: an your ladyship will have it as it ought to be, you must allow Vox."
+    },
+    {
+      "role": 7,
+      "start": 941.46,
+      "end": 943.9,
+      "text": "Prithee, read i' thy right wits."
+    },
+    {
+      "role": 2,
+      "start": 943.9,
+      "end": 950.32,
+      "text": "So I do, madonna; but to read his right wits is to read thus: therefore perpend, my princess, and give ear."
+    },
+    {
+      "role": 7,
+      "start": 950.32,
+      "end": 951.97,
+      "text": "Read it you, sirrah."
+    },
+    {
+      "role": 0,
+      "start": 951.97,
+      "end": 953.21,
+      "text": "To Fabian."
+    },
+    {
+      "role": 0,
+      "start": 953.21,
+      "end": 953.21,
+      "text": "Reads."
+    },
+    {
+      "role": 1,
+      "start": 953.21,
+      "end": 965.04,
+      "text": "'By the Lord, madam, you wrong me, and the world shall know it: though you have put me into darkness and given your drunken cousin rule over me, yet have I the benefit of my senses as well as your ladyship."
+    },
+    {
+      "role": 1,
+      "start": 965.04,
+      "end": 981.0,
+      "text": "I have your own letter that induced me to the semblance I put on; with the which I doubt not but to do myself much right, or you much shame. Think of me as you please. I leave my duty a little unthought of and speak out of my injury. THE MADLY-USED MALVOLIO.'"
+    },
+    {
+      "role": 7,
+      "start": 981.0,
+      "end": 982.56,
+      "text": "Did he write this?"
+    },
+    {
+      "role": 2,
+      "start": 982.56,
+      "end": 983.64,
+      "text": "Ay, madam."
+    },
+    {
+      "role": 3,
+      "start": 983.64,
+      "end": 987.16,
+      "text": "This savours not much of distraction."
+    },
+    {
+      "role": 7,
+      "start": 987.16,
+      "end": 989.88,
+      "text": "See him deliver'd, Fabian; bring him hither."
+    },
+    {
+      "role": 0,
+      "start": 989.88,
+      "end": 991.56,
+      "text": "Exit Fabian."
+    },
+    {
+      "role": 7,
+      "start": 991.56,
+      "end": 1003.67,
+      "text": "My lord so please you, these things further thought on, To think me as well a sister as a wife, One day shall crown the alliance on't, so please you, Here at my house and at my proper cost."
+    },
+    {
+      "role": 3,
+      "start": 1003.67,
+      "end": 1007.36,
+      "text": "Madam, I am most apt to embrace your offer."
+    },
+    {
+      "role": 0,
+      "start": 1007.36,
+      "end": 1008.48,
+      "text": "To Viola."
+    },
+    {
+      "role": 3,
+      "start": 1008.48,
+      "end": 1026.93,
+      "text": "Your master quits you; and for your service done him, So much against the mettle of your sex, So far beneath your soft and tender breeding, And since you call'd me master for so long, Here is my hand: you shall from this time be Your master's mistress."
+    },
+    {
+      "role": 7,
+      "start": 1026.93,
+      "end": 1030.16,
+      "text": "A sister! you are she."
+    },
+    {
+      "role": 0,
+      "start": 1030.16,
+      "end": 1032.96,
+      "text": "Re-enter Fabian, with Malvolio."
+    },
+    {
+      "role": 3,
+      "start": 1032.96,
+      "end": 1035.02,
+      "text": "Is this the madman?"
+    },
+    {
+      "role": 7,
+      "start": 1035.02,
+      "end": 1038.96,
+      "text": "Ay, my lord, this same. How now, Malvolio!"
+    },
+    {
+      "role": 12,
+      "start": 1038.96,
+      "end": 1043.19,
+      "text": "Madam, you have done me wrong, Notorious wrong."
+    },
+    {
+      "role": 7,
+      "start": 1043.19,
+      "end": 1045.58,
+      "text": "Have I, Malvolio? no."
+    },
+    {
+      "role": 12,
+      "start": 1045.58,
+      "end": 1063.09,
+      "text": "Lady, you have. Pray you, peruse that letter. You must not now deny it is your hand: Write from it, if you can, in hand or phrase; Or say 'tis not your seal, nor your invention: You can say none of this:"
+    },
+    {
+      "role": 12,
+      "start": 1063.09,
+      "end": 1078.54,
+      "text": "well, grant it then And tell me, in the modesty of honour, Why you have given me such clear lights of favour, Bade me come smiling and cross-garter'd to you, To put on yellow stockings and to frown Upon Sir Toby and the lighter people;"
+    },
+    {
+      "role": 12,
+      "start": 1078.54,
+      "end": 1096.24,
+      "text": "And, acting this in an obedient hope, Why have you suffer'd me to be imprison'd, Kept in a dark house, visited by the priest, And made the most notorious geck and gull That e'er invention play'd on? tell me why."
+    },
+    {
+      "role": 7,
+      "start": 1096.24,
+      "end": 1117.84,
+      "text": "Alas, Malvolio, this is not my writing, Though, I confess, much like the character But out of question 'tis Maria's hand. And now I do bethink me, it was she First told me thou wast mad; then camest in smiling, And in such forms which here were presupposed Upon thee in the letter."
+    },
+    {
+      "role": 7,
+      "start": 1117.84,
+      "end": 1129.0,
+      "text": "Prithee, be content: This practise hath most shrewdly pass'd upon thee; But when we know the grounds and authors of it, Thou shalt be both the plaintiff and the judge Of thine own cause."
+    },
+    {
+      "role": 1,
+      "start": 1129.0,
+      "end": 1152.73,
+      "text": "Good madam, hear me speak, And let no quarrel nor no brawl to come Taint the condition of this present hour, Which I have wonder'd at. In hope it shall not, Most freely I confess, myself and Toby Set this device against Malvolio here, Upon some stubborn and uncourteous parts We had conceived against him:"
+    },
+    {
+      "role": 1,
+      "start": 1152.73,
+      "end": 1170.82,
+      "text": "Maria writ The letter at Sir Toby's great importance; In recompense whereof he hath married her. How with a sportful malice it was follow'd, May rather pluck on laughter than revenge; If that the injuries be justly weigh'd That have on both sides pass'd."
+    },
+    {
+      "role": 7,
+      "start": 1170.82,
+      "end": 1174.94,
+      "text": "Alas, poor fool, how have they baffled thee!"
+    },
+    {
+      "role": 2,
+      "start": 1174.94,
+      "end": 1188.36,
+      "text": "Why, 'some are born great, some achieve greatness, and some have greatness thrown upon them.' I was one, sir, in this interlude; one Sir Topas, sir; but that's all one. 'By the Lord, fool, I am not mad.'"
+    },
+    {
+      "role": 2,
+      "start": 1188.36,
+      "end": 1199.16,
+      "text": "But do you remember? 'Madam, why laugh you at such a barren rascal? an you smile not, he's gagged:' and thus the whirligig of time brings in his revenges."
+    },
+    {
+      "role": 12,
+      "start": 1199.16,
+      "end": 1203.06,
+      "text": "I'll be revenged on the whole pack of you."
+    },
+    {
+      "role": 0,
+      "start": 1203.06,
+      "end": 1204.26,
+      "text": "Exit."
+    },
+    {
+      "role": 7,
+      "start": 1204.26,
+      "end": 1207.92,
+      "text": "He hath been most notoriously abused."
+    },
+    {
+      "role": 3,
+      "start": 1207.92,
+      "end": 1222.78,
+      "text": "Pursue him and entreat him to a peace: He hath not told us of the captain yet: When that is known and golden time convents, A solemn combination shall be made Of our dear souls."
+    },
+    {
+      "role": 3,
+      "start": 1222.78,
+      "end": 1239.39,
+      "text": "Meantime, sweet sister, We will not part from hence. Cesario, come; For so you shall be, while you are a man; But when in other habits you are seen, Orsino's mistress and his fancy's queen."
+    },
+    {
+      "role": 0,
+      "start": 1239.39,
+      "end": 1242.1,
+      "text": "Exeunt all, except Clown."
+    },
+    {
+      "role": 0,
+      "start": 1242.1,
+      "end": 1242.1,
+      "text": "Sings."
+    },
+    {
+      "role": 2,
+      "start": 1242.1,
+      "end": 1264.91,
+      "text": "When that I was and a little tiny boy, With hey, ho, the wind and the rain, A foolish thing was but a toy, For the rain it raineth every day. But when I came to man's estate, With hey, ho, &c."
+    },
+    {
+      "role": 2,
+      "start": 1264.91,
+      "end": 1296.23,
+      "text": "'Gainst knaves and thieves men shut their gate, For the rain, &c. But when I came, alas! to wive, With hey, ho, &c. By swaggering could I never thrive, For the rain, &c. But when I came unto my beds, With hey, ho, &c."
+    },
+    {
+      "role": 2,
+      "start": 1296.23,
+      "end": 1322.06,
+      "text": "With toss-pots still had drunken heads, For the rain, &c. A great while ago the world begun, With hey, ho, &c. But that's all one, our play is done, And we'll strive to please you every day."
+    },
+    {
+      "role": 0,
+      "start": 1322.06,
+      "end": 1323.74,
+      "text": "Exit."
+    }
+  ]
+}

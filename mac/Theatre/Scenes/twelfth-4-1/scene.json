@@ -1,0 +1,227 @@
+{
+  "id": "twelfth-4-1",
+  "title": "Sebastian Meets Olivia",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Feste (Clown)",
+    "Sebastian",
+    "Sir Andrew",
+    "Sir Toby Belch",
+    "Olivia"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Chris Marcellus",
+    "Caprisha Page",
+    "mb",
+    "Bruce Pirie",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:17.34–00:03:35.96",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 198.62,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.1,
+      "text": "Before Olivia's house. Enter Sebastian and Clown."
+    },
+    {
+      "role": 1,
+      "start": 5.1,
+      "end": 7.86,
+      "text": "Will you make me believe that I am not sent for you?"
+    },
+    {
+      "role": 2,
+      "start": 7.86,
+      "end": 13.08,
+      "text": "Go to, go to, thou art a foolish fellow: Let me be clear of thee."
+    },
+    {
+      "role": 1,
+      "start": 13.08,
+      "end": 26.22,
+      "text": "Well held out, i' faith! No, I do not know you; nor I am not sent to you by my lady, to bid you come speak with her; nor your name is not Master Cesario; nor this is not my nose neither. Nothing that is so is so."
+    },
+    {
+      "role": 2,
+      "start": 26.22,
+      "end": 31.36,
+      "text": "I prithee, vent thy folly somewhere else: Thou know'st not me."
+    },
+    {
+      "role": 1,
+      "start": 31.36,
+      "end": 41.7,
+      "text": "Vent my folly! he has heard that word of some great man and now applies it to a fool. Vent my folly! I am afraid this great lubber, the world, will prove a cockney."
+    },
+    {
+      "role": 1,
+      "start": 41.7,
+      "end": 48.7,
+      "text": "I prithee now, ungird thy strangeness and tell me what I shall vent to my lady: shall I vent to her that thou art coming?"
+    },
+    {
+      "role": 2,
+      "start": 48.7,
+      "end": 56.69,
+      "text": "I prithee, foolish Greek, depart from me: There's money for thee: if you tarry longer, I shall give worse payment."
+    },
+    {
+      "role": 1,
+      "start": 56.69,
+      "end": 64.66,
+      "text": "By my troth, thou hast an open hand. These wise men that give fools money get themselves a good report--after fourteen years' purchase."
+    },
+    {
+      "role": 0,
+      "start": 64.66,
+      "end": 67.94,
+      "text": "Enter Sir Andrew, Sir Toby Belch, and Fabian."
+    },
+    {
+      "role": 3,
+      "start": 67.94,
+      "end": 74.3,
+      "text": "Now, sir, have I met you again? there's for you."
+    },
+    {
+      "role": 2,
+      "start": 74.3,
+      "end": 79.28,
+      "text": "Why, there's for thee, and there, and there. Are all the people mad?"
+    },
+    {
+      "role": 4,
+      "start": 79.28,
+      "end": 82.46,
+      "text": "Hold, sir, or I'll throw your dagger o'er the house."
+    },
+    {
+      "role": 1,
+      "start": 82.46,
+      "end": 87.03,
+      "text": "This will I tell my lady straight: I would not be in some of your coats for two pence."
+    },
+    {
+      "role": 0,
+      "start": 87.03,
+      "end": 87.97,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 87.97,
+      "end": 89.72,
+      "text": "Come on, sir; hold."
+    },
+    {
+      "role": 3,
+      "start": 89.72,
+      "end": 101.0,
+      "text": "Nay, let him alone: I'll go another way to work with him; I'll have an action of battery against him, if there be any law in Illyria: though I struck him first, yet it's no matter for that."
+    },
+    {
+      "role": 2,
+      "start": 101.0,
+      "end": 102.84,
+      "text": "Let go thy hand."
+    },
+    {
+      "role": 4,
+      "start": 102.84,
+      "end": 108.99,
+      "text": "Come, sir, I will not let you go. Come, my young soldier, put up your iron: you are well fleshed; come on."
+    },
+    {
+      "role": 2,
+      "start": 108.99,
+      "end": 115.8,
+      "text": "I will be free from thee. What wouldst thou now? If thou darest tempt me further, draw thy sword."
+    },
+    {
+      "role": 4,
+      "start": 115.8,
+      "end": 121.28,
+      "text": "What, what? Nay, then I must have an ounce or two of this malapert blood from you."
+    },
+    {
+      "role": 0,
+      "start": 121.28,
+      "end": 122.74,
+      "text": "Enter Olivia."
+    },
+    {
+      "role": 5,
+      "start": 122.74,
+      "end": 126.78,
+      "text": "Hold, Toby; on thy life I charge thee, hold!"
+    },
+    {
+      "role": 4,
+      "start": 126.78,
+      "end": 127.58,
+      "text": "Madam!"
+    },
+    {
+      "role": 5,
+      "start": 127.58,
+      "end": 140.46,
+      "text": "Will it be ever thus? Ungracious wretch, Fit for the mountains and the barbarous caves, Where manners ne'er were preach'd! out of my sight! Be not offended, dear Cesario. Rudesby, be gone!"
+    },
+    {
+      "role": 0,
+      "start": 140.46,
+      "end": 144.22,
+      "text": "Exeunt Sir Toby Belch, Sir Andrew, and Fabian."
+    },
+    {
+      "role": 5,
+      "start": 144.22,
+      "end": 153.98,
+      "text": "I prithee, gentle friend, Let thy fair wisdom, not thy passion, sway In this uncivil and thou unjust extent Against thy peace."
+    },
+    {
+      "role": 5,
+      "start": 153.98,
+      "end": 171.98,
+      "text": "Go with me to my house, And hear thou there how many fruitless pranks This ruffian hath botch'd up, that thou thereby Mayst smile at this: thou shalt not choose but go: Do not deny. Beshrew his soul for me, He started one poor heart of mine in thee."
+    },
+    {
+      "role": 2,
+      "start": 171.98,
+      "end": 188.16,
+      "text": "What relish is in this? how runs the stream? Or I am mad, or else this is a dream: Let fancy still my sense in Lethe steep; If it be thus to dream, still let me sleep!"
+    },
+    {
+      "role": 5,
+      "start": 188.16,
+      "end": 191.95,
+      "text": "Nay, come, I prithee; would thou'ldst be ruled by me!"
+    },
+    {
+      "role": 2,
+      "start": 191.95,
+      "end": 193.99,
+      "text": "Madam, I will."
+    },
+    {
+      "role": 5,
+      "start": 193.99,
+      "end": 196.98,
+      "text": "O, say so, and so be!"
+    },
+    {
+      "role": 0,
+      "start": 196.98,
+      "end": 198.62,
+      "text": "Exeunt."
+    }
+  ]
+}

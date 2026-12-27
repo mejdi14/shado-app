@@ -1,0 +1,345 @@
+{
+  "id": "twelfth-2-4",
+  "title": "The Duke’s Song",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Orsino",
+    "Curio",
+    "Viola",
+    "Feste (Clown)"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Algy Pug",
+    "Charlotte Duckett",
+    "Elizabeth Klett",
+    "Chris Marcellus"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:43.09–00:23:57.16",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 494.07,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.36,
+      "text": "Duke Orsino's palace. Enter Duke Orsino, Viola, Curio, and others."
+    },
+    {
+      "role": 1,
+      "start": 6.36,
+      "end": 31.07,
+      "text": "Give me some music. Now, good morrow, friends. Now, good Cesario, but that piece of song, That old and antique song we heard last night: Methought it did relieve my passion much, More than light airs and recollected terms Of these most brisk and giddy-paced times: Come, but one verse."
+    },
+    {
+      "role": 2,
+      "start": 31.07,
+      "end": 34.58,
+      "text": "He is not here, so please your lordship that should sing it."
+    },
+    {
+      "role": 1,
+      "start": 34.58,
+      "end": 36.17,
+      "text": "Who was it?"
+    },
+    {
+      "role": 2,
+      "start": 36.17,
+      "end": 42.19,
+      "text": "Feste, the jester, my lord; a fool that the lady Olivia's father took much delight in. He is about the house."
+    },
+    {
+      "role": 1,
+      "start": 42.19,
+      "end": 46.53,
+      "text": "Seek him out, and play the tune the while."
+    },
+    {
+      "role": 0,
+      "start": 46.53,
+      "end": 49.75,
+      "text": "Exit Curio. Music plays."
+    },
+    {
+      "role": 1,
+      "start": 49.75,
+      "end": 72.87,
+      "text": "Come hither, boy: if ever thou shalt love, In the sweet pangs of it remember me; For such as I am all true lovers are, Unstaid and skittish in all motions else, Save in the constant image of the creature That is beloved. How dost thou like this tune?"
+    },
+    {
+      "role": 3,
+      "start": 72.87,
+      "end": 76.95,
+      "text": "It gives a very echo to the seat Where Love is throned."
+    },
+    {
+      "role": 1,
+      "start": 76.95,
+      "end": 88.62,
+      "text": "Thou dost speak masterly: My life upon't, young though thou art, thine eye Hath stay'd upon some favour that it loves: Hath it not, boy?"
+    },
+    {
+      "role": 3,
+      "start": 88.62,
+      "end": 91.26,
+      "text": "A little, by your favour."
+    },
+    {
+      "role": 1,
+      "start": 91.26,
+      "end": 93.8,
+      "text": "What kind of woman is't?"
+    },
+    {
+      "role": 3,
+      "start": 93.8,
+      "end": 96.33,
+      "text": "Of your complexion."
+    },
+    {
+      "role": 1,
+      "start": 96.33,
+      "end": 100.82,
+      "text": "She is not worth thee, then. What years, i' faith?"
+    },
+    {
+      "role": 3,
+      "start": 100.82,
+      "end": 104.02,
+      "text": "About your years, my lord."
+    },
+    {
+      "role": 1,
+      "start": 104.02,
+      "end": 128.49,
+      "text": "Too old by heaven: let still the woman take An elder than herself: so wears she to him, So sways she level in her husband's heart: For, boy, however we do praise ourselves, Our fancies are more giddy and unfirm, More longing, wavering, sooner lost and worn, Than women's are."
+    },
+    {
+      "role": 3,
+      "start": 128.49,
+      "end": 130.29,
+      "text": "I think it well, my lord."
+    },
+    {
+      "role": 1,
+      "start": 130.29,
+      "end": 144.77,
+      "text": "Then let thy love be younger than thyself, Or thy affection cannot hold the bent; For women are as roses, whose fair flower Being once display'd, doth fall that very hour."
+    },
+    {
+      "role": 3,
+      "start": 144.77,
+      "end": 155.13,
+      "text": "And so they are: alas, that they are so; To die, even when they to perfection grow!"
+    },
+    {
+      "role": 0,
+      "start": 155.13,
+      "end": 158.06,
+      "text": "Re-enter Curio and Clown."
+    },
+    {
+      "role": 1,
+      "start": 158.06,
+      "end": 182.16,
+      "text": "O, fellow, come, the song we had last night. Mark it, Cesario, it is old and plain; The spinsters and the knitters in the sun And the free maids that weave their thread with bones Do use to chant it: it is silly sooth, And dallies with the innocence of love, Like the old age."
+    },
+    {
+      "role": 4,
+      "start": 182.16,
+      "end": 183.65,
+      "text": "Are you ready, sir?"
+    },
+    {
+      "role": 1,
+      "start": 183.65,
+      "end": 186.48,
+      "text": "Ay; prithee, sing."
+    },
+    {
+      "role": 0,
+      "start": 186.48,
+      "end": 186.48,
+      "text": "Music. Song."
+    },
+    {
+      "role": 4,
+      "start": 186.48,
+      "end": 225.3,
+      "text": "Come away, come away, death, And in sad cypress let me be laid; Fly away, fly away breath; I am slain by a fair cruel maid. My shroud of white, stuck all with yew, O, prepare it! My part of death, no one so true Did share it."
+    },
+    {
+      "role": 4,
+      "start": 225.3,
+      "end": 274.31,
+      "text": "Not a flower, not a flower sweet On my black coffin let there be strown; Not a friend, not a friend greet My poor corpse, where my bones shall be thrown: A thousand thousand sighs to save, Lay me, O, where Sad true lover never find my grave, To weep there!"
+    },
+    {
+      "role": 1,
+      "start": 274.31,
+      "end": 276.42,
+      "text": "There's for thy pains."
+    },
+    {
+      "role": 4,
+      "start": 276.42,
+      "end": 279.34,
+      "text": "No pains, sir: I take pleasure in singing, sir."
+    },
+    {
+      "role": 1,
+      "start": 279.34,
+      "end": 281.55,
+      "text": "I'll pay thy pleasure then."
+    },
+    {
+      "role": 4,
+      "start": 281.55,
+      "end": 285.25,
+      "text": "Truly, sir, and pleasure will be paid, one time or another."
+    },
+    {
+      "role": 1,
+      "start": 285.25,
+      "end": 288.05,
+      "text": "Give me now leave to leave thee."
+    },
+    {
+      "role": 4,
+      "start": 288.05,
+      "end": 294.67,
+      "text": "Now, the melancholy god protect thee; and the tailor make thy doublet of changeable taffeta, for thy mind is a very opal."
+    },
+    {
+      "role": 4,
+      "start": 294.67,
+      "end": 306.22,
+      "text": "I would have men of such constancy put to sea, that their business might be every thing and their intent every where; for that's it that always makes a good voyage of nothing. Farewell."
+    },
+    {
+      "role": 0,
+      "start": 306.22,
+      "end": 307.37,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 307.37,
+      "end": 309.65,
+      "text": "Let all the rest give place."
+    },
+    {
+      "role": 0,
+      "start": 309.65,
+      "end": 312.49,
+      "text": "Curio and Attendants retire."
+    },
+    {
+      "role": 1,
+      "start": 312.49,
+      "end": 325.23,
+      "text": "Once more, Cesario, Get thee to yond same sovereign cruelty: Tell her, my love, more noble than the world, Prizes not quantity of dirty lands;"
+    },
+    {
+      "role": 1,
+      "start": 325.23,
+      "end": 340.09,
+      "text": "The parts that fortune hath bestow'd upon her, Tell her, I hold as giddily as fortune; But 'tis that miracle and queen of gems That nature pranks her in attracts my soul."
+    },
+    {
+      "role": 3,
+      "start": 340.09,
+      "end": 342.78,
+      "text": "But if she cannot love you, sir?"
+    },
+    {
+      "role": 1,
+      "start": 342.78,
+      "end": 345.11,
+      "text": "I cannot be so answer'd."
+    },
+    {
+      "role": 3,
+      "start": 345.11,
+      "end": 361.13,
+      "text": "Sooth, but you must. Say that some lady, as perhaps there is, Hath for your love a great a pang of heart As you have for Olivia: you cannot love her; You tell her so; must she not then be answer'd?"
+    },
+    {
+      "role": 1,
+      "start": 361.13,
+      "end": 385.69,
+      "text": "There is no woman's sides Can bide the beating of so strong a passion As love doth give my heart; no woman's heart So big, to hold so much; they lack retention Alas, their love may be call'd appetite, No motion of the liver, but the palate, That suffer surfeit, cloyment and revolt;"
+    },
+    {
+      "role": 1,
+      "start": 385.69,
+      "end": 398.29,
+      "text": "But mine is all as hungry as the sea, And can digest as much: make no compare Between that love a woman can bear me And that I owe Olivia."
+    },
+    {
+      "role": 3,
+      "start": 398.29,
+      "end": 400.12,
+      "text": "Ay, but I know--"
+    },
+    {
+      "role": 1,
+      "start": 400.12,
+      "end": 401.71,
+      "text": "What dost thou know?"
+    },
+    {
+      "role": 3,
+      "start": 401.71,
+      "end": 418.93,
+      "text": "Too well what love women to men may owe: In faith, they are as true of heart as we. My father had a daughter loved a man, As it might be, perhaps, were I a woman, I should your lordship."
+    },
+    {
+      "role": 1,
+      "start": 418.93,
+      "end": 420.9,
+      "text": "And what's her history?"
+    },
+    {
+      "role": 3,
+      "start": 420.9,
+      "end": 445.18,
+      "text": "A blank, my lord. She never told her love, But let concealment, like a worm i' the bud, Feed on her damask cheek: she pined in thought, And with a green and yellow melancholy She sat like patience on a monument, Smiling at grief."
+    },
+    {
+      "role": 3,
+      "start": 445.18,
+      "end": 464.32,
+      "text": "Was not this love indeed? We men may say more, swear more: but indeed Our shows are more than will; for still we prove Much in our vows, but little in our love."
+    },
+    {
+      "role": 1,
+      "start": 464.32,
+      "end": 468.11,
+      "text": "But died thy sister of her love, my boy?"
+    },
+    {
+      "role": 3,
+      "start": 468.11,
+      "end": 480.29,
+      "text": "I am all the daughters of my father's house, And all the brothers too: and yet I know not. Sir, shall I to this lady?"
+    },
+    {
+      "role": 1,
+      "start": 480.29,
+      "end": 492.03,
+      "text": "Ay, that's the theme. To her in haste; give her this jewel; say, My love can give no place, bide no denay."
+    },
+    {
+      "role": 0,
+      "start": 492.03,
+      "end": 494.07,
+      "text": "Exeunt."
+    }
+  ]
+}

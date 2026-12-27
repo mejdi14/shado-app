@@ -1,0 +1,457 @@
+{
+  "id": "twelfth-1-3",
+  "title": "Sir Toby and Sir Andrew",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "Sir Toby Belch",
+    "Maria",
+    "Sir Andrew"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Bruce Pirie",
+    "Amanda Friday",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:07:33.24–00:14:01.85",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 388.61,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Olivia's house. Enter Sir Toby Belch and Maria."
+    },
+    {
+      "role": 1,
+      "start": 4.8,
+      "end": 12.51,
+      "text": "What a plague means my niece, to take the death of her brother thus? I am sure care's an enemy to life."
+    },
+    {
+      "role": 2,
+      "start": 12.51,
+      "end": 20.48,
+      "text": "By my troth, Sir Toby, you must come in earlier o' nights: your cousin, my lady, takes great exceptions to your ill hours."
+    },
+    {
+      "role": 1,
+      "start": 20.48,
+      "end": 23.58,
+      "text": "Why, let her except, before excepted."
+    },
+    {
+      "role": 2,
+      "start": 23.58,
+      "end": 27.71,
+      "text": "Ay, but you must confine yourself within the modest limits of order."
+    },
+    {
+      "role": 1,
+      "start": 27.71,
+      "end": 39.94,
+      "text": "Confine! I'll confine myself no finer than I am: these clothes are good enough to drink in; and so be these boots too: an they be not, let them hang themselves in their own straps."
+    },
+    {
+      "role": 2,
+      "start": 39.94,
+      "end": 48.46,
+      "text": "That quaffing and drinking will undo you: I heard my lady talk of it yesterday; and of a foolish knight that you brought in one night here to be her wooer."
+    },
+    {
+      "role": 1,
+      "start": 48.46,
+      "end": 50.64,
+      "text": "Who, Sir Andrew Aguecheek?"
+    },
+    {
+      "role": 2,
+      "start": 50.64,
+      "end": 52.12,
+      "text": "Ay, he."
+    },
+    {
+      "role": 1,
+      "start": 52.12,
+      "end": 55.14,
+      "text": "He's as tall a man as any's in Illyria."
+    },
+    {
+      "role": 2,
+      "start": 55.14,
+      "end": 56.85,
+      "text": "What's that to the purpose?"
+    },
+    {
+      "role": 1,
+      "start": 56.85,
+      "end": 60.07,
+      "text": "Why, he has three thousand ducats a year."
+    },
+    {
+      "role": 2,
+      "start": 60.07,
+      "end": 65.59,
+      "text": "Ay, but he'll have but a year in all these ducats: he's a very fool and a prodigal."
+    },
+    {
+      "role": 1,
+      "start": 65.59,
+      "end": 75.86,
+      "text": "Fie, that you'll say so! he plays o' the viol-de-gamboys, and speaks three or four languages word for word without book, and hath all the good gifts of nature."
+    },
+    {
+      "role": 2,
+      "start": 75.86,
+      "end": 90.04,
+      "text": "He hath indeed, almost natural: for besides that he's a fool, he's a great quarreller: and but that he hath the gift of a coward to allay the gust he hath in quarrelling, 'tis thought among the prudent he would quickly have the gift of a grave."
+    },
+    {
+      "role": 1,
+      "start": 90.04,
+      "end": 95.23,
+      "text": "By this hand, they are scoundrels and subtractors that say so of him. Who are they?"
+    },
+    {
+      "role": 2,
+      "start": 95.23,
+      "end": 99.58,
+      "text": "They that add, moreover, he's drunk nightly in your company."
+    },
+    {
+      "role": 1,
+      "start": 99.58,
+      "end": 106.92,
+      "text": "With drinking healths to my niece: I'll drink to her as long as there is a passage in my throat and drink in Illyria:"
+    },
+    {
+      "role": 1,
+      "start": 106.92,
+      "end": 118.27,
+      "text": "he's a coward and a coystrill that will not drink to my niece till his brains turn o' the toe like a parish-top. What, wench! Castiliano vulgo! for here comes Sir Andrew Agueface."
+    },
+    {
+      "role": 0,
+      "start": 118.27,
+      "end": 120.24,
+      "text": "Enter Sir Andrew."
+    },
+    {
+      "role": 3,
+      "start": 120.24,
+      "end": 125.81,
+      "text": "Sir Toby Belch! how now, Sir Toby Belch!"
+    },
+    {
+      "role": 1,
+      "start": 125.81,
+      "end": 127.49,
+      "text": "Sweet Sir Andrew!"
+    },
+    {
+      "role": 3,
+      "start": 127.49,
+      "end": 129.47,
+      "text": "Bless you, fair shrew."
+    },
+    {
+      "role": 2,
+      "start": 129.47,
+      "end": 130.95,
+      "text": "And you too, sir."
+    },
+    {
+      "role": 1,
+      "start": 130.95,
+      "end": 133.71,
+      "text": "Accost, Sir Andrew, accost."
+    },
+    {
+      "role": 3,
+      "start": 133.71,
+      "end": 134.88,
+      "text": "What's that?"
+    },
+    {
+      "role": 1,
+      "start": 134.88,
+      "end": 136.84,
+      "text": "My niece's chambermaid."
+    },
+    {
+      "role": 3,
+      "start": 136.84,
+      "end": 141.22,
+      "text": "Good Mistress Accost, I desire better acquaintance."
+    },
+    {
+      "role": 2,
+      "start": 141.22,
+      "end": 142.94,
+      "text": "My name is Mary, sir."
+    },
+    {
+      "role": 3,
+      "start": 142.94,
+      "end": 146.07,
+      "text": "Good Mistress Mary Accost,--"
+    },
+    {
+      "role": 1,
+      "start": 146.07,
+      "end": 153.4,
+      "text": "You mistake, knight; 'accost' is front her, board her, woo her, assail her."
+    },
+    {
+      "role": 3,
+      "start": 153.4,
+      "end": 158.56,
+      "text": "By my troth, I would not undertake her in this company. Is that the meaning of 'accost'?"
+    },
+    {
+      "role": 2,
+      "start": 158.56,
+      "end": 160.59,
+      "text": "Fare you well, gentlemen."
+    },
+    {
+      "role": 1,
+      "start": 160.59,
+      "end": 165.54,
+      "text": "An thou let part so, Sir Andrew, would thou mightst never draw sword again."
+    },
+    {
+      "role": 3,
+      "start": 165.54,
+      "end": 173.12,
+      "text": "An you part so, mistress, I would I might never draw sword again. Fair lady, do you think you have fools in hand?"
+    },
+    {
+      "role": 2,
+      "start": 173.12,
+      "end": 175.83,
+      "text": "Sir, I have not you by the hand."
+    },
+    {
+      "role": 3,
+      "start": 175.83,
+      "end": 179.66,
+      "text": "Marry, but you shall have; and here's my hand."
+    },
+    {
+      "role": 2,
+      "start": 179.66,
+      "end": 185.92,
+      "text": "Now, sir, 'thought is free:' I pray you, bring your hand to the buttery-bar and let it drink."
+    },
+    {
+      "role": 3,
+      "start": 185.92,
+      "end": 189.8,
+      "text": "Wherefore, sweet-heart? what's your metaphor?"
+    },
+    {
+      "role": 2,
+      "start": 189.8,
+      "end": 191.24,
+      "text": "It's dry, sir."
+    },
+    {
+      "role": 3,
+      "start": 191.24,
+      "end": 199.69,
+      "text": "Why, I think so: I am not such an ass but I can keep my hand dry. But what's your jest?"
+    },
+    {
+      "role": 2,
+      "start": 199.69,
+      "end": 201.75,
+      "text": "A dry jest, sir."
+    },
+    {
+      "role": 3,
+      "start": 201.75,
+      "end": 203.12,
+      "text": "Are you full of them?"
+    },
+    {
+      "role": 2,
+      "start": 203.12,
+      "end": 210.28,
+      "text": "Ay, sir, I have them at my fingers' ends: marry, now I let go your hand, I am barren."
+    },
+    {
+      "role": 0,
+      "start": 210.28,
+      "end": 211.46,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 211.46,
+      "end": 216.94,
+      "text": "O knight thou lackest a cup of canary: when did I see thee so put down?"
+    },
+    {
+      "role": 3,
+      "start": 216.94,
+      "end": 231.54,
+      "text": "Never in your life, I think; unless you see canary put me down. Methinks sometimes I have no more wit than a Christian or an ordinary man has: but I am a great eater of beef and I believe that does harm to my wit."
+    },
+    {
+      "role": 1,
+      "start": 231.54,
+      "end": 233.03,
+      "text": "No question."
+    },
+    {
+      "role": 3,
+      "start": 233.03,
+      "end": 238.72,
+      "text": "An I thought that, I'ld forswear it. I'll ride home to-morrow, Sir Toby."
+    },
+    {
+      "role": 1,
+      "start": 238.72,
+      "end": 240.62,
+      "text": "Pourquoi, my dear knight?"
+    },
+    {
+      "role": 3,
+      "start": 240.62,
+      "end": 253.66,
+      "text": "What is 'Pourquoi'? do or not do? I would I had bestowed that time in the tongues that I have in fencing, dancing and bear-baiting: O, had I but followed the arts!"
+    },
+    {
+      "role": 1,
+      "start": 253.66,
+      "end": 256.84,
+      "text": "Then hadst thou had an excellent head of hair."
+    },
+    {
+      "role": 3,
+      "start": 256.84,
+      "end": 259.8,
+      "text": "Why, would that have mended my hair?"
+    },
+    {
+      "role": 1,
+      "start": 259.8,
+      "end": 263.38,
+      "text": "Past question; for thou seest it will not curl by nature."
+    },
+    {
+      "role": 3,
+      "start": 263.38,
+      "end": 266.66,
+      "text": "But it becomes me well enough, does't not?"
+    },
+    {
+      "role": 1,
+      "start": 266.66,
+      "end": 275.76,
+      "text": "Excellent; it hangs like flax on a distaff; and I hope to see a housewife take thee between her legs and spin it off."
+    },
+    {
+      "role": 3,
+      "start": 275.76,
+      "end": 286.34,
+      "text": "Faith, I'll home to-morrow, Sir Toby: your niece will not be seen; or if she be, it's four to one she'll none of me: the count himself here hard by woos her."
+    },
+    {
+      "role": 1,
+      "start": 286.34,
+      "end": 298.21,
+      "text": "She'll none o' the count: she'll not match above her degree, neither in estate, years, nor wit; I have heard her swear't. Tut, there's life in't, man."
+    },
+    {
+      "role": 3,
+      "start": 298.21,
+      "end": 307.58,
+      "text": "I'll stay a month longer. I am a fellow o' the strangest mind i' the world; I delight in masques and revels sometimes altogether."
+    },
+    {
+      "role": 1,
+      "start": 307.58,
+      "end": 310.16,
+      "text": "Art thou good at these kickshawses, knight?"
+    },
+    {
+      "role": 3,
+      "start": 310.16,
+      "end": 319.36,
+      "text": "As any man in Illyria, whatsoever he be, under the degree of my betters; and yet I will not compare with an old man."
+    },
+    {
+      "role": 1,
+      "start": 319.36,
+      "end": 322.34,
+      "text": "What is thy excellence in a galliard, knight?"
+    },
+    {
+      "role": 3,
+      "start": 322.34,
+      "end": 325.03,
+      "text": "Faith, I can cut a caper."
+    },
+    {
+      "role": 1,
+      "start": 325.03,
+      "end": 327.43,
+      "text": "And I can cut the mutton to't."
+    },
+    {
+      "role": 3,
+      "start": 327.43,
+      "end": 332.16,
+      "text": "And I think I have the back-trick simply as strong as any man in Illyria."
+    },
+    {
+      "role": 1,
+      "start": 332.16,
+      "end": 346.36,
+      "text": "Wherefore are these things hid? wherefore have these gifts a curtain before 'em? are they like to take dust, like Mistress Mall's picture? why dost thou not go to church in a galliard and come home in a coranto?"
+    },
+    {
+      "role": 1,
+      "start": 346.36,
+      "end": 363.84,
+      "text": "My very walk should be a jig; I would not so much as make water but in a sink-a-pace. What dost thou mean? Is it a world to hide virtues in? I did think, by the excellent constitution of thy leg, it was formed under the star of a galliard."
+    },
+    {
+      "role": 3,
+      "start": 363.84,
+      "end": 372.02,
+      "text": "Ay, 'tis strong, and it does indifferent well in a flame-coloured stock. Shall we set about some revels?"
+    },
+    {
+      "role": 1,
+      "start": 372.02,
+      "end": 375.54,
+      "text": "What shall we do else? were we not born under Taurus?"
+    },
+    {
+      "role": 3,
+      "start": 375.54,
+      "end": 378.8,
+      "text": "Taurus! That's sides and heart."
+    },
+    {
+      "role": 1,
+      "start": 378.8,
+      "end": 386.68,
+      "text": "No, sir; it is legs and thighs. Let me see the caper; ha! higher: ha, ha! excellent!"
+    },
+    {
+      "role": 0,
+      "start": 386.68,
+      "end": 388.61,
+      "text": "Exeunt."
+    }
+  ]
+}

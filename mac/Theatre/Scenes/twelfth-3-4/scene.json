@@ -1,0 +1,1259 @@
+{
+  "id": "twelfth-3-4",
+  "title": "Yellow Stockings and a Duel",
+  "play": "Twelfth Night",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene IV",
+  "roles": [
+    "Narrator",
+    "Olivia",
+    "Maria",
+    "Malvolio",
+    "Servant",
+    "Sir Toby Belch",
+    "Fabian",
+    "Sir Andrew",
+    "Viola",
+    "Antonio",
+    "First Officer",
+    "Second Officer"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "Arielle Lipshaw",
+    "Amanda Friday",
+    "Timothy Ferguson",
+    "Grace Garrett",
+    "Bruce Pirie",
+    "Allison Walker Elders",
+    "mb",
+    "Elizabeth Klett",
+    "Ernst Pattynama",
+    "Charlotte Duckett",
+    "Nathaniel W. C. Higgins"
+  ],
+  "sourceURL": "https://archive.org/download/twelfthnight_1208_librivox/twelfthnight_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:00.15–00:34:58.57",
+  "textURL": "https://shakespeare.mit.edu/twelfth_night/full.html",
+  "duration": 1198.42,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.86,
+      "text": "Olivia's garden. Enter Olivia and Maria."
+    },
+    {
+      "role": 1,
+      "start": 3.86,
+      "end": 23.17,
+      "text": "I have sent after him: he says he'll come; How shall I feast him? what bestow of him? For youth is bought more oft than begg'd or borrow'd. I speak too loud. Where is Malvolio? he is sad and civil, And suits well for a servant with my fortunes: Where is Malvolio?"
+    },
+    {
+      "role": 2,
+      "start": 23.17,
+      "end": 28.98,
+      "text": "He's coming, madam; but in very strange manner. He is, sure, possessed, madam."
+    },
+    {
+      "role": 1,
+      "start": 28.98,
+      "end": 32.09,
+      "text": "Why, what's the matter? does he rave?"
+    },
+    {
+      "role": 2,
+      "start": 32.09,
+      "end": 42.27,
+      "text": "No. madam, he does nothing but smile: your ladyship were best to have some guard about you, if he come; for, sure, the man is tainted in's wits."
+    },
+    {
+      "role": 1,
+      "start": 42.27,
+      "end": 43.61,
+      "text": "Go call him hither."
+    },
+    {
+      "role": 0,
+      "start": 43.61,
+      "end": 45.25,
+      "text": "Exit Maria."
+    },
+    {
+      "role": 1,
+      "start": 45.25,
+      "end": 49.69,
+      "text": "I am as mad as he, If sad and merry madness equal be."
+    },
+    {
+      "role": 0,
+      "start": 49.69,
+      "end": 52.63,
+      "text": "Re-enter Maria, with Malvolio."
+    },
+    {
+      "role": 1,
+      "start": 52.63,
+      "end": 54.21,
+      "text": "How now, Malvolio!"
+    },
+    {
+      "role": 3,
+      "start": 54.21,
+      "end": 56.25,
+      "text": "Sweet lady, ho, ho."
+    },
+    {
+      "role": 1,
+      "start": 56.25,
+      "end": 60.49,
+      "text": "Smilest thou? I sent for thee upon a sad occasion."
+    },
+    {
+      "role": 3,
+      "start": 60.49,
+      "end": 75.79,
+      "text": "Sad, lady! I could be sad: this does make some obstruction in the blood, this cross-gartering; but what of that? if it please the eye of one, it is with me as the very true sonnet is, 'Please one, and please all.'"
+    },
+    {
+      "role": 1,
+      "start": 75.79,
+      "end": 80.29,
+      "text": "Why, how dost thou, man? what is the matter with thee?"
+    },
+    {
+      "role": 3,
+      "start": 80.29,
+      "end": 90.79,
+      "text": "Not black in my mind, though yellow in my legs. It did come to his hands, and commands shall be executed: I think we do know the sweet Roman hand."
+    },
+    {
+      "role": 1,
+      "start": 90.79,
+      "end": 93.28,
+      "text": "Wilt thou go to bed, Malvolio?"
+    },
+    {
+      "role": 3,
+      "start": 93.28,
+      "end": 96.85,
+      "text": "To bed! ay, sweet-heart, and I'll come to thee."
+    },
+    {
+      "role": 1,
+      "start": 96.85,
+      "end": 102.02,
+      "text": "God comfort thee! Why dost thou smile so and kiss thy hand so oft?"
+    },
+    {
+      "role": 2,
+      "start": 102.02,
+      "end": 103.77,
+      "text": "How do you, Malvolio?"
+    },
+    {
+      "role": 3,
+      "start": 103.77,
+      "end": 107.57,
+      "text": "At your request! yes; nightingales answer daws."
+    },
+    {
+      "role": 2,
+      "start": 107.57,
+      "end": 111.37,
+      "text": "Why appear you with this ridiculous boldness before my lady?"
+    },
+    {
+      "role": 3,
+      "start": 111.37,
+      "end": 114.52,
+      "text": "'Be not afraid of greatness:' 'twas well writ."
+    },
+    {
+      "role": 1,
+      "start": 114.52,
+      "end": 116.49,
+      "text": "What meanest thou by that, Malvolio?"
+    },
+    {
+      "role": 3,
+      "start": 116.49,
+      "end": 118.03,
+      "text": "'Some are born great,'--"
+    },
+    {
+      "role": 1,
+      "start": 118.03,
+      "end": 118.71,
+      "text": "Ha!"
+    },
+    {
+      "role": 3,
+      "start": 118.71,
+      "end": 121.23,
+      "text": "'Some achieve greatness,'--"
+    },
+    {
+      "role": 1,
+      "start": 121.23,
+      "end": 122.25,
+      "text": "What sayest thou?"
+    },
+    {
+      "role": 3,
+      "start": 122.25,
+      "end": 125.85,
+      "text": "'And some have greatness thrust upon them.'"
+    },
+    {
+      "role": 1,
+      "start": 125.85,
+      "end": 127.59,
+      "text": "Heaven restore thee!"
+    },
+    {
+      "role": 3,
+      "start": 127.59,
+      "end": 131.43,
+      "text": "'Remember who commended thy yellow stocking s,'--"
+    },
+    {
+      "role": 1,
+      "start": 131.43,
+      "end": 133.0,
+      "text": "Thy yellow stockings!"
+    },
+    {
+      "role": 3,
+      "start": 133.0,
+      "end": 135.1,
+      "text": "'And wished to see thee cross-gartered.'"
+    },
+    {
+      "role": 1,
+      "start": 135.1,
+      "end": 136.91,
+      "text": "Cross-gartered!"
+    },
+    {
+      "role": 3,
+      "start": 136.91,
+      "end": 141.1,
+      "text": "'Go to thou art made, if thou desirest to be so;'--"
+    },
+    {
+      "role": 1,
+      "start": 141.1,
+      "end": 142.65,
+      "text": "Am I made?"
+    },
+    {
+      "role": 3,
+      "start": 142.65,
+      "end": 145.16,
+      "text": "'If not, let me see thee a servant still.'"
+    },
+    {
+      "role": 1,
+      "start": 145.16,
+      "end": 147.65,
+      "text": "Why, this is very midsummer madness."
+    },
+    {
+      "role": 0,
+      "start": 147.65,
+      "end": 149.34,
+      "text": "Enter Servant."
+    },
+    {
+      "role": 4,
+      "start": 149.34,
+      "end": 157.13,
+      "text": "Madam, the young gentleman of the Count Orsino's is returned: I could hardly entreat him back: he attends your ladyship's pleasure."
+    },
+    {
+      "role": 1,
+      "start": 157.13,
+      "end": 158.51,
+      "text": "I'll come to him."
+    },
+    {
+      "role": 0,
+      "start": 158.51,
+      "end": 160.02,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 1,
+      "start": 160.02,
+      "end": 170.15,
+      "text": "Good Maria, let this fellow be looked to. Where's my cousin Toby? Let some of my people have a special care of him: I would not have him miscarry for the half of my dowry."
+    },
+    {
+      "role": 0,
+      "start": 170.15,
+      "end": 172.79,
+      "text": "Exeunt Olivia and Maria."
+    },
+    {
+      "role": 3,
+      "start": 172.79,
+      "end": 189.69,
+      "text": "O, ho! do you come near me now? no worse man than Sir Toby to look to me! This concurs directly with the letter: she sends him on purpose, that I may appear stubborn to him; for she incites me to that in the letter."
+    },
+    {
+      "role": 3,
+      "start": 189.69,
+      "end": 203.49,
+      "text": "'Cast thy humble slough,' says she; 'be opposite with a kinsman, surly with servants; let thy tongue tang with arguments of state; put thyself into the trick of singularity;' and consequently sets down the manner how;"
+    },
+    {
+      "role": 3,
+      "start": 203.49,
+      "end": 217.57,
+      "text": "as, a sad face, a reverend carriage, a slow tongue, in the habit of some sir of note, and so forth. I have limed her; but it is Jove's doing, and Jove make me thankful!"
+    },
+    {
+      "role": 3,
+      "start": 217.57,
+      "end": 239.47,
+      "text": "And when she went away now, 'Let this fellow be looked to:' fellow! not Malvolio, nor after my degree, but fellow. Why, every thing adheres together, that no dram of a scruple, no scruple of a scruple, no obstacle, no incredulous or unsafe circumstance--What can be said?"
+    },
+    {
+      "role": 3,
+      "start": 239.47,
+      "end": 251.11,
+      "text": "Nothing that can be can come between me and the full prospect of my hopes. Well, Jove, not I, is the doer of this, and he is to be thanked."
+    },
+    {
+      "role": 0,
+      "start": 251.11,
+      "end": 254.93,
+      "text": "Re-enter Maria, with Sir Toby Belch and Fabian."
+    },
+    {
+      "role": 5,
+      "start": 254.93,
+      "end": 263.99,
+      "text": "Which way is he, in the name of sanctity? If all the devils of hell be drawn in little, and Legion himself possessed him, yet I'll speak to him."
+    },
+    {
+      "role": 6,
+      "start": 263.99,
+      "end": 269.53,
+      "text": "Here he is, here he is. How is't with you, sir? how is't with you, man?"
+    },
+    {
+      "role": 3,
+      "start": 269.53,
+      "end": 275.01,
+      "text": "Go off; I discard you: let me enjoy my private: go off."
+    },
+    {
+      "role": 2,
+      "start": 275.01,
+      "end": 282.84,
+      "text": "Lo, how hollow the fiend speaks within him! did not I tell you? Sir Toby, my lady prays you to have a care of him."
+    },
+    {
+      "role": 3,
+      "start": 282.84,
+      "end": 285.09,
+      "text": "Ah, ha! does she so?"
+    },
+    {
+      "role": 5,
+      "start": 285.09,
+      "end": 300.82,
+      "text": "Go to, go to; peace, peace; we must deal gently with him: let me alone. How do you, Malvolio? how is't with you? What, man! defy the devil: consider, he's an enemy to mankind."
+    },
+    {
+      "role": 3,
+      "start": 300.82,
+      "end": 302.38,
+      "text": "Do you know what you say?"
+    },
+    {
+      "role": 2,
+      "start": 302.38,
+      "end": 309.36,
+      "text": "La you, an you speak ill of the devil, how he takes it at heart! Pray God, he be not bewitched!"
+    },
+    {
+      "role": 6,
+      "start": 309.36,
+      "end": 311.63,
+      "text": "Carry his water to the wise woman."
+    },
+    {
+      "role": 2,
+      "start": 311.63,
+      "end": 317.94,
+      "text": "Marry, and it shall be done to-morrow morning, if I live. My lady would not lose him for more than I'll say."
+    },
+    {
+      "role": 3,
+      "start": 317.94,
+      "end": 319.21,
+      "text": "How now, mistress!"
+    },
+    {
+      "role": 2,
+      "start": 319.21,
+      "end": 320.43,
+      "text": "O Lord!"
+    },
+    {
+      "role": 5,
+      "start": 320.43,
+      "end": 326.6,
+      "text": "Prithee, hold thy peace; this is not the way: do you not see you move him? let me alone with him."
+    },
+    {
+      "role": 6,
+      "start": 326.6,
+      "end": 332.51,
+      "text": "No way but gentleness; gently, gently: the fiend is rough, and will not be roughly used."
+    },
+    {
+      "role": 5,
+      "start": 332.51,
+      "end": 337.36,
+      "text": "Why, how now, my bawcock! how dost thou, chuck?"
+    },
+    {
+      "role": 3,
+      "start": 337.36,
+      "end": 338.38,
+      "text": "Sir!"
+    },
+    {
+      "role": 5,
+      "start": 338.38,
+      "end": 348.22,
+      "text": "Ay, Biddy, come with me. What, man! 'tis not for gravity to play at cherry-pit with Satan: hang him, foul collier!"
+    },
+    {
+      "role": 2,
+      "start": 348.22,
+      "end": 352.21,
+      "text": "Get him to say his prayers, good Sir Toby, get him to pray."
+    },
+    {
+      "role": 3,
+      "start": 352.21,
+      "end": 354.13,
+      "text": "My prayers, minx!"
+    },
+    {
+      "role": 2,
+      "start": 354.13,
+      "end": 357.58,
+      "text": "No, I warrant you, he will not hear of godliness."
+    },
+    {
+      "role": 3,
+      "start": 357.58,
+      "end": 366.01,
+      "text": "Go, hang yourselves all! you are idle shallow things: I am not of your element: you shall know more hereafter."
+    },
+    {
+      "role": 0,
+      "start": 366.01,
+      "end": 367.06,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 367.06,
+      "end": 369.51,
+      "text": "Is't possible?"
+    },
+    {
+      "role": 6,
+      "start": 369.51,
+      "end": 374.51,
+      "text": "If this were played upon a stage now, I could condemn it as an improbable fiction."
+    },
+    {
+      "role": 5,
+      "start": 374.51,
+      "end": 378.73,
+      "text": "His very genius hath taken the infection of the device, man."
+    },
+    {
+      "role": 2,
+      "start": 378.73,
+      "end": 382.67,
+      "text": "Nay, pursue him now, lest the device take air and taint."
+    },
+    {
+      "role": 6,
+      "start": 382.67,
+      "end": 385.18,
+      "text": "Why, we shall make him mad indeed."
+    },
+    {
+      "role": 2,
+      "start": 385.18,
+      "end": 386.99,
+      "text": "The house will be the quieter."
+    },
+    {
+      "role": 5,
+      "start": 386.99,
+      "end": 402.54,
+      "text": "Come, we'll have him in a dark room and bound. My niece is already in the belief that he's mad: we may carry it thus, for our pleasure and his penance, till our very pastime, tired out of breath, prompt us to have mercy on him:"
+    },
+    {
+      "role": 5,
+      "start": 402.54,
+      "end": 410.49,
+      "text": "at which time we will bring the device to the bar and crown thee for a finder of madmen. But see, but see."
+    },
+    {
+      "role": 0,
+      "start": 410.49,
+      "end": 412.15,
+      "text": "Enter Sir Andrew."
+    },
+    {
+      "role": 6,
+      "start": 412.15,
+      "end": 414.24,
+      "text": "More matter for a May morning."
+    },
+    {
+      "role": 7,
+      "start": 414.24,
+      "end": 419.53,
+      "text": "Here's the challenge, read it: warrant there's vinegar and pepper in't."
+    },
+    {
+      "role": 6,
+      "start": 419.53,
+      "end": 421.12,
+      "text": "Is't so saucy?"
+    },
+    {
+      "role": 7,
+      "start": 421.12,
+      "end": 425.74,
+      "text": "Ay, is't, I warrant him: do but read."
+    },
+    {
+      "role": 5,
+      "start": 425.74,
+      "end": 426.71,
+      "text": "Give me."
+    },
+    {
+      "role": 0,
+      "start": 426.71,
+      "end": 427.75,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 427.75,
+      "end": 432.53,
+      "text": "'Youth, whatsoever thou art, thou art but a scurvy fellow.'"
+    },
+    {
+      "role": 6,
+      "start": 432.53,
+      "end": 434.56,
+      "text": "Good, and valiant."
+    },
+    {
+      "role": 0,
+      "start": 434.56,
+      "end": 434.56,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 434.56,
+      "end": 443.35,
+      "text": "'Wonder not, nor admire not in thy mind, why I do call thee so, for I will show thee no reason for't.'"
+    },
+    {
+      "role": 6,
+      "start": 443.35,
+      "end": 446.59,
+      "text": "A good note; that keeps you from the blow of the law."
+    },
+    {
+      "role": 0,
+      "start": 446.59,
+      "end": 446.59,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 446.59,
+      "end": 457.76,
+      "text": "'Thou comest to the lady Olivia, and in my sight she uses thee kindly: but thou liest in thy throat; that is not the matter I challenge thee for.'"
+    },
+    {
+      "role": 6,
+      "start": 457.76,
+      "end": 461.53,
+      "text": "Very brief, and to exceeding good sense--less."
+    },
+    {
+      "role": 0,
+      "start": 461.53,
+      "end": 461.53,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 461.53,
+      "end": 466.91,
+      "text": "'I will waylay thee going home; where if it be thy chance to kill me,'--"
+    },
+    {
+      "role": 6,
+      "start": 466.91,
+      "end": 468.09,
+      "text": "Good."
+    },
+    {
+      "role": 0,
+      "start": 468.09,
+      "end": 468.09,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 468.09,
+      "end": 471.22,
+      "text": "'Thou killest me like a rogue and a villain.'"
+    },
+    {
+      "role": 6,
+      "start": 471.22,
+      "end": 475.21,
+      "text": "Still you keep o' the windy side of the law: good."
+    },
+    {
+      "role": 0,
+      "start": 475.21,
+      "end": 475.21,
+      "text": "Reads."
+    },
+    {
+      "role": 5,
+      "start": 475.21,
+      "end": 496.88,
+      "text": "'Fare thee well; and God have mercy upon one of our souls! He may have mercy upon mine; but my hope is better, and so look to thyself. Thy friend, as thou usest him, and thy sworn enemy, ANDREW AGUECHEEK. If this letter move him not, his legs cannot: I'll give't him."
+    },
+    {
+      "role": 2,
+      "start": 496.88,
+      "end": 503.31,
+      "text": "You may have very fit occasion for't: he is now in some commerce with my lady, and will by and by depart."
+    },
+    {
+      "role": 5,
+      "start": 503.31,
+      "end": 514.21,
+      "text": "Go, Sir Andrew: scout me for him at the corner the orchard like a bum-baily: so soon as ever thou seest him, draw; and, as thou drawest swear horrible;"
+    },
+    {
+      "role": 5,
+      "start": 514.21,
+      "end": 526.02,
+      "text": "for it comes to pass oft that a terrible oath, with a swaggering accent sharply twanged off, gives manhood more approbation than ever proof itself would have earned him. Away!"
+    },
+    {
+      "role": 7,
+      "start": 526.02,
+      "end": 529.41,
+      "text": "Nay, let me alone for swearing."
+    },
+    {
+      "role": 0,
+      "start": 529.41,
+      "end": 530.89,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 530.89,
+      "end": 542.15,
+      "text": "Now will not I deliver his letter: for the behavior of the young gentleman gives him out to be of good capacity and breeding; his employment between his lord and my niece confirms no less:"
+    },
+    {
+      "role": 5,
+      "start": 542.15,
+      "end": 559.97,
+      "text": "therefore this letter, being so excellently ignorant, will breed no terror in the youth: he will find it comes from a clodpole. But, sir, I will deliver his challenge by word of mouth; set upon Aguecheek a notable report of valour;"
+    },
+    {
+      "role": 5,
+      "start": 559.97,
+      "end": 578.09,
+      "text": "and drive the gentleman, as I know his youth will aptly receive it, into a most hideous opinion of his rage, skill, fury and impetuosity. This will so fright them both that they will kill one another by the look, like cockatrices."
+    },
+    {
+      "role": 0,
+      "start": 578.09,
+      "end": 580.78,
+      "text": "Re-enter Olivia, with Viola."
+    },
+    {
+      "role": 6,
+      "start": 580.78,
+      "end": 585.67,
+      "text": "Here he comes with your niece: give them way till he take leave, and presently after him."
+    },
+    {
+      "role": 5,
+      "start": 585.67,
+      "end": 589.97,
+      "text": "I will meditate the while upon some horrid message for a challenge."
+    },
+    {
+      "role": 0,
+      "start": 589.97,
+      "end": 593.83,
+      "text": "Exeunt Sir Toby Belch, Fabian, and Maria."
+    },
+    {
+      "role": 1,
+      "start": 593.83,
+      "end": 607.39,
+      "text": "I have said too much unto a heart of stone And laid mine honour too unchary out: There's something in me that reproves my fault; But such a headstrong potent fault it is, That it but mocks reproof."
+    },
+    {
+      "role": 8,
+      "start": 607.39,
+      "end": 611.99,
+      "text": "With the same 'havior that your passion bears Goes on my master's grief."
+    },
+    {
+      "role": 1,
+      "start": 611.99,
+      "end": 627.21,
+      "text": "Here, wear this jewel for me, 'tis my picture; Refuse it not; it hath no tongue to vex you; And I beseech you come again to-morrow. What shall you ask of me that I'll deny, That honour saved may upon asking give?"
+    },
+    {
+      "role": 8,
+      "start": 627.21,
+      "end": 631.63,
+      "text": "Nothing but this; your true love for my master."
+    },
+    {
+      "role": 1,
+      "start": 631.63,
+      "end": 635.69,
+      "text": "How with mine honour may I give him that Which I have given to you?"
+    },
+    {
+      "role": 8,
+      "start": 635.69,
+      "end": 637.2,
+      "text": "I will acquit you."
+    },
+    {
+      "role": 1,
+      "start": 637.2,
+      "end": 645.5,
+      "text": "Well, come again to-morrow: fare thee well: A fiend like thee might bear my soul to hell."
+    },
+    {
+      "role": 0,
+      "start": 645.5,
+      "end": 649.78,
+      "text": "Exit. Re-enter Sir Toby Belch and Fabian."
+    },
+    {
+      "role": 5,
+      "start": 649.78,
+      "end": 651.79,
+      "text": "Gentleman, God save thee."
+    },
+    {
+      "role": 8,
+      "start": 651.79,
+      "end": 653.01,
+      "text": "And you, sir."
+    },
+    {
+      "role": 5,
+      "start": 653.01,
+      "end": 676.47,
+      "text": "That defence thou hast, betake thee to't: of what nature the wrongs are thou hast done him, I know not; but thy intercepter, full of despite, bloody as the hunter, attends thee at the orchard-end: dismount thy tuck, be yare in thy preparation, for thy assailant is quick, skilful and deadly."
+    },
+    {
+      "role": 8,
+      "start": 676.47,
+      "end": 684.26,
+      "text": "You mistake, sir; I am sure no man hath any quarrel to me: my remembrance is very free and clear from any image of offence done to any man."
+    },
+    {
+      "role": 5,
+      "start": 684.26,
+      "end": 696.89,
+      "text": "You'll find it otherwise, I assure you: therefore, if you hold your life at any price, betake you to your guard; for your opposite hath in him what youth, strength, skill and wrath can furnish man withal."
+    },
+    {
+      "role": 8,
+      "start": 696.89,
+      "end": 699.16,
+      "text": "I pray you, sir, what is he?"
+    },
+    {
+      "role": 5,
+      "start": 699.16,
+      "end": 722.25,
+      "text": "He is knight, dubbed with unhatched rapier and on carpet consideration; but he is a devil in private brawl: souls and bodies hath he divorced three; and his incensement at this moment is so implacable, that satisfaction can be none but by pangs of death and sepulchre. Hob, nob, is his word; give't or take't."
+    },
+    {
+      "role": 8,
+      "start": 722.25,
+      "end": 735.77,
+      "text": "I will return again into the house and desire some conduct of the lady. I am no fighter. I have heard of some kind of men that put quarrels purposely on others, to taste their valour: belike this is a man of that quirk."
+    },
+    {
+      "role": 5,
+      "start": 735.77,
+      "end": 744.44,
+      "text": "Sir, no; his indignation derives itself out of a very competent injury: therefore, get you on and give him his desire."
+    },
+    {
+      "role": 5,
+      "start": 744.44,
+      "end": 760.35,
+      "text": "Back you shall not to the house, unless you undertake that with me which with as much safety you might answer him: therefore, on, or strip your sword stark naked; for meddle you must, that's certain, or forswear to wear iron about you."
+    },
+    {
+      "role": 8,
+      "start": 760.35,
+      "end": 771.72,
+      "text": "This is as uncivil as strange. I beseech you, do me this courteous office, as to know of the knight what my offence to him is: it is something of my negligence, nothing of my purpose."
+    },
+    {
+      "role": 5,
+      "start": 771.72,
+      "end": 777.01,
+      "text": "I will do so. Signior Fabian, stay you by this gentleman till my return."
+    },
+    {
+      "role": 0,
+      "start": 777.01,
+      "end": 778.11,
+      "text": "Exit."
+    },
+    {
+      "role": 8,
+      "start": 778.11,
+      "end": 780.53,
+      "text": "Pray you, sir, do you know of this matter?"
+    },
+    {
+      "role": 6,
+      "start": 780.53,
+      "end": 787.73,
+      "text": "I know the knight is incensed against you, even to a mortal arbitrement; but nothing of the circumstance more."
+    },
+    {
+      "role": 8,
+      "start": 787.73,
+      "end": 790.35,
+      "text": "I beseech you, what manner of man is he?"
+    },
+    {
+      "role": 6,
+      "start": 790.35,
+      "end": 796.5,
+      "text": "Nothing of that wonderful promise, to read him by his form, as you are like to find him in the proof of his valour."
+    },
+    {
+      "role": 6,
+      "start": 796.5,
+      "end": 808.83,
+      "text": "He is, indeed, sir, the most skilful, bloody and fatal opposite that you could possibly have found in any part of Illyria. Will you walk towards him? I will make your peace with him if I can."
+    },
+    {
+      "role": 8,
+      "start": 808.83,
+      "end": 817.61,
+      "text": "I shall be much bound to you for't: I am one that had rather go with sir priest than sir knight: I care not who knows so much of my mettle."
+    },
+    {
+      "role": 0,
+      "start": 817.61,
+      "end": 822.33,
+      "text": "Exeunt. Re-enter Sir Toby Belch, with Sir Andrew."
+    },
+    {
+      "role": 5,
+      "start": 822.33,
+      "end": 834.97,
+      "text": "Why, man, he's a very devil; I have not seen such a firago. I had a pass with him, rapier, scabbard and all, and he gives me the stuck in with such a mortal motion, that it is inevitable;"
+    },
+    {
+      "role": 5,
+      "start": 834.97,
+      "end": 843.93,
+      "text": "and on the answer, he pays you as surely as your feet hit the ground they step on. They say he has been fencer to the Sophy."
+    },
+    {
+      "role": 7,
+      "start": 843.93,
+      "end": 846.33,
+      "text": "Pox on't, I'll not meddle with him."
+    },
+    {
+      "role": 5,
+      "start": 846.33,
+      "end": 851.74,
+      "text": "Ay, but he will not now be pacified: Fabian can scarce hold him yonder."
+    },
+    {
+      "role": 7,
+      "start": 851.74,
+      "end": 863.86,
+      "text": "Plague on't, an I thought he had been valiant and so cunning in fence, I'ld have seen him damned ere I'ld have challenged him. Let him let the matter slip, and I'll give him my horse, grey Capilet."
+    },
+    {
+      "role": 5,
+      "start": 863.86,
+      "end": 870.17,
+      "text": "I'll make the motion: stand here, make a good show on't: this shall end without the perdition of souls."
+    },
+    {
+      "role": 0,
+      "start": 870.17,
+      "end": 871.17,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 871.17,
+      "end": 874.22,
+      "text": "Marry, I'll ride your horse as well as I ride you."
+    },
+    {
+      "role": 0,
+      "start": 874.22,
+      "end": 877.94,
+      "text": "Re-enter Fabian and Viola. To Fabian."
+    },
+    {
+      "role": 5,
+      "start": 877.94,
+      "end": 882.65,
+      "text": "I have his horse to take up the quarrel: I have persuaded him the youth's a devil."
+    },
+    {
+      "role": 6,
+      "start": 882.65,
+      "end": 888.26,
+      "text": "He is as horribly conceited of him; and pants and looks pale, as if a bear were at his heels."
+    },
+    {
+      "role": 0,
+      "start": 888.26,
+      "end": 889.49,
+      "text": "To Viola."
+    },
+    {
+      "role": 5,
+      "start": 889.49,
+      "end": 905.88,
+      "text": "There's no remedy, sir; he will fight with you for's oath sake: marry, he hath better bethought him of his quarrel, and he finds that now scarce to be worth talking of: therefore draw, for the supportance of his vow; he protests he will not hurt you."
+    },
+    {
+      "role": 0,
+      "start": 905.88,
+      "end": 907.07,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 907.07,
+      "end": 913.46,
+      "text": "Pray God defend me! A little thing would make me tell them how much I lack of a man."
+    },
+    {
+      "role": 6,
+      "start": 913.46,
+      "end": 915.75,
+      "text": "Give ground, if you see him furious."
+    },
+    {
+      "role": 5,
+      "start": 915.75,
+      "end": 932.03,
+      "text": "Come, Sir Andrew, there's no remedy; the gentleman will, for his honour's sake, have one bout with you; he cannot by the duello avoid it: but he has promised me, as he is a gentleman and a soldier, he will not hurt you. Come on; to't."
+    },
+    {
+      "role": 7,
+      "start": 932.03,
+      "end": 934.21,
+      "text": "Pray God, he keep his oath!"
+    },
+    {
+      "role": 8,
+      "start": 934.21,
+      "end": 936.63,
+      "text": "I do assure you, 'tis against my will."
+    },
+    {
+      "role": 0,
+      "start": 936.63,
+      "end": 939.97,
+      "text": "They draw. Enter Antonio."
+    },
+    {
+      "role": 9,
+      "start": 939.97,
+      "end": 949.68,
+      "text": "Put up your sword. If this young gentleman Have done offence, I take the fault on me: If you offend him, I for him defy you."
+    },
+    {
+      "role": 5,
+      "start": 949.68,
+      "end": 952.22,
+      "text": "You, sir! why, what are you?"
+    },
+    {
+      "role": 9,
+      "start": 952.22,
+      "end": 957.43,
+      "text": "One, sir, that for his love dares yet do more Than you have heard him brag to you he will."
+    },
+    {
+      "role": 5,
+      "start": 957.43,
+      "end": 960.25,
+      "text": "Nay, if you be an undertaker, I am for you."
+    },
+    {
+      "role": 0,
+      "start": 960.25,
+      "end": 962.93,
+      "text": "They draw. Enter Officers."
+    },
+    {
+      "role": 6,
+      "start": 962.93,
+      "end": 966.29,
+      "text": "O good Sir Toby, hold! here come the officers."
+    },
+    {
+      "role": 5,
+      "start": 966.29,
+      "end": 968.07,
+      "text": "I'll be with you anon."
+    },
+    {
+      "role": 8,
+      "start": 968.07,
+      "end": 970.75,
+      "text": "Pray, sir, put your sword up, if you please."
+    },
+    {
+      "role": 7,
+      "start": 970.75,
+      "end": 981.02,
+      "text": "Marry, will I, sir; and, for that I promised you, I'll be as good as my word: he will bear you easily and reins well."
+    },
+    {
+      "role": 10,
+      "start": 981.02,
+      "end": 983.26,
+      "text": "This is the man; do thy office."
+    },
+    {
+      "role": 11,
+      "start": 983.26,
+      "end": 987.08,
+      "text": "Antonio, I arrest thee at the suit of Count Orsino."
+    },
+    {
+      "role": 9,
+      "start": 987.08,
+      "end": 988.63,
+      "text": "You do mistake me, sir."
+    },
+    {
+      "role": 10,
+      "start": 988.63,
+      "end": 996.21,
+      "text": "No, sir, no jot; I know your favour well, Though now you have no sea-cap on your head. Take him away: he knows I know him well."
+    },
+    {
+      "role": 9,
+      "start": 996.21,
+      "end": 997.66,
+      "text": "I must obey."
+    },
+    {
+      "role": 0,
+      "start": 997.66,
+      "end": 998.75,
+      "text": "To Viola."
+    },
+    {
+      "role": 9,
+      "start": 998.75,
+      "end": 1018.19,
+      "text": "This comes with seeking you: But there's no remedy; I shall answer it. What will you do, now my necessity Makes me to ask you for my purse? It grieves me Much more for what I cannot do for you Than what befalls myself. You stand amazed; But be of comfort."
+    },
+    {
+      "role": 11,
+      "start": 1018.19,
+      "end": 1019.5,
+      "text": "Come, sir, away."
+    },
+    {
+      "role": 9,
+      "start": 1019.5,
+      "end": 1022.05,
+      "text": "I must entreat of you some of that money."
+    },
+    {
+      "role": 8,
+      "start": 1022.05,
+      "end": 1038.69,
+      "text": "What money, sir? For the fair kindness you have show'd me here, And, part, being prompted by your present trouble, Out of my lean and low ability I'll lend you something: my having is not much; I'll make division of my present with you: Hold, there's half my coffer."
+    },
+    {
+      "role": 9,
+      "start": 1038.69,
+      "end": 1053.41,
+      "text": "Will you deny me now? Is't possible that my deserts to you Can lack persuasion? Do not tempt my misery, Lest that it make me so unsound a man As to upbraid you with those kindnesses That I have done for you."
+    },
+    {
+      "role": 8,
+      "start": 1053.41,
+      "end": 1067.71,
+      "text": "I know of none; Nor know I you by voice or any feature: I hate ingratitude more in a man Than lying, vainness, babbling, drunkenness, Or any taint of vice whose strong corruption Inhabits our frail blood."
+    },
+    {
+      "role": 9,
+      "start": 1067.71,
+      "end": 1070.27,
+      "text": "O heavens themselves!"
+    },
+    {
+      "role": 11,
+      "start": 1070.27,
+      "end": 1072.52,
+      "text": "Come, sir, I pray you, go."
+    },
+    {
+      "role": 9,
+      "start": 1072.52,
+      "end": 1088.97,
+      "text": "Let me speak a little. This youth that you see here I snatch'd one half out of the jaws of death, Relieved him with such sanctity of love, And to his image, which methought did promise Most venerable worth, did I devotion."
+    },
+    {
+      "role": 10,
+      "start": 1088.97,
+      "end": 1092.03,
+      "text": "What's that to us? The time goes by: away!"
+    },
+    {
+      "role": 9,
+      "start": 1092.03,
+      "end": 1113.91,
+      "text": "But O how vile an idol proves this god Thou hast, Sebastian, done good feature shame. In nature there's no blemish but the mind; None can be call'd deform'd but the unkind: Virtue is beauty, but the beauteous evil Are empty trunks o'erflourish'd by the devil."
+    },
+    {
+      "role": 10,
+      "start": 1113.91,
+      "end": 1117.61,
+      "text": "The man grows mad: away with him! Come, come, sir."
+    },
+    {
+      "role": 9,
+      "start": 1117.61,
+      "end": 1118.77,
+      "text": "Lead me on."
+    },
+    {
+      "role": 0,
+      "start": 1118.77,
+      "end": 1120.85,
+      "text": "Exit with Officers."
+    },
+    {
+      "role": 8,
+      "start": 1120.85,
+      "end": 1136.25,
+      "text": "Methinks his words do from such passion fly, That he believes himself: so do not I. Prove true, imagination, O, prove true, That I, dear brother, be now ta'en for you!"
+    },
+    {
+      "role": 5,
+      "start": 1136.25,
+      "end": 1142.45,
+      "text": "Come hither, knight; come hither, Fabian: we'll whisper o'er a couplet or two of most sage saws."
+    },
+    {
+      "role": 8,
+      "start": 1142.45,
+      "end": 1164.79,
+      "text": "He named Sebastian: I my brother know Yet living in my glass; even such and so In favour was my brother, and he went Still in this fashion, colour, ornament, For him I imitate: O, if it prove, Tempests are kind and salt waves fresh in love."
+    },
+    {
+      "role": 0,
+      "start": 1164.79,
+      "end": 1165.91,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 1165.91,
+      "end": 1179.41,
+      "text": "A very dishonest paltry boy, and more a coward than a hare: his dishonesty appears in leaving his friend here in necessity and denying him; and for his cowardship, ask Fabian."
+    },
+    {
+      "role": 6,
+      "start": 1179.41,
+      "end": 1183.09,
+      "text": "A coward, a most devout coward, religious in it."
+    },
+    {
+      "role": 7,
+      "start": 1183.09,
+      "end": 1186.33,
+      "text": "'Slid, I'll after him again and beat him."
+    },
+    {
+      "role": 5,
+      "start": 1186.33,
+      "end": 1190.88,
+      "text": "Do; cuff him soundly, but never draw thy sword."
+    },
+    {
+      "role": 7,
+      "start": 1190.88,
+      "end": 1192.21,
+      "text": "An I do not,--"
+    },
+    {
+      "role": 6,
+      "start": 1192.21,
+      "end": 1194.15,
+      "text": "Come, let's see the event."
+    },
+    {
+      "role": 5,
+      "start": 1194.15,
+      "end": 1196.73,
+      "text": "I dare lay any money 'twill be nothing yet."
+    },
+    {
+      "role": 0,
+      "start": 1196.73,
+      "end": 1198.42,
+      "text": "Exeunt."
+    }
+  ]
+}
