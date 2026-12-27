@@ -16,7 +16,7 @@ struct TheatreStageBlocking {
         cue = scene.roles[scene.lines[index].role]
         merchant = MerchantBlocking(scene: scene, index: index)
         if let merchant {
-            company = merchant.players.filter { $0 != "Narrator" }
+            company = merchant.players
         } else if excerpt {
             // The café and every recorded excerpt are two-person conversations.
             company = scene.roles

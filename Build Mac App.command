@@ -21,10 +21,7 @@ mkdir -p "$APP/Contents/Resources/Theatre/Plays" || exit 1
 for play in mac/Theatre/Plays/*.json(N.); do
   cp "$play" "$APP/Contents/Resources/Theatre/Plays/" || exit 1
 done
-for player in mac/Theatre/Cast/merchant/*.png(N.); do
-  dest="$APP/Contents/Resources/Theatre/Cast/merchant"
-  mkdir -p "$dest" && cp "$player" "$dest/" || exit 1
-done
+cp -R mac/Theatre/Cast "$APP/Contents/Resources/Theatre/" || exit 1
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
