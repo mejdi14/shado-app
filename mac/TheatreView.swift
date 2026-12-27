@@ -251,6 +251,8 @@ private struct TheatreStage: View {
                     switch rehearsal.phase {
                     case .recording:
                         controlLabel("Stop recording", icon: "stop.circle", narrow: narrow)
+                    case .starting:
+                        controlLabel("Cancel", icon: "stop.circle", narrow: narrow)
                     case .requesting:
                         controlLabel("Checking access…", icon: "mic", narrow: narrow)
                     default:
@@ -259,8 +261,8 @@ private struct TheatreStage: View {
                 }
                 .buttonStyle(PillStyle())
                 .keyboardShortcut("r", modifiers: [])
-                .disabled(rehearsal.phase != .idle && rehearsal.phase != .recording)
-                .help("Start or stop recording (R)")
+                .disabled(rehearsal.phase != .idle && rehearsal.phase != .starting && rehearsal.phase != .recording)
+                .help(rehearsal.phase == .starting ? "Cancel microphone startup (R)" : "Start or stop recording (R)")
             }
             if !finished && (rehearsal.myTurn || rehearsal.hasTake) {
                 Button(action: rehearsal.listenBack) {
@@ -292,7 +294,7 @@ private struct TheatreStage: View {
     private var transport: some View {
         Button(action: rehearsal.toggle) {
             switch rehearsal.phase {
-            case .scene, .requesting, .recording: Label("Pause", systemImage: "pause.fill")
+            case .scene, .requesting, .starting, .recording: Label("Pause", systemImage: "pause.fill")
             case .model, .take: Label("Stop", systemImage: "stop.fill")
             case .finished:
                 Label(restartTitle, systemImage: "arrow.counterclockwise")
@@ -324,8 +326,12 @@ private struct TheatreStage: View {
                         let status = rehearsal.liveTranscript == nil ? " · Live highlighting unavailable" : ""
                         Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause\(status)").monospacedDigit()
                     }
+                } else if rehearsal.phase == .starting {
+                    Label("Starting microphone… Wait for “Recording” before speaking.", systemImage: "mic")
                 } else if rehearsal.phase == .requesting {
                     Text("Checking microphone and speech recognition access…")
+                } else if let note = rehearsal.pauseNote {
+                    Text(note)
                 } else if scene.recording == nil {
                     Text(rehearsal.myTurn ? "Text only. Press R to record your line or Space to continue." :
                          "Text only. Use the arrow keys to read or choose roles to record your lines.")
