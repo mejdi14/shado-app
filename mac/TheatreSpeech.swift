@@ -151,10 +151,14 @@ final class TheatreRecorder {
             converter = nil
         }
 
-        func closeTap() {
+        func closeTap(onlyIfEmpty: Bool) -> Bool {
             lock.withLock {
+                // Claim the retry under the same lock as receive(). Even before
+                // the first output sample, the converter can hold real input.
+                if onlyIfEmpty && (failed || take.frameLength > 0 || converter != nil) { return false }
                 generation += 1
                 finishConversion()
+                return true
             }
         }
     }
@@ -164,6 +168,7 @@ final class TheatreRecorder {
     private let startupDeadline: DispatchTime
     private var engine: AVAudioEngine?
     private var retryAfter = DispatchTime.now()
+    private var reopenedRunningInput = false
     private var stopped = false
     private var read: AVAudioFrameCount = 0
 
@@ -216,12 +221,13 @@ final class TheatreRecorder {
         }
     }
 
-    private func closeInput() {
-        guard let engine else { return }
-        delivery.closeTap()
+    @discardableResult
+    private func closeInput(onlyIfEmpty: Bool = false) -> Bool {
+        guard let engine, delivery.closeTap(onlyIfEmpty: onlyIfEmpty) else { return false }
         engine.inputNode.removeTap(onBus: 0)
         engine.stop()
         self.engine = nil
+        return true
     }
 
     deinit { stop() }
@@ -243,9 +249,17 @@ final class TheatreRecorder {
         // A hardware rate change can stop the engine as a headset opens.
         // Retry on the existing rehearsal poll without sleeping or queuing work.
         let stalled = lastFrame.map { now >= $0 + .milliseconds(400) } ?? true
-        if stalled, now >= retryAfter, now < startupDeadline, frames < Self.rate, engine?.isRunning != true {
-            closeInput()
-            startInput()
+        if stalled, now >= retryAfter, now < startupDeadline, frames < Self.rate {
+            if engine?.isRunning == true {
+                // A Bluetooth route can report running without calling the tap.
+                // Reopen once, halfway through the original eight-second window.
+                guard frames == 0, !reopenedRunningInput, now >= startupDeadline - .seconds(4),
+                      closeInput(onlyIfEmpty: true) else { return false }
+                reopenedRunningInput = true
+            } else {
+                closeInput()
+            }
+            if DispatchTime.now() < startupDeadline { startInput() }
         }
         return false
     }
