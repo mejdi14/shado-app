@@ -10,7 +10,9 @@ import Combine
     private(set) var cast: TheatreCast
     let limit = 34
     @Published private(set) var part: String?
-    @Published private(set) var continuous: Bool
+    let play: TheatrePlay?
+    private(set) lazy var speech = play.map(TheatreSpeech.init)
+    @Published private(set) var scope: TheatreScope
     @Published private(set) var index = 0
     @Published private(set) var phase: Phase = .idle
     @Published private(set) var seconds = 0
@@ -31,15 +33,27 @@ import Combine
     init(_ selection: TheatreSelection) {
         scene = selection.scene
         cast = TheatreCast(selection.scene)
-        artwork = TheatreScene.artwork(selection.scene.id)
+        play = selection.play
+        artwork = TheatreScene.artwork(selection.scene.artworkID)
         index = selection.line
         part = selection.part
-        continuous = selection.continuous
+        scope = selection.scope
         autoplay = selection.autoplay
         position = index == 0 ? 0 : scene.recording?.lines[index].start ?? 0
     }
 
-    var sceneIndex: Int? { Hamlet.index(of: scene) }
+    private var sceneIndex: Int? { play?.scenes.firstIndex { $0.id == scene.id } }
+    private var act: TheatrePlay.Act? {
+        guard let play, let sceneIndex else { return nil }
+        return play.acts.first { $0.id == play.scenes[sceneIndex].act }
+    }
+    var scopeTitle: String {
+        switch scope {
+        case .scene: return "Scene"
+        case .act: return act?.title ?? "Act"
+        case .play: return "Play"
+        }
+    }
     var selectedRoles: Set<Int> { part.flatMap { cast.roles[$0] } ?? [] }
     var line: TheatreScene.Line { scene.lines[index] }
     var myTurn: Bool { selectedRoles.contains(line.role) && phase != .finished }
@@ -58,18 +72,19 @@ import Combine
         if let name, cast.roles[name] == nil { return }
         part = name
         // Rehearsal uses explicit scene changes so the learner can review the final take.
-        continuous = false
+        scope = .scene
         move(to: 0)
     }
 
     func adjacent(_ offset: Int) -> TheatreScene? {
-        guard let sceneIndex, Hamlet.scenes.indices.contains(sceneIndex + offset) else { return nil }
-        return Hamlet.scenes[sceneIndex + offset].available
+        guard let play, let sceneIndex, play.scenes.indices.contains(sceneIndex + offset) else { return nil }
+        return play.scenes[sceneIndex + offset].content
     }
 
     func changeScene(_ offset: Int) {
         guard !locked, let target = adjacent(offset) else { return }
-        let playing = continuous && phase == .scene
+        let playing = scope != .scene && phase == .scene
+        if scope == .act, act?.scenes.contains(where: { $0.id == target.id }) != true { scope = .scene }
         switchTo(target)
         if playing { toggle() }
     }
@@ -78,37 +93,35 @@ import Combine
         leave()
         index = 0
         position = 0
+        if scene.artworkID != target.artworkID { artwork = TheatreScene.artwork(target.artworkID) }
         scene = target
         cast = TheatreCast(target)
-        artwork = TheatreScene.artwork(target.id)
         savePosition()
         announcePracticeStatus("\(target.act). \(target.title)")
     }
 
     private func savePosition() {
-        guard sceneIndex != nil else { return }
-        Hamlet.remember(scene, line: index, part: part, continuous: continuous)
+        play?.remember(scene, line: index, part: part, scope: scope)
     }
 
     private func complete() {
         index = scene.lines.count - 1
-        if let next = adjacent(1) {
-            if continuous {
-                switchTo(next)
-                if NSApp.isActive { toggle() }
-                return
-            }
-            Hamlet.remember(next, line: 0, part: part, continuous: false)
-        } else if let sceneIndex {
-            if sceneIndex == Hamlet.scenes.indices.last {
-                Hamlet.clearResume()
+        if let play, let sceneIndex {
+            if let next = adjacent(1) {
+                if scope == .play || (scope == .act && act?.scenes.last?.id != scene.id) {
+                    switchTo(next)
+                    if NSApp.isActive { toggle() }
+                    return
+                }
+                play.remember(next, line: 0, part: part, scope: scope)
+            } else if sceneIndex == play.scenes.indices.last {
+                play.clearResume()
             } else {
-                continuous = false
-                message = "The next scene is unavailable. Return to Hamlet to choose another scene."
+                message = "The next scene is unavailable. Return to \(play.title) to choose another scene."
             }
         }
         phase = .finished
-        announcePracticeStatus(continuous ? "Act I complete." : "Scene complete.")
+        announcePracticeStatus("\(scopeTitle) complete.")
     }
 
     func move(to target: Int) {
@@ -122,33 +135,82 @@ import Combine
     func toggle() {
         guard !locked else { return }
         switch phase {
-        case .scene, .model, .take:
+        case .scene:
+            if scene.recording == nil, speech?.pause() == true { phase = .idle }
+            else { stopAudio() }
+            return
+        case .model, .take:
             stopAudio()
             return
         case .finished:
-            if continuous, let first = Hamlet.scenes.first?.available { switchTo(first) }
-            else { move(to: 0) }
+            switch scope {
+            case .play:
+                guard let first = play?.scenes.first?.content else { return }
+                switchTo(first)
+            case .act:
+                guard let first = act?.scenes.first?.content else { return }
+                switchTo(first)
+            case .scene:
+                move(to: 0)
+            }
             if myTurn { return }
         case .idle:
             if myTurn {
                 guard !last else { complete(); return }
                 move(to: index + 1)
                 if myTurn { return }
+            } else if scene.recording == nil, speech?.resume() == true {
+                phase = .scene
+                return
             }
         default: return
         }
+        guard let recording = scene.recording else { speak(model: false); return }
         let roles = selectedRoles
         let cue = roles.isEmpty ? nil : scene.lines.indices.dropFirst(index).first {
             roles.contains(scene.lines[$0].role)
         }
-        play(from: position, until: cue.flatMap { scene.recording?.lines[$0].start }, nextCue: cue, model: false)
+        play(from: position, until: cue.map { recording.lines[$0].start }, nextCue: cue, model: false)
     }
 
     func replay() {
         guard !locked, phase != .finished else { return }
         if phase == .model { stopAudio(); return }
-        guard let line = scene.recording?.lines[index] else { return }
+        guard let line = scene.recording?.lines[index] else { speak(model: true); return }
         play(from: line.start, until: line.end, nextCue: nil, model: true)
+    }
+
+    private func speak(model: Bool) {
+        stopAudio()
+        guard model || !myTurn else { return }
+        phase = model ? .model : .scene
+        savePosition()
+        // Queue one cue only. A learner's line never enters the synthesizer unless they request a model.
+        let started = speech?.speak(line.text, as: scene.roles[line.role]) { [weak self] completed in
+            guard let self, self.phase == (model ? .model : .scene) else { return }
+            self.phase = .idle
+            guard completed else {
+                self.message = "Speech stopped. Check your sound output and try again."
+                return
+            }
+            guard !model, NSApp.isActive else { return }
+            guard !self.last else { self.complete(); return }
+            self.index += 1
+            if self.myTurn {
+                self.savePosition()
+                self.announceTurn()
+            } else {
+                self.speak(model: false)
+            }
+        }
+        if started != true {
+            phase = .idle
+            message = "No English voice is available. Install an English system voice in System Settings, then reopen the scene."
+        }
+    }
+
+    private func announceTurn() {
+        announcePracticeStatus("Your line as \(scene.roles[line.role]). \(line.text)")
     }
 
     private func play(from start: Double, until end: Double?, nextCue: Int?, model: Bool) {
@@ -199,7 +261,7 @@ import Combine
                     if model { return }
                     if let nextCue {
                         self.move(to: nextCue)
-                        announcePracticeStatus("Your line as \(self.scene.roles[self.line.role]). \(self.line.text)")
+                        self.announceTurn()
                     } else {
                         self.complete()
                     }
@@ -244,6 +306,7 @@ import Combine
         timer?.cancel()
         timer = nil
         playbackID = nil
+        if scene.recording == nil { speech?.cancel() }
         engine?.stop()
         engine = nil
         player?.stop()
@@ -334,6 +397,7 @@ import Combine
     }
 
     func interrupt() {
+        if phase == .idle, scene.recording == nil { speech?.cancel() }
         if phase == .requesting {
             permission?.cancel()
             permission = nil
