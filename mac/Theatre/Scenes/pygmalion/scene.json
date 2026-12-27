@@ -1,0 +1,135 @@
+{
+  "id": "pygmalion",
+  "title": "A Shilling for Lessons",
+  "play": "Pygmalion",
+  "author": "George Bernard Shaw",
+  "act": "Act II",
+  "roles": [
+    "Eliza",
+    "Higgins"
+  ],
+  "readers": [
+    "Kristin Hughes",
+    "Alex Foster"
+  ],
+  "sourceURL": "https://librivox.org/pygmalion-by-george-bernard-shaw/",
+  "sourceRange": "06:00.03–06:43.42, 07:16.89–07:32.49, 07:44.61–07:49.30, 08:07.94–08:28.28",
+  "textURL": "https://www.gutenberg.org/ebooks/3825",
+  "duration": 84.02,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.96,
+      "text": "Oh, we are proud! He ain’t above giving lessons, not him. I heard him say so."
+    },
+    {
+      "role": 0,
+      "start": 5.96,
+      "end": 12.21,
+      "text": "Well, I ain’t come here to ask for any compliment, and if my money’s not good enough I can go elsewhere."
+    },
+    {
+      "role": 1,
+      "start": 12.21,
+      "end": 13.65,
+      "text": "Good enough for what?"
+    },
+    {
+      "role": 0,
+      "start": 13.65,
+      "end": 22.47,
+      "text": "Good enough for you. Now you know, don’t you? I’m come to have lessons, I am. And to pay for ’em too, make no mistake."
+    },
+    {
+      "role": 1,
+      "start": 22.47,
+      "end": 26.53,
+      "text": "Well! What do you expect me to say to you?"
+    },
+    {
+      "role": 0,
+      "start": 26.53,
+      "end": 33.92,
+      "text": "Well, if you was a gentleman, you might ask me to sit down, I think. Don’t I tell you I’m bringing you business?"
+    },
+    {
+      "role": 1,
+      "start": 33.92,
+      "end": 37.81,
+      "text": "Pickering, shall we ask this baggage to sit down or shall we throw her out of the window?"
+    },
+    {
+      "role": 0,
+      "start": 37.81,
+      "end": 43.39,
+      "text": "Ow! I won’t be called a baggage when I’ve offered to pay like any lady."
+    },
+    {
+      "role": 1,
+      "start": 43.39,
+      "end": 44.56,
+      "text": "How much?"
+    },
+    {
+      "role": 0,
+      "start": 44.56,
+      "end": 52.79,
+      "text": "Now you’re talking! I thought you’d come off it when you saw a chance of getting back a bit of what you chucked at me last night. You’d had a drop in, hadn’t you?"
+    },
+    {
+      "role": 1,
+      "start": 52.79,
+      "end": 54.18,
+      "text": "Sit down."
+    },
+    {
+      "role": 0,
+      "start": 54.18,
+      "end": 56.89,
+      "text": "Oh, if you’re going to make a compliment of it—"
+    },
+    {
+      "role": 1,
+      "start": 56.89,
+      "end": 58.99,
+      "text": "Sit down!"
+    },
+    {
+      "role": 0,
+      "start": 58.99,
+      "end": 60.96,
+      "text": "Don’t mind if I do."
+    },
+    {
+      "role": 1,
+      "start": 60.96,
+      "end": 62.44,
+      "text": "What’s your name?"
+    },
+    {
+      "role": 0,
+      "start": 62.44,
+      "end": 63.68,
+      "text": "Liza Doolittle."
+    },
+    {
+      "role": 1,
+      "start": 63.68,
+      "end": 67.74,
+      "text": "Come back to business. How much do you propose to pay me for the lessons?"
+    },
+    {
+      "role": 0,
+      "start": 67.74,
+      "end": 75.17,
+      "text": "Oh, I know what’s right. A lady friend of mine gets French lessons for eighteenpence an hour from a real French gentleman."
+    },
+    {
+      "role": 0,
+      "start": 75.17,
+      "end": 84.02,
+      "text": "Well, you wouldn’t have the face to ask me the same for teaching me my own language as you would for French, so I won’t give more than a shilling. Take it or leave it."
+    }
+  ]
+}
