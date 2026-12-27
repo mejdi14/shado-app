@@ -1,0 +1,87 @@
+{
+  "id": "seagull",
+  "title": "Living Characters",
+  "play": "The Seagull",
+  "author": "Anton Chekhov",
+  "act": "Act I",
+  "roles": [
+    "Nina",
+    "Treplev"
+  ],
+  "readers": [
+    "Jc Guan",
+    "mb"
+  ],
+  "sourceURL": "https://librivox.org/the-seagull-by-anton-chekhov-trans-fell/",
+  "sourceRange": "14:39.04–14:51.78, 14:53.18–15:38.65",
+  "textURL": "https://www.gutenberg.org/ebooks/1754",
+  "duration": 58.21,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 4.17,
+      "text": "To your places, then. The moon is rising. The play must commence."
+    },
+    {
+      "role": 0,
+      "start": 4.17,
+      "end": 5.63,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 1,
+      "start": 5.63,
+      "end": 12.74,
+      "text": "Is the alcohol ready? Is the sulphur ready? There must be fumes of sulphur in the air when the red eyes shine out."
+    },
+    {
+      "role": 1,
+      "start": 12.74,
+      "end": 16.0,
+      "text": "Go now, everything is ready. Are you nervous?"
+    },
+    {
+      "role": 0,
+      "start": 16.0,
+      "end": 28.19,
+      "text": "Yes, very. I am not so much afraid of your mother as I am of Trigorin. I am terrified and ashamed to act before him. He is so famous. Is he young?"
+    },
+    {
+      "role": 1,
+      "start": 28.19,
+      "end": 29.4,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 29.4,
+      "end": 32.51,
+      "text": "What beautiful stories he writes!"
+    },
+    {
+      "role": 1,
+      "start": 32.51,
+      "end": 36.19,
+      "text": "I have never read any of them, so I can’t say."
+    },
+    {
+      "role": 0,
+      "start": 36.19,
+      "end": 41.71,
+      "text": "Your play is very hard to act. There are no living characters in it."
+    },
+    {
+      "role": 1,
+      "start": 41.71,
+      "end": 51.23,
+      "text": "Living characters! Life must be represented not as it is, but as it ought to be, as it appears in dreams."
+    },
+    {
+      "role": 0,
+      "start": 51.23,
+      "end": 58.21,
+      "text": "There is so little action. It seems more like a recitation. I think love should always come into every play."
+    }
+  ]
+}
