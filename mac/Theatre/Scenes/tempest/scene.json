@@ -1,0 +1,75 @@
+{
+  "id": "tempest",
+  "title": "Admired Miranda",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Miranda",
+    "Ferdinand"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:20.81–00:02:12.55, 00:02:16.55–00:02:41.94",
+  "textURL": "https://shakespeare.mit.edu/tempest/tempest.3.1.html",
+  "duration": 77.13,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 21.75,
+      "text": "Alas, now, pray you, work not so hard. I would the lightning had burnt up those logs that you are enjoined to pile! Pray, set it down and rest you. When this burns, ’twill weep for having wearied you. My father is hard at study. Pray now, rest yourself. He’s safe for these three hours."
+    },
+    {
+      "role": 1,
+      "start": 21.75,
+      "end": 27.82,
+      "text": "O most dear mistress, the sun will set before I shall discharge what I must strive to do."
+    },
+    {
+      "role": 0,
+      "start": 27.82,
+      "end": 34.3,
+      "text": "If you’ll sit down, I’ll bear your logs the while. Pray, give me that. I’ll carry it to the pile."
+    },
+    {
+      "role": 1,
+      "start": 34.3,
+      "end": 43.36,
+      "text": "No, precious creature! I had rather crack my sinews, break my back, than you should such dishonour undergo while I sit lazy by."
+    },
+    {
+      "role": 0,
+      "start": 43.36,
+      "end": 51.74,
+      "text": "It would become me as well as it does you, and I should do it with much more ease, for my good will is to it, and yours it is against."
+    },
+    {
+      "role": 0,
+      "start": 51.74,
+      "end": 53.19,
+      "text": "You look wearily."
+    },
+    {
+      "role": 1,
+      "start": 53.19,
+      "end": 64.1,
+      "text": "No, noble mistress, ’tis fresh morning with me when you are by at night. I do beseech you, chiefly that I might set it in my prayers, what is your name?"
+    },
+    {
+      "role": 0,
+      "start": 64.1,
+      "end": 70.16,
+      "text": "Miranda. O my father, I have broke your hest to say so!"
+    },
+    {
+      "role": 1,
+      "start": 70.16,
+      "end": 77.13,
+      "text": "Admired Miranda! Indeed the top of admiration! Worth what’s dearest to the world!"
+    }
+  ]
+}

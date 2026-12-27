@@ -1,0 +1,75 @@
+{
+  "id": "dream",
+  "title": "Good Hay, Sweet Hay",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Titania",
+    "Bottom"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Bob Gonzalez"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:53.80–00:03:27.03",
+  "textURL": "https://shakespeare.mit.edu/midsummer/midsummer.4.1.html",
+  "duration": 93.23,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 14.37,
+      "text": "I must to the barber’s, monsieur, for methinks I am marvellous hairy about the face. And I am such a tender ass, if my hair do but tickle me, I must scratch."
+    },
+    {
+      "role": 0,
+      "start": 14.37,
+      "end": 17.96,
+      "text": "What, wilt thou hear some music, my sweet love?"
+    },
+    {
+      "role": 1,
+      "start": 17.96,
+      "end": 23.63,
+      "text": "I have a reasonable good ear in music. Let us have the tongs and the bones."
+    },
+    {
+      "role": 0,
+      "start": 23.63,
+      "end": 27.85,
+      "text": "Or say, sweet love, what thou desirest to eat."
+    },
+    {
+      "role": 1,
+      "start": 27.85,
+      "end": 41.96,
+      "text": "Truly, a peck of provender. I could munch your good dry oats. Methinks I have a great desire to a bottle of hay. Good hay, sweet hay, hath no fellow."
+    },
+    {
+      "role": 0,
+      "start": 41.96,
+      "end": 48.27,
+      "text": "I have a venturous fairy that shall seek the squirrel’s hoard and fetch thee new nuts."
+    },
+    {
+      "role": 1,
+      "start": 48.27,
+      "end": 62.44,
+      "text": "I had rather have a handful or two of dried peas. But I pray you, let none of your people stir me. I have an exposition of sleep come upon me."
+    },
+    {
+      "role": 0,
+      "start": 62.44,
+      "end": 72.32,
+      "text": "Sleep thou, and I will wind thee in my arms. Fairies, begone, and be all ways away."
+    },
+    {
+      "role": 0,
+      "start": 72.32,
+      "end": 93.23,
+      "text": "So doth the woodbine the sweet honeysuckle gently entwist. The female ivy so enrings the barky fingers of the elm. O, how I love thee! How I dote on thee!"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "asyoulike",
+  "title": "Come, Woo Me",
+  "play": "As You Like It",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Rosalind (Ganymede)",
+    "Orlando"
+  ],
+  "readers": [
+    "Rosalind Wills",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/as_you_like_it_0902_librivox/asyoulikeit_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:13.13–00:04:17.43",
+  "textURL": "https://shakespeare.mit.edu/asyoulikeit/asyoulikeit.4.1.html",
+  "duration": 64.3,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.29,
+      "text": "Come, woo me, woo me, for now I am in a holiday humour and like enough to consent. What would you say to me now, if I were your very, very Rosalind?"
+    },
+    {
+      "role": 1,
+      "start": 10.29,
+      "end": 12.43,
+      "text": "I would kiss before I spoke."
+    },
+    {
+      "role": 0,
+      "start": 12.43,
+      "end": 27.55,
+      "text": "Nay, you were better speak first, and when you were gravelled for lack of matter, you might take occasion to kiss. Very good orators, when they are out, they will spit. And for lovers lacking, God warn us, matter, the cleanliest shift is to kiss."
+    },
+    {
+      "role": 1,
+      "start": 27.55,
+      "end": 29.87,
+      "text": "How if the kiss be denied?"
+    },
+    {
+      "role": 0,
+      "start": 29.87,
+      "end": 32.97,
+      "text": "Then she puts you to entreaty, and there begins new matter."
+    },
+    {
+      "role": 1,
+      "start": 32.97,
+      "end": 36.59,
+      "text": "Who could be out, being before his beloved mistress?"
+    },
+    {
+      "role": 0,
+      "start": 36.59,
+      "end": 41.81,
+      "text": "Marry, that should you, if I were your mistress, or I should think my honesty ranker than my wit."
+    },
+    {
+      "role": 1,
+      "start": 41.81,
+      "end": 43.38,
+      "text": "What, of my suit?"
+    },
+    {
+      "role": 0,
+      "start": 43.38,
+      "end": 49.03,
+      "text": "Not out of your apparel, and yet out of your suit. Am I not your Rosalind?"
+    },
+    {
+      "role": 1,
+      "start": 49.03,
+      "end": 53.84,
+      "text": "I take some joy to say you are, for I would be talking of her."
+    },
+    {
+      "role": 0,
+      "start": 53.84,
+      "end": 58.4,
+      "text": "Well, in her person I say, I will not have you."
+    },
+    {
+      "role": 1,
+      "start": 58.4,
+      "end": 61.43,
+      "text": "Then in mine own person I die."
+    },
+    {
+      "role": 0,
+      "start": 61.43,
+      "end": 64.3,
+      "text": "No, faith, die by attorney."
+    }
+  ]
+}

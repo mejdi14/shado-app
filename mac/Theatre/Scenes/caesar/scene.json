@@ -1,0 +1,105 @@
+{
+  "id": "caesar",
+  "title": "An Itching Palm",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Brutus",
+    "Cassius"
+  ],
+  "readers": [
+    "Denny Sayers",
+    "Christopher Sanner"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_04_shakespeare_64kb.mp3",
+  "sourceRange": "00:06:33.20–00:08:25.65",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/julius_caesar.4.3.html",
+  "duration": 112.45,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 11.48,
+      "text": "That you have wronged me doth appear in this, that you have condemned and noted Lucius Pella for taking bribes here of the Sardians, wherein my letters, praying on his side because I knew the man, were slighted off."
+    },
+    {
+      "role": 0,
+      "start": 11.48,
+      "end": 15.41,
+      "text": "You wronged yourself to write in such a case."
+    },
+    {
+      "role": 1,
+      "start": 15.41,
+      "end": 19.88,
+      "text": "In such a time as this it is not meet that every nice offence should bear his comment."
+    },
+    {
+      "role": 0,
+      "start": 19.88,
+      "end": 32.97,
+      "text": "Let me tell you, Cassius, you yourself are much condemned to have an itching palm, to sell and mart your offices for gold to undeservers."
+    },
+    {
+      "role": 1,
+      "start": 32.97,
+      "end": 40.3,
+      "text": "I, an itching palm! You know that you were Brutus that speak this, or, by the gods, this speech were else your last."
+    },
+    {
+      "role": 0,
+      "start": 40.3,
+      "end": 49.5,
+      "text": "The name of Cassius honours this corruption, and chastisement doth therefore hide his head."
+    },
+    {
+      "role": 1,
+      "start": 49.5,
+      "end": 51.22,
+      "text": "Chastisement!"
+    },
+    {
+      "role": 0,
+      "start": 51.22,
+      "end": 67.8,
+      "text": "Remember March, the ides of March remember. Did not great Julius bleed for justice’s sake? What villain touched his body, that did stab, and not for justice?"
+    },
+    {
+      "role": 0,
+      "start": 67.8,
+      "end": 89.95,
+      "text": "What, shall one of us that struck the foremost man of all this world but for supporting robbers, shall we now contaminate our fingers with base bribes, and sell the mighty space of our large honours for so much trash as may be grasped thus?"
+    },
+    {
+      "role": 0,
+      "start": 89.95,
+      "end": 96.3,
+      "text": "I had rather be a dog, and bay the moon, than such a Roman."
+    },
+    {
+      "role": 1,
+      "start": 96.3,
+      "end": 105.34,
+      "text": "Brutus, bay me not. I’ll not endure it. You forget yourself to hedge me in. I am a soldier, I, older in practice, abler than yourself to make conditions."
+    },
+    {
+      "role": 0,
+      "start": 105.34,
+      "end": 108.47,
+      "text": "Go to. You are not, Cassius."
+    },
+    {
+      "role": 1,
+      "start": 108.47,
+      "end": 109.54,
+      "text": "I am."
+    },
+    {
+      "role": 0,
+      "start": 109.54,
+      "end": 112.45,
+      "text": "I say you are not."
+    }
+  ]
+}
