@@ -1,0 +1,581 @@
+{
+  "id": "stoops-5-2",
+  "title": "At the Back of the Garden",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "Hastings",
+    "Tony Lumpkin",
+    "Mrs. Hardcastle",
+    "Mr. Hardcastle",
+    "Miss Neville"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Brett W. Downey",
+    "ToddHW",
+    "Availle",
+    "Bob Neufeld",
+    "Charlotte Duckett"
+  ],
+  "sourceURL": "https://archive.org/download/shestoops_1305_librivox/shestoops_5_goldsmith_64kb.mp3",
+  "sourceRange": "00:06:45.27–00:13:10.23, 00:13:15.34–00:13:17.47, 00:13:10.23–00:13:15.34, 00:13:17.47–00:13:36.10, 00:13:40.10–00:13:41.02, 00:13:36.10–00:13:40.10, 00:13:41.02–00:16:24.36",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 579.09,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Scene changes to the back of the Garden."
+    },
+    {
+      "role": 0,
+      "start": 2.7,
+      "end": 4.38,
+      "text": "Enter Hastings."
+    },
+    {
+      "role": 1,
+      "start": 4.38,
+      "end": 17.72,
+      "text": "What an idiot am I, to wait here for a fellow who probably takes a delight in mortifying me. He never intended to be punctual, and I’ll wait no longer. What do I see? It is he! and perhaps with news of my Constance."
+    },
+    {
+      "role": 0,
+      "start": 17.72,
+      "end": 20.6,
+      "text": "Enter Tony, booted and spattered."
+    },
+    {
+      "role": 1,
+      "start": 20.6,
+      "end": 25.75,
+      "text": "My honest ’squire! I now find you a man of your word. This looks like friendship."
+    },
+    {
+      "role": 2,
+      "start": 25.75,
+      "end": 37.98,
+      "text": "Ay, I’m your friend, and the best friend you have in the world, if you knew but all. This riding by night, by the bye, is cursedly tiresome. It has shook me worse than the basket of a stage-coach."
+    },
+    {
+      "role": 1,
+      "start": 37.98,
+      "end": 43.51,
+      "text": "But how? where did you leave your fellow-travellers? Are they in safety? Are they housed?"
+    },
+    {
+      "role": 2,
+      "start": 43.51,
+      "end": 54.14,
+      "text": "Five and twenty miles in two hours and a half is no such bad driving. The poor beasts have smoked for it: rabbit me, but I’d rather ride forty miles after a fox than ten with such varment."
+    },
+    {
+      "role": 1,
+      "start": 54.14,
+      "end": 57.93,
+      "text": "Well, but where have you left the ladies? I die with impatience."
+    },
+    {
+      "role": 2,
+      "start": 57.93,
+      "end": 62.03,
+      "text": "Left them! Why where should I leave them but where I found them?"
+    },
+    {
+      "role": 1,
+      "start": 62.03,
+      "end": 63.53,
+      "text": "This is a riddle."
+    },
+    {
+      "role": 2,
+      "start": 63.53,
+      "end": 69.56,
+      "text": "Riddle me this then. What’s that goes round the house, and round the house, and never touches the house?"
+    },
+    {
+      "role": 1,
+      "start": 69.56,
+      "end": 71.02,
+      "text": "I’m still astray."
+    },
+    {
+      "role": 2,
+      "start": 71.02,
+      "end": 79.8,
+      "text": "Why, that’s it, mon. I have led them astray. By jingo, there’s not a pond or a slough within five miles of the place but they can tell the taste of."
+    },
+    {
+      "role": 1,
+      "start": 79.8,
+      "end": 87.52,
+      "text": "Ha! ha! ha! I understand: you took them in a round, while they supposed themselves going forward, and so you have at last brought them home again."
+    },
+    {
+      "role": 2,
+      "start": 87.52,
+      "end": 97.76,
+      "text": "You shall hear. I first took them down Feather-bed Lane, where we stuck fast in the mud. I then rattled them crack over the stones of Up-and-down Hill."
+    },
+    {
+      "role": 2,
+      "start": 97.76,
+      "end": 107.27,
+      "text": "I then introduced them to the gibbet on Heavy-tree Heath; and from that, with a circumbendibus, I fairly lodged them in the horse-pond at the bottom of the garden."
+    },
+    {
+      "role": 1,
+      "start": 107.27,
+      "end": 108.98,
+      "text": "But no accident, I hope?"
+    },
+    {
+      "role": 2,
+      "start": 108.98,
+      "end": 125.75,
+      "text": "No, no. Only mother is confoundedly frightened. She thinks herself forty miles off. She’s sick of the journey; and the cattle can scarce crawl. So if your own horses be ready, you may whip off with cousin, and I’ll be bound that no soul here can budge a foot to follow you."
+    },
+    {
+      "role": 1,
+      "start": 125.75,
+      "end": 128.51,
+      "text": "My dear friend, how can I be grateful?"
+    },
+    {
+      "role": 2,
+      "start": 128.51,
+      "end": 138.33,
+      "text": "Ay, now it’s dear friend, noble ’squire. Just now, it was all idiot, cub, and run me through the guts. Damn YOUR way of fighting, I say."
+    },
+    {
+      "role": 2,
+      "start": 138.33,
+      "end": 147.37,
+      "text": "After we take a knock in this part of the country, we kiss and be friends. But if you had run me through the guts, then I should be dead, and you might go kiss the hangman."
+    },
+    {
+      "role": 1,
+      "start": 147.37,
+      "end": 155.11,
+      "text": "The rebuke is just. But I must hasten to relieve Miss Neville: if you keep the old lady employed, I promise to take care of the young one."
+    },
+    {
+      "role": 0,
+      "start": 155.11,
+      "end": 157.07,
+      "text": "Exit Hastings."
+    },
+    {
+      "role": 2,
+      "start": 157.07,
+      "end": 164.46,
+      "text": "Never fear me. Here she comes. Vanish. She’s got from the pond, and draggled up to the waist like a mermaid."
+    },
+    {
+      "role": 0,
+      "start": 164.46,
+      "end": 166.74,
+      "text": "Enter Mrs. Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 166.74,
+      "end": 180.69,
+      "text": "Oh, Tony, I’m killed! Shook! Battered to death. I shall never survive it. That last jolt, that laid us against the quickset hedge, has done my business."
+    },
+    {
+      "role": 2,
+      "start": 180.69,
+      "end": 187.65,
+      "text": "Alack, mamma, it was all your own fault. You would be for running away by night, without knowing one inch of the way."
+    },
+    {
+      "role": 3,
+      "start": 187.65,
+      "end": 207.85,
+      "text": "I wish we were at home again. I never met so many accidents in so short a journey. Drenched in the mud, overturned in a ditch, stuck fast in a slough, jolted to a jelly, and at last to lose our way. Whereabouts do you think we are, Tony?"
+    },
+    {
+      "role": 2,
+      "start": 207.85,
+      "end": 212.52,
+      "text": "By my guess we should come upon Crackskull Common, about forty miles from home."
+    },
+    {
+      "role": 3,
+      "start": 212.52,
+      "end": 222.63,
+      "text": "O lud! O lud! The most notorious spot in all the country. We only want a robbery to make a complete night on’t."
+    },
+    {
+      "role": 2,
+      "start": 222.63,
+      "end": 236.01,
+      "text": "Don’t be afraid, mamma, don’t be afraid. Two of the five that kept here are hanged, and the other three may not find us. Don’t be afraid.—Is that a man that’s galloping behind us? No; it’s only a tree.—Don’t be afraid."
+    },
+    {
+      "role": 3,
+      "start": 236.01,
+      "end": 238.96,
+      "text": "The fright will certainly kill me."
+    },
+    {
+      "role": 2,
+      "start": 238.96,
+      "end": 242.58,
+      "text": "Do you see anything like a black hat moving behind the thicket?"
+    },
+    {
+      "role": 3,
+      "start": 242.58,
+      "end": 245.13,
+      "text": "Oh, death!"
+    },
+    {
+      "role": 2,
+      "start": 245.13,
+      "end": 250.19,
+      "text": "No; it’s only a cow. Don’t be afraid, mamma; don’t be afraid."
+    },
+    {
+      "role": 3,
+      "start": 250.19,
+      "end": 259.42,
+      "text": "As I’m alive, Tony, I see a man coming towards us. Ah! I’m sure on’t. If he perceives us, we are undone."
+    },
+    {
+      "role": 0,
+      "start": 259.42,
+      "end": 260.79,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 260.79,
+      "end": 264.77,
+      "text": "Father-in-law, by all that’s unlucky, come to take one of his night walks."
+    },
+    {
+      "role": 0,
+      "start": 264.77,
+      "end": 265.86,
+      "text": "To her."
+    },
+    {
+      "role": 2,
+      "start": 265.86,
+      "end": 271.66,
+      "text": "Ah, it’s a highwayman with pistols as long as my arm. A damned ill-looking fellow."
+    },
+    {
+      "role": 3,
+      "start": 271.66,
+      "end": 275.18,
+      "text": "Good Heaven defend us! He approaches."
+    },
+    {
+      "role": 2,
+      "start": 275.18,
+      "end": 285.01,
+      "text": "Do you hide yourself in that thicket, and leave me to manage him. If there be any danger, I’ll cough, and cry hem. When I cough, be sure to keep close."
+    },
+    {
+      "role": 0,
+      "start": 285.01,
+      "end": 288.62,
+      "text": "Mrs. Hardcastle hides behind a tree in the back scene."
+    },
+    {
+      "role": 0,
+      "start": 288.62,
+      "end": 290.32,
+      "text": "Enter Hardcastle."
+    },
+    {
+      "role": 4,
+      "start": 290.32,
+      "end": 304.07,
+      "text": "I’m mistaken, or I heard voices of people in want of help. Oh, Tony! is that you? I did not expect you so soon back. Are your mother and her charge in safety?"
+    },
+    {
+      "role": 2,
+      "start": 304.07,
+      "end": 307.94,
+      "text": "Very safe, sir, at my aunt Pedigree’s. Hem."
+    },
+    {
+      "role": 0,
+      "start": 307.94,
+      "end": 309.42,
+      "text": "From behind."
+    },
+    {
+      "role": 3,
+      "start": 309.42,
+      "end": 313.33,
+      "text": "Ah, death! I find there’s danger."
+    },
+    {
+      "role": 4,
+      "start": 313.33,
+      "end": 319.24,
+      "text": "Forty miles in three hours; sure that’s too much, my youngster."
+    },
+    {
+      "role": 2,
+      "start": 319.24,
+      "end": 324.22,
+      "text": "Stout horses and willing minds make short journeys, as they say. Hem."
+    },
+    {
+      "role": 0,
+      "start": 324.22,
+      "end": 325.75,
+      "text": "From behind."
+    },
+    {
+      "role": 3,
+      "start": 325.75,
+      "end": 328.82,
+      "text": "Sure he’ll do the dear boy no harm."
+    },
+    {
+      "role": 4,
+      "start": 328.82,
+      "end": 334.15,
+      "text": "But I heard a voice here; I should be glad to know from whence it came."
+    },
+    {
+      "role": 2,
+      "start": 334.15,
+      "end": 351.71,
+      "text": "It was I, sir, talking to myself, sir. I was saying that forty miles in four hours was very good going. Hem. As to be sure it was. Hem. I have got a sort of cold by being out in the air. We’ll go in, if you please. Hem."
+    },
+    {
+      "role": 4,
+      "start": 351.71,
+      "end": 358.7,
+      "text": "But if you talked to yourself you did not answer yourself. I’m certain I heard two voices, and am resolved"
+    },
+    {
+      "role": 0,
+      "start": 358.7,
+      "end": 358.7,
+      "text": "Raising his voice."
+    },
+    {
+      "role": 4,
+      "start": 358.7,
+      "end": 360.48,
+      "text": "to find the other out."
+    },
+    {
+      "role": 0,
+      "start": 360.48,
+      "end": 362.02,
+      "text": "From behind."
+    },
+    {
+      "role": 3,
+      "start": 362.02,
+      "end": 366.67,
+      "text": "Oh! he’s coming to find me out. Oh!"
+    },
+    {
+      "role": 2,
+      "start": 366.67,
+      "end": 375.63,
+      "text": "What need you go, sir, if I tell you? Hem. I’ll lay down my life for the truth—hem—I’ll tell you all, sir."
+    },
+    {
+      "role": 0,
+      "start": 375.63,
+      "end": 377.27,
+      "text": "Detaining him."
+    },
+    {
+      "role": 4,
+      "start": 377.27,
+      "end": 384.96,
+      "text": "I tell you I will not be detained. I insist on seeing. It’s in vain to expect I’ll believe you."
+    },
+    {
+      "role": 0,
+      "start": 384.96,
+      "end": 387.09,
+      "text": "Running forward from behind."
+    },
+    {
+      "role": 3,
+      "start": 387.09,
+      "end": 403.59,
+      "text": "O lud! he’ll murder my poor boy, my darling! Here, good gentleman, whet your rage upon me. Take my money, my life, but spare that young gentleman; spare my child, if you have any mercy."
+    },
+    {
+      "role": 4,
+      "start": 403.59,
+      "end": 410.83,
+      "text": "My wife, as I’m a Christian. From whence can she come? or what does she mean?"
+    },
+    {
+      "role": 0,
+      "start": 410.83,
+      "end": 411.75,
+      "text": "Kneeling."
+    },
+    {
+      "role": 3,
+      "start": 411.75,
+      "end": 426.56,
+      "text": "Take compassion on us, good Mr. Highwayman. Take our money, our watches, all we have, but spare our lives. We will never bring you to justice; indeed we won’t, good Mr. Highwayman."
+    },
+    {
+      "role": 4,
+      "start": 426.56,
+      "end": 432.09,
+      "text": "I believe the woman’s out of her senses. What, Dorothy, don’t you know ME?"
+    },
+    {
+      "role": 3,
+      "start": 432.09,
+      "end": 450.15,
+      "text": "Mr. Hardcastle, as I’m alive! My fears blinded me. But who, my dear, could have expected to meet you here, in this frightful place, so far from home? What has brought you to follow us?"
+    },
+    {
+      "role": 4,
+      "start": 450.15,
+      "end": 458.35,
+      "text": "Sure, Dorothy, you have not lost your wits? So far from home, when you are within forty yards of your own door!"
+    },
+    {
+      "role": 0,
+      "start": 458.35,
+      "end": 459.53,
+      "text": "To him."
+    },
+    {
+      "role": 4,
+      "start": 459.53,
+      "end": 464.57,
+      "text": "This is one of your old tricks, you graceless rogue, you."
+    },
+    {
+      "role": 0,
+      "start": 464.57,
+      "end": 465.77,
+      "text": "To her."
+    },
+    {
+      "role": 4,
+      "start": 465.77,
+      "end": 472.72,
+      "text": "Don’t you know the gate, and the mulberry-tree; and don’t you remember the horse-pond, my dear?"
+    },
+    {
+      "role": 3,
+      "start": 472.72,
+      "end": 480.23,
+      "text": "Yes, I shall remember the horse-pond as long as I live; I have caught my death in it."
+    },
+    {
+      "role": 0,
+      "start": 480.23,
+      "end": 481.43,
+      "text": "To Tony."
+    },
+    {
+      "role": 3,
+      "start": 481.43,
+      "end": 490.08,
+      "text": "And it is to you, you graceless varlet, I owe all this? I’ll teach you to abuse your mother, I will."
+    },
+    {
+      "role": 2,
+      "start": 490.08,
+      "end": 495.67,
+      "text": "Ecod, mother, all the parish says you have spoiled me, and so you may take the fruits on’t."
+    },
+    {
+      "role": 3,
+      "start": 495.67,
+      "end": 498.79,
+      "text": "I’ll spoil you, I will."
+    },
+    {
+      "role": 0,
+      "start": 498.79,
+      "end": 501.81,
+      "text": "Follows him off the stage. Exit."
+    },
+    {
+      "role": 4,
+      "start": 501.81,
+      "end": 506.1,
+      "text": "There’s morality, however, in his reply."
+    },
+    {
+      "role": 0,
+      "start": 506.1,
+      "end": 507.32,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 507.32,
+      "end": 509.68,
+      "text": "Enter Hastings and Miss Neville."
+    },
+    {
+      "role": 1,
+      "start": 509.68,
+      "end": 519.57,
+      "text": "My dear Constance, why will you deliberate thus? If we delay a moment, all is lost for ever. Pluck up a little resolution, and we shall soon be out of the reach of her malignity."
+    },
+    {
+      "role": 5,
+      "start": 519.57,
+      "end": 532.62,
+      "text": "I find it impossible. My spirits are so sunk with the agitations I have suffered, that I am unable to face any new danger. Two or three years’ patience will at last crown us with happiness."
+    },
+    {
+      "role": 1,
+      "start": 532.62,
+      "end": 546.34,
+      "text": "Such a tedious delay is worse than inconstancy. Let us fly, my charmer. Let us date our happiness from this very moment. Perish fortune! Love and content will increase what we possess beyond a monarch’s revenue. Let me prevail!"
+    },
+    {
+      "role": 5,
+      "start": 546.34,
+      "end": 565.55,
+      "text": "No, Mr. Hastings, no. Prudence once more comes to my relief, and I will obey its dictates. In the moment of passion fortune may be despised, but it ever produces a lasting repentance. I’m resolved to apply to Mr. Hardcastle’s compassion and justice for redress."
+    },
+    {
+      "role": 1,
+      "start": 565.55,
+      "end": 568.84,
+      "text": "But though he had the will, he has not the power to relieve you."
+    },
+    {
+      "role": 5,
+      "start": 568.84,
+      "end": 572.99,
+      "text": "But he has influence, and upon that I am resolved to rely."
+    },
+    {
+      "role": 1,
+      "start": 572.99,
+      "end": 577.75,
+      "text": "I have no hopes. But since you persist, I must reluctantly obey you."
+    },
+    {
+      "role": 0,
+      "start": 577.75,
+      "end": 579.09,
+      "text": "Exeunt."
+    }
+  ]
+}

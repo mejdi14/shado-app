@@ -1,0 +1,565 @@
+{
+  "id": "stoops-1-2",
+  "title": "The Three Pigeons",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "All",
+    "First Fellow",
+    "Tony Lumpkin",
+    "Second Fellow",
+    "Third Fellow",
+    "Fourth Fellow",
+    "Landlord",
+    "Marlow",
+    "Hastings"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "LibriVox cast",
+    "Drakaunus",
+    "ToddHW",
+    "rookieblue",
+    "Joseph Abell",
+    "Algy Pug",
+    "zaanta",
+    "bala",
+    "Brett W. Downey"
+  ],
+  "sourceURL": "https://archive.org/download/shestoops_1305_librivox/shestoops_1_goldsmith_64kb.mp3",
+  "sourceRange": "00:12:39.24–00:22:41.60",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 602.36,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.8,
+      "text": "An Alehouse Room. Several shabby Fellows with punch and tobacco. Tony at the head of the table, a little higher than the rest, a mallet in his hand."
+    },
+    {
+      "role": 1,
+      "start": 10.8,
+      "end": 14.29,
+      "text": "Hurrea! hurrea! hurrea! bravo!"
+    },
+    {
+      "role": 2,
+      "start": 14.29,
+      "end": 20.37,
+      "text": "Now, gentlemen, silence for a song. The ’squire is going to knock himself down for a song."
+    },
+    {
+      "role": 1,
+      "start": 20.37,
+      "end": 22.65,
+      "text": "Ay, a song, a song!"
+    },
+    {
+      "role": 3,
+      "start": 22.65,
+      "end": 28.78,
+      "text": "Then I’ll sing you, gentlemen, a song I made upon this alehouse, the Three Pigeons."
+    },
+    {
+      "role": 0,
+      "start": 28.78,
+      "end": 28.78,
+      "text": "Song."
+    },
+    {
+      "role": 3,
+      "start": 28.78,
+      "end": 60.43,
+      "text": "Let schoolmasters puzzle their brain With grammar, and nonsense, and learning, Good liquor, I stoutly maintain, Gives GENUS a better discerning. Let them brag of their heathenish gods, Their Lethes, their Styxes, and Stygians, Their Quis, and their Quaes, and their Quods, They’re all but a parcel of Pigeons. Toroddle, toroddle, toroll."
+    },
+    {
+      "role": 3,
+      "start": 60.43,
+      "end": 72.76,
+      "text": "When methodist preachers come down, A-preaching that drinking is sinful, I’ll wager the rascals a crown, They always preach best with a skinful."
+    },
+    {
+      "role": 3,
+      "start": 72.76,
+      "end": 90.74,
+      "text": "But when you come down with your pence, For a slice of their scurvy religion, I’ll leave it to all men of sense, But you, my good friend, are the Pigeon. Toroddle, toroddle, toroll."
+    },
+    {
+      "role": 3,
+      "start": 90.74,
+      "end": 103.29,
+      "text": "Then come, put the jorum about, And let us be merry and clever, Our hearts and our liquors are stout, Here’s the Three Jolly Pigeons for ever."
+    },
+    {
+      "role": 3,
+      "start": 103.29,
+      "end": 120.8,
+      "text": "Let some cry up woodcock or hare, Your bustards, your ducks, and your widgeons; But of all the GAY birds in the air, Here’s a health to the Three Jolly Pigeons. Toroddle, toroddle, toroll."
+    },
+    {
+      "role": 1,
+      "start": 120.8,
+      "end": 123.85,
+      "text": "Bravo, bravo!"
+    },
+    {
+      "role": 2,
+      "start": 123.85,
+      "end": 126.08,
+      "text": "The ’squire has got spunk in him."
+    },
+    {
+      "role": 4,
+      "start": 126.08,
+      "end": 132.96,
+      "text": "I loves to hear him sing, bekeays he never gives us nothing that’s low."
+    },
+    {
+      "role": 5,
+      "start": 132.96,
+      "end": 137.02,
+      "text": "O damn anything that’s low, I cannot bear it."
+    },
+    {
+      "role": 6,
+      "start": 137.02,
+      "end": 146.17,
+      "text": "The genteel thing is the genteel thing any time: if so be that a gentleman bees in a concatenation accordingly."
+    },
+    {
+      "role": 5,
+      "start": 146.17,
+      "end": 164.38,
+      "text": "I likes the maxum of it, Master Muggins. What, though I am obligated to dance a bear, a man may be a gentleman for all that. May this be my poison, if my bear ever dances but to the very genteelest of tunes; “Water Parted,” or “The minuet in Ariadne.”"
+    },
+    {
+      "role": 4,
+      "start": 164.38,
+      "end": 175.37,
+      "text": "What a pity it is the ’squire is not come to his own. It would be well for all the publicans within ten miles round of him."
+    },
+    {
+      "role": 3,
+      "start": 175.37,
+      "end": 182.08,
+      "text": "Ecod, and so it would, Master Slang. I’d then show what it was to keep choice of company."
+    },
+    {
+      "role": 4,
+      "start": 182.08,
+      "end": 192.43,
+      "text": "O he takes after his own father for that. To be sure old ’Squire Lumpkin was the finest gentleman I ever set my eyes on."
+    },
+    {
+      "role": 4,
+      "start": 192.43,
+      "end": 207.86,
+      "text": "For winding the straight horn, or beating a thicket for a hare, or a wench, he never had his fellow. It was a saying in the place, that he kept the best horses, dogs, and girls, in the whole county."
+    },
+    {
+      "role": 3,
+      "start": 207.86,
+      "end": 226.15,
+      "text": "Ecod, and when I’m of age, I’ll be no bastard, I promise you. I have been thinking of Bet Bouncer and the miller’s grey mare to begin with. But come, my boys, drink about and be merry, for you pay no reckoning. Well, Stingo, what’s the matter?"
+    },
+    {
+      "role": 0,
+      "start": 226.15,
+      "end": 228.31,
+      "text": "Enter Landlord."
+    },
+    {
+      "role": 7,
+      "start": 228.31,
+      "end": 236.38,
+      "text": "There be two gentlemen in a post-chaise at the door. They have lost their way upo’ the forest; and they are talking something about Mr. Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 236.38,
+      "end": 243.7,
+      "text": "As sure as can be, one of them must be the gentleman that’s coming down to court my sister. Do they seem to be Londoners?"
+    },
+    {
+      "role": 7,
+      "start": 243.7,
+      "end": 247.54,
+      "text": "I believe they may. They look woundily like Frenchmen."
+    },
+    {
+      "role": 3,
+      "start": 247.54,
+      "end": 252.32,
+      "text": "Then desire them to step this way, and I’ll set them right in a twinkling."
+    },
+    {
+      "role": 0,
+      "start": 252.32,
+      "end": 254.3,
+      "text": "Exit Landlord."
+    },
+    {
+      "role": 3,
+      "start": 254.3,
+      "end": 261.64,
+      "text": "Gentlemen, as they mayn’t be good enough company for you, step down for a moment, and I’ll be with you in the squeezing of a lemon."
+    },
+    {
+      "role": 0,
+      "start": 261.64,
+      "end": 263.64,
+      "text": "Exeunt mob."
+    },
+    {
+      "role": 0,
+      "start": 263.64,
+      "end": 265.12,
+      "text": "Solus."
+    },
+    {
+      "role": 3,
+      "start": 265.12,
+      "end": 284.24,
+      "text": "Father-in-law has been calling me whelp and hound this half year. Now, if I pleased, I could be so revenged upon the old grumbletonian. But then I’m afraid—afraid of what? I shall soon be worth fifteen hundred a year, and let him frighten me out of THAT if he can."
+    },
+    {
+      "role": 0,
+      "start": 284.24,
+      "end": 288.23,
+      "text": "Enter Landlord, conducting Marlow and Hastings."
+    },
+    {
+      "role": 8,
+      "start": 288.23,
+      "end": 297.31,
+      "text": "What a tedious uncomfortable day have we had of it! We were told it was but forty miles across the country, and we have come above threescore."
+    },
+    {
+      "role": 9,
+      "start": 297.31,
+      "end": 303.88,
+      "text": "And all, Marlow, from that unaccountable reserve of yours, that would not let us inquire more frequently on the way."
+    },
+    {
+      "role": 8,
+      "start": 303.88,
+      "end": 313.06,
+      "text": "I own, Hastings, I am unwilling to lay myself under an obligation to every one I meet, and often stand the chance of an unmannerly answer."
+    },
+    {
+      "role": 9,
+      "start": 313.06,
+      "end": 317.19,
+      "text": "At present, however, we are not likely to receive any answer."
+    },
+    {
+      "role": 3,
+      "start": 317.19,
+      "end": 326.44,
+      "text": "No offence, gentlemen. But I’m told you have been inquiring for one Mr. Hardcastle in these parts. Do you know what part of the country you are in?"
+    },
+    {
+      "role": 9,
+      "start": 326.44,
+      "end": 330.19,
+      "text": "Not in the least, sir, but should thank you for information."
+    },
+    {
+      "role": 3,
+      "start": 330.19,
+      "end": 332.48,
+      "text": "Nor the way you came?"
+    },
+    {
+      "role": 9,
+      "start": 332.48,
+      "end": 335.21,
+      "text": "No, sir: but if you can inform us—"
+    },
+    {
+      "role": 3,
+      "start": 335.21,
+      "end": 347.9,
+      "text": "Why, gentlemen, if you know neither the road you are going, nor where you are, nor the road you came, the first thing I have to inform you is, that—you have lost your way."
+    },
+    {
+      "role": 8,
+      "start": 347.9,
+      "end": 350.65,
+      "text": "We wanted no ghost to tell us that."
+    },
+    {
+      "role": 3,
+      "start": 350.65,
+      "end": 355.54,
+      "text": "Pray, gentlemen, may I be so bold so as to ask the place from whence you came?"
+    },
+    {
+      "role": 8,
+      "start": 355.54,
+      "end": 359.28,
+      "text": "That’s not necessary towards directing us where we are to go."
+    },
+    {
+      "role": 3,
+      "start": 359.28,
+      "end": 373.77,
+      "text": "No offence; but question for question is all fair, you know. Pray, gentlemen, is not this same Hardcastle a cross-grained, old-fashioned, whimsical fellow, with an ugly face, a daughter, and a pretty son?"
+    },
+    {
+      "role": 9,
+      "start": 373.77,
+      "end": 377.75,
+      "text": "We have not seen the gentleman; but he has the family you mention."
+    },
+    {
+      "role": 3,
+      "start": 377.75,
+      "end": 388.83,
+      "text": "The daughter, a tall, trapesing, trolloping, talkative maypole; the son, a pretty, well-bred, agreeable youth, that everybody is fond of."
+    },
+    {
+      "role": 8,
+      "start": 388.83,
+      "end": 399.08,
+      "text": "Our information differs in this. The daughter is said to be well-bred and beautiful; the son an awkward booby, reared up and spoiled at his mother’s apron-string."
+    },
+    {
+      "role": 3,
+      "start": 399.08,
+      "end": 408.82,
+      "text": "He-he-hem!—Then, gentlemen, all I have to tell you is, that you won’t reach Mr. Hardcastle’s house this night, I believe."
+    },
+    {
+      "role": 9,
+      "start": 408.82,
+      "end": 410.44,
+      "text": "Unfortunate!"
+    },
+    {
+      "role": 3,
+      "start": 410.44,
+      "end": 418.89,
+      "text": "It’s a damn’d long, dark, boggy, dirty, dangerous way. Stingo, tell the gentlemen the way to Mr. Hardcastle’s!"
+    },
+    {
+      "role": 0,
+      "start": 418.89,
+      "end": 421.27,
+      "text": "Winking upon the Landlord."
+    },
+    {
+      "role": 3,
+      "start": 421.27,
+      "end": 425.61,
+      "text": "Mr. Hardcastle’s, of Quagmire Marsh, you understand me."
+    },
+    {
+      "role": 7,
+      "start": 425.61,
+      "end": 434.82,
+      "text": "Master Hardcastle’s! Lock-a-daisy, my masters, you’re come a deadly deal wrong! When you came to the bottom of the hill, you should have crossed down Squash Lane."
+    },
+    {
+      "role": 8,
+      "start": 434.82,
+      "end": 436.88,
+      "text": "Cross down Squash Lane!"
+    },
+    {
+      "role": 7,
+      "start": 436.88,
+      "end": 440.83,
+      "text": "Then you were to keep straight forward, till you came to four roads."
+    },
+    {
+      "role": 8,
+      "start": 440.83,
+      "end": 443.06,
+      "text": "Come to where four roads meet?"
+    },
+    {
+      "role": 3,
+      "start": 443.06,
+      "end": 446.78,
+      "text": "Ay; but you must be sure to take only one of them."
+    },
+    {
+      "role": 8,
+      "start": 446.78,
+      "end": 449.44,
+      "text": "O, sir, you’re facetious."
+    },
+    {
+      "role": 3,
+      "start": 449.44,
+      "end": 461.64,
+      "text": "Then keeping to the right, you are to go sideways till you come upon Crackskull Common: there you must look sharp for the track of the wheel, and go forward till you come to farmer Murrain’s barn."
+    },
+    {
+      "role": 3,
+      "start": 461.64,
+      "end": 470.38,
+      "text": "Coming to the farmer’s barn, you are to turn to the right, and then to the left, and then to the right about again, till you find out the old mill—"
+    },
+    {
+      "role": 8,
+      "start": 470.38,
+      "end": 474.28,
+      "text": "Zounds, man! we could as soon find out the longitude!"
+    },
+    {
+      "role": 9,
+      "start": 474.28,
+      "end": 476.21,
+      "text": "What’s to be done, Marlow?"
+    },
+    {
+      "role": 8,
+      "start": 476.21,
+      "end": 481.7,
+      "text": "This house promises but a poor reception; though perhaps the landlord can accommodate us."
+    },
+    {
+      "role": 7,
+      "start": 481.7,
+      "end": 485.98,
+      "text": "Alack, master, we have but one spare bed in the whole house."
+    },
+    {
+      "role": 3,
+      "start": 485.98,
+      "end": 489.61,
+      "text": "And to my knowledge, that’s taken up by three lodgers already."
+    },
+    {
+      "role": 0,
+      "start": 489.61,
+      "end": 494.06,
+      "text": "After a pause, in which the rest seem disconcerted."
+    },
+    {
+      "role": 3,
+      "start": 494.06,
+      "end": 502.61,
+      "text": "I have hit it. Don’t you think, Stingo, our landlady could accommodate the gentlemen by the fire-side, with—three chairs and a bolster?"
+    },
+    {
+      "role": 9,
+      "start": 502.61,
+      "end": 505.14,
+      "text": "I hate sleeping by the fire-side."
+    },
+    {
+      "role": 8,
+      "start": 505.14,
+      "end": 508.01,
+      "text": "And I detest your three chairs and a bolster."
+    },
+    {
+      "role": 3,
+      "start": 508.01,
+      "end": 519.95,
+      "text": "You do, do you? then, let me see—what if you go on a mile further, to the Buck’s Head; the old Buck’s Head on the hill, one of the best inns in the whole county?"
+    },
+    {
+      "role": 9,
+      "start": 519.95,
+      "end": 524.17,
+      "text": "O ho! so we have escaped an adventure for this night, however."
+    },
+    {
+      "role": 0,
+      "start": 524.17,
+      "end": 525.9,
+      "text": "Apart to Tony."
+    },
+    {
+      "role": 7,
+      "start": 525.9,
+      "end": 529.75,
+      "text": "Sure, you ben’t sending them to your father’s as an inn, be you?"
+    },
+    {
+      "role": 3,
+      "start": 529.75,
+      "end": 533.49,
+      "text": "Mum, you fool you. Let THEM find that out."
+    },
+    {
+      "role": 0,
+      "start": 533.49,
+      "end": 534.83,
+      "text": "To them."
+    },
+    {
+      "role": 3,
+      "start": 534.83,
+      "end": 548.41,
+      "text": "You have only to keep on straight forward, till you come to a large old house by the road side. You’ll see a pair of large horns over the door. That’s the sign. Drive up the yard, and call stoutly about you."
+    },
+    {
+      "role": 9,
+      "start": 548.41,
+      "end": 552.53,
+      "text": "Sir, we are obliged to you. The servants can’t miss the way?"
+    },
+    {
+      "role": 3,
+      "start": 552.53,
+      "end": 562.23,
+      "text": "No, no: but I tell you, though, the landlord is rich, and going to leave off business; so he wants to be thought a gentleman, saving your presence, he! he!"
+    },
+    {
+      "role": 3,
+      "start": 562.23,
+      "end": 571.99,
+      "text": "he! He’ll be for giving you his company; and, ecod, if you mind him, he’ll persuade you that his mother was an alderman, and his aunt a justice of peace."
+    },
+    {
+      "role": 7,
+      "start": 571.99,
+      "end": 578.0,
+      "text": "A troublesome old blade, to be sure; but a keeps as good wines and beds as any in the whole country."
+    },
+    {
+      "role": 8,
+      "start": 578.0,
+      "end": 585.31,
+      "text": "Well, if he supplies us with these, we shall want no farther connexion. We are to turn to the right, did you say?"
+    },
+    {
+      "role": 3,
+      "start": 585.31,
+      "end": 591.34,
+      "text": "No, no; straight forward. I’ll just step myself, and show you a piece of the way."
+    },
+    {
+      "role": 0,
+      "start": 591.34,
+      "end": 593.15,
+      "text": "To the Landlord."
+    },
+    {
+      "role": 3,
+      "start": 593.15,
+      "end": 594.35,
+      "text": "Mum!"
+    },
+    {
+      "role": 7,
+      "start": 594.35,
+      "end": 600.87,
+      "text": "Ah, bless your heart, for a sweet, pleasant—damn’d mischievous son of a whore."
+    },
+    {
+      "role": 0,
+      "start": 600.87,
+      "end": 602.36,
+      "text": "Exeunt."
+    }
+  ]
+}

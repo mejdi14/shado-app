@@ -1,0 +1,1229 @@
+{
+  "id": "stoops-3-1",
+  "title": "Kate’s Disguise",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Mr. Hardcastle",
+    "Kate Hardcastle",
+    "Tony Lumpkin",
+    "Hastings",
+    "Mrs. Hardcastle",
+    "Miss Neville",
+    "Maid",
+    "Marlow"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Bob Neufeld",
+    "Arielle Lipshaw",
+    "ToddHW",
+    "Brett W. Downey",
+    "Availle",
+    "Charlotte Duckett",
+    "Amanda Friday",
+    "bala"
+  ],
+  "sourceURL": "https://archive.org/download/shestoops_1305_librivox/shestoops_3_goldsmith_64kb.mp3",
+  "sourceRange": "00:00:16.44–00:22:34.18",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 1337.74,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.19,
+      "text": "Enter Hardcastle, alone."
+    },
+    {
+      "role": 1,
+      "start": 2.19,
+      "end": 15.0,
+      "text": "What could my old friend Sir Charles mean by recommending his son as the modestest young man in town? To me he appears the most impudent piece of brass that ever spoke with a tongue."
+    },
+    {
+      "role": 1,
+      "start": 15.0,
+      "end": 31.72,
+      "text": "He has taken possession of the easy chair by the fire-side already. He took off his boots in the parlour, and desired me to see them taken care of. I’m desirous to know how his impudence affects my daughter. She will certainly be shocked at it."
+    },
+    {
+      "role": 0,
+      "start": 31.72,
+      "end": 35.11,
+      "text": "Enter Miss Hardcastle, plainly dressed."
+    },
+    {
+      "role": 1,
+      "start": 35.11,
+      "end": 44.61,
+      "text": "Well, my Kate, I see you have changed your dress, as I bade you; and yet, I believe, there was no great occasion."
+    },
+    {
+      "role": 2,
+      "start": 44.61,
+      "end": 51.91,
+      "text": "I find such a pleasure, sir, in obeying your commands, that I take care to observe them without ever debating their propriety."
+    },
+    {
+      "role": 1,
+      "start": 51.91,
+      "end": 61.56,
+      "text": "And yet, Kate, I sometimes give you some cause, particularly when I recommended my modest gentleman to you as a lover to-day."
+    },
+    {
+      "role": 2,
+      "start": 61.56,
+      "end": 67.75,
+      "text": "You taught me to expect something extraordinary, and I find the original exceeds the description."
+    },
+    {
+      "role": 1,
+      "start": 67.75,
+      "end": 74.27,
+      "text": "I was never so surprised in my life! He has quite confounded all my faculties!"
+    },
+    {
+      "role": 2,
+      "start": 74.27,
+      "end": 78.25,
+      "text": "I never saw anything like it: and a man of the world too!"
+    },
+    {
+      "role": 1,
+      "start": 78.25,
+      "end": 90.33,
+      "text": "Ay, he learned it all abroad—what a fool was I, to think a young man could learn modesty by travelling. He might as soon learn wit at a masquerade."
+    },
+    {
+      "role": 2,
+      "start": 90.33,
+      "end": 92.6,
+      "text": "It seems all natural to him."
+    },
+    {
+      "role": 1,
+      "start": 92.6,
+      "end": 97.68,
+      "text": "A good deal assisted by bad company and a French dancing-master."
+    },
+    {
+      "role": 2,
+      "start": 97.68,
+      "end": 107.08,
+      "text": "Sure you mistake, papa! A French dancing-master could never have taught him that timid look—that awkward address—that bashful manner—"
+    },
+    {
+      "role": 1,
+      "start": 107.08,
+      "end": 110.68,
+      "text": "Whose look? whose manner, child?"
+    },
+    {
+      "role": 2,
+      "start": 110.68,
+      "end": 116.33,
+      "text": "Mr. Marlow’s: his mauvaise honte, his timidity, struck me at the first sight."
+    },
+    {
+      "role": 1,
+      "start": 116.33,
+      "end": 125.43,
+      "text": "Then your first sight deceived you; for I think him one of the most brazen first sights that ever astonished my senses."
+    },
+    {
+      "role": 2,
+      "start": 125.43,
+      "end": 129.92,
+      "text": "Sure, sir, you rally! I never saw any one so modest."
+    },
+    {
+      "role": 1,
+      "start": 129.92,
+      "end": 139.82,
+      "text": "And can you be serious? I never saw such a bouncing, swaggering puppy since I was born. Bully Dawson was but a fool to him."
+    },
+    {
+      "role": 2,
+      "start": 139.82,
+      "end": 147.19,
+      "text": "Surprising! He met me with a respectful bow, a stammering voice, and a look fixed on the ground."
+    },
+    {
+      "role": 1,
+      "start": 147.19,
+      "end": 155.09,
+      "text": "He met me with a loud voice, a lordly air, and a familiarity that made my blood freeze again."
+    },
+    {
+      "role": 2,
+      "start": 155.09,
+      "end": 170.38,
+      "text": "He treated me with diffidence and respect; censured the manners of the age; admired the prudence of girls that never laughed; tired me with apologies for being tiresome; then left the room with a bow, and “Madam, I would not for the world detain you.”"
+    },
+    {
+      "role": 1,
+      "start": 170.38,
+      "end": 181.62,
+      "text": "He spoke to me as if he knew me all his life before; asked twenty questions, and never waited for an answer; interrupted my best remarks with some silly pun;"
+    },
+    {
+      "role": 1,
+      "start": 181.62,
+      "end": 196.99,
+      "text": "and when I was in my best story of the Duke of Marlborough and Prince Eugene, he asked if I had not a good hand at making punch. Yes, Kate, he asked your father if he was a maker of punch!"
+    },
+    {
+      "role": 2,
+      "start": 196.99,
+      "end": 199.98,
+      "text": "One of us must certainly be mistaken."
+    },
+    {
+      "role": 1,
+      "start": 199.98,
+      "end": 207.05,
+      "text": "If he be what he has shown himself, I’m determined he shall never have my consent."
+    },
+    {
+      "role": 2,
+      "start": 207.05,
+      "end": 211.0,
+      "text": "And if he be the sullen thing I take him, he shall never have mine."
+    },
+    {
+      "role": 1,
+      "start": 211.0,
+      "end": 215.46,
+      "text": "In one thing then we are agreed—to reject him."
+    },
+    {
+      "role": 2,
+      "start": 215.46,
+      "end": 231.69,
+      "text": "Yes: but upon conditions. For if you should find him less impudent, and I more presuming—if you find him more respectful, and I more importunate—I don’t know—the fellow is well enough for a man—Certainly, we don’t meet many such at a horse-race in the country."
+    },
+    {
+      "role": 1,
+      "start": 231.69,
+      "end": 242.0,
+      "text": "If we should find him so—But that’s impossible. The first appearance has done my business. I’m seldom deceived in that."
+    },
+    {
+      "role": 2,
+      "start": 242.0,
+      "end": 246.1,
+      "text": "And yet there may be many good qualities under that first appearance."
+    },
+    {
+      "role": 1,
+      "start": 246.1,
+      "end": 261.74,
+      "text": "Ay, when a girl finds a fellow’s outside to her taste, she then sets about guessing the rest of his furniture. With her, a smooth face stands for good sense, and a genteel figure for every virtue."
+    },
+    {
+      "role": 2,
+      "start": 261.74,
+      "end": 269.22,
+      "text": "I hope, sir, a conversation begun with a compliment to my good sense, won’t end with a sneer at my understanding?"
+    },
+    {
+      "role": 1,
+      "start": 269.22,
+      "end": 279.66,
+      "text": "Pardon me, Kate. But if young Mr. Brazen can find the art of reconciling contradictions, he may please us both, perhaps."
+    },
+    {
+      "role": 2,
+      "start": 279.66,
+      "end": 284.81,
+      "text": "And as one of us must be mistaken, what if we go to make further discoveries?"
+    },
+    {
+      "role": 1,
+      "start": 284.81,
+      "end": 289.3,
+      "text": "Agreed. But depend on’t I’m in the right."
+    },
+    {
+      "role": 2,
+      "start": 289.3,
+      "end": 292.52,
+      "text": "And depend on’t I’m not much in the wrong."
+    },
+    {
+      "role": 0,
+      "start": 292.52,
+      "end": 293.93,
+      "text": "Exeunt."
+    },
+    {
+      "role": 0,
+      "start": 293.93,
+      "end": 296.84,
+      "text": "Enter Tony, running in with a casket."
+    },
+    {
+      "role": 3,
+      "start": 296.84,
+      "end": 309.43,
+      "text": "Ecod! I have got them. Here they are. My cousin Con’s necklaces, bobs and all. My mother shan’t cheat the poor souls out of their fortin neither. O! my genus, is that you?"
+    },
+    {
+      "role": 0,
+      "start": 309.43,
+      "end": 311.47,
+      "text": "Enter Hastings."
+    },
+    {
+      "role": 4,
+      "start": 311.47,
+      "end": 324.22,
+      "text": "My dear friend, how have you managed with your mother? I hope you have amused her with pretending love for your cousin, and that you are willing to be reconciled at last? Our horses will be refreshed in a short time, and we shall soon be ready to set off."
+    },
+    {
+      "role": 3,
+      "start": 324.22,
+      "end": 327.54,
+      "text": "And here’s something to bear your charges by the way;"
+    },
+    {
+      "role": 0,
+      "start": 327.54,
+      "end": 329.42,
+      "text": "Giving the casket."
+    },
+    {
+      "role": 3,
+      "start": 329.42,
+      "end": 335.69,
+      "text": "your sweetheart’s jewels. Keep them: and hang those, I say, that would rob you of one of them."
+    },
+    {
+      "role": 4,
+      "start": 335.69,
+      "end": 338.15,
+      "text": "But how have you procured them from your mother?"
+    },
+    {
+      "role": 3,
+      "start": 338.15,
+      "end": 354.38,
+      "text": "Ask me no questions, and I’ll tell you no fibs. I procured them by the rule of thumb. If I had not a key to every drawer in mother’s bureau, how could I go to the alehouse so often as I do? An honest man may rob himself of his own at any time."
+    },
+    {
+      "role": 4,
+      "start": 354.38,
+      "end": 365.42,
+      "text": "Thousands do it every day. But to be plain with you; Miss Neville is endeavouring to procure them from her aunt this very instant. If she succeeds, it will be the most delicate way at least of obtaining them."
+    },
+    {
+      "role": 3,
+      "start": 365.42,
+      "end": 374.22,
+      "text": "Well, keep them, till you know how it will be. But I know how it will be well enough; she’d as soon part with the only sound tooth in her head."
+    },
+    {
+      "role": 4,
+      "start": 374.22,
+      "end": 378.11,
+      "text": "But I dread the effects of her resentment, when she finds she has lost them."
+    },
+    {
+      "role": 3,
+      "start": 378.11,
+      "end": 389.06,
+      "text": "Never you mind her resentment, leave ME to manage that. I don’t value her resentment the bounce of a cracker. Zounds! here they are. Morrice! Prance!"
+    },
+    {
+      "role": 0,
+      "start": 389.06,
+      "end": 390.92,
+      "text": "Exit Hastings."
+    },
+    {
+      "role": 0,
+      "start": 390.92,
+      "end": 394.5,
+      "text": "Enter Mrs. Hardcastle and Miss Neville."
+    },
+    {
+      "role": 5,
+      "start": 394.5,
+      "end": 408.29,
+      "text": "Indeed, Constance, you amaze me. Such a girl as you want jewels! It will be time enough for jewels, my dear, twenty years hence, when your beauty begins to want repairs."
+    },
+    {
+      "role": 6,
+      "start": 408.29,
+      "end": 412.63,
+      "text": "But what will repair beauty at forty, will certainly improve it at twenty, madam."
+    },
+    {
+      "role": 5,
+      "start": 412.63,
+      "end": 424.06,
+      "text": "Yours, my dear, can admit of none. That natural blush is beyond a thousand ornaments. Besides, child, jewels are quite out at present."
+    },
+    {
+      "role": 5,
+      "start": 424.06,
+      "end": 437.56,
+      "text": "Don’t you see half the ladies of our acquaintance, my Lady Kill-daylight, and Mrs. Crump, and the rest of them, carry their jewels to town, and bring nothing but paste and marcasites back."
+    },
+    {
+      "role": 6,
+      "start": 437.56,
+      "end": 443.28,
+      "text": "But who knows, madam, but somebody that shall be nameless would like me best with all my little finery about me?"
+    },
+    {
+      "role": 5,
+      "start": 443.28,
+      "end": 459.31,
+      "text": "Consult your glass, my dear, and then see if, with such a pair of eyes, you want any better sparklers. What do you think, Tony, my dear? does your cousin Con. want any jewels in your eyes to set off her beauty?"
+    },
+    {
+      "role": 3,
+      "start": 459.31,
+      "end": 461.3,
+      "text": "That’s as thereafter may be."
+    },
+    {
+      "role": 6,
+      "start": 461.3,
+      "end": 464.35,
+      "text": "My dear aunt, if you knew how it would oblige me."
+    },
+    {
+      "role": 5,
+      "start": 464.35,
+      "end": 480.85,
+      "text": "A parcel of old-fashioned rose and table-cut things. They would make you look like the court of King Solomon at a puppet-show. Besides, I believe, I can’t readily come at them. They may be missing, for aught I know to the contrary."
+    },
+    {
+      "role": 0,
+      "start": 480.85,
+      "end": 483.06,
+      "text": "Apart to Mrs. Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 483.06,
+      "end": 493.55,
+      "text": "Then why don’t you tell her so at once, as she’s so longing for them? Tell her they’re lost. It’s the only way to quiet her. Say they’re lost, and call me to bear witness."
+    },
+    {
+      "role": 0,
+      "start": 493.55,
+      "end": 495.35,
+      "text": "Apart to Tony."
+    },
+    {
+      "role": 5,
+      "start": 495.35,
+      "end": 503.92,
+      "text": "You know, my dear, I’m only keeping them for you. So if I say they’re gone, you’ll bear me witness, will you? He! he! he!"
+    },
+    {
+      "role": 3,
+      "start": 503.92,
+      "end": 509.65,
+      "text": "Never fear me. Ecod! I’ll say I saw them taken out with my own eyes."
+    },
+    {
+      "role": 6,
+      "start": 509.65,
+      "end": 516.79,
+      "text": "I desire them but for a day, madam. Just to be permitted to show them as relics, and then they may be locked up again."
+    },
+    {
+      "role": 5,
+      "start": 516.79,
+      "end": 529.74,
+      "text": "To be plain with you, my dear Constance, if I could find them you should have them. They’re missing, I assure you. Lost, for aught I know; but we must have patience wherever they are."
+    },
+    {
+      "role": 6,
+      "start": 529.74,
+      "end": 540.26,
+      "text": "I’ll not believe it! this is but a shallow pretence to deny me. I know they are too valuable to be so slightly kept, and as you are to answer for the loss—"
+    },
+    {
+      "role": 5,
+      "start": 540.26,
+      "end": 549.66,
+      "text": "Don’t be alarmed, Constance. If they be lost, I must restore an equivalent. But my son knows they are missing, and not to be found."
+    },
+    {
+      "role": 3,
+      "start": 549.66,
+      "end": 555.68,
+      "text": "That I can bear witness to. They are missing, and not to be found; I’ll take my oath on’t."
+    },
+    {
+      "role": 5,
+      "start": 555.68,
+      "end": 565.61,
+      "text": "You must learn resignation, my dear; for though we lose our fortune, yet we should not lose our patience. See me, how calm I am."
+    },
+    {
+      "role": 6,
+      "start": 565.61,
+      "end": 569.22,
+      "text": "Ay, people are generally calm at the misfortunes of others."
+    },
+    {
+      "role": 5,
+      "start": 569.22,
+      "end": 582.22,
+      "text": "Now I wonder a girl of your good sense should waste a thought upon such trumpery. We shall soon find them; and in the mean time you shall make use of my garnets till your jewels be found."
+    },
+    {
+      "role": 6,
+      "start": 582.22,
+      "end": 584.28,
+      "text": "I detest garnets."
+    },
+    {
+      "role": 5,
+      "start": 584.28,
+      "end": 594.41,
+      "text": "The most becoming things in the world to set off a clear complexion. You have often seen how well they look upon me. You SHALL have them."
+    },
+    {
+      "role": 0,
+      "start": 594.41,
+      "end": 595.64,
+      "text": "Exit."
+    },
+    {
+      "role": 6,
+      "start": 595.64,
+      "end": 605.94,
+      "text": "I dislike them of all things. You shan’t stir.—Was ever anything so provoking, to mislay my own jewels, and force me to wear her trumpery?"
+    },
+    {
+      "role": 3,
+      "start": 605.94,
+      "end": 620.6,
+      "text": "Don’t be a fool. If she gives you the garnets, take what you can get. The jewels are your own already. I have stolen them out of her bureau, and she does not know it. Fly to your spark, he’ll tell you more of the matter. Leave me to manage her."
+    },
+    {
+      "role": 6,
+      "start": 620.6,
+      "end": 622.38,
+      "text": "My dear cousin!"
+    },
+    {
+      "role": 3,
+      "start": 622.38,
+      "end": 625.72,
+      "text": "Vanish. She’s here, and has missed them already."
+    },
+    {
+      "role": 0,
+      "start": 625.72,
+      "end": 627.69,
+      "text": "Exit Miss Neville."
+    },
+    {
+      "role": 3,
+      "start": 627.69,
+      "end": 632.23,
+      "text": "Zounds! how she fidgets and spits about like a Catherine wheel."
+    },
+    {
+      "role": 0,
+      "start": 632.23,
+      "end": 634.52,
+      "text": "Enter Mrs. Hardcastle."
+    },
+    {
+      "role": 5,
+      "start": 634.52,
+      "end": 642.1,
+      "text": "Confusion! thieves! robbers! we are cheated, plundered, broke open, undone."
+    },
+    {
+      "role": 3,
+      "start": 642.1,
+      "end": 647.4,
+      "text": "What’s the matter, what’s the matter, mamma? I hope nothing has happened to any of the good family!"
+    },
+    {
+      "role": 5,
+      "start": 647.4,
+      "end": 654.35,
+      "text": "We are robbed. My bureau has been broken open, the jewels taken out, and I’m undone."
+    },
+    {
+      "role": 3,
+      "start": 654.35,
+      "end": 664.52,
+      "text": "Oh! is that all? Ha! ha! ha! By the laws, I never saw it acted better in my life. Ecod, I thought you was ruined in earnest, ha! ha! ha!"
+    },
+    {
+      "role": 5,
+      "start": 664.52,
+      "end": 672.71,
+      "text": "Why, boy, I AM ruined in earnest. My bureau has been broken open, and all taken away."
+    },
+    {
+      "role": 3,
+      "start": 672.71,
+      "end": 679.21,
+      "text": "Stick to that: ha! ha! ha! stick to that. I’ll bear witness, you know; call me to bear witness."
+    },
+    {
+      "role": 5,
+      "start": 679.21,
+      "end": 686.81,
+      "text": "I tell you, Tony, by all that’s precious, the jewels are gone, and I shall be ruined for ever."
+    },
+    {
+      "role": 3,
+      "start": 686.81,
+      "end": 690.33,
+      "text": "Sure I know they’re gone, and I’m to say so."
+    },
+    {
+      "role": 5,
+      "start": 690.33,
+      "end": 695.65,
+      "text": "My dearest Tony, but hear me. They’re gone, I say."
+    },
+    {
+      "role": 3,
+      "start": 695.65,
+      "end": 703.99,
+      "text": "By the laws, mamma, you make me for to laugh, ha! ha! I know who took them well enough, ha! ha! ha!"
+    },
+    {
+      "role": 5,
+      "start": 703.99,
+      "end": 712.99,
+      "text": "Was there ever such a blockhead, that can’t tell the difference between jest and earnest? I tell you I’m not in jest, booby."
+    },
+    {
+      "role": 3,
+      "start": 712.99,
+      "end": 720.42,
+      "text": "That’s right, that’s right; you must be in a bitter passion, and then nobody will suspect either of us. I’ll bear witness that they are gone."
+    },
+    {
+      "role": 5,
+      "start": 720.42,
+      "end": 735.73,
+      "text": "Was there ever such a cross-grained brute, that won’t hear me? Can you bear witness that you’re no better than a fool? Was ever poor woman so beset with fools on one hand, and thieves on the other?"
+    },
+    {
+      "role": 3,
+      "start": 735.73,
+      "end": 737.66,
+      "text": "I can bear witness to that."
+    },
+    {
+      "role": 5,
+      "start": 737.66,
+      "end": 751.99,
+      "text": "Bear witness again, you blockhead you, and I’ll turn you out of the room directly. My poor niece, what will become of her? Do you laugh, you unfeeling brute, as if you enjoyed my distress?"
+    },
+    {
+      "role": 3,
+      "start": 751.99,
+      "end": 754.05,
+      "text": "I can bear witness to that."
+    },
+    {
+      "role": 5,
+      "start": 754.05,
+      "end": 760.63,
+      "text": "Do you insult me, monster? I’ll teach you to vex your mother, I will."
+    },
+    {
+      "role": 3,
+      "start": 760.63,
+      "end": 762.49,
+      "text": "I can bear witness to that."
+    },
+    {
+      "role": 0,
+      "start": 762.49,
+      "end": 765.31,
+      "text": "He runs off, she follows him."
+    },
+    {
+      "role": 0,
+      "start": 765.31,
+      "end": 768.11,
+      "text": "Enter Miss Hardcastle and Maid."
+    },
+    {
+      "role": 2,
+      "start": 768.11,
+      "end": 776.8,
+      "text": "What an unaccountable creature is that brother of mine, to send them to the house as an inn! ha! ha! I don’t wonder at his impudence."
+    },
+    {
+      "role": 7,
+      "start": 776.8,
+      "end": 786.13,
+      "text": "But what is more, madam, the young gentleman, as you passed by in your present dress, asked me if you were the bar-maid. He mistook you for the bar-maid, madam."
+    },
+    {
+      "role": 2,
+      "start": 786.13,
+      "end": 797.44,
+      "text": "Did he? Then as I live, I’m resolved to keep up the delusion. Tell me, Pimple, how do you like my present dress? Don’t you think I look something like Cherry in the Beaux Stratagem?"
+    },
+    {
+      "role": 7,
+      "start": 797.44,
+      "end": 803.6,
+      "text": "It’s the dress, madam, that every lady wears in the country, but when she visits or receives company."
+    },
+    {
+      "role": 2,
+      "start": 803.6,
+      "end": 807.46,
+      "text": "And are you sure he does not remember my face or person?"
+    },
+    {
+      "role": 7,
+      "start": 807.46,
+      "end": 808.89,
+      "text": "Certain of it."
+    },
+    {
+      "role": 2,
+      "start": 808.89,
+      "end": 821.08,
+      "text": "I vow, I thought so; for, though we spoke for some time together, yet his fears were such, that he never once looked up during the interview. Indeed, if he had, my bonnet would have kept him from seeing me."
+    },
+    {
+      "role": 7,
+      "start": 821.08,
+      "end": 824.08,
+      "text": "But what do you hope from keeping him in his mistake?"
+    },
+    {
+      "role": 2,
+      "start": 824.08,
+      "end": 839.08,
+      "text": "In the first place I shall be seen, and that is no small advantage to a girl who brings her face to market. Then I shall perhaps make an acquaintance, and that’s no small victory gained over one who never addresses any but the wildest of her sex."
+    },
+    {
+      "role": 2,
+      "start": 839.08,
+      "end": 849.99,
+      "text": "But my chief aim is, to take my gentleman off his guard, and, like an invisible champion of romance, examine the giant’s force before I offer to combat."
+    },
+    {
+      "role": 7,
+      "start": 849.99,
+      "end": 856.76,
+      "text": "But you are sure you can act your part, and disguise your voice so that he may mistake that, as he has already mistaken your person?"
+    },
+    {
+      "role": 2,
+      "start": 856.76,
+      "end": 868.23,
+      "text": "Never fear me. I think I have got the true bar cant—Did your honour call?—Attend the Lion there—Pipes and tobacco for the Angel.—The Lamb has been outrageous this half-hour."
+    },
+    {
+      "role": 7,
+      "start": 868.23,
+      "end": 871.29,
+      "text": "It will do, madam. But he’s here."
+    },
+    {
+      "role": 0,
+      "start": 871.29,
+      "end": 872.93,
+      "text": "Exit Maid."
+    },
+    {
+      "role": 0,
+      "start": 872.93,
+      "end": 874.67,
+      "text": "Enter Marlow."
+    },
+    {
+      "role": 8,
+      "start": 874.67,
+      "end": 879.79,
+      "text": "What a bawling in every part of the house! I have scarce a moment’s repose."
+    },
+    {
+      "role": 8,
+      "start": 879.79,
+      "end": 893.64,
+      "text": "If I go to the best room, there I find my host and his story: if I fly to the gallery, there we have my hostess with her curtsey down to the ground. I have at last got a moment to myself, and now for recollection."
+    },
+    {
+      "role": 0,
+      "start": 893.64,
+      "end": 895.96,
+      "text": "Walks and muses."
+    },
+    {
+      "role": 2,
+      "start": 895.96,
+      "end": 899.2,
+      "text": "Did you call, sir? Did your honour call?"
+    },
+    {
+      "role": 0,
+      "start": 899.2,
+      "end": 900.31,
+      "text": "Musing."
+    },
+    {
+      "role": 8,
+      "start": 900.31,
+      "end": 904.46,
+      "text": "As for Miss Hardcastle, she’s too grave and sentimental for me."
+    },
+    {
+      "role": 2,
+      "start": 904.46,
+      "end": 906.06,
+      "text": "Did your honour call?"
+    },
+    {
+      "role": 0,
+      "start": 906.06,
+      "end": 909.99,
+      "text": "She still places herself before him, he turning away."
+    },
+    {
+      "role": 8,
+      "start": 909.99,
+      "end": 911.53,
+      "text": "No, child."
+    },
+    {
+      "role": 0,
+      "start": 911.53,
+      "end": 912.61,
+      "text": "Musing."
+    },
+    {
+      "role": 8,
+      "start": 912.61,
+      "end": 917.87,
+      "text": "Besides, from the glimpse I had of her, I think she squints."
+    },
+    {
+      "role": 2,
+      "start": 917.87,
+      "end": 920.77,
+      "text": "I’m sure, sir, I heard the bell ring."
+    },
+    {
+      "role": 8,
+      "start": 920.77,
+      "end": 922.48,
+      "text": "No, no."
+    },
+    {
+      "role": 0,
+      "start": 922.48,
+      "end": 923.66,
+      "text": "Musing."
+    },
+    {
+      "role": 8,
+      "start": 923.66,
+      "end": 929.67,
+      "text": "I have pleased my father, however, by coming down, and I’ll to-morrow please myself by returning."
+    },
+    {
+      "role": 0,
+      "start": 929.67,
+      "end": 932.49,
+      "text": "Taking out his tablets, and perusing."
+    },
+    {
+      "role": 2,
+      "start": 932.49,
+      "end": 935.12,
+      "text": "Perhaps the other gentleman called, sir?"
+    },
+    {
+      "role": 8,
+      "start": 935.12,
+      "end": 937.04,
+      "text": "I tell you, no."
+    },
+    {
+      "role": 2,
+      "start": 937.04,
+      "end": 941.46,
+      "text": "I should be glad to know, sir. We have such a parcel of servants!"
+    },
+    {
+      "role": 8,
+      "start": 941.46,
+      "end": 944.1,
+      "text": "No, no, I tell you."
+    },
+    {
+      "role": 0,
+      "start": 944.1,
+      "end": 946.06,
+      "text": "Looks full in her face."
+    },
+    {
+      "role": 8,
+      "start": 946.06,
+      "end": 956.5,
+      "text": "Yes, child, I think I did call. I wanted—I wanted—I vow, child, you are vastly handsome."
+    },
+    {
+      "role": 2,
+      "start": 956.5,
+      "end": 959.86,
+      "text": "O la, sir, you’ll make one ashamed."
+    },
+    {
+      "role": 8,
+      "start": 959.86,
+      "end": 970.44,
+      "text": "Never saw a more sprightly malicious eye. Yes, yes, my dear, I did call. Have you got any of your—a—what d’ye call it in the house?"
+    },
+    {
+      "role": 2,
+      "start": 970.44,
+      "end": 974.21,
+      "text": "No, sir, we have been out of that these ten days."
+    },
+    {
+      "role": 8,
+      "start": 974.21,
+      "end": 987.73,
+      "text": "One may call in this house, I find, to very little purpose. Suppose I should call for a taste, just by way of a trial, of the nectar of your lips; perhaps I might be disappointed in that too."
+    },
+    {
+      "role": 2,
+      "start": 987.73,
+      "end": 996.67,
+      "text": "Nectar! nectar! That’s a liquor there’s no call for in these parts. French, I suppose. We sell no French wines here, sir."
+    },
+    {
+      "role": 8,
+      "start": 996.67,
+      "end": 999.8,
+      "text": "Of true English growth, I assure you."
+    },
+    {
+      "role": 2,
+      "start": 999.8,
+      "end": 1007.16,
+      "text": "Then it’s odd I should not know it. We brew all sorts of wines in this house, and I have lived here these eighteen years."
+    },
+    {
+      "role": 8,
+      "start": 1007.16,
+      "end": 1014.07,
+      "text": "Eighteen years! Why, one would think, child, you kept the bar before you were born. How old are you?"
+    },
+    {
+      "role": 2,
+      "start": 1014.07,
+      "end": 1020.39,
+      "text": "O! sir, I must not tell my age. They say women and music should never be dated."
+    },
+    {
+      "role": 8,
+      "start": 1020.39,
+      "end": 1024.65,
+      "text": "To guess at this distance, you can’t be much above forty."
+    },
+    {
+      "role": 0,
+      "start": 1024.65,
+      "end": 1025.95,
+      "text": "Approaching."
+    },
+    {
+      "role": 8,
+      "start": 1025.95,
+      "end": 1030.09,
+      "text": "Yet, nearer, I don’t think so much."
+    },
+    {
+      "role": 0,
+      "start": 1030.09,
+      "end": 1031.33,
+      "text": "Approaching."
+    },
+    {
+      "role": 8,
+      "start": 1031.33,
+      "end": 1037.42,
+      "text": "By coming close to some women they look younger still; but when we come very close indeed—"
+    },
+    {
+      "role": 0,
+      "start": 1037.42,
+      "end": 1038.72,
+      "text": "Attempting to kiss her."
+    },
+    {
+      "role": 2,
+      "start": 1038.72,
+      "end": 1046.26,
+      "text": "Pray, sir, keep your distance. One would think you wanted to know one’s age, as they do horses, by mark of mouth."
+    },
+    {
+      "role": 8,
+      "start": 1046.26,
+      "end": 1055.97,
+      "text": "I protest, child, you use me extremely ill. If you keep me at this distance, how is it possible you and I can ever be acquainted?"
+    },
+    {
+      "role": 2,
+      "start": 1055.97,
+      "end": 1066.88,
+      "text": "And who wants to be acquainted with you? I want no such acquaintance, not I. I’m sure you did not treat Miss Hardcastle, that was here awhile ago, in this obstropalous manner."
+    },
+    {
+      "role": 2,
+      "start": 1066.88,
+      "end": 1076.05,
+      "text": "I’ll warrant me, before her you looked dashed, and kept bowing to the ground, and talked, for all the world, as if you was before a justice of peace."
+    },
+    {
+      "role": 0,
+      "start": 1076.05,
+      "end": 1077.43,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 1077.43,
+      "end": 1080.86,
+      "text": "Egad, she has hit it, sure enough!"
+    },
+    {
+      "role": 0,
+      "start": 1080.86,
+      "end": 1082.16,
+      "text": "To her."
+    },
+    {
+      "role": 8,
+      "start": 1082.16,
+      "end": 1099.7,
+      "text": "In awe of her, child? Ha! ha! ha! A mere awkward squinting thing; no, no. I find you don’t know me. I laughed and rallied her a little; but I was unwilling to be too severe. No, I could not be too severe, curse me!"
+    },
+    {
+      "role": 2,
+      "start": 1099.7,
+      "end": 1104.01,
+      "text": "O! then, sir, you are a favourite, I find, among the ladies?"
+    },
+    {
+      "role": 8,
+      "start": 1104.01,
+      "end": 1124.61,
+      "text": "Yes, my dear, a great favourite. And yet hang me, I don’t see what they find in me to follow. At the Ladies’ Club in town I’m called their agreeable Rattle. Rattle, child, is not my real name, but one I’m known by. My name is Solomons; Mr. Solomons, my dear, at your service."
+    },
+    {
+      "role": 0,
+      "start": 1124.61,
+      "end": 1126.53,
+      "text": "Offering to salute her."
+    },
+    {
+      "role": 2,
+      "start": 1126.53,
+      "end": 1134.22,
+      "text": "Hold, sir; you are introducing me to your club, not to yourself. And you’re so great a favourite there, you say?"
+    },
+    {
+      "role": 8,
+      "start": 1134.22,
+      "end": 1148.92,
+      "text": "Yes, my dear. There’s Mrs. Mantrap, Lady Betty Blackleg, the Countess of Sligo, Mrs. Langhorns, old Miss Biddy Buckskin, and your humble servant, keep up the spirit of the place."
+    },
+    {
+      "role": 2,
+      "start": 1148.92,
+      "end": 1151.63,
+      "text": "Then it’s a very merry place, I suppose?"
+    },
+    {
+      "role": 8,
+      "start": 1151.63,
+      "end": 1156.88,
+      "text": "Yes, as merry as cards, supper, wine, and old women can make us."
+    },
+    {
+      "role": 2,
+      "start": 1156.88,
+      "end": 1161.07,
+      "text": "And their agreeable Rattle, ha! ha! ha!"
+    },
+    {
+      "role": 0,
+      "start": 1161.07,
+      "end": 1161.89,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 1161.89,
+      "end": 1168.68,
+      "text": "Egad! I don’t quite like this chit. She looks knowing, methinks. You laugh, child?"
+    },
+    {
+      "role": 2,
+      "start": 1168.68,
+      "end": 1174.45,
+      "text": "I can’t but laugh, to think what time they all have for minding their work or their family."
+    },
+    {
+      "role": 0,
+      "start": 1174.45,
+      "end": 1175.75,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 1175.75,
+      "end": 1178.26,
+      "text": "All’s well; she don’t laugh at me."
+    },
+    {
+      "role": 0,
+      "start": 1178.26,
+      "end": 1179.36,
+      "text": "To her."
+    },
+    {
+      "role": 8,
+      "start": 1179.36,
+      "end": 1181.27,
+      "text": "Do you ever work, child?"
+    },
+    {
+      "role": 2,
+      "start": 1181.27,
+      "end": 1186.74,
+      "text": "Ay, sure. There’s not a screen or quilt in the whole house but what can bear witness to that."
+    },
+    {
+      "role": 8,
+      "start": 1186.74,
+      "end": 1196.77,
+      "text": "Odso! then you must show me your embroidery. I embroider and draw patterns myself a little. If you want a judge of your work, you must apply to me."
+    },
+    {
+      "role": 0,
+      "start": 1196.77,
+      "end": 1198.42,
+      "text": "Seizing her hand."
+    },
+    {
+      "role": 2,
+      "start": 1198.42,
+      "end": 1204.02,
+      "text": "Ay, but the colours do not look well by candlelight. You shall see all in the morning."
+    },
+    {
+      "role": 0,
+      "start": 1204.02,
+      "end": 1205.2,
+      "text": "Struggling."
+    },
+    {
+      "role": 8,
+      "start": 1205.2,
+      "end": 1220.13,
+      "text": "And why not now, my angel? Such beauty fires beyond the power of resistance.—Pshaw! the father here! My old luck: I never nicked seven that I did not throw ames ace three times following."
+    },
+    {
+      "role": 0,
+      "start": 1220.13,
+      "end": 1221.98,
+      "text": "Exit Marlow."
+    },
+    {
+      "role": 0,
+      "start": 1221.98,
+      "end": 1225.47,
+      "text": "Enter Hardcastle, who stands in surprise."
+    },
+    {
+      "role": 1,
+      "start": 1225.47,
+      "end": 1245.88,
+      "text": "So, madam. So, I find THIS is your MODEST lover. This is your humble admirer, that kept his eyes fixed on the ground, and only adored at humble distance. Kate, Kate, art thou not ashamed to deceive your father so?"
+    },
+    {
+      "role": 2,
+      "start": 1245.88,
+      "end": 1252.84,
+      "text": "Never trust me, dear papa, but he’s still the modest man I first took him for; you’ll be convinced of it as well as I."
+    },
+    {
+      "role": 1,
+      "start": 1252.84,
+      "end": 1269.28,
+      "text": "By the hand of my body, I believe his impudence is infectious! Didn’t I see him seize your hand? Didn’t I see him haul you about like a milkmaid? And now you talk of his respect and his modesty, forsooth!"
+    },
+    {
+      "role": 2,
+      "start": 1269.28,
+      "end": 1278.68,
+      "text": "But if I shortly convince you of his modesty, that he has only the faults that will pass off with time, and the virtues that will improve with age, I hope you’ll forgive him."
+    },
+    {
+      "role": 1,
+      "start": 1278.68,
+      "end": 1302.93,
+      "text": "The girl would actually make one run mad! I tell you, I’ll not be convinced. I am convinced. He has scarce been three hours in the house, and he has already encroached on all my prerogatives. You may like his impudence, and call it modesty; but my son-in-law, madam, must have very different qualifications."
+    },
+    {
+      "role": 2,
+      "start": 1302.93,
+      "end": 1306.19,
+      "text": "Sir, I ask but this night to convince you."
+    },
+    {
+      "role": 1,
+      "start": 1306.19,
+      "end": 1312.19,
+      "text": "You shall not have half the time, for I have thoughts of turning him out this very hour."
+    },
+    {
+      "role": 2,
+      "start": 1312.19,
+      "end": 1315.65,
+      "text": "Give me that hour then, and I hope to satisfy you."
+    },
+    {
+      "role": 1,
+      "start": 1315.65,
+      "end": 1325.41,
+      "text": "Well, an hour let it be then. But I’ll have no trifling with your father. All fair and open, do you mind me."
+    },
+    {
+      "role": 2,
+      "start": 1325.41,
+      "end": 1334.89,
+      "text": "I hope, sir, you have ever found that I considered your commands as my pride; for your kindness is such, that my duty as yet has been inclination."
+    },
+    {
+      "role": 0,
+      "start": 1334.89,
+      "end": 1337.74,
+      "text": "Exeunt."
+    }
+  ]
+}

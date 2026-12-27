@@ -1,0 +1,445 @@
+{
+  "id": "stoops-5-1",
+  "title": "Sir Charles Arrives",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Hastings",
+    "Servant",
+    "Mr. Hardcastle",
+    "Sir Charles Marlow",
+    "Marlow",
+    "Kate Hardcastle"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Brett W. Downey",
+    "Elizabeth Klett",
+    "Bob Neufeld",
+    "David Lawrence",
+    "bala",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/shestoops_1305_librivox/shestoops_5_goldsmith_64kb.mp3",
+  "sourceRange": "00:00:15.79–00:06:45.27",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 389.48,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 1.46,
+      "text": "Scene continued."
+    },
+    {
+      "role": 0,
+      "start": 1.46,
+      "end": 3.71,
+      "text": "Enter Hastings and Servant."
+    },
+    {
+      "role": 1,
+      "start": 3.71,
+      "end": 6.93,
+      "text": "You saw the old lady and Miss Neville drive off, you say?"
+    },
+    {
+      "role": 2,
+      "start": 6.93,
+      "end": 14.27,
+      "text": "Yes, your honour. They went off in a post-coach, and the young ’squire went on horseback. They’re thirty miles off by this time."
+    },
+    {
+      "role": 1,
+      "start": 14.27,
+      "end": 16.05,
+      "text": "Then all my hopes are over."
+    },
+    {
+      "role": 2,
+      "start": 16.05,
+      "end": 26.02,
+      "text": "Yes, sir. Old Sir Charles has arrived. He and the old gentleman of the house have been laughing at Mr. Marlow’s mistake this half hour. They are coming this way."
+    },
+    {
+      "role": 1,
+      "start": 26.02,
+      "end": 32.63,
+      "text": "Then I must not be seen. So now to my fruitless appointment at the bottom of the garden. This is about the time."
+    },
+    {
+      "role": 0,
+      "start": 32.63,
+      "end": 33.72,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 33.72,
+      "end": 36.21,
+      "text": "Enter Sir Charles and Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 36.21,
+      "end": 42.87,
+      "text": "Ha! ha! ha! The peremptory tone in which he sent forth his sublime commands!"
+    },
+    {
+      "role": 4,
+      "start": 42.87,
+      "end": 46.43,
+      "text": "And the reserve with which I suppose he treated all your advances."
+    },
+    {
+      "role": 3,
+      "start": 46.43,
+      "end": 51.41,
+      "text": "And yet he might have seen something in me above a common innkeeper, too."
+    },
+    {
+      "role": 4,
+      "start": 51.41,
+      "end": 56.18,
+      "text": "Yes, Dick, but he mistook you for an uncommon innkeeper, ha! ha! ha!"
+    },
+    {
+      "role": 3,
+      "start": 56.18,
+      "end": 71.73,
+      "text": "Well, I’m in too good spirits to think of anything but joy. Yes, my dear friend, this union of our families will make our personal friendships hereditary; and though my daughter’s fortune is but small—"
+    },
+    {
+      "role": 4,
+      "start": 71.73,
+      "end": 87.96,
+      "text": "Why, Dick, will you talk of fortune to ME? My son is possessed of more than a competence already, and can want nothing but a good and virtuous girl to share his happiness and increase it. If they like each other, as you say they do—"
+    },
+    {
+      "role": 3,
+      "start": 87.96,
+      "end": 95.59,
+      "text": "IF, man! I tell you they DO like each other. My daughter as good as told me so."
+    },
+    {
+      "role": 4,
+      "start": 95.59,
+      "end": 98.59,
+      "text": "But girls are apt to flatter themselves, you know."
+    },
+    {
+      "role": 3,
+      "start": 98.59,
+      "end": 107.6,
+      "text": "I saw him grasp her hand in the warmest manner myself; and here he comes to put you out of your IFS, I warrant him."
+    },
+    {
+      "role": 0,
+      "start": 107.6,
+      "end": 109.28,
+      "text": "Enter Marlow."
+    },
+    {
+      "role": 5,
+      "start": 109.28,
+      "end": 117.4,
+      "text": "I come, sir, once more, to ask pardon for my strange conduct. I can scarce reflect on my insolence without confusion."
+    },
+    {
+      "role": 3,
+      "start": 117.4,
+      "end": 129.44,
+      "text": "Tut, boy, a trifle! You take it too gravely. An hour or two’s laughing with my daughter will set all to rights again. She’ll never like you the worse for it."
+    },
+    {
+      "role": 5,
+      "start": 129.44,
+      "end": 133.04,
+      "text": "Sir, I shall be always proud of her approbation."
+    },
+    {
+      "role": 3,
+      "start": 133.04,
+      "end": 143.15,
+      "text": "Approbation is but a cold word, Mr. Marlow; if I am not deceived, you have something more than approbation thereabouts. You take me?"
+    },
+    {
+      "role": 5,
+      "start": 143.15,
+      "end": 146.7,
+      "text": "Really, sir, I have not that happiness."
+    },
+    {
+      "role": 3,
+      "start": 146.7,
+      "end": 157.13,
+      "text": "Come, boy, I’m an old fellow, and know what’s what as well as you that are younger. I know what has passed between you; but mum."
+    },
+    {
+      "role": 5,
+      "start": 157.13,
+      "end": 169.77,
+      "text": "Sure, sir, nothing has passed between us but the most profound respect on my side, and the most distant reserve on hers. You don’t think, sir, that my impudence has been passed upon all the rest of the family."
+    },
+    {
+      "role": 3,
+      "start": 169.77,
+      "end": 183.24,
+      "text": "Impudence! No, I don’t say that—not quite impudence—though girls like to be played with, and rumpled a little too, sometimes. But she has told no tales, I assure you."
+    },
+    {
+      "role": 5,
+      "start": 183.24,
+      "end": 185.89,
+      "text": "I never gave her the slightest cause."
+    },
+    {
+      "role": 3,
+      "start": 185.89,
+      "end": 197.32,
+      "text": "Well, well, I like modesty in its place well enough. But this is over-acting, young gentleman. You may be open. Your father and I will like you all the better for it."
+    },
+    {
+      "role": 5,
+      "start": 197.32,
+      "end": 199.87,
+      "text": "May I die, sir, if I ever—"
+    },
+    {
+      "role": 3,
+      "start": 199.87,
+      "end": 205.4,
+      "text": "I tell you, she don’t dislike you; and as I’m sure you like her—"
+    },
+    {
+      "role": 5,
+      "start": 205.4,
+      "end": 208.46,
+      "text": "Dear sir—I protest, sir—"
+    },
+    {
+      "role": 3,
+      "start": 208.46,
+      "end": 213.53,
+      "text": "I see no reason why you should not be joined as fast as the parson can tie you."
+    },
+    {
+      "role": 5,
+      "start": 213.53,
+      "end": 215.05,
+      "text": "But hear me, sir—"
+    },
+    {
+      "role": 3,
+      "start": 215.05,
+      "end": 221.61,
+      "text": "Your father approves the match, I admire it; every moment’s delay will be doing mischief. So—"
+    },
+    {
+      "role": 5,
+      "start": 221.61,
+      "end": 237.86,
+      "text": "But why won’t you hear me? By all that’s just and true, I never gave Miss Hardcastle the slightest mark of my attachment, or even the most distant hint to suspect me of affection. We had but one interview, and that was formal, modest, and uninteresting."
+    },
+    {
+      "role": 0,
+      "start": 237.86,
+      "end": 239.11,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 239.11,
+      "end": 243.71,
+      "text": "This fellow’s formal modest impudence is beyond bearing."
+    },
+    {
+      "role": 4,
+      "start": 243.71,
+      "end": 247.67,
+      "text": "And you never grasped her hand, or made any protestations?"
+    },
+    {
+      "role": 5,
+      "start": 247.67,
+      "end": 264.25,
+      "text": "As Heaven is my witness, I came down in obedience to your commands. I saw the lady without emotion, and parted without reluctance. I hope you’ll exact no farther proofs of my duty, nor prevent me from leaving a house in which I suffer so many mortifications."
+    },
+    {
+      "role": 0,
+      "start": 264.25,
+      "end": 265.5,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 265.5,
+      "end": 269.18,
+      "text": "I’m astonished at the air of sincerity with which he parted."
+    },
+    {
+      "role": 3,
+      "start": 269.18,
+      "end": 274.37,
+      "text": "And I’m astonished at the deliberate intrepidity of his assurance."
+    },
+    {
+      "role": 4,
+      "start": 274.37,
+      "end": 277.71,
+      "text": "I dare pledge my life and honour upon his truth."
+    },
+    {
+      "role": 3,
+      "start": 277.71,
+      "end": 283.33,
+      "text": "Here comes my daughter, and I would stake my happiness upon her veracity."
+    },
+    {
+      "role": 0,
+      "start": 283.33,
+      "end": 285.53,
+      "text": "Enter Miss Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 285.53,
+      "end": 295.91,
+      "text": "Kate, come hither, child. Answer us sincerely and without reserve: has Mr. Marlow made you any professions of love and affection?"
+    },
+    {
+      "role": 6,
+      "start": 295.91,
+      "end": 303.93,
+      "text": "The question is very abrupt, sir. But since you require unreserved sincerity, I think he has."
+    },
+    {
+      "role": 0,
+      "start": 303.93,
+      "end": 305.55,
+      "text": "To Sir Charles."
+    },
+    {
+      "role": 3,
+      "start": 305.55,
+      "end": 306.98,
+      "text": "You see."
+    },
+    {
+      "role": 4,
+      "start": 306.98,
+      "end": 310.85,
+      "text": "And pray, madam, have you and my son had more than one interview?"
+    },
+    {
+      "role": 6,
+      "start": 310.85,
+      "end": 312.79,
+      "text": "Yes, sir, several."
+    },
+    {
+      "role": 0,
+      "start": 312.79,
+      "end": 314.38,
+      "text": "To Sir Charles."
+    },
+    {
+      "role": 3,
+      "start": 314.38,
+      "end": 315.48,
+      "text": "You see."
+    },
+    {
+      "role": 4,
+      "start": 315.48,
+      "end": 317.98,
+      "text": "But did be profess any attachment?"
+    },
+    {
+      "role": 6,
+      "start": 317.98,
+      "end": 319.53,
+      "text": "A lasting one."
+    },
+    {
+      "role": 4,
+      "start": 319.53,
+      "end": 321.08,
+      "text": "Did he talk of love?"
+    },
+    {
+      "role": 6,
+      "start": 321.08,
+      "end": 322.57,
+      "text": "Much, sir."
+    },
+    {
+      "role": 4,
+      "start": 322.57,
+      "end": 325.57,
+      "text": "Amazing! And all this formally?"
+    },
+    {
+      "role": 6,
+      "start": 325.57,
+      "end": 326.89,
+      "text": "Formally."
+    },
+    {
+      "role": 3,
+      "start": 326.89,
+      "end": 330.96,
+      "text": "Now, my friend, I hope you are satisfied."
+    },
+    {
+      "role": 4,
+      "start": 330.96,
+      "end": 333.15,
+      "text": "And how did he behave, madam?"
+    },
+    {
+      "role": 6,
+      "start": 333.15,
+      "end": 346.41,
+      "text": "As most profest admirers do: said some civil things of my face, talked much of his want of merit, and the greatness of mine; mentioned his heart, gave a short tragedy speech, and ended with pretended rapture."
+    },
+    {
+      "role": 4,
+      "start": 346.41,
+      "end": 361.39,
+      "text": "Now I’m perfectly convinced, indeed. I know his conversation among women to be modest and submissive: this forward canting ranting manner by no means describes him; and, I am confident, he never sat for the picture."
+    },
+    {
+      "role": 6,
+      "start": 361.39,
+      "end": 374.71,
+      "text": "Then, what, sir, if I should convince you to your face of my sincerity? If you and my papa, in about half an hour, will place yourselves behind that screen, you shall hear him declare his passion to me in person."
+    },
+    {
+      "role": 4,
+      "start": 374.71,
+      "end": 381.27,
+      "text": "Agreed. And if I find him what you describe, all my happiness in him must have an end."
+    },
+    {
+      "role": 0,
+      "start": 381.27,
+      "end": 382.61,
+      "text": "Exit."
+    },
+    {
+      "role": 6,
+      "start": 382.61,
+      "end": 388.15,
+      "text": "And if you don’t find him what I describe—I fear my happiness must never have a beginning."
+    },
+    {
+      "role": 0,
+      "start": 388.15,
+      "end": 389.48,
+      "text": "Exeunt."
+    }
+  ]
+}
