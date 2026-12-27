@@ -43,7 +43,7 @@ private struct TheatreStage: View {
             let compact = space.size.height < 720
             VStack(spacing: compact ? 14 : 22) {
                 header(size: space.size).fixedSize(horizontal: false, vertical: true)
-                TheatreArtwork(scene: scene, image: rehearsal.artwork)
+                artwork
                     .frame(minHeight: 108, maxHeight: space.size.height * 0.51)
                     .layoutPriority(-1)
                 caption(compact: compact)
@@ -79,6 +79,15 @@ private struct TheatreStage: View {
         }
         .onReceive(NSWorkspace.shared.notificationCenter.publisher(for: NSWorkspace.willSleepNotification)) { _ in
             rehearsal.interrupt()
+        }
+    }
+
+    @ViewBuilder private var artwork: some View {
+        if !finished, let blocking = MerchantBlocking(scene: scene, index: rehearsal.index),
+           let stage = MerchantStage(blocking: blocking, phase: rehearsal.phase, myTurn: rehearsal.myTurn) {
+            stage
+        } else {
+            TheatreArtwork(scene: scene, image: rehearsal.artwork)
         }
     }
 
