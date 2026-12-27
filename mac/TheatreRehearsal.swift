@@ -372,7 +372,6 @@ import Combine
         meter = automatic ? SpeechMeter() : nil
         seconds = 0
         phase = .recording
-        let started = ProcessInfo.processInfo.systemUptime
         speech = TheatreSpeech { [weak self, weak mic] text in
             guard let self, let mic, self.recorder === mic else { return }
             self.liveTranscript = text
@@ -380,6 +379,11 @@ import Combine
         if speech != nil { liveTranscript = "" }
         watch { session in
             guard session.recorder === mic else { return }
+            guard !mic.deliveryFailed else {
+                session.finishRecording(.discard)
+                session.microphoneProblem = .unavailable
+                return
+            }
             while let buffer = mic.nextBlock() {
                 session.speech?.append(buffer)
                 let time = mic.currentTime
@@ -396,12 +400,8 @@ import Combine
                     break
                 }
             }
-            if !mic.isRecording {
+            if mic.reachedLimit {
                 session.finishRecording(automatic ? .resume : .review)
-            } else if ProcessInfo.processInfo.systemUptime - started > mic.currentTime + 2 {
-                // A disconnected input can stop delivering frames while the queue is running.
-                session.finishRecording(.discard)
-                session.microphoneProblem = .unavailable
             }
         }
     }
@@ -410,26 +410,22 @@ import Combine
 
     private func finishRecording(_ action: TakeAction) {
         guard let mic = recorder else { return }
-        let stopped = !mic.isRecording
+        let interrupted = action != .discard && !mic.canFinish
         let usable = meter?.heardSpeech ?? true
         mic.stop()
         recorder = nil
         meter = nil
         stopAudio()
         guard action != .discard else { return }
-        guard usable else {
-            if stopped { microphoneProblem = .unavailable }
+        guard !interrupted else {
+            microphoneProblem = .unavailable
             return
         }
+        guard usable else { return }
         // Keep only the most recent usable take for each line, in this scene’s memory.
         guard let data = try? mic.savedTake(), let audio = try? AVAudioPlayer(data: data),
               audio.duration > 0.1 else {
             message = "The microphone didn’t capture a line. Try recording again."
-            return
-        }
-        // An early device stop is an interruption, never a cue to reopen the mic.
-        guard !stopped || audio.duration >= Double(Self.limit) - 0.1 else {
-            message = "Recording stopped early. Check your microphone and try again."
             return
         }
         takes[index] = data

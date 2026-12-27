@@ -1,5 +1,6 @@
 import AVFoundation
 import AudioToolbox
+import CoreAudio
 import Speech
 
 @MainActor final class TheatreSpeech {
@@ -69,10 +70,42 @@ import Speech
 final class TheatreRecorder {
     private static let rate = 16000
     private static let block = AVAudioFrameCount(rate / 25) // 40 ms per meter reading
+
+    // Confined to the callback queue, which retains this state instead of the recorder.
+    private final class Delivery {
+        var lastFrame: DispatchTime?
+        var failed = false
+    }
+
+    private let delivery = Delivery()
+    private let startupDeadline: DispatchTime
     private let callbacks = DispatchQueue(label: "theatre.microphone", qos: .userInitiated)
     private let take: AVAudioPCMBuffer
     private var input: AudioQueueRef?
     private var read: AVAudioFrameCount = 0
+
+    // Pin each take to the selected macOS input. Following the default would let
+    // a headset disconnect silently move an in-progress take to another mic.
+    private static func selectInput(for queue: AudioQueueRef) throws {
+        var address = AudioObjectPropertyAddress(mSelector: kAudioHardwarePropertyDefaultInputDevice,
+                                                 mScope: kAudioObjectPropertyScopeGlobal,
+                                                 mElement: kAudioObjectPropertyElementMain)
+        var device = AudioDeviceID(kAudioObjectUnknown)
+        var size = UInt32(MemoryLayout.size(ofValue: device))
+        guard AudioObjectGetPropertyData(AudioObjectID(kAudioObjectSystemObject), &address, 0, nil,
+                                         &size, &device) == noErr, device != kAudioObjectUnknown else {
+            throw MicrophoneProblem.failed
+        }
+        address.mSelector = kAudioDevicePropertyDeviceUID
+        var uid: Unmanaged<CFString>?
+        size = UInt32(MemoryLayout.size(ofValue: uid))
+        guard AudioObjectGetPropertyData(device, &address, 0, nil, &size, &uid) == noErr,
+              uid != nil else { throw MicrophoneProblem.failed }
+        defer { uid?.release() }
+        guard AudioQueueSetProperty(queue, kAudioQueueProperty_CurrentDevice, &uid, size) == noErr else {
+            throw MicrophoneProblem.failed
+        }
+    }
 
     init(limit: Int) throws {
         guard let format = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: Double(Self.rate),
@@ -80,33 +113,56 @@ final class TheatreRecorder {
               let audio = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(limit * Self.rate)),
               let samples = audio.int16ChannelData?[0] else { throw MicrophoneProblem.failed }
         take = audio
-        let status = AudioQueueNewInputWithDispatchQueue(&input, format.streamDescription, 0, callbacks) {
-            queue, buffer, _, _, _ in
-            let frames = min(buffer.pointee.mAudioDataByteSize / 2, audio.frameCapacity - audio.frameLength)
+        let bytesPerFrame = format.streamDescription.pointee.mBytesPerFrame
+        var queue: AudioQueueRef?
+        let status = AudioQueueNewInputWithDispatchQueue(&queue, format.streamDescription, 0, callbacks) {
+            [delivery] queue, buffer, _, _, _ in
+            guard !delivery.failed else { return }
+            let frames = min(buffer.pointee.mAudioDataByteSize / bytesPerFrame, audio.frameCapacity - audio.frameLength)
             if frames > 0 {
-                memcpy(samples + Int(audio.frameLength), buffer.pointee.mAudioData, Int(frames) * 2)
+                memcpy(samples + Int(audio.frameLength), buffer.pointee.mAudioData, Int(frames * bytesPerFrame))
                 audio.frameLength += frames
+                delivery.lastFrame = .now()
             }
-            if audio.frameLength < audio.frameCapacity {
-                AudioQueueEnqueueBuffer(queue, buffer, 0, nil)
+            if audio.frameLength < audio.frameCapacity, AudioQueueEnqueueBuffer(queue, buffer, 0, nil) != noErr {
+                delivery.failed = true
             }
         }
-        guard status == noErr, let input else { throw MicrophoneProblem.failed }
+        guard status == noErr, let input = queue else { throw MicrophoneProblem.failed }
+        defer { if let queue { AudioQueueDispose(queue, true) } }
+        try Self.selectInput(for: input)
         for _ in 0..<4 {
             var buffer: AudioQueueBufferRef?
-            guard AudioQueueAllocateBuffer(input, Self.block * 2, &buffer) == noErr, let buffer,
+            guard AudioQueueAllocateBuffer(input, Self.block * bytesPerFrame, &buffer) == noErr, let buffer,
                   AudioQueueEnqueueBuffer(input, buffer, 0, nil) == noErr else { throw MicrophoneProblem.failed }
         }
         guard AudioQueueStart(input, nil) == noErr else { throw MicrophoneProblem.failed }
+        self.input = input
+        queue = nil
+        startupDeadline = .now() + .seconds(8)
     }
 
     deinit { stop() }
 
     var currentTime: TimeInterval { Double(read) / Double(Self.rate) }
-    var isRecording: Bool {
-        guard let input, read < take.frameCapacity else { return false }
-        // The device may still be starting. The no-frames watchdog covers this interval.
-        if read == 0 { return true }
+    var reachedLimit: Bool { read == take.frameCapacity }
+
+    var deliveryFailed: Bool {
+        // Bluetooth can take several seconds to enter input mode. Once frames
+        // arrive, detect stalls even if the device still reports running.
+        callbacks.sync {
+            if delivery.failed { return true }
+            if take.frameLength == take.frameCapacity { return false }
+            let deadline = delivery.lastFrame.map { $0 + .seconds(2) } ?? startupDeadline
+            return DispatchTime.now() >= deadline
+        }
+    }
+
+    // Check once before saving, in case the device stopped before the stall
+    // timeout. A completed take can drain its queue normally at the limit.
+    var canFinish: Bool {
+        guard let input, !deliveryFailed else { return false }
+        if callbacks.sync(execute: { take.frameLength == take.frameCapacity }) { return true }
         var running: UInt32 = 0
         var size = UInt32(MemoryLayout.size(ofValue: running))
         return AudioQueueGetProperty(input, kAudioQueueProperty_IsRunning, &size, &running) == noErr && running != 0
