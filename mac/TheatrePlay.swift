@@ -1,4 +1,4 @@
-import AppKit
+import Foundation
 import AVFoundation
 
 struct TheatreScene: Identifiable {
@@ -80,10 +80,6 @@ struct TheatreScene: Identifiable {
         return TheatreScene(id: id, title: scene.title, play: scene.play, author: scene.author, act: scene.act,
                             roles: scene.roles, lines: scene.lines.map { Line(role: $0.role, text: $0.text) },
                             recording: scene.playable ? scene : nil, artworkID: id)
-    }
-
-    static func artwork(_ id: String) -> NSImage? {
-        resource("scene", "png", in: id).flatMap(NSImage.init(contentsOf:))
     }
 
     static func time(_ seconds: Double) -> String {

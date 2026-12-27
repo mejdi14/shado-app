@@ -51,7 +51,9 @@ Choose **Listen to whole play** to start at the beginning. Use **Go to act** to 
 
 The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Listening skips 1,314 unspoken cues, including 82 cast lines. Use the arrow keys to read them or take the role to rehearse them.
 
-Paper figures enter and leave on a clear stage. The current speakers move with the recording. Narration and offstage calls appear to the side. Turn on Reduce Motion in macOS to keep the figures still.
+Paper figures enter and leave on a clear stage. The current speakers move with the recording. Turn on Reduce Motion in macOS to keep the figures still.
+
+Narration and offstage calls appear to the side of the cast. The narrator figure depends on the recording’s reader credit. An open book appears when the credit is missing or has no matching figure.
 
 *Hamlet* begins with five illustrated, recorded scenes (47:23, 410 cues including narration). **Listen through Act I** stops after Scene V. **Rich Gifts** is the separate Hamlet and Ophelia excerpt from Act III.
 
