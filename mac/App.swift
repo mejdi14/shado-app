@@ -303,9 +303,12 @@ struct StudioHost: View {
             Rectangle().fill(Color.line).frame(width: 1).ignoresSafeArea()
             ZStack {
                 Group {
-                    if store.showTraining { VoiceTrainingView() }
-                    else if store.showLibrary { ScrollView { LibraryView() } }
-                    else { StudioView() }
+                    switch store.page {
+                    case .practice: StudioView()
+                    case .library: ScrollView { LibraryView() }
+                    case .training: VoiceTrainingView()
+                    case .theatre: TheatreView().disabled(store.locked || store.showImport || store.showEdit)
+                    }
                 }
                     .disabled(store.busy != nil)
                 if let b = store.busy { BusyOverlay(busy: b) }

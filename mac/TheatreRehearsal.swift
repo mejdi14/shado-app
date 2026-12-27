@@ -253,7 +253,12 @@ import Combine
     }
 
     func interrupt() {
-        if phase == .recording {
+        if phase == .requesting {
+            permission?.cancel()
+            permission = nil
+            phase = .idle
+            message = "Press Record again when you’re ready."
+        } else if phase == .recording {
             finishRecording()
         } else if phase == .scene || phase == .model || phase == .take {
             stopAudio()

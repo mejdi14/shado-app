@@ -17,6 +17,7 @@ struct TheatreView: View {
 }
 
 private struct TheatreStage: View {
+    @Environment(\.isEnabled) private var isEnabled
     @StateObject private var rehearsal: TheatreRehearsal
     @State private var credits = false
     private let back: () -> Void
@@ -48,6 +49,15 @@ private struct TheatreStage: View {
         }
         .background(Color.surface.ignoresSafeArea())
         .onDisappear { rehearsal.leave() }
+        .onChange(of: isEnabled) { enabled in
+            if !enabled { rehearsal.interrupt() }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: NSWindow.willBeginSheetNotification)) { _ in
+            rehearsal.interrupt()
+        }
+        .onReceive(NotificationCenter.default.publisher(for: NSWindow.didResignKeyNotification)) { _ in
+            rehearsal.interrupt()
+        }
         .onReceive(NotificationCenter.default.publisher(for: NSApplication.willTerminateNotification)) { _ in
             rehearsal.leave()
         }
@@ -257,7 +267,7 @@ private struct TheatreCredits: View {
                     LabeledContent(scene.roles[part], value: scene.readers[part])
                 }
                 Divider()
-                Text("Recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
+                Text("LibriVox recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
                 Text(verbatim: scene.sourceRange)
                 Text(verbatim: scene.sourceURL).foregroundStyle(.secondary)
                 Text("Play text").fontWeight(.semibold)

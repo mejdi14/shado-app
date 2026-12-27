@@ -44,8 +44,8 @@ enum PracticeDefaults {
 
 @MainActor final class Store: NSObject, ObservableObject, AVAudioPlayerDelegate, AVAudioRecorderDelegate {
     let api: API
-    @Published var showLibrary = false
-    @Published var showTraining = false
+    enum Page { case practice, library, training, theatre }
+    @Published var page = Page.practice
     @Published var library: [LibraryItem] = []
     @Published var lesson: Lesson?
     @Published private(set) var index = 0
@@ -275,14 +275,14 @@ enum PracticeDefaults {
         guard !locked else { return }
         navigating = true
         defer { navigating = false }
-        await guarded { try await refreshLibrary(); stopPlayback(); showTraining = false; showLibrary = true }
+        await guarded { try await refreshLibrary(); stopPlayback(); page = .library }
     }
 
     func openLesson(_ id: String) async {
         guard !locked else { return }
         navigating = true
         defer { navigating = false }
-        await guarded { try await loadLesson(id); showTraining = false; showLibrary = false }
+        await guarded { try await loadLesson(id); page = .practice }
     }
 
     // MARK: Playback
@@ -331,7 +331,7 @@ enum PracticeDefaults {
     }
 
     func playTake(_ result: TakeResult? = nil) async {
-        guard let r = result ?? phrase?.latest else { return }
+        guard page == .practice, let r = result ?? phrase?.latest else { return }
         stopPlayback()
         let request = UUID()
         takePlaybackRequest = request
@@ -369,7 +369,7 @@ enum PracticeDefaults {
 
     func toggleRecording() async {
         if recording { stopRecording(); return }
-        guard let lesson, let revision = phrase?.revision, !locked else { return }
+        guard page == .practice, let lesson, let revision = phrase?.revision, !locked else { return }
         let id = UUID().uuidString.replacingOccurrences(of: "-", with: "").lowercased()
         let path = "/api/record/\(lesson.id)/\(index)/\(id)?speed=\(mode == .shadow ? speed : 1)&revision=\(revision)"
         starting = true
@@ -639,7 +639,7 @@ enum PracticeDefaults {
                 throw AppError(message: "The import finished, but the session is no longer in your library.")
             }
             saveImportJob(nil)
-            showTraining = false; showLibrary = false
+            page = .practice
             importURL = ""; importFile = nil
             importError = ""
             show("Your practice session is ready.")

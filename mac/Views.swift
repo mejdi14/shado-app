@@ -192,25 +192,30 @@ struct Sidebar: View {
         VStack(alignment: .leading, spacing: 2) {
             HStack(spacing: 9) { Orb(seed: "shadow studio", size: 22); Text("Shadow Studio").font(.system(size: 15, weight: .semibold)).tracking(-0.2) }.padding(.horizontal, 8).padding(.bottom, 18)
             Button { s.stopPlayback(); training.stopPlayback(); s.showImport = true } label: { Label("New session", systemImage: "plus").frame(maxWidth: .infinity) }.buttonStyle(PillStyle(primary: true)).disabled(s.locked).padding(.bottom, 16)
-            nav("Home", "square.grid.2x2", active: s.showLibrary && !s.showTraining) { Task { await s.openLibrary() } }
-            if (s.showLibrary || s.showTraining), let lesson = s.lesson, s.phrase != nil {
+            nav("Home", "square.grid.2x2", active: s.page == .library) { Task { await s.openLibrary() } }
+            if s.page != .practice, let lesson = s.lesson, s.phrase != nil {
                 let language = lesson.language == "fr" ? "French" : "English"
                 nav("Continue", "waveform", active: false, subtitle: lesson.title,
                     detail: "\(language) · Phrase \(s.index + 1) of \(lesson.phrases.count)") {
                     Task { await s.openLesson(lesson.id) }
                 }
             } else {
-                nav("Practice", "waveform", active: !s.showLibrary && !s.showTraining) { s.showTraining = false; s.showLibrary = false }
+                nav("Practice", "waveform", active: s.page == .practice) { s.page = .practice }
             }
-            nav("Voice Training", "waveform.path", active: s.showTraining) { s.stopPlayback(); s.showTraining = true }
+            nav("Voice Training", "waveform.path", active: s.page == .training) { s.stopPlayback(); s.page = .training }
+            nav("Theatre", "theatermasks", active: s.page == .theatre) {
+                s.stopPlayback()
+                training.stopPlayback()
+                s.page = .theatre
+            }
             if !s.library.isEmpty {
                 Text("Sessions").font(.system(size: 11, weight: .medium)).foregroundStyle(.secondary).padding(.horizontal, 8).padding(.top, 20).padding(.bottom, 4)
                 ScrollView {
                     VStack(spacing: 1) {
                         ForEach(s.library) { l in
                             Button { Task { await s.openLesson(l.id) } } label: { HStack(spacing: 9) { Orb(seed: l.id, size: 16); Text(l.title).lineLimit(1); Spacer(minLength: 0) } }
-                                .buttonStyle(RowStyle(active: !s.showLibrary && !s.showTraining && s.lesson?.id == l.id)).disabled(s.locked)
-                                .accessibilityAddTraits(!s.showLibrary && !s.showTraining && s.lesson?.id == l.id ? .isSelected : [])
+                                .buttonStyle(RowStyle(active: s.page == .practice && s.lesson?.id == l.id)).disabled(s.locked)
+                                .accessibilityAddTraits(s.page == .practice && s.lesson?.id == l.id ? .isSelected : [])
                         }
                     }
                 }
