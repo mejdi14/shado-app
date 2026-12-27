@@ -8,6 +8,16 @@ struct MerchantBlocking {
     let players: [String]
     let speaker: String
     let balcony: Bool
+    let sceneID: String
+
+    func costume(for role: String) -> String? {
+        switch (sceneID, role) {
+        case ("merchant-4-1", "Portia"), ("merchant-4-2", "Portia"): return "PortiaLawyer"
+        case ("merchant-4-1", "Nerissa"), ("merchant-4-2", "Nerissa"): return "NerissaClerk"
+        case ("merchant-2-6", "Jessica"): return "JessicaDisguised"
+        default: return nil
+        }
+    }
 
     init?(scene: TheatreScene, index: Int) {
         guard scene.artworkID == "merchant", scene.lines.indices.contains(index) else { return nil }
@@ -20,7 +30,8 @@ struct MerchantBlocking {
             if index >= entrance && index < (exit ?? curtain) { cast.append(name) }
         }
 
-        switch scene.id {
+        sceneID = scene.id
+        switch sceneID {
         case "merchant":
             setting = .belmont
             cast = ["Portia", "Nerissa"]
@@ -148,6 +159,8 @@ struct MerchantBlocking {
             place("Gratiano", from: 2)
         case "merchant-5-1":
             setting = .moonlight
+            place("MusicianLute", from: 30, until: 46)
+            place("MusicianViolin", from: 30, until: 46)
             place("Lorenzo")
             place("Jessica")
             place("Stephano", from: 9, until: 27)
