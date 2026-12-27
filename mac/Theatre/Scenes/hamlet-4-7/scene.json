@@ -1,0 +1,429 @@
+{
+  "id": "hamlet-4-7",
+  "title": "The Poisoned Blade",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene VII",
+  "roles": [
+    "Narrator",
+    "Claudius",
+    "Laertes",
+    "Messenger",
+    "Gertrude"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Elizabeth Klett",
+    "Nathanial W.C. Higgins",
+    "Anna Simon",
+    "Amy Gramour"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:27:34.93–00:38:18.22",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 643.29,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Another room in the castle. Enter King Claudius and Laertes."
+    },
+    {
+      "role": 1,
+      "start": 5.8,
+      "end": 18.01,
+      "text": "Now must your conscience my acquaintance seal, And you must put me in your heart for friend, Sith you have heard, and with a knowing ear, That he which hath your noble father slain Pursued my life."
+    },
+    {
+      "role": 2,
+      "start": 18.01,
+      "end": 30.15,
+      "text": "It well appears: but tell me Why you proceeded not against these feats, So crimeful and so capital in nature, As by your safety, wisdom, all things else, You mainly were stirr'd up."
+    },
+    {
+      "role": 1,
+      "start": 30.15,
+      "end": 47.58,
+      "text": "O, for two special reasons; Which may to you, perhaps, seem much unsinew'd, But yet to me they are strong. The queen his mother Lives almost by his looks; and for myself-- My virtue or my plague, be it either which--"
+    },
+    {
+      "role": 1,
+      "start": 47.58,
+      "end": 64.97,
+      "text": "She's so conjunctive to my life and soul, That, as the star moves not but in his sphere, I could not but by her. The other motive, Why to a public count I might not go, Is the great love the general gender bear him;"
+    },
+    {
+      "role": 1,
+      "start": 64.97,
+      "end": 80.9,
+      "text": "Who, dipping all his faults in their affection, Would, like the spring that turneth wood to stone, Convert his gyves to graces; so that my arrows, Too slightly timber'd for so loud a wind, Would have reverted to my bow again, And not where I had aim'd them."
+    },
+    {
+      "role": 2,
+      "start": 80.9,
+      "end": 94.99,
+      "text": "And so have I a noble father lost; A sister driven into desperate terms, Whose worth, if praises may go back again, Stood challenger on mount of all the age For her perfections: but my revenge will come."
+    },
+    {
+      "role": 1,
+      "start": 94.99,
+      "end": 104.85,
+      "text": "Break not your sleeps for that: you must not think That we are made of stuff so flat and dull That we can let our beard be shook with danger And think it pastime."
+    },
+    {
+      "role": 1,
+      "start": 104.85,
+      "end": 114.13,
+      "text": "You shortly shall hear more: I loved your father, and we love ourself; And that, I hope, will teach you to imagine--"
+    },
+    {
+      "role": 0,
+      "start": 114.13,
+      "end": 116.11,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 1,
+      "start": 116.11,
+      "end": 117.85,
+      "text": "How now! what news?"
+    },
+    {
+      "role": 3,
+      "start": 117.85,
+      "end": 123.27,
+      "text": "Letters, my lord, from Hamlet: This to your majesty; this to the queen."
+    },
+    {
+      "role": 1,
+      "start": 123.27,
+      "end": 126.04,
+      "text": "From Hamlet! who brought them?"
+    },
+    {
+      "role": 3,
+      "start": 126.04,
+      "end": 134.16,
+      "text": "Sailors, my lord, they say; I saw them not: They were given me by Claudio; he received them Of him that brought them."
+    },
+    {
+      "role": 1,
+      "start": 134.16,
+      "end": 137.52,
+      "text": "Laertes, you shall hear them. Leave us."
+    },
+    {
+      "role": 0,
+      "start": 137.52,
+      "end": 140.99,
+      "text": "Exit Messenger. Reads."
+    },
+    {
+      "role": 1,
+      "start": 140.99,
+      "end": 160.75,
+      "text": "'High and mighty, You shall know I am set naked on your kingdom. To-morrow shall I beg leave to see your kingly eyes: when I shall, first asking your pardon thereunto, recount the occasion of my sudden and more strange return. 'HAMLET.'"
+    },
+    {
+      "role": 1,
+      "start": 160.75,
+      "end": 167.25,
+      "text": "What should this mean? Are all the rest come back? Or is it some abuse, and no such thing?"
+    },
+    {
+      "role": 2,
+      "start": 167.25,
+      "end": 168.67,
+      "text": "Know you the hand?"
+    },
+    {
+      "role": 1,
+      "start": 168.67,
+      "end": 177.69,
+      "text": "'Tis Hamlets character. 'Naked! And in a postscript here, he says 'alone.' Can you advise me?"
+    },
+    {
+      "role": 2,
+      "start": 177.69,
+      "end": 188.5,
+      "text": "I'm lost in it, my lord. But let him come; It warms the very sickness in my heart, That I shall live and tell him to his teeth, 'Thus didest thou.'"
+    },
+    {
+      "role": 1,
+      "start": 188.5,
+      "end": 196.72,
+      "text": "If it be so, Laertes-- As how should it be so? how otherwise?-- Will you be ruled by me?"
+    },
+    {
+      "role": 2,
+      "start": 196.72,
+      "end": 201.21,
+      "text": "Ay, my lord; So you will not o'errule me to a peace."
+    },
+    {
+      "role": 1,
+      "start": 201.21,
+      "end": 217.45,
+      "text": "To thine own peace. If he be now return'd, As checking at his voyage, and that he means No more to undertake it, I will work him To an exploit, now ripe in my device, Under the which he shall not choose but fall:"
+    },
+    {
+      "role": 1,
+      "start": 217.45,
+      "end": 225.93,
+      "text": "And for his death no wind of blame shall breathe, But even his mother shall uncharge the practise And call it accident."
+    },
+    {
+      "role": 2,
+      "start": 225.93,
+      "end": 231.91,
+      "text": "My lord, I will be ruled; The rather, if you could devise it so That I might be the organ."
+    },
+    {
+      "role": 1,
+      "start": 231.91,
+      "end": 251.47,
+      "text": "It falls right. You have been talk'd of since your travel much, And that in Hamlet's hearing, for a quality Wherein, they say, you shine: your sum of parts Did not together pluck such envy from him As did that one, and that, in my regard, Of the unworthiest siege."
+    },
+    {
+      "role": 2,
+      "start": 251.47,
+      "end": 253.29,
+      "text": "What part is that, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 253.29,
+      "end": 266.26,
+      "text": "A very riband in the cap of youth, Yet needful too; for youth no less becomes The light and careless livery that it wears Than settled age his sables and his weeds, Importing health and graveness."
+    },
+    {
+      "role": 1,
+      "start": 266.26,
+      "end": 280.15,
+      "text": "Two months since, Here was a gentleman of Normandy:-- I've seen myself, and served against, the French, And they can well on horseback: but this gallant Had witchcraft in't; he grew unto his seat;"
+    },
+    {
+      "role": 1,
+      "start": 280.15,
+      "end": 294.47,
+      "text": "And to such wondrous doing brought his horse, As he had been incorpsed and demi-natured With the brave beast: so far he topp'd my thought, That I, in forgery of shapes and tricks, Come short of what he did."
+    },
+    {
+      "role": 2,
+      "start": 294.47,
+      "end": 295.75,
+      "text": "A Norman was't?"
+    },
+    {
+      "role": 1,
+      "start": 295.75,
+      "end": 297.2,
+      "text": "A Norman."
+    },
+    {
+      "role": 2,
+      "start": 297.2,
+      "end": 299.35,
+      "text": "Upon my life, Lamond."
+    },
+    {
+      "role": 1,
+      "start": 299.35,
+      "end": 301.38,
+      "text": "The very same."
+    },
+    {
+      "role": 2,
+      "start": 301.38,
+      "end": 306.16,
+      "text": "I know him well: he is the brooch indeed And gem of all the nation."
+    },
+    {
+      "role": 1,
+      "start": 306.16,
+      "end": 320.65,
+      "text": "He made confession of you, And gave you such a masterly report For art and exercise in your defence And for your rapier most especially, That he cried out, 'twould be a sight indeed, If one could match you:"
+    },
+    {
+      "role": 1,
+      "start": 320.65,
+      "end": 338.38,
+      "text": "the scrimers of their nation, He swore, had had neither motion, guard, nor eye, If you opposed them. Sir, this report of his Did Hamlet so envenom with his envy That he could nothing do but wish and beg Your sudden coming o'er, to play with him. Now, out of this,--"
+    },
+    {
+      "role": 2,
+      "start": 338.38,
+      "end": 339.93,
+      "text": "What out of this, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 339.93,
+      "end": 350.19,
+      "text": "Laertes, was your father dear to you? Or are you like the painting of a sorrow, A face without a heart?"
+    },
+    {
+      "role": 2,
+      "start": 350.19,
+      "end": 351.65,
+      "text": "Why ask you this?"
+    },
+    {
+      "role": 1,
+      "start": 351.65,
+      "end": 370.05,
+      "text": "Not that I think you did not love your father; But that I know love is begun by time; And that I see, in passages of proof, Time qualifies the spark and fire of it. There lives within the very flame of love A kind of wick or snuff that will abate it;"
+    },
+    {
+      "role": 1,
+      "start": 370.05,
+      "end": 389.0,
+      "text": "And nothing is at a like goodness still; For goodness, growing to a plurisy, Dies in his own too much: that we would do We should do when we would; for this 'would' changes And hath abatements and delays as many As there are tongues, are hands, are accidents;"
+    },
+    {
+      "role": 1,
+      "start": 389.0,
+      "end": 406.03,
+      "text": "And then this 'should' is like a spendthrift sigh, That hurts by easing. But, to the quick o' the ulcer:-- Hamlet comes back: what would you undertake, To show yourself your father's son in deed More than in words?"
+    },
+    {
+      "role": 2,
+      "start": 406.03,
+      "end": 408.32,
+      "text": "To cut his throat i' the church."
+    },
+    {
+      "role": 1,
+      "start": 408.32,
+      "end": 421.34,
+      "text": "No place, indeed, should murder sanctuarize; Revenge should have no bounds. But, good Laertes, Will you do this, keep close within your chamber."
+    },
+    {
+      "role": 1,
+      "start": 421.34,
+      "end": 434.46,
+      "text": "Hamlet return'd shall know you are come home: We'll put on those shall praise your excellence And set a double varnish on the fame The Frenchman gave you, bring you in fine together And wager on your heads:"
+    },
+    {
+      "role": 1,
+      "start": 434.46,
+      "end": 449.71,
+      "text": "he, being remiss, Most generous and free from all contriving, Will not peruse the foils; so that, with ease, Or with a little shuffling, you may choose A sword unbated, and in a pass of practise Requite him for your father."
+    },
+    {
+      "role": 2,
+      "start": 449.71,
+      "end": 463.37,
+      "text": "I will do't: And, for that purpose, I'll anoint my sword. I bought an unction of a mountebank, So mortal that, but dip a knife in it, Where it draws blood no cataplasm so rare,"
+    },
+    {
+      "role": 2,
+      "start": 463.37,
+      "end": 475.61,
+      "text": "Collected from all simples that have virtue Under the moon, can save the thing from death That is but scratch'd withal: I'll touch my point With this contagion, that, if I gall him slightly, It may be death."
+    },
+    {
+      "role": 1,
+      "start": 475.61,
+      "end": 489.19,
+      "text": "Let's further think of this; Weigh what convenience both of time and means May fit us to our shape: if this should fail, And that our drift look through our bad performance, 'Twere better not assay'd:"
+    },
+    {
+      "role": 1,
+      "start": 489.19,
+      "end": 502.4,
+      "text": "therefore this project Should have a back or second, that might hold, If this should blast in proof. Soft! let me see: We'll make a solemn wager on your cunnings: I ha't."
+    },
+    {
+      "role": 1,
+      "start": 502.4,
+      "end": 518.84,
+      "text": "When in your motion you are hot and dry-- As make your bouts more violent to that end-- And that he calls for drink, I'll have prepared him A chalice for the nonce, whereon but sipping, If he by chance escape your venom'd stuck, Our purpose may hold there."
+    },
+    {
+      "role": 0,
+      "start": 518.84,
+      "end": 520.69,
+      "text": "Enter Queen Gertrude."
+    },
+    {
+      "role": 1,
+      "start": 520.69,
+      "end": 522.73,
+      "text": "How now, sweet queen!"
+    },
+    {
+      "role": 4,
+      "start": 522.73,
+      "end": 531.35,
+      "text": "One woe doth tread upon another's heel, So fast they follow; your sister's drown'd, Laertes."
+    },
+    {
+      "role": 2,
+      "start": 531.35,
+      "end": 534.46,
+      "text": "Drown'd! O, where?"
+    },
+    {
+      "role": 4,
+      "start": 534.46,
+      "end": 558.0,
+      "text": "There is a willow grows aslant a brook, That shows his hoar leaves in the glassy stream; There with fantastic garlands did she come Of crow-flowers, nettles, daisies, and long purples That liberal shepherds give a grosser name, But our cold maids do dead men's fingers call them:"
+    },
+    {
+      "role": 4,
+      "start": 558.0,
+      "end": 583.25,
+      "text": "There, on the pendent boughs her coronet weeds Clambering to hang, an envious sliver broke; When down her weedy trophies and herself Fell in the weeping brook. Her clothes spread wide; And, mermaid-like, awhile they bore her up: Which time she chanted snatches of old tunes;"
+    },
+    {
+      "role": 4,
+      "start": 583.25,
+      "end": 602.04,
+      "text": "As one incapable of her own distress, Or like a creature native and indued Unto that element: but long it could not be Till that her garments, heavy with their drink, Pull'd the poor wretch from her melodious lay To muddy death."
+    },
+    {
+      "role": 2,
+      "start": 602.04,
+      "end": 604.37,
+      "text": "Alas, then, she is drown'd?"
+    },
+    {
+      "role": 4,
+      "start": 604.37,
+      "end": 606.64,
+      "text": "Drown'd, drown'd."
+    },
+    {
+      "role": 2,
+      "start": 606.64,
+      "end": 621.89,
+      "text": "Too much of water hast thou, poor Ophelia, And therefore I forbid my tears: but yet It is our trick; nature her custom holds, Let shame say what it will: when these are gone, The woman will be out."
+    },
+    {
+      "role": 2,
+      "start": 621.89,
+      "end": 628.85,
+      "text": "Adieu, my lord: I have a speech of fire, that fain would blaze, But that this folly douts it."
+    },
+    {
+      "role": 0,
+      "start": 628.85,
+      "end": 630.38,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 630.38,
+      "end": 641.03,
+      "text": "Let's follow, Gertrude: How much I had to do to calm his rage! Now fear I this will give it start again; Therefore let's follow."
+    },
+    {
+      "role": 0,
+      "start": 641.03,
+      "end": 643.29,
+      "text": "Exeunt."
+    }
+  ]
+}

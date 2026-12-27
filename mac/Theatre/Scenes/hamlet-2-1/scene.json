@@ -1,0 +1,331 @@
+{
+  "id": "hamlet-2-1",
+  "title": "Ophelia’s Report",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Polonius",
+    "Reynaldo",
+    "Ophelia"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Algy Pug",
+    "April Gonzales",
+    "Miss Avarice"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:20.43–00:07:42.14",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 441.71,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.89,
+      "text": "A room in Polonius' house. Enter Polonius and Reynaldo."
+    },
+    {
+      "role": 1,
+      "start": 5.89,
+      "end": 10.43,
+      "text": "Give him this money and these notes, Reynaldo."
+    },
+    {
+      "role": 2,
+      "start": 10.43,
+      "end": 12.05,
+      "text": "I will, my lord."
+    },
+    {
+      "role": 1,
+      "start": 12.05,
+      "end": 20.67,
+      "text": "You shall do marvellous wisely, good Reynaldo, Before you visit him, to make inquire Of his behavior."
+    },
+    {
+      "role": 2,
+      "start": 20.67,
+      "end": 23.37,
+      "text": "My lord, I did intend it."
+    },
+    {
+      "role": 1,
+      "start": 23.37,
+      "end": 41.0,
+      "text": "Marry, well said; very well said. Look you, sir, Inquire me first what Danskers are in Paris; And how, and who, what means, and where they keep, What company, at what expense;"
+    },
+    {
+      "role": 1,
+      "start": 41.0,
+      "end": 64.32,
+      "text": "and finding By this encompassment and drift of question That they do know my son, come you more nearer Than your particular demands will touch it: Take you, as 'twere, some distant knowledge of him; As thus, 'I know his father and his friends, And in part him: ' do you mark this, Reynaldo?"
+    },
+    {
+      "role": 2,
+      "start": 64.32,
+      "end": 66.71,
+      "text": "Ay, very well, my lord."
+    },
+    {
+      "role": 1,
+      "start": 66.71,
+      "end": 82.87,
+      "text": "'And in part him; but' you may say 'not well: But, if't be he I mean, he's very wild; Addicted so and so:' and there put on him What forgeries you please;"
+    },
+    {
+      "role": 1,
+      "start": 82.87,
+      "end": 97.83,
+      "text": "marry, none so rank As may dishonour him; take heed of that; But, sir, such wanton, wild and usual slips As are companions noted and most known To youth and liberty."
+    },
+    {
+      "role": 2,
+      "start": 97.83,
+      "end": 99.59,
+      "text": "As gaming, my lord."
+    },
+    {
+      "role": 1,
+      "start": 99.59,
+      "end": 108.91,
+      "text": "Ay, or drinking, fencing, swearing, quarrelling, Drabbing: you may go so far."
+    },
+    {
+      "role": 2,
+      "start": 108.91,
+      "end": 111.81,
+      "text": "My lord, that would dishonour him."
+    },
+    {
+      "role": 1,
+      "start": 111.81,
+      "end": 121.73,
+      "text": "'Faith, no; as you may season it in the charge You must not put another scandal on him, That he is open to incontinency;"
+    },
+    {
+      "role": 1,
+      "start": 121.73,
+      "end": 137.51,
+      "text": "That's not my meaning: but breathe his faults so quaintly That they may seem the taints of liberty, The flash and outbreak of a fiery mind, A savageness in unreclaimed blood, Of general assault."
+    },
+    {
+      "role": 2,
+      "start": 137.51,
+      "end": 139.57,
+      "text": "But, my good lord,--"
+    },
+    {
+      "role": 1,
+      "start": 139.57,
+      "end": 142.29,
+      "text": "Wherefore should you do this?"
+    },
+    {
+      "role": 2,
+      "start": 142.29,
+      "end": 145.17,
+      "text": "Ay, my lord, I would know that."
+    },
+    {
+      "role": 1,
+      "start": 145.17,
+      "end": 163.87,
+      "text": "Marry, sir, here's my drift; And I believe, it is a fetch of wit: You laying these slight sullies on my son, As 'twere a thing a little soil'd i' the working, Mark you, Your party in converse, him you would sound,"
+    },
+    {
+      "role": 1,
+      "start": 163.87,
+      "end": 184.57,
+      "text": "Having ever seen in the prenominate crimes The youth you breathe of guilty, be assured He closes with you in this consequence; 'Good sir,' or so, or 'friend,' or 'gentleman,' According to the phrase or the addition Of man and country."
+    },
+    {
+      "role": 2,
+      "start": 184.57,
+      "end": 186.3,
+      "text": "Very good, my lord."
+    },
+    {
+      "role": 1,
+      "start": 186.3,
+      "end": 198.71,
+      "text": "And then, sir, does he this--he does--what was I about to say? By the mass, I was about to say something: where did I leave?"
+    },
+    {
+      "role": 2,
+      "start": 198.71,
+      "end": 203.65,
+      "text": "At 'closes in the consequence,' at 'friend or so,' and 'gentleman.'"
+    },
+    {
+      "role": 1,
+      "start": 203.65,
+      "end": 219.43,
+      "text": "At 'closes in the consequence,' ay, marry; He closes thus: 'I know the gentleman; I saw him yesterday, or t' other day, Or then, or then; with such, or such;"
+    },
+    {
+      "role": 1,
+      "start": 219.43,
+      "end": 236.31,
+      "text": "and, as you say, There was a' gaming; there o'ertook in's rouse; There falling out at tennis:' or perchance, 'I saw him enter such a house of sale,' Videlicet, a brothel, or so forth."
+    },
+    {
+      "role": 1,
+      "start": 236.31,
+      "end": 261.71,
+      "text": "See you now; Your bait of falsehood takes this carp of truth: And thus do we of wisdom and of reach, With windlasses and with assays of bias, By indirections find directions out: So by my former lecture and advice, Shall you my son. You have me, have you not?"
+    },
+    {
+      "role": 2,
+      "start": 261.71,
+      "end": 263.47,
+      "text": "My lord, I have."
+    },
+    {
+      "role": 1,
+      "start": 263.47,
+      "end": 266.71,
+      "text": "God be wi' you; fare you well."
+    },
+    {
+      "role": 2,
+      "start": 266.71,
+      "end": 267.98,
+      "text": "Good my lord!"
+    },
+    {
+      "role": 1,
+      "start": 267.98,
+      "end": 271.15,
+      "text": "Observe his inclination in yourself."
+    },
+    {
+      "role": 2,
+      "start": 271.15,
+      "end": 272.89,
+      "text": "I shall, my lord."
+    },
+    {
+      "role": 1,
+      "start": 272.89,
+      "end": 275.29,
+      "text": "And let him ply his music."
+    },
+    {
+      "role": 2,
+      "start": 275.29,
+      "end": 276.69,
+      "text": "Well, my lord."
+    },
+    {
+      "role": 1,
+      "start": 276.69,
+      "end": 278.37,
+      "text": "Farewell!"
+    },
+    {
+      "role": 0,
+      "start": 278.37,
+      "end": 282.1,
+      "text": "Exit Reynaldo. Enter Ophelia."
+    },
+    {
+      "role": 1,
+      "start": 282.1,
+      "end": 285.95,
+      "text": "How now, Ophelia! what's the matter?"
+    },
+    {
+      "role": 3,
+      "start": 285.95,
+      "end": 290.39,
+      "text": "O, my lord, my lord, I have been so affrighted!"
+    },
+    {
+      "role": 1,
+      "start": 290.39,
+      "end": 293.58,
+      "text": "With what, i' the name of God?"
+    },
+    {
+      "role": 3,
+      "start": 293.58,
+      "end": 305.65,
+      "text": "My lord, as I was sewing in my closet, Lord Hamlet, with his doublet all unbraced; No hat upon his head; his stockings foul'd, Ungarter'd, and down-gyved to his ancle;"
+    },
+    {
+      "role": 3,
+      "start": 305.65,
+      "end": 317.26,
+      "text": "Pale as his shirt; his knees knocking each other; And with a look so piteous in purport As if he had been loosed out of hell To speak of horrors,--he comes before me."
+    },
+    {
+      "role": 1,
+      "start": 317.26,
+      "end": 320.33,
+      "text": "Mad for thy love?"
+    },
+    {
+      "role": 3,
+      "start": 320.33,
+      "end": 324.79,
+      "text": "My lord, I do not know; But truly, I do fear it."
+    },
+    {
+      "role": 1,
+      "start": 324.79,
+      "end": 326.74,
+      "text": "What said he?"
+    },
+    {
+      "role": 3,
+      "start": 326.74,
+      "end": 339.71,
+      "text": "He took me by the wrist and held me hard; Then goes he to the length of all his arm; And, with his other hand thus o'er his brow, He falls to such perusal of my face As he would draw it."
+    },
+    {
+      "role": 3,
+      "start": 339.71,
+      "end": 357.21,
+      "text": "Long stay'd he so; At last, a little shaking of mine arm And thrice his head thus waving up and down, He raised a sigh so piteous and profound As it did seem to shatter all his bulk And end his being: that done, he lets me go:"
+    },
+    {
+      "role": 3,
+      "start": 357.21,
+      "end": 370.33,
+      "text": "And, with his head over his shoulder turn'd, He seem'd to find his way without his eyes; For out o' doors he went without their helps, And, to the last, bended their light on me."
+    },
+    {
+      "role": 1,
+      "start": 370.33,
+      "end": 395.83,
+      "text": "Come, go with me: I will go seek the king. This is the very ecstasy of love, Whose violent property fordoes itself And leads the will to desperate undertakings As oft as any passion under heaven That does afflict our natures. I am sorry. What, have you given him any hard words of late?"
+    },
+    {
+      "role": 3,
+      "start": 395.83,
+      "end": 403.29,
+      "text": "No, my good lord, but, as you did command, I did repel his fetters and denied His access to me."
+    },
+    {
+      "role": 1,
+      "start": 403.29,
+      "end": 418.65,
+      "text": "That hath made him mad. I am sorry that with better heed and judgment I had not quoted him: I fear'd he did but trifle, And meant to wreck thee; but, beshrew my jealousy!"
+    },
+    {
+      "role": 1,
+      "start": 418.65,
+      "end": 440.21,
+      "text": "By heaven, it is as proper to our age To cast beyond ourselves in our opinions As it is common for the younger sort To lack discretion. Come, go we to the king: This must be known; which, being kept close, might move More grief to hide than hate to utter love."
+    },
+    {
+      "role": 0,
+      "start": 440.21,
+      "end": 441.71,
+      "text": "Exeunt."
+    }
+  ]
+}

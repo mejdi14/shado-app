@@ -1,0 +1,919 @@
+{
+  "id": "hamlet-5-1",
+  "title": "The Gravediggers",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "First Clown",
+    "Second Clown",
+    "Hamlet",
+    "Horatio",
+    "Laertes",
+    "First Priest",
+    "Gertrude",
+    "Claudius",
+    "All"
+  ],
+  "readers": [
+    "Cynthia Moyer",
+    "Alan Mapstone",
+    "Elizabeth Klett",
+    "Arielle Lipshaw",
+    "Robert Hoffman",
+    "Nathanial W.C. Higgins",
+    "Wupperhippo",
+    "Amy Gramour",
+    "Elizabeth Klett",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:21.44–00:17:00.38",
+  "textURL": "https://shakespeare.mit.edu/hamlet/full.html",
+  "duration": 998.94,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.15,
+      "text": "A churchyard. Enter two Clowns, with spades, &c."
+    },
+    {
+      "role": 1,
+      "start": 7.15,
+      "end": 13.06,
+      "text": "Is she to be buried in Christian burial that wilfully seeks her own salvation?"
+    },
+    {
+      "role": 2,
+      "start": 13.06,
+      "end": 22.15,
+      "text": "I tell thee she is: and therefore make her grave straight: the crowner hath sat on her, and finds it Christian burial."
+    },
+    {
+      "role": 1,
+      "start": 22.15,
+      "end": 26.62,
+      "text": "How can that be, unless she drowned herself in her own defence?"
+    },
+    {
+      "role": 2,
+      "start": 26.62,
+      "end": 29.52,
+      "text": "Why, 'tis found so."
+    },
+    {
+      "role": 1,
+      "start": 29.52,
+      "end": 47.94,
+      "text": "It must be 'se offendendo;' it cannot be else. For here lies the point: if I drown myself wittingly, it argues an act: and an act hath three branches: it is, to act, to do, to perform: argal, she drowned herself wittingly."
+    },
+    {
+      "role": 2,
+      "start": 47.94,
+      "end": 51.38,
+      "text": "Nay, but hear you, goodman delver,--"
+    },
+    {
+      "role": 1,
+      "start": 51.38,
+      "end": 66.56,
+      "text": "Give me leave. Here lies the water; good: here stands the man; good; if the man go to this water, and drown himself, it is, will he, nill he, he goes,--mark you that;"
+    },
+    {
+      "role": 1,
+      "start": 66.56,
+      "end": 77.66,
+      "text": "but if the water come to him and drown him, he drowns not himself: argal, he that is not guilty of his own death shortens not his own life."
+    },
+    {
+      "role": 2,
+      "start": 77.66,
+      "end": 79.79,
+      "text": "But is this law?"
+    },
+    {
+      "role": 1,
+      "start": 79.79,
+      "end": 83.49,
+      "text": "Ay, marry, is't; crowner's quest law."
+    },
+    {
+      "role": 2,
+      "start": 83.49,
+      "end": 90.61,
+      "text": "Will you ha' the truth on't? If this had not been a gentlewoman, she should have been buried out o' Christian burial."
+    },
+    {
+      "role": 1,
+      "start": 90.61,
+      "end": 109.57,
+      "text": "Why, there thou say'st: and the more pity that great folk should have countenance in this world to drown or hang themselves, more than their even Christian. Come, my spade. There is no ancient gentleman but gardeners, ditchers, and grave-makers: they hold up Adam's profession."
+    },
+    {
+      "role": 2,
+      "start": 109.57,
+      "end": 111.08,
+      "text": "Was he a gentleman?"
+    },
+    {
+      "role": 1,
+      "start": 111.08,
+      "end": 114.15,
+      "text": "He was the first that ever bore arms."
+    },
+    {
+      "role": 2,
+      "start": 114.15,
+      "end": 115.56,
+      "text": "Why, he had none."
+    },
+    {
+      "role": 1,
+      "start": 115.56,
+      "end": 132.02,
+      "text": "What, art a heathen? How dost thou understand the Scripture? The Scripture says 'Adam digged:' could he dig without arms? I'll put another question to thee: if thou answerest me not to the purpose, confess thyself--"
+    },
+    {
+      "role": 2,
+      "start": 132.02,
+      "end": 133.88,
+      "text": "Go to."
+    },
+    {
+      "role": 1,
+      "start": 133.88,
+      "end": 140.07,
+      "text": "What is he that builds stronger than either the mason, the shipwright, or the carpenter?"
+    },
+    {
+      "role": 2,
+      "start": 140.07,
+      "end": 146.18,
+      "text": "The gallows-maker; for that frame outlives a thousand tenants."
+    },
+    {
+      "role": 1,
+      "start": 146.18,
+      "end": 163.9,
+      "text": "I like thy wit well, in good faith: the gallows does well; but how does it well? it does well to those that do in: now thou dost ill to say the gallows is built stronger than the church: argal, the gallows may do well to thee. To't again, come."
+    },
+    {
+      "role": 2,
+      "start": 163.9,
+      "end": 168.17,
+      "text": "'Who builds stronger than a mason, a shipwright, or a carpenter?'"
+    },
+    {
+      "role": 1,
+      "start": 168.17,
+      "end": 170.5,
+      "text": "Ay, tell me that, and unyoke."
+    },
+    {
+      "role": 2,
+      "start": 170.5,
+      "end": 172.62,
+      "text": "Marry, now I can tell."
+    },
+    {
+      "role": 1,
+      "start": 172.62,
+      "end": 174.45,
+      "text": "To't."
+    },
+    {
+      "role": 2,
+      "start": 174.45,
+      "end": 176.63,
+      "text": "Mass, I cannot tell."
+    },
+    {
+      "role": 0,
+      "start": 176.63,
+      "end": 181.42,
+      "text": "Enter Hamlet and Horatio, at a distance."
+    },
+    {
+      "role": 1,
+      "start": 181.42,
+      "end": 199.02,
+      "text": "Cudgel thy brains no more about it, for your dull ass will not mend his pace with beating; and, when you are asked this question next, say 'a grave-maker: 'the houses that he makes last till doomsday. Go, get thee to Yaughan: fetch me a stoup of liquor."
+    },
+    {
+      "role": 0,
+      "start": 199.02,
+      "end": 203.9,
+      "text": "Exit Second Clown. He digs and sings."
+    },
+    {
+      "role": 1,
+      "start": 203.9,
+      "end": 227.0,
+      "text": "In youth, when I did love, did love, Methought it was very sweet, To contract, O, the time, for, ah, my behove, O, methought, there was nothing meet."
+    },
+    {
+      "role": 3,
+      "start": 227.0,
+      "end": 231.79,
+      "text": "Has this fellow no feeling of his business, that he sings at grave-making?"
+    },
+    {
+      "role": 4,
+      "start": 231.79,
+      "end": 235.36,
+      "text": "Custom hath made it in him a property of easiness."
+    },
+    {
+      "role": 3,
+      "start": 235.36,
+      "end": 240.32,
+      "text": "'Tis e'en so: the hand of little employment hath the daintier sense."
+    },
+    {
+      "role": 0,
+      "start": 240.32,
+      "end": 240.32,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 240.32,
+      "end": 259.62,
+      "text": "But age, with his stealing steps, Hath claw'd me in his clutch, And hath shipped me intil the land, As if I had never been such."
+    },
+    {
+      "role": 0,
+      "start": 259.62,
+      "end": 261.83,
+      "text": "Throws up a skull."
+    },
+    {
+      "role": 3,
+      "start": 261.83,
+      "end": 278.29,
+      "text": "That skull had a tongue in it, and could sing once: how the knave jowls it to the ground, as if it were Cain's jaw-bone, that did the first murder! It might be the pate of a politician, which this ass now o'er-reaches; one that would circumvent God, might it not?"
+    },
+    {
+      "role": 4,
+      "start": 278.29,
+      "end": 279.89,
+      "text": "It might, my lord."
+    },
+    {
+      "role": 3,
+      "start": 279.89,
+      "end": 291.81,
+      "text": "Or of a courtier; which could say 'Good morrow, sweet lord! How dost thou, good lord?' This might be my lord such-a-one, that praised my lord such-a-one's horse, when he meant to beg it; might it not?"
+    },
+    {
+      "role": 4,
+      "start": 291.81,
+      "end": 293.17,
+      "text": "Ay, my lord."
+    },
+    {
+      "role": 3,
+      "start": 293.17,
+      "end": 311.4,
+      "text": "Why, e'en so: and now my Lady Worm's; chapless, and knocked about the mazzard with a sexton's spade: here's fine revolution, an we had the trick to see't. Did these bones cost no more the breeding, but to play at loggats with 'em? mine ache to think on't."
+    },
+    {
+      "role": 0,
+      "start": 311.4,
+      "end": 311.4,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 311.4,
+      "end": 331.46,
+      "text": "A pick-axe, and a spade, a spade, For and a shrouding sheet: O, a pit of clay for to be made For such a guest is meet."
+    },
+    {
+      "role": 0,
+      "start": 331.46,
+      "end": 334.13,
+      "text": "Throws up another skull."
+    },
+    {
+      "role": 3,
+      "start": 334.13,
+      "end": 352.52,
+      "text": "There's another: why may not that be the skull of a lawyer? Where be his quiddities now, his quillets, his cases, his tenures, and his tricks? why does he suffer this rude knave now to knock him about the sconce with a dirty shovel, and will not tell him of his action of battery?"
+    },
+    {
+      "role": 3,
+      "start": 352.52,
+      "end": 370.5,
+      "text": "Hum! This fellow might be in's time a great buyer of land, with his statutes, his recognizances, his fines, his double vouchers, his recoveries: is this the fine of his fines, and the recovery of his recoveries, to have his fine pate full of fine dirt?"
+    },
+    {
+      "role": 3,
+      "start": 370.5,
+      "end": 385.74,
+      "text": "will his vouchers vouch him no more of his purchases, and double ones too, than the length and breadth of a pair of indentures? The very conveyances of his lands will hardly lie in this box; and must the inheritor himself have no more, ha?"
+    },
+    {
+      "role": 4,
+      "start": 385.74,
+      "end": 387.88,
+      "text": "Not a jot more, my lord."
+    },
+    {
+      "role": 3,
+      "start": 387.88,
+      "end": 390.51,
+      "text": "Is not parchment made of sheepskins?"
+    },
+    {
+      "role": 4,
+      "start": 390.51,
+      "end": 393.43,
+      "text": "Ay, my lord, and of calf-skins too."
+    },
+    {
+      "role": 3,
+      "start": 393.43,
+      "end": 401.46,
+      "text": "They are sheep and calves which seek out assurance in that. I will speak to this fellow. Whose grave's this, sirrah?"
+    },
+    {
+      "role": 1,
+      "start": 401.46,
+      "end": 402.73,
+      "text": "Mine, sir."
+    },
+    {
+      "role": 0,
+      "start": 402.73,
+      "end": 402.73,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 402.73,
+      "end": 412.53,
+      "text": "O, a pit of clay for to be made For such a guest is meet."
+    },
+    {
+      "role": 3,
+      "start": 412.53,
+      "end": 415.5,
+      "text": "I think it be thine, indeed; for thou liest in't."
+    },
+    {
+      "role": 1,
+      "start": 415.5,
+      "end": 422.34,
+      "text": "You lie out on't, sir, and therefore it is not yours: for my part, I do not lie in't, and yet it is mine."
+    },
+    {
+      "role": 3,
+      "start": 422.34,
+      "end": 429.86,
+      "text": "'Thou dost lie in't, to be in't and say it is thine: 'tis for the dead, not for the quick; therefore thou liest."
+    },
+    {
+      "role": 1,
+      "start": 429.86,
+      "end": 433.32,
+      "text": "'Tis a quick lie, sir; 'twill away gain, from me to you."
+    },
+    {
+      "role": 3,
+      "start": 433.32,
+      "end": 435.36,
+      "text": "What man dost thou dig it for?"
+    },
+    {
+      "role": 1,
+      "start": 435.36,
+      "end": 436.98,
+      "text": "For no man, sir."
+    },
+    {
+      "role": 3,
+      "start": 436.98,
+      "end": 438.78,
+      "text": "What woman, then?"
+    },
+    {
+      "role": 1,
+      "start": 438.78,
+      "end": 440.34,
+      "text": "For none, neither."
+    },
+    {
+      "role": 3,
+      "start": 440.34,
+      "end": 442.61,
+      "text": "Who is to be buried in't?"
+    },
+    {
+      "role": 1,
+      "start": 442.61,
+      "end": 446.7,
+      "text": "One that was a woman, sir; but, rest her soul, she's dead."
+    },
+    {
+      "role": 3,
+      "start": 446.7,
+      "end": 457.84,
+      "text": "How absolute the knave is! we must speak by the card, or equivocation will undo us. By the Lord, Horatio, these three years I have taken a note of it;"
+    },
+    {
+      "role": 3,
+      "start": 457.84,
+      "end": 468.2,
+      "text": "the age is grown so picked that the toe of the peasant comes so near the heel of the courtier, he gaffs his kibe. How long hast thou been a grave-maker?"
+    },
+    {
+      "role": 1,
+      "start": 468.2,
+      "end": 474.56,
+      "text": "Of all the days i' the year, I came to't that day that our last king Hamlet overcame Fortinbras."
+    },
+    {
+      "role": 3,
+      "start": 474.56,
+      "end": 476.24,
+      "text": "How long is that since?"
+    },
+    {
+      "role": 1,
+      "start": 476.24,
+      "end": 486.01,
+      "text": "Cannot you tell that? every fool can tell that: it was the very day that young Hamlet was born; he that is mad, and sent into England."
+    },
+    {
+      "role": 3,
+      "start": 486.01,
+      "end": 489.27,
+      "text": "Ay, marry, why was he sent into England?"
+    },
+    {
+      "role": 1,
+      "start": 489.27,
+      "end": 496.8,
+      "text": "Why, because he was mad: he shall recover his wits there; or, if he do not, it's no great matter there."
+    },
+    {
+      "role": 3,
+      "start": 496.8,
+      "end": 497.76,
+      "text": "Why?"
+    },
+    {
+      "role": 1,
+      "start": 497.76,
+      "end": 501.7,
+      "text": "'Twill, a not be seen in him there; there the men are as mad as he."
+    },
+    {
+      "role": 3,
+      "start": 501.7,
+      "end": 503.23,
+      "text": "How came he mad?"
+    },
+    {
+      "role": 1,
+      "start": 503.23,
+      "end": 505.78,
+      "text": "Very strangely, they say."
+    },
+    {
+      "role": 3,
+      "start": 505.78,
+      "end": 507.48,
+      "text": "How strangely?"
+    },
+    {
+      "role": 1,
+      "start": 507.48,
+      "end": 510.23,
+      "text": "Faith, e'en with losing his wits."
+    },
+    {
+      "role": 3,
+      "start": 510.23,
+      "end": 511.92,
+      "text": "Upon what ground?"
+    },
+    {
+      "role": 1,
+      "start": 511.92,
+      "end": 519.16,
+      "text": "Why, here in Denmark: I have been sexton here, man and boy, thirty years."
+    },
+    {
+      "role": 3,
+      "start": 519.16,
+      "end": 522.47,
+      "text": "How long will a man lie i' the earth ere he rot?"
+    },
+    {
+      "role": 1,
+      "start": 522.47,
+      "end": 540.32,
+      "text": "I' faith, if he be not rotten before he die--as we have many pocky corses now-a-days, that will scarce hold the laying in--he will last you some eight year or nine year: a tanner will last you nine year."
+    },
+    {
+      "role": 3,
+      "start": 540.32,
+      "end": 542.22,
+      "text": "Why he more than another?"
+    },
+    {
+      "role": 1,
+      "start": 542.22,
+      "end": 561.7,
+      "text": "Why, sir, his hide is so tanned with his trade, that he will keep out water a great while; and your water is a sore decayer of your whoreson dead body. Here's a skull now; this skull has lain in the earth three and twenty years."
+    },
+    {
+      "role": 3,
+      "start": 561.7,
+      "end": 563.14,
+      "text": "Whose was it?"
+    },
+    {
+      "role": 1,
+      "start": 563.14,
+      "end": 568.14,
+      "text": "A whoreson mad fellow's it was: whose do you think it was?"
+    },
+    {
+      "role": 3,
+      "start": 568.14,
+      "end": 570.66,
+      "text": "Nay, I know not."
+    },
+    {
+      "role": 1,
+      "start": 570.66,
+      "end": 583.8,
+      "text": "A pestilence on him for a mad rogue! a' poured a flagon of Rhenish on my head once. This same skull, sir, was Yorick's skull, the king's jester."
+    },
+    {
+      "role": 3,
+      "start": 583.8,
+      "end": 584.74,
+      "text": "This?"
+    },
+    {
+      "role": 1,
+      "start": 584.74,
+      "end": 585.96,
+      "text": "E'en that."
+    },
+    {
+      "role": 3,
+      "start": 585.96,
+      "end": 587.22,
+      "text": "Let me see."
+    },
+    {
+      "role": 0,
+      "start": 587.22,
+      "end": 589.09,
+      "text": "Takes the skull."
+    },
+    {
+      "role": 3,
+      "start": 589.09,
+      "end": 609.0,
+      "text": "Alas, poor Yorick! I knew him, Horatio: a fellow of infinite jest, of most excellent fancy: he hath borne me on his back a thousand times; and now, how abhorred in my imagination it is! my gorge rims at it."
+    },
+    {
+      "role": 3,
+      "start": 609.0,
+      "end": 627.7,
+      "text": "Here hung those lips that I have kissed I know not how oft. Where be your gibes now? your gambols? your songs? your flashes of merriment, that were wont to set the table on a roar? Not one now, to mock your own grinning? quite chap-fallen?"
+    },
+    {
+      "role": 3,
+      "start": 627.7,
+      "end": 643.5,
+      "text": "Now get you to my lady's chamber, and tell her, let her paint an inch thick, to this favour she must come; make her laugh at that. Prithee, Horatio, tell me one thing."
+    },
+    {
+      "role": 4,
+      "start": 643.5,
+      "end": 645.22,
+      "text": "What's that, my lord?"
+    },
+    {
+      "role": 3,
+      "start": 645.22,
+      "end": 648.72,
+      "text": "Dost thou think Alexander looked o' this fashion i' the earth?"
+    },
+    {
+      "role": 4,
+      "start": 648.72,
+      "end": 650.17,
+      "text": "E'en so."
+    },
+    {
+      "role": 3,
+      "start": 650.17,
+      "end": 652.04,
+      "text": "And smelt so? pah!"
+    },
+    {
+      "role": 0,
+      "start": 652.04,
+      "end": 654.1,
+      "text": "Puts down the skull."
+    },
+    {
+      "role": 4,
+      "start": 654.1,
+      "end": 656.06,
+      "text": "E'en so, my lord."
+    },
+    {
+      "role": 3,
+      "start": 656.06,
+      "end": 665.3,
+      "text": "To what base uses we may return, Horatio! Why may not imagination trace the noble dust of Alexander, till he find it stopping a bung-hole?"
+    },
+    {
+      "role": 4,
+      "start": 665.3,
+      "end": 668.72,
+      "text": "'Twere to consider too curiously, to consider so."
+    },
+    {
+      "role": 3,
+      "start": 668.72,
+      "end": 688.64,
+      "text": "No, faith, not a jot; but to follow him thither with modesty enough, and likelihood to lead it: as thus: Alexander died, Alexander was buried, Alexander returneth into dust; the dust is earth; of earth we make loam; and why of that loam, whereto he was converted, might they not stop a beer-barrel?"
+    },
+    {
+      "role": 3,
+      "start": 688.64,
+      "end": 705.98,
+      "text": "Imperious Caesar, dead and turn'd to clay, Might stop a hole to keep the wind away: O, that that earth, which kept the world in awe, Should patch a wall to expel the winter flaw! But soft! but soft! aside: here comes the king."
+    },
+    {
+      "role": 0,
+      "start": 705.98,
+      "end": 720.02,
+      "text": "Enter Priest, &c. in procession; the Corpse of Ophelia, Laertes and Mourners following; King Claudius, Queen Gertrude, their trains, &c."
+    },
+    {
+      "role": 3,
+      "start": 720.02,
+      "end": 734.5,
+      "text": "The queen, the courtiers: who is this they follow? And with such maimed rites? This doth betoken The corse they follow did with desperate hand Fordo its own life: 'twas of some estate. Couch we awhile, and mark."
+    },
+    {
+      "role": 0,
+      "start": 734.5,
+      "end": 736.84,
+      "text": "Retiring with Horatio."
+    },
+    {
+      "role": 5,
+      "start": 736.84,
+      "end": 738.64,
+      "text": "What ceremony else?"
+    },
+    {
+      "role": 3,
+      "start": 738.64,
+      "end": 741.5,
+      "text": "That is Laertes, A very noble youth: mark."
+    },
+    {
+      "role": 5,
+      "start": 741.5,
+      "end": 743.62,
+      "text": "What ceremony else?"
+    },
+    {
+      "role": 6,
+      "start": 743.62,
+      "end": 761.67,
+      "text": "Her obsequies have been as far enlarged As we have warrantise: her death was doubtful; And, but that great command o'ersways the order, She should in ground unsanctified have lodged Till the last trumpet:"
+    },
+    {
+      "role": 6,
+      "start": 761.67,
+      "end": 777.4,
+      "text": "for charitable prayers, Shards, flints and pebbles should be thrown on her; Yet here she is allow'd her virgin crants, Her maiden strewments and the bringing home Of bell and burial."
+    },
+    {
+      "role": 5,
+      "start": 777.4,
+      "end": 779.3,
+      "text": "Must there no more be done?"
+    },
+    {
+      "role": 6,
+      "start": 779.3,
+      "end": 790.38,
+      "text": "No more be done: We should profane the service of the dead To sing a requiem and such rest to her As to peace-parted souls."
+    },
+    {
+      "role": 5,
+      "start": 790.38,
+      "end": 803.32,
+      "text": "Lay her i' the earth: And from her fair and unpolluted flesh May violets spring! I tell thee, churlish priest, A ministering angel shall my sister be, When thou liest howling."
+    },
+    {
+      "role": 3,
+      "start": 803.32,
+      "end": 805.92,
+      "text": "What, the fair Ophelia!"
+    },
+    {
+      "role": 7,
+      "start": 805.92,
+      "end": 809.59,
+      "text": "Sweets to the sweet: farewell!"
+    },
+    {
+      "role": 0,
+      "start": 809.59,
+      "end": 811.62,
+      "text": "Scattering flowers."
+    },
+    {
+      "role": 7,
+      "start": 811.62,
+      "end": 821.72,
+      "text": "I hoped thou shouldst have been my Hamlet's wife; I thought thy bride-bed to have deck'd, sweet maid, And not have strew'd thy grave."
+    },
+    {
+      "role": 5,
+      "start": 821.72,
+      "end": 835.8,
+      "text": "O, treble woe Fall ten times treble on that cursed head, Whose wicked deed thy most ingenious sense Deprived thee of! Hold off the earth awhile, Till I have caught her once more in mine arms:"
+    },
+    {
+      "role": 0,
+      "start": 835.8,
+      "end": 837.94,
+      "text": "Leaps into the grave."
+    },
+    {
+      "role": 5,
+      "start": 837.94,
+      "end": 847.17,
+      "text": "Now pile your dust upon the quick and dead, Till of this flat a mountain you have made, To o'ertop old Pelion, or the skyish head Of blue Olympus."
+    },
+    {
+      "role": 0,
+      "start": 847.17,
+      "end": 847.17,
+      "text": "Advancing."
+    },
+    {
+      "role": 3,
+      "start": 847.17,
+      "end": 860.6,
+      "text": "What is he whose grief Bears such an emphasis? whose phrase of sorrow Conjures the wandering stars, and makes them stand Like wonder-wounded hearers? This is I, Hamlet the Dane."
+    },
+    {
+      "role": 0,
+      "start": 860.6,
+      "end": 862.68,
+      "text": "Leaps into the grave."
+    },
+    {
+      "role": 5,
+      "start": 862.68,
+      "end": 864.86,
+      "text": "The devil take thy soul!"
+    },
+    {
+      "role": 0,
+      "start": 864.86,
+      "end": 866.58,
+      "text": "Grappling with him."
+    },
+    {
+      "role": 3,
+      "start": 866.58,
+      "end": 878.72,
+      "text": "Thou pray'st not well. I prithee, take thy fingers from my throat; For, though I am not splenitive and rash, Yet have I something in me dangerous, Which let thy wiseness fear: hold off thy hand."
+    },
+    {
+      "role": 8,
+      "start": 878.72,
+      "end": 880.38,
+      "text": "Pluck them asunder."
+    },
+    {
+      "role": 7,
+      "start": 880.38,
+      "end": 882.04,
+      "text": "Hamlet, Hamlet!"
+    },
+    {
+      "role": 9,
+      "start": 882.04,
+      "end": 883.27,
+      "text": "Gentlemen,--"
+    },
+    {
+      "role": 4,
+      "start": 883.27,
+      "end": 885.4,
+      "text": "Good my lord, be quiet."
+    },
+    {
+      "role": 0,
+      "start": 885.4,
+      "end": 889.46,
+      "text": "The Attendants part them, and they come out of the grave."
+    },
+    {
+      "role": 3,
+      "start": 889.46,
+      "end": 894.2,
+      "text": "Why I will fight with him upon this theme Until my eyelids will no longer wag."
+    },
+    {
+      "role": 7,
+      "start": 894.2,
+      "end": 896.84,
+      "text": "O my son, what theme?"
+    },
+    {
+      "role": 3,
+      "start": 896.84,
+      "end": 906.03,
+      "text": "I loved Ophelia: forty thousand brothers Could not, with all their quantity of love, Make up my sum. What wilt thou do for her?"
+    },
+    {
+      "role": 8,
+      "start": 906.03,
+      "end": 908.52,
+      "text": "O, he is mad, Laertes."
+    },
+    {
+      "role": 7,
+      "start": 908.52,
+      "end": 911.44,
+      "text": "For love of God, forbear him."
+    },
+    {
+      "role": 3,
+      "start": 911.44,
+      "end": 926.72,
+      "text": "'Swounds, show me what thou'lt do: Woo't weep? woo't fight? woo't fast? woo't tear thyself? Woo't drink up eisel? eat a crocodile? I'll do't. Dost thou come here to whine? To outface me with leaping in her grave?"
+    },
+    {
+      "role": 3,
+      "start": 926.72,
+      "end": 942.8,
+      "text": "Be buried quick with her, and so will I: And, if thou prate of mountains, let them throw Millions of acres on us, till our ground, Singeing his pate against the burning zone, Make Ossa like a wart! Nay, an thou'lt mouth, I'll rant as well as thou."
+    },
+    {
+      "role": 7,
+      "start": 942.8,
+      "end": 956.88,
+      "text": "This is mere madness: And thus awhile the fit will work on him; Anon, as patient as the female dove, When that her golden couplets are disclosed, His silence will sit drooping."
+    },
+    {
+      "role": 3,
+      "start": 956.88,
+      "end": 972.46,
+      "text": "Hear you, sir; What is the reason that you use me thus? I loved you ever: but it is no matter; Let Hercules himself do what he may, The cat will mew and dog will have his day."
+    },
+    {
+      "role": 0,
+      "start": 972.46,
+      "end": 973.48,
+      "text": "Exit."
+    },
+    {
+      "role": 8,
+      "start": 973.48,
+      "end": 975.92,
+      "text": "I pray you, good Horatio, wait upon him."
+    },
+    {
+      "role": 0,
+      "start": 975.92,
+      "end": 979.66,
+      "text": "Exit Horatio. To Laertes."
+    },
+    {
+      "role": 8,
+      "start": 979.66,
+      "end": 997.5,
+      "text": "Strengthen your patience in our last night's speech; We'll put the matter to the present push. Good Gertrude, set some watch over your son. This grave shall have a living monument: An hour of quiet shortly shall we see; Till then, in patience our proceeding be."
+    },
+    {
+      "role": 0,
+      "start": 997.5,
+      "end": 998.94,
+      "text": "Exeunt."
+    }
+  ]
+}
