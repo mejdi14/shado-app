@@ -1,0 +1,105 @@
+{
+  "id": "windermere",
+  "title": "Elaborate Compliments",
+  "play": "Lady Windermere’s Fan",
+  "author": "Oscar Wilde",
+  "act": "Act I",
+  "roles": [
+    "Lady Windermere",
+    "Lord Darlington"
+  ],
+  "readers": [
+    "Kristin Hughes",
+    "Simon Taylor"
+  ],
+  "sourceURL": "https://librivox.org/lady-windermeres-fan-by-oscar-wilde/",
+  "sourceRange": "03:44.76–03:54.62, 04:15.18–04:25.40, 04:28.84–04:38.56, 04:39.96–04:58.15, 05:00.38–05:48.14",
+  "textURL": "https://www.gutenberg.org/ebooks/790",
+  "duration": 95.75,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.58,
+      "text": "Lord Darlington, you annoyed me last night at the Foreign Office. I am afraid you are going to annoy me again."
+    },
+    {
+      "role": 1,
+      "start": 7.58,
+      "end": 9.86,
+      "text": "I, Lady Windermere?"
+    },
+    {
+      "role": 1,
+      "start": 9.86,
+      "end": 14.78,
+      "text": "I am quite miserable, Lady Windermere. You must tell me what I did."
+    },
+    {
+      "role": 0,
+      "start": 14.78,
+      "end": 20.08,
+      "text": "Well, you kept paying me elaborate compliments the whole evening."
+    },
+    {
+      "role": 1,
+      "start": 20.08,
+      "end": 29.8,
+      "text": "Ah, nowadays we are all of us so hard up that the only pleasant things to pay are compliments. They’re the only things we can pay."
+    },
+    {
+      "role": 0,
+      "start": 29.8,
+      "end": 35.56,
+      "text": "No, I am talking very seriously. You mustn’t laugh, I am quite serious."
+    },
+    {
+      "role": 0,
+      "start": 35.56,
+      "end": 45.41,
+      "text": "I don’t like compliments, and I don’t see why a man should think he is pleasing a woman enormously when he says to her a whole heap of things that he doesn’t mean."
+    },
+    {
+      "role": 1,
+      "start": 45.41,
+      "end": 47.99,
+      "text": "Ah, but I did mean them."
+    },
+    {
+      "role": 0,
+      "start": 47.99,
+      "end": 55.79,
+      "text": "I hope not. I should be sorry to have to quarrel with you, Lord Darlington. I like you very much, you know that."
+    },
+    {
+      "role": 0,
+      "start": 55.79,
+      "end": 66.17,
+      "text": "But I shouldn’t like you at all if I thought you were what most other men are. Believe me, you are better than most other men, and I sometimes think you pretend to be worse."
+    },
+    {
+      "role": 1,
+      "start": 66.17,
+      "end": 69.55,
+      "text": "We all have our little vanities, Lady Windermere."
+    },
+    {
+      "role": 0,
+      "start": 69.55,
+      "end": 71.63,
+      "text": "Why do you make that your special one?"
+    },
+    {
+      "role": 1,
+      "start": 71.63,
+      "end": 81.59,
+      "text": "Oh, nowadays so many conceited people go about society pretending to be good that I think it shows rather a sweet and modest disposition to pretend to be bad."
+    },
+    {
+      "role": 1,
+      "start": 81.59,
+      "end": 95.75,
+      "text": "Besides, there is this to be said. If you pretend to be good, the world takes you very seriously. If you pretend to be bad, it doesn’t. Such is the astounding stupidity of optimism."
+    }
+  ]
+}
