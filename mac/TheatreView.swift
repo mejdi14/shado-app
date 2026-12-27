@@ -25,6 +25,7 @@ private struct TheatreStage: View {
     @Environment(\.isEnabled) private var isEnabled
     @StateObject private var rehearsal: TheatreRehearsal
     @State private var credits = false
+    @State private var showingPoster = false
     private let backLabel: String
     private let back: () -> Void
     private var scene: TheatreScene { rehearsal.scene }
@@ -40,7 +41,7 @@ private struct TheatreStage: View {
         GeometryReader { space in
             let compact = space.size.height < 720
             VStack(spacing: compact ? 14 : 22) {
-                header.fixedSize(horizontal: false, vertical: true)
+                header(stageHeight: space.size.height).fixedSize(horizontal: false, vertical: true)
                 TheatreArtwork(scene: scene, image: rehearsal.artwork)
                     .frame(minHeight: 108, maxHeight: space.size.height * 0.51)
                     .layoutPriority(-1)
@@ -80,7 +81,7 @@ private struct TheatreStage: View {
         }
     }
 
-    private var header: some View {
+    private func header(stageHeight: CGFloat) -> some View {
         HStack(spacing: 12) {
             Button {
                 rehearsal.leave()
@@ -99,6 +100,29 @@ private struct TheatreStage: View {
                 Text(scene.title).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
             }
             Spacer(minLength: 4)
+            if scene.isCafe, let artwork = rehearsal.artwork {
+                Button {
+                    rehearsal.interrupt()
+                    showingPoster = true
+                } label: {
+                    Label("View poster", systemImage: "photo")
+                }
+                .buttonStyle(PillStyle())
+                .disabled(rehearsal.locked)
+                .sheet(isPresented: $showingPoster) {
+                    let height = min(stageHeight - 144, artwork.size.height)
+                    VStack(spacing: 16) {
+                        Image(nsImage: artwork).resizable().interpolation(.high).scaledToFit()
+                            .frame(width: height * artwork.size.width / artwork.size.height, height: height)
+                            .accessibilityLabel("Scenes of Café Life poster. A dog and five people, including a seated newspaper reader, drawn in ink and watercolor.")
+                        Button("Done") { showingPoster = false }
+                            .buttonStyle(PillStyle(primary: true))
+                            .keyboardShortcut(.cancelAction)
+                    }
+                    .padding(20)
+                    .background(Color.surface)
+                }
+            }
             Menu {
                 Button("Listen to full cast") { rehearsal.choose(nil) }
                 Divider()
@@ -330,11 +354,16 @@ private struct TheatreCredits: View {
                     }
                 }
                 Divider()
-                Text("LibriVox recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
-                Text(verbatim: scene.sourceRange)
-                Text(verbatim: scene.sourceURL).foregroundStyle(.secondary)
-                Text("Play text").fontWeight(.semibold)
-                Text(verbatim: scene.textURL).foregroundStyle(.secondary)
+                if scene.isCafe {
+                    Text("Synthetic voices · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
+                    Text("Artwork supplied with the play.")
+                } else {
+                    Text("LibriVox recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
+                    Text(verbatim: scene.sourceRange)
+                    Text(verbatim: scene.sourceURL).foregroundStyle(.secondary)
+                    Text("Play text").fontWeight(.semibold)
+                    Text(verbatim: scene.textURL).foregroundStyle(.secondary)
+                }
             }
             .font(.system(size: 13))
             .fixedSize(horizontal: false, vertical: true)

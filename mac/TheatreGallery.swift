@@ -18,6 +18,7 @@ struct TheatreScene: Decodable, Identifiable {
     }
 
     var audioURL: URL? { Self.resource("audio", "mp3", in: id) }
+    var isCafe: Bool { id == "cafe" }
 
     static func load(_ id: String) -> TheatreScene? {
         guard let url = resource("scene", "json", in: id),
@@ -72,7 +73,15 @@ struct TheatreArtwork: View {
 
     var body: some View {
         Group {
-            if let image {
+            if let image, scene?.isCafe == true {
+                // The middle 341 rows of the 736 × 1097 poster sit between the title and caption.
+                Color.clear.aspectRatio(736.0 / 341, contentMode: .fit)
+                    .overlay {
+                        Image(nsImage: image).resizable().interpolation(.high).scaledToFill()
+                    }
+                    .clipped()
+                    .accessibilityHidden(true)
+            } else if let image {
                 Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
                     .accessibilityHidden(true)
             } else if let scene, scene.roles.count == 2 {
@@ -118,6 +127,7 @@ struct TheatreGallery: View {
         Entry("ado", "Much Ado About Nothing"),
         Entry("pygmalion", "Pygmalion"),
         Entry("romeo", "Romeo and Juliet"),
+        Entry("cafe", "Scenes of Café Life"),
         Entry("scandal", "The School for Scandal"),
         Entry("seagull", "The Seagull"),
         Entry("stoops", "She Stoops to Conquer"),
