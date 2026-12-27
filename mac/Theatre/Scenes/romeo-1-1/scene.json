@@ -1,0 +1,789 @@
+{
+  "id": "romeo-1-1",
+  "title": "A Brawl in Verona",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Chorus",
+    "Sampson",
+    "Gregory",
+    "Abraham",
+    "Benvolio",
+    "Tybalt",
+    "First Citizen",
+    "Capulet",
+    "Lady Capulet",
+    "Montague",
+    "Lady Montague",
+    "Prince",
+    "Romeo"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "LibriVox cast",
+    "James Silverstein",
+    "April Gonzales",
+    "Wupperhippo",
+    "MarcyT",
+    "Grace",
+    "Ethan Hardman",
+    "John Trevithick",
+    "Elizabeth Klett",
+    "alanmapstone",
+    "Loveday",
+    "Algy Pug",
+    "mb"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:02:18.11–00:16:24.16",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 846.05,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.05,
+      "text": "Prologue."
+    },
+    {
+      "role": 1,
+      "start": 2.05,
+      "end": 14.3,
+      "text": "Two households, both alike in dignity, In fair Verona, where we lay our scene, From ancient grudge break to new mutiny, Where civil blood makes civil hands unclean."
+    },
+    {
+      "role": 1,
+      "start": 14.3,
+      "end": 27.85,
+      "text": "From forth the fatal loins of these two foes A pair of star-cross'd lovers take their life; Whose misadventured piteous overthrows Do with their death bury their parents' strife."
+    },
+    {
+      "role": 1,
+      "start": 27.85,
+      "end": 49.62,
+      "text": "The fearful passage of their death-mark'd love, And the continuance of their parents' rage, Which, but their children's end, nought could remove, Is now the two hours' traffic of our stage; The which if you with patient ears attend, What here shall miss, our toil shall strive to mend."
+    },
+    {
+      "role": 0,
+      "start": 49.62,
+      "end": 60.06,
+      "text": "Verona. A public place. Enter Sampson and Gregory, of the house of Capulet, armed with swords and bucklers."
+    },
+    {
+      "role": 2,
+      "start": 60.06,
+      "end": 63.05,
+      "text": "Gregory, o' my word, we'll not carry coals."
+    },
+    {
+      "role": 3,
+      "start": 63.05,
+      "end": 65.69,
+      "text": "No, for then we should be colliers."
+    },
+    {
+      "role": 2,
+      "start": 65.69,
+      "end": 68.83,
+      "text": "I mean, an we be in choler, we'll draw."
+    },
+    {
+      "role": 3,
+      "start": 68.83,
+      "end": 72.68,
+      "text": "Ay, while you live, draw your neck out o' the collar."
+    },
+    {
+      "role": 2,
+      "start": 72.68,
+      "end": 74.78,
+      "text": "I strike quickly, being moved."
+    },
+    {
+      "role": 3,
+      "start": 74.78,
+      "end": 77.73,
+      "text": "But thou art not quickly moved to strike."
+    },
+    {
+      "role": 2,
+      "start": 77.73,
+      "end": 80.89,
+      "text": "A dog of the house of Montague moves me."
+    },
+    {
+      "role": 3,
+      "start": 80.89,
+      "end": 89.31,
+      "text": "To move is to stir; and to be valiant is to stand: therefore, if thou art moved, thou runn'st away."
+    },
+    {
+      "role": 2,
+      "start": 89.31,
+      "end": 95.76,
+      "text": "A dog of that house shall move me to stand: I will take the wall of any man or maid of Montague's."
+    },
+    {
+      "role": 3,
+      "start": 95.76,
+      "end": 100.39,
+      "text": "That shows thee a weak slave; for the weakest goes to the wall."
+    },
+    {
+      "role": 2,
+      "start": 100.39,
+      "end": 111.47,
+      "text": "True; and therefore women, being the weaker vessels, are ever thrust to the wall: therefore I will push Montague's men from the wall, and thrust his maids to the wall."
+    },
+    {
+      "role": 3,
+      "start": 111.47,
+      "end": 115.56,
+      "text": "The quarrel is between our masters and us their men."
+    },
+    {
+      "role": 2,
+      "start": 115.56,
+      "end": 124.2,
+      "text": "'Tis all one, I will show myself a tyrant: when I have fought with the men, I will be cruel with the maids, and cut off their heads."
+    },
+    {
+      "role": 3,
+      "start": 124.2,
+      "end": 125.77,
+      "text": "The heads of the maids?"
+    },
+    {
+      "role": 2,
+      "start": 125.77,
+      "end": 131.79,
+      "text": "Ay, the heads of the maids, or their maidenheads; take it in what sense thou wilt."
+    },
+    {
+      "role": 3,
+      "start": 131.79,
+      "end": 134.62,
+      "text": "They must take it in sense that feel it."
+    },
+    {
+      "role": 2,
+      "start": 134.62,
+      "end": 141.51,
+      "text": "Me they shall feel while I am able to stand: and 'tis known I am a pretty piece of flesh."
+    },
+    {
+      "role": 3,
+      "start": 141.51,
+      "end": 152.66,
+      "text": "'Tis well thou art not fish; if thou hadst, thou hadst been poor John. Draw thy tool! here comes two of the house of the Montagues."
+    },
+    {
+      "role": 2,
+      "start": 152.66,
+      "end": 155.97,
+      "text": "My naked weapon is out: quarrel, I will back thee."
+    },
+    {
+      "role": 3,
+      "start": 155.97,
+      "end": 158.74,
+      "text": "How! turn thy back and run?"
+    },
+    {
+      "role": 2,
+      "start": 158.74,
+      "end": 160.38,
+      "text": "Fear me not."
+    },
+    {
+      "role": 3,
+      "start": 160.38,
+      "end": 163.35,
+      "text": "No, marry; I fear thee!"
+    },
+    {
+      "role": 2,
+      "start": 163.35,
+      "end": 167.63,
+      "text": "Let us take the law of our sides; let them begin."
+    },
+    {
+      "role": 3,
+      "start": 167.63,
+      "end": 172.35,
+      "text": "I will frown as I pass by, and let them take it as they list."
+    },
+    {
+      "role": 2,
+      "start": 172.35,
+      "end": 178.43,
+      "text": "Nay, as they dare. I will bite my thumb at them; which is a disgrace to them, if they bear it."
+    },
+    {
+      "role": 0,
+      "start": 178.43,
+      "end": 180.99,
+      "text": "Enter Abraham and Balthasar."
+    },
+    {
+      "role": 4,
+      "start": 180.99,
+      "end": 183.27,
+      "text": "Do you bite your thumb at us, sir?"
+    },
+    {
+      "role": 2,
+      "start": 183.27,
+      "end": 185.34,
+      "text": "I do bite my thumb, sir."
+    },
+    {
+      "role": 4,
+      "start": 185.34,
+      "end": 187.87,
+      "text": "Do you bite your thumb at us, sir?"
+    },
+    {
+      "role": 0,
+      "start": 187.87,
+      "end": 189.53,
+      "text": "Aside to Gregory."
+    },
+    {
+      "role": 2,
+      "start": 189.53,
+      "end": 191.95,
+      "text": "Is the law of our side, if I say ay?"
+    },
+    {
+      "role": 3,
+      "start": 191.95,
+      "end": 192.91,
+      "text": "No."
+    },
+    {
+      "role": 2,
+      "start": 192.91,
+      "end": 200.71,
+      "text": "No, sir, I do not bite my thumb at you, sir, but I bite my thumb, sir."
+    },
+    {
+      "role": 3,
+      "start": 200.71,
+      "end": 202.73,
+      "text": "Do you quarrel, sir?"
+    },
+    {
+      "role": 4,
+      "start": 202.73,
+      "end": 205.24,
+      "text": "Quarrel sir! no, sir."
+    },
+    {
+      "role": 2,
+      "start": 205.24,
+      "end": 209.35,
+      "text": "If you do, sir, I am for you: I serve as good a man as you."
+    },
+    {
+      "role": 4,
+      "start": 209.35,
+      "end": 210.47,
+      "text": "No better."
+    },
+    {
+      "role": 2,
+      "start": 210.47,
+      "end": 211.95,
+      "text": "Well, sir."
+    },
+    {
+      "role": 3,
+      "start": 211.95,
+      "end": 215.95,
+      "text": "Say 'better:' here comes one of my master's kinsmen."
+    },
+    {
+      "role": 2,
+      "start": 215.95,
+      "end": 219.22,
+      "text": "Yes, better, sir."
+    },
+    {
+      "role": 4,
+      "start": 219.22,
+      "end": 220.4,
+      "text": "You lie."
+    },
+    {
+      "role": 2,
+      "start": 220.4,
+      "end": 224.94,
+      "text": "Draw, if you be men. Gregory, remember thy swashing blow."
+    },
+    {
+      "role": 0,
+      "start": 224.94,
+      "end": 228.31,
+      "text": "They fight. Enter Benvolio."
+    },
+    {
+      "role": 5,
+      "start": 228.31,
+      "end": 232.78,
+      "text": "Part, fools! Put up your swords; you know not what you do."
+    },
+    {
+      "role": 0,
+      "start": 232.78,
+      "end": 236.27,
+      "text": "Beats down their swords. Enter Tybalt."
+    },
+    {
+      "role": 6,
+      "start": 236.27,
+      "end": 242.73,
+      "text": "What, art thou drawn among these heartless hinds? Turn thee, Benvolio, look upon thy death."
+    },
+    {
+      "role": 5,
+      "start": 242.73,
+      "end": 248.51,
+      "text": "I do but keep the peace: put up thy sword, Or manage it to part these men with me."
+    },
+    {
+      "role": 6,
+      "start": 248.51,
+      "end": 257.93,
+      "text": "What, drawn, and talk of peace! I hate the word, As I hate hell, all Montagues, and thee: Have at thee, coward!"
+    },
+    {
+      "role": 0,
+      "start": 257.93,
+      "end": 265.25,
+      "text": "They fight. Enter, several of both houses, who join the fray; then enter Citizens, with clubs."
+    },
+    {
+      "role": 7,
+      "start": 265.25,
+      "end": 272.72,
+      "text": "Clubs, bills, and partisans! strike! beat them down! Down with the Capulets! down with the Montagues!"
+    },
+    {
+      "role": 0,
+      "start": 272.72,
+      "end": 276.22,
+      "text": "Enter Capulet in his gown, and Lady Capulet."
+    },
+    {
+      "role": 8,
+      "start": 276.22,
+      "end": 280.39,
+      "text": "What noise is this? Give me my long sword, ho!"
+    },
+    {
+      "role": 9,
+      "start": 280.39,
+      "end": 285.02,
+      "text": "A crutch, a crutch! why call you for a sword?"
+    },
+    {
+      "role": 8,
+      "start": 285.02,
+      "end": 291.71,
+      "text": "My sword, I say! Old Montague is come, And flourishes his blade in spite of me."
+    },
+    {
+      "role": 0,
+      "start": 291.71,
+      "end": 294.66,
+      "text": "Enter Montague and Lady Montague."
+    },
+    {
+      "role": 10,
+      "start": 294.66,
+      "end": 298.98,
+      "text": "Thou villain Capulet,--Hold me not, let me go."
+    },
+    {
+      "role": 11,
+      "start": 298.98,
+      "end": 301.71,
+      "text": "Thou shalt not stir a foot to seek a foe."
+    },
+    {
+      "role": 0,
+      "start": 301.71,
+      "end": 304.05,
+      "text": "Enter Prince, with Attendants."
+    },
+    {
+      "role": 12,
+      "start": 304.05,
+      "end": 314.54,
+      "text": "Rebellious subjects, enemies to peace, Profaners of this neighbour-stained steel,-- Will they not hear? What, ho!"
+    },
+    {
+      "role": 12,
+      "start": 314.54,
+      "end": 339.3,
+      "text": "you men, you beasts, That quench the fire of your pernicious rage With purple fountains issuing from your veins, On pain of torture, from those bloody hands Throw your mistemper'd weapons to the ground, And hear the sentence of your moved prince. Three civil brawls, bred of an airy word, By thee, old Capulet,"
+    },
+    {
+      "role": 12,
+      "start": 339.3,
+      "end": 364.32,
+      "text": "and Montague, Have thrice disturb'd the quiet of our streets, And made Verona's ancient citizens Cast by their grave beseeming ornaments, To wield old partisans, in hands as old, Canker'd with peace, to part your canker'd hate: If ever you disturb our streets again, Your lives shall pay the forfeit of the peace."
+    },
+    {
+      "role": 12,
+      "start": 364.32,
+      "end": 385.43,
+      "text": "For this time, all the rest depart away: You Capulet; shall go along with me: And, Montague, come you this afternoon, To know our further pleasure in this case, To old Free-town, our common judgment-place. Once more, on pain of death, all men depart."
+    },
+    {
+      "role": 0,
+      "start": 385.43,
+      "end": 389.77,
+      "text": "Exeunt all but Montague, Lady Montague, and Benvolio."
+    },
+    {
+      "role": 10,
+      "start": 389.77,
+      "end": 396.39,
+      "text": "Who set this ancient quarrel new abroach? Speak, nephew, were you by when it began?"
+    },
+    {
+      "role": 5,
+      "start": 396.39,
+      "end": 412.33,
+      "text": "Here were the servants of your adversary, And yours, close fighting ere I did approach: I drew to part them: in the instant came The fiery Tybalt, with his sword prepared, Which, as he breathed defiance to my ears,"
+    },
+    {
+      "role": 5,
+      "start": 412.33,
+      "end": 430.05,
+      "text": "He swung about his head and cut the winds, Who nothing hurt withal hiss'd him in scorn: While we were interchanging thrusts and blows, Came more and more and fought on part and part, Till the prince came, who parted either part."
+    },
+    {
+      "role": 11,
+      "start": 430.05,
+      "end": 436.76,
+      "text": "O, where is Romeo? saw you him to-day? Right glad I am he was not at this fray."
+    },
+    {
+      "role": 5,
+      "start": 436.76,
+      "end": 456.09,
+      "text": "Madam, an hour before the worshipp'd sun Peer'd forth the golden window of the east, A troubled mind drave me to walk abroad; Where, underneath the grove of sycamore That westward rooteth from the city's side, So early walking did I see your son:"
+    },
+    {
+      "role": 5,
+      "start": 456.09,
+      "end": 478.03,
+      "text": "Towards him I made, but he was ware of me And stole into the covert of the wood: I, measuring his affections by my own, That most are busied when they're most alone, Pursued my humour not pursuing his, And gladly shunn'd who gladly fled from me."
+    },
+    {
+      "role": 10,
+      "start": 478.03,
+      "end": 497.09,
+      "text": "Many a morning hath he there been seen, With tears augmenting the fresh morning dew. Adding to clouds more clouds with his deep sighs; But all so soon as the all-cheering sun Should in the furthest east begin to draw The shady curtains from Aurora's bed,"
+    },
+    {
+      "role": 10,
+      "start": 497.09,
+      "end": 516.95,
+      "text": "Away from the light steals home my heavy son, And private in his chamber pens himself, Shuts up his windows, locks far daylight out And makes himself an artificial night: Black and portentous must this humour prove, Unless good counsel may the cause remove."
+    },
+    {
+      "role": 5,
+      "start": 516.95,
+      "end": 519.69,
+      "text": "My noble uncle, do you know the cause?"
+    },
+    {
+      "role": 10,
+      "start": 519.69,
+      "end": 522.55,
+      "text": "I neither know it nor can learn of him."
+    },
+    {
+      "role": 5,
+      "start": 522.55,
+      "end": 525.93,
+      "text": "Have you importuned him by any means?"
+    },
+    {
+      "role": 10,
+      "start": 525.93,
+      "end": 540.68,
+      "text": "Both by myself and many other friends: But he, his own affections' counsellor, Is to himself--I will not say how true-- But to himself so secret and so close, So far from sounding and discovery,"
+    },
+    {
+      "role": 10,
+      "start": 540.68,
+      "end": 554.89,
+      "text": "As is the bud bit with an envious worm, Ere he can spread his sweet leaves to the air, Or dedicate his beauty to the sun. Could we but learn from whence his sorrows grow. We would as willingly give cure as know."
+    },
+    {
+      "role": 0,
+      "start": 554.89,
+      "end": 556.52,
+      "text": "Enter Romeo."
+    },
+    {
+      "role": 5,
+      "start": 556.52,
+      "end": 563.65,
+      "text": "See, where he comes: so please you, step aside; I'll know his grievance, or be much denied."
+    },
+    {
+      "role": 10,
+      "start": 563.65,
+      "end": 570.57,
+      "text": "I would thou wert so happy by thy stay, To hear true shrift. Come, madam, let's away."
+    },
+    {
+      "role": 0,
+      "start": 570.57,
+      "end": 573.62,
+      "text": "Exeunt Montague and Lady Montague."
+    },
+    {
+      "role": 5,
+      "start": 573.62,
+      "end": 575.11,
+      "text": "Good-morrow, cousin."
+    },
+    {
+      "role": 13,
+      "start": 575.11,
+      "end": 576.43,
+      "text": "Is the day so young?"
+    },
+    {
+      "role": 5,
+      "start": 576.43,
+      "end": 578.25,
+      "text": "But new struck nine."
+    },
+    {
+      "role": 13,
+      "start": 578.25,
+      "end": 584.12,
+      "text": "Ay me! sad hours seem long. Was that my father that went hence so fast?"
+    },
+    {
+      "role": 5,
+      "start": 584.12,
+      "end": 588.37,
+      "text": "It was. What sadness lengthens Romeo's hours?"
+    },
+    {
+      "role": 13,
+      "start": 588.37,
+      "end": 592.13,
+      "text": "Not having that, which, having, makes them short."
+    },
+    {
+      "role": 5,
+      "start": 592.13,
+      "end": 593.26,
+      "text": "In love?"
+    },
+    {
+      "role": 13,
+      "start": 593.26,
+      "end": 593.86,
+      "text": "Out--"
+    },
+    {
+      "role": 5,
+      "start": 593.86,
+      "end": 594.95,
+      "text": "Of love?"
+    },
+    {
+      "role": 13,
+      "start": 594.95,
+      "end": 597.45,
+      "text": "Out of her favour, where I am in love."
+    },
+    {
+      "role": 5,
+      "start": 597.45,
+      "end": 604.77,
+      "text": "Alas, that love, so gentle in his view, Should be so tyrannous and rough in proof!"
+    },
+    {
+      "role": 13,
+      "start": 604.77,
+      "end": 628.25,
+      "text": "Alas, that love, whose view is muffled still, Should, without eyes, see pathways to his will! Where shall we dine? O me! What fray was here? Yet tell me not, for I have heard it all. Here's much to do with hate, but more with love. Why, then, O brawling love! O loving hate!"
+    },
+    {
+      "role": 13,
+      "start": 628.25,
+      "end": 652.43,
+      "text": "O any thing, of nothing first create! O heavy lightness! serious vanity! Mis-shapen chaos of well-seeming forms! Feather of lead, bright smoke, cold fire, sick health! Still-waking sleep, that is not what it is! This love feel I, that feel no love in this. Dost thou not laugh?"
+    },
+    {
+      "role": 5,
+      "start": 652.43,
+      "end": 654.73,
+      "text": "No, coz, I rather weep."
+    },
+    {
+      "role": 13,
+      "start": 654.73,
+      "end": 656.51,
+      "text": "Good heart, at what?"
+    },
+    {
+      "role": 5,
+      "start": 656.51,
+      "end": 659.05,
+      "text": "At thy good heart's oppression."
+    },
+    {
+      "role": 13,
+      "start": 659.05,
+      "end": 673.29,
+      "text": "Why, such is love's transgression. Griefs of mine own lie heavy in my breast, Which thou wilt propagate, to have it prest With more of thine: this love that thou hast shown Doth add more grief to too much of mine own."
+    },
+    {
+      "role": 13,
+      "start": 673.29,
+      "end": 694.76,
+      "text": "Love is a smoke raised with the fume of sighs; Being purged, a fire sparkling in lovers' eyes; Being vex'd a sea nourish'd with lovers' tears: What is it else? a madness most discreet, A choking gall and a preserving sweet. Farewell, my coz."
+    },
+    {
+      "role": 5,
+      "start": 694.76,
+      "end": 701.11,
+      "text": "Soft! I will go along; An if you leave me so, you do me wrong."
+    },
+    {
+      "role": 13,
+      "start": 701.11,
+      "end": 707.42,
+      "text": "Tut, I have lost myself; I am not here; This is not Romeo, he's some other where."
+    },
+    {
+      "role": 5,
+      "start": 707.42,
+      "end": 710.91,
+      "text": "Tell me in sadness, who is that you love."
+    },
+    {
+      "role": 13,
+      "start": 710.91,
+      "end": 713.66,
+      "text": "What, shall I groan and tell thee?"
+    },
+    {
+      "role": 5,
+      "start": 713.66,
+      "end": 718.27,
+      "text": "Groan! why, no. But sadly tell me who."
+    },
+    {
+      "role": 13,
+      "start": 718.27,
+      "end": 730.65,
+      "text": "Bid a sick man in sadness make his will: Ah, word ill urged to one that is so ill! In sadness, cousin, I do love a woman."
+    },
+    {
+      "role": 5,
+      "start": 730.65,
+      "end": 734.14,
+      "text": "I aim'd so near, when I supposed you loved."
+    },
+    {
+      "role": 13,
+      "start": 734.14,
+      "end": 738.41,
+      "text": "A right good mark-man! And she's fair I love."
+    },
+    {
+      "role": 5,
+      "start": 738.41,
+      "end": 742.17,
+      "text": "A right fair mark, fair coz, is soonest hit."
+    },
+    {
+      "role": 13,
+      "start": 742.17,
+      "end": 757.37,
+      "text": "Well, in that hit you miss: she'll not be hit With Cupid's arrow; she hath Dian's wit; And, in strong proof of chastity well arm'd, From love's weak childish bow she lives unharm'd."
+    },
+    {
+      "role": 13,
+      "start": 757.37,
+      "end": 773.55,
+      "text": "She will not stay the siege of loving terms, Nor bide the encounter of assailing eyes, Nor ope her lap to saint-seducing gold: O, she is rich in beauty, only poor, That when she dies with beauty dies her store."
+    },
+    {
+      "role": 5,
+      "start": 773.55,
+      "end": 777.27,
+      "text": "Then she hath sworn that she will still live chaste?"
+    },
+    {
+      "role": 13,
+      "start": 777.27,
+      "end": 786.8,
+      "text": "She hath, and in that sparing makes huge waste, For beauty starved with her severity Cuts beauty off from all posterity."
+    },
+    {
+      "role": 13,
+      "start": 786.8,
+      "end": 800.83,
+      "text": "She is too fair, too wise, wisely too fair, To merit bliss by making me despair: She hath forsworn to love, and in that vow Do I live dead that live to tell it now."
+    },
+    {
+      "role": 5,
+      "start": 800.83,
+      "end": 804.19,
+      "text": "Be ruled by me, forget to think of her."
+    },
+    {
+      "role": 13,
+      "start": 804.19,
+      "end": 807.07,
+      "text": "O, teach me how I should forget to think."
+    },
+    {
+      "role": 5,
+      "start": 807.07,
+      "end": 811.57,
+      "text": "By giving liberty unto thine eyes; Examine other beauties."
+    },
+    {
+      "role": 13,
+      "start": 811.57,
+      "end": 827.87,
+      "text": "'Tis the way To call hers exquisite, in question more: These happy masks that kiss fair ladies' brows Being black put us in mind they hide the fair; He that is strucken blind cannot forget The precious treasure of his eyesight lost:"
+    },
+    {
+      "role": 13,
+      "start": 827.87,
+      "end": 840.99,
+      "text": "Show me a mistress that is passing fair, What doth her beauty serve, but as a note Where I may read who pass'd that passing fair? Farewell: thou canst not teach me to forget."
+    },
+    {
+      "role": 5,
+      "start": 840.99,
+      "end": 844.65,
+      "text": "I'll pay that doctrine, or else die in debt."
+    },
+    {
+      "role": 0,
+      "start": 844.65,
+      "end": 846.05,
+      "text": "Exeunt."
+    }
+  ]
+}

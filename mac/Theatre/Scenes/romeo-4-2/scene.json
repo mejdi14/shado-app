@@ -1,0 +1,191 @@
+{
+  "id": "romeo-4-2",
+  "title": "The Wedding Moved Forward",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Capulet",
+    "Second Servant",
+    "Nurse",
+    "Juliet",
+    "Lady Capulet"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "John Trevithick",
+    "Lyn Silva",
+    "Arielle Lipshaw",
+    "Beth Thomas",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:08:52.40–00:11:48.21",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 175.81,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.05,
+      "text": "Hall in Capulet's house. Enter Capulet, Lady Capulet, Nurse, and two Servingmen."
+    },
+    {
+      "role": 1,
+      "start": 7.05,
+      "end": 11.12,
+      "text": "So many guests invite as here are writ."
+    },
+    {
+      "role": 0,
+      "start": 11.12,
+      "end": 13.36,
+      "text": "Exit First Servant."
+    },
+    {
+      "role": 1,
+      "start": 13.36,
+      "end": 17.01,
+      "text": "Sirrah, go hire me twenty cunning cooks."
+    },
+    {
+      "role": 2,
+      "start": 17.01,
+      "end": 23.18,
+      "text": "You shall have none ill, sir; for I'll try if they can lick their fingers."
+    },
+    {
+      "role": 1,
+      "start": 23.18,
+      "end": 25.66,
+      "text": "How canst thou try them so?"
+    },
+    {
+      "role": 2,
+      "start": 25.66,
+      "end": 35.84,
+      "text": "Marry, sir, 'tis an ill cook that cannot lick his own fingers: therefore he that cannot lick his fingers goes not with me."
+    },
+    {
+      "role": 1,
+      "start": 35.84,
+      "end": 37.68,
+      "text": "Go, be gone."
+    },
+    {
+      "role": 0,
+      "start": 37.68,
+      "end": 39.81,
+      "text": "Exit Second Servant."
+    },
+    {
+      "role": 1,
+      "start": 39.81,
+      "end": 45.68,
+      "text": "We shall be much unfurnished for this time. What, is my daughter gone to Friar Laurence?"
+    },
+    {
+      "role": 3,
+      "start": 45.68,
+      "end": 48.16,
+      "text": "Ay, forsooth."
+    },
+    {
+      "role": 1,
+      "start": 48.16,
+      "end": 55.5,
+      "text": "Well, he may chance to do some good on her: A peevish self-will'd harlotry it is."
+    },
+    {
+      "role": 3,
+      "start": 55.5,
+      "end": 59.46,
+      "text": "See where she comes from shrift with merry look."
+    },
+    {
+      "role": 0,
+      "start": 59.46,
+      "end": 61.62,
+      "text": "Enter Juliet."
+    },
+    {
+      "role": 1,
+      "start": 61.62,
+      "end": 66.09,
+      "text": "How now, my headstrong! where have you been gadding?"
+    },
+    {
+      "role": 4,
+      "start": 66.09,
+      "end": 82.06,
+      "text": "Where I have learn'd me to repent the sin Of disobedient opposition To you and your behests, and am enjoin'd By holy Laurence to fall prostrate here, And beg your pardon: pardon, I beseech you! Henceforward I am ever ruled by you."
+    },
+    {
+      "role": 1,
+      "start": 82.06,
+      "end": 88.65,
+      "text": "Send for the county; go tell him of this: I'll have this knot knit up to-morrow morning."
+    },
+    {
+      "role": 4,
+      "start": 88.65,
+      "end": 96.41,
+      "text": "I met the youthful lord at Laurence' cell; And gave him what becomed love I might, Not step o'er the bounds of modesty."
+    },
+    {
+      "role": 1,
+      "start": 96.41,
+      "end": 117.05,
+      "text": "Why, I am glad on't; this is well: stand up: This is as't should be. Let me see the county; Ay, marry, go, I say, and fetch him hither. Now, afore God! this reverend holy friar, Our whole city is much bound to him."
+    },
+    {
+      "role": 4,
+      "start": 117.05,
+      "end": 125.03,
+      "text": "Nurse, will you go with me into my closet, To help me sort such needful ornaments As you think fit to furnish me to-morrow?"
+    },
+    {
+      "role": 5,
+      "start": 125.03,
+      "end": 128.98,
+      "text": "No, not till Thursday; there is time enough."
+    },
+    {
+      "role": 1,
+      "start": 128.98,
+      "end": 133.87,
+      "text": "Go, nurse, go with her: we'll to church to-morrow."
+    },
+    {
+      "role": 0,
+      "start": 133.87,
+      "end": 136.98,
+      "text": "Exeunt Juliet and Nurse."
+    },
+    {
+      "role": 5,
+      "start": 136.98,
+      "end": 141.56,
+      "text": "We shall be short in our provision: 'Tis now near night."
+    },
+    {
+      "role": 1,
+      "start": 141.56,
+      "end": 160.02,
+      "text": "Tush, I will stir about, And all things shall be well, I warrant thee, wife: Go thou to Juliet, help to deck up her; I'll not to bed to-night; let me alone; I'll play the housewife for this once. What, ho!"
+    },
+    {
+      "role": 1,
+      "start": 160.02,
+      "end": 173.99,
+      "text": "They are all forth. Well, I will walk myself To County Paris, to prepare him up Against to-morrow: my heart is wondrous light, Since this same wayward girl is so reclaim'd."
+    },
+    {
+      "role": 0,
+      "start": 173.99,
+      "end": 175.81,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "id": "romeo-2-4",
+  "title": "A Message for Juliet",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene IV",
+  "roles": [
+    "Narrator",
+    "Mercutio",
+    "Benvolio",
+    "Romeo",
+    "Nurse",
+    "Peter"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "Eden Rea-Hedrick",
+    "MarcyT",
+    "mb",
+    "Arielle Lipshaw",
+    "ToddHW"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:20:54.54–00:30:44.08",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 589.54,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.93,
+      "text": "A street. Enter Benvolio and Mercutio."
+    },
+    {
+      "role": 1,
+      "start": 3.93,
+      "end": 8.47,
+      "text": "Where the devil should this Romeo be? Came he not home to-night?"
+    },
+    {
+      "role": 2,
+      "start": 8.47,
+      "end": 11.77,
+      "text": "Not to his father's; I spoke with his man."
+    },
+    {
+      "role": 1,
+      "start": 11.77,
+      "end": 17.97,
+      "text": "Ah, that same pale hard-hearted wench, that Rosaline. Torments him so, that he will sure run mad."
+    },
+    {
+      "role": 2,
+      "start": 17.97,
+      "end": 23.66,
+      "text": "Tybalt, the kinsman of old Capulet, Hath sent a letter to his father's house."
+    },
+    {
+      "role": 1,
+      "start": 23.66,
+      "end": 25.68,
+      "text": "A challenge, on my life."
+    },
+    {
+      "role": 2,
+      "start": 25.68,
+      "end": 27.98,
+      "text": "Romeo will answer it."
+    },
+    {
+      "role": 1,
+      "start": 27.98,
+      "end": 30.57,
+      "text": "Any man that can write may answer a letter."
+    },
+    {
+      "role": 2,
+      "start": 30.57,
+      "end": 36.31,
+      "text": "Nay, he will answer the letter's master, how he dares, being dared."
+    },
+    {
+      "role": 1,
+      "start": 36.31,
+      "end": 49.38,
+      "text": "Alas poor Romeo! he is already dead; stabbed with a white wench's black eye; shot through the ear with a love-song; the very pin of his heart cleft with the blind bow-boy's butt-shaft: and is he a man to encounter Tybalt?"
+    },
+    {
+      "role": 2,
+      "start": 49.38,
+      "end": 51.42,
+      "text": "Why, what is Tybalt?"
+    },
+    {
+      "role": 1,
+      "start": 51.42,
+      "end": 64.38,
+      "text": "More than prince of cats, I can tell you. O, he is the courageous captain of compliments. He fights as you sing prick-song, keeps time, distance, and proportion; rests me his minim rest, one, two, and the third in your bosom:"
+    },
+    {
+      "role": 1,
+      "start": 64.38,
+      "end": 74.7,
+      "text": "the very butcher of a silk button, a duellist, a duellist; a gentleman of the very first house, of the first and second cause: ah, the immortal passado! the punto reverso! the hai!"
+    },
+    {
+      "role": 2,
+      "start": 74.7,
+      "end": 76.37,
+      "text": "The what?"
+    },
+    {
+      "role": 1,
+      "start": 76.37,
+      "end": 85.22,
+      "text": "The pox of such antic, lisping, affecting fantasticoes; these new tuners of accents! 'By Jesu, a very good blade! a very tall man! a very good whore!'"
+    },
+    {
+      "role": 1,
+      "start": 85.22,
+      "end": 98.72,
+      "text": "Why, is not this a lamentable thing, grandsire, that we should be thus afflicted with these strange flies, these fashion-mongers, these perdona-mi's, who stand so much on the new form, that they cannot at ease on the old bench? O, their bones, their bones!"
+    },
+    {
+      "role": 0,
+      "start": 98.72,
+      "end": 100.46,
+      "text": "Enter Romeo."
+    },
+    {
+      "role": 2,
+      "start": 100.46,
+      "end": 103.96,
+      "text": "Here comes Romeo, here comes Romeo."
+    },
+    {
+      "role": 1,
+      "start": 103.96,
+      "end": 118.92,
+      "text": "Without his roe, like a dried herring: flesh, flesh, how art thou fishified! Now is he for the numbers that Petrarch flowed in: Laura to his lady was but a kitchen-wench; marry, she had a better love to be-rhyme her; Dido a dowdy; Cleopatra a gipsy;"
+    },
+    {
+      "role": 1,
+      "start": 118.92,
+      "end": 130.86,
+      "text": "Helen and Hero hildings and harlots; Thisbe a grey eye or so, but not to the purpose. Signior Romeo, bon jour! there's a French salutation to your French slop. You gave us the counterfeit fairly last night."
+    },
+    {
+      "role": 3,
+      "start": 130.86,
+      "end": 135.66,
+      "text": "Good morrow to you both. What counterfeit did I give you?"
+    },
+    {
+      "role": 1,
+      "start": 135.66,
+      "end": 138.48,
+      "text": "The ship, sir, the slip; can you not conceive?"
+    },
+    {
+      "role": 3,
+      "start": 138.48,
+      "end": 147.06,
+      "text": "Pardon, good Mercutio, my business was great; and in such a case as mine a man may strain courtesy."
+    },
+    {
+      "role": 1,
+      "start": 147.06,
+      "end": 151.72,
+      "text": "That's as much as to say, such a case as yours constrains a man to bow in the hams."
+    },
+    {
+      "role": 3,
+      "start": 151.72,
+      "end": 154.14,
+      "text": "Meaning, to court'sy."
+    },
+    {
+      "role": 1,
+      "start": 154.14,
+      "end": 156.48,
+      "text": "Thou hast most kindly hit it."
+    },
+    {
+      "role": 3,
+      "start": 156.48,
+      "end": 159.0,
+      "text": "A most courteous exposition."
+    },
+    {
+      "role": 1,
+      "start": 159.0,
+      "end": 162.0,
+      "text": "Nay, I am the very pink of courtesy."
+    },
+    {
+      "role": 3,
+      "start": 162.0,
+      "end": 164.46,
+      "text": "Pink for flower."
+    },
+    {
+      "role": 1,
+      "start": 164.46,
+      "end": 165.72,
+      "text": "Right."
+    },
+    {
+      "role": 3,
+      "start": 165.72,
+      "end": 169.4,
+      "text": "Why, then is my pump well flowered."
+    },
+    {
+      "role": 1,
+      "start": 169.4,
+      "end": 178.31,
+      "text": "Well said: follow me this jest now till thou hast worn out thy pump, that when the single sole of it is worn, the jest may remain after the wearing sole singular."
+    },
+    {
+      "role": 3,
+      "start": 178.31,
+      "end": 182.88,
+      "text": "O single-soled jest, solely singular for the singleness."
+    },
+    {
+      "role": 1,
+      "start": 182.88,
+      "end": 186.02,
+      "text": "Come between us, good Benvolio; my wits faint."
+    },
+    {
+      "role": 3,
+      "start": 186.02,
+      "end": 189.8,
+      "text": "Switch and spurs, switch and spurs; or I'll cry a match."
+    },
+    {
+      "role": 1,
+      "start": 189.8,
+      "end": 200.65,
+      "text": "Nay, if thy wits run the wild-goose chase, I have done, for thou hast more of the wild-goose in one of thy wits than, I am sure, I have in my whole five: was I with you there for the goose?"
+    },
+    {
+      "role": 3,
+      "start": 200.65,
+      "end": 203.7,
+      "text": "Thou wast never with me for any thing when thou wast not there for the goose."
+    },
+    {
+      "role": 1,
+      "start": 203.7,
+      "end": 206.21,
+      "text": "I will bite thee by the ear for that jest."
+    },
+    {
+      "role": 3,
+      "start": 206.21,
+      "end": 208.48,
+      "text": "Nay, good goose, bite not."
+    },
+    {
+      "role": 1,
+      "start": 208.48,
+      "end": 212.5,
+      "text": "Thy wit is a very bitter sweeting; it is a most sharp sauce."
+    },
+    {
+      "role": 3,
+      "start": 212.5,
+      "end": 215.44,
+      "text": "And is it not well served in to a sweet goose?"
+    },
+    {
+      "role": 1,
+      "start": 215.44,
+      "end": 219.96,
+      "text": "O here's a wit of cheveril, that stretches from an inch narrow to an ell broad!"
+    },
+    {
+      "role": 3,
+      "start": 219.96,
+      "end": 228.32,
+      "text": "I stretch it out for that word 'broad;' which added to the goose, proves thee far and wide a broad goose."
+    },
+    {
+      "role": 1,
+      "start": 228.32,
+      "end": 243.7,
+      "text": "Why, is not this better now than groaning for love? now art thou sociable, now art thou Romeo; now art thou what thou art, by art as well as by nature: for this drivelling love is like a great natural, that runs lolling up and down to hide his bauble in a hole."
+    },
+    {
+      "role": 2,
+      "start": 243.7,
+      "end": 246.3,
+      "text": "Stop there, stop there."
+    },
+    {
+      "role": 1,
+      "start": 246.3,
+      "end": 249.28,
+      "text": "Thou desirest me to stop in my tale against the hair."
+    },
+    {
+      "role": 2,
+      "start": 249.28,
+      "end": 253.2,
+      "text": "Thou wouldst else have made thy tale large."
+    },
+    {
+      "role": 1,
+      "start": 253.2,
+      "end": 260.95,
+      "text": "O, thou art deceived; I would have made it short: for I was come to the whole depth of my tale; and meant, indeed, to occupy the argument no longer."
+    },
+    {
+      "role": 3,
+      "start": 260.95,
+      "end": 262.73,
+      "text": "Here's goodly gear!"
+    },
+    {
+      "role": 0,
+      "start": 262.73,
+      "end": 265.05,
+      "text": "Enter Nurse and Peter."
+    },
+    {
+      "role": 1,
+      "start": 265.05,
+      "end": 267.04,
+      "text": "A sail, a sail!"
+    },
+    {
+      "role": 2,
+      "start": 267.04,
+      "end": 271.16,
+      "text": "Two, two; a shirt and a smock."
+    },
+    {
+      "role": 4,
+      "start": 271.16,
+      "end": 272.81,
+      "text": "Peter!"
+    },
+    {
+      "role": 5,
+      "start": 272.81,
+      "end": 274.36,
+      "text": "Anon!"
+    },
+    {
+      "role": 4,
+      "start": 274.36,
+      "end": 276.42,
+      "text": "My fan, Peter."
+    },
+    {
+      "role": 1,
+      "start": 276.42,
+      "end": 280.53,
+      "text": "Good Peter, to hide her face; for her fan's the fairer face."
+    },
+    {
+      "role": 4,
+      "start": 280.53,
+      "end": 283.02,
+      "text": "God ye good morrow, gentlemen."
+    },
+    {
+      "role": 1,
+      "start": 283.02,
+      "end": 285.52,
+      "text": "God ye good den, fair gentlewoman."
+    },
+    {
+      "role": 4,
+      "start": 285.52,
+      "end": 286.81,
+      "text": "Is it good den?"
+    },
+    {
+      "role": 1,
+      "start": 286.81,
+      "end": 291.06,
+      "text": "'Tis no less, I tell you, for the bawdy hand of the dial is now upon the prick of noon."
+    },
+    {
+      "role": 4,
+      "start": 291.06,
+      "end": 294.38,
+      "text": "Out upon you! what a man are you!"
+    },
+    {
+      "role": 3,
+      "start": 294.38,
+      "end": 298.72,
+      "text": "One, gentlewoman, that God hath made for himself to mar."
+    },
+    {
+      "role": 4,
+      "start": 298.72,
+      "end": 309.06,
+      "text": "By my troth, it is well said; 'for himself to mar,' quoth a'? Gentlemen, can any of you tell me where I may find the young Romeo?"
+    },
+    {
+      "role": 3,
+      "start": 309.06,
+      "end": 318.84,
+      "text": "I can tell you; but young Romeo will be older when you have found him than he was when you sought him: I am the youngest of that name, for fault of a worse."
+    },
+    {
+      "role": 4,
+      "start": 318.84,
+      "end": 320.21,
+      "text": "You say well."
+    },
+    {
+      "role": 1,
+      "start": 320.21,
+      "end": 325.21,
+      "text": "Yea, is the worst well? very well took, i' faith; wisely, wisely."
+    },
+    {
+      "role": 4,
+      "start": 325.21,
+      "end": 329.08,
+      "text": "if you be he, sir, I desire some confidence with you."
+    },
+    {
+      "role": 2,
+      "start": 329.08,
+      "end": 331.78,
+      "text": "She will indite him to some supper."
+    },
+    {
+      "role": 1,
+      "start": 331.78,
+      "end": 334.21,
+      "text": "A bawd, a bawd, a bawd! so ho!"
+    },
+    {
+      "role": 3,
+      "start": 334.21,
+      "end": 335.78,
+      "text": "What hast thou found?"
+    },
+    {
+      "role": 1,
+      "start": 335.78,
+      "end": 341.62,
+      "text": "No hare, sir; unless a hare, sir, in a lenten pie, that is something stale and hoar ere it be spent."
+    },
+    {
+      "role": 0,
+      "start": 341.62,
+      "end": 343.0,
+      "text": "Sings."
+    },
+    {
+      "role": 1,
+      "start": 343.0,
+      "end": 355.12,
+      "text": "An old hare hoar, And an old hare hoar, Is very good meat in lent But a hare that is hoar Is too much for a score, When it hoars ere it be spent. Romeo, will you come to your father's? we'll to dinner, thither."
+    },
+    {
+      "role": 3,
+      "start": 355.12,
+      "end": 357.12,
+      "text": "I will follow you."
+    },
+    {
+      "role": 1,
+      "start": 357.12,
+      "end": 360.1,
+      "text": "Farewell, ancient lady; farewell,"
+    },
+    {
+      "role": 0,
+      "start": 360.1,
+      "end": 361.13,
+      "text": "Singing."
+    },
+    {
+      "role": 1,
+      "start": 361.13,
+      "end": 365.32,
+      "text": "'lady, lady, lady.'"
+    },
+    {
+      "role": 0,
+      "start": 365.32,
+      "end": 368.34,
+      "text": "Exeunt Mercutio and Benvolio."
+    },
+    {
+      "role": 4,
+      "start": 368.34,
+      "end": 375.38,
+      "text": "Marry, farewell! I pray you, sir, what saucy merchant was this, that was so full of his ropery?"
+    },
+    {
+      "role": 3,
+      "start": 375.38,
+      "end": 382.03,
+      "text": "A gentleman, nurse, that loves to hear himself talk, and will speak more in a minute than he will stand to in a month."
+    },
+    {
+      "role": 4,
+      "start": 382.03,
+      "end": 391.38,
+      "text": "An a' speak any thing against me, I'll take him down, an a' were lustier than he is, and twenty such Jacks; and if I cannot, I'll find those that shall."
+    },
+    {
+      "role": 4,
+      "start": 391.38,
+      "end": 401.68,
+      "text": "Scurvy knave! I am none of his flirt-gills; I am none of his skains-mates. And thou must stand by too, and suffer every knave to use me at his pleasure?"
+    },
+    {
+      "role": 5,
+      "start": 401.68,
+      "end": 415.44,
+      "text": "I saw no man use you a pleasure; if I had, my weapon should quickly have been out, I warrant you: I dare draw as soon as another man, if I see occasion in a good quarrel, and the law on my side."
+    },
+    {
+      "role": 4,
+      "start": 415.44,
+      "end": 432.54,
+      "text": "Now, afore God, I am so vexed, that every part about me quivers. Scurvy knave! Pray you, sir, a word: and as I told you, my young lady bade me inquire you out; what she bade me say, I will keep to myself: but first let me tell ye,"
+    },
+    {
+      "role": 4,
+      "start": 432.54,
+      "end": 448.91,
+      "text": "if ye should lead her into a fool's paradise, as they say, it were a very gross kind of behavior, as they say: for the gentlewoman is young; and, therefore, if you should deal double with her, truly it were an ill thing to be offered to any gentlewoman, and very weak dealing."
+    },
+    {
+      "role": 3,
+      "start": 448.91,
+      "end": 453.72,
+      "text": "Nurse, commend me to thy lady and mistress. I protest unto thee--"
+    },
+    {
+      "role": 4,
+      "start": 453.72,
+      "end": 459.94,
+      "text": "Good heart, and, i' faith, I will tell her as much: Lord, Lord, she will be a joyful woman."
+    },
+    {
+      "role": 3,
+      "start": 459.94,
+      "end": 462.91,
+      "text": "What wilt thou tell her, nurse? thou dost not mark me."
+    },
+    {
+      "role": 4,
+      "start": 462.91,
+      "end": 468.86,
+      "text": "I will tell her, sir, that you do protest; which, as I take it, is a gentlemanlike offer."
+    },
+    {
+      "role": 3,
+      "start": 468.86,
+      "end": 480.12,
+      "text": "Bid her devise Some means to come to shrift this afternoon; And there she shall at Friar Laurence' cell Be shrived and married. Here is for thy pains."
+    },
+    {
+      "role": 4,
+      "start": 480.12,
+      "end": 482.37,
+      "text": "No truly sir; not a penny."
+    },
+    {
+      "role": 3,
+      "start": 482.37,
+      "end": 484.92,
+      "text": "Go to; I say you shall."
+    },
+    {
+      "role": 4,
+      "start": 484.92,
+      "end": 488.48,
+      "text": "This afternoon, sir? well, she shall be there."
+    },
+    {
+      "role": 3,
+      "start": 488.48,
+      "end": 502.68,
+      "text": "And stay, good nurse, behind the abbey wall: Within this hour my man shall be with thee And bring thee cords made like a tackled stair; Which to the high top-gallant of my joy Must be my convoy in the secret night."
+    },
+    {
+      "role": 3,
+      "start": 502.68,
+      "end": 510.05,
+      "text": "Farewell; be trusty, and I'll quit thy pains: Farewell; commend me to thy mistress."
+    },
+    {
+      "role": 4,
+      "start": 510.05,
+      "end": 513.92,
+      "text": "Now God in heaven bless thee! Hark you, sir."
+    },
+    {
+      "role": 3,
+      "start": 513.92,
+      "end": 515.91,
+      "text": "What say'st thou, my dear nurse?"
+    },
+    {
+      "role": 4,
+      "start": 515.91,
+      "end": 521.72,
+      "text": "Is your man secret? Did you ne'er hear say, Two may keep counsel, putting one away?"
+    },
+    {
+      "role": 3,
+      "start": 521.72,
+      "end": 524.94,
+      "text": "I warrant thee, my man's as true as steel."
+    },
+    {
+      "role": 4,
+      "start": 524.94,
+      "end": 542.41,
+      "text": "Well, sir; my mistress is the sweetest lady--Lord, Lord! when 'twas a little prating thing:--O, there is a nobleman in town, one Paris, that would fain lay knife aboard; but she, good soul, had as lief see a toad, a very toad, as see him."
+    },
+    {
+      "role": 4,
+      "start": 542.41,
+      "end": 556.95,
+      "text": "I anger her sometimes and tell her that Paris is the properer man; but, I'll warrant you, when I say so, she looks as pale as any clout in the versal world. Doth not rosemary and Romeo begin both with a letter?"
+    },
+    {
+      "role": 3,
+      "start": 556.95,
+      "end": 560.22,
+      "text": "Ay, nurse; what of that? both with an R."
+    },
+    {
+      "role": 4,
+      "start": 560.22,
+      "end": 573.83,
+      "text": "Ah. mocker! that's the dog's name; R is for the--No; I know it begins with some other letter:--and she hath the prettiest sententious of it, of you and rosemary, that it would do you good to hear it."
+    },
+    {
+      "role": 3,
+      "start": 573.83,
+      "end": 576.14,
+      "text": "Commend me to thy lady."
+    },
+    {
+      "role": 4,
+      "start": 576.14,
+      "end": 578.86,
+      "text": "Ay, a thousand times."
+    },
+    {
+      "role": 0,
+      "start": 578.86,
+      "end": 580.56,
+      "text": "Exit Romeo."
+    },
+    {
+      "role": 4,
+      "start": 580.56,
+      "end": 581.6,
+      "text": "Peter!"
+    },
+    {
+      "role": 5,
+      "start": 581.6,
+      "end": 583.19,
+      "text": "Anon!"
+    },
+    {
+      "role": 4,
+      "start": 583.19,
+      "end": 587.62,
+      "text": "Peter, take my fan, and go before and apace."
+    },
+    {
+      "role": 0,
+      "start": 587.62,
+      "end": 589.54,
+      "text": "Exeunt."
+    }
+  ]
+}

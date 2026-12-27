@@ -1,0 +1,505 @@
+{
+  "id": "romeo-2-2",
+  "title": "The Balcony",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Romeo",
+    "Juliet",
+    "Nurse"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "mb",
+    "Beth Thomas",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:28.67–00:13:35.02",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/full.html",
+  "duration": 606.35,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.97,
+      "text": "Capulet's orchard. Enter Romeo."
+    },
+    {
+      "role": 1,
+      "start": 2.97,
+      "end": 7.41,
+      "text": "He jests at scars that never felt a wound."
+    },
+    {
+      "role": 0,
+      "start": 7.41,
+      "end": 10.99,
+      "text": "Juliet appears above at a window."
+    },
+    {
+      "role": 1,
+      "start": 10.99,
+      "end": 27.89,
+      "text": "But, soft! what light through yonder window breaks? It is the east, and Juliet is the sun. Arise, fair sun, and kill the envious moon, Who is already sick and pale with grief, That thou her maid art far more fair than she:"
+    },
+    {
+      "role": 1,
+      "start": 27.89,
+      "end": 44.11,
+      "text": "Be not her maid, since she is envious; Her vestal livery is but sick and green And none but fools do wear it; cast it off. It is my lady, O, it is my love! O, that she knew she were!"
+    },
+    {
+      "role": 1,
+      "start": 44.11,
+      "end": 68.93,
+      "text": "She speaks yet she says nothing: what of that? Her eye discourses; I will answer it. I am too bold, 'tis not to me she speaks: Two of the fairest stars in all the heaven, Having some business, do entreat her eyes To twinkle in their spheres till they return."
+    },
+    {
+      "role": 1,
+      "start": 68.93,
+      "end": 85.09,
+      "text": "What if her eyes were there, they in her head? The brightness of her cheek would shame those stars, As daylight doth a lamp; her eyes in heaven Would through the airy region stream so bright That birds would sing and think it were not night."
+    },
+    {
+      "role": 1,
+      "start": 85.09,
+      "end": 94.43,
+      "text": "See, how she leans her cheek upon her hand! O, that I were a glove upon that hand, That I might touch that cheek!"
+    },
+    {
+      "role": 2,
+      "start": 94.43,
+      "end": 96.43,
+      "text": "Ay me!"
+    },
+    {
+      "role": 1,
+      "start": 96.43,
+      "end": 117.27,
+      "text": "She speaks: O, speak again, bright angel! for thou art As glorious to this night, being o'er my head As is a winged messenger of heaven Unto the white-upturned wondering eyes Of mortals that fall back to gaze on him When he bestrides the lazy-pacing clouds And sails upon the bosom of the air."
+    },
+    {
+      "role": 2,
+      "start": 117.27,
+      "end": 129.7,
+      "text": "O Romeo, Romeo! wherefore art thou Romeo? Deny thy father and refuse thy name; Or, if thou wilt not, be but sworn my love, And I'll no longer be a Capulet."
+    },
+    {
+      "role": 0,
+      "start": 129.7,
+      "end": 130.89,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 130.89,
+      "end": 134.65,
+      "text": "Shall I hear more, or shall I speak at this?"
+    },
+    {
+      "role": 2,
+      "start": 134.65,
+      "end": 148.58,
+      "text": "'Tis but thy name that is my enemy; Thou art thyself, though not a Montague. What's Montague? it is nor hand, nor foot, Nor arm, nor face, nor any other part Belonging to a man. O, be some other name!"
+    },
+    {
+      "role": 2,
+      "start": 148.58,
+      "end": 165.67,
+      "text": "What's in a name? that which we call a rose By any other name would smell as sweet; So Romeo would, were he not Romeo call'd, Retain that dear perfection which he owes Without that title. Romeo, doff thy name, And for that name which is no part of thee Take all myself."
+    },
+    {
+      "role": 1,
+      "start": 165.67,
+      "end": 171.88,
+      "text": "I take thee at thy word: Call me but love, and I'll be new baptized; Henceforth I never will be Romeo."
+    },
+    {
+      "role": 2,
+      "start": 171.88,
+      "end": 177.08,
+      "text": "What man art thou that thus bescreen'd in night So stumblest on my counsel?"
+    },
+    {
+      "role": 1,
+      "start": 177.08,
+      "end": 189.07,
+      "text": "By a name I know not how to tell thee who I am: My name, dear saint, is hateful to myself, Because it is an enemy to thee; Had I it written, I would tear the word."
+    },
+    {
+      "role": 2,
+      "start": 189.07,
+      "end": 198.33,
+      "text": "My ears have not yet drunk a hundred words Of that tongue's utterance, yet I know the sound: Art thou not Romeo and a Montague?"
+    },
+    {
+      "role": 1,
+      "start": 198.33,
+      "end": 201.34,
+      "text": "Neither, fair saint, if either thee dislike."
+    },
+    {
+      "role": 2,
+      "start": 201.34,
+      "end": 211.25,
+      "text": "How camest thou hither, tell me, and wherefore? The orchard walls are high and hard to climb, And the place death, considering who thou art, If any of my kinsmen find thee here."
+    },
+    {
+      "role": 1,
+      "start": 211.25,
+      "end": 223.01,
+      "text": "With love's light wings did I o'er-perch these walls; For stony limits cannot hold love out, And what love can do that dares love attempt; Therefore thy kinsmen are no let to me."
+    },
+    {
+      "role": 2,
+      "start": 223.01,
+      "end": 225.98,
+      "text": "If they do see thee, they will murder thee."
+    },
+    {
+      "role": 1,
+      "start": 225.98,
+      "end": 234.55,
+      "text": "Alack, there lies more peril in thine eye Than twenty of their swords: look thou but sweet, And I am proof against their enmity."
+    },
+    {
+      "role": 2,
+      "start": 234.55,
+      "end": 237.43,
+      "text": "I would not for the world they saw thee here."
+    },
+    {
+      "role": 1,
+      "start": 237.43,
+      "end": 248.39,
+      "text": "I have night's cloak to hide me from their sight; And but thou love me, let them find me here: My life were better ended by their hate, Than death prorogued, wanting of thy love."
+    },
+    {
+      "role": 2,
+      "start": 248.39,
+      "end": 251.61,
+      "text": "By whose direction found'st thou out this place?"
+    },
+    {
+      "role": 1,
+      "start": 251.61,
+      "end": 267.0,
+      "text": "By love, who first did prompt me to inquire; He lent me counsel and I lent him eyes. I am no pilot; yet, wert thou as far As that vast shore wash'd with the farthest sea, I would adventure for such merchandise."
+    },
+    {
+      "role": 2,
+      "start": 267.0,
+      "end": 280.91,
+      "text": "Thou know'st the mask of night is on my face, Else would a maiden blush bepaint my cheek For that which thou hast heard me speak to-night Fain would I dwell on form, fain, fain deny What I have spoke: but farewell compliment!"
+    },
+    {
+      "role": 2,
+      "start": 280.91,
+      "end": 290.45,
+      "text": "Dost thou love me? I know thou wilt say 'Ay,' And I will take thy word: yet if thou swear'st, Thou mayst prove false; at lovers' perjuries Then say, Jove laughs."
+    },
+    {
+      "role": 2,
+      "start": 290.45,
+      "end": 303.03,
+      "text": "O gentle Romeo, If thou dost love, pronounce it faithfully: Or if thou think'st I am too quickly won, I'll frown and be perverse an say thee nay, So thou wilt woo; but else, not for the world."
+    },
+    {
+      "role": 2,
+      "start": 303.03,
+      "end": 313.14,
+      "text": "In truth, fair Montague, I am too fond, And therefore thou mayst think my 'havior light: But trust me, gentleman, I'll prove more true Than those that have more cunning to be strange."
+    },
+    {
+      "role": 2,
+      "start": 313.14,
+      "end": 325.88,
+      "text": "I should have been more strange, I must confess, But that thou overheard'st, ere I was ware, My true love's passion: therefore pardon me, And not impute this yielding to light love, Which the dark night hath so discovered."
+    },
+    {
+      "role": 1,
+      "start": 325.88,
+      "end": 333.22,
+      "text": "Lady, by yonder blessed moon I swear That tips with silver all these fruit-tree tops--"
+    },
+    {
+      "role": 2,
+      "start": 333.22,
+      "end": 341.96,
+      "text": "O, swear not by the moon, the inconstant moon, That monthly changes in her circled orb, Lest that thy love prove likewise variable."
+    },
+    {
+      "role": 1,
+      "start": 341.96,
+      "end": 344.01,
+      "text": "What shall I swear by?"
+    },
+    {
+      "role": 2,
+      "start": 344.01,
+      "end": 352.35,
+      "text": "Do not swear at all; Or, if thou wilt, swear by thy gracious self, Which is the god of my idolatry, And I'll believe thee."
+    },
+    {
+      "role": 1,
+      "start": 352.35,
+      "end": 354.63,
+      "text": "If my heart's dear love--"
+    },
+    {
+      "role": 2,
+      "start": 354.63,
+      "end": 367.99,
+      "text": "Well, do not swear: although I joy in thee, I have no joy of this contract to-night: It is too rash, too unadvised, too sudden; Too like the lightning, which doth cease to be Ere one can say 'It lightens.' Sweet, good night!"
+    },
+    {
+      "role": 2,
+      "start": 367.99,
+      "end": 379.41,
+      "text": "This bud of love, by summer's ripening breath, May prove a beauteous flower when next we meet. Good night, good night! as sweet repose and rest Come to thy heart as that within my breast!"
+    },
+    {
+      "role": 1,
+      "start": 379.41,
+      "end": 383.01,
+      "text": "O, wilt thou leave me so unsatisfied?"
+    },
+    {
+      "role": 2,
+      "start": 383.01,
+      "end": 386.21,
+      "text": "What satisfaction canst thou have to-night?"
+    },
+    {
+      "role": 1,
+      "start": 386.21,
+      "end": 390.79,
+      "text": "The exchange of thy love's faithful vow for mine."
+    },
+    {
+      "role": 2,
+      "start": 390.79,
+      "end": 396.53,
+      "text": "I gave thee mine before thou didst request it: And yet I would it were to give again."
+    },
+    {
+      "role": 1,
+      "start": 396.53,
+      "end": 400.69,
+      "text": "Wouldst thou withdraw it? for what purpose, love?"
+    },
+    {
+      "role": 2,
+      "start": 400.69,
+      "end": 413.12,
+      "text": "But to be frank, and give it thee again. And yet I wish but for the thing I have: My bounty is as boundless as the sea, My love as deep; the more I give to thee, The more I have, for both are infinite."
+    },
+    {
+      "role": 0,
+      "start": 413.12,
+      "end": 415.17,
+      "text": "Nurse calls within."
+    },
+    {
+      "role": 2,
+      "start": 415.17,
+      "end": 423.39,
+      "text": "I hear some noise within; dear love, adieu! Anon, good nurse! Sweet Montague, be true. Stay but a little, I will come again."
+    },
+    {
+      "role": 0,
+      "start": 423.39,
+      "end": 425.15,
+      "text": "Exit, above."
+    },
+    {
+      "role": 1,
+      "start": 425.15,
+      "end": 435.9,
+      "text": "O blessed, blessed night! I am afeard. Being in night, all this is but a dream, Too flattering-sweet to be substantial."
+    },
+    {
+      "role": 0,
+      "start": 435.9,
+      "end": 438.75,
+      "text": "Re-enter Juliet, above."
+    },
+    {
+      "role": 2,
+      "start": 438.75,
+      "end": 451.42,
+      "text": "Three words, dear Romeo, and good night indeed. If that thy bent of love be honourable, Thy purpose marriage, send me word to-morrow, By one that I'll procure to come to thee, Where and what time thou wilt perform the rite;"
+    },
+    {
+      "role": 2,
+      "start": 451.42,
+      "end": 456.3,
+      "text": "And all my fortunes at thy foot I'll lay And follow thee my lord throughout the world."
+    },
+    {
+      "role": 0,
+      "start": 456.3,
+      "end": 457.48,
+      "text": "Within."
+    },
+    {
+      "role": 3,
+      "start": 457.48,
+      "end": 459.23,
+      "text": "Madam!"
+    },
+    {
+      "role": 2,
+      "start": 459.23,
+      "end": 464.71,
+      "text": "I come, anon.--But if thou mean'st not well, I do beseech thee--"
+    },
+    {
+      "role": 0,
+      "start": 464.71,
+      "end": 465.63,
+      "text": "Within."
+    },
+    {
+      "role": 3,
+      "start": 465.63,
+      "end": 467.0,
+      "text": "Madam!"
+    },
+    {
+      "role": 2,
+      "start": 467.0,
+      "end": 474.12,
+      "text": "By and by, I come:-- To cease thy suit, and leave me to my grief: To-morrow will I send."
+    },
+    {
+      "role": 1,
+      "start": 474.12,
+      "end": 475.83,
+      "text": "So thrive my soul--"
+    },
+    {
+      "role": 2,
+      "start": 475.83,
+      "end": 477.93,
+      "text": "A thousand times good night!"
+    },
+    {
+      "role": 0,
+      "start": 477.93,
+      "end": 479.78,
+      "text": "Exit, above."
+    },
+    {
+      "role": 1,
+      "start": 479.78,
+      "end": 492.27,
+      "text": "A thousand times the worse, to want thy light. Love goes toward love, as schoolboys from their books, But love from love, toward school with heavy looks."
+    },
+    {
+      "role": 0,
+      "start": 492.27,
+      "end": 496.65,
+      "text": "Retiring. Re-enter Juliet, above."
+    },
+    {
+      "role": 2,
+      "start": 496.65,
+      "end": 512.97,
+      "text": "Hist! Romeo, hist! O, for a falconer's voice, To lure this tassel-gentle back again! Bondage is hoarse, and may not speak aloud; Else would I tear the cave where Echo lies, And make her airy tongue more hoarse than mine, With repetition of my Romeo's name."
+    },
+    {
+      "role": 1,
+      "start": 512.97,
+      "end": 525.48,
+      "text": "It is my soul that calls upon my name: How silver-sweet sound lovers' tongues by night, Like softest music to attending ears!"
+    },
+    {
+      "role": 2,
+      "start": 525.48,
+      "end": 526.9,
+      "text": "Romeo!"
+    },
+    {
+      "role": 1,
+      "start": 526.9,
+      "end": 528.14,
+      "text": "My dear?"
+    },
+    {
+      "role": 2,
+      "start": 528.14,
+      "end": 531.32,
+      "text": "At what o'clock to-morrow Shall I send to thee?"
+    },
+    {
+      "role": 1,
+      "start": 531.32,
+      "end": 533.47,
+      "text": "At the hour of nine."
+    },
+    {
+      "role": 2,
+      "start": 533.47,
+      "end": 540.23,
+      "text": "I will not fail: 'tis twenty years till then. I have forgot why I did call thee back."
+    },
+    {
+      "role": 1,
+      "start": 540.23,
+      "end": 543.12,
+      "text": "Let me stand here till thou remember it."
+    },
+    {
+      "role": 2,
+      "start": 543.12,
+      "end": 548.92,
+      "text": "I shall forget, to have thee still stand there, Remembering how I love thy company."
+    },
+    {
+      "role": 1,
+      "start": 548.92,
+      "end": 555.29,
+      "text": "And I'll still stay, to have thee still forget, Forgetting any other home but this."
+    },
+    {
+      "role": 2,
+      "start": 555.29,
+      "end": 570.25,
+      "text": "'Tis almost morning; I would have thee gone: And yet no further than a wanton's bird; Who lets it hop a little from her hand, Like a poor prisoner in his twisted gyves, And with a silk thread plucks it back again, So loving-jealous of his liberty."
+    },
+    {
+      "role": 1,
+      "start": 570.25,
+      "end": 572.86,
+      "text": "I would I were thy bird."
+    },
+    {
+      "role": 2,
+      "start": 572.86,
+      "end": 583.99,
+      "text": "Sweet, so would I: Yet I should kill thee with much cherishing. Good night, good night! parting is such sweet sorrow, That I shall say good night till it be morrow."
+    },
+    {
+      "role": 0,
+      "start": 583.99,
+      "end": 586.45,
+      "text": "Exit above."
+    },
+    {
+      "role": 1,
+      "start": 586.45,
+      "end": 604.55,
+      "text": "Sleep dwell upon thine eyes, peace in thy breast! Would I were sleep and peace, so sweet to rest! Hence will I to my ghostly father's cell, His help to crave, and my dear hap to tell."
+    },
+    {
+      "role": 0,
+      "start": 604.55,
+      "end": 606.35,
+      "text": "Exit."
+    }
+  ]
+}
