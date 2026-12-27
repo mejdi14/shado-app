@@ -1,0 +1,81 @@
+{
+  "id": "merchant",
+  "title": "A Parcel of Wooers",
+  "play": "The Merchant of Venice",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Portia",
+    "Nerissa"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "Megan Kunkel"
+  ],
+  "sourceURL": "https://archive.org/download/merchant_of_venice_1005_librivox/merchantofvenice_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:13:41.88–00:15:19.39",
+  "textURL": "https://shakespeare.mit.edu/merchant/merchant.1.2.html",
+  "duration": 97.51,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 2.97,
+      "text": "How like you the young German, the Duke of Saxony’s nephew?"
+    },
+    {
+      "role": 0,
+      "start": 2.97,
+      "end": 19.99,
+      "text": "Very vilely in the morning when he is sober, and most vilely in the afternoon when he is drunk. When he is best, he is a little worse than a man, and when he is worst, he is little better than a beast. And the worst fall that ever fell, I hope I shall make shift to go without him."
+    },
+    {
+      "role": 1,
+      "start": 19.99,
+      "end": 26.57,
+      "text": "If he should offer to choose, and choose the right casket, you should refuse to perform your father’s will if you should refuse to accept him."
+    },
+    {
+      "role": 0,
+      "start": 26.57,
+      "end": 41.95,
+      "text": "Therefore, for fear of the worst, I pray thee, set a deep glass of Rhenish wine on the contrary casket, for if the devil be within and that temptation without, I know he will choose it. I will do anything, Nerissa, ere I will be married to a sponge."
+    },
+    {
+      "role": 1,
+      "start": 41.95,
+      "end": 55.41,
+      "text": "You need not fear, lady, the having any of these lords. They’ve acquainted me with their determinations, which is indeed to return to their home and to trouble you with no more suit, unless you may be won by some other sort than your father’s imposition depending on the caskets."
+    },
+    {
+      "role": 0,
+      "start": 55.41,
+      "end": 74.15,
+      "text": "If I live to be as old as Sibylla, I will die as chaste as Diana, unless I be obtained by the manner of my father’s will. I am glad this parcel of wooers are so reasonable, for there is not one among them but I dote on his very absence, and I pray God grant them a fair departure."
+    },
+    {
+      "role": 1,
+      "start": 74.15,
+      "end": 81.51,
+      "text": "Do you not remember, lady, in your father’s time, a Venetian, a scholar and a soldier, that came hither in company of the Marquis of Montferrat?"
+    },
+    {
+      "role": 0,
+      "start": 81.51,
+      "end": 86.94,
+      "text": "Yes! Yes, it was Bassanio! As I think, so was he called."
+    },
+    {
+      "role": 1,
+      "start": 86.94,
+      "end": 93.17,
+      "text": "True, madam. He, of all the men that ever my foolish eyes looked upon, was the best deserving a fair lady."
+    },
+    {
+      "role": 0,
+      "start": 93.17,
+      "end": 97.51,
+      "text": "I remember him well, and I remember him worthy of thy praise."
+    }
+  ]
+}
