@@ -1,0 +1,187 @@
+{
+  "id": "macbeth-1-5",
+  "title": "Lady Macbeth’s Letter",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Narrator",
+    "Lady Macbeth",
+    "Messenger",
+    "Macbeth"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Elizabeth Klett",
+    "Ezwa",
+    "Mark F. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:16:32.04–00:21:18.74",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 286.7,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.69,
+      "text": "Inverness. Macbeth's castle. Enter Lady Macbeth, reading a letter."
+    },
+    {
+      "role": 1,
+      "start": 6.69,
+      "end": 22.43,
+      "text": "'They met me in the day of success: and I have learned by the perfectest report, they have more in them than mortal knowledge. When I burned in desire to question them further, they made themselves air, into which they vanished."
+    },
+    {
+      "role": 1,
+      "start": 22.43,
+      "end": 39.7,
+      "text": "Whiles I stood rapt in the wonder of it, came missives from the king, who all-hailed me 'Thane of Cawdor;' by which title, before, these weird sisters saluted me, and referred me to the coming on of time, with 'Hail, king that shalt be!'"
+    },
+    {
+      "role": 1,
+      "start": 39.7,
+      "end": 55.28,
+      "text": "This have I thought good to deliver thee, my dearest partner of greatness, that thou mightst not lose the dues of rejoicing, by being ignorant of what greatness is promised thee. Lay it to thy heart, and farewell.'"
+    },
+    {
+      "role": 1,
+      "start": 55.28,
+      "end": 78.82,
+      "text": "Glamis thou art, and Cawdor; and shalt be What thou art promised: yet do I fear thy nature; It is too full o' the milk of human kindness To catch the nearest way: thou wouldst be great; Art not without ambition, but without The illness should attend it:"
+    },
+    {
+      "role": 1,
+      "start": 78.82,
+      "end": 98.51,
+      "text": "what thou wouldst highly, That wouldst thou holily; wouldst not play false, And yet wouldst wrongly win: thou'ldst have, great Glamis, That which cries 'Thus thou must do, if thou have it; And that which rather thou dost fear to do Than wishest should be undone.'"
+    },
+    {
+      "role": 1,
+      "start": 98.51,
+      "end": 114.56,
+      "text": "Hie thee hither, That I may pour my spirits in thine ear; And chastise with the valour of my tongue All that impedes thee from the golden round, Which fate and metaphysical aid doth seem To have thee crown'd withal."
+    },
+    {
+      "role": 0,
+      "start": 114.56,
+      "end": 117.06,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 1,
+      "start": 117.06,
+      "end": 119.65,
+      "text": "What is your tidings?"
+    },
+    {
+      "role": 2,
+      "start": 119.65,
+      "end": 122.2,
+      "text": "The king comes here to-night."
+    },
+    {
+      "role": 1,
+      "start": 122.2,
+      "end": 130.32,
+      "text": "Thou'rt mad to say it: Is not thy master with him? who, were't so, Would have inform'd for preparation."
+    },
+    {
+      "role": 2,
+      "start": 130.32,
+      "end": 141.17,
+      "text": "So please you, it is true: our thane is coming: One of my fellows had the speed of him, Who, almost dead for breath, had scarcely more Than would make up his message."
+    },
+    {
+      "role": 1,
+      "start": 141.17,
+      "end": 145.8,
+      "text": "Give him tending; He brings great news."
+    },
+    {
+      "role": 0,
+      "start": 145.8,
+      "end": 148.09,
+      "text": "Exit Messenger."
+    },
+    {
+      "role": 1,
+      "start": 148.09,
+      "end": 168.88,
+      "text": "The raven himself is hoarse That croaks the fatal entrance of Duncan Under my battlements. Come, you spirits That tend on mortal thoughts, unsex me here, And fill me from the crown to the toe top-full Of direst cruelty!"
+    },
+    {
+      "role": 1,
+      "start": 168.88,
+      "end": 192.26,
+      "text": "make thick my blood; Stop up the access and passage to remorse, That no compunctious visitings of nature Shake my fell purpose, nor keep peace between The effect and it! Come to my woman's breasts, And take my milk for gall, you murdering ministers, Wherever in your sightless substances You wait on nature's mischief!"
+    },
+    {
+      "role": 1,
+      "start": 192.26,
+      "end": 205.18,
+      "text": "Come, thick night, And pall thee in the dunnest smoke of hell, That my keen knife see not the wound it makes, Nor heaven peep through the blanket of the dark, To cry 'Hold, hold!'"
+    },
+    {
+      "role": 0,
+      "start": 205.18,
+      "end": 207.23,
+      "text": "Enter Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 207.23,
+      "end": 223.16,
+      "text": "Great Glamis! worthy Cawdor! Greater than both, by the all-hail hereafter! Thy letters have transported me beyond This ignorant present, and I feel now The future in the instant."
+    },
+    {
+      "role": 3,
+      "start": 223.16,
+      "end": 226.58,
+      "text": "My dearest love, Duncan comes here to-night."
+    },
+    {
+      "role": 1,
+      "start": 226.58,
+      "end": 228.36,
+      "text": "And when goes hence?"
+    },
+    {
+      "role": 3,
+      "start": 228.36,
+      "end": 231.22,
+      "text": "To-morrow, as he purposes."
+    },
+    {
+      "role": 1,
+      "start": 231.22,
+      "end": 256.08,
+      "text": "O, never Shall sun that morrow see! Your face, my thane, is as a book where men May read strange matters. To beguile the time, Look like the time; bear welcome in your eye, Your hand, your tongue: look like the innocent flower, But be the serpent under't."
+    },
+    {
+      "role": 1,
+      "start": 256.08,
+      "end": 271.81,
+      "text": "He that's coming Must be provided for: and you shall put This night's great business into my dispatch; Which shall to all our nights and days to come Give solely sovereign sway and masterdom."
+    },
+    {
+      "role": 3,
+      "start": 271.81,
+      "end": 274.3,
+      "text": "We will speak further."
+    },
+    {
+      "role": 1,
+      "start": 274.3,
+      "end": 283.85,
+      "text": "Only look up clear; To alter favour ever is to fear: Leave all the rest to me."
+    },
+    {
+      "role": 0,
+      "start": 283.85,
+      "end": 286.7,
+      "text": "Exeunt."
+    }
+  ]
+}

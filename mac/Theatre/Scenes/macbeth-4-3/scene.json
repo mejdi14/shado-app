@@ -1,0 +1,531 @@
+{
+  "id": "macbeth-4-3",
+  "title": "Malcolm Tests Macduff",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Malcolm",
+    "Macduff",
+    "Doctor",
+    "Ross"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "mb",
+    "John Lieder",
+    "Eric M. Johnson",
+    "Rosalind Wills"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:13:55.54–00:28:06.56",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 851.02,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.6,
+      "text": "England. Before the King's palace. Enter Malcolm and Macduff."
+    },
+    {
+      "role": 1,
+      "start": 5.6,
+      "end": 12.07,
+      "text": "Let us seek out some desolate shade, and there Weep our sad bosoms empty."
+    },
+    {
+      "role": 2,
+      "start": 12.07,
+      "end": 32.24,
+      "text": "Let us rather Hold fast the mortal sword, and like good men Bestride our down-fall'n birthdom: each new morn New widows howl, new orphans cry, new sorrows Strike heaven on the face, that it resounds As if it felt with Scotland and yell'd out Like syllable of dolour."
+    },
+    {
+      "role": 1,
+      "start": 32.24,
+      "end": 53.96,
+      "text": "What I believe I'll wail, What know believe, and what I can redress, As I shall find the time to friend, I will. What you have spoke, it may be so perchance. This tyrant, whose sole name blisters our tongues, Was once thought honest: you have loved him well."
+    },
+    {
+      "role": 1,
+      "start": 53.96,
+      "end": 67.76,
+      "text": "He hath not touch'd you yet. I am young; but something You may deserve of him through me, and wisdom To offer up a weak poor innocent lamb To appease an angry god."
+    },
+    {
+      "role": 2,
+      "start": 67.76,
+      "end": 70.38,
+      "text": "I am not treacherous."
+    },
+    {
+      "role": 1,
+      "start": 70.38,
+      "end": 92.66,
+      "text": "But Macbeth is. A good and virtuous nature may recoil In an imperial charge. But I shall crave your pardon; That which you are my thoughts cannot transpose: Angels are bright still, though the brightest fell; Though all things foul would wear the brows of grace, Yet grace must still look so."
+    },
+    {
+      "role": 2,
+      "start": 92.66,
+      "end": 96.0,
+      "text": "I have lost my hopes."
+    },
+    {
+      "role": 1,
+      "start": 96.0,
+      "end": 118.96,
+      "text": "Perchance even there where I did find my doubts. Why in that rawness left you wife and child, Those precious motives, those strong knots of love, Without leave-taking? I pray you, Let not my jealousies be your dishonours, But mine own safeties. You may be rightly just, Whatever I shall think."
+    },
+    {
+      "role": 2,
+      "start": 118.96,
+      "end": 143.3,
+      "text": "Bleed, bleed, poor country! Great tyranny! lay thou thy basis sure, For goodness dare not cheque thee: wear thou thy wrongs; The title is affeer'd! Fare thee well, lord: I would not be the villain that thou think'st For the whole space that's in the tyrant's grasp, And the rich East to boot."
+    },
+    {
+      "role": 1,
+      "start": 143.3,
+      "end": 161.0,
+      "text": "Be not offended: I speak not as in absolute fear of you. I think our country sinks beneath the yoke; It weeps, it bleeds; and each new day a gash Is added to her wounds: I think withal There would be hands uplifted in my right;"
+    },
+    {
+      "role": 1,
+      "start": 161.0,
+      "end": 180.77,
+      "text": "And here from gracious England have I offer Of goodly thousands: but, for all this, When I shall tread upon the tyrant's head, Or wear it on my sword, yet my poor country Shall have more vices than it had before, More suffer and more sundry ways than ever, By him that shall succeed."
+    },
+    {
+      "role": 2,
+      "start": 180.77,
+      "end": 182.37,
+      "text": "What should he be?"
+    },
+    {
+      "role": 1,
+      "start": 182.37,
+      "end": 199.1,
+      "text": "It is myself I mean: in whom I know All the particulars of vice so grafted That, when they shall be open'd, black Macbeth Will seem as pure as snow, and the poor state Esteem him as a lamb, being compared With my confineless harms."
+    },
+    {
+      "role": 2,
+      "start": 199.1,
+      "end": 206.47,
+      "text": "Not in the legions Of horrid hell can come a devil more damn'd In evils to top Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 206.47,
+      "end": 221.7,
+      "text": "I grant him bloody, Luxurious, avaricious, false, deceitful, Sudden, malicious, smacking of every sin That has a name: but there's no bottom, none, In my voluptuousness:"
+    },
+    {
+      "role": 1,
+      "start": 221.7,
+      "end": 237.67,
+      "text": "your wives, your daughters, Your matrons and your maids, could not fill up The cistern of my lust, and my desire All continent impediments would o'erbear That did oppose my will: better Macbeth Than such an one to reign."
+    },
+    {
+      "role": 2,
+      "start": 237.67,
+      "end": 256.93,
+      "text": "Boundless intemperance In nature is a tyranny; it hath been The untimely emptying of the happy throne And fall of many kings. But fear not yet To take upon you what is yours: you may Convey your pleasures in a spacious plenty, And yet seem cold, the time you may so hoodwink."
+    },
+    {
+      "role": 2,
+      "start": 256.93,
+      "end": 268.22,
+      "text": "We have willing dames enough: there cannot be That vulture in you, to devour so many As will to greatness dedicate themselves, Finding it so inclined."
+    },
+    {
+      "role": 1,
+      "start": 268.22,
+      "end": 283.47,
+      "text": "With this there grows In my most ill-composed affection such A stanchless avarice that, were I king, I should cut off the nobles for their lands, Desire his jewels and this other's house:"
+    },
+    {
+      "role": 1,
+      "start": 283.47,
+      "end": 295.28,
+      "text": "And my more-having would be as a sauce To make me hunger more; that I should forge Quarrels unjust against the good and loyal, Destroying them for wealth."
+    },
+    {
+      "role": 2,
+      "start": 295.28,
+      "end": 316.89,
+      "text": "This avarice Sticks deeper, grows with more pernicious root Than summer-seeming lust, and it hath been The sword of our slain kings: yet do not fear; Scotland hath foisons to fill up your will. Of your mere own: all these are portable, With other graces weigh'd."
+    },
+    {
+      "role": 1,
+      "start": 316.89,
+      "end": 339.8,
+      "text": "But I have none: the king-becoming graces, As justice, verity, temperance, stableness, Bounty, perseverance, mercy, lowliness, Devotion, patience, courage, fortitude, I have no relish of them, but abound In the division of each several crime, Acting it many ways."
+    },
+    {
+      "role": 1,
+      "start": 339.8,
+      "end": 349.72,
+      "text": "Nay, had I power, I should Pour the sweet milk of concord into hell, Uproar the universal peace, confound All unity on earth."
+    },
+    {
+      "role": 2,
+      "start": 349.72,
+      "end": 352.14,
+      "text": "O Scotland, Scotland!"
+    },
+    {
+      "role": 1,
+      "start": 352.14,
+      "end": 357.7,
+      "text": "If such a one be fit to govern, speak: I am as I have spoken."
+    },
+    {
+      "role": 2,
+      "start": 357.7,
+      "end": 377.47,
+      "text": "Fit to govern! No, not to live. O nation miserable, With an untitled tyrant bloody-scepter'd, When shalt thou see thy wholesome days again, Since that the truest issue of thy throne By his own interdiction stands accursed, And does blaspheme his breed?"
+    },
+    {
+      "role": 2,
+      "start": 377.47,
+      "end": 398.49,
+      "text": "Thy royal father Was a most sainted king: the queen that bore thee, Oftener upon her knees than on her feet, Died every day she lived. Fare thee well! These evils thou repeat'st upon thyself Have banish'd me from Scotland. O my breast, Thy hope ends here!"
+    },
+    {
+      "role": 1,
+      "start": 398.49,
+      "end": 426.78,
+      "text": "Macduff, this noble passion, Child of integrity, hath from my soul Wiped the black scruples, reconciled my thoughts To thy good truth and honour. Devilish Macbeth By many of these trains hath sought to win me Into his power, and modest wisdom plucks me From over-credulous haste: but God above Deal between thee and me!"
+    },
+    {
+      "role": 1,
+      "start": 426.78,
+      "end": 440.1,
+      "text": "for even now I put myself to thy direction, and Unspeak mine own detraction, here abjure The taints and blames I laid upon myself, For strangers to my nature."
+    },
+    {
+      "role": 1,
+      "start": 440.1,
+      "end": 462.19,
+      "text": "I am yet Unknown to woman, never was forsworn, Scarcely have coveted what was mine own, At no time broke my faith, would not betray The devil to his fellow and delight No less in truth than life: my first false speaking Was this upon myself:"
+    },
+    {
+      "role": 1,
+      "start": 462.19,
+      "end": 487.09,
+      "text": "what I am truly, Is thine and my poor country's to command: Whither indeed, before thy here-approach, Old Siward, with ten thousand warlike men, Already at a point, was setting forth. Now we'll together; and the chance of goodness Be like our warranted quarrel! Why are you silent?"
+    },
+    {
+      "role": 2,
+      "start": 487.09,
+      "end": 493.34,
+      "text": "Such welcome and unwelcome things at once 'Tis hard to reconcile."
+    },
+    {
+      "role": 0,
+      "start": 493.34,
+      "end": 495.38,
+      "text": "Enter a Doctor."
+    },
+    {
+      "role": 1,
+      "start": 495.38,
+      "end": 500.2,
+      "text": "Well; more anon.--Comes the king forth, I pray you?"
+    },
+    {
+      "role": 3,
+      "start": 500.2,
+      "end": 513.0,
+      "text": "Ay, sir; there are a crew of wretched souls That stay his cure: their malady convinces The great assay of art; but at his touch-- Such sanctity hath heaven given his hand-- They presently amend."
+    },
+    {
+      "role": 1,
+      "start": 513.0,
+      "end": 514.68,
+      "text": "I thank you, doctor."
+    },
+    {
+      "role": 0,
+      "start": 514.68,
+      "end": 516.38,
+      "text": "Exit Doctor."
+    },
+    {
+      "role": 2,
+      "start": 516.38,
+      "end": 519.12,
+      "text": "What's the disease he means?"
+    },
+    {
+      "role": 1,
+      "start": 519.12,
+      "end": 545.53,
+      "text": "'Tis call'd the evil: A most miraculous work in this good king; Which often, since my here-remain in England, I have seen him do. How he solicits heaven, Himself best knows: but strangely-visited people, All swoln and ulcerous, pitiful to the eye, The mere despair of surgery, he cures,"
+    },
+    {
+      "role": 1,
+      "start": 545.53,
+      "end": 567.91,
+      "text": "Hanging a golden stamp about their necks, Put on with holy prayers: and 'tis spoken, To the succeeding royalty he leaves The healing benediction. With this strange virtue, He hath a heavenly gift of prophecy, And sundry blessings hang about his throne, That speak him full of grace."
+    },
+    {
+      "role": 0,
+      "start": 567.91,
+      "end": 570.0,
+      "text": "Enter Ross."
+    },
+    {
+      "role": 2,
+      "start": 570.0,
+      "end": 572.14,
+      "text": "See, who comes here?"
+    },
+    {
+      "role": 1,
+      "start": 572.14,
+      "end": 577.56,
+      "text": "My countryman; but yet I know him not."
+    },
+    {
+      "role": 2,
+      "start": 577.56,
+      "end": 580.82,
+      "text": "My ever-gentle cousin, welcome hither."
+    },
+    {
+      "role": 1,
+      "start": 580.82,
+      "end": 588.5,
+      "text": "I know him now. Good God, betimes remove The means that makes us strangers!"
+    },
+    {
+      "role": 4,
+      "start": 588.5,
+      "end": 590.53,
+      "text": "Sir, amen."
+    },
+    {
+      "role": 2,
+      "start": 590.53,
+      "end": 592.94,
+      "text": "Stands Scotland where it did?"
+    },
+    {
+      "role": 4,
+      "start": 592.94,
+      "end": 607.3,
+      "text": "Alas, poor country! Almost afraid to know itself. It cannot Be call'd our mother, but our grave; where nothing, But who knows nothing, is once seen to smile; Where sighs and groans and shrieks that rend the air Are made, not mark'd;"
+    },
+    {
+      "role": 4,
+      "start": 607.3,
+      "end": 619.12,
+      "text": "where violent sorrow seems A modern ecstasy; the dead man's knell Is there scarce ask'd for who; and good men's lives Expire before the flowers in their caps, Dying or ere they sicken."
+    },
+    {
+      "role": 2,
+      "start": 619.12,
+      "end": 623.44,
+      "text": "O, relation Too nice, and yet too true!"
+    },
+    {
+      "role": 1,
+      "start": 623.44,
+      "end": 626.05,
+      "text": "What's the newest grief?"
+    },
+    {
+      "role": 4,
+      "start": 626.05,
+      "end": 630.92,
+      "text": "That of an hour's age doth hiss the speaker: Each minute teems a new one."
+    },
+    {
+      "role": 2,
+      "start": 630.92,
+      "end": 632.68,
+      "text": "How does my wife?"
+    },
+    {
+      "role": 4,
+      "start": 632.68,
+      "end": 635.26,
+      "text": "Why, well."
+    },
+    {
+      "role": 2,
+      "start": 635.26,
+      "end": 636.73,
+      "text": "And all my children?"
+    },
+    {
+      "role": 4,
+      "start": 636.73,
+      "end": 638.18,
+      "text": "Well too."
+    },
+    {
+      "role": 2,
+      "start": 638.18,
+      "end": 641.48,
+      "text": "The tyrant has not batter'd at their peace?"
+    },
+    {
+      "role": 4,
+      "start": 641.48,
+      "end": 645.74,
+      "text": "No; they were well at peace when I did leave 'em."
+    },
+    {
+      "role": 2,
+      "start": 645.74,
+      "end": 648.6,
+      "text": "But not a niggard of your speech: how goes't?"
+    },
+    {
+      "role": 4,
+      "start": 648.6,
+      "end": 655.48,
+      "text": "When I came hither to transport the tidings, Which I have heavily borne, there ran a rumour Of many worthy fellows that were out;"
+    },
+    {
+      "role": 4,
+      "start": 655.48,
+      "end": 667.51,
+      "text": "Which was to my belief witness'd the rather, For that I saw the tyrant's power a-foot: Now is the time of help; your eye in Scotland Would create soldiers, make our women fight, To doff their dire distresses."
+    },
+    {
+      "role": 1,
+      "start": 667.51,
+      "end": 680.54,
+      "text": "Be't their comfort We are coming thither: gracious England hath Lent us good Siward and ten thousand men; An older and a better soldier none That Christendom gives out."
+    },
+    {
+      "role": 4,
+      "start": 680.54,
+      "end": 688.88,
+      "text": "Would I could answer This comfort with the like! But I have words That would be howl'd out in the desert air, Where hearing should not latch them."
+    },
+    {
+      "role": 2,
+      "start": 688.88,
+      "end": 695.66,
+      "text": "What concern they? The general cause? or is it a fee-grief Due to some single breast?"
+    },
+    {
+      "role": 4,
+      "start": 695.66,
+      "end": 701.52,
+      "text": "No mind that's honest But in it shares some woe; though the main part Pertains to you alone."
+    },
+    {
+      "role": 2,
+      "start": 701.52,
+      "end": 705.55,
+      "text": "If it be mine, Keep it not from me, quickly let me have it."
+    },
+    {
+      "role": 4,
+      "start": 705.55,
+      "end": 711.84,
+      "text": "Let not your ears despise my tongue for ever, Which shall possess them with the heaviest sound That ever yet they heard."
+    },
+    {
+      "role": 2,
+      "start": 711.84,
+      "end": 715.03,
+      "text": "Hum! I guess at it."
+    },
+    {
+      "role": 4,
+      "start": 715.03,
+      "end": 723.82,
+      "text": "Your castle is surprised; your wife and babes Savagely slaughter'd: to relate the manner, Were, on the quarry of these murder'd deer, To add the death of you."
+    },
+    {
+      "role": 1,
+      "start": 723.82,
+      "end": 736.56,
+      "text": "Merciful heaven! What, man! ne'er pull your hat upon your brows; Give sorrow words: the grief that does not speak Whispers the o'er-fraught heart and bids it break."
+    },
+    {
+      "role": 2,
+      "start": 736.56,
+      "end": 739.8,
+      "text": "My children too?"
+    },
+    {
+      "role": 4,
+      "start": 739.8,
+      "end": 743.45,
+      "text": "Wife, children, servants, all That could be found."
+    },
+    {
+      "role": 2,
+      "start": 743.45,
+      "end": 747.82,
+      "text": "And I must be from thence! My wife kill'd too?"
+    },
+    {
+      "role": 4,
+      "start": 747.82,
+      "end": 749.19,
+      "text": "I have said."
+    },
+    {
+      "role": 1,
+      "start": 749.19,
+      "end": 756.56,
+      "text": "Be comforted: Let's make us medicines of our great revenge, To cure this deadly grief."
+    },
+    {
+      "role": 2,
+      "start": 756.56,
+      "end": 770.24,
+      "text": "He has no children. All my pretty ones? Did you say all? O hell-kite! All? What, all my pretty chickens and their dam At one fell swoop?"
+    },
+    {
+      "role": 1,
+      "start": 770.24,
+      "end": 772.59,
+      "text": "Dispute it like a man."
+    },
+    {
+      "role": 2,
+      "start": 772.59,
+      "end": 785.84,
+      "text": "I shall do so; But I must also feel it as a man: I cannot but remember such things were, That were most precious to me. Did heaven look on, And would not take their part?"
+    },
+    {
+      "role": 2,
+      "start": 785.84,
+      "end": 800.36,
+      "text": "Sinful Macduff, They were all struck for thee! naught that I am, Not for their own demerits, but for mine, Fell slaughter on their souls. Heaven rest them now!"
+    },
+    {
+      "role": 1,
+      "start": 800.36,
+      "end": 809.22,
+      "text": "Be this the whetstone of your sword: let grief Convert to anger; blunt not the heart, enrage it."
+    },
+    {
+      "role": 2,
+      "start": 809.22,
+      "end": 828.54,
+      "text": "O, I could play the woman with mine eyes And braggart with my tongue! But, gentle heavens, Cut short all intermission; front to front Bring thou this fiend of Scotland and myself; Within my sword's length set him; if he 'scape, Heaven forgive him too!"
+    },
+    {
+      "role": 1,
+      "start": 828.54,
+      "end": 849.26,
+      "text": "This tune goes manly. Come, go we to the king; our power is ready; Our lack is nothing but our leave; Macbeth Is ripe for shaking, and the powers above Put on their instruments. Receive what cheer you may: The night is long that never finds the day."
+    },
+    {
+      "role": 0,
+      "start": 849.26,
+      "end": 851.02,
+      "text": "Exeunt."
+    }
+  ]
+}

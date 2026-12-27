@@ -1,0 +1,229 @@
+{
+  "id": "macbeth-5-8",
+  "title": "Macbeth and Macduff",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene VIII",
+  "roles": [
+    "Narrator",
+    "Macbeth",
+    "Macduff",
+    "Malcolm",
+    "Siward",
+    "Ross",
+    "All"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Mark F. Smith",
+    "John Lieder",
+    "mb",
+    "Brian Edwards",
+    "Rosalind Wills",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_5_shakespeare_64kb.mp3",
+  "sourceRange": "00:17:59.51–00:22:43.08",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 283.57,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.65,
+      "text": "Another part of the field. Enter Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 3.65,
+      "end": 12.35,
+      "text": "Why should I play the Roman fool, and die On mine own sword? whiles I see lives, the gashes Do better upon them."
+    },
+    {
+      "role": 0,
+      "start": 12.35,
+      "end": 14.3,
+      "text": "Enter Macduff."
+    },
+    {
+      "role": 2,
+      "start": 14.3,
+      "end": 17.89,
+      "text": "Turn, hell-hound, turn!"
+    },
+    {
+      "role": 1,
+      "start": 17.89,
+      "end": 27.51,
+      "text": "Of all men else I have avoided thee: But get thee back; my soul is too much charged With blood of thine already."
+    },
+    {
+      "role": 2,
+      "start": 27.51,
+      "end": 36.45,
+      "text": "I have no words: My voice is in my sword: thou bloodier villain Than terms can give thee out!"
+    },
+    {
+      "role": 0,
+      "start": 36.45,
+      "end": 38.08,
+      "text": "They fight."
+    },
+    {
+      "role": 1,
+      "start": 38.08,
+      "end": 53.27,
+      "text": "Thou losest labour: As easy mayst thou the intrenchant air With thy keen sword impress as make me bleed: Let fall thy blade on vulnerable crests; I bear a charmed life, which must not yield, To one of woman born."
+    },
+    {
+      "role": 2,
+      "start": 53.27,
+      "end": 63.04,
+      "text": "Despair thy charm; And let the angel whom thou still hast served Tell thee, Macduff was from his mother's womb Untimely ripp'd."
+    },
+    {
+      "role": 1,
+      "start": 63.04,
+      "end": 80.6,
+      "text": "Accursed be that tongue that tells me so, For it hath cow'd my better part of man! And be these juggling fiends no more believed, That palter with us in a double sense; That keep the word of promise to our ear, And break it to our hope. I'll not fight with thee."
+    },
+    {
+      "role": 2,
+      "start": 80.6,
+      "end": 93.67,
+      "text": "Then yield thee, coward, And live to be the show and gaze o' the time: We'll have thee, as our rarer monsters are, Painted on a pole, and underwrit, 'Here may you see the tyrant.'"
+    },
+    {
+      "role": 1,
+      "start": 93.67,
+      "end": 100.54,
+      "text": "I will not yield, To kiss the ground before young Malcolm's feet, And to be baited with the rabble's curse."
+    },
+    {
+      "role": 1,
+      "start": 100.54,
+      "end": 116.7,
+      "text": "Though Birnam wood be come to Dunsinane, And thou opposed, being of no woman born, Yet I will try the last. Before my body I throw my warlike shield. Lay on, Macduff, And damn'd be him that first cries, 'Hold, enough!'"
+    },
+    {
+      "role": 0,
+      "start": 116.7,
+      "end": 129.35,
+      "text": "Exeunt, fighting. Alarums. Retreat. Flourish. Enter, with drum and colours, Malcolm, Siward, Ross, the other Thanes, and Soldiers."
+    },
+    {
+      "role": 3,
+      "start": 129.35,
+      "end": 132.92,
+      "text": "I would the friends we miss were safe arrived."
+    },
+    {
+      "role": 4,
+      "start": 132.92,
+      "end": 140.02,
+      "text": "Some must go off: and yet, by these I see, So great a day as this is cheaply bought."
+    },
+    {
+      "role": 3,
+      "start": 140.02,
+      "end": 144.39,
+      "text": "Macduff is missing, and your noble son."
+    },
+    {
+      "role": 5,
+      "start": 144.39,
+      "end": 156.72,
+      "text": "Your son, my lord, has paid a soldier's debt: He only lived but till he was a man; The which no sooner had his prowess confirm'd In the unshrinking station where he fought, But like a man he died."
+    },
+    {
+      "role": 4,
+      "start": 156.72,
+      "end": 158.34,
+      "text": "Then he is dead?"
+    },
+    {
+      "role": 5,
+      "start": 158.34,
+      "end": 164.47,
+      "text": "Ay, and brought off the field: your cause of sorrow Must not be measured by his worth, for then It hath no end."
+    },
+    {
+      "role": 4,
+      "start": 164.47,
+      "end": 167.0,
+      "text": "Had he his hurts before?"
+    },
+    {
+      "role": 5,
+      "start": 167.0,
+      "end": 168.83,
+      "text": "Ay, on the front."
+    },
+    {
+      "role": 4,
+      "start": 168.83,
+      "end": 178.89,
+      "text": "Why then, God's soldier be he! Had I as many sons as I have hairs, I would not wish them to a fairer death: And so, his knell is knoll'd."
+    },
+    {
+      "role": 3,
+      "start": 178.89,
+      "end": 183.35,
+      "text": "He's worth more sorrow, And that I'll spend for him."
+    },
+    {
+      "role": 4,
+      "start": 183.35,
+      "end": 193.28,
+      "text": "He's worth no more They say he parted well, and paid his score: And so, God be with him! Here comes newer comfort."
+    },
+    {
+      "role": 0,
+      "start": 193.28,
+      "end": 196.46,
+      "text": "Re-enter Macduff, with Macbeth's head."
+    },
+    {
+      "role": 2,
+      "start": 196.46,
+      "end": 217.51,
+      "text": "Hail, king! for so thou art: behold, where stands The usurper's cursed head: the time is free: I see thee compass'd with thy kingdom's pearl, That speak my salutation in their minds; Whose voices I desire aloud with mine: Hail, King of Scotland!"
+    },
+    {
+      "role": 6,
+      "start": 217.51,
+      "end": 219.83,
+      "text": "Hail, King of Scotland!"
+    },
+    {
+      "role": 0,
+      "start": 219.83,
+      "end": 221.07,
+      "text": "Flourish."
+    },
+    {
+      "role": 3,
+      "start": 221.07,
+      "end": 239.63,
+      "text": "We shall not spend a large expense of time Before we reckon with your several loves, And make us even with you. My thanes and kinsmen, Henceforth be earls, the first that ever Scotland In such an honour named."
+    },
+    {
+      "role": 3,
+      "start": 239.63,
+      "end": 262.81,
+      "text": "What's more to do, Which would be planted newly with the time, As calling home our exiled friends abroad That fled the snares of watchful tyranny; Producing forth the cruel ministers Of this dead butcher and his fiend-like queen, Who, as 'tis thought, by self and violent hands Took off her life;"
+    },
+    {
+      "role": 3,
+      "start": 262.81,
+      "end": 280.9,
+      "text": "this, and what needful else That calls upon us, by the grace of Grace, We will perform in measure, time and place: So, thanks to all at once and to each one, Whom we invite to see us crown'd at Scone."
+    },
+    {
+      "role": 0,
+      "start": 280.9,
+      "end": 283.57,
+      "text": "Flourish. Exeunt."
+    }
+  ]
+}

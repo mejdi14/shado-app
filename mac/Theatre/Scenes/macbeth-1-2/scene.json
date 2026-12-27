@@ -1,0 +1,197 @@
+{
+  "id": "macbeth-1-2",
+  "title": "News from the Battle",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Duncan",
+    "Malcolm",
+    "Sergeant",
+    "Lennox",
+    "Ross"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Joshua B. Christensen",
+    "mb",
+    "David Nicol",
+    "Mirza",
+    "Rosalind Wills"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:03.66–00:05:04.98",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 241.32,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 10.88,
+      "text": "A camp near Forres. Alarum within. Enter Duncan, Malcolm, Donalbain, Lennox, with Attendants, meeting a bleeding Sergeant."
+    },
+    {
+      "role": 1,
+      "start": 10.88,
+      "end": 18.46,
+      "text": "What bloody man is that? He can report, As seemeth by his plight, of the revolt The newest state."
+    },
+    {
+      "role": 2,
+      "start": 18.46,
+      "end": 31.21,
+      "text": "This is the sergeant Who like a good and hardy soldier fought 'Gainst my captivity. Hail, brave friend! Say to the king the knowledge of the broil As thou didst leave it."
+    },
+    {
+      "role": 3,
+      "start": 31.21,
+      "end": 52.62,
+      "text": "Doubtful it stood; As two spent swimmers, that do cling together And choke their art. The merciless Macdonwald-- Worthy to be a rebel, for to that The multiplying villanies of nature Do swarm upon him--from the western isles Of kerns and gallowglasses is supplied;"
+    },
+    {
+      "role": 3,
+      "start": 52.62,
+      "end": 76.83,
+      "text": "And fortune, on his damned quarrel smiling, Show'd like a rebel's whore: but all's too weak: For brave Macbeth--well he deserves that name-- Disdaining fortune, with his brandish'd steel, Which smoked with bloody execution, Like valour's minion carved out his passage Till he faced the slave;"
+    },
+    {
+      "role": 3,
+      "start": 76.83,
+      "end": 87.89,
+      "text": "Which ne'er shook hands, nor bade farewell to him, Till he unseam'd him from the nave to the chaps, And fix'd his head upon our battlements."
+    },
+    {
+      "role": 1,
+      "start": 87.89,
+      "end": 91.41,
+      "text": "O valiant cousin! worthy gentleman!"
+    },
+    {
+      "role": 3,
+      "start": 91.41,
+      "end": 104.14,
+      "text": "As whence the sun 'gins his reflection Shipwrecking storms and direful thunders break, So from that spring whence comfort seem'd to come Discomfort swells."
+    },
+    {
+      "role": 3,
+      "start": 104.14,
+      "end": 122.67,
+      "text": "Mark, king of Scotland, mark: No sooner justice had with valour arm'd Compell'd these skipping kerns to trust their heels, But the Norweyan lord surveying vantage, With furbish'd arms and new supplies of men Began a fresh assault."
+    },
+    {
+      "role": 1,
+      "start": 122.67,
+      "end": 127.18,
+      "text": "Dismay'd not this Our captains, Macbeth and Banquo?"
+    },
+    {
+      "role": 3,
+      "start": 127.18,
+      "end": 144.18,
+      "text": "Yes; As sparrows eagles, or the hare the lion. If I say sooth, I must report they were As cannons overcharged with double cracks, so they Doubly redoubled strokes upon the foe:"
+    },
+    {
+      "role": 3,
+      "start": 144.18,
+      "end": 158.02,
+      "text": "Except they meant to bathe in reeking wounds, Or memorise another Golgotha, I cannot tell. But I am faint, my gashes cry for help."
+    },
+    {
+      "role": 1,
+      "start": 158.02,
+      "end": 165.43,
+      "text": "So well thy words become thee as thy wounds; They smack of honour both. Go get him surgeons."
+    },
+    {
+      "role": 0,
+      "start": 165.43,
+      "end": 168.13,
+      "text": "Exit Sergeant, attended."
+    },
+    {
+      "role": 1,
+      "start": 168.13,
+      "end": 170.32,
+      "text": "Who comes here?"
+    },
+    {
+      "role": 0,
+      "start": 170.32,
+      "end": 172.02,
+      "text": "Enter Ross."
+    },
+    {
+      "role": 2,
+      "start": 172.02,
+      "end": 174.4,
+      "text": "The worthy thane of Ross."
+    },
+    {
+      "role": 4,
+      "start": 174.4,
+      "end": 180.16,
+      "text": "What a haste looks through his eyes! So should he look That seems to speak things strange."
+    },
+    {
+      "role": 5,
+      "start": 180.16,
+      "end": 181.77,
+      "text": "God save the king!"
+    },
+    {
+      "role": 1,
+      "start": 181.77,
+      "end": 184.48,
+      "text": "Whence camest thou, worthy thane?"
+    },
+    {
+      "role": 5,
+      "start": 184.48,
+      "end": 197.48,
+      "text": "From Fife, great king; Where the Norweyan banners flout the sky And fan our people cold. Norway himself, With terrible numbers, Assisted by that most disloyal traitor The thane of Cawdor, began a dismal conflict;"
+    },
+    {
+      "role": 5,
+      "start": 197.48,
+      "end": 210.43,
+      "text": "Till that Bellona's bridegroom, lapp'd in proof, Confronted him with self-comparisons, Point against point rebellious, arm 'gainst arm. Curbing his lavish spirit: and, to conclude, The victory fell on us."
+    },
+    {
+      "role": 1,
+      "start": 210.43,
+      "end": 212.32,
+      "text": "Great happiness!"
+    },
+    {
+      "role": 5,
+      "start": 212.32,
+      "end": 223.21,
+      "text": "That now Sweno, the Norways' king, craves composition: Nor would we deign him burial of his men Till he disbursed at Saint Colme's inch Ten thousand dollars to our general use."
+    },
+    {
+      "role": 1,
+      "start": 223.21,
+      "end": 234.53,
+      "text": "No more that thane of Cawdor shall deceive Our bosom interest: go pronounce his present death, And with his former title greet Macbeth."
+    },
+    {
+      "role": 5,
+      "start": 234.53,
+      "end": 236.08,
+      "text": "I'll see it done."
+    },
+    {
+      "role": 1,
+      "start": 236.08,
+      "end": 239.12,
+      "text": "What he hath lost noble Macbeth hath won."
+    },
+    {
+      "role": 0,
+      "start": 239.12,
+      "end": 241.32,
+      "text": "Exeunt."
+    }
+  ]
+}

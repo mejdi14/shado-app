@@ -1,0 +1,99 @@
+{
+  "id": "macbeth-1-1",
+  "title": "The Witches Meet",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "First Witch",
+    "Second Witch",
+    "Third Witch",
+    "All"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Jennifer Stearns",
+    "Kristin Hughes",
+    "Charlene V. Smith",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:20.42–00:01:00.58",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 40.16,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.8,
+      "text": "A desert place. Thunder and lightning. Enter three Witches."
+    },
+    {
+      "role": 1,
+      "start": 5.8,
+      "end": 11.34,
+      "text": "When shall we three meet again In thunder, lightning, or in rain?"
+    },
+    {
+      "role": 2,
+      "start": 11.34,
+      "end": 16.34,
+      "text": "When the hurlyburly's done, When the battle's lost and won."
+    },
+    {
+      "role": 3,
+      "start": 16.34,
+      "end": 19.26,
+      "text": "That will be ere the set of sun."
+    },
+    {
+      "role": 1,
+      "start": 19.26,
+      "end": 20.82,
+      "text": "Where the place?"
+    },
+    {
+      "role": 2,
+      "start": 20.82,
+      "end": 22.32,
+      "text": "Upon the heath."
+    },
+    {
+      "role": 3,
+      "start": 22.32,
+      "end": 25.06,
+      "text": "There to meet with Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 25.06,
+      "end": 27.28,
+      "text": "I come, Graymalkin!"
+    },
+    {
+      "role": 2,
+      "start": 27.28,
+      "end": 29.09,
+      "text": "Paddock calls."
+    },
+    {
+      "role": 3,
+      "start": 29.09,
+      "end": 30.6,
+      "text": "Anon."
+    },
+    {
+      "role": 4,
+      "start": 30.6,
+      "end": 37.3,
+      "text": "Fair is foul, and foul is fair: Hover through the fog and filthy air."
+    },
+    {
+      "role": 0,
+      "start": 37.3,
+      "end": 40.16,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "macbeth-2-2",
+  "title": "After the Murder",
+  "play": "Macbeth",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Lady Macbeth",
+    "Macbeth"
+  ],
+  "readers": [
+    "J. M. Smallheer",
+    "Elizabeth Klett",
+    "Mark F. Smith"
+  ],
+  "sourceURL": "https://archive.org/download/macbeth_0810_librivox/macbeth_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:04:13.90–00:09:13.00",
+  "textURL": "https://shakespeare.mit.edu/macbeth/full.html",
+  "duration": 299.1,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.72,
+      "text": "The same. Enter Lady Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 3.72,
+      "end": 19.6,
+      "text": "That which hath made them drunk hath made me bold; What hath quench'd them hath given me fire. Hark! Peace! It was the owl that shriek'd, the fatal bellman, Which gives the stern'st good-night."
+    },
+    {
+      "role": 1,
+      "start": 19.6,
+      "end": 35.51,
+      "text": "He is about it: The doors are open; and the surfeited grooms Do mock their charge with snores: I have drugg'd their possets, That death and nature do contend about them, Whether they live or die."
+    },
+    {
+      "role": 0,
+      "start": 35.51,
+      "end": 36.74,
+      "text": "Within."
+    },
+    {
+      "role": 2,
+      "start": 36.74,
+      "end": 39.66,
+      "text": "Who's there? what, ho!"
+    },
+    {
+      "role": 1,
+      "start": 39.66,
+      "end": 59.4,
+      "text": "Alack, I am afraid they have awaked, And 'tis not done. The attempt and not the deed Confounds us. Hark! I laid their daggers ready; He could not miss 'em. Had he not resembled My father as he slept, I had done't."
+    },
+    {
+      "role": 0,
+      "start": 59.4,
+      "end": 61.37,
+      "text": "Enter Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 61.37,
+      "end": 63.38,
+      "text": "My husband!"
+    },
+    {
+      "role": 2,
+      "start": 63.38,
+      "end": 67.86,
+      "text": "I have done the deed. Didst thou not hear a noise?"
+    },
+    {
+      "role": 1,
+      "start": 67.86,
+      "end": 72.48,
+      "text": "I heard the owl scream and the crickets cry. Did not you speak?"
+    },
+    {
+      "role": 2,
+      "start": 72.48,
+      "end": 73.52,
+      "text": "When?"
+    },
+    {
+      "role": 1,
+      "start": 73.52,
+      "end": 74.6,
+      "text": "Now."
+    },
+    {
+      "role": 2,
+      "start": 74.6,
+      "end": 76.26,
+      "text": "As I descended?"
+    },
+    {
+      "role": 1,
+      "start": 76.26,
+      "end": 77.58,
+      "text": "Ay."
+    },
+    {
+      "role": 2,
+      "start": 77.58,
+      "end": 80.74,
+      "text": "Hark! Who lies i' the second chamber?"
+    },
+    {
+      "role": 1,
+      "start": 80.74,
+      "end": 82.44,
+      "text": "Donalbain."
+    },
+    {
+      "role": 2,
+      "start": 82.44,
+      "end": 85.12,
+      "text": "This is a sorry sight."
+    },
+    {
+      "role": 0,
+      "start": 85.12,
+      "end": 87.07,
+      "text": "Looking on his hands."
+    },
+    {
+      "role": 1,
+      "start": 87.07,
+      "end": 90.52,
+      "text": "A foolish thought, to say a sorry sight."
+    },
+    {
+      "role": 2,
+      "start": 90.52,
+      "end": 102.61,
+      "text": "There's one did laugh in's sleep, and one cried 'Murder!' That they did wake each other: I stood and heard them: But they did say their prayers, and address'd them Again to sleep."
+    },
+    {
+      "role": 1,
+      "start": 102.61,
+      "end": 105.34,
+      "text": "There are two lodged together."
+    },
+    {
+      "role": 2,
+      "start": 105.34,
+      "end": 118.82,
+      "text": "One cried 'God bless us!' and 'Amen' the other; As they had seen me with these hangman's hands. Listening their fear, I could not say 'Amen,' When they did say 'God bless us!'"
+    },
+    {
+      "role": 1,
+      "start": 118.82,
+      "end": 122.04,
+      "text": "Consider it not so deeply."
+    },
+    {
+      "role": 2,
+      "start": 122.04,
+      "end": 129.76,
+      "text": "But wherefore could not I pronounce 'Amen'? I had most need of blessing, and 'Amen' Stuck in my throat."
+    },
+    {
+      "role": 1,
+      "start": 129.76,
+      "end": 134.62,
+      "text": "These deeds must not be thought After these ways; so, it will make us mad."
+    },
+    {
+      "role": 2,
+      "start": 134.62,
+      "end": 157.24,
+      "text": "Methought I heard a voice cry 'Sleep no more! Macbeth does murder sleep', the innocent sleep, Sleep that knits up the ravell'd sleeve of care, The death of each day's life, sore labour's bath, Balm of hurt minds, great nature's second course, Chief nourisher in life's feast,--"
+    },
+    {
+      "role": 1,
+      "start": 157.24,
+      "end": 159.46,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 2,
+      "start": 159.46,
+      "end": 171.3,
+      "text": "Still it cried 'Sleep no more!' to all the house: 'Glamis hath murder'd sleep, and therefore Cawdor Shall sleep no more; Macbeth shall sleep no more.'"
+    },
+    {
+      "role": 1,
+      "start": 171.3,
+      "end": 185.01,
+      "text": "Who was it that thus cried? Why, worthy thane, You do unbend your noble strength, to think So brainsickly of things. Go get some water, And wash this filthy witness from your hand."
+    },
+    {
+      "role": 1,
+      "start": 185.01,
+      "end": 193.5,
+      "text": "Why did you bring these daggers from the place? They must lie there: go carry them; and smear The sleepy grooms with blood."
+    },
+    {
+      "role": 2,
+      "start": 193.5,
+      "end": 200.27,
+      "text": "I'll go no more: I am afraid to think what I have done; Look on't again I dare not."
+    },
+    {
+      "role": 1,
+      "start": 200.27,
+      "end": 218.36,
+      "text": "Infirm of purpose! Give me the daggers: the sleeping and the dead Are but as pictures: 'tis the eye of childhood That fears a painted devil. If he do bleed, I'll gild the faces of the grooms withal; For it must seem their guilt."
+    },
+    {
+      "role": 0,
+      "start": 218.36,
+      "end": 222.14,
+      "text": "Exit. Knocking within."
+    },
+    {
+      "role": 2,
+      "start": 222.14,
+      "end": 246.5,
+      "text": "Whence is that knocking? How is't with me, when every noise appals me? What hands are here? ha! they pluck out mine eyes. Will all great Neptune's ocean wash this blood Clean from my hand? No, this my hand will rather The multitudinous seas in incarnadine, Making the green one red."
+    },
+    {
+      "role": 0,
+      "start": 246.5,
+      "end": 249.26,
+      "text": "Re-enter Lady Macbeth."
+    },
+    {
+      "role": 1,
+      "start": 249.26,
+      "end": 256.66,
+      "text": "My hands are of your colour; but I shame To wear a heart so white."
+    },
+    {
+      "role": 0,
+      "start": 256.66,
+      "end": 259.39,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 259.39,
+      "end": 272.17,
+      "text": "I hear a knocking At the south entry: retire we to our chamber; A little water clears us of this deed: How easy is it, then! Your constancy Hath left you unattended."
+    },
+    {
+      "role": 0,
+      "start": 272.17,
+      "end": 274.27,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 274.27,
+      "end": 285.18,
+      "text": "Hark! more knocking. Get on your nightgown, lest occasion call us, And show us to be watchers. Be not lost So poorly in your thoughts."
+    },
+    {
+      "role": 2,
+      "start": 285.18,
+      "end": 289.96,
+      "text": "To know my deed, 'twere best not know myself."
+    },
+    {
+      "role": 0,
+      "start": 289.96,
+      "end": 292.02,
+      "text": "Knocking within."
+    },
+    {
+      "role": 2,
+      "start": 292.02,
+      "end": 296.43,
+      "text": "Wake Duncan with thy knocking! I would thou couldst!"
+    },
+    {
+      "role": 0,
+      "start": 296.43,
+      "end": 299.1,
+      "text": "Exeunt."
+    }
+  ]
+}
