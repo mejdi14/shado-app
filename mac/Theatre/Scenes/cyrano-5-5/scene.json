@@ -1,0 +1,883 @@
+{
+  "id": "cyrano-5-5",
+  "title": "Cyrano’s Gazette",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act V, Scene V",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Cyrano",
+    "Sister Martha"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "Adamski",
+    "hggarrett"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_06_rostand_64kb.mp3",
+  "sourceRange": "00:12:32.49–00:22:14.23",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 581.74,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.19,
+      "text": "Roxane, Cyrano and, for a moment, Sister Martha."
+    },
+    {
+      "role": 0,
+      "start": 6.19,
+      "end": 7.7,
+      "text": "Without turning round."
+    },
+    {
+      "role": 1,
+      "start": 7.7,
+      "end": 9.55,
+      "text": "What was I saying?…"
+    },
+    {
+      "role": 0,
+      "start": 9.55,
+      "end": 28.91,
+      "text": "She embroiders. Cyrano, very pale, his hat pulled down over his eyes, appears. The sister who had announced him retires. He descends the steps slowly, with a visible difficulty in holding himself upright, bearing heavily on his cane. Roxane still works at her tapestry."
+    },
+    {
+      "role": 1,
+      "start": 28.91,
+      "end": 33.42,
+      "text": "Time has dimmed the tints… How harmonize them now?"
+    },
+    {
+      "role": 0,
+      "start": 33.42,
+      "end": 35.87,
+      "text": "To Cyrano, with playful reproach."
+    },
+    {
+      "role": 1,
+      "start": 35.87,
+      "end": 44.48,
+      "text": "For the first time Late!—For the first time, all these fourteen years!"
+    },
+    {
+      "role": 0,
+      "start": 44.48,
+      "end": 52.31,
+      "text": "Who has succeeded in reaching the chair, and has seated himself—in a lively voice, which is in great contrast with his pale face."
+    },
+    {
+      "role": 2,
+      "start": 52.31,
+      "end": 57.41,
+      "text": "Ay! It is villainous! I raged—was stayed…"
+    },
+    {
+      "role": 1,
+      "start": 57.41,
+      "end": 58.32,
+      "text": "By?…"
+    },
+    {
+      "role": 2,
+      "start": 58.32,
+      "end": 61.23,
+      "text": "By a bold, unwelcome visitor."
+    },
+    {
+      "role": 0,
+      "start": 61.23,
+      "end": 63.13,
+      "text": "Absently, working."
+    },
+    {
+      "role": 1,
+      "start": 63.13,
+      "end": 64.35,
+      "text": "Some creditor?"
+    },
+    {
+      "role": 2,
+      "start": 64.35,
+      "end": 69.07,
+      "text": "Ay, cousin,—the last creditor Who has a debt to claim from me."
+    },
+    {
+      "role": 1,
+      "start": 69.07,
+      "end": 70.76,
+      "text": "And you Have paid it?"
+    },
+    {
+      "role": 2,
+      "start": 70.76,
+      "end": 81.41,
+      "text": "No, not yet! I put it off;—Said, 'Cry you mercy; this is Saturday, When I have get a standing rendezvous That naught defers. Call in an hour's time!'"
+    },
+    {
+      "role": 0,
+      "start": 81.41,
+      "end": 81.41,
+      "text": "Carelessly."
+    },
+    {
+      "role": 1,
+      "start": 81.41,
+      "end": 86.49,
+      "text": "Oh, well, a creditor can always wait! I shall not let you go ere twilight falls."
+    },
+    {
+      "role": 2,
+      "start": 86.49,
+      "end": 89.98,
+      "text": "Haply, perforce, I quit you ere it falls!"
+    },
+    {
+      "role": 0,
+      "start": 89.98,
+      "end": 101.31,
+      "text": "He shuts his eyes, and is silent for a moment. Sister Martha crosses the park from the chapel to the flight of steps. Roxane, seeing her, signs to her to approach."
+    },
+    {
+      "role": 0,
+      "start": 101.31,
+      "end": 102.47,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 102.47,
+      "end": 105.38,
+      "text": "How now? You have not teased the Sister?"
+    },
+    {
+      "role": 0,
+      "start": 105.38,
+      "end": 107.43,
+      "text": "Hastily opening his eyes."
+    },
+    {
+      "role": 2,
+      "start": 107.43,
+      "end": 108.13,
+      "text": "True!"
+    },
+    {
+      "role": 0,
+      "start": 108.13,
+      "end": 110.39,
+      "text": "In a comically loud voice."
+    },
+    {
+      "role": 2,
+      "start": 110.39,
+      "end": 112.03,
+      "text": "Sister! come here!"
+    },
+    {
+      "role": 0,
+      "start": 112.03,
+      "end": 113.99,
+      "text": "The sister glides up to him."
+    },
+    {
+      "role": 2,
+      "start": 113.99,
+      "end": 118.12,
+      "text": "Ha! ha! What? Those bright eyes Bent ever on the ground?"
+    },
+    {
+      "role": 0,
+      "start": 118.12,
+      "end": 122.9,
+      "text": "Who makes a movement of astonishment on seeing his face."
+    },
+    {
+      "role": 3,
+      "start": 122.9,
+      "end": 123.57,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 123.57,
+      "end": 125.9,
+      "text": "In a whisper, pointing to Roxane."
+    },
+    {
+      "role": 2,
+      "start": 125.9,
+      "end": 127.86,
+      "text": "Hush! 'tis naught!—"
+    },
+    {
+      "role": 0,
+      "start": 127.86,
+      "end": 130.39,
+      "text": "Loudly, in a blustering voice."
+    },
+    {
+      "role": 2,
+      "start": 130.39,
+      "end": 132.84,
+      "text": "I broke fast yesterday!"
+    },
+    {
+      "role": 0,
+      "start": 132.84,
+      "end": 133.76,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 133.76,
+      "end": 141.18,
+      "text": "I know, I know! That's how he is so pale! Come presently To the refectory, I'll make you drink A famous bowl of soup… You'll come?"
+    },
+    {
+      "role": 2,
+      "start": 141.18,
+      "end": 142.39,
+      "text": "Ay, ay!"
+    },
+    {
+      "role": 3,
+      "start": 142.39,
+      "end": 145.37,
+      "text": "There, see! You are more reasonable to-day!"
+    },
+    {
+      "role": 0,
+      "start": 145.37,
+      "end": 147.2,
+      "text": "Who hears them whispering."
+    },
+    {
+      "role": 1,
+      "start": 147.2,
+      "end": 149.2,
+      "text": "The Sister would convert you?"
+    },
+    {
+      "role": 3,
+      "start": 149.2,
+      "end": 150.53,
+      "text": "Nay, not I!"
+    },
+    {
+      "role": 2,
+      "start": 150.53,
+      "end": 158.39,
+      "text": "Hold! but it's true! You preach to me no more, You, once so glib with holy words! I am Astonished!…"
+    },
+    {
+      "role": 0,
+      "start": 158.39,
+      "end": 158.39,
+      "text": "With burlesque fury."
+    },
+    {
+      "role": 2,
+      "start": 158.39,
+      "end": 162.88,
+      "text": "Stay, I will surprise you too! Hark! I permit you…"
+    },
+    {
+      "role": 0,
+      "start": 162.88,
+      "end": 167.32,
+      "text": "He pretends to be seeking for something to tease her with, and to have found it."
+    },
+    {
+      "role": 2,
+      "start": 167.32,
+      "end": 172.55,
+      "text": "…It is something new!—To—pray for me, to-night, at chapel-time!"
+    },
+    {
+      "role": 1,
+      "start": 172.55,
+      "end": 174.21,
+      "text": "Oh! oh!"
+    },
+    {
+      "role": 0,
+      "start": 174.21,
+      "end": 174.21,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 174.21,
+      "end": 177.96,
+      "text": "Good Sister Martha is struck dumb!"
+    },
+    {
+      "role": 0,
+      "start": 177.96,
+      "end": 179.0,
+      "text": "Gently."
+    },
+    {
+      "role": 3,
+      "start": 179.0,
+      "end": 181.42,
+      "text": "I did not wait your leave to pray for you."
+    },
+    {
+      "role": 0,
+      "start": 181.42,
+      "end": 182.84,
+      "text": "She goes out."
+    },
+    {
+      "role": 0,
+      "start": 182.84,
+      "end": 186.62,
+      "text": "Turning to Roxane, who is still bending over her work."
+    },
+    {
+      "role": 2,
+      "start": 186.62,
+      "end": 191.9,
+      "text": "That tapestry! Beshrew me if my eyes Will ever see it finished!"
+    },
+    {
+      "role": 1,
+      "start": 191.9,
+      "end": 194.92,
+      "text": "I was sure To hear that well-known jest!"
+    },
+    {
+      "role": 0,
+      "start": 194.92,
+      "end": 197.86,
+      "text": "A light breeze causes the leaves to fall."
+    },
+    {
+      "role": 2,
+      "start": 197.86,
+      "end": 199.55,
+      "text": "The autumn leaves!"
+    },
+    {
+      "role": 0,
+      "start": 199.55,
+      "end": 203.09,
+      "text": "Lifting her head, and looking down the distant alley."
+    },
+    {
+      "role": 1,
+      "start": 203.09,
+      "end": 208.52,
+      "text": "Soft golden brown, like a Venetian's hair.—See how they fall!"
+    },
+    {
+      "role": 2,
+      "start": 208.52,
+      "end": 222.84,
+      "text": "Ay, see how brave they fall, In their last journey downward from the bough, To rot within the clay; yet, lovely still, Hiding the horror of the last decay, With all the wayward grace of careless flight!"
+    },
+    {
+      "role": 1,
+      "start": 222.84,
+      "end": 225.7,
+      "text": "What, melancholy—you?"
+    },
+    {
+      "role": 0,
+      "start": 225.7,
+      "end": 227.22,
+      "text": "Collecting himself."
+    },
+    {
+      "role": 2,
+      "start": 227.22,
+      "end": 229.73,
+      "text": "Nay, nay, Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 229.73,
+      "end": 236.7,
+      "text": "Then let the dead leaves fall the way they will… And chat. What, have you nothing new to tell, My Court Gazette?"
+    },
+    {
+      "role": 2,
+      "start": 236.7,
+      "end": 237.56,
+      "text": "Listen."
+    },
+    {
+      "role": 1,
+      "start": 237.56,
+      "end": 238.63,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 238.63,
+      "end": 240.75,
+      "text": "Growing whiter and whiter."
+    },
+    {
+      "role": 2,
+      "start": 240.75,
+      "end": 258.02,
+      "text": "Saturday The nineteenth: having eaten to excess Of pear-conserve, the King felt feverish; The lancet quelled this treasonable revolt, And the august pulse beats at normal pace."
+    },
+    {
+      "role": 2,
+      "start": 258.02,
+      "end": 274.27,
+      "text": "At the Queen's ball on Sunday thirty score Of best white waxen tapers were consumed. Our troops, they say, have chased the Austrians. Four sorcerers were hanged. The little dog Of Madame d'Athis took a dose…"
+    },
+    {
+      "role": 1,
+      "start": 274.27,
+      "end": 276.96,
+      "text": "I bid You hold your tongue, Monsieur de Bergerac!"
+    },
+    {
+      "role": 2,
+      "start": 276.96,
+      "end": 281.06,
+      "text": "Monday—not much—Claire changed protector."
+    },
+    {
+      "role": 1,
+      "start": 281.06,
+      "end": 282.01,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 282.01,
+      "end": 284.48,
+      "text": "Whose face changes more and more."
+    },
+    {
+      "role": 2,
+      "start": 284.48,
+      "end": 303.73,
+      "text": "Tuesday, the Court repaired to Fontainebleau. Wednesday, the Montglat said to Comte de Fiesque… No! Thursday—Mancini, Queen of France! (almost!) Friday, the Monglat to Count Fiesque said—'Yes!' And Saturday the twenty-sixth…"
+    },
+    {
+      "role": 0,
+      "start": 303.73,
+      "end": 308.4,
+      "text": "He closes his eyes. His head falls forward. Silence."
+    },
+    {
+      "role": 0,
+      "start": 308.4,
+      "end": 313.96,
+      "text": "Surprised at his voice ceasing, turns round, looks at him, and rising, terrified."
+    },
+    {
+      "role": 1,
+      "start": 313.96,
+      "end": 315.04,
+      "text": "He swoons!"
+    },
+    {
+      "role": 0,
+      "start": 315.04,
+      "end": 317.0,
+      "text": "She runs toward him crying."
+    },
+    {
+      "role": 1,
+      "start": 317.0,
+      "end": 317.9,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 317.9,
+      "end": 321.25,
+      "text": "Opening his eyes, in an unconcerned voice."
+    },
+    {
+      "role": 2,
+      "start": 321.25,
+      "end": 322.16,
+      "text": "What is this?"
+    },
+    {
+      "role": 0,
+      "start": 322.16,
+      "end": 328.84,
+      "text": "He sees Roxane bending over him, and, hastily pressing his hat on his head, and shrinking back in his chair."
+    },
+    {
+      "role": 2,
+      "start": 328.84,
+      "end": 331.95,
+      "text": "Nay, on my word 'Tis nothing! Let me be!"
+    },
+    {
+      "role": 1,
+      "start": 331.95,
+      "end": 332.48,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 332.48,
+      "end": 336.69,
+      "text": "That old wound Of Arras, sometimes,—as you know…"
+    },
+    {
+      "role": 1,
+      "start": 336.69,
+      "end": 337.82,
+      "text": "Dear friend!"
+    },
+    {
+      "role": 2,
+      "start": 337.82,
+      "end": 339.98,
+      "text": "'Tis nothing, 'twill pass soon;"
+    },
+    {
+      "role": 0,
+      "start": 339.98,
+      "end": 341.75,
+      "text": "He smiles with an effort."
+    },
+    {
+      "role": 2,
+      "start": 341.75,
+      "end": 344.04,
+      "text": "See!—it has passed!"
+    },
+    {
+      "role": 1,
+      "start": 344.04,
+      "end": 352.9,
+      "text": "Each of us has his wound; ay, I have mine,—Never healed up—not healed yet, my old wound!"
+    },
+    {
+      "role": 0,
+      "start": 352.9,
+      "end": 355.33,
+      "text": "She puts her hand on her breast."
+    },
+    {
+      "role": 1,
+      "start": 355.33,
+      "end": 363.11,
+      "text": "'Tis here, beneath this letter brown with age, All stained with tear-drops, and still stained with blood."
+    },
+    {
+      "role": 0,
+      "start": 363.11,
+      "end": 365.17,
+      "text": "Twilight begins to fall."
+    },
+    {
+      "role": 2,
+      "start": 365.17,
+      "end": 370.27,
+      "text": "His letter! Ah! you promised me one day That I should read it."
+    },
+    {
+      "role": 1,
+      "start": 370.27,
+      "end": 373.32,
+      "text": "What would you?—His letter?"
+    },
+    {
+      "role": 2,
+      "start": 373.32,
+      "end": 375.89,
+      "text": "Yes, I would fain,—to-day…"
+    },
+    {
+      "role": 0,
+      "start": 375.89,
+      "end": 378.39,
+      "text": "Giving the bag hung at her neck."
+    },
+    {
+      "role": 1,
+      "start": 378.39,
+      "end": 380.23,
+      "text": "See! here it is!"
+    },
+    {
+      "role": 0,
+      "start": 380.23,
+      "end": 381.21,
+      "text": "Taking it."
+    },
+    {
+      "role": 2,
+      "start": 381.21,
+      "end": 383.35,
+      "text": "Have I your leave to open?"
+    },
+    {
+      "role": 1,
+      "start": 383.35,
+      "end": 385.98,
+      "text": "Open—read!"
+    },
+    {
+      "role": 0,
+      "start": 385.98,
+      "end": 390.65,
+      "text": "She comes back to her tapestry frame, folds it up, sorts her wools."
+    },
+    {
+      "role": 0,
+      "start": 390.65,
+      "end": 391.55,
+      "text": "Reading."
+    },
+    {
+      "role": 2,
+      "start": 391.55,
+      "end": 412.09,
+      "text": "'Roxane, adieu! I soon must die! This very night, beloved; and I Feel my soul heavy with love untold. I die! No more, as in days of old, My loving, longing eyes will feast On your least gesture—ay, the least!"
+    },
+    {
+      "role": 2,
+      "start": 412.09,
+      "end": 426.77,
+      "text": "I mind me the way you touch your cheek With your finger, softly, as you speak! Ah me! I know that gesture well! My heart cries out!—I cry \"Farewell\"!'"
+    },
+    {
+      "role": 1,
+      "start": 426.77,
+      "end": 430.77,
+      "text": "But how you read that letter! One would think…"
+    },
+    {
+      "role": 0,
+      "start": 430.77,
+      "end": 432.3,
+      "text": "Continuing to read."
+    },
+    {
+      "role": 2,
+      "start": 432.3,
+      "end": 439.92,
+      "text": "'My life, my love, my jewel, my sweet, My heart has been yours in every beat!'"
+    },
+    {
+      "role": 0,
+      "start": 439.92,
+      "end": 443.4,
+      "text": "The shades of evening fall imperceptibly."
+    },
+    {
+      "role": 1,
+      "start": 443.4,
+      "end": 453.7,
+      "text": "You read in such a voice—so strange—and yet—It is not the first time I hear that voice!"
+    },
+    {
+      "role": 0,
+      "start": 453.7,
+      "end": 465.32,
+      "text": "She comes nearer very softly, without his perceiving it, passes behind his chair, and, noiselessly leaning over him, looks at the letter. The darkness deepens."
+    },
+    {
+      "role": 2,
+      "start": 465.32,
+      "end": 473.44,
+      "text": "'Here, dying, and there, in the land on high, I am he who loved, who loves you,—I…'"
+    },
+    {
+      "role": 0,
+      "start": 473.44,
+      "end": 475.65,
+      "text": "Putting her hand on his shoulder."
+    },
+    {
+      "role": 1,
+      "start": 475.65,
+      "end": 479.67,
+      "text": "How can you read? It is too dark to see!"
+    },
+    {
+      "role": 0,
+      "start": 479.67,
+      "end": 492.11,
+      "text": "He starts, turns, sees her close to him. Suddenly alarmed, he holds his head down. Then in the dusk, which has now completely enfolded them, she says, very slowly, with clasped hands."
+    },
+    {
+      "role": 1,
+      "start": 492.11,
+      "end": 501.74,
+      "text": "And, fourteen years long, he has played this part Of the kind old friend who comes to laugh and chat."
+    },
+    {
+      "role": 2,
+      "start": 501.74,
+      "end": 502.94,
+      "text": "Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 502.94,
+      "end": 504.31,
+      "text": "'Twas you!"
+    },
+    {
+      "role": 2,
+      "start": 504.31,
+      "end": 507.48,
+      "text": "No, never; Roxane, no!"
+    },
+    {
+      "role": 1,
+      "start": 507.48,
+      "end": 510.56,
+      "text": "I should have guessed, each time he said my name!"
+    },
+    {
+      "role": 2,
+      "start": 510.56,
+      "end": 512.91,
+      "text": "No, it was not I!"
+    },
+    {
+      "role": 1,
+      "start": 512.91,
+      "end": 514.5,
+      "text": "It was you!"
+    },
+    {
+      "role": 2,
+      "start": 514.5,
+      "end": 515.83,
+      "text": "I swear!"
+    },
+    {
+      "role": 1,
+      "start": 515.83,
+      "end": 521.01,
+      "text": "I see through all the generous counterfeit—The letters—you!"
+    },
+    {
+      "role": 2,
+      "start": 521.01,
+      "end": 521.65,
+      "text": "No."
+    },
+    {
+      "role": 1,
+      "start": 521.65,
+      "end": 524.66,
+      "text": "The sweet, mad love-words! You!"
+    },
+    {
+      "role": 2,
+      "start": 524.66,
+      "end": 525.87,
+      "text": "No!"
+    },
+    {
+      "role": 1,
+      "start": 525.87,
+      "end": 530.27,
+      "text": "The voice that thrilled the night—you, you!"
+    },
+    {
+      "role": 2,
+      "start": 530.27,
+      "end": 533.0,
+      "text": "I swear you err."
+    },
+    {
+      "role": 1,
+      "start": 533.0,
+      "end": 536.44,
+      "text": "The soul—it was your soul!"
+    },
+    {
+      "role": 2,
+      "start": 536.44,
+      "end": 538.12,
+      "text": "I loved you not."
+    },
+    {
+      "role": 1,
+      "start": 538.12,
+      "end": 539.69,
+      "text": "You loved me not?"
+    },
+    {
+      "role": 2,
+      "start": 539.69,
+      "end": 541.08,
+      "text": "'Twas he!"
+    },
+    {
+      "role": 1,
+      "start": 541.08,
+      "end": 542.52,
+      "text": "You loved me!"
+    },
+    {
+      "role": 2,
+      "start": 542.52,
+      "end": 543.56,
+      "text": "No!"
+    },
+    {
+      "role": 1,
+      "start": 543.56,
+      "end": 545.45,
+      "text": "See! how you falter now!"
+    },
+    {
+      "role": 2,
+      "start": 545.45,
+      "end": 548.13,
+      "text": "No, my sweet love, I never loved you!"
+    },
+    {
+      "role": 1,
+      "start": 548.13,
+      "end": 565.72,
+      "text": "Ah! Things dead, long dead, see! how they rise again!—Why, why keep silence all these fourteen years, When, on this letter, which he never wrote, The tears were your tears?"
+    },
+    {
+      "role": 0,
+      "start": 565.72,
+      "end": 567.88,
+      "text": "Holding out the letter to her."
+    },
+    {
+      "role": 2,
+      "start": 567.88,
+      "end": 569.87,
+      "text": "The bloodstains were his."
+    },
+    {
+      "role": 1,
+      "start": 569.87,
+      "end": 577.94,
+      "text": "Why, then, that noble silence,—kept so long—Broken to-day for the first time—why?"
+    },
+    {
+      "role": 2,
+      "start": 577.94,
+      "end": 578.86,
+      "text": "Why?…"
+    },
+    {
+      "role": 0,
+      "start": 578.86,
+      "end": 581.74,
+      "text": "Le Bret and Ragueneau enter running."
+    }
+  ]
+}

@@ -1,0 +1,3539 @@
+{
+  "id": "pygmalion-2-1",
+  "title": "Higgins’s Laboratory in Wimpole Street",
+  "play": "Pygmalion",
+  "author": "George Bernard Shaw",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Higgins",
+    "Pickering",
+    "Mrs. Pearce",
+    "Eliza",
+    "Doolittle"
+  ],
+  "readers": [
+    "Kirsten Ferreri & Mary Anderson",
+    "Alex Foster",
+    "Martin Clifton",
+    "Christiane Levesque",
+    "Kristin Hughes",
+    "David Barnes"
+  ],
+  "sourceURL": "https://archive.org/download/pygmalion_0906_librivox/pygmalion_act_2_64kb.mp3",
+  "sourceRange": "00:00:19.42–00:43:36.70",
+  "textURL": "https://www.gutenberg.org/ebooks/3825",
+  "duration": 2597.28,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.94,
+      "text": "Next day at 11 a.m. Higgins’s laboratory in Wimpole Street. It is a room on the first floor, looking on the street, and was meant for the drawing-room. The double doors are in the middle of the back hall;"
+    },
+    {
+      "role": 0,
+      "start": 12.94,
+      "end": 30.29,
+      "text": "and persons entering find in the corner to their right two tall file cabinets at right angles to one another against the walls. In this corner stands a flat writing-table, on which are a phonograph, a laryngoscope, a row of tiny organ pipes with a bellows,"
+    },
+    {
+      "role": 0,
+      "start": 30.29,
+      "end": 50.33,
+      "text": "a set of lamp chimneys for singing flames with burners attached to a gas plug in the wall by an indiarubber tube, several tuning-forks of different sizes, a life-size image of half a human head, showing in section the vocal organs, and a box containing a supply of wax cylinders for the phonograph."
+    },
+    {
+      "role": 0,
+      "start": 50.33,
+      "end": 67.36,
+      "text": "Further down the room, on the same side, is a fireplace, with a comfortable leather-covered easy-chair at the side of the hearth nearest the door, and a coal-scuttle. There is a clock on the mantelpiece. Between the fireplace and the phonograph table is a stand for newspapers."
+    },
+    {
+      "role": 0,
+      "start": 67.36,
+      "end": 77.17,
+      "text": "On the other side of the central door, to the left of the visitor, is a cabinet of shallow drawers. On it is a telephone and the telephone directory."
+    },
+    {
+      "role": 0,
+      "start": 77.17,
+      "end": 94.29,
+      "text": "The corner beyond, and most of the side wall, is occupied by a grand piano, with the keyboard at the end furthest from the door, and a bench for the player extending the full length of the keyboard. On the piano is a dessert dish heaped with fruit and sweets, mostly chocolates."
+    },
+    {
+      "role": 0,
+      "start": 94.29,
+      "end": 111.34,
+      "text": "The middle of the room is clear. Besides the easy chair, the piano bench, and two chairs at the phonograph table, there is one stray chair. It stands near the fireplace. On the walls, engravings; mostly Piranesis and mezzotint portraits. No paintings."
+    },
+    {
+      "role": 0,
+      "start": 111.34,
+      "end": 122.78,
+      "text": "Pickering is seated at the table, putting down some cards and a tuning-fork which he has been using. Higgins is standing up near him, closing two or three file drawers which are hanging out."
+    },
+    {
+      "role": 0,
+      "start": 122.78,
+      "end": 135.33,
+      "text": "He appears in the morning light as a robust, vital, appetizing sort of man of forty or thereabouts, dressed in a professional-looking black frock-coat with a white linen collar and black silk tie."
+    },
+    {
+      "role": 0,
+      "start": 135.33,
+      "end": 149.33,
+      "text": "He is of the energetic, scientific type, heartily, even violently interested in everything that can be studied as a scientific subject, and careless about himself and other people, including their feelings."
+    },
+    {
+      "role": 0,
+      "start": 149.33,
+      "end": 162.56,
+      "text": "He is, in fact, but for his years and size, rather like a very impetuous baby “taking notice” eagerly and loudly, and requiring almost as much watching to keep him out of unintended mischief."
+    },
+    {
+      "role": 0,
+      "start": 162.56,
+      "end": 176.84,
+      "text": "His manner varies from genial bullying when he is in a good humor to stormy petulance when anything goes wrong; but he is so entirely frank and void of malice that he remains likeable even in his least reasonable moments."
+    },
+    {
+      "role": 0,
+      "start": 176.84,
+      "end": 176.84,
+      "text": "As he shuts the last drawer."
+    },
+    {
+      "role": 1,
+      "start": 176.84,
+      "end": 179.54,
+      "text": "Well, I think that’s the whole show."
+    },
+    {
+      "role": 2,
+      "start": 179.54,
+      "end": 182.74,
+      "text": "It’s really amazing. I haven’t taken half of it in, you know."
+    },
+    {
+      "role": 1,
+      "start": 182.74,
+      "end": 185.13,
+      "text": "Would you like to go over any of it again?"
+    },
+    {
+      "role": 0,
+      "start": 185.13,
+      "end": 190.08,
+      "text": "Rising and coming to the fireplace, where he plants himself with his back to the fire."
+    },
+    {
+      "role": 2,
+      "start": 190.08,
+      "end": 193.65,
+      "text": "No, thank you; not now. I’m quite done up for this morning."
+    },
+    {
+      "role": 0,
+      "start": 193.65,
+      "end": 193.65,
+      "text": "Following him, and standing beside him on his left."
+    },
+    {
+      "role": 1,
+      "start": 193.65,
+      "end": 195.59,
+      "text": "Tired of listening to sounds?"
+    },
+    {
+      "role": 2,
+      "start": 195.59,
+      "end": 207.97,
+      "text": "Yes. It’s a fearful strain. I rather fancied myself because I can pronounce twenty-four distinct vowel sounds; but your hundred and thirty beat me. I can’t hear a bit of difference between most of them."
+    },
+    {
+      "role": 0,
+      "start": 207.97,
+      "end": 207.97,
+      "text": "Chuckling, and going over to the piano to eat sweets."
+    },
+    {
+      "role": 1,
+      "start": 207.97,
+      "end": 216.7,
+      "text": "Oh, that comes with practice. You hear no difference at first; but you keep on listening, and presently you find they’re all as different as A from B."
+    },
+    {
+      "role": 0,
+      "start": 216.7,
+      "end": 220.05,
+      "text": "Mrs. Pearce looks in: she is Higgins’s housekeeper."
+    },
+    {
+      "role": 1,
+      "start": 220.05,
+      "end": 221.05,
+      "text": "What’s the matter?"
+    },
+    {
+      "role": 0,
+      "start": 221.05,
+      "end": 221.05,
+      "text": "Hesitating, evidently perplexed."
+    },
+    {
+      "role": 3,
+      "start": 221.05,
+      "end": 223.07,
+      "text": "A young woman wants to see you, sir."
+    },
+    {
+      "role": 1,
+      "start": 223.07,
+      "end": 225.61,
+      "text": "A young woman! What does she want?"
+    },
+    {
+      "role": 3,
+      "start": 225.61,
+      "end": 234.8,
+      "text": "Well, sir, she says you’ll be glad to see her when you know what she’s come about. She’s quite a common girl, sir. Very common indeed."
+    },
+    {
+      "role": 3,
+      "start": 234.8,
+      "end": 247.07,
+      "text": "I should have sent her away, only I thought perhaps you wanted her to talk into your machines. I hope I’ve not done wrong; but really you see such queer people sometimes—you’ll excuse me, I’m sure, sir—"
+    },
+    {
+      "role": 1,
+      "start": 247.07,
+      "end": 249.93,
+      "text": "Oh, that’s all right, Mrs. Pearce. Has she an interesting accent?"
+    },
+    {
+      "role": 3,
+      "start": 249.93,
+      "end": 255.6,
+      "text": "Oh, something dreadful, sir, really. I don’t know how you can take an interest in it."
+    },
+    {
+      "role": 0,
+      "start": 255.6,
+      "end": 255.6,
+      "text": "To Pickering."
+    },
+    {
+      "role": 1,
+      "start": 255.6,
+      "end": 258.31,
+      "text": "Let’s have her up. Show her up, Mrs. Pearce."
+    },
+    {
+      "role": 0,
+      "start": 258.31,
+      "end": 263.31,
+      "text": "He rushes across to his working table and picks out a cylinder to use on the phonograph."
+    },
+    {
+      "role": 0,
+      "start": 263.31,
+      "end": 263.31,
+      "text": "Only half resigned to it."
+    },
+    {
+      "role": 3,
+      "start": 263.31,
+      "end": 265.73,
+      "text": "Very well, sir. It’s for you to say."
+    },
+    {
+      "role": 0,
+      "start": 265.73,
+      "end": 265.73,
+      "text": "She goes downstairs."
+    },
+    {
+      "role": 1,
+      "start": 265.73,
+      "end": 268.9,
+      "text": "This is rather a bit of luck. I’ll show you how I make records."
+    },
+    {
+      "role": 1,
+      "start": 268.9,
+      "end": 279.68,
+      "text": "We’ll set her talking; and I’ll take it down first in Bell’s visible Speech; then in broad Romic; and then we’ll get her on the phonograph so that you can turn her on as often as you like with the written transcript before you."
+    },
+    {
+      "role": 0,
+      "start": 279.68,
+      "end": 279.68,
+      "text": "Returning."
+    },
+    {
+      "role": 3,
+      "start": 279.68,
+      "end": 281.7,
+      "text": "This is the young woman, sir."
+    },
+    {
+      "role": 0,
+      "start": 281.7,
+      "end": 293.7,
+      "text": "The flower girl enters in state. She has a hat with three ostrich feathers, orange, sky-blue, and red. She has a nearly clean apron, and the shoddy coat has been tidied a little."
+    },
+    {
+      "role": 0,
+      "start": 293.7,
+      "end": 303.96,
+      "text": "The pathos of this deplorable figure, with its innocent vanity and consequential air, touches Pickering, who has already straightened himself in the presence of Mrs. Pearce."
+    },
+    {
+      "role": 0,
+      "start": 303.96,
+      "end": 318.76,
+      "text": "But as to Higgins, the only distinction he makes between men and women is that when he is neither bullying nor exclaiming to the heavens against some featherweight cross, he coaxes women as a child coaxes its nurse when it wants to get anything out of her."
+    },
+    {
+      "role": 0,
+      "start": 318.76,
+      "end": 318.76,
+      "text": "Brusquely, recognizing her with unconcealed disappointment, and at once, baby-like, making an intolerable grievance of it."
+    },
+    {
+      "role": 1,
+      "start": 318.76,
+      "end": 327.04,
+      "text": "Why, this is the girl I jotted down last night. She’s no use: I’ve got all the records I want of the Lisson Grove lingo; and I’m not going to waste another cylinder on it."
+    },
+    {
+      "role": 0,
+      "start": 327.04,
+      "end": 327.04,
+      "text": "To the girl."
+    },
+    {
+      "role": 1,
+      "start": 327.04,
+      "end": 328.72,
+      "text": "Be off with you: I don’t want you."
+    },
+    {
+      "role": 4,
+      "start": 328.72,
+      "end": 333.39,
+      "text": "Don’t you be so saucy. You ain’t heard what I come for yet."
+    },
+    {
+      "role": 0,
+      "start": 333.39,
+      "end": 333.39,
+      "text": "To Mrs. Pearce, who is waiting at the door for further instruction."
+    },
+    {
+      "role": 4,
+      "start": 333.39,
+      "end": 335.55,
+      "text": "Did you tell him I come in a taxi?"
+    },
+    {
+      "role": 3,
+      "start": 335.55,
+      "end": 340.63,
+      "text": "Nonsense, girl! what do you think a gentleman like Mr. Higgins cares what you came in?"
+    },
+    {
+      "role": 4,
+      "start": 340.63,
+      "end": 352.83,
+      "text": "Oh, we are proud! He ain’t above giving lessons, not him: I heard him say so. Well, I ain’t come here to ask for any compliment; and if my money’s not good enough I can go elsewhere."
+    },
+    {
+      "role": 1,
+      "start": 352.83,
+      "end": 354.26,
+      "text": "Good enough for what?"
+    },
+    {
+      "role": 4,
+      "start": 354.26,
+      "end": 363.07,
+      "text": "Good enough for ye—oo. Now you know, don’t you? I’m come to have lessons, I am. And to pay for em too: make no mistake."
+    },
+    {
+      "role": 0,
+      "start": 363.07,
+      "end": 363.07,
+      "text": "Stupent."
+    },
+    {
+      "role": 1,
+      "start": 363.07,
+      "end": 364.58,
+      "text": "WELL!!!"
+    },
+    {
+      "role": 0,
+      "start": 364.58,
+      "end": 364.58,
+      "text": "Recovering his breath with a gasp."
+    },
+    {
+      "role": 1,
+      "start": 364.58,
+      "end": 367.15,
+      "text": "What do you expect me to say to you?"
+    },
+    {
+      "role": 4,
+      "start": 367.15,
+      "end": 374.55,
+      "text": "Well, if you was a gentleman, you might ask me to sit down, I think. Don’t I tell you I’m bringing you business?"
+    },
+    {
+      "role": 1,
+      "start": 374.55,
+      "end": 378.45,
+      "text": "Pickering: shall we ask this baggage to sit down or shall we throw her out of the window?"
+    },
+    {
+      "role": 0,
+      "start": 378.45,
+      "end": 378.45,
+      "text": "Running away in terror to the piano, where she turns at bay."
+    },
+    {
+      "role": 4,
+      "start": 378.45,
+      "end": 380.15,
+      "text": "Ah—ah—ah—ow—ow—ow—oo!"
+    },
+    {
+      "role": 0,
+      "start": 380.15,
+      "end": 380.15,
+      "text": "Wounded and whimpering."
+    },
+    {
+      "role": 4,
+      "start": 380.15,
+      "end": 383.95,
+      "text": "I won’t be called a baggage when I’ve offered to pay like any lady."
+    },
+    {
+      "role": 0,
+      "start": 383.95,
+      "end": 389.21,
+      "text": "Motionless, the two men stare at her from the other side of the room, amazed."
+    },
+    {
+      "role": 0,
+      "start": 389.21,
+      "end": 389.21,
+      "text": "Gently."
+    },
+    {
+      "role": 2,
+      "start": 389.21,
+      "end": 391.02,
+      "text": "What is it you want, my girl?"
+    },
+    {
+      "role": 4,
+      "start": 391.02,
+      "end": 399.96,
+      "text": "I want to be a lady in a flower shop stead of selling at the corner of Tottenham Court Road. But they won’t take me unless I can talk more genteel."
+    },
+    {
+      "role": 4,
+      "start": 399.96,
+      "end": 407.24,
+      "text": "He said he could teach me. Well, here I am ready to pay him—not asking any favor—and he treats me as if I was dirt."
+    },
+    {
+      "role": 3,
+      "start": 407.24,
+      "end": 412.49,
+      "text": "How can you be such a foolish ignorant girl as to think you could afford to pay Mr. Higgins?"
+    },
+    {
+      "role": 4,
+      "start": 412.49,
+      "end": 417.45,
+      "text": "Why shouldn’t I? I know what lessons cost as well as you do; and I’m ready to pay."
+    },
+    {
+      "role": 1,
+      "start": 417.45,
+      "end": 418.65,
+      "text": "How much?"
+    },
+    {
+      "role": 0,
+      "start": 418.65,
+      "end": 418.65,
+      "text": "Coming back to him, triumphant."
+    },
+    {
+      "role": 4,
+      "start": 418.65,
+      "end": 424.99,
+      "text": "Now you’re talking! I thought you’d come off it when you saw a chance of getting back a bit of what you chucked at me last night."
+    },
+    {
+      "role": 0,
+      "start": 424.99,
+      "end": 424.99,
+      "text": "Confidentially."
+    },
+    {
+      "role": 4,
+      "start": 424.99,
+      "end": 426.9,
+      "text": "You’d had a drop in, hadn’t you?"
+    },
+    {
+      "role": 0,
+      "start": 426.9,
+      "end": 426.9,
+      "text": "Peremptorily."
+    },
+    {
+      "role": 1,
+      "start": 426.9,
+      "end": 428.32,
+      "text": "Sit down."
+    },
+    {
+      "role": 4,
+      "start": 428.32,
+      "end": 430.99,
+      "text": "Oh, if you’re going to make a compliment of it—"
+    },
+    {
+      "role": 0,
+      "start": 430.99,
+      "end": 430.99,
+      "text": "Thundering at her."
+    },
+    {
+      "role": 1,
+      "start": 430.99,
+      "end": 433.08,
+      "text": "Sit down."
+    },
+    {
+      "role": 0,
+      "start": 433.08,
+      "end": 433.08,
+      "text": "Severely."
+    },
+    {
+      "role": 3,
+      "start": 433.08,
+      "end": 435.26,
+      "text": "Sit down, girl. Do as you’re told."
+    },
+    {
+      "role": 0,
+      "start": 435.26,
+      "end": 442.36,
+      "text": "She places the stray chair near the hearthrug between Higgins and Pickering, and stands behind it waiting for the girl to sit down."
+    },
+    {
+      "role": 4,
+      "start": 442.36,
+      "end": 443.76,
+      "text": "Ah—ah—ah—ow—ow—oo!"
+    },
+    {
+      "role": 0,
+      "start": 443.76,
+      "end": 443.76,
+      "text": "She stands, half rebellious, half bewildered."
+    },
+    {
+      "role": 0,
+      "start": 443.76,
+      "end": 443.76,
+      "text": "Very courteous."
+    },
+    {
+      "role": 2,
+      "start": 443.76,
+      "end": 445.19,
+      "text": "Won’t you sit down?"
+    },
+    {
+      "role": 0,
+      "start": 445.19,
+      "end": 445.19,
+      "text": "Coyly."
+    },
+    {
+      "role": 4,
+      "start": 445.19,
+      "end": 447.19,
+      "text": "Don’t mind if I do."
+    },
+    {
+      "role": 0,
+      "start": 447.19,
+      "end": 447.19,
+      "text": "She sits down. Pickering returns to the hearthrug."
+    },
+    {
+      "role": 1,
+      "start": 447.19,
+      "end": 448.69,
+      "text": "What’s your name?"
+    },
+    {
+      "role": 4,
+      "start": 448.69,
+      "end": 449.96,
+      "text": "Liza Doolittle."
+    },
+    {
+      "role": 0,
+      "start": 449.96,
+      "end": 449.96,
+      "text": "Declaiming gravely."
+    },
+    {
+      "role": 1,
+      "start": 449.96,
+      "end": 454.21,
+      "text": "Eliza, Elizabeth, Betsy and Bess, They went to the woods to get a bird’s nes’:"
+    },
+    {
+      "role": 2,
+      "start": 454.21,
+      "end": 456.46,
+      "text": "They found a nest with four eggs in it:"
+    },
+    {
+      "role": 1,
+      "start": 456.46,
+      "end": 460.82,
+      "text": "They took one apiece, and left three in it."
+    },
+    {
+      "role": 0,
+      "start": 460.82,
+      "end": 460.82,
+      "text": "They laugh heartily at their own wit."
+    },
+    {
+      "role": 4,
+      "start": 460.82,
+      "end": 463.15,
+      "text": "Oh, don’t be silly."
+    },
+    {
+      "role": 3,
+      "start": 463.15,
+      "end": 465.79,
+      "text": "You mustn’t speak to the gentleman like that."
+    },
+    {
+      "role": 4,
+      "start": 465.79,
+      "end": 468.4,
+      "text": "Well, why won’t he speak sensible to me?"
+    },
+    {
+      "role": 1,
+      "start": 468.4,
+      "end": 472.66,
+      "text": "Come back to business. How much do you propose to pay me for the lessons?"
+    },
+    {
+      "role": 4,
+      "start": 472.66,
+      "end": 480.0,
+      "text": "Oh, I know what’s right. A lady friend of mine gets French lessons for eighteenpence an hour from a real French gentleman."
+    },
+    {
+      "role": 4,
+      "start": 480.0,
+      "end": 488.85,
+      "text": "Well, you wouldn’t have the face to ask me the same for teaching me my own language as you would for French; so I won’t give more than a shilling. Take it or leave it."
+    },
+    {
+      "role": 0,
+      "start": 488.85,
+      "end": 488.85,
+      "text": "Walking up and down the room, rattling his keys and his cash in his pockets."
+    },
+    {
+      "role": 1,
+      "start": 488.85,
+      "end": 498.34,
+      "text": "You know, Pickering, if you consider a shilling, not as a simple shilling, but as a percentage of this girl’s income, it works out as fully equivalent to sixty or seventy guineas from a millionaire."
+    },
+    {
+      "role": 2,
+      "start": 498.34,
+      "end": 499.46,
+      "text": "How so?"
+    },
+    {
+      "role": 1,
+      "start": 499.46,
+      "end": 505.09,
+      "text": "Figure it out. A millionaire has about 150 pounds a day. She earns about half-a-crown."
+    },
+    {
+      "role": 0,
+      "start": 505.09,
+      "end": 505.09,
+      "text": "Haughtily."
+    },
+    {
+      "role": 4,
+      "start": 505.09,
+      "end": 506.53,
+      "text": "Who told you I only—"
+    },
+    {
+      "role": 0,
+      "start": 506.53,
+      "end": 506.53,
+      "text": "Continuing."
+    },
+    {
+      "role": 1,
+      "start": 506.53,
+      "end": 517.62,
+      "text": "She offers me two-fifths of her day’s income for a lesson. Two-fifths of a millionaire’s income for a day would be somewhere about 60 pounds. It’s handsome. By George, it’s enormous! it’s the biggest offer I ever had."
+    },
+    {
+      "role": 0,
+      "start": 517.62,
+      "end": 517.62,
+      "text": "Rising, terrified."
+    },
+    {
+      "role": 4,
+      "start": 517.62,
+      "end": 524.47,
+      "text": "Sixty pounds! What are you talking about? I never offered you sixty pounds. Where would I get—"
+    },
+    {
+      "role": 1,
+      "start": 524.47,
+      "end": 525.61,
+      "text": "Hold your tongue."
+    },
+    {
+      "role": 0,
+      "start": 525.61,
+      "end": 525.61,
+      "text": "Weeping."
+    },
+    {
+      "role": 4,
+      "start": 525.61,
+      "end": 530.28,
+      "text": "But I ain’t got sixty pounds. Oh—"
+    },
+    {
+      "role": 3,
+      "start": 530.28,
+      "end": 534.85,
+      "text": "Don’t cry, you silly girl. Sit down. Nobody is going to touch your money."
+    },
+    {
+      "role": 1,
+      "start": 534.85,
+      "end": 540.72,
+      "text": "Somebody is going to touch you, with a broomstick, if you don’t stop snivelling. Sit down."
+    },
+    {
+      "role": 0,
+      "start": 540.72,
+      "end": 540.72,
+      "text": "Obeying slowly."
+    },
+    {
+      "role": 4,
+      "start": 540.72,
+      "end": 544.97,
+      "text": "Ah—ah—ah—ow—oo—o! One would think you was my father."
+    },
+    {
+      "role": 1,
+      "start": 544.97,
+      "end": 549.82,
+      "text": "If I decide to teach you, I’ll be worse than two fathers to you. Here!"
+    },
+    {
+      "role": 0,
+      "start": 549.82,
+      "end": 551.95,
+      "text": "He offers her his silk handkerchief."
+    },
+    {
+      "role": 4,
+      "start": 551.95,
+      "end": 553.5,
+      "text": "What’s this for?"
+    },
+    {
+      "role": 1,
+      "start": 553.5,
+      "end": 565.37,
+      "text": "To wipe your eyes. To wipe any part of your face that feels moist. Remember: that’s your handkerchief; and that’s your sleeve. Don’t mistake the one for the other if you wish to become a lady in a shop."
+    },
+    {
+      "role": 0,
+      "start": 565.37,
+      "end": 565.37,
+      "text": "Liza, utterly bewildered, stares helplessly at him."
+    },
+    {
+      "role": 3,
+      "start": 565.37,
+      "end": 573.1,
+      "text": "It’s no use talking to her like that, Mr. Higgins: she doesn’t understand you. Besides, you’re quite wrong: she doesn’t do it that way at all."
+    },
+    {
+      "role": 0,
+      "start": 573.1,
+      "end": 574.54,
+      "text": "She takes the handkerchief."
+    },
+    {
+      "role": 0,
+      "start": 574.54,
+      "end": 574.54,
+      "text": "Snatching it."
+    },
+    {
+      "role": 4,
+      "start": 574.54,
+      "end": 578.89,
+      "text": "Here! You give me that handkerchief. He give it to me, not to you."
+    },
+    {
+      "role": 0,
+      "start": 578.89,
+      "end": 578.89,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 578.89,
+      "end": 583.09,
+      "text": "He did. I think it must be regarded as her property, Mrs. Pearce."
+    },
+    {
+      "role": 0,
+      "start": 583.09,
+      "end": 583.09,
+      "text": "Resigning herself."
+    },
+    {
+      "role": 3,
+      "start": 583.09,
+      "end": 585.1,
+      "text": "Serve you right, Mr. Higgins."
+    },
+    {
+      "role": 2,
+      "start": 585.1,
+      "end": 599.01,
+      "text": "Higgins: I’m interested. What about the ambassador’s garden party? I’ll say you’re the greatest teacher alive if you make that good. I’ll bet you all the expenses of the experiment you can’t do it. And I’ll pay for the lessons."
+    },
+    {
+      "role": 4,
+      "start": 599.01,
+      "end": 602.22,
+      "text": "Oh, you are real good. Thank you, Captain."
+    },
+    {
+      "role": 0,
+      "start": 602.22,
+      "end": 602.22,
+      "text": "Tempted, looking at her."
+    },
+    {
+      "role": 1,
+      "start": 602.22,
+      "end": 609.48,
+      "text": "It’s almost irresistible. She’s so deliciously low—so horribly dirty—"
+    },
+    {
+      "role": 0,
+      "start": 609.48,
+      "end": 609.48,
+      "text": "Protesting extremely."
+    },
+    {
+      "role": 4,
+      "start": 609.48,
+      "end": 614.5,
+      "text": "Ah—ah—ah—ah—ow—ow—oooo!!! I ain’t dirty: I washed my face and hands afore I come, I did."
+    },
+    {
+      "role": 2,
+      "start": 614.5,
+      "end": 618.04,
+      "text": "You’re certainly not going to turn her head with flattery, Higgins."
+    },
+    {
+      "role": 0,
+      "start": 618.04,
+      "end": 618.04,
+      "text": "Uneasy."
+    },
+    {
+      "role": 3,
+      "start": 618.04,
+      "end": 631.17,
+      "text": "Oh, don’t say that, sir: there’s more ways than one of turning a girl’s head; and nobody can do it better than Mr. Higgins, though he may not always mean it. I do hope, sir, you won’t encourage him to do anything foolish."
+    },
+    {
+      "role": 0,
+      "start": 631.17,
+      "end": 631.17,
+      "text": "Becoming excited as the idea grows on him."
+    },
+    {
+      "role": 1,
+      "start": 631.17,
+      "end": 642.34,
+      "text": "What is life but a series of inspired follies? The difficulty is to find them to do. Never lose a chance: it doesn’t come every day. I shall make a duchess of this draggletailed guttersnipe."
+    },
+    {
+      "role": 0,
+      "start": 642.34,
+      "end": 642.34,
+      "text": "Strongly deprecating this view of her."
+    },
+    {
+      "role": 4,
+      "start": 642.34,
+      "end": 644.07,
+      "text": "Ah—ah—ah—ow—ow—oo!"
+    },
+    {
+      "role": 0,
+      "start": 644.07,
+      "end": 644.07,
+      "text": "Carried away."
+    },
+    {
+      "role": 1,
+      "start": 644.07,
+      "end": 652.32,
+      "text": "Yes: in six months—in three if she has a good ear and a quick tongue—I’ll take her anywhere and pass her off as anything. We’ll start today: now!"
+    },
+    {
+      "role": 1,
+      "start": 652.32,
+      "end": 660.74,
+      "text": "this moment! Take her away and clean her, Mrs. Pearce. Monkey Brand, if it won’t come off any other way. Is there a good fire in the kitchen?"
+    },
+    {
+      "role": 0,
+      "start": 660.74,
+      "end": 660.74,
+      "text": "Protesting."
+    },
+    {
+      "role": 3,
+      "start": 660.74,
+      "end": 661.61,
+      "text": "Yes; but—"
+    },
+    {
+      "role": 0,
+      "start": 661.61,
+      "end": 661.61,
+      "text": "Storming on."
+    },
+    {
+      "role": 1,
+      "start": 661.61,
+      "end": 668.87,
+      "text": "Take all her clothes off and burn them. Ring up Whiteley or somebody for new ones. Wrap her up in brown paper till they come."
+    },
+    {
+      "role": 4,
+      "start": 668.87,
+      "end": 676.93,
+      "text": "You’re no gentleman, you’re not, to talk of such things. I’m a good girl, I am; and I know what the like of you are, I do."
+    },
+    {
+      "role": 1,
+      "start": 676.93,
+      "end": 686.04,
+      "text": "We want none of your Lisson Grove prudery here, young woman. You’ve got to learn to behave like a duchess. Take her away, Mrs. Pearce. If she gives you any trouble wallop her."
+    },
+    {
+      "role": 0,
+      "start": 686.04,
+      "end": 686.04,
+      "text": "Springing up and running between Pickering and Mrs. Pearce for protection."
+    },
+    {
+      "role": 4,
+      "start": 686.04,
+      "end": 688.36,
+      "text": "No! I’ll call the police, I will."
+    },
+    {
+      "role": 3,
+      "start": 688.36,
+      "end": 690.07,
+      "text": "But I’ve no place to put her."
+    },
+    {
+      "role": 1,
+      "start": 690.07,
+      "end": 691.73,
+      "text": "Put her in the dustbin."
+    },
+    {
+      "role": 4,
+      "start": 691.73,
+      "end": 693.03,
+      "text": "Ah—ah—ah—ow—ow—oo!"
+    },
+    {
+      "role": 2,
+      "start": 693.03,
+      "end": 695.14,
+      "text": "Oh come, Higgins! be reasonable."
+    },
+    {
+      "role": 0,
+      "start": 695.14,
+      "end": 695.14,
+      "text": "Resolutely."
+    },
+    {
+      "role": 3,
+      "start": 695.14,
+      "end": 701.51,
+      "text": "You must be reasonable, Mr. Higgins: really you must. You can’t walk over everybody like this."
+    },
+    {
+      "role": 0,
+      "start": 701.51,
+      "end": 701.51,
+      "text": "Higgins, thus scolded, subsides. The hurricane is succeeded by a zephyr of amiable surprise."
+    },
+    {
+      "role": 0,
+      "start": 701.51,
+      "end": 701.51,
+      "text": "With professional exquisiteness of modulation."
+    },
+    {
+      "role": 1,
+      "start": 701.51,
+      "end": 712.66,
+      "text": "I walk over everybody! My dear Mrs. Pearce, my dear Pickering, I never had the slightest intention of walking over anyone. All I propose is that we should be kind to this poor girl."
+    },
+    {
+      "role": 1,
+      "start": 712.66,
+      "end": 722.45,
+      "text": "We must help her to prepare and fit herself for her new station in life. If I did not express myself clearly it was because I did not wish to hurt her delicacy, or yours."
+    },
+    {
+      "role": 0,
+      "start": 722.45,
+      "end": 722.45,
+      "text": "Liza, reassured, steals back to her chair."
+    },
+    {
+      "role": 0,
+      "start": 722.45,
+      "end": 722.45,
+      "text": "To Pickering."
+    },
+    {
+      "role": 3,
+      "start": 722.45,
+      "end": 725.29,
+      "text": "Well, did you ever hear anything like that, sir?"
+    },
+    {
+      "role": 0,
+      "start": 725.29,
+      "end": 725.29,
+      "text": "Laughing heartily."
+    },
+    {
+      "role": 2,
+      "start": 725.29,
+      "end": 727.88,
+      "text": "Never, Mrs. Pearce: never."
+    },
+    {
+      "role": 0,
+      "start": 727.88,
+      "end": 727.88,
+      "text": "Patiently."
+    },
+    {
+      "role": 1,
+      "start": 727.88,
+      "end": 729.06,
+      "text": "What’s the matter?"
+    },
+    {
+      "role": 3,
+      "start": 729.06,
+      "end": 735.07,
+      "text": "Well, the matter is, sir, that you can’t take a girl up like that as if you were picking up a pebble on the beach."
+    },
+    {
+      "role": 1,
+      "start": 735.07,
+      "end": 735.87,
+      "text": "Why not?"
+    },
+    {
+      "role": 3,
+      "start": 735.87,
+      "end": 742.2,
+      "text": "Why not! But you don’t know anything about her. What about her parents? She may be married."
+    },
+    {
+      "role": 4,
+      "start": 742.2,
+      "end": 743.31,
+      "text": "Garn!"
+    },
+    {
+      "role": 1,
+      "start": 743.31,
+      "end": 753.25,
+      "text": "There! As the girl very properly says, Garn! Married indeed! Don’t you know that a woman of that class looks a worn out drudge of fifty a year after she’s married."
+    },
+    {
+      "role": 4,
+      "start": 753.25,
+      "end": 754.88,
+      "text": "Who’d marry me?"
+    },
+    {
+      "role": 0,
+      "start": 754.88,
+      "end": 754.88,
+      "text": "Suddenly resorting to the most thrillingly beautiful low tones in his best elocutionary style."
+    },
+    {
+      "role": 1,
+      "start": 754.88,
+      "end": 761.48,
+      "text": "By George, Eliza, the streets will be strewn with the bodies of men shooting themselves for your sake before I’ve done with you."
+    },
+    {
+      "role": 3,
+      "start": 761.48,
+      "end": 764.82,
+      "text": "Nonsense, sir. You mustn’t talk like that to her."
+    },
+    {
+      "role": 0,
+      "start": 764.82,
+      "end": 764.82,
+      "text": "Rising and squaring herself determinedly."
+    },
+    {
+      "role": 4,
+      "start": 764.82,
+      "end": 770.0,
+      "text": "I’m going away. He’s off his chump, he is. I don’t want no balmies teaching me."
+    },
+    {
+      "role": 0,
+      "start": 770.0,
+      "end": 770.0,
+      "text": "Wounded in his tenderest point by her insensibility to his elocution."
+    },
+    {
+      "role": 1,
+      "start": 770.0,
+      "end": 776.24,
+      "text": "Oh, indeed! I’m mad, am I? Very well, Mrs. Pearce: you needn’t order the new clothes for her. Throw her out."
+    },
+    {
+      "role": 0,
+      "start": 776.24,
+      "end": 776.24,
+      "text": "Whimpering."
+    },
+    {
+      "role": 4,
+      "start": 776.24,
+      "end": 779.17,
+      "text": "Nah—ow. You got no right to touch me."
+    },
+    {
+      "role": 3,
+      "start": 779.17,
+      "end": 782.04,
+      "text": "You see now what comes of being saucy."
+    },
+    {
+      "role": 0,
+      "start": 782.04,
+      "end": 782.04,
+      "text": "Indicating the door."
+    },
+    {
+      "role": 3,
+      "start": 782.04,
+      "end": 783.42,
+      "text": "This way, please."
+    },
+    {
+      "role": 0,
+      "start": 783.42,
+      "end": 783.42,
+      "text": "Almost in tears."
+    },
+    {
+      "role": 4,
+      "start": 783.42,
+      "end": 786.89,
+      "text": "I didn’t want no clothes. I wouldn’t have taken them."
+    },
+    {
+      "role": 0,
+      "start": 786.89,
+      "end": 788.57,
+      "text": "She throws away the handkerchief."
+    },
+    {
+      "role": 4,
+      "start": 788.57,
+      "end": 791.11,
+      "text": "I can buy my own clothes."
+    },
+    {
+      "role": 0,
+      "start": 791.11,
+      "end": 795.51,
+      "text": "Deftly retrieving the handkerchief and intercepting her on her reluctant way to the door."
+    },
+    {
+      "role": 1,
+      "start": 795.51,
+      "end": 803.71,
+      "text": "You’re an ungrateful wicked girl. This is my return for offering to take you out of the gutter and dress you beautifully and make a lady of you."
+    },
+    {
+      "role": 3,
+      "start": 803.71,
+      "end": 812.92,
+      "text": "Stop, Mr. Higgins. I won’t allow it. It’s you that are wicked. Go home to your parents, girl; and tell them to take better care of you."
+    },
+    {
+      "role": 4,
+      "start": 812.92,
+      "end": 818.67,
+      "text": "I ain’t got no parents. They told me I was big enough to earn my own living and turned me out."
+    },
+    {
+      "role": 3,
+      "start": 818.67,
+      "end": 819.85,
+      "text": "Where’s your mother?"
+    },
+    {
+      "role": 4,
+      "start": 819.85,
+      "end": 827.32,
+      "text": "I ain’t got no mother. Her that turned me out was my sixth stepmother. But I done without them. And I’m a good girl, I am."
+    },
+    {
+      "role": 1,
+      "start": 827.32,
+      "end": 834.91,
+      "text": "Very well, then, what on earth is all this fuss about? The girl doesn’t belong to anybody—is no use to anybody but me."
+    },
+    {
+      "role": 0,
+      "start": 834.91,
+      "end": 834.91,
+      "text": "He goes to Mrs. Pearce and begins coaxing."
+    },
+    {
+      "role": 1,
+      "start": 834.91,
+      "end": 841.43,
+      "text": "You can adopt her, Mrs. Pearce: I’m sure a daughter would be a great amusement to you. Now don’t make any more fuss. Take her downstairs; and—"
+    },
+    {
+      "role": 3,
+      "start": 841.43,
+      "end": 846.25,
+      "text": "But what’s to become of her? Is she to be paid anything? Do be sensible, sir."
+    },
+    {
+      "role": 1,
+      "start": 846.25,
+      "end": 849.87,
+      "text": "Oh, pay her whatever is necessary: put it down in the housekeeping book."
+    },
+    {
+      "role": 0,
+      "start": 849.87,
+      "end": 849.87,
+      "text": "Impatiently."
+    },
+    {
+      "role": 1,
+      "start": 849.87,
+      "end": 855.42,
+      "text": "What on earth will she want with money? She’ll have her food and her clothes. She’ll only drink if you give her money."
+    },
+    {
+      "role": 0,
+      "start": 855.42,
+      "end": 855.42,
+      "text": "Turning on him."
+    },
+    {
+      "role": 4,
+      "start": 855.42,
+      "end": 861.8,
+      "text": "Oh you are a brute. It’s a lie: nobody ever saw the sign of liquor on me."
+    },
+    {
+      "role": 0,
+      "start": 861.8,
+      "end": 865.36,
+      "text": "She goes back to her chair and plants herself there defiantly."
+    },
+    {
+      "role": 0,
+      "start": 865.36,
+      "end": 865.36,
+      "text": "In good-humored remonstrance."
+    },
+    {
+      "role": 2,
+      "start": 865.36,
+      "end": 868.68,
+      "text": "Does it occur to you, Higgins, that the girl has some feelings?"
+    },
+    {
+      "role": 0,
+      "start": 868.68,
+      "end": 868.68,
+      "text": "Looking critically at her."
+    },
+    {
+      "role": 1,
+      "start": 868.68,
+      "end": 872.94,
+      "text": "Oh no, I don’t think so. Not any feelings that we need bother about."
+    },
+    {
+      "role": 0,
+      "start": 872.94,
+      "end": 872.94,
+      "text": "Cheerily."
+    },
+    {
+      "role": 1,
+      "start": 872.94,
+      "end": 874.18,
+      "text": "Have you, Eliza?"
+    },
+    {
+      "role": 4,
+      "start": 874.18,
+      "end": 877.1,
+      "text": "I got my feelings same as anyone else."
+    },
+    {
+      "role": 0,
+      "start": 877.1,
+      "end": 877.1,
+      "text": "To Pickering, reflectively."
+    },
+    {
+      "role": 1,
+      "start": 877.1,
+      "end": 878.58,
+      "text": "You see the difficulty?"
+    },
+    {
+      "role": 2,
+      "start": 878.58,
+      "end": 880.21,
+      "text": "Eh? What difficulty?"
+    },
+    {
+      "role": 1,
+      "start": 880.21,
+      "end": 883.66,
+      "text": "To get her to talk grammar. The mere pronunciation is easy enough."
+    },
+    {
+      "role": 4,
+      "start": 883.66,
+      "end": 887.28,
+      "text": "I don’t want to talk grammar. I want to talk like a lady."
+    },
+    {
+      "role": 3,
+      "start": 887.28,
+      "end": 900.41,
+      "text": "Will you please keep to the point, Mr. Higgins. I want to know on what terms the girl is to be here. Is she to have any wages? And what is to become of her when you’ve finished your teaching? You must look ahead a little."
+    },
+    {
+      "role": 0,
+      "start": 900.41,
+      "end": 900.41,
+      "text": "Impatiently."
+    },
+    {
+      "role": 1,
+      "start": 900.41,
+      "end": 904.22,
+      "text": "What’s to become of her if I leave her in the gutter? Tell me that, Mrs. Pearce."
+    },
+    {
+      "role": 3,
+      "start": 904.22,
+      "end": 907.88,
+      "text": "That’s her own business, not yours, Mr. Higgins."
+    },
+    {
+      "role": 1,
+      "start": 907.88,
+      "end": 914.42,
+      "text": "Well, when I’ve done with her, we can throw her back into the gutter; and then it will be her own business again; so that’s all right."
+    },
+    {
+      "role": 4,
+      "start": 914.42,
+      "end": 919.58,
+      "text": "Oh, you’ve no feeling heart in you: you don’t care for nothing but yourself."
+    },
+    {
+      "role": 0,
+      "start": 919.58,
+      "end": 919.58,
+      "text": "She rises and takes the floor resolutely."
+    },
+    {
+      "role": 4,
+      "start": 919.58,
+      "end": 923.17,
+      "text": "Here! I’ve had enough of this. I’m going."
+    },
+    {
+      "role": 0,
+      "start": 923.17,
+      "end": 923.17,
+      "text": "Making for the door."
+    },
+    {
+      "role": 4,
+      "start": 923.17,
+      "end": 925.79,
+      "text": "You ought to be ashamed of yourself, you ought."
+    },
+    {
+      "role": 0,
+      "start": 925.79,
+      "end": 931.76,
+      "text": "Snatching a chocolate cream from the piano, his eyes suddenly beginning to twinkle with mischief."
+    },
+    {
+      "role": 1,
+      "start": 931.76,
+      "end": 933.63,
+      "text": "Have some chocolates, Eliza."
+    },
+    {
+      "role": 0,
+      "start": 933.63,
+      "end": 933.63,
+      "text": "Halting, tempted."
+    },
+    {
+      "role": 4,
+      "start": 933.63,
+      "end": 938.49,
+      "text": "How do I know what might be in them? I’ve heard of girls being drugged by the like of you."
+    },
+    {
+      "role": 0,
+      "start": 938.49,
+      "end": 946.29,
+      "text": "Higgins whips out his penknife; cuts a chocolate in two; puts one half into his mouth and bolts it; and offers her the other half."
+    },
+    {
+      "role": 1,
+      "start": 946.29,
+      "end": 950.06,
+      "text": "Pledge of good faith, Eliza. I eat one half you eat the other."
+    },
+    {
+      "role": 0,
+      "start": 950.06,
+      "end": 954.25,
+      "text": "Liza opens her mouth to retort: he pops the half chocolate into it."
+    },
+    {
+      "role": 1,
+      "start": 954.25,
+      "end": 959.65,
+      "text": "You shall have boxes of them, barrels of them, every day. You shall live on them. Eh?"
+    },
+    {
+      "role": 0,
+      "start": 959.65,
+      "end": 959.65,
+      "text": "Who has disposed of the chocolate after being nearly choked by it."
+    },
+    {
+      "role": 4,
+      "start": 959.65,
+      "end": 964.03,
+      "text": "I wouldn’t have ate it, only I’m too ladylike to take it out of my mouth."
+    },
+    {
+      "role": 1,
+      "start": 964.03,
+      "end": 966.98,
+      "text": "Listen, Eliza. I think you said you came in a taxi."
+    },
+    {
+      "role": 4,
+      "start": 966.98,
+      "end": 971.91,
+      "text": "Well, what if I did? I’ve as good a right to take a taxi as anyone else."
+    },
+    {
+      "role": 1,
+      "start": 971.91,
+      "end": 981.08,
+      "text": "You have, Eliza; and in future you shall have as many taxis as you want. You shall go up and down and round the town in a taxi every day. Think of that, Eliza."
+    },
+    {
+      "role": 3,
+      "start": 981.08,
+      "end": 986.89,
+      "text": "Mr. Higgins: you’re tempting the girl. It’s not right. She should think of the future."
+    },
+    {
+      "role": 1,
+      "start": 986.89,
+      "end": 1000.72,
+      "text": "At her age! Nonsense! Time enough to think of the future when you haven’t any future to think of. No, Eliza: do as this lady does: think of other people’s futures; but never think of your own. Think of chocolates, and taxis, and gold, and diamonds."
+    },
+    {
+      "role": 4,
+      "start": 1000.72,
+      "end": 1005.87,
+      "text": "No: I don’t want no gold and no diamonds. I’m a good girl, I am."
+    },
+    {
+      "role": 0,
+      "start": 1005.87,
+      "end": 1008.63,
+      "text": "She sits down again, with an attempt at dignity."
+    },
+    {
+      "role": 1,
+      "start": 1008.63,
+      "end": 1021.39,
+      "text": "You shall remain so, Eliza, under the care of Mrs. Pearce. And you shall marry an officer in the Guards, with a beautiful moustache: the son of a marquis, who will disinherit him for marrying you, but will relent when he sees your beauty and goodness—"
+    },
+    {
+      "role": 2,
+      "start": 1021.39,
+      "end": 1033.38,
+      "text": "Excuse me, Higgins; but I really must interfere. Mrs. Pearce is quite right. If this girl is to put herself in your hands for six months for an experiment in teaching, she must understand thoroughly what she’s doing."
+    },
+    {
+      "role": 1,
+      "start": 1033.38,
+      "end": 1040.59,
+      "text": "How can she? She’s incapable of understanding anything. Besides, do any of us understand what we are doing? If we did, would we ever do it?"
+    },
+    {
+      "role": 2,
+      "start": 1040.59,
+      "end": 1043.88,
+      "text": "Very clever, Higgins; but not sound sense."
+    },
+    {
+      "role": 0,
+      "start": 1043.88,
+      "end": 1043.88,
+      "text": "To Eliza."
+    },
+    {
+      "role": 2,
+      "start": 1043.88,
+      "end": 1044.73,
+      "text": "Miss Doolittle—"
+    },
+    {
+      "role": 0,
+      "start": 1044.73,
+      "end": 1044.73,
+      "text": "Overwhelmed."
+    },
+    {
+      "role": 4,
+      "start": 1044.73,
+      "end": 1045.69,
+      "text": "Ah—ah—ow—oo!"
+    },
+    {
+      "role": 1,
+      "start": 1045.69,
+      "end": 1062.73,
+      "text": "There! That’s all you get out of Eliza. Ah—ah—ow—oo! No use explaining. As a military man you ought to know that. Give her her orders: that’s what she wants. Eliza: you are to live here for the next six months, learning how to speak beautifully, like a lady in a florist’s shop."
+    },
+    {
+      "role": 1,
+      "start": 1062.73,
+      "end": 1076.45,
+      "text": "If you’re good and do whatever you’re told, you shall sleep in a proper bedroom, and have lots to eat, and money to buy chocolates and take rides in taxis. If you’re naughty and idle you will sleep in the back kitchen among the black beetles, and be walloped by Mrs. Pearce with a broomstick."
+    },
+    {
+      "role": 1,
+      "start": 1076.45,
+      "end": 1089.9,
+      "text": "At the end of six months you shall go to Buckingham Palace in a carriage, beautifully dressed. If the King finds out you’re not a lady, you will be taken by the police to the Tower of London, where your head will be cut off as a warning to other presumptuous flower girls."
+    },
+    {
+      "role": 1,
+      "start": 1089.9,
+      "end": 1101.88,
+      "text": "If you are not found out, you shall have a present of seven-and-sixpence to start life with as a lady in a shop. If you refuse this offer you will be a most ungrateful and wicked girl; and the angels will weep for you."
+    },
+    {
+      "role": 0,
+      "start": 1101.88,
+      "end": 1101.88,
+      "text": "To Pickering."
+    },
+    {
+      "role": 1,
+      "start": 1101.88,
+      "end": 1104.4,
+      "text": "Now are you satisfied, Pickering?"
+    },
+    {
+      "role": 0,
+      "start": 1104.4,
+      "end": 1104.4,
+      "text": "To Mrs. Pearce."
+    },
+    {
+      "role": 1,
+      "start": 1104.4,
+      "end": 1108.13,
+      "text": "Can I put it more plainly and fairly, Mrs. Pearce?"
+    },
+    {
+      "role": 0,
+      "start": 1108.13,
+      "end": 1108.13,
+      "text": "Patiently."
+    },
+    {
+      "role": 3,
+      "start": 1108.13,
+      "end": 1116.46,
+      "text": "I think you’d better let me speak to the girl properly in private. I don’t know that I can take charge of her or consent to the arrangement at all."
+    },
+    {
+      "role": 3,
+      "start": 1116.46,
+      "end": 1130.74,
+      "text": "Of course I know you don’t mean her any harm; but when you get what you call interested in people’s accents, you never think or care what may happen to them or you. Come with me, Eliza."
+    },
+    {
+      "role": 1,
+      "start": 1130.74,
+      "end": 1134.96,
+      "text": "That’s all right. Thank you, Mrs. Pearce. Bundle her off to the bath-room."
+    },
+    {
+      "role": 0,
+      "start": 1134.96,
+      "end": 1134.96,
+      "text": "Rising reluctantly and suspiciously."
+    },
+    {
+      "role": 4,
+      "start": 1134.96,
+      "end": 1148.78,
+      "text": "You’re a great bully, you are. I won’t stay here if I don’t like. I won’t let nobody wallop me. I never asked to go to Bucknam Palace, I didn’t. I was never in trouble with the police, not me. I’m a good girl—"
+    },
+    {
+      "role": 3,
+      "start": 1148.78,
+      "end": 1153.24,
+      "text": "Don’t answer back, girl. You don’t understand the gentleman. Come with me."
+    },
+    {
+      "role": 0,
+      "start": 1153.24,
+      "end": 1156.72,
+      "text": "She leads the way to the door, and holds it open for Eliza."
+    },
+    {
+      "role": 0,
+      "start": 1156.72,
+      "end": 1158.16,
+      "text": "As she goes out."
+    },
+    {
+      "role": 4,
+      "start": 1158.16,
+      "end": 1165.8,
+      "text": "Well, what I say is right. I won’t go near the king, not if I’m going to have my head cut off. If I’d known what I was letting myself in for, I wouldn’t have come here."
+    },
+    {
+      "role": 4,
+      "start": 1165.8,
+      "end": 1175.83,
+      "text": "I always been a good girl; and I never offered to say a word to him; and I don’t owe him nothing; and I don’t care; and I won’t be put upon; and I have my feelings the same as anyone else—"
+    },
+    {
+      "role": 0,
+      "start": 1175.83,
+      "end": 1187.7,
+      "text": "Mrs. Pearce shuts the door; and Eliza’s plaints are no longer audible. Pickering comes from the hearth to the chair and sits astride it with his arms on the back."
+    },
+    {
+      "role": 2,
+      "start": 1187.7,
+      "end": 1193.02,
+      "text": "Excuse the straight question, Higgins. Are you a man of good character where women are concerned?"
+    },
+    {
+      "role": 0,
+      "start": 1193.02,
+      "end": 1193.02,
+      "text": "Moodily."
+    },
+    {
+      "role": 1,
+      "start": 1193.02,
+      "end": 1197.12,
+      "text": "Have you ever met a man of good character where women are concerned?"
+    },
+    {
+      "role": 2,
+      "start": 1197.12,
+      "end": 1199.01,
+      "text": "Yes: very frequently."
+    },
+    {
+      "role": 0,
+      "start": 1199.01,
+      "end": 1199.01,
+      "text": "Dogmatically, lifting himself on his hands to the level of the piano, and sitting on it with a bounce."
+    },
+    {
+      "role": 1,
+      "start": 1199.01,
+      "end": 1207.45,
+      "text": "Well, I haven’t. I find that the moment I let a woman make friends with me, she becomes jealous, exacting, suspicious, and a damned nuisance."
+    },
+    {
+      "role": 1,
+      "start": 1207.45,
+      "end": 1218.73,
+      "text": "I find that the moment I let myself make friends with a woman, I become selfish and tyrannical. Women upset everything. When you let them into your life, you find that the woman is driving at one thing and you’re driving at another."
+    },
+    {
+      "role": 2,
+      "start": 1218.73,
+      "end": 1220.23,
+      "text": "At what, for example?"
+    },
+    {
+      "role": 0,
+      "start": 1220.23,
+      "end": 1220.23,
+      "text": "Coming off the piano restlessly."
+    },
+    {
+      "role": 1,
+      "start": 1220.23,
+      "end": 1227.92,
+      "text": "Oh, Lord knows! I suppose the woman wants to live her own life; and the man wants to live his; and each tries to drag the other on to the wrong track."
+    },
+    {
+      "role": 1,
+      "start": 1227.92,
+      "end": 1234.53,
+      "text": "One wants to go north and the other south; and the result is that both have to go east, though they both hate the east wind."
+    },
+    {
+      "role": 0,
+      "start": 1234.53,
+      "end": 1234.53,
+      "text": "He sits down on the bench at the keyboard."
+    },
+    {
+      "role": 1,
+      "start": 1234.53,
+      "end": 1239.66,
+      "text": "So here I am, a confirmed old bachelor, and likely to remain so."
+    },
+    {
+      "role": 0,
+      "start": 1239.66,
+      "end": 1239.66,
+      "text": "Rising and standing over him gravely."
+    },
+    {
+      "role": 2,
+      "start": 1239.66,
+      "end": 1248.88,
+      "text": "Come, Higgins! You know what I mean. If I’m to be in this business I shall feel responsible for that girl. I hope it’s understood that no advantage is to be taken of her position."
+    },
+    {
+      "role": 1,
+      "start": 1248.88,
+      "end": 1253.28,
+      "text": "What! That thing! Sacred, I assure you."
+    },
+    {
+      "role": 0,
+      "start": 1253.28,
+      "end": 1253.28,
+      "text": "Rising to explain."
+    },
+    {
+      "role": 1,
+      "start": 1253.28,
+      "end": 1268.12,
+      "text": "You see, she’ll be a pupil; and teaching would be impossible unless pupils were sacred. I’ve taught scores of American millionairesses how to speak English: the best looking women in the world. I’m seasoned. They might as well be blocks of wood. I might as well be a block of wood. It’s—"
+    },
+    {
+      "role": 0,
+      "start": 1268.12,
+      "end": 1275.85,
+      "text": "Mrs. Pearce opens the door. She has Eliza’s hat in her hand. Pickering retires to the easy-chair at the hearth and sits down."
+    },
+    {
+      "role": 0,
+      "start": 1275.85,
+      "end": 1275.85,
+      "text": "Eagerly."
+    },
+    {
+      "role": 1,
+      "start": 1275.85,
+      "end": 1277.81,
+      "text": "Well, Mrs. Pearce: is it all right?"
+    },
+    {
+      "role": 0,
+      "start": 1277.81,
+      "end": 1277.81,
+      "text": "At the door."
+    },
+    {
+      "role": 3,
+      "start": 1277.81,
+      "end": 1280.86,
+      "text": "I just wish to trouble you with a word, if I may, Mr. Higgins."
+    },
+    {
+      "role": 1,
+      "start": 1280.86,
+      "end": 1283.05,
+      "text": "Yes, certainly. Come in."
+    },
+    {
+      "role": 0,
+      "start": 1283.05,
+      "end": 1283.05,
+      "text": "She comes forward."
+    },
+    {
+      "role": 1,
+      "start": 1283.05,
+      "end": 1285.9,
+      "text": "Don’t burn that, Mrs. Pearce. I’ll keep it as a curiosity."
+    },
+    {
+      "role": 0,
+      "start": 1285.9,
+      "end": 1286.95,
+      "text": "He takes the hat."
+    },
+    {
+      "role": 3,
+      "start": 1286.95,
+      "end": 1293.55,
+      "text": "Handle it carefully, sir, please. I had to promise her not to burn it; but I had better put it in the oven for a while."
+    },
+    {
+      "role": 0,
+      "start": 1293.55,
+      "end": 1296.63,
+      "text": "Putting it down hastily on the piano."
+    },
+    {
+      "role": 1,
+      "start": 1296.63,
+      "end": 1300.98,
+      "text": "Oh! thank you. Well, what have you to say to me?"
+    },
+    {
+      "role": 2,
+      "start": 1300.98,
+      "end": 1302.24,
+      "text": "Am I in the way?"
+    },
+    {
+      "role": 3,
+      "start": 1302.24,
+      "end": 1308.28,
+      "text": "Not at all, sir. Mr. Higgins: will you please be very particular what you say before the girl?"
+    },
+    {
+      "role": 0,
+      "start": 1308.28,
+      "end": 1308.28,
+      "text": "Sternly."
+    },
+    {
+      "role": 1,
+      "start": 1308.28,
+      "end": 1312.48,
+      "text": "Of course. I’m always particular about what I say. Why do you say this to me?"
+    },
+    {
+      "role": 0,
+      "start": 1312.48,
+      "end": 1312.48,
+      "text": "Unmoved."
+    },
+    {
+      "role": 3,
+      "start": 1312.48,
+      "end": 1325.82,
+      "text": "No, sir: you’re not at all particular when you’ve mislaid anything or when you get a little impatient. Now it doesn’t matter before me: I’m used to it. But you really must not swear before the girl."
+    },
+    {
+      "role": 0,
+      "start": 1325.82,
+      "end": 1325.82,
+      "text": "Indignantly."
+    },
+    {
+      "role": 1,
+      "start": 1325.82,
+      "end": 1327.62,
+      "text": "I swear!"
+    },
+    {
+      "role": 0,
+      "start": 1327.62,
+      "end": 1327.62,
+      "text": "Most emphatically."
+    },
+    {
+      "role": 1,
+      "start": 1327.62,
+      "end": 1330.94,
+      "text": "I never swear. I detest the habit. What the devil do you mean?"
+    },
+    {
+      "role": 0,
+      "start": 1330.94,
+      "end": 1330.94,
+      "text": "Stolidly."
+    },
+    {
+      "role": 3,
+      "start": 1330.94,
+      "end": 1339.19,
+      "text": "That’s what I mean, sir. You swear a great deal too much. I don’t mind your damning and blasting, and what the devil and where the devil and who the devil—"
+    },
+    {
+      "role": 1,
+      "start": 1339.19,
+      "end": 1341.61,
+      "text": "Really! Mrs. Pearce: this language from your lips!"
+    },
+    {
+      "role": 0,
+      "start": 1341.61,
+      "end": 1341.61,
+      "text": "Not to be put off."
+    },
+    {
+      "role": 3,
+      "start": 1341.61,
+      "end": 1358.13,
+      "text": "—but there is a certain word I must ask you not to use. The girl has just used it herself because the bath was too hot. It begins with the same letter as bath. She knows no better: she learnt it at her mother’s knee. But she must not hear it from your lips."
+    },
+    {
+      "role": 0,
+      "start": 1358.13,
+      "end": 1358.13,
+      "text": "Loftily."
+    },
+    {
+      "role": 1,
+      "start": 1358.13,
+      "end": 1362.04,
+      "text": "I cannot charge myself with having ever uttered it, Mrs. Pearce."
+    },
+    {
+      "role": 0,
+      "start": 1362.04,
+      "end": 1368.65,
+      "text": "She looks at him steadfastly. He adds, hiding an uneasy conscience with a judicial air."
+    },
+    {
+      "role": 1,
+      "start": 1368.65,
+      "end": 1373.2,
+      "text": "Except perhaps in a moment of extreme and justifiable excitement."
+    },
+    {
+      "role": 3,
+      "start": 1373.2,
+      "end": 1379.17,
+      "text": "Only this morning, sir, you applied it to your boots, to the butter, and to the brown bread."
+    },
+    {
+      "role": 1,
+      "start": 1379.17,
+      "end": 1383.55,
+      "text": "Oh, that! Mere alliteration, Mrs. Pearce, natural to a poet."
+    },
+    {
+      "role": 3,
+      "start": 1383.55,
+      "end": 1388.44,
+      "text": "Well, sir, whatever you choose to call it, I beg you not to let the girl hear you repeat it."
+    },
+    {
+      "role": 1,
+      "start": 1388.44,
+      "end": 1391.63,
+      "text": "Oh, very well, very well. Is that all?"
+    },
+    {
+      "role": 3,
+      "start": 1391.63,
+      "end": 1397.18,
+      "text": "No, sir. We shall have to be very particular with this girl as to personal cleanliness."
+    },
+    {
+      "role": 1,
+      "start": 1397.18,
+      "end": 1399.76,
+      "text": "Certainly. Quite right. Most important."
+    },
+    {
+      "role": 3,
+      "start": 1399.76,
+      "end": 1404.68,
+      "text": "I mean not to be slovenly about her dress or untidy in leaving things about."
+    },
+    {
+      "role": 0,
+      "start": 1404.68,
+      "end": 1404.68,
+      "text": "Going to her solemnly."
+    },
+    {
+      "role": 1,
+      "start": 1404.68,
+      "end": 1407.59,
+      "text": "Just so. I intended to call your attention to that."
+    },
+    {
+      "role": 0,
+      "start": 1407.59,
+      "end": 1407.59,
+      "text": "He passes on to Pickering, who is enjoying the conversation immensely."
+    },
+    {
+      "role": 1,
+      "start": 1407.59,
+      "end": 1415.2,
+      "text": "It is these little things that matter, Pickering. Take care of the pence and the pounds will take care of themselves is as true of personal habits as of money."
+    },
+    {
+      "role": 0,
+      "start": 1415.2,
+      "end": 1415.2,
+      "text": "He comes to anchor on the hearthrug, with the air of a man in an unassailable position."
+    },
+    {
+      "role": 3,
+      "start": 1415.2,
+      "end": 1423.76,
+      "text": "Yes, sir. Then might I ask you not to come down to breakfast in your dressing-gown, or at any rate not to use it as a napkin to the extent you do, sir."
+    },
+    {
+      "role": 3,
+      "start": 1423.76,
+      "end": 1436.19,
+      "text": "And if you would be so good as not to eat everything off the same plate, and to remember not to put the porridge saucepan out of your hand on the clean tablecloth, it would be a better example to the girl."
+    },
+    {
+      "role": 3,
+      "start": 1436.19,
+      "end": 1441.0,
+      "text": "You know you nearly choked yourself with a fishbone in the jam only last week."
+    },
+    {
+      "role": 0,
+      "start": 1441.0,
+      "end": 1441.0,
+      "text": "Routed from the hearthrug and drifting back to the piano."
+    },
+    {
+      "role": 1,
+      "start": 1441.0,
+      "end": 1447.16,
+      "text": "I may do these things sometimes in absence of mind; but surely I don’t do them habitually."
+    },
+    {
+      "role": 0,
+      "start": 1447.16,
+      "end": 1447.16,
+      "text": "Angrily."
+    },
+    {
+      "role": 1,
+      "start": 1447.16,
+      "end": 1450.72,
+      "text": "By the way: my dressing-gown smells most damnably of benzine."
+    },
+    {
+      "role": 3,
+      "start": 1450.72,
+      "end": 1454.76,
+      "text": "No doubt it does, Mr. Higgins. But if you will wipe your fingers—"
+    },
+    {
+      "role": 0,
+      "start": 1454.76,
+      "end": 1454.76,
+      "text": "Yelling."
+    },
+    {
+      "role": 1,
+      "start": 1454.76,
+      "end": 1458.78,
+      "text": "Oh very well, very well: I’ll wipe them in my hair in future."
+    },
+    {
+      "role": 3,
+      "start": 1458.78,
+      "end": 1461.05,
+      "text": "I hope you’re not offended, Mr. Higgins."
+    },
+    {
+      "role": 0,
+      "start": 1461.05,
+      "end": 1461.05,
+      "text": "Shocked at finding himself thought capable of an unamiable sentiment."
+    },
+    {
+      "role": 1,
+      "start": 1461.05,
+      "end": 1467.56,
+      "text": "Not at all, not at all. You’re quite right, Mrs. Pearce: I shall be particularly careful before the girl. Is that all?"
+    },
+    {
+      "role": 3,
+      "start": 1467.56,
+      "end": 1476.01,
+      "text": "No, sir. Might she use some of those Japanese dresses you brought from abroad? I really can’t put her back into her old things."
+    },
+    {
+      "role": 1,
+      "start": 1476.01,
+      "end": 1479.18,
+      "text": "Certainly. Anything you like. Is that all?"
+    },
+    {
+      "role": 3,
+      "start": 1479.18,
+      "end": 1480.96,
+      "text": "Thank you, sir. That’s all."
+    },
+    {
+      "role": 0,
+      "start": 1480.96,
+      "end": 1482.59,
+      "text": "She goes out."
+    },
+    {
+      "role": 1,
+      "start": 1482.59,
+      "end": 1499.91,
+      "text": "You know, Pickering, that woman has the most extraordinary ideas about me. Here I am, a shy, diffident sort of man. I’ve never been able to feel really grown-up and tremendous, like other chaps. And yet she’s firmly persuaded that I’m an arbitrary overbearing bossing kind of person. I can’t account for it."
+    },
+    {
+      "role": 0,
+      "start": 1499.91,
+      "end": 1501.46,
+      "text": "Mrs. Pearce returns."
+    },
+    {
+      "role": 3,
+      "start": 1501.46,
+      "end": 1510.9,
+      "text": "If you please, sir, the trouble’s beginning already. There’s a dustman downstairs, Alfred Doolittle, wants to see you. He says you have his daughter here."
+    },
+    {
+      "role": 0,
+      "start": 1510.9,
+      "end": 1510.9,
+      "text": "Rising."
+    },
+    {
+      "role": 2,
+      "start": 1510.9,
+      "end": 1512.36,
+      "text": "Phew! I say!"
+    },
+    {
+      "role": 0,
+      "start": 1512.36,
+      "end": 1512.36,
+      "text": "He retreats to the hearthrug."
+    },
+    {
+      "role": 0,
+      "start": 1512.36,
+      "end": 1512.36,
+      "text": "Promptly."
+    },
+    {
+      "role": 1,
+      "start": 1512.36,
+      "end": 1513.87,
+      "text": "Send the blackguard up."
+    },
+    {
+      "role": 3,
+      "start": 1513.87,
+      "end": 1515.79,
+      "text": "Oh, very well, sir."
+    },
+    {
+      "role": 0,
+      "start": 1515.79,
+      "end": 1515.79,
+      "text": "She goes out."
+    },
+    {
+      "role": 2,
+      "start": 1515.79,
+      "end": 1518.41,
+      "text": "He may not be a blackguard, Higgins."
+    },
+    {
+      "role": 1,
+      "start": 1518.41,
+      "end": 1520.38,
+      "text": "Nonsense. Of course he’s a blackguard."
+    },
+    {
+      "role": 2,
+      "start": 1520.38,
+      "end": 1524.76,
+      "text": "Whether he is or not, I’m afraid we shall have some trouble with him."
+    },
+    {
+      "role": 0,
+      "start": 1524.76,
+      "end": 1524.76,
+      "text": "Confidently."
+    },
+    {
+      "role": 1,
+      "start": 1524.76,
+      "end": 1532.37,
+      "text": "Oh no: I think not. If there’s any trouble he shall have it with me, not I with him. And we are sure to get something interesting out of him."
+    },
+    {
+      "role": 2,
+      "start": 1532.37,
+      "end": 1533.57,
+      "text": "About the girl?"
+    },
+    {
+      "role": 1,
+      "start": 1533.57,
+      "end": 1535.21,
+      "text": "No. I mean his dialect."
+    },
+    {
+      "role": 2,
+      "start": 1535.21,
+      "end": 1536.09,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 1536.09,
+      "end": 1536.09,
+      "text": "At the door."
+    },
+    {
+      "role": 3,
+      "start": 1536.09,
+      "end": 1537.32,
+      "text": "Doolittle, sir."
+    },
+    {
+      "role": 0,
+      "start": 1537.32,
+      "end": 1539.98,
+      "text": "She admits Doolittle and retires."
+    },
+    {
+      "role": 0,
+      "start": 1539.98,
+      "end": 1555.97,
+      "text": "Alfred Doolittle is an elderly but vigorous dustman, clad in the costume of his profession, including a hat with a back brim covering his neck and shoulders. He has well marked and rather interesting features, and seems equally free from fear and conscience."
+    },
+    {
+      "role": 0,
+      "start": 1555.97,
+      "end": 1566.96,
+      "text": "He has a remarkably expressive voice, the result of a habit of giving vent to his feelings without reserve. His present pose is that of wounded honor and stern resolution."
+    },
+    {
+      "role": 0,
+      "start": 1566.96,
+      "end": 1566.96,
+      "text": "At the door, uncertain which of the two gentlemen is his man."
+    },
+    {
+      "role": 5,
+      "start": 1566.96,
+      "end": 1569.26,
+      "text": "Professor Higgins?"
+    },
+    {
+      "role": 1,
+      "start": 1569.26,
+      "end": 1571.25,
+      "text": "Here. Good morning. Sit down."
+    },
+    {
+      "role": 5,
+      "start": 1571.25,
+      "end": 1574.2,
+      "text": "Morning, Governor."
+    },
+    {
+      "role": 0,
+      "start": 1574.2,
+      "end": 1574.2,
+      "text": "He sits down magisterially."
+    },
+    {
+      "role": 5,
+      "start": 1574.2,
+      "end": 1578.4,
+      "text": "I come about a very serious matter, Governor."
+    },
+    {
+      "role": 0,
+      "start": 1578.4,
+      "end": 1578.4,
+      "text": "To Pickering."
+    },
+    {
+      "role": 1,
+      "start": 1578.4,
+      "end": 1581.96,
+      "text": "Brought up in Hounslow. Mother Welsh, I should think."
+    },
+    {
+      "role": 0,
+      "start": 1581.96,
+      "end": 1581.96,
+      "text": "Doolittle opens his mouth, amazed. Higgins continues."
+    },
+    {
+      "role": 1,
+      "start": 1581.96,
+      "end": 1583.29,
+      "text": "What do you want, Doolittle?"
+    },
+    {
+      "role": 0,
+      "start": 1583.29,
+      "end": 1583.29,
+      "text": "Menacingly."
+    },
+    {
+      "role": 5,
+      "start": 1583.29,
+      "end": 1588.13,
+      "text": "I want my daughter: that’s what I want. See?"
+    },
+    {
+      "role": 1,
+      "start": 1588.13,
+      "end": 1597.83,
+      "text": "Of course you do. You’re her father, aren’t you? You don’t suppose anyone else wants her, do you? I’m glad to see you have some spark of family feeling left. She’s upstairs. Take her away at once."
+    },
+    {
+      "role": 0,
+      "start": 1597.83,
+      "end": 1597.83,
+      "text": "Rising, fearfully taken aback."
+    },
+    {
+      "role": 5,
+      "start": 1597.83,
+      "end": 1598.79,
+      "text": "What!"
+    },
+    {
+      "role": 1,
+      "start": 1598.79,
+      "end": 1603.21,
+      "text": "Take her away. Do you suppose I’m going to keep your daughter for you?"
+    },
+    {
+      "role": 0,
+      "start": 1603.21,
+      "end": 1603.21,
+      "text": "Remonstrating."
+    },
+    {
+      "role": 5,
+      "start": 1603.21,
+      "end": 1619.51,
+      "text": "Now, now, look here, Governor. Is this reasonable? Is it fair to take advantage of a man like this? The girl belongs to me. You got her. Where do I come in?"
+    },
+    {
+      "role": 0,
+      "start": 1619.51,
+      "end": 1619.51,
+      "text": "He sits down again."
+    },
+    {
+      "role": 1,
+      "start": 1619.51,
+      "end": 1630.78,
+      "text": "Your daughter had the audacity to come to my house and ask me to teach her how to speak properly so that she could get a place in a flower-shop. This gentleman and my housekeeper have been here all the time."
+    },
+    {
+      "role": 0,
+      "start": 1630.78,
+      "end": 1630.78,
+      "text": "Bullying him."
+    },
+    {
+      "role": 1,
+      "start": 1630.78,
+      "end": 1636.7,
+      "text": "How dare you come here and attempt to blackmail me? You sent her here on purpose."
+    },
+    {
+      "role": 0,
+      "start": 1636.7,
+      "end": 1636.7,
+      "text": "Protesting."
+    },
+    {
+      "role": 5,
+      "start": 1636.7,
+      "end": 1638.59,
+      "text": "No, Governor."
+    },
+    {
+      "role": 1,
+      "start": 1638.59,
+      "end": 1642.57,
+      "text": "You must have. How else could you possibly know that she is here?"
+    },
+    {
+      "role": 5,
+      "start": 1642.57,
+      "end": 1645.64,
+      "text": "Don’t take a man up like that, Governor."
+    },
+    {
+      "role": 1,
+      "start": 1645.64,
+      "end": 1653.76,
+      "text": "The police shall take you up. This is a plant—a plot to extort money by threats. I shall telephone for the police."
+    },
+    {
+      "role": 0,
+      "start": 1653.76,
+      "end": 1657.21,
+      "text": "He goes resolutely to the telephone and opens the directory."
+    },
+    {
+      "role": 5,
+      "start": 1657.21,
+      "end": 1665.2,
+      "text": "Have I asked you for a brass farthing? I leave it to the gentleman here: have I said a word about money?"
+    },
+    {
+      "role": 0,
+      "start": 1665.2,
+      "end": 1665.2,
+      "text": "Throwing the book aside and marching down on Doolittle with a poser."
+    },
+    {
+      "role": 1,
+      "start": 1665.2,
+      "end": 1667.66,
+      "text": "What else did you come for?"
+    },
+    {
+      "role": 0,
+      "start": 1667.66,
+      "end": 1667.66,
+      "text": "Sweetly."
+    },
+    {
+      "role": 5,
+      "start": 1667.66,
+      "end": 1673.67,
+      "text": "Well, what would a man come for? Be human, governor."
+    },
+    {
+      "role": 0,
+      "start": 1673.67,
+      "end": 1673.67,
+      "text": "Disarmed."
+    },
+    {
+      "role": 1,
+      "start": 1673.67,
+      "end": 1675.83,
+      "text": "Alfred: did you put her up to it?"
+    },
+    {
+      "role": 5,
+      "start": 1675.83,
+      "end": 1683.86,
+      "text": "So help me, Governor, I never did. I take my Bible oath I ain’t seen the girl these two months past."
+    },
+    {
+      "role": 1,
+      "start": 1683.86,
+      "end": 1686.34,
+      "text": "Then how did you know she was here?"
+    },
+    {
+      "role": 0,
+      "start": 1686.34,
+      "end": 1686.34,
+      "text": "“most musical, most melancholy”"
+    },
+    {
+      "role": 5,
+      "start": 1686.34,
+      "end": 1697.35,
+      "text": "I’ll tell you, Governor, if you’ll only let me get a word in. I’m willing to tell you. I’m wanting to tell you. I’m waiting to tell you."
+    },
+    {
+      "role": 1,
+      "start": 1697.35,
+      "end": 1714.13,
+      "text": "Pickering: this chap has a certain natural gift of rhetoric. Observe the rhythm of his native woodnotes wild. “I’m willing to tell you: I’m wanting to tell you: I’m waiting to tell you.” Sentimental rhetoric! That’s the Welsh strain in him. It also accounts for his mendacity and dishonesty."
+    },
+    {
+      "role": 2,
+      "start": 1714.13,
+      "end": 1716.86,
+      "text": "Oh, PLEASE, Higgins: I’m west country myself."
+    },
+    {
+      "role": 0,
+      "start": 1716.86,
+      "end": 1716.86,
+      "text": "To Doolittle."
+    },
+    {
+      "role": 2,
+      "start": 1716.86,
+      "end": 1719.76,
+      "text": "How did you know the girl was here if you didn’t send her?"
+    },
+    {
+      "role": 5,
+      "start": 1719.76,
+      "end": 1732.82,
+      "text": "It was like this, Governor. The girl took a boy in the taxi to give him a jaunt. Son of her landlady, he is. He hung about on the chance of her giving him another ride home."
+    },
+    {
+      "role": 5,
+      "start": 1732.82,
+      "end": 1742.71,
+      "text": "Well, she sent him back for her luggage when she heard you was willing for her to stop here. I met the boy at the corner of Long Acre and Endell Street."
+    },
+    {
+      "role": 1,
+      "start": 1742.71,
+      "end": 1744.68,
+      "text": "Public house. Yes?"
+    },
+    {
+      "role": 5,
+      "start": 1744.68,
+      "end": 1748.79,
+      "text": "The poor man’s club, Governor: why shouldn’t I?"
+    },
+    {
+      "role": 2,
+      "start": 1748.79,
+      "end": 1751.92,
+      "text": "Do let him tell his story, Higgins."
+    },
+    {
+      "role": 5,
+      "start": 1751.92,
+      "end": 1763.63,
+      "text": "He told me what was up. And I ask you, what was my feelings and my duty as a father? I says to the boy, “You bring me the luggage,” I says—"
+    },
+    {
+      "role": 2,
+      "start": 1763.63,
+      "end": 1765.33,
+      "text": "Why didn’t you go for it yourself?"
+    },
+    {
+      "role": 5,
+      "start": 1765.33,
+      "end": 1782.64,
+      "text": "Landlady wouldn’t have trusted me with it, Governor. She’s that kind of woman: you know. I had to give the boy a penny afore he trusted me with it, the little swine. I brought it to her just to oblige you like, and make myself agreeable. That’s all."
+    },
+    {
+      "role": 1,
+      "start": 1782.64,
+      "end": 1784.04,
+      "text": "How much luggage?"
+    },
+    {
+      "role": 5,
+      "start": 1784.04,
+      "end": 1802.42,
+      "text": "Musical instrument, Governor. A few pictures, a trifle of jewelry, and a bird-cage. She said she didn’t want no clothes. What was I to think from that, Governor? I ask you as a parent what was I to think?"
+    },
+    {
+      "role": 1,
+      "start": 1802.42,
+      "end": 1805.73,
+      "text": "So you came to rescue her from worse than death, eh?"
+    },
+    {
+      "role": 0,
+      "start": 1805.73,
+      "end": 1805.73,
+      "text": "Appreciatively: relieved at being understood."
+    },
+    {
+      "role": 5,
+      "start": 1805.73,
+      "end": 1809.2,
+      "text": "Just so, Governor. That’s right."
+    },
+    {
+      "role": 2,
+      "start": 1809.2,
+      "end": 1812.89,
+      "text": "But why did you bring her luggage if you intended to take her away?"
+    },
+    {
+      "role": 5,
+      "start": 1812.89,
+      "end": 1817.72,
+      "text": "Have I said a word about taking her away? Have I now?"
+    },
+    {
+      "role": 0,
+      "start": 1817.72,
+      "end": 1817.72,
+      "text": "Determinedly."
+    },
+    {
+      "role": 1,
+      "start": 1817.72,
+      "end": 1821.13,
+      "text": "You’re going to take her away, double quick."
+    },
+    {
+      "role": 0,
+      "start": 1821.13,
+      "end": 1823.99,
+      "text": "He crosses to the hearth and rings the bell."
+    },
+    {
+      "role": 0,
+      "start": 1823.99,
+      "end": 1823.99,
+      "text": "Rising."
+    },
+    {
+      "role": 5,
+      "start": 1823.99,
+      "end": 1834.37,
+      "text": "No, Governor. Don’t say that. I’m not the man to stand in my girl’s light. Here’s a career opening for her, as you might say; and—"
+    },
+    {
+      "role": 0,
+      "start": 1834.37,
+      "end": 1837.53,
+      "text": "Mrs. Pearce opens the door and awaits orders."
+    },
+    {
+      "role": 1,
+      "start": 1837.53,
+      "end": 1842.78,
+      "text": "Mrs. Pearce: this is Eliza’s father. He has come to take her away. Give her to him."
+    },
+    {
+      "role": 0,
+      "start": 1842.78,
+      "end": 1842.78,
+      "text": "He goes back to the piano, with an air of washing his hands of the whole affair."
+    },
+    {
+      "role": 5,
+      "start": 1842.78,
+      "end": 1846.41,
+      "text": "No. This is a misunderstanding. Listen here—"
+    },
+    {
+      "role": 3,
+      "start": 1846.41,
+      "end": 1851.86,
+      "text": "He can’t take her away, Mr. Higgins: how can he? You told me to burn her clothes."
+    },
+    {
+      "role": 5,
+      "start": 1851.86,
+      "end": 1858.51,
+      "text": "That’s right. I can’t carry the girl through the streets like a blooming monkey, can I? I put it to you."
+    },
+    {
+      "role": 1,
+      "start": 1858.51,
+      "end": 1865.39,
+      "text": "You have put it to me that you want your daughter. Take your daughter. If she has no clothes go out and buy her some."
+    },
+    {
+      "role": 0,
+      "start": 1865.39,
+      "end": 1865.39,
+      "text": "Desperate."
+    },
+    {
+      "role": 5,
+      "start": 1865.39,
+      "end": 1869.82,
+      "text": "Where’s the clothes she come in? Did I burn them or did your missus here?"
+    },
+    {
+      "role": 3,
+      "start": 1869.82,
+      "end": 1879.73,
+      "text": "I am the housekeeper, if you please. I have sent for some clothes for your girl. When they come you can take her away. You can wait in the kitchen. This way, please."
+    },
+    {
+      "role": 0,
+      "start": 1879.73,
+      "end": 1886.88,
+      "text": "Doolittle, much troubled, accompanies her to the door; then hesitates; finally turns confidentially to Higgins."
+    },
+    {
+      "role": 5,
+      "start": 1886.88,
+      "end": 1891.12,
+      "text": "Listen here, Governor. You and me is men of the world, ain’t we?"
+    },
+    {
+      "role": 1,
+      "start": 1891.12,
+      "end": 1895.91,
+      "text": "Oh! Men of the world, are we? You’d better go, Mrs. Pearce."
+    },
+    {
+      "role": 3,
+      "start": 1895.91,
+      "end": 1898.28,
+      "text": "I think so, indeed, sir."
+    },
+    {
+      "role": 0,
+      "start": 1898.28,
+      "end": 1898.28,
+      "text": "She goes, with dignity."
+    },
+    {
+      "role": 2,
+      "start": 1898.28,
+      "end": 1900.79,
+      "text": "The floor is yours, Mr. Doolittle."
+    },
+    {
+      "role": 0,
+      "start": 1900.79,
+      "end": 1900.79,
+      "text": "To Pickering."
+    },
+    {
+      "role": 5,
+      "start": 1900.79,
+      "end": 1902.74,
+      "text": "I thank you, Governor."
+    },
+    {
+      "role": 0,
+      "start": 1902.74,
+      "end": 1902.74,
+      "text": "To Higgins, who takes refuge on the piano bench, a little overwhelmed by the proximity of his visitor; for Doolittle has a professional flavor of dust about him."
+    },
+    {
+      "role": 5,
+      "start": 1902.74,
+      "end": 1916.14,
+      "text": "Well, the truth is, I’ve taken a sort of fancy to you, Governor; and if you want the girl, I’m not so set on having her back home again but what I might be open to an arrangement."
+    },
+    {
+      "role": 5,
+      "start": 1916.14,
+      "end": 1927.03,
+      "text": "Regarded in the light of a young woman, she’s a fine handsome girl. As a daughter she’s not worth her keep; and so I tell you straight."
+    },
+    {
+      "role": 5,
+      "start": 1927.03,
+      "end": 1943.55,
+      "text": "All I ask is my rights as a father; and you’re the last man alive to expect me to let her go for nothing; for I can see you’re one of the straight sort, Governor. Well, what’s a five pound note to you? And what’s Eliza to me?"
+    },
+    {
+      "role": 0,
+      "start": 1943.55,
+      "end": 1943.55,
+      "text": "He returns to his chair and sits down judicially."
+    },
+    {
+      "role": 2,
+      "start": 1943.55,
+      "end": 1948.07,
+      "text": "I think you ought to know, Doolittle, that Mr. Higgins’s intentions are entirely honorable."
+    },
+    {
+      "role": 5,
+      "start": 1948.07,
+      "end": 1953.11,
+      "text": "Course they are, Governor. If I thought they wasn’t, I’d ask fifty."
+    },
+    {
+      "role": 0,
+      "start": 1953.11,
+      "end": 1953.11,
+      "text": "Revolted."
+    },
+    {
+      "role": 1,
+      "start": 1953.11,
+      "end": 1960.2,
+      "text": "Do you mean to say, you callous rascal, that you would sell your daughter for 50 pounds?"
+    },
+    {
+      "role": 5,
+      "start": 1960.2,
+      "end": 1967.46,
+      "text": "Not in a general way I wouldn’t; but to oblige a gentleman like you I’d do a good deal, I do assure you."
+    },
+    {
+      "role": 2,
+      "start": 1967.46,
+      "end": 1969.54,
+      "text": "Have you no morals, man?"
+    },
+    {
+      "role": 0,
+      "start": 1969.54,
+      "end": 1969.54,
+      "text": "Unabashed."
+    },
+    {
+      "role": 5,
+      "start": 1969.54,
+      "end": 1980.51,
+      "text": "Can’t afford them, Governor. Neither could you if you was as poor as me. Not that I mean any harm, you know. But if Liza is going to have a bit out of this, why not me too?"
+    },
+    {
+      "role": 0,
+      "start": 1980.51,
+      "end": 1980.51,
+      "text": "Troubled."
+    },
+    {
+      "role": 1,
+      "start": 1980.51,
+      "end": 1992.2,
+      "text": "I don’t know what to do, Pickering. There can be no question that as a matter of morals it’s a positive crime to give this chap a farthing. And yet I feel a sort of rough justice in his claim."
+    },
+    {
+      "role": 5,
+      "start": 1992.2,
+      "end": 1997.29,
+      "text": "That’s it, Governor. That’s all I say. A father’s heart, as it were."
+    },
+    {
+      "role": 2,
+      "start": 1997.29,
+      "end": 2000.55,
+      "text": "Well, I know the feeling; but really it seems hardly right—"
+    },
+    {
+      "role": 5,
+      "start": 2000.55,
+      "end": 2015.2,
+      "text": "Don’t say that, Governor. Don’t look at it that way. What am I, Governors both? I ask you, what am I? I’m one of the undeserving poor: that’s what I am. Think of what that means to a man."
+    },
+    {
+      "role": 5,
+      "start": 2015.2,
+      "end": 2029.18,
+      "text": "It means that he’s up agen middle class morality all the time. If there’s anything going, and I put in for a bit of it, it’s always the same story: “You’re undeserving; so you can’t have it.”"
+    },
+    {
+      "role": 5,
+      "start": 2029.18,
+      "end": 2043.42,
+      "text": "But my needs is as great as the most deserving widow’s that ever got money out of six different charities in one week for the death of the same husband. I don’t need less than a deserving man: I need more."
+    },
+    {
+      "role": 5,
+      "start": 2043.42,
+      "end": 2063.11,
+      "text": "I don’t eat less hearty than him; and I drink a lot more. I want a bit of amusement, cause I’m a thinking man. I want cheerfulness and a song and a band when I feel low. Well, they charge me just the same for everything as they charge the deserving."
+    },
+    {
+      "role": 5,
+      "start": 2063.11,
+      "end": 2086.39,
+      "text": "What is middle class morality? Just an excuse for never giving me anything. Therefore, I ask you, as two gentlemen, not to play that game on me. I’m playing straight with you. I ain’t pretending to be deserving. I’m undeserving; and I mean to go on being undeserving."
+    },
+    {
+      "role": 5,
+      "start": 2086.39,
+      "end": 2103.68,
+      "text": "I like it; and that’s the truth. Will you take advantage of a man’s nature to do him out of the price of his own daughter what he’s brought up and fed and clothed by the sweat of his brow until she’s growed big enough to be interesting to you two gentlemen?"
+    },
+    {
+      "role": 5,
+      "start": 2103.68,
+      "end": 2110.73,
+      "text": "Is five pounds unreasonable? I put it to you; and I leave it to you."
+    },
+    {
+      "role": 0,
+      "start": 2110.73,
+      "end": 2110.73,
+      "text": "Rising, and going over to Pickering."
+    },
+    {
+      "role": 1,
+      "start": 2110.73,
+      "end": 2118.43,
+      "text": "Pickering: if we were to take this man in hand for three months, he could choose between a seat in the Cabinet and a popular pulpit in Wales."
+    },
+    {
+      "role": 2,
+      "start": 2118.43,
+      "end": 2120.16,
+      "text": "What do you say to that, Doolittle?"
+    },
+    {
+      "role": 5,
+      "start": 2120.16,
+      "end": 2137.43,
+      "text": "Not me, Governor, thank you kindly. I’ve heard all the preachers and all the prime ministers—for I’m a thinking man and game for politics or religion or social reform same as all the other amusements—and I tell you it’s a dog’s life anyway you look at it."
+    },
+    {
+      "role": 5,
+      "start": 2137.43,
+      "end": 2150.69,
+      "text": "Undeserving poverty is my line. Taking one station in society with another, it’s—it’s—well, it’s the only one that has any ginger in it, to my taste."
+    },
+    {
+      "role": 1,
+      "start": 2150.69,
+      "end": 2152.89,
+      "text": "I suppose we must give him a fiver."
+    },
+    {
+      "role": 2,
+      "start": 2152.89,
+      "end": 2155.39,
+      "text": "He’ll make a bad use of it, I’m afraid."
+    },
+    {
+      "role": 5,
+      "start": 2155.39,
+      "end": 2168.07,
+      "text": "Not me, Governor, so help me I won’t. Don’t you be afraid that I’ll save it and spare it and live idle on it. There won’t be a penny of it left by Monday: I’ll have to go to work same as if I’d never had it."
+    },
+    {
+      "role": 5,
+      "start": 2168.07,
+      "end": 2183.94,
+      "text": "It won’t pauperize me, you bet. Just one good spree for myself and the missus, giving pleasure to ourselves and employment to others, and satisfaction to you to think it’s not been throwed away. You couldn’t spend it better."
+    },
+    {
+      "role": 0,
+      "start": 2183.94,
+      "end": 2183.94,
+      "text": "Taking out his pocket book and coming between Doolittle and the piano."
+    },
+    {
+      "role": 1,
+      "start": 2183.94,
+      "end": 2186.65,
+      "text": "This is irresistible. Let’s give him ten."
+    },
+    {
+      "role": 0,
+      "start": 2186.65,
+      "end": 2188.65,
+      "text": "He offers two notes to the dustman."
+    },
+    {
+      "role": 5,
+      "start": 2188.65,
+      "end": 2206.56,
+      "text": "No, Governor. She wouldn’t have the heart to spend ten; and perhaps I shouldn’t neither. Ten pounds is a lot of money: it makes a man feel prudent like; and then goodbye to happiness. You give me what I ask you, Governor: not a penny more, and not a penny less."
+    },
+    {
+      "role": 2,
+      "start": 2206.56,
+      "end": 2212.62,
+      "text": "Why don’t you marry that missus of yours? I rather draw the line at encouraging that sort of immorality."
+    },
+    {
+      "role": 5,
+      "start": 2212.62,
+      "end": 2227.35,
+      "text": "Tell her so, Governor: tell her so. I’m willing. It’s me that suffers by it. I’ve no hold on her. I got to be agreeable to her. I got to give her presents. I got to buy her clothes something sinful."
+    },
+    {
+      "role": 5,
+      "start": 2227.35,
+      "end": 2243.12,
+      "text": "I’m a slave to that woman, Governor, just because I’m not her lawful husband. And she knows it too. Catch her marrying me! Take my advice, Governor: marry Eliza while she’s young and don’t know no better."
+    },
+    {
+      "role": 5,
+      "start": 2243.12,
+      "end": 2256.26,
+      "text": "If you don’t you’ll be sorry for it after. If you do, she’ll be sorry for it after; but better you than her, because you’re a man, and she’s only a woman and don’t know how to be happy anyhow."
+    },
+    {
+      "role": 1,
+      "start": 2256.26,
+      "end": 2260.41,
+      "text": "Pickering: if we listen to this man another minute, we shall have no convictions left."
+    },
+    {
+      "role": 0,
+      "start": 2260.41,
+      "end": 2260.41,
+      "text": "To Doolittle."
+    },
+    {
+      "role": 1,
+      "start": 2260.41,
+      "end": 2262.94,
+      "text": "Five pounds I think you said."
+    },
+    {
+      "role": 5,
+      "start": 2262.94,
+      "end": 2264.68,
+      "text": "Thank you kindly, Governor."
+    },
+    {
+      "role": 1,
+      "start": 2264.68,
+      "end": 2266.51,
+      "text": "You’re sure you won’t take ten?"
+    },
+    {
+      "role": 5,
+      "start": 2266.51,
+      "end": 2269.01,
+      "text": "Not now. Another time, Governor."
+    },
+    {
+      "role": 0,
+      "start": 2269.01,
+      "end": 2271.36,
+      "text": "Handing him a five-pound note."
+    },
+    {
+      "role": 1,
+      "start": 2271.36,
+      "end": 2272.65,
+      "text": "Here you are."
+    },
+    {
+      "role": 5,
+      "start": 2272.65,
+      "end": 2274.64,
+      "text": "Thank you, Governor. Good morning."
+    },
+    {
+      "role": 0,
+      "start": 2274.64,
+      "end": 2293.52,
+      "text": "He hurries to the door, anxious to get away with his booty. When he opens it he is confronted with a dainty and exquisitely clean young Japanese lady in a simple blue cotton kimono printed cunningly with small white jasmine blossoms. Mrs. Pearce is with her. He gets out of her way deferentially and apologizes."
+    },
+    {
+      "role": 5,
+      "start": 2293.52,
+      "end": 2294.94,
+      "text": "Beg pardon, miss."
+    },
+    {
+      "role": 4,
+      "start": 2294.94,
+      "end": 2298.34,
+      "text": "Garn! Don’t you know your own daughter?"
+    },
+    {
+      "role": 0,
+      "start": 2298.34,
+      "end": 2298.34,
+      "text": "Exclaiming simultaneously."
+    },
+    {
+      "role": 5,
+      "start": 2298.34,
+      "end": 2300.48,
+      "text": "Bly me! it’s Eliza!"
+    },
+    {
+      "role": 1,
+      "start": 2300.48,
+      "end": 2300.48,
+      "text": "What’s that! This!"
+    },
+    {
+      "role": 2,
+      "start": 2300.48,
+      "end": 2300.48,
+      "text": "By Jove!"
+    },
+    {
+      "role": 4,
+      "start": 2300.48,
+      "end": 2302.2,
+      "text": "Don’t I look silly?"
+    },
+    {
+      "role": 1,
+      "start": 2302.2,
+      "end": 2303.51,
+      "text": "Silly?"
+    },
+    {
+      "role": 0,
+      "start": 2303.51,
+      "end": 2303.51,
+      "text": "At the door."
+    },
+    {
+      "role": 3,
+      "start": 2303.51,
+      "end": 2308.59,
+      "text": "Now, Mr. Higgins, please don’t say anything to make the girl conceited about herself."
+    },
+    {
+      "role": 0,
+      "start": 2308.59,
+      "end": 2308.59,
+      "text": "Conscientiously."
+    },
+    {
+      "role": 1,
+      "start": 2308.59,
+      "end": 2311.42,
+      "text": "Oh! Quite right, Mrs. Pearce."
+    },
+    {
+      "role": 0,
+      "start": 2311.42,
+      "end": 2311.42,
+      "text": "To Eliza."
+    },
+    {
+      "role": 1,
+      "start": 2311.42,
+      "end": 2313.39,
+      "text": "Yes: damned silly."
+    },
+    {
+      "role": 3,
+      "start": 2313.39,
+      "end": 2314.5,
+      "text": "Please, sir."
+    },
+    {
+      "role": 0,
+      "start": 2314.5,
+      "end": 2314.5,
+      "text": "Correcting himself."
+    },
+    {
+      "role": 1,
+      "start": 2314.5,
+      "end": 2316.94,
+      "text": "I mean extremely silly."
+    },
+    {
+      "role": 4,
+      "start": 2316.94,
+      "end": 2318.83,
+      "text": "I should look all right with my hat on."
+    },
+    {
+      "role": 0,
+      "start": 2318.83,
+      "end": 2325.07,
+      "text": "She takes up her hat; puts it on; and walks across the room to the fireplace with a fashionable air."
+    },
+    {
+      "role": 1,
+      "start": 2325.07,
+      "end": 2328.6,
+      "text": "A new fashion, by George! And it ought to look horrible!"
+    },
+    {
+      "role": 0,
+      "start": 2328.6,
+      "end": 2328.6,
+      "text": "With fatherly pride."
+    },
+    {
+      "role": 5,
+      "start": 2328.6,
+      "end": 2335.08,
+      "text": "Well, I never thought she’d clean up as good looking as that, Governor. She’s a credit to me, ain’t she?"
+    },
+    {
+      "role": 4,
+      "start": 2335.08,
+      "end": 2346.51,
+      "text": "I tell you, it’s easy to clean up here. Hot and cold water on tap, just as much as you like, there is. Woolly towels, there is; and a towel horse so hot, it burns your fingers."
+    },
+    {
+      "role": 4,
+      "start": 2346.51,
+      "end": 2359.02,
+      "text": "Soft brushes to scrub yourself, and a wooden bowl of soap smelling like primroses. Now I know why ladies is so clean. Washing’s a treat for them. Wish they saw what it is for the like of me!"
+    },
+    {
+      "role": 1,
+      "start": 2359.02,
+      "end": 2361.94,
+      "text": "I’m glad the bath-room met with your approval."
+    },
+    {
+      "role": 4,
+      "start": 2361.94,
+      "end": 2368.39,
+      "text": "It didn’t: not all of it; and I don’t care who hears me say it. Mrs. Pearce knows."
+    },
+    {
+      "role": 1,
+      "start": 2368.39,
+      "end": 2370.66,
+      "text": "What was wrong, Mrs. Pearce?"
+    },
+    {
+      "role": 0,
+      "start": 2370.66,
+      "end": 2370.66,
+      "text": "Blandly."
+    },
+    {
+      "role": 3,
+      "start": 2370.66,
+      "end": 2372.99,
+      "text": "Oh, nothing, sir. It doesn’t matter."
+    },
+    {
+      "role": 4,
+      "start": 2372.99,
+      "end": 2378.7,
+      "text": "I had a good mind to break it. I didn’t know which way to look. But I hung a towel over it, I did."
+    },
+    {
+      "role": 1,
+      "start": 2378.7,
+      "end": 2380.25,
+      "text": "Over what?"
+    },
+    {
+      "role": 3,
+      "start": 2380.25,
+      "end": 2382.12,
+      "text": "Over the looking-glass, sir."
+    },
+    {
+      "role": 1,
+      "start": 2382.12,
+      "end": 2385.13,
+      "text": "Doolittle: you have brought your daughter up too strictly."
+    },
+    {
+      "role": 5,
+      "start": 2385.13,
+      "end": 2398.87,
+      "text": "Me! I never brought her up at all, except to give her a lick of a strap now and again. Don’t put it on me, Governor. She ain’t accustomed to it, you see: that’s all. But she’ll soon pick up your free-and-easy ways."
+    },
+    {
+      "role": 4,
+      "start": 2398.87,
+      "end": 2403.17,
+      "text": "I’m a good girl, I am; and I won’t pick up no free and easy ways."
+    },
+    {
+      "role": 1,
+      "start": 2403.17,
+      "end": 2407.6,
+      "text": "Eliza: if you say again that you’re a good girl, your father shall take you home."
+    },
+    {
+      "role": 4,
+      "start": 2407.6,
+      "end": 2413.76,
+      "text": "Not him. You don’t know my father. All he come here for was to touch you for some money to get drunk on."
+    },
+    {
+      "role": 5,
+      "start": 2413.76,
+      "end": 2419.25,
+      "text": "Well, what else would I want money for? To put into the plate in church, I suppose."
+    },
+    {
+      "role": 0,
+      "start": 2419.25,
+      "end": 2426.6,
+      "text": "She puts out her tongue at him. He is so incensed by this that Pickering presently finds it necessary to step between them."
+    },
+    {
+      "role": 5,
+      "start": 2426.6,
+      "end": 2434.09,
+      "text": "Don’t you give me none of your lip; and don’t let me hear you giving this gentleman any of it neither, or you’ll hear from me about it. See?"
+    },
+    {
+      "role": 1,
+      "start": 2434.09,
+      "end": 2439.03,
+      "text": "Have you any further advice to give her before you go, Doolittle? Your blessing, for instance."
+    },
+    {
+      "role": 5,
+      "start": 2439.03,
+      "end": 2455.73,
+      "text": "No, Governor: I ain’t such a mug as to put up my children to all I know myself. Hard enough to hold them in without that. If you want Eliza’s mind improved, Governor, you do it yourself with a strap. So long, gentlemen."
+    },
+    {
+      "role": 0,
+      "start": 2455.73,
+      "end": 2455.73,
+      "text": "He turns to go."
+    },
+    {
+      "role": 0,
+      "start": 2455.73,
+      "end": 2455.73,
+      "text": "Impressively."
+    },
+    {
+      "role": 1,
+      "start": 2455.73,
+      "end": 2463.67,
+      "text": "Stop. You’ll come regularly to see your daughter. It’s your duty, you know. My brother is a clergyman; and he could help you in your talks with her."
+    },
+    {
+      "role": 0,
+      "start": 2463.67,
+      "end": 2463.67,
+      "text": "Evasively."
+    },
+    {
+      "role": 5,
+      "start": 2463.67,
+      "end": 2477.28,
+      "text": "Certainly. I’ll come, Governor. Not just this week, because I have a job at a distance. But later on you may depend on me. Afternoon, gentlemen. Afternoon, ma’am."
+    },
+    {
+      "role": 0,
+      "start": 2477.28,
+      "end": 2490.17,
+      "text": "He takes off his hat to Mrs. Pearce, who disdains the salutation and goes out. He winks at Higgins, thinking him probably a fellow sufferer from Mrs. Pearce’s difficult disposition, and follows her."
+    },
+    {
+      "role": 4,
+      "start": 2490.17,
+      "end": 2498.0,
+      "text": "Don’t you believe the old liar. He’d as soon you set a bull-dog on him as a clergyman. You won’t see him again in a hurry."
+    },
+    {
+      "role": 1,
+      "start": 2498.0,
+      "end": 2500.61,
+      "text": "I don’t want to, Eliza. Do you?"
+    },
+    {
+      "role": 4,
+      "start": 2500.61,
+      "end": 2508.56,
+      "text": "Not me. I don’t want never to see him again, I don’t. He’s a disgrace to me, he is, collecting dust, instead of working at his trade."
+    },
+    {
+      "role": 2,
+      "start": 2508.56,
+      "end": 2510.38,
+      "text": "What is his trade, Eliza?"
+    },
+    {
+      "role": 4,
+      "start": 2510.38,
+      "end": 2524.01,
+      "text": "Talking money out of other people’s pockets into his own. His proper trade’s a navvy; and he works at it sometimes too—for exercise—and earns good money at it. Ain’t you going to call me Miss Doolittle any more?"
+    },
+    {
+      "role": 2,
+      "start": 2524.01,
+      "end": 2527.54,
+      "text": "I beg your pardon, Miss Doolittle. It was a slip of the tongue."
+    },
+    {
+      "role": 4,
+      "start": 2527.54,
+      "end": 2544.15,
+      "text": "Oh, I don’t mind; only it sounded so genteel. I should just like to take a taxi to the corner of Tottenham Court Road and get out there and tell it to wait for me, just to put the girls in their place a bit. I wouldn’t speak to them, you know."
+    },
+    {
+      "role": 2,
+      "start": 2544.15,
+      "end": 2546.98,
+      "text": "Better wait til we get you something really fashionable."
+    },
+    {
+      "role": 1,
+      "start": 2546.98,
+      "end": 2552.92,
+      "text": "Besides, you shouldn’t cut your old friends now that you have risen in the world. That’s what we call snobbery."
+    },
+    {
+      "role": 4,
+      "start": 2552.92,
+      "end": 2562.62,
+      "text": "You don’t call the like of them my friends now, I should hope. They’ve took it out of me often enough with their ridicule when they had the chance; and now I mean to get a bit of my own back."
+    },
+    {
+      "role": 4,
+      "start": 2562.62,
+      "end": 2567.94,
+      "text": "But if I’m to have fashionable clothes, I’ll wait. I should like to have some."
+    },
+    {
+      "role": 4,
+      "start": 2567.94,
+      "end": 2583.4,
+      "text": "Mrs. Pearce says you’re going to give me some to wear in bed at night different to what I wear in the daytime; but it do seem a waste of money when you could get something to show. Besides, I never could fancy changing into cold things on a winter night."
+    },
+    {
+      "role": 0,
+      "start": 2583.4,
+      "end": 2583.4,
+      "text": "Coming back."
+    },
+    {
+      "role": 3,
+      "start": 2583.4,
+      "end": 2586.89,
+      "text": "Now, Eliza. The new things have come for you to try on."
+    },
+    {
+      "role": 4,
+      "start": 2586.89,
+      "end": 2588.42,
+      "text": "Ah—ow—oo—ooh!"
+    },
+    {
+      "role": 0,
+      "start": 2588.42,
+      "end": 2589.6,
+      "text": "She rushes out."
+    },
+    {
+      "role": 0,
+      "start": 2589.6,
+      "end": 2589.6,
+      "text": "Following her."
+    },
+    {
+      "role": 3,
+      "start": 2589.6,
+      "end": 2591.98,
+      "text": "Oh, don’t rush about like that, girl."
+    },
+    {
+      "role": 0,
+      "start": 2591.98,
+      "end": 2591.98,
+      "text": "She shuts the door behind her."
+    },
+    {
+      "role": 1,
+      "start": 2591.98,
+      "end": 2595.28,
+      "text": "Pickering: we have taken on a stiff job."
+    },
+    {
+      "role": 0,
+      "start": 2595.28,
+      "end": 2595.28,
+      "text": "With conviction."
+    },
+    {
+      "role": 2,
+      "start": 2595.28,
+      "end": 2597.28,
+      "text": "Higgins: we have."
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "cyrano-3-12",
+  "title": "Orders to March",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene XII",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "Cyrano",
+    "Friar",
+    "Roxane",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "Adamski",
+    "Trevedhek",
+    "musicalheart1",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:48:27.91–00:50:42.49",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 134.58,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.47,
+      "text": "The same. Roxane, Christian, the friar, Ragueneau, lackeys, the duenna."
+    },
+    {
+      "role": 0,
+      "start": 7.47,
+      "end": 8.77,
+      "text": "To Roxane."
+    },
+    {
+      "role": 1,
+      "start": 8.77,
+      "end": 9.9,
+      "text": "You?"
+    },
+    {
+      "role": 0,
+      "start": 9.9,
+      "end": 12.7,
+      "text": "Recognizing Christian, in amazement."
+    },
+    {
+      "role": 1,
+      "start": 12.7,
+      "end": 13.79,
+      "text": "He?"
+    },
+    {
+      "role": 0,
+      "start": 13.79,
+      "end": 16.47,
+      "text": "Bowing, with admiration, to Roxane."
+    },
+    {
+      "role": 1,
+      "start": 16.47,
+      "end": 18.36,
+      "text": "Cunningly contrived!"
+    },
+    {
+      "role": 0,
+      "start": 18.36,
+      "end": 19.31,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 19.31,
+      "end": 34.28,
+      "text": "My compliments—Sir Apparatus-maker! Your story would arrest at Peter's gate Saints eager for their Paradise! Note well The details. 'Faith! They'd make a stirring book!"
+    },
+    {
+      "role": 0,
+      "start": 34.28,
+      "end": 35.27,
+      "text": "Bowing."
+    },
+    {
+      "role": 2,
+      "start": 35.27,
+      "end": 38.74,
+      "text": "I shall not fail to follow your advice."
+    },
+    {
+      "role": 0,
+      "start": 38.74,
+      "end": 41.75,
+      "text": "Showing with satisfaction the two lovers to De Guiche."
+    },
+    {
+      "role": 3,
+      "start": 41.75,
+      "end": 46.13,
+      "text": "A handsome couple, son, made one by you!"
+    },
+    {
+      "role": 0,
+      "start": 46.13,
+      "end": 47.65,
+      "text": "With a freezing look."
+    },
+    {
+      "role": 1,
+      "start": 47.65,
+      "end": 48.45,
+      "text": "Ay!"
+    },
+    {
+      "role": 0,
+      "start": 48.45,
+      "end": 49.33,
+      "text": "To Roxane."
+    },
+    {
+      "role": 1,
+      "start": 49.33,
+      "end": 52.8,
+      "text": "Bid your bridegroom, Madame, fond farewell."
+    },
+    {
+      "role": 4,
+      "start": 52.8,
+      "end": 54.0,
+      "text": "Why so?"
+    },
+    {
+      "role": 0,
+      "start": 54.0,
+      "end": 54.91,
+      "text": "To Christian."
+    },
+    {
+      "role": 1,
+      "start": 54.91,
+      "end": 58.55,
+      "text": "Even now the regiment departs. Join it!"
+    },
+    {
+      "role": 4,
+      "start": 58.55,
+      "end": 59.99,
+      "text": "It goes to battle?"
+    },
+    {
+      "role": 1,
+      "start": 59.99,
+      "end": 61.57,
+      "text": "Without doubt."
+    },
+    {
+      "role": 4,
+      "start": 61.57,
+      "end": 63.35,
+      "text": "But the Cadets go not?"
+    },
+    {
+      "role": 1,
+      "start": 63.35,
+      "end": 65.43,
+      "text": "Oh ay! they go."
+    },
+    {
+      "role": 0,
+      "start": 65.43,
+      "end": 68.25,
+      "text": "Drawing out the paper he had put in his pocket."
+    },
+    {
+      "role": 1,
+      "start": 68.25,
+      "end": 69.64,
+      "text": "Here is the order."
+    },
+    {
+      "role": 0,
+      "start": 69.64,
+      "end": 70.62,
+      "text": "To Christian."
+    },
+    {
+      "role": 1,
+      "start": 70.62,
+      "end": 72.92,
+      "text": "Baron, bear it, quick!"
+    },
+    {
+      "role": 0,
+      "start": 72.92,
+      "end": 75.24,
+      "text": "Throwing herself in Christian's arms."
+    },
+    {
+      "role": 4,
+      "start": 75.24,
+      "end": 76.29,
+      "text": "Christian!"
+    },
+    {
+      "role": 0,
+      "start": 76.29,
+      "end": 78.1,
+      "text": "Sneeringly to Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 78.1,
+      "end": 81.15,
+      "text": "The wedding-night is far, methinks!"
+    },
+    {
+      "role": 0,
+      "start": 81.15,
+      "end": 82.07,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 82.07,
+      "end": 85.16,
+      "text": "He thinks to give me pain of death by this!"
+    },
+    {
+      "role": 0,
+      "start": 85.16,
+      "end": 86.06,
+      "text": "To Roxane."
+    },
+    {
+      "role": 5,
+      "start": 86.06,
+      "end": 88.77,
+      "text": "Oh! once again! Your lips!"
+    },
+    {
+      "role": 2,
+      "start": 88.77,
+      "end": 90.37,
+      "text": "Come, come, enough!"
+    },
+    {
+      "role": 0,
+      "start": 90.37,
+      "end": 92.05,
+      "text": "Still kissing Roxane."
+    },
+    {
+      "role": 5,
+      "start": 92.05,
+      "end": 94.69,
+      "text": "—'Tis hard to leave her, you know not…"
+    },
+    {
+      "role": 0,
+      "start": 94.69,
+      "end": 96.39,
+      "text": "Trying to draw him away."
+    },
+    {
+      "role": 2,
+      "start": 96.39,
+      "end": 97.18,
+      "text": "I know."
+    },
+    {
+      "role": 0,
+      "start": 97.18,
+      "end": 100.29,
+      "text": "Sound of drums beating a march in the distance."
+    },
+    {
+      "role": 1,
+      "start": 100.29,
+      "end": 101.93,
+      "text": "The regiment starts!"
+    },
+    {
+      "role": 0,
+      "start": 101.93,
+      "end": 105.58,
+      "text": "To Cyrano, holding back Christian, whom Cyrano is drawing away."
+    },
+    {
+      "role": 4,
+      "start": 105.58,
+      "end": 111.34,
+      "text": "Oh!—I trust him you! Promise me that no risks shall put his life In danger!"
+    },
+    {
+      "role": 2,
+      "start": 111.34,
+      "end": 116.18,
+      "text": "I will try my best, but promise… That I cannot!"
+    },
+    {
+      "role": 4,
+      "start": 116.18,
+      "end": 118.51,
+      "text": "But swear he shall be prudent?"
+    },
+    {
+      "role": 2,
+      "start": 118.51,
+      "end": 121.73,
+      "text": "Again, I'll do my best, but…"
+    },
+    {
+      "role": 4,
+      "start": 121.73,
+      "end": 123.79,
+      "text": "In the siege Let him not suffer!"
+    },
+    {
+      "role": 2,
+      "start": 123.79,
+      "end": 126.48,
+      "text": "All that man can do, I…"
+    },
+    {
+      "role": 4,
+      "start": 126.48,
+      "end": 127.88,
+      "text": "That he shall be faithful!"
+    },
+    {
+      "role": 2,
+      "start": 127.88,
+      "end": 129.12,
+      "text": "Doubtless, but…"
+    },
+    {
+      "role": 4,
+      "start": 129.12,
+      "end": 130.95,
+      "text": "That he will write oft?"
+    },
+    {
+      "role": 0,
+      "start": 130.95,
+      "end": 131.85,
+      "text": "Pausing."
+    },
+    {
+      "role": 2,
+      "start": 131.85,
+      "end": 133.47,
+      "text": "That, I promise you!"
+    },
+    {
+      "role": 0,
+      "start": 133.47,
+      "end": 134.58,
+      "text": "Curtain."
+    }
+  ]
+}

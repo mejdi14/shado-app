@@ -1,0 +1,429 @@
+{
+  "id": "cyrano-3-10",
+  "title": "The Friar’s Letter",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene X",
+  "roles": [
+    "Narrator",
+    "Friar",
+    "Cyrano",
+    "Roxane",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "Trevedhek",
+    "Adamski",
+    "musicalheart1",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:34:34.14–00:38:52.18",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 258.04,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.18,
+      "text": "Cyrano, Christian, Roxane, the friar, Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 6.18,
+      "end": 12.62,
+      "text": "'Tis here,—I'm sure of it—Madame Madeleine Robin."
+    },
+    {
+      "role": 2,
+      "start": 12.62,
+      "end": 15.09,
+      "text": "Why, you said Ro-LIN."
+    },
+    {
+      "role": 1,
+      "start": 15.09,
+      "end": 20.61,
+      "text": "No, not I. B,I,N,BIN!"
+    },
+    {
+      "role": 0,
+      "start": 20.61,
+      "end": 26.46,
+      "text": "Appearing on the threshold, followed by Ragueneau, who carries a lantern, and Christian."
+    },
+    {
+      "role": 3,
+      "start": 26.46,
+      "end": 27.2,
+      "text": "What is't?"
+    },
+    {
+      "role": 1,
+      "start": 27.2,
+      "end": 28.45,
+      "text": "A letter."
+    },
+    {
+      "role": 4,
+      "start": 28.45,
+      "end": 29.4,
+      "text": "What?"
+    },
+    {
+      "role": 0,
+      "start": 29.4,
+      "end": 30.31,
+      "text": "To Roxane."
+    },
+    {
+      "role": 1,
+      "start": 30.31,
+      "end": 35.87,
+      "text": "Oh, it can boot but a holy business! 'Tis from a worthy lord…"
+    },
+    {
+      "role": 0,
+      "start": 35.87,
+      "end": 36.92,
+      "text": "To Christian."
+    },
+    {
+      "role": 3,
+      "start": 36.92,
+      "end": 38.42,
+      "text": "De Guiche!"
+    },
+    {
+      "role": 4,
+      "start": 38.42,
+      "end": 39.63,
+      "text": "He dares…"
+    },
+    {
+      "role": 3,
+      "start": 39.63,
+      "end": 42.26,
+      "text": "Oh, he will not importune me forever!"
+    },
+    {
+      "role": 0,
+      "start": 42.26,
+      "end": 43.75,
+      "text": "Unsealing the letter."
+    },
+    {
+      "role": 3,
+      "start": 43.75,
+      "end": 46.21,
+      "text": "I love you,—therefore—"
+    },
+    {
+      "role": 0,
+      "start": 46.21,
+      "end": 50.06,
+      "text": "She reads in a low voice by the aid of Ragueneau's lantern."
+    },
+    {
+      "role": 3,
+      "start": 50.06,
+      "end": 68.48,
+      "text": "'Lady, The drums beat; My regiment buckles its harness on And starts; but I,—they deem me gone before—But I stay. I have dared to disobey Your mandate. I am here in convent walls. I come to you to-night."
+    },
+    {
+      "role": 3,
+      "start": 68.48,
+      "end": 82.89,
+      "text": "By this poor monk—A simple fool who knows not what he bears—I send this missive to apprise your ear. Your lips erewhile have smiled on me, too sweet: I go not ere I've seen them once again!"
+    },
+    {
+      "role": 3,
+      "start": 82.89,
+      "end": 93.94,
+      "text": "I would be private; send each soul away, Receive alone him,—whose great boldness you Have deigned, I hope, to pardon, ere he asks,—He who is ever your—et cetera.'"
+    },
+    {
+      "role": 0,
+      "start": 93.94,
+      "end": 94.91,
+      "text": "To the monk."
+    },
+    {
+      "role": 3,
+      "start": 94.91,
+      "end": 97.54,
+      "text": "Father, this is the matter of the letter:—"
+    },
+    {
+      "role": 0,
+      "start": 97.54,
+      "end": 100.41,
+      "text": "All come near her, and she reads aloud."
+    },
+    {
+      "role": 3,
+      "start": 100.41,
+      "end": 119.2,
+      "text": "'Lady, The Cardinal's wish is law; albeit It be to you unwelcome. For this cause I send these lines—to your fair ear addressed—By a holy man, discreet, intelligent: It is our will that you receive from him, In your own house, the marriage"
+    },
+    {
+      "role": 0,
+      "start": 119.2,
+      "end": 120.73,
+      "text": "She turns the page."
+    },
+    {
+      "role": 3,
+      "start": 120.73,
+      "end": 146.05,
+      "text": "benediction Straightway, this night. Unknown to all the world Christian becomes your husband. Him we send. He is abhorrent to your choice. Let be. Resign yourself, and this obedience Will be by Heaven well recompensed. Receive, Fair lady, all assurance of respect, From him who ever was, and still remains, Your humble and obliged—et cetera.'"
+    },
+    {
+      "role": 0,
+      "start": 146.05,
+      "end": 147.52,
+      "text": "With great delight."
+    },
+    {
+      "role": 1,
+      "start": 147.52,
+      "end": 155.67,
+      "text": "O worthy lord! I knew naught was to fear; It could be but holy business!"
+    },
+    {
+      "role": 0,
+      "start": 155.67,
+      "end": 158.04,
+      "text": "To Christian, in a low voice."
+    },
+    {
+      "role": 3,
+      "start": 158.04,
+      "end": 160.29,
+      "text": "Am I not apt at reading letters?"
+    },
+    {
+      "role": 4,
+      "start": 160.29,
+      "end": 161.17,
+      "text": "Hum!"
+    },
+    {
+      "role": 0,
+      "start": 161.17,
+      "end": 163.11,
+      "text": "Aloud, with despair."
+    },
+    {
+      "role": 3,
+      "start": 163.11,
+      "end": 166.51,
+      "text": "But this is horrible!"
+    },
+    {
+      "role": 0,
+      "start": 166.51,
+      "end": 168.68,
+      "text": "Who has turned his lantern on Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 168.68,
+      "end": 169.96,
+      "text": "'Tis you?"
+    },
+    {
+      "role": 4,
+      "start": 169.96,
+      "end": 171.02,
+      "text": "'Tis I!"
+    },
+    {
+      "role": 0,
+      "start": 171.02,
+      "end": 175.93,
+      "text": "Turning the light on to him, and as if a doubt struck him on seeing his beauty."
+    },
+    {
+      "role": 1,
+      "start": 175.93,
+      "end": 176.55,
+      "text": "But…"
+    },
+    {
+      "role": 0,
+      "start": 176.55,
+      "end": 177.39,
+      "text": "Quickly."
+    },
+    {
+      "role": 3,
+      "start": 177.39,
+      "end": 182.31,
+      "text": "I have overlooked the postscript—see:—'Give twenty pistoles for the Convent.'"
+    },
+    {
+      "role": 1,
+      "start": 182.31,
+      "end": 186.09,
+      "text": "…Oh! Most worthy lord!"
+    },
+    {
+      "role": 0,
+      "start": 186.09,
+      "end": 187.01,
+      "text": "To Roxane."
+    },
+    {
+      "role": 1,
+      "start": 187.01,
+      "end": 188.16,
+      "text": "Submit you?"
+    },
+    {
+      "role": 0,
+      "start": 188.16,
+      "end": 189.62,
+      "text": "With a martyr's look."
+    },
+    {
+      "role": 3,
+      "start": 189.62,
+      "end": 191.46,
+      "text": "I submit!"
+    },
+    {
+      "role": 0,
+      "start": 191.46,
+      "end": 197.38,
+      "text": "While Ragueneau opens the door, and Christian invites the friar to enter, she whispers to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 197.38,
+      "end": 202.14,
+      "text": "Oh, keep De Guiche at bay! He will be here! Let him not enter till…"
+    },
+    {
+      "role": 2,
+      "start": 202.14,
+      "end": 203.4,
+      "text": "I understand!"
+    },
+    {
+      "role": 0,
+      "start": 203.4,
+      "end": 204.42,
+      "text": "To the friar."
+    },
+    {
+      "role": 2,
+      "start": 204.42,
+      "end": 207.41,
+      "text": "What time need you to tie the marriage-knot?"
+    },
+    {
+      "role": 1,
+      "start": 207.41,
+      "end": 209.14,
+      "text": "A quarter of an hour."
+    },
+    {
+      "role": 0,
+      "start": 209.14,
+      "end": 211.31,
+      "text": "Pushing them all toward the house."
+    },
+    {
+      "role": 2,
+      "start": 211.31,
+      "end": 213.26,
+      "text": "Go! I stay."
+    },
+    {
+      "role": 0,
+      "start": 213.26,
+      "end": 214.26,
+      "text": "To Christian."
+    },
+    {
+      "role": 3,
+      "start": 214.26,
+      "end": 215.05,
+      "text": "Come!…"
+    },
+    {
+      "role": 0,
+      "start": 215.05,
+      "end": 216.16,
+      "text": "They enter."
+    },
+    {
+      "role": 2,
+      "start": 216.16,
+      "end": 219.81,
+      "text": "Now, how to detain De Guiche so long?"
+    },
+    {
+      "role": 0,
+      "start": 219.81,
+      "end": 223.03,
+      "text": "He jumps on the bench, climbs to the balcony by the wall."
+    },
+    {
+      "role": 2,
+      "start": 223.03,
+      "end": 226.54,
+      "text": "Come!… up I go!… I have my plan!…"
+    },
+    {
+      "role": 0,
+      "start": 226.54,
+      "end": 229.49,
+      "text": "The lutes begin to play a very sad air."
+    },
+    {
+      "role": 2,
+      "start": 229.49,
+      "end": 230.85,
+      "text": "What, ho!"
+    },
+    {
+      "role": 0,
+      "start": 230.85,
+      "end": 233.46,
+      "text": "The tremolo grows more and more weird."
+    },
+    {
+      "role": 2,
+      "start": 233.46,
+      "end": 237.03,
+      "text": "It is a man! ay! 'tis a man this time!"
+    },
+    {
+      "role": 0,
+      "start": 237.03,
+      "end": 243.71,
+      "text": "He is on the balcony, pulls his hat over his eyes, takes off his sword, wraps himself in his cloak, then leans over."
+    },
+    {
+      "role": 2,
+      "start": 243.71,
+      "end": 245.79,
+      "text": "'Tis not too high!"
+    },
+    {
+      "role": 0,
+      "start": 245.79,
+      "end": 255.75,
+      "text": "He strides across the balcony, and drawing to him a long branch of one of the trees that are by the garden wall, he hangs on to it with both hands, ready to let himself fall."
+    },
+    {
+      "role": 2,
+      "start": 255.75,
+      "end": 258.04,
+      "text": "I'll shake this atmosphere!"
+    }
+  ]
+}

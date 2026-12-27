@@ -1,0 +1,247 @@
+{
+  "id": "scandal-2-3",
+  "title": "Sir Oliver Returns",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Sir Oliver Surface",
+    "Rowley",
+    "Sir Peter Teazle"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Todd",
+    "Chuck Williamson",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_2_sheridan_64kb.mp3",
+  "sourceRange": "00:21:48.50–00:26:54.29",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 305.79,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.62,
+      "text": "At Sir Peter’s."
+    },
+    {
+      "role": 0,
+      "start": 3.62,
+      "end": 5.83,
+      "text": "Rowley and Sir Oliver."
+    },
+    {
+      "role": 1,
+      "start": 5.83,
+      "end": 19.82,
+      "text": "Ha! ha! ha! and so my old Friend is married, hey?—a young wife out of the country!—ha! ha! that he should have stood Bluff to old Bachelor so long and sink into a Husband at last!"
+    },
+    {
+      "role": 2,
+      "start": 19.82,
+      "end": 30.03,
+      "text": "But you must not rally him on the subject Sir Oliver—'tis a tender Point I assure you though He has been married only seven months."
+    },
+    {
+      "role": 1,
+      "start": 30.03,
+      "end": 38.93,
+      "text": "Ah then he has been just half a year on the stool of Repentance—Poor Peter! But you say he has entirely given up Charles—never sees him, hey?"
+    },
+    {
+      "role": 2,
+      "start": 38.93,
+      "end": 58.95,
+      "text": "His Prejudice against him is astonishing—and I am sure greatly increased by a jealousy of him with Lady Teazle—which he has been industriously led into by a scandalous Society—in the neighbourhood—who have contributed not a little to Charles's ill name."
+    },
+    {
+      "role": 2,
+      "start": 58.95,
+      "end": 67.45,
+      "text": "Whereas the truth is, I believe, if the lady is partial to either of them his Brother is the Favourite."
+    },
+    {
+      "role": 1,
+      "start": 67.45,
+      "end": 81.11,
+      "text": "Aye—I know—there are a set of malicious prating prudent Gossips both male and Female, who murder characters to kill time, and will rob a young Fellow of his good name before He has years to know the value of it…"
+    },
+    {
+      "role": 1,
+      "start": 81.11,
+      "end": 92.42,
+      "text": "but I am not to be prejudiced against my nephew by such I promise you! No! no—if Charles has done nothing false or mean, I shall compound for his extravagance."
+    },
+    {
+      "role": 2,
+      "start": 92.42,
+      "end": 109.36,
+      "text": "Then my life on't, you will reclaim him. Ah, Sir, it gives me new vigour to find that your heart is not turned against him—and that the son of my good old master has one friend however left—"
+    },
+    {
+      "role": 1,
+      "start": 109.36,
+      "end": 124.12,
+      "text": "What! shall I forget Master Rowley—when I was at his house myself—egad my Brother and I were neither of us very prudent youths—and yet I believe you have not seen many better men than your old master was."
+    },
+    {
+      "role": 2,
+      "start": 124.12,
+      "end": 134.2,
+      "text": "'Tis this Reflection gives me assurance that Charles may yet be a credit to his Family—but here comes Sir Peter—"
+    },
+    {
+      "role": 1,
+      "start": 134.2,
+      "end": 144.19,
+      "text": "Egad so He does—mercy on me—He's greatly altered—and seems to have a settled married look—one may read Husband in his Face at this Distance.—"
+    },
+    {
+      "role": 0,
+      "start": 144.19,
+      "end": 145.39,
+      "text": "Enter Sir Peter."
+    },
+    {
+      "role": 3,
+      "start": 145.39,
+      "end": 153.24,
+      "text": "Ha! Sir Oliver—my old Friend—welcome to England—a thousand Times!"
+    },
+    {
+      "role": 1,
+      "start": 153.24,
+      "end": 159.16,
+      "text": "Thank you—thank you—Sir Peter—and Efaith I am as glad to find you well, believe me—"
+    },
+    {
+      "role": 3,
+      "start": 159.16,
+      "end": 168.1,
+      "text": "Ah! 'tis a long time since we met—sixteen year I doubt Sir Oliver—and many a cross accident in the Time—"
+    },
+    {
+      "role": 1,
+      "start": 168.1,
+      "end": 179.93,
+      "text": "Aye I have had my share—but, what! I find you are married—hey my old Boy—well—well it can't be help'd—and so I wish you joy with all my heart—"
+    },
+    {
+      "role": 3,
+      "start": 179.93,
+      "end": 188.58,
+      "text": "Thank you—thanks Sir Oliver.—Yes, I have entered into the happy state but we'll not talk of that now."
+    },
+    {
+      "role": 1,
+      "start": 188.58,
+      "end": 195.3,
+      "text": "True true Sir Peter old Friends shouldn't begin on grievances at first meeting. No, no—"
+    },
+    {
+      "role": 2,
+      "start": 195.3,
+      "end": 197.28,
+      "text": "Take care pray Sir—"
+    },
+    {
+      "role": 1,
+      "start": 197.28,
+      "end": 201.41,
+      "text": "Well—so one of my nephews I find is a wild Rogue—hey?"
+    },
+    {
+      "role": 3,
+      "start": 201.41,
+      "end": 220.16,
+      "text": "Wild!—oh! my old Friend—I grieve for your disappointment there—He's a lost young man indeed—however his Brother will make you amends; Joseph is indeed what a youth should be—everybody in the world speaks well of him—"
+    },
+    {
+      "role": 1,
+      "start": 220.16,
+      "end": 232.74,
+      "text": "I am sorry to hear it—he has too good a character to be an honest Fellow. Everybody speaks well of him! Psha! then He has bow'd as low to Knaves and Fools as to the honest dignity of Virtue."
+    },
+    {
+      "role": 3,
+      "start": 232.74,
+      "end": 237.26,
+      "text": "What Sir Oliver do you blame him for not making Enemies?"
+    },
+    {
+      "role": 1,
+      "start": 237.26,
+      "end": 240.28,
+      "text": "Yes—if He has merit enough to deserve them."
+    },
+    {
+      "role": 3,
+      "start": 240.28,
+      "end": 249.62,
+      "text": "Well—well—you'll be convinced when you know him—'tis edification to hear him converse—he professes the noblest Sentiments."
+    },
+    {
+      "role": 1,
+      "start": 249.62,
+      "end": 262.82,
+      "text": "Ah plague on his Sentiments—if he salutes me with a scrap sentence of morality in his mouth I shall be sick directly—but however don't mistake me Sir Peter I don't mean to defend Charles's Errors—"
+    },
+    {
+      "role": 1,
+      "start": 262.82,
+      "end": 270.86,
+      "text": "but before I form my judgment of either of them, I intend to make a trial of their Hearts—and my Friend Rowley and I have planned something for the Purpose."
+    },
+    {
+      "role": 2,
+      "start": 270.86,
+      "end": 275.81,
+      "text": "And Sir Peter shall own he has been for once mistaken."
+    },
+    {
+      "role": 3,
+      "start": 275.81,
+      "end": 279.35,
+      "text": "My life on Joseph's Honour—"
+    },
+    {
+      "role": 1,
+      "start": 279.35,
+      "end": 286.47,
+      "text": "Well come give us a bottle of good wine—and we'll drink the Lads' Healths and tell you our scheme."
+    },
+    {
+      "role": 3,
+      "start": 286.47,
+      "end": 288.38,
+      "text": "Allons, then—"
+    },
+    {
+      "role": 1,
+      "start": 288.38,
+      "end": 292.94,
+      "text": "But don't Sir Peter be so severe against your old Friend's son."
+    },
+    {
+      "role": 3,
+      "start": 292.94,
+      "end": 292.94,
+      "text": "'Tis his Vices and Follies have made me his Enemy.—"
+    },
+    {
+      "role": 2,
+      "start": 292.94,
+      "end": 292.94,
+      "text": "Come—come—Sir Peter consider how early He was left to his own guidance."
+    },
+    {
+      "role": 1,
+      "start": 292.94,
+      "end": 305.79,
+      "text": "Odds my Life—I am not sorry that He has run out of the course a little—for my Part, I hate to see dry Prudence clinging to the green juices of youth—'tis like ivy round a sapling and spoils the growth of the Tree."
+    }
+  ]
+}

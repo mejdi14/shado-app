@@ -1,0 +1,191 @@
+{
+  "id": "cyrano-1-6",
+  "title": "A Message from Roxane",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene VI",
+  "roles": [
+    "Narrator",
+    "Duenna",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "gloriana",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:50:57.02–00:52:02.70",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 65.68,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.84,
+      "text": "Cyrano, Le Bret, the duenna."
+    },
+    {
+      "role": 0,
+      "start": 3.84,
+      "end": 5.81,
+      "text": "With a low bow."
+    },
+    {
+      "role": 1,
+      "start": 5.81,
+      "end": 11.95,
+      "text": "I was bid ask you where a certain lady Could see her valiant cousin—but in secret."
+    },
+    {
+      "role": 0,
+      "start": 11.95,
+      "end": 13.12,
+      "text": "Overwhelmed."
+    },
+    {
+      "role": 2,
+      "start": 13.12,
+      "end": 14.45,
+      "text": "See me?"
+    },
+    {
+      "role": 0,
+      "start": 14.45,
+      "end": 15.68,
+      "text": "Courtesying."
+    },
+    {
+      "role": 1,
+      "start": 15.68,
+      "end": 19.53,
+      "text": "Ay, Sir! She has somewhat to tell."
+    },
+    {
+      "role": 2,
+      "start": 19.53,
+      "end": 20.82,
+      "text": "Somewhat?…"
+    },
+    {
+      "role": 0,
+      "start": 20.82,
+      "end": 22.18,
+      "text": "Still courtesying."
+    },
+    {
+      "role": 1,
+      "start": 22.18,
+      "end": 24.92,
+      "text": "Ay, private matters!"
+    },
+    {
+      "role": 0,
+      "start": 24.92,
+      "end": 25.98,
+      "text": "Staggering."
+    },
+    {
+      "role": 2,
+      "start": 25.98,
+      "end": 27.84,
+      "text": "Ah, my God!"
+    },
+    {
+      "role": 1,
+      "start": 27.84,
+      "end": 32.43,
+      "text": "To-morrow, at the early blush of dawn, We go to hear mass at St. Roch."
+    },
+    {
+      "role": 0,
+      "start": 32.43,
+      "end": 34.11,
+      "text": "Leaning against Le Bret."
+    },
+    {
+      "role": 2,
+      "start": 34.11,
+      "end": 35.51,
+      "text": "My God!"
+    },
+    {
+      "role": 1,
+      "start": 35.51,
+      "end": 39.34,
+      "text": "After—what place for a few minutes' speech?"
+    },
+    {
+      "role": 0,
+      "start": 39.34,
+      "end": 40.41,
+      "text": "Confused."
+    },
+    {
+      "role": 2,
+      "start": 40.41,
+      "end": 44.46,
+      "text": "Where? Ah!… but… Ah, my God!…"
+    },
+    {
+      "role": 1,
+      "start": 44.46,
+      "end": 45.64,
+      "text": "Say!"
+    },
+    {
+      "role": 2,
+      "start": 45.64,
+      "end": 46.91,
+      "text": "I reflect!…"
+    },
+    {
+      "role": 1,
+      "start": 46.91,
+      "end": 48.4,
+      "text": "Where?"
+    },
+    {
+      "role": 2,
+      "start": 48.4,
+      "end": 53.22,
+      "text": "At—the pastry-house of Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 53.22,
+      "end": 54.73,
+      "text": "Where lodges he?"
+    },
+    {
+      "role": 2,
+      "start": 54.73,
+      "end": 58.64,
+      "text": "The Rue—God!—St. Honore!"
+    },
+    {
+      "role": 0,
+      "start": 58.64,
+      "end": 59.61,
+      "text": "Going."
+    },
+    {
+      "role": 1,
+      "start": 59.61,
+      "end": 62.81,
+      "text": "Good. Be you there. At seven."
+    },
+    {
+      "role": 2,
+      "start": 62.81,
+      "end": 64.03,
+      "text": "Without fail."
+    },
+    {
+      "role": 0,
+      "start": 64.03,
+      "end": 65.68,
+      "text": "The duenna goes out."
+    }
+  ]
+}

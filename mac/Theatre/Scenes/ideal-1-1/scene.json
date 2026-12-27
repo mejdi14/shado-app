@@ -1,0 +1,3319 @@
+{
+  "id": "ideal-1-1",
+  "title": "The Octagon Room in Grosvenor Square",
+  "play": "An Ideal Husband",
+  "author": "Oscar Wilde",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Mrs. Marchmont",
+    "Lady Basildon",
+    "Mason",
+    "Lord Caversham",
+    "Lady Chiltern",
+    "Mabel Chiltern",
+    "Lady Markby",
+    "Mrs. Cheveley",
+    "Vicomte de Nanjac",
+    "Sir Robert Chiltern",
+    "Lord Goring",
+    "Mr. Montford"
+  ],
+  "readers": [
+    "Alex Foster",
+    "Ezwa",
+    "JemmaBlythe",
+    "Hugh McGuire",
+    "Linton",
+    "Kristin Hughes",
+    "Ophelia Darcy",
+    "Heather Barnett",
+    "Betsie Bush",
+    "Juho Fröjd",
+    "David Barnes",
+    "John Gonzalez",
+    "Matthew Walton"
+  ],
+  "sourceURL": "https://archive.org/download/ideal_husband/an_ideal_husband_01_wilde_64kb.mp3",
+  "sourceRange": "00:01:15.02–00:57:22.84",
+  "textURL": "https://www.gutenberg.org/ebooks/885",
+  "duration": 3367.82,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.73,
+      "text": "The octagon room at Sir Robert Chiltern’s house in Grosvenor Square."
+    },
+    {
+      "role": 0,
+      "start": 4.73,
+      "end": 17.48,
+      "text": "The room is brilliantly lighted and full of guests. At the top of the staircase stands Lady Chiltern, a woman of grave Greek beauty, about twenty-seven years of age. She receives the guests as they come up."
+    },
+    {
+      "role": 0,
+      "start": 17.48,
+      "end": 38.09,
+      "text": "Over the well of the staircase hangs a great chandelier with wax lights, which illumine a large eighteenth-century French tapestry—representing the Triumph of Love, from a design by Boucher—that is stretched on the staircase wall. On the right is the entrance to the music-room. The sound of a string quartette is faintly heard."
+    },
+    {
+      "role": 0,
+      "start": 38.09,
+      "end": 58.89,
+      "text": "The entrance on the left leads to other reception-rooms. Mrs. Marchmont and Lady Basildon, two very pretty women, are seated together on a Louis Seize sofa. They are types of exquisite fragility. Their affectation of manner has a delicate charm. Watteau would have loved to paint them."
+    },
+    {
+      "role": 1,
+      "start": 58.89,
+      "end": 62.42,
+      "text": "Going on to the Hartlocks’ to-night, Margaret?"
+    },
+    {
+      "role": 2,
+      "start": 62.42,
+      "end": 65.02,
+      "text": "I suppose so. Are you?"
+    },
+    {
+      "role": 1,
+      "start": 65.02,
+      "end": 69.72,
+      "text": "Yes. Horribly tedious parties they give, don’t they?"
+    },
+    {
+      "role": 2,
+      "start": 69.72,
+      "end": 76.01,
+      "text": "Horribly tedious! Never know why I go. Never know why I go anywhere."
+    },
+    {
+      "role": 1,
+      "start": 76.01,
+      "end": 79.57,
+      "text": "I come here to be educated."
+    },
+    {
+      "role": 2,
+      "start": 79.57,
+      "end": 83.07,
+      "text": "Ah! I hate being educated!"
+    },
+    {
+      "role": 1,
+      "start": 83.07,
+      "end": 98.16,
+      "text": "So do I. It puts one almost on a level with the commercial classes, doesn’t it? But dear Gertrude Chiltern is always telling me that I should have some serious purpose in life. So I come here to try to find one."
+    },
+    {
+      "role": 0,
+      "start": 98.16,
+      "end": 101.37,
+      "text": "Looking round through her lorgnette."
+    },
+    {
+      "role": 2,
+      "start": 101.37,
+      "end": 112.4,
+      "text": "I don’t see anybody here to-night whom one could possibly call a serious purpose. The man who took me in to dinner talked to me about his wife the whole time."
+    },
+    {
+      "role": 1,
+      "start": 112.4,
+      "end": 115.03,
+      "text": "How very trivial of him!"
+    },
+    {
+      "role": 2,
+      "start": 115.03,
+      "end": 118.89,
+      "text": "Terribly trivial! What did your man talk about?"
+    },
+    {
+      "role": 1,
+      "start": 118.89,
+      "end": 120.4,
+      "text": "About myself."
+    },
+    {
+      "role": 0,
+      "start": 120.4,
+      "end": 122.28,
+      "text": "Languidly."
+    },
+    {
+      "role": 2,
+      "start": 122.28,
+      "end": 124.23,
+      "text": "And were you interested?"
+    },
+    {
+      "role": 0,
+      "start": 124.23,
+      "end": 126.13,
+      "text": "Shaking her head."
+    },
+    {
+      "role": 1,
+      "start": 126.13,
+      "end": 128.94,
+      "text": "Not in the smallest degree."
+    },
+    {
+      "role": 2,
+      "start": 128.94,
+      "end": 131.77,
+      "text": "What martyrs we are, dear Margaret!"
+    },
+    {
+      "role": 0,
+      "start": 131.77,
+      "end": 133.48,
+      "text": "Rising."
+    },
+    {
+      "role": 1,
+      "start": 133.48,
+      "end": 136.28,
+      "text": "And how well it becomes us, Olivia!"
+    },
+    {
+      "role": 0,
+      "start": 136.28,
+      "end": 147.3,
+      "text": "They rise and go towards the music-room. The Vicomte de Nanjac, a young attaché known for his neckties and his Anglomania, approaches with a low bow, and enters into conversation."
+    },
+    {
+      "role": 0,
+      "start": 147.3,
+      "end": 150.54,
+      "text": "Announcing guests from the top of the staircase."
+    },
+    {
+      "role": 3,
+      "start": 150.54,
+      "end": 156.82,
+      "text": "Mr. and Lady Jane Barford. Lord Caversham."
+    },
+    {
+      "role": 0,
+      "start": 156.82,
+      "end": 167.93,
+      "text": "Enter Lord Caversham, an old gentleman of seventy, wearing the riband and star of the Garter. A fine Whig type. Rather like a portrait by Lawrence."
+    },
+    {
+      "role": 4,
+      "start": 167.93,
+      "end": 173.17,
+      "text": "Good evening, Lady Chiltern! Has my good-for-nothing young son been here?"
+    },
+    {
+      "role": 0,
+      "start": 173.17,
+      "end": 174.81,
+      "text": "Smiling."
+    },
+    {
+      "role": 5,
+      "start": 174.81,
+      "end": 178.08,
+      "text": "I don’t think Lord Goring has arrived yet."
+    },
+    {
+      "role": 0,
+      "start": 178.08,
+      "end": 180.14,
+      "text": "Coming up to Lord Caversham."
+    },
+    {
+      "role": 6,
+      "start": 180.14,
+      "end": 183.42,
+      "text": "Why do you call Lord Goring good-for-nothing?"
+    },
+    {
+      "role": 0,
+      "start": 183.42,
+      "end": 200.58,
+      "text": "Mabel Chiltern is a perfect example of the English type of prettiness, the apple-blossom type. She has all the fragrance and freedom of a flower. There is ripple after ripple of sunlight in her hair, and the little mouth, with its parted lips, is expectant, like the mouth of a child."
+    },
+    {
+      "role": 0,
+      "start": 200.58,
+      "end": 215.58,
+      "text": "She has the fascinating tyranny of youth, and the astonishing courage of innocence. To sane people she is not reminiscent of any work of art. But she is really like a Tanagra statuette, and would be rather annoyed if she were told so."
+    },
+    {
+      "role": 4,
+      "start": 215.58,
+      "end": 218.54,
+      "text": "Because he leads such an idle life."
+    },
+    {
+      "role": 6,
+      "start": 218.54,
+      "end": 234.49,
+      "text": "How can you say such a thing? Why, he rides in the Row at ten o’clock in the morning, goes to the Opera three times a week, changes his clothes at least five times a day, and dines out every night of the season. You don’t call that leading an idle life, do you?"
+    },
+    {
+      "role": 0,
+      "start": 234.49,
+      "end": 238.29,
+      "text": "Looking at her with a kindly twinkle in his eyes."
+    },
+    {
+      "role": 4,
+      "start": 238.29,
+      "end": 241.73,
+      "text": "You are a very charming young lady!"
+    },
+    {
+      "role": 6,
+      "start": 241.73,
+      "end": 251.37,
+      "text": "How sweet of you to say that, Lord Caversham! Do come to us more often. You know we are always at home on Wednesdays, and you look so well with your star!"
+    },
+    {
+      "role": 4,
+      "start": 251.37,
+      "end": 268.27,
+      "text": "Never go anywhere now. Sick of London Society. Shouldn’t mind being introduced to my own tailor; he always votes on the right side. But object strongly to being sent down to dinner with my wife’s milliner. Never could stand Lady Caversham’s bonnets."
+    },
+    {
+      "role": 6,
+      "start": 268.27,
+      "end": 280.81,
+      "text": "Oh, I love London Society! I think it has immensely improved. It is entirely composed now of beautiful idiots and brilliant lunatics. Just what Society should be."
+    },
+    {
+      "role": 4,
+      "start": 280.81,
+      "end": 286.26,
+      "text": "Hum! Which is Goring? Beautiful idiot, or the other thing?"
+    },
+    {
+      "role": 0,
+      "start": 286.26,
+      "end": 288.46,
+      "text": "Gravely."
+    },
+    {
+      "role": 6,
+      "start": 288.46,
+      "end": 296.38,
+      "text": "I have been obliged for the present to put Lord Goring into a class quite by himself. But he is developing charmingly!"
+    },
+    {
+      "role": 4,
+      "start": 296.38,
+      "end": 298.21,
+      "text": "Into what?"
+    },
+    {
+      "role": 0,
+      "start": 298.21,
+      "end": 300.1,
+      "text": "With a little curtsey."
+    },
+    {
+      "role": 6,
+      "start": 300.1,
+      "end": 303.36,
+      "text": "I hope to let you know very soon, Lord Caversham!"
+    },
+    {
+      "role": 0,
+      "start": 303.36,
+      "end": 305.33,
+      "text": "Announcing guests."
+    },
+    {
+      "role": 3,
+      "start": 305.33,
+      "end": 309.1,
+      "text": "Lady Markby. Mrs. Cheveley."
+    },
+    {
+      "role": 0,
+      "start": 309.1,
+      "end": 330.44,
+      "text": "Enter Lady Markby and Mrs. Cheveley. Lady Markby is a pleasant, kindly, popular woman, with gray hair à la marquise and good lace. Mrs. Cheveley, who accompanies her, is tall and rather slight. Lips very thin and highly-coloured, a line of scarlet on a pallid face. Venetian red hair, aquiline nose, and long throat."
+    },
+    {
+      "role": 0,
+      "start": 330.44,
+      "end": 351.92,
+      "text": "Rouge accentuates the natural paleness of her complexion. Gray-green eyes that move restlessly. She is in heliotrope, with diamonds. She looks rather like an orchid, and makes great demands on one’s curiosity. In all her movements she is extremely graceful. A work of art, on the whole, but showing the influence of too many schools."
+    },
+    {
+      "role": 7,
+      "start": 351.92,
+      "end": 359.01,
+      "text": "Good evening, dear Gertrude! So kind of you to let me bring my friend, Mrs. Cheveley. Two such charming women should know each other!"
+    },
+    {
+      "role": 0,
+      "start": 359.01,
+      "end": 365.21,
+      "text": "Advances towards Mrs. Cheveley with a sweet smile. Then suddenly stops, and bows rather distantly."
+    },
+    {
+      "role": 5,
+      "start": 365.21,
+      "end": 372.46,
+      "text": "I think Mrs. Cheveley and I have met before. I did not know she had married a second time."
+    },
+    {
+      "role": 0,
+      "start": 372.46,
+      "end": 373.75,
+      "text": "Genially."
+    },
+    {
+      "role": 7,
+      "start": 373.75,
+      "end": 379.43,
+      "text": "Ah, nowadays people marry as often as they can, don’t they? It is most fashionable."
+    },
+    {
+      "role": 0,
+      "start": 379.43,
+      "end": 381.49,
+      "text": "To Duchess of Maryborough."
+    },
+    {
+      "role": 7,
+      "start": 381.49,
+      "end": 395.14,
+      "text": "Dear Duchess, and how is the Duke? Brain still weak, I suppose? Well, that is only to be expected, is it not? His good father was just the same. There is nothing like race, is there?"
+    },
+    {
+      "role": 0,
+      "start": 395.14,
+      "end": 397.3,
+      "text": "Playing with her fan."
+    },
+    {
+      "role": 8,
+      "start": 397.3,
+      "end": 405.49,
+      "text": "But have we really met before, Lady Chiltern? I can’t remember where. I have been out of England for so long."
+    },
+    {
+      "role": 5,
+      "start": 405.49,
+      "end": 409.39,
+      "text": "We were at school together, Mrs. Cheveley."
+    },
+    {
+      "role": 0,
+      "start": 409.39,
+      "end": 411.5,
+      "text": "Superciliously."
+    },
+    {
+      "role": 8,
+      "start": 411.5,
+      "end": 418.9,
+      "text": "Indeed? I have forgotten all about my schooldays. I have a vague impression that they were detestable."
+    },
+    {
+      "role": 0,
+      "start": 418.9,
+      "end": 419.95,
+      "text": "Coldly."
+    },
+    {
+      "role": 5,
+      "start": 419.95,
+      "end": 422.9,
+      "text": "I am not surprised!"
+    },
+    {
+      "role": 0,
+      "start": 422.9,
+      "end": 425.75,
+      "text": "In her sweetest manner."
+    },
+    {
+      "role": 8,
+      "start": 425.75,
+      "end": 443.83,
+      "text": "Do you know, I am quite looking forward to meeting your clever husband, Lady Chiltern. Since he has been at the Foreign Office, he has been so much talked of in Vienna. They actually succeed in spelling his name right in the newspapers. That in itself is fame, on the continent."
+    },
+    {
+      "role": 5,
+      "start": 443.83,
+      "end": 448.88,
+      "text": "I hardly think there will be much in common between you and my husband, Mrs. Cheveley!"
+    },
+    {
+      "role": 0,
+      "start": 448.88,
+      "end": 450.9,
+      "text": "Moves away."
+    },
+    {
+      "role": 9,
+      "start": 450.9,
+      "end": 457.54,
+      "text": "Ah! chère Madame, quelle surprise! I have not seen you since Berlin!"
+    },
+    {
+      "role": 8,
+      "start": 457.54,
+      "end": 462.13,
+      "text": "Not since Berlin, Vicomte. Five years ago!"
+    },
+    {
+      "role": 9,
+      "start": 462.13,
+      "end": 468.39,
+      "text": "And you are younger and more beautiful than ever. How do you manage it?"
+    },
+    {
+      "role": 8,
+      "start": 468.39,
+      "end": 473.6,
+      "text": "By making it a rule only to talk to perfectly charming people like yourself."
+    },
+    {
+      "role": 9,
+      "start": 473.6,
+      "end": 478.64,
+      "text": "Ah! you flatter me. You butter me, as they say here."
+    },
+    {
+      "role": 8,
+      "start": 478.64,
+      "end": 482.99,
+      "text": "Do they say that here? How dreadful of them!"
+    },
+    {
+      "role": 9,
+      "start": 482.99,
+      "end": 488.38,
+      "text": "Yes, they have a wonderful language. It should be more widely known."
+    },
+    {
+      "role": 0,
+      "start": 488.38,
+      "end": 507.98,
+      "text": "Sir Robert Chiltern enters. A man of forty, but looking somewhat younger. Clean-shaven, with finely-cut features, dark-haired and dark-eyed. A personality of mark. Not popular—few personalities are. But intensely admired by the few, and deeply respected by the many."
+    },
+    {
+      "role": 0,
+      "start": 507.98,
+      "end": 520.13,
+      "text": "The note of his manner is that of perfect distinction, with a slight touch of pride. One feels that he is conscious of the success he has made in life. A nervous temperament, with a tired look."
+    },
+    {
+      "role": 0,
+      "start": 520.13,
+      "end": 537.6,
+      "text": "The firmly-chiselled mouth and chin contrast strikingly with the romantic expression in the deep-set eyes. The variance is suggestive of an almost complete separation of passion and intellect, as though thought and emotion were each isolated in its own sphere through some violence of will-power."
+    },
+    {
+      "role": 0,
+      "start": 537.6,
+      "end": 555.48,
+      "text": "There is nervousness in the nostrils, and in the pale, thin, pointed hands. It would be inaccurate to call him picturesque. Picturesqueness cannot survive the House of Commons. But Vandyck would have liked to have painted his head."
+    },
+    {
+      "role": 10,
+      "start": 555.48,
+      "end": 560.0,
+      "text": "Good evening, Lady Markby! I hope you have brought Sir John with you?"
+    },
+    {
+      "role": 7,
+      "start": 560.0,
+      "end": 574.8,
+      "text": "Oh! I have brought a much more charming person than Sir John. Sir John’s temper since he has taken seriously to politics has become quite unbearable. Really, now that the House of Commons is trying to become useful, it does a great deal of harm."
+    },
+    {
+      "role": 10,
+      "start": 574.8,
+      "end": 585.16,
+      "text": "I hope not, Lady Markby. At any rate we do our best to waste the public time, don’t we? But who is this charming person you have been kind enough to bring to us?"
+    },
+    {
+      "role": 7,
+      "start": 585.16,
+      "end": 597.3,
+      "text": "Her name is Mrs. Cheveley! One of the Dorsetshire Cheveleys, I suppose. But I really don’t know. Families are so mixed nowadays. Indeed, as a rule, everybody turns out to be somebody else."
+    },
+    {
+      "role": 10,
+      "start": 597.3,
+      "end": 600.93,
+      "text": "Mrs. Cheveley? I seem to know the name."
+    },
+    {
+      "role": 7,
+      "start": 600.93,
+      "end": 603.64,
+      "text": "She has just arrived from Vienna."
+    },
+    {
+      "role": 10,
+      "start": 603.64,
+      "end": 607.16,
+      "text": "Ah! yes. I think I know whom you mean."
+    },
+    {
+      "role": 7,
+      "start": 607.16,
+      "end": 617.32,
+      "text": "Oh! she goes everywhere there, and has such pleasant scandals about all her friends. I really must go to Vienna next winter. I hope there is a good chef at the Embassy."
+    },
+    {
+      "role": 10,
+      "start": 617.32,
+      "end": 625.42,
+      "text": "If there is not, the Ambassador will certainly have to be recalled. Pray point out Mrs. Cheveley to me. I should like to see her."
+    },
+    {
+      "role": 7,
+      "start": 625.42,
+      "end": 627.36,
+      "text": "Let me introduce you."
+    },
+    {
+      "role": 0,
+      "start": 627.36,
+      "end": 628.92,
+      "text": "To Mrs. Cheveley."
+    },
+    {
+      "role": 7,
+      "start": 628.92,
+      "end": 632.32,
+      "text": "My dear, Sir Robert Chiltern is dying to know you!"
+    },
+    {
+      "role": 0,
+      "start": 632.32,
+      "end": 633.64,
+      "text": "Bowing."
+    },
+    {
+      "role": 10,
+      "start": 633.64,
+      "end": 640.55,
+      "text": "Every one is dying to know the brilliant Mrs. Cheveley. Our attachés at Vienna write to us about nothing else."
+    },
+    {
+      "role": 8,
+      "start": 640.55,
+      "end": 653.13,
+      "text": "Thank you, Sir Robert. An acquaintance that begins with a compliment is sure to develop into a real friendship. It starts in the right manner. And I find that I know Lady Chiltern already."
+    },
+    {
+      "role": 10,
+      "start": 653.13,
+      "end": 654.39,
+      "text": "Really?"
+    },
+    {
+      "role": 8,
+      "start": 654.39,
+      "end": 669.27,
+      "text": "Yes. She has just reminded me that we were at school together. I remember it perfectly now. She always got the good conduct prize. I have a distinct recollection of Lady Chiltern always getting the good conduct prize!"
+    },
+    {
+      "role": 0,
+      "start": 669.27,
+      "end": 670.36,
+      "text": "Smiling."
+    },
+    {
+      "role": 10,
+      "start": 670.36,
+      "end": 672.9,
+      "text": "And what prizes did you get, Mrs. Cheveley?"
+    },
+    {
+      "role": 8,
+      "start": 672.9,
+      "end": 679.98,
+      "text": "My prizes came a little later on in life. I don’t think any of them were for good conduct. I forget!"
+    },
+    {
+      "role": 10,
+      "start": 679.98,
+      "end": 682.83,
+      "text": "I am sure they were for something charming!"
+    },
+    {
+      "role": 8,
+      "start": 682.83,
+      "end": 696.2,
+      "text": "I don’t know that women are always rewarded for being charming. I think they are usually punished for it! Certainly, more women grow old nowadays through the faithfulness of their admirers than through anything else!"
+    },
+    {
+      "role": 8,
+      "start": 696.2,
+      "end": 702.83,
+      "text": "At least that is the only way I can account for the terribly haggard look of most of your pretty women in London!"
+    },
+    {
+      "role": 10,
+      "start": 702.83,
+      "end": 718.87,
+      "text": "What an appalling philosophy that sounds! To attempt to classify you, Mrs. Cheveley, would be an impertinence. But may I ask, at heart, are you an optimist or a pessimist? Those seem to be the only two fashionable religions left to us nowadays."
+    },
+    {
+      "role": 8,
+      "start": 718.87,
+      "end": 730.53,
+      "text": "Oh, I’m neither. Optimism begins in a broad grin, and Pessimism ends with blue spectacles. Besides, they are both of them merely poses."
+    },
+    {
+      "role": 10,
+      "start": 730.53,
+      "end": 732.69,
+      "text": "You prefer to be natural?"
+    },
+    {
+      "role": 8,
+      "start": 732.69,
+      "end": 737.96,
+      "text": "Sometimes. But it is such a very difficult pose to keep up."
+    },
+    {
+      "role": 10,
+      "start": 737.96,
+      "end": 744.79,
+      "text": "What would those modern psychological novelists, of whom we hear so much, say to such a theory as that?"
+    },
+    {
+      "role": 8,
+      "start": 744.79,
+      "end": 756.42,
+      "text": "Ah! the strength of women comes from the fact that psychology cannot explain us. Men can be analysed, women … merely adored."
+    },
+    {
+      "role": 10,
+      "start": 756.42,
+      "end": 760.5,
+      "text": "You think science cannot grapple with the problem of women?"
+    },
+    {
+      "role": 8,
+      "start": 760.5,
+      "end": 768.0,
+      "text": "Science can never grapple with the irrational. That is why it has no future before it, in this world."
+    },
+    {
+      "role": 10,
+      "start": 768.0,
+      "end": 771.43,
+      "text": "And women represent the irrational."
+    },
+    {
+      "role": 8,
+      "start": 771.43,
+      "end": 773.66,
+      "text": "Well-dressed women do."
+    },
+    {
+      "role": 0,
+      "start": 773.66,
+      "end": 775.56,
+      "text": "With a polite bow."
+    },
+    {
+      "role": 10,
+      "start": 775.56,
+      "end": 787.91,
+      "text": "I fear I could hardly agree with you there. But do sit down. And now tell me, what makes you leave your brilliant Vienna for our gloomy London—or perhaps the question is indiscreet?"
+    },
+    {
+      "role": 8,
+      "start": 787.91,
+      "end": 793.61,
+      "text": "Questions are never indiscreet. Answers sometimes are."
+    },
+    {
+      "role": 10,
+      "start": 793.61,
+      "end": 797.92,
+      "text": "Well, at any rate, may I know if it is politics or pleasure?"
+    },
+    {
+      "role": 8,
+      "start": 797.92,
+      "end": 818.71,
+      "text": "Politics are my only pleasure. You see nowadays it is not fashionable to flirt till one is forty, or to be romantic till one is forty-five, so we poor women who are under thirty, or say we are, have nothing open to us but politics or philanthropy."
+    },
+    {
+      "role": 8,
+      "start": 818.71,
+      "end": 830.83,
+      "text": "And philanthropy seems to me to have become simply the refuge of people who wish to annoy their fellow-creatures. I prefer politics. I think they are more … becoming!"
+    },
+    {
+      "role": 10,
+      "start": 830.83,
+      "end": 834.8,
+      "text": "A political life is a noble career!"
+    },
+    {
+      "role": 8,
+      "start": 834.8,
+      "end": 843.98,
+      "text": "Sometimes. And sometimes it is a clever game, Sir Robert. And sometimes it is a great nuisance."
+    },
+    {
+      "role": 10,
+      "start": 843.98,
+      "end": 846.35,
+      "text": "Which do you find it?"
+    },
+    {
+      "role": 8,
+      "start": 846.35,
+      "end": 850.71,
+      "text": "I? A combination of all three."
+    },
+    {
+      "role": 0,
+      "start": 850.71,
+      "end": 852.8,
+      "text": "Drops her fan."
+    },
+    {
+      "role": 0,
+      "start": 852.8,
+      "end": 854.85,
+      "text": "Picks up fan."
+    },
+    {
+      "role": 10,
+      "start": 854.85,
+      "end": 856.39,
+      "text": "Allow me!"
+    },
+    {
+      "role": 8,
+      "start": 856.39,
+      "end": 858.14,
+      "text": "Thanks."
+    },
+    {
+      "role": 10,
+      "start": 858.14,
+      "end": 866.25,
+      "text": "But you have not told me yet what makes you honour London so suddenly. Our season is almost over."
+    },
+    {
+      "role": 8,
+      "start": 866.25,
+      "end": 879.58,
+      "text": "Oh! I don’t care about the London season! It is too matrimonial. People are either hunting for husbands, or hiding from them. I wanted to meet you. It is quite true."
+    },
+    {
+      "role": 8,
+      "start": 879.58,
+      "end": 890.86,
+      "text": "You know what a woman’s curiosity is. Almost as great as a man’s! I wanted immensely to meet you, and … to ask you to do something for me."
+    },
+    {
+      "role": 10,
+      "start": 890.86,
+      "end": 897.98,
+      "text": "I hope it is not a little thing, Mrs. Cheveley. I find that little things are so very difficult to do."
+    },
+    {
+      "role": 0,
+      "start": 897.98,
+      "end": 900.62,
+      "text": "After a moment’s reflection."
+    },
+    {
+      "role": 8,
+      "start": 900.62,
+      "end": 904.1,
+      "text": "No, I don’t think it is quite a little thing."
+    },
+    {
+      "role": 10,
+      "start": 904.1,
+      "end": 907.85,
+      "text": "I am so glad. Do tell me what it is."
+    },
+    {
+      "role": 8,
+      "start": 907.85,
+      "end": 909.56,
+      "text": "Later on."
+    },
+    {
+      "role": 0,
+      "start": 909.56,
+      "end": 910.83,
+      "text": "Rises."
+    },
+    {
+      "role": 8,
+      "start": 910.83,
+      "end": 924.58,
+      "text": "And now may I walk through your beautiful house? I hear your pictures are charming. Poor Baron Arnheim—you remember the Baron?—used to tell me you had some wonderful Corots."
+    },
+    {
+      "role": 0,
+      "start": 924.58,
+      "end": 927.84,
+      "text": "With an almost imperceptible start."
+    },
+    {
+      "role": 10,
+      "start": 927.84,
+      "end": 930.76,
+      "text": "Did you know Baron Arnheim well?"
+    },
+    {
+      "role": 0,
+      "start": 930.76,
+      "end": 932.06,
+      "text": "Smiling."
+    },
+    {
+      "role": 8,
+      "start": 932.06,
+      "end": 935.04,
+      "text": "Intimately. Did you?"
+    },
+    {
+      "role": 10,
+      "start": 935.04,
+      "end": 936.89,
+      "text": "At one time."
+    },
+    {
+      "role": 8,
+      "start": 936.89,
+      "end": 939.53,
+      "text": "Wonderful man, wasn’t he?"
+    },
+    {
+      "role": 0,
+      "start": 939.53,
+      "end": 941.83,
+      "text": "After a pause."
+    },
+    {
+      "role": 10,
+      "start": 941.83,
+      "end": 945.9,
+      "text": "He was very remarkable, in many ways."
+    },
+    {
+      "role": 8,
+      "start": 945.9,
+      "end": 953.22,
+      "text": "I often think it such a pity he never wrote his memoirs. They would have been most interesting."
+    },
+    {
+      "role": 10,
+      "start": 953.22,
+      "end": 957.92,
+      "text": "Yes: he knew men and cities well, like the old Greek."
+    },
+    {
+      "role": 8,
+      "start": 957.92,
+      "end": 964.03,
+      "text": "Without the dreadful disadvantage of having a Penelope waiting at home for him."
+    },
+    {
+      "role": 3,
+      "start": 964.03,
+      "end": 966.21,
+      "text": "Lord Goring."
+    },
+    {
+      "role": 0,
+      "start": 966.21,
+      "end": 980.2,
+      "text": "Enter Lord Goring. Thirty-four, but always says he is younger. A well-bred, expressionless face. He is clever, but would not like to be thought so. A flawless dandy, he would be annoyed if he were considered romantic."
+    },
+    {
+      "role": 0,
+      "start": 980.2,
+      "end": 988.68,
+      "text": "He plays with life, and is on perfectly good terms with the world. He is fond of being misunderstood. It gives him a post of vantage."
+    },
+    {
+      "role": 10,
+      "start": 988.68,
+      "end": 996.58,
+      "text": "Good evening, my dear Arthur! Mrs. Cheveley, allow me to introduce to you Lord Goring, the idlest man in London."
+    },
+    {
+      "role": 8,
+      "start": 996.58,
+      "end": 999.18,
+      "text": "I have met Lord Goring before."
+    },
+    {
+      "role": 0,
+      "start": 999.18,
+      "end": 1000.61,
+      "text": "Bowing."
+    },
+    {
+      "role": 11,
+      "start": 1000.61,
+      "end": 1004.89,
+      "text": "I did not think you would remember me, Mrs. Cheveley."
+    },
+    {
+      "role": 8,
+      "start": 1004.89,
+      "end": 1010.89,
+      "text": "My memory is under admirable control. And are you still a bachelor?"
+    },
+    {
+      "role": 11,
+      "start": 1010.89,
+      "end": 1014.28,
+      "text": "I … believe so."
+    },
+    {
+      "role": 8,
+      "start": 1014.28,
+      "end": 1017.1,
+      "text": "How very romantic!"
+    },
+    {
+      "role": 11,
+      "start": 1017.1,
+      "end": 1024.2,
+      "text": "Oh! I am not at all romantic. I am not old enough. I leave romance to my seniors."
+    },
+    {
+      "role": 10,
+      "start": 1024.2,
+      "end": 1028.96,
+      "text": "Lord Goring is the result of Boodle’s Club, Mrs. Cheveley."
+    },
+    {
+      "role": 8,
+      "start": 1028.96,
+      "end": 1032.23,
+      "text": "He reflects every credit on the institution."
+    },
+    {
+      "role": 11,
+      "start": 1032.23,
+      "end": 1035.86,
+      "text": "May I ask are you staying in London long?"
+    },
+    {
+      "role": 8,
+      "start": 1035.86,
+      "end": 1043.62,
+      "text": "That depends partly on the weather, partly on the cooking, and partly on Sir Robert."
+    },
+    {
+      "role": 10,
+      "start": 1043.62,
+      "end": 1047.2,
+      "text": "You are not going to plunge us into a European war, I hope?"
+    },
+    {
+      "role": 8,
+      "start": 1047.2,
+      "end": 1050.28,
+      "text": "There is no danger, at present!"
+    },
+    {
+      "role": 0,
+      "start": 1050.28,
+      "end": 1059.35,
+      "text": "She nods to Lord Goring, with a look of amusement in her eyes, and goes out with Sir Robert Chiltern. Lord Goring saunters over to Mabel Chiltern."
+    },
+    {
+      "role": 6,
+      "start": 1059.35,
+      "end": 1061.05,
+      "text": "You are very late!"
+    },
+    {
+      "role": 11,
+      "start": 1061.05,
+      "end": 1063.06,
+      "text": "Have you missed me?"
+    },
+    {
+      "role": 6,
+      "start": 1063.06,
+      "end": 1064.65,
+      "text": "Awfully!"
+    },
+    {
+      "role": 11,
+      "start": 1064.65,
+      "end": 1070.28,
+      "text": "Then I am sorry I did not stay away longer. I like being missed."
+    },
+    {
+      "role": 6,
+      "start": 1070.28,
+      "end": 1072.95,
+      "text": "How very selfish of you!"
+    },
+    {
+      "role": 11,
+      "start": 1072.95,
+      "end": 1075.41,
+      "text": "I am very selfish."
+    },
+    {
+      "role": 6,
+      "start": 1075.41,
+      "end": 1079.63,
+      "text": "You are always telling me of your bad qualities, Lord Goring."
+    },
+    {
+      "role": 11,
+      "start": 1079.63,
+      "end": 1084.36,
+      "text": "I have only told you half of them as yet, Miss Mabel!"
+    },
+    {
+      "role": 6,
+      "start": 1084.36,
+      "end": 1086.94,
+      "text": "Are the others very bad?"
+    },
+    {
+      "role": 11,
+      "start": 1086.94,
+      "end": 1093.2,
+      "text": "Quite dreadful! When I think of them at night I go to sleep at once."
+    },
+    {
+      "role": 6,
+      "start": 1093.2,
+      "end": 1098.77,
+      "text": "Well, I delight in your bad qualities. I wouldn’t have you part with one of them."
+    },
+    {
+      "role": 11,
+      "start": 1098.77,
+      "end": 1114.37,
+      "text": "How very nice of you! But then you are always nice. By the way, I want to ask you a question, Miss Mabel. Who brought Mrs. Cheveley here? That woman in heliotrope, who has just gone out of the room with your brother?"
+    },
+    {
+      "role": 6,
+      "start": 1114.37,
+      "end": 1118.57,
+      "text": "Oh, I think Lady Markby brought her. Why do you ask?"
+    },
+    {
+      "role": 11,
+      "start": 1118.57,
+      "end": 1122.64,
+      "text": "I haven’t seen her for years, that is all."
+    },
+    {
+      "role": 6,
+      "start": 1122.64,
+      "end": 1125.01,
+      "text": "What an absurd reason!"
+    },
+    {
+      "role": 11,
+      "start": 1125.01,
+      "end": 1127.41,
+      "text": "All reasons are absurd."
+    },
+    {
+      "role": 6,
+      "start": 1127.41,
+      "end": 1129.55,
+      "text": "What sort of a woman is she?"
+    },
+    {
+      "role": 11,
+      "start": 1129.55,
+      "end": 1135.36,
+      "text": "Oh! a genius in the daytime and a beauty at night!"
+    },
+    {
+      "role": 6,
+      "start": 1135.36,
+      "end": 1137.76,
+      "text": "I dislike her already."
+    },
+    {
+      "role": 11,
+      "start": 1137.76,
+      "end": 1140.88,
+      "text": "That shows your admirable good taste."
+    },
+    {
+      "role": 0,
+      "start": 1140.88,
+      "end": 1142.59,
+      "text": "Approaching."
+    },
+    {
+      "role": 9,
+      "start": 1142.59,
+      "end": 1151.43,
+      "text": "Ah, the English young lady is the dragon of good taste, is she not? Quite the dragon of good taste."
+    },
+    {
+      "role": 11,
+      "start": 1151.43,
+      "end": 1155.18,
+      "text": "So the newspapers are always telling us."
+    },
+    {
+      "role": 9,
+      "start": 1155.18,
+      "end": 1161.28,
+      "text": "I read all your English newspapers. I find them so amusing."
+    },
+    {
+      "role": 11,
+      "start": 1161.28,
+      "end": 1166.41,
+      "text": "Then, my dear Nanjac, you must certainly read between the lines."
+    },
+    {
+      "role": 9,
+      "start": 1166.41,
+      "end": 1170.32,
+      "text": "I should like to, but my professor objects."
+    },
+    {
+      "role": 0,
+      "start": 1170.32,
+      "end": 1171.9,
+      "text": "To Mabel Chiltern."
+    },
+    {
+      "role": 9,
+      "start": 1171.9,
+      "end": 1177.17,
+      "text": "May I have the pleasure of escorting you to the music-room, Mademoiselle?"
+    },
+    {
+      "role": 0,
+      "start": 1177.17,
+      "end": 1179.62,
+      "text": "Looking very disappointed."
+    },
+    {
+      "role": 6,
+      "start": 1179.62,
+      "end": 1182.77,
+      "text": "Delighted, Vicomte, quite delighted!"
+    },
+    {
+      "role": 0,
+      "start": 1182.77,
+      "end": 1184.82,
+      "text": "Turning to Lord Goring."
+    },
+    {
+      "role": 6,
+      "start": 1184.82,
+      "end": 1187.37,
+      "text": "Aren’t you coming to the music-room?"
+    },
+    {
+      "role": 11,
+      "start": 1187.37,
+      "end": 1191.16,
+      "text": "Not if there is any music going on, Miss Mabel."
+    },
+    {
+      "role": 0,
+      "start": 1191.16,
+      "end": 1192.53,
+      "text": "Severely."
+    },
+    {
+      "role": 6,
+      "start": 1192.53,
+      "end": 1196.61,
+      "text": "The music is in German. You would not understand it."
+    },
+    {
+      "role": 0,
+      "start": 1196.61,
+      "end": 1201.77,
+      "text": "Goes out with the Vicomte de Nanjac. Lord Caversham comes up to his son."
+    },
+    {
+      "role": 4,
+      "start": 1201.77,
+      "end": 1216.07,
+      "text": "Well, sir! what are you doing here? Wasting your life as usual! You should be in bed, sir. You keep too late hours! I heard of you the other night at Lady Rufford’s dancing till four o’clock in the morning!"
+    },
+    {
+      "role": 11,
+      "start": 1216.07,
+      "end": 1218.38,
+      "text": "Only a quarter to four, father."
+    },
+    {
+      "role": 4,
+      "start": 1218.38,
+      "end": 1226.41,
+      "text": "Can’t make out how you stand London Society. The thing has gone to the dogs, a lot of damned nobodies talking about nothing."
+    },
+    {
+      "role": 11,
+      "start": 1226.41,
+      "end": 1231.93,
+      "text": "I love talking about nothing, father. It is the only thing I know anything about."
+    },
+    {
+      "role": 4,
+      "start": 1231.93,
+      "end": 1235.85,
+      "text": "You seem to me to be living entirely for pleasure."
+    },
+    {
+      "role": 11,
+      "start": 1235.85,
+      "end": 1241.91,
+      "text": "What else is there to live for, father? Nothing ages like happiness."
+    },
+    {
+      "role": 4,
+      "start": 1241.91,
+      "end": 1245.6,
+      "text": "You are heartless, sir, very heartless!"
+    },
+    {
+      "role": 11,
+      "start": 1245.6,
+      "end": 1250.12,
+      "text": "I hope not, father. Good evening, Lady Basildon!"
+    },
+    {
+      "role": 0,
+      "start": 1250.12,
+      "end": 1252.8,
+      "text": "Arching two pretty eyebrows."
+    },
+    {
+      "role": 2,
+      "start": 1252.8,
+      "end": 1257.53,
+      "text": "Are you here? I had no idea you ever came to political parties!"
+    },
+    {
+      "role": 11,
+      "start": 1257.53,
+      "end": 1264.59,
+      "text": "I adore political parties. They are the only place left to us where people don’t talk politics."
+    },
+    {
+      "role": 2,
+      "start": 1264.59,
+      "end": 1277.65,
+      "text": "I delight in talking politics. I talk them all day long. But I can’t bear listening to them. I don’t know how the unfortunate men in the House stand these long debates."
+    },
+    {
+      "role": 11,
+      "start": 1277.65,
+      "end": 1279.44,
+      "text": "By never listening."
+    },
+    {
+      "role": 2,
+      "start": 1279.44,
+      "end": 1280.67,
+      "text": "Really?"
+    },
+    {
+      "role": 0,
+      "start": 1280.67,
+      "end": 1283.36,
+      "text": "In his most serious manner."
+    },
+    {
+      "role": 11,
+      "start": 1283.36,
+      "end": 1297.55,
+      "text": "Of course. You see, it is a very dangerous thing to listen. If one listens one may be convinced; and a man who allows himself to be convinced by an argument is a thoroughly unreasonable person."
+    },
+    {
+      "role": 2,
+      "start": 1297.55,
+      "end": 1307.39,
+      "text": "Ah! that accounts for so much in men that I have never understood, and so much in women that their husbands never appreciate in them!"
+    },
+    {
+      "role": 0,
+      "start": 1307.39,
+      "end": 1309.32,
+      "text": "With a sigh."
+    },
+    {
+      "role": 1,
+      "start": 1309.32,
+      "end": 1315.58,
+      "text": "Our husbands never appreciate anything in us. We have to go to others for that!"
+    },
+    {
+      "role": 0,
+      "start": 1315.58,
+      "end": 1318.01,
+      "text": "Emphatically."
+    },
+    {
+      "role": 2,
+      "start": 1318.01,
+      "end": 1321.37,
+      "text": "Yes, always to others, have we not?"
+    },
+    {
+      "role": 0,
+      "start": 1321.37,
+      "end": 1322.87,
+      "text": "Smiling."
+    },
+    {
+      "role": 11,
+      "start": 1322.87,
+      "end": 1330.26,
+      "text": "And those are the views of the two ladies who are known to have the most admirable husbands in London."
+    },
+    {
+      "role": 1,
+      "start": 1330.26,
+      "end": 1344.44,
+      "text": "That is exactly what we can’t stand. My Reginald is quite hopelessly faultless. He is really unendurably so, at times! There is not the smallest element of excitement in knowing him."
+    },
+    {
+      "role": 11,
+      "start": 1344.44,
+      "end": 1350.7,
+      "text": "How terrible! Really, the thing should be more widely known!"
+    },
+    {
+      "role": 2,
+      "start": 1350.7,
+      "end": 1356.67,
+      "text": "Basildon is quite as bad; he is as domestic as if he was a bachelor."
+    },
+    {
+      "role": 0,
+      "start": 1356.67,
+      "end": 1359.76,
+      "text": "Pressing Lady Basildon’S hand."
+    },
+    {
+      "role": 1,
+      "start": 1359.76,
+      "end": 1367.3,
+      "text": "My poor Olivia! We have married perfect husbands, and we are well punished for it."
+    },
+    {
+      "role": 11,
+      "start": 1367.3,
+      "end": 1371.62,
+      "text": "I should have thought it was the husbands who were punished."
+    },
+    {
+      "role": 0,
+      "start": 1371.62,
+      "end": 1374.11,
+      "text": "Drawing herself up."
+    },
+    {
+      "role": 1,
+      "start": 1374.11,
+      "end": 1383.03,
+      "text": "Oh, dear no! They are as happy as possible! And as for trusting us, it is tragic how much they trust us."
+    },
+    {
+      "role": 2,
+      "start": 1383.03,
+      "end": 1385.31,
+      "text": "Perfectly tragic!"
+    },
+    {
+      "role": 11,
+      "start": 1385.31,
+      "end": 1388.95,
+      "text": "Or comic, Lady Basildon?"
+    },
+    {
+      "role": 2,
+      "start": 1388.95,
+      "end": 1395.33,
+      "text": "Certainly not comic, Lord Goring. How unkind of you to suggest such a thing!"
+    },
+    {
+      "role": 1,
+      "start": 1395.33,
+      "end": 1403.68,
+      "text": "I am afraid Lord Goring is in the camp of the enemy, as usual. I saw him talking to that Mrs. Cheveley when he came in."
+    },
+    {
+      "role": 11,
+      "start": 1403.68,
+      "end": 1406.4,
+      "text": "Handsome woman, Mrs. Cheveley!"
+    },
+    {
+      "role": 0,
+      "start": 1406.4,
+      "end": 1407.81,
+      "text": "Stiffly."
+    },
+    {
+      "role": 2,
+      "start": 1407.81,
+      "end": 1412.8,
+      "text": "Please don’t praise other women in our presence. You might wait for us to do that!"
+    },
+    {
+      "role": 11,
+      "start": 1412.8,
+      "end": 1415.07,
+      "text": "I did wait."
+    },
+    {
+      "role": 1,
+      "start": 1415.07,
+      "end": 1430.22,
+      "text": "Well, we are not going to praise her. I hear she went to the Opera on Monday night, and told Tommy Rufford at supper that, as far as she could see, London Society was entirely made up of dowdies and dandies."
+    },
+    {
+      "role": 11,
+      "start": 1430.22,
+      "end": 1436.95,
+      "text": "She is quite right, too. The men are all dowdies and the women are all dandies, aren’t they?"
+    },
+    {
+      "role": 0,
+      "start": 1436.95,
+      "end": 1439.37,
+      "text": "After a pause."
+    },
+    {
+      "role": 1,
+      "start": 1439.37,
+      "end": 1444.19,
+      "text": "Oh! do you really think that is what Mrs. Cheveley meant?"
+    },
+    {
+      "role": 11,
+      "start": 1444.19,
+      "end": 1449.33,
+      "text": "Of course. And a very sensible remark for Mrs. Cheveley to make, too."
+    },
+    {
+      "role": 0,
+      "start": 1449.33,
+      "end": 1452.53,
+      "text": "Enter Mabel Chiltern. She joins the group."
+    },
+    {
+      "role": 6,
+      "start": 1452.53,
+      "end": 1469.02,
+      "text": "Why are you talking about Mrs. Cheveley? Everybody is talking about Mrs. Cheveley! Lord Goring says—what did you say, Lord Goring, about Mrs. Cheveley? Oh! I remember, that she was a genius in the daytime and a beauty at night."
+    },
+    {
+      "role": 2,
+      "start": 1469.02,
+      "end": 1474.18,
+      "text": "What a horrid combination! So very unnatural!"
+    },
+    {
+      "role": 0,
+      "start": 1474.18,
+      "end": 1476.6,
+      "text": "In her most dreamy manner."
+    },
+    {
+      "role": 1,
+      "start": 1476.6,
+      "end": 1482.31,
+      "text": "I like looking at geniuses, and listening to beautiful people."
+    },
+    {
+      "role": 11,
+      "start": 1482.31,
+      "end": 1486.7,
+      "text": "Ah! that is morbid of you, Mrs. Marchmont!"
+    },
+    {
+      "role": 0,
+      "start": 1486.7,
+      "end": 1489.55,
+      "text": "Brightening to a look of real pleasure."
+    },
+    {
+      "role": 1,
+      "start": 1489.55,
+      "end": 1503.53,
+      "text": "I am so glad to hear you say that. Marchmont and I have been married for seven years, and he has never once told me that I was morbid. Men are so painfully unobservant!"
+    },
+    {
+      "role": 0,
+      "start": 1503.53,
+      "end": 1505.53,
+      "text": "Turning to her."
+    },
+    {
+      "role": 2,
+      "start": 1505.53,
+      "end": 1511.44,
+      "text": "I have always said, dear Margaret, that you were the most morbid person in London."
+    },
+    {
+      "role": 1,
+      "start": 1511.44,
+      "end": 1515.13,
+      "text": "Ah! but you are always sympathetic, Olivia!"
+    },
+    {
+      "role": 6,
+      "start": 1515.13,
+      "end": 1524.15,
+      "text": "Is it morbid to have a desire for food? I have a great desire for food. Lord Goring, will you give me some supper?"
+    },
+    {
+      "role": 11,
+      "start": 1524.15,
+      "end": 1526.59,
+      "text": "With pleasure, Miss Mabel."
+    },
+    {
+      "role": 0,
+      "start": 1526.59,
+      "end": 1528.68,
+      "text": "Moves away with her."
+    },
+    {
+      "role": 6,
+      "start": 1528.68,
+      "end": 1533.35,
+      "text": "How horrid you have been! You have never talked to me the whole evening!"
+    },
+    {
+      "role": 11,
+      "start": 1533.35,
+      "end": 1537.64,
+      "text": "How could I? You went away with the child-diplomatist."
+    },
+    {
+      "role": 6,
+      "start": 1537.64,
+      "end": 1544.42,
+      "text": "You might have followed us. Pursuit would have been only polite. I don’t think I like you at all this evening!"
+    },
+    {
+      "role": 11,
+      "start": 1544.42,
+      "end": 1546.85,
+      "text": "I like you immensely."
+    },
+    {
+      "role": 6,
+      "start": 1546.85,
+      "end": 1550.12,
+      "text": "Well, I wish you’d show it in a more marked way!"
+    },
+    {
+      "role": 0,
+      "start": 1550.12,
+      "end": 1551.95,
+      "text": "They go downstairs."
+    },
+    {
+      "role": 1,
+      "start": 1551.95,
+      "end": 1562.56,
+      "text": "Olivia, I have a curious feeling of absolute faintness. I think I should like some supper very much. I know I should like some supper."
+    },
+    {
+      "role": 2,
+      "start": 1562.56,
+      "end": 1565.92,
+      "text": "I am positively dying for supper, Margaret!"
+    },
+    {
+      "role": 1,
+      "start": 1565.92,
+      "end": 1570.82,
+      "text": "Men are so horribly selfish, they never think of these things."
+    },
+    {
+      "role": 2,
+      "start": 1570.82,
+      "end": 1576.35,
+      "text": "Men are grossly material, grossly material!"
+    },
+    {
+      "role": 0,
+      "start": 1576.35,
+      "end": 1584.95,
+      "text": "The Vicomte de Nanjac enters from the music-room with some other guests. After having carefully examined all the people present, he approaches Lady Basildon."
+    },
+    {
+      "role": 9,
+      "start": 1584.95,
+      "end": 1589.77,
+      "text": "May I have the honour of taking you down to supper, Comtesse?"
+    },
+    {
+      "role": 0,
+      "start": 1589.77,
+      "end": 1590.99,
+      "text": "Coldly."
+    },
+    {
+      "role": 2,
+      "start": 1590.99,
+      "end": 1594.39,
+      "text": "I never take supper, thank you, Vicomte."
+    },
+    {
+      "role": 0,
+      "start": 1594.39,
+      "end": 1600.18,
+      "text": "The Vicomte is about to retire. Lady Basildon, seeing this, rises at once and takes his arm."
+    },
+    {
+      "role": 2,
+      "start": 1600.18,
+      "end": 1603.35,
+      "text": "But I will come down with you with pleasure."
+    },
+    {
+      "role": 9,
+      "start": 1603.35,
+      "end": 1609.45,
+      "text": "I am so fond of eating! I am very English in all my tastes."
+    },
+    {
+      "role": 2,
+      "start": 1609.45,
+      "end": 1612.86,
+      "text": "You look quite English, Vicomte, quite English."
+    },
+    {
+      "role": 0,
+      "start": 1612.86,
+      "end": 1618.41,
+      "text": "They pass out. Mr. Montford, a perfectly groomed young dandy, approaches Mrs. Marchmont."
+    },
+    {
+      "role": 12,
+      "start": 1618.41,
+      "end": 1621.17,
+      "text": "Like some supper, Mrs. Marchmont?"
+    },
+    {
+      "role": 0,
+      "start": 1621.17,
+      "end": 1622.58,
+      "text": "Languidly."
+    },
+    {
+      "role": 1,
+      "start": 1622.58,
+      "end": 1626.72,
+      "text": "Thank you, Mr. Montford, I never touch supper."
+    },
+    {
+      "role": 0,
+      "start": 1626.72,
+      "end": 1629.97,
+      "text": "Rises hastily and takes his arm."
+    },
+    {
+      "role": 1,
+      "start": 1629.97,
+      "end": 1632.95,
+      "text": "But I will sit beside you, and watch you."
+    },
+    {
+      "role": 12,
+      "start": 1632.95,
+      "end": 1637.09,
+      "text": "I don’t know that I like being watched when I am eating!"
+    },
+    {
+      "role": 1,
+      "start": 1637.09,
+      "end": 1639.49,
+      "text": "Then I will watch some one else."
+    },
+    {
+      "role": 12,
+      "start": 1639.49,
+      "end": 1642.85,
+      "text": "I don’t know that I should like that either."
+    },
+    {
+      "role": 0,
+      "start": 1642.85,
+      "end": 1644.01,
+      "text": "Severely."
+    },
+    {
+      "role": 1,
+      "start": 1644.01,
+      "end": 1649.05,
+      "text": "Pray, Mr. Montford, do not make these painful scenes of jealousy in public!"
+    },
+    {
+      "role": 0,
+      "start": 1649.05,
+      "end": 1655.11,
+      "text": "They go downstairs with the other guests, passing Sir Robert Chiltern and Mrs. Cheveley, who now enter."
+    },
+    {
+      "role": 10,
+      "start": 1655.11,
+      "end": 1659.84,
+      "text": "And are you going to any of our country houses before you leave England, Mrs. Cheveley?"
+    },
+    {
+      "role": 8,
+      "start": 1659.84,
+      "end": 1683.2,
+      "text": "Oh, no! I can’t stand your English house-parties. In England people actually try to be brilliant at breakfast. That is so dreadful of them! Only dull people are brilliant at breakfast. And then the family skeleton is always reading family prayers. My stay in England really depends on you, Sir Robert."
+    },
+    {
+      "role": 0,
+      "start": 1683.2,
+      "end": 1686.12,
+      "text": "Sits down on the sofa."
+    },
+    {
+      "role": 0,
+      "start": 1686.12,
+      "end": 1688.28,
+      "text": "Taking a seat beside her."
+    },
+    {
+      "role": 10,
+      "start": 1688.28,
+      "end": 1689.8,
+      "text": "Seriously?"
+    },
+    {
+      "role": 8,
+      "start": 1689.8,
+      "end": 1700.83,
+      "text": "Quite seriously. I want to talk to you about a great political and financial scheme, about this Argentine Canal Company, in fact."
+    },
+    {
+      "role": 10,
+      "start": 1700.83,
+      "end": 1706.15,
+      "text": "What a tedious, practical subject for you to talk about, Mrs. Cheveley!"
+    },
+    {
+      "role": 8,
+      "start": 1706.15,
+      "end": 1727.1,
+      "text": "Oh, I like tedious, practical subjects. What I don’t like are tedious, practical people. There is a wide difference. Besides, you are interested, I know, in International Canal schemes. You were Lord Radley’s secretary, weren’t you, when the Government bought the Suez Canal shares?"
+    },
+    {
+      "role": 10,
+      "start": 1727.1,
+      "end": 1744.8,
+      "text": "Yes. But the Suez Canal was a very great and splendid undertaking. It gave us our direct route to India. It had imperial value. It was necessary that we should have control. This Argentine scheme is a commonplace Stock Exchange swindle."
+    },
+    {
+      "role": 8,
+      "start": 1744.8,
+      "end": 1751.09,
+      "text": "A speculation, Sir Robert! A brilliant, daring speculation."
+    },
+    {
+      "role": 10,
+      "start": 1751.09,
+      "end": 1762.07,
+      "text": "Believe me, Mrs. Cheveley, it is a swindle. Let us call things by their proper names. It makes matters simpler. We have all the information about it at the Foreign Office."
+    },
+    {
+      "role": 10,
+      "start": 1762.07,
+      "end": 1774.97,
+      "text": "In fact, I sent out a special Commission to inquire into the matter privately, and they report that the works are hardly begun, and as for the money already subscribed, no one seems to know what has become of it."
+    },
+    {
+      "role": 10,
+      "start": 1774.97,
+      "end": 1788.47,
+      "text": "The whole thing is a second Panama, and with not a quarter of the chance of success that miserable affair ever had. I hope you have not invested in it. I am sure you are far too clever to have done that."
+    },
+    {
+      "role": 8,
+      "start": 1788.47,
+      "end": 1791.68,
+      "text": "I have invested very largely in it."
+    },
+    {
+      "role": 10,
+      "start": 1791.68,
+      "end": 1795.45,
+      "text": "Who could have advised you to do such a foolish thing?"
+    },
+    {
+      "role": 8,
+      "start": 1795.45,
+      "end": 1798.41,
+      "text": "Your old friend—and mine."
+    },
+    {
+      "role": 10,
+      "start": 1798.41,
+      "end": 1799.45,
+      "text": "Who?"
+    },
+    {
+      "role": 8,
+      "start": 1799.45,
+      "end": 1801.24,
+      "text": "Baron Arnheim."
+    },
+    {
+      "role": 0,
+      "start": 1801.24,
+      "end": 1802.82,
+      "text": "Frowning."
+    },
+    {
+      "role": 10,
+      "start": 1802.82,
+      "end": 1810.01,
+      "text": "Ah! yes. I remember hearing, at the time of his death, that he had been mixed up in the whole affair."
+    },
+    {
+      "role": 8,
+      "start": 1810.01,
+      "end": 1816.3,
+      "text": "It was his last romance. His last but one, to do him justice."
+    },
+    {
+      "role": 0,
+      "start": 1816.3,
+      "end": 1817.62,
+      "text": "Rising."
+    },
+    {
+      "role": 10,
+      "start": 1817.62,
+      "end": 1825.03,
+      "text": "But you have not seen my Corots yet. They are in the music-room. Corots seem to go with music, don’t they? May I show them to you?"
+    },
+    {
+      "role": 0,
+      "start": 1825.03,
+      "end": 1826.98,
+      "text": "Shaking her head."
+    },
+    {
+      "role": 8,
+      "start": 1826.98,
+      "end": 1834.99,
+      "text": "I am not in a mood to-night for silver twilights, or rose-pink dawns. I want to talk business."
+    },
+    {
+      "role": 0,
+      "start": 1834.99,
+      "end": 1838.56,
+      "text": "Motions to him with her fan to sit down again beside her."
+    },
+    {
+      "role": 10,
+      "start": 1838.56,
+      "end": 1854.52,
+      "text": "I fear I have no advice to give you, Mrs. Cheveley, except to interest yourself in something less dangerous. The success of the Canal depends, of course, on the attitude of England, and I am going to lay the report of the Commissioners before the House to-morrow night."
+    },
+    {
+      "role": 8,
+      "start": 1854.52,
+      "end": 1864.22,
+      "text": "That you must not do. In your own interests, Sir Robert, to say nothing of mine, you must not do that."
+    },
+    {
+      "role": 0,
+      "start": 1864.22,
+      "end": 1866.36,
+      "text": "Looking at her in wonder."
+    },
+    {
+      "role": 10,
+      "start": 1866.36,
+      "end": 1870.89,
+      "text": "In my own interests? My dear Mrs. Cheveley, what do you mean?"
+    },
+    {
+      "role": 0,
+      "start": 1870.89,
+      "end": 1872.82,
+      "text": "Sits down beside her."
+    },
+    {
+      "role": 8,
+      "start": 1872.82,
+      "end": 1887.39,
+      "text": "Sir Robert, I will be quite frank with you. I want you to withdraw the report that you had intended to lay before the House, on the ground that you have reasons to believe that the Commissioners have been prejudiced or misinformed, or something."
+    },
+    {
+      "role": 8,
+      "start": 1887.39,
+      "end": 1900.33,
+      "text": "Then I want you to say a few words to the effect that the Government is going to reconsider the question, and that you have reason to believe that the Canal, if completed, will be of great international value."
+    },
+    {
+      "role": 8,
+      "start": 1900.33,
+      "end": 1916.11,
+      "text": "You know the sort of things ministers say in cases of this kind. A few ordinary platitudes will do. In modern life nothing produces such an effect as a good platitude. It makes the whole world kin. Will you do that for me?"
+    },
+    {
+      "role": 10,
+      "start": 1916.11,
+      "end": 1920.8,
+      "text": "Mrs. Cheveley, you cannot be serious in making me such a proposition!"
+    },
+    {
+      "role": 8,
+      "start": 1920.8,
+      "end": 1923.7,
+      "text": "I am quite serious."
+    },
+    {
+      "role": 0,
+      "start": 1923.7,
+      "end": 1925.57,
+      "text": "Coldly."
+    },
+    {
+      "role": 10,
+      "start": 1925.57,
+      "end": 1928.85,
+      "text": "Pray allow me to believe that you are not."
+    },
+    {
+      "role": 0,
+      "start": 1928.85,
+      "end": 1932.4,
+      "text": "Speaking with great deliberation and emphasis."
+    },
+    {
+      "role": 8,
+      "start": 1932.4,
+      "end": 1942.67,
+      "text": "Ah! but I am. And if you do what I ask you, I … will pay you very handsomely!"
+    },
+    {
+      "role": 10,
+      "start": 1942.67,
+      "end": 1944.31,
+      "text": "Pay me!"
+    },
+    {
+      "role": 8,
+      "start": 1944.31,
+      "end": 1946.2,
+      "text": "Yes."
+    },
+    {
+      "role": 10,
+      "start": 1946.2,
+      "end": 1949.0,
+      "text": "I am afraid I don’t quite understand what you mean."
+    },
+    {
+      "role": 0,
+      "start": 1949.0,
+      "end": 1951.92,
+      "text": "Leaning back on the sofa and looking at him."
+    },
+    {
+      "role": 8,
+      "start": 1951.92,
+      "end": 1960.74,
+      "text": "How very disappointing! And I have come all the way from Vienna in order that you should thoroughly understand me."
+    },
+    {
+      "role": 10,
+      "start": 1960.74,
+      "end": 1962.71,
+      "text": "I fear I don’t."
+    },
+    {
+      "role": 0,
+      "start": 1962.71,
+      "end": 1965.18,
+      "text": "In her most nonchalant manner."
+    },
+    {
+      "role": 8,
+      "start": 1965.18,
+      "end": 1984.04,
+      "text": "My dear Sir Robert, you are a man of the world, and you have your price, I suppose. Everybody has nowadays. The drawback is that most people are so dreadfully expensive. I know I am. I hope you will be more reasonable in your terms."
+    },
+    {
+      "role": 0,
+      "start": 1984.04,
+      "end": 1986.66,
+      "text": "Rises indignantly."
+    },
+    {
+      "role": 10,
+      "start": 1986.66,
+      "end": 1997.58,
+      "text": "If you will allow me, I will call your carriage for you. You have lived so long abroad, Mrs. Cheveley, that you seem to be unable to realise that you are talking to an English gentleman."
+    },
+    {
+      "role": 0,
+      "start": 1997.58,
+      "end": 2002.89,
+      "text": "Detains him by touching his arm with her fan, and keeping it there while she is talking."
+    },
+    {
+      "role": 8,
+      "start": 2002.89,
+      "end": 2013.08,
+      "text": "I realise that I am talking to a man who laid the foundation of his fortune by selling to a Stock Exchange speculator a Cabinet secret."
+    },
+    {
+      "role": 0,
+      "start": 2013.08,
+      "end": 2014.69,
+      "text": "Biting his lip."
+    },
+    {
+      "role": 10,
+      "start": 2014.69,
+      "end": 2016.45,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 0,
+      "start": 2016.45,
+      "end": 2018.87,
+      "text": "Rising and facing him."
+    },
+    {
+      "role": 8,
+      "start": 2018.87,
+      "end": 2026.02,
+      "text": "I mean that I know the real origin of your wealth and your career, and I have got your letter, too."
+    },
+    {
+      "role": 10,
+      "start": 2026.02,
+      "end": 2027.3,
+      "text": "What letter?"
+    },
+    {
+      "role": 0,
+      "start": 2027.3,
+      "end": 2029.14,
+      "text": "Contemptuously."
+    },
+    {
+      "role": 8,
+      "start": 2029.14,
+      "end": 2043.0,
+      "text": "The letter you wrote to Baron Arnheim, when you were Lord Radley’s secretary, telling the Baron to buy Suez Canal shares—a letter written three days before the Government announced its own purchase."
+    },
+    {
+      "role": 0,
+      "start": 2043.0,
+      "end": 2044.2,
+      "text": "Hoarsely."
+    },
+    {
+      "role": 10,
+      "start": 2044.2,
+      "end": 2046.12,
+      "text": "It is not true."
+    },
+    {
+      "role": 8,
+      "start": 2046.12,
+      "end": 2052.69,
+      "text": "You thought that letter had been destroyed. How foolish of you! It is in my possession."
+    },
+    {
+      "role": 10,
+      "start": 2052.69,
+      "end": 2062.51,
+      "text": "The affair to which you allude was no more than a speculation. The House of Commons had not yet passed the bill; it might have been rejected."
+    },
+    {
+      "role": 8,
+      "start": 2062.51,
+      "end": 2078.66,
+      "text": "It was a swindle, Sir Robert. Let us call things by their proper names. It makes everything simpler. And now I am going to sell you that letter, and the price I ask for it is your public support of the Argentine scheme."
+    },
+    {
+      "role": 8,
+      "start": 2078.66,
+      "end": 2085.69,
+      "text": "You made your own fortune out of one canal. You must help me and my friends to make our fortunes out of another!"
+    },
+    {
+      "role": 10,
+      "start": 2085.69,
+      "end": 2089.37,
+      "text": "It is infamous, what you propose—infamous!"
+    },
+    {
+      "role": 8,
+      "start": 2089.37,
+      "end": 2096.45,
+      "text": "Oh, no! This is the game of life as we all have to play it, Sir Robert, sooner or later!"
+    },
+    {
+      "role": 10,
+      "start": 2096.45,
+      "end": 2100.19,
+      "text": "I cannot do what you ask me."
+    },
+    {
+      "role": 8,
+      "start": 2100.19,
+      "end": 2115.09,
+      "text": "You mean you cannot help doing it. You know you are standing on the edge of a precipice. And it is not for you to make terms. It is for you to accept them. Supposing you refuse—"
+    },
+    {
+      "role": 10,
+      "start": 2115.09,
+      "end": 2116.87,
+      "text": "What then?"
+    },
+    {
+      "role": 8,
+      "start": 2116.87,
+      "end": 2131.7,
+      "text": "My dear Sir Robert, what then? You are ruined, that is all! Remember to what a point your Puritanism in England has brought you. In old days nobody pretended to be a bit better than his neighbours."
+    },
+    {
+      "role": 8,
+      "start": 2131.7,
+      "end": 2151.29,
+      "text": "In fact, to be a bit better than one’s neighbour was considered excessively vulgar and middle-class. Nowadays, with our modern mania for morality, every one has to pose as a paragon of purity, incorruptibility, and all the other seven deadly virtues—and what is the result?"
+    },
+    {
+      "role": 8,
+      "start": 2151.29,
+      "end": 2172.35,
+      "text": "You all go over like ninepins—one after the other. Not a year passes in England without somebody disappearing. Scandals used to lend charm, or at least interest, to a man—now they crush him. And yours is a very nasty scandal. You couldn’t survive it."
+    },
+    {
+      "role": 8,
+      "start": 2172.35,
+      "end": 2188.84,
+      "text": "If it were known that as a young man, secretary to a great and important minister, you sold a Cabinet secret for a large sum of money, and that that was the origin of your wealth and career, you would be hounded out of public life, you would disappear completely."
+    },
+    {
+      "role": 8,
+      "start": 2188.84,
+      "end": 2204.05,
+      "text": "And after all, Sir Robert, why should you sacrifice your entire future rather than deal diplomatically with your enemy? For the moment I am your enemy. I admit it! And I am much stronger than you are."
+    },
+    {
+      "role": 8,
+      "start": 2204.05,
+      "end": 2220.55,
+      "text": "The big battalions are on my side. You have a splendid position, but it is your splendid position that makes you so vulnerable. You can’t defend it! And I am in attack. Of course I have not talked morality to you."
+    },
+    {
+      "role": 8,
+      "start": 2220.55,
+      "end": 2236.09,
+      "text": "You must admit in fairness that I have spared you that. Years ago you did a clever, unscrupulous thing; it turned out a great success. You owe to it your fortune and position. And now you have got to pay for it."
+    },
+    {
+      "role": 8,
+      "start": 2236.09,
+      "end": 2251.85,
+      "text": "Sooner or later we have all to pay for what we do. You have to pay now. Before I leave you to-night, you have got to promise me to suppress your report, and to speak in the House in favour of this scheme."
+    },
+    {
+      "role": 10,
+      "start": 2251.85,
+      "end": 2255.31,
+      "text": "What you ask is impossible."
+    },
+    {
+      "role": 8,
+      "start": 2255.31,
+      "end": 2272.58,
+      "text": "You must make it possible. You are going to make it possible. Sir Robert, you know what your English newspapers are like. Suppose that when I leave this house I drive down to some newspaper office, and give them this scandal and the proofs of it!"
+    },
+    {
+      "role": 8,
+      "start": 2272.58,
+      "end": 2289.74,
+      "text": "Think of their loathsome joy, of the delight they would have in dragging you down, of the mud and mire they would plunge you in. Think of the hypocrite with his greasy smile penning his leading article, and arranging the foulness of the public placard."
+    },
+    {
+      "role": 10,
+      "start": 2289.74,
+      "end": 2297.93,
+      "text": "Stop! You want me to withdraw the report and to make a short speech stating that I believe there are possibilities in the scheme?"
+    },
+    {
+      "role": 0,
+      "start": 2297.93,
+      "end": 2300.2,
+      "text": "Sitting down on the sofa."
+    },
+    {
+      "role": 8,
+      "start": 2300.2,
+      "end": 2302.66,
+      "text": "Those are my terms."
+    },
+    {
+      "role": 0,
+      "start": 2302.66,
+      "end": 2304.34,
+      "text": "In a low voice."
+    },
+    {
+      "role": 10,
+      "start": 2304.34,
+      "end": 2307.9,
+      "text": "I will give you any sum of money you want."
+    },
+    {
+      "role": 8,
+      "start": 2307.9,
+      "end": 2315.28,
+      "text": "Even you are not rich enough, Sir Robert, to buy back your past. No man is."
+    },
+    {
+      "role": 10,
+      "start": 2315.28,
+      "end": 2320.02,
+      "text": "I will not do what you ask me. I will not."
+    },
+    {
+      "role": 8,
+      "start": 2320.02,
+      "end": 2323.13,
+      "text": "You have to. If you don’t …"
+    },
+    {
+      "role": 0,
+      "start": 2323.13,
+      "end": 2325.88,
+      "text": "Rises from the sofa."
+    },
+    {
+      "role": 0,
+      "start": 2325.88,
+      "end": 2327.81,
+      "text": "Bewildered and unnerved."
+    },
+    {
+      "role": 10,
+      "start": 2327.81,
+      "end": 2334.65,
+      "text": "Wait a moment! What did you propose? You said that you would give me back my letter, didn’t you?"
+    },
+    {
+      "role": 8,
+      "start": 2334.65,
+      "end": 2353.67,
+      "text": "Yes. That is agreed. I will be in the Ladies’ Gallery to-morrow night at half-past eleven. If by that time—and you will have had heaps of opportunity—you have made an announcement to the House in the terms I wish, I shall hand you back your letter with the prettiest thanks,"
+    },
+    {
+      "role": 8,
+      "start": 2353.67,
+      "end": 2368.62,
+      "text": "and the best, or at any rate the most suitable, compliment I can think of. I intend to play quite fairly with you. One should always play fairly … when one has the winning cards. The Baron taught me that … amongst other things."
+    },
+    {
+      "role": 10,
+      "start": 2368.62,
+      "end": 2371.83,
+      "text": "You must let me have time to consider your proposal."
+    },
+    {
+      "role": 8,
+      "start": 2371.83,
+      "end": 2375.2,
+      "text": "No; you must settle now!"
+    },
+    {
+      "role": 10,
+      "start": 2375.2,
+      "end": 2378.15,
+      "text": "Give me a week—three days!"
+    },
+    {
+      "role": 8,
+      "start": 2378.15,
+      "end": 2382.91,
+      "text": "Impossible! I have got to telegraph to Vienna to-night."
+    },
+    {
+      "role": 10,
+      "start": 2382.91,
+      "end": 2387.05,
+      "text": "My God! what brought you into my life?"
+    },
+    {
+      "role": 8,
+      "start": 2387.05,
+      "end": 2389.13,
+      "text": "Circumstances."
+    },
+    {
+      "role": 0,
+      "start": 2389.13,
+      "end": 2392.39,
+      "text": "Moves towards the door."
+    },
+    {
+      "role": 10,
+      "start": 2392.39,
+      "end": 2401.66,
+      "text": "Don’t go. I consent. The report shall be withdrawn. I will arrange for a question to be put to me on the subject."
+    },
+    {
+      "role": 8,
+      "start": 2401.66,
+      "end": 2412.62,
+      "text": "Thank you. I knew we should come to an amicable agreement. I understood your nature from the first. I analysed you, though you did not adore me."
+    },
+    {
+      "role": 8,
+      "start": 2412.62,
+      "end": 2424.39,
+      "text": "And now you can get my carriage for me, Sir Robert. I see the people coming up from supper, and Englishmen always get romantic after a meal, and that bores me dreadfully."
+    },
+    {
+      "role": 0,
+      "start": 2424.39,
+      "end": 2426.15,
+      "text": "Exit Sir Robert Chiltern."
+    },
+    {
+      "role": 0,
+      "start": 2426.15,
+      "end": 2435.09,
+      "text": "Enter Guests, Lady Chiltern, Lady Markby, Lord Caversham, Lady Basildon, Mrs. Marchmont, Vicomte de Nanjac, Mr. Montford."
+    },
+    {
+      "role": 7,
+      "start": 2435.09,
+      "end": 2441.1,
+      "text": "Well, dear Mrs. Cheveley, I hope you have enjoyed yourself. Sir Robert is very entertaining, is he not?"
+    },
+    {
+      "role": 8,
+      "start": 2441.1,
+      "end": 2446.38,
+      "text": "Most entertaining! I have enjoyed my talk with him immensely."
+    },
+    {
+      "role": 7,
+      "start": 2446.38,
+      "end": 2464.08,
+      "text": "He has had a very interesting and brilliant career. And he has married a most admirable wife. Lady Chiltern is a woman of the very highest principles, I am glad to say. I am a little too old now, myself, to trouble about setting a good example, but I always admire people who do."
+    },
+    {
+      "role": 7,
+      "start": 2464.08,
+      "end": 2476.58,
+      "text": "And Lady Chiltern has a very ennobling effect on life, though her dinner-parties are rather dull sometimes. But one can’t have everything, can one? And now I must go, dear. Shall I call for you to-morrow?"
+    },
+    {
+      "role": 8,
+      "start": 2476.58,
+      "end": 2477.97,
+      "text": "Thanks."
+    },
+    {
+      "role": 7,
+      "start": 2477.97,
+      "end": 2483.25,
+      "text": "We might drive in the Park at five. Everything looks so fresh in the Park now!"
+    },
+    {
+      "role": 8,
+      "start": 2483.25,
+      "end": 2484.82,
+      "text": "Except the people!"
+    },
+    {
+      "role": 7,
+      "start": 2484.82,
+      "end": 2497.09,
+      "text": "Perhaps the people are a little jaded. I have often observed that the Season as it goes on produces a kind of softening of the brain. However, I think anything is better than high intellectual pressure."
+    },
+    {
+      "role": 7,
+      "start": 2497.09,
+      "end": 2510.35,
+      "text": "That is the most unbecoming thing there is. It makes the noses of the young girls so particularly large. And there is nothing so difficult to marry as a large nose; men don’t like them. Good-night, dear!"
+    },
+    {
+      "role": 0,
+      "start": 2510.35,
+      "end": 2511.56,
+      "text": "To Lady Chiltern."
+    },
+    {
+      "role": 7,
+      "start": 2511.56,
+      "end": 2513.74,
+      "text": "Good-night, Gertrude!"
+    },
+    {
+      "role": 0,
+      "start": 2513.74,
+      "end": 2516.04,
+      "text": "Goes out on Lord Caversham’S arm."
+    },
+    {
+      "role": 8,
+      "start": 2516.04,
+      "end": 2524.71,
+      "text": "What a charming house you have, Lady Chiltern! I have spent a delightful evening. It has been so interesting getting to know your husband."
+    },
+    {
+      "role": 5,
+      "start": 2524.71,
+      "end": 2528.52,
+      "text": "Why did you wish to meet my husband, Mrs. Cheveley?"
+    },
+    {
+      "role": 8,
+      "start": 2528.52,
+      "end": 2541.78,
+      "text": "Oh, I will tell you. I wanted to interest him in this Argentine Canal scheme, of which I dare say you have heard. And I found him most susceptible,—susceptible to reason, I mean. A rare thing in a man."
+    },
+    {
+      "role": 8,
+      "start": 2541.78,
+      "end": 2553.33,
+      "text": "I converted him in ten minutes. He is going to make a speech in the House to-morrow night in favour of the idea. We must go to the Ladies’ Gallery and hear him! It will be a great occasion!"
+    },
+    {
+      "role": 5,
+      "start": 2553.33,
+      "end": 2558.3,
+      "text": "There must be some mistake. That scheme could never have my husband’s support."
+    },
+    {
+      "role": 8,
+      "start": 2558.3,
+      "end": 2571.49,
+      "text": "Oh, I assure you it’s all settled. I don’t regret my tedious journey from Vienna now. It has been a great success. But, of course, for the next twenty-four hours the whole thing is a dead secret."
+    },
+    {
+      "role": 0,
+      "start": 2571.49,
+      "end": 2572.59,
+      "text": "Gently."
+    },
+    {
+      "role": 5,
+      "start": 2572.59,
+      "end": 2575.79,
+      "text": "A secret? Between whom?"
+    },
+    {
+      "role": 0,
+      "start": 2575.79,
+      "end": 2578.33,
+      "text": "With a flash of amusement in her eyes."
+    },
+    {
+      "role": 8,
+      "start": 2578.33,
+      "end": 2580.68,
+      "text": "Between your husband and myself."
+    },
+    {
+      "role": 0,
+      "start": 2580.68,
+      "end": 2582.09,
+      "text": "Entering."
+    },
+    {
+      "role": 10,
+      "start": 2582.09,
+      "end": 2584.9,
+      "text": "Your carriage is here, Mrs. Cheveley!"
+    },
+    {
+      "role": 8,
+      "start": 2584.9,
+      "end": 2594.11,
+      "text": "Thanks! Good evening, Lady Chiltern! Good-night, Lord Goring! I am at Claridge’s. Don’t you think you might leave a card?"
+    },
+    {
+      "role": 11,
+      "start": 2594.11,
+      "end": 2596.78,
+      "text": "If you wish it, Mrs. Cheveley!"
+    },
+    {
+      "role": 8,
+      "start": 2596.78,
+      "end": 2606.67,
+      "text": "Oh, don’t be so solemn about it, or I shall be obliged to leave a card on you. In England I suppose that would hardly be considered en règle."
+    },
+    {
+      "role": 8,
+      "start": 2606.67,
+      "end": 2617.63,
+      "text": "Abroad, we are more civilised. Will you see me down, Sir Robert? Now that we have both the same interests at heart we shall be great friends, I hope!"
+    },
+    {
+      "role": 0,
+      "start": 2617.63,
+      "end": 2632.3,
+      "text": "Sails out on Sir Robert Chiltern’S arm. Lady Chiltern goes to the top of the staircase and looks down at them as they descend. Her expression is troubled. After a little time she is joined by some of the guests, and passes with them into another reception-room."
+    },
+    {
+      "role": 6,
+      "start": 2632.3,
+      "end": 2634.58,
+      "text": "What a horrid woman!"
+    },
+    {
+      "role": 11,
+      "start": 2634.58,
+      "end": 2637.05,
+      "text": "You should go to bed, Miss Mabel."
+    },
+    {
+      "role": 6,
+      "start": 2637.05,
+      "end": 2639.07,
+      "text": "Lord Goring!"
+    },
+    {
+      "role": 11,
+      "start": 2639.07,
+      "end": 2652.81,
+      "text": "My father told me to go to bed an hour ago. I don’t see why I shouldn’t give you the same advice. I always pass on good advice. It is the only thing to do with it. It is never of any use to oneself."
+    },
+    {
+      "role": 6,
+      "start": 2652.81,
+      "end": 2662.2,
+      "text": "Lord Goring, you are always ordering me out of the room. I think it most courageous of you. Especially as I am not going to bed for hours."
+    },
+    {
+      "role": 0,
+      "start": 2662.2,
+      "end": 2664.13,
+      "text": "Goes over to the sofa."
+    },
+    {
+      "role": 6,
+      "start": 2664.13,
+      "end": 2676.04,
+      "text": "You can come and sit down if you like, and talk about anything in the world, except the Royal Academy, Mrs. Cheveley, or novels in Scotch dialect. They are not improving subjects."
+    },
+    {
+      "role": 0,
+      "start": 2676.04,
+      "end": 2680.66,
+      "text": "Catches sight of something that is lying on the sofa half hidden by the cushion."
+    },
+    {
+      "role": 6,
+      "start": 2680.66,
+      "end": 2688.97,
+      "text": "What is this? Some one has dropped a diamond brooch! Quite beautiful, isn’t it?"
+    },
+    {
+      "role": 0,
+      "start": 2688.97,
+      "end": 2690.41,
+      "text": "Shows it to him."
+    },
+    {
+      "role": 6,
+      "start": 2690.41,
+      "end": 2707.26,
+      "text": "I wish it was mine, but Gertrude won’t let me wear anything but pearls, and I am thoroughly sick of pearls. They make one look so plain, so good and so intellectual. I wonder whom the brooch belongs to."
+    },
+    {
+      "role": 11,
+      "start": 2707.26,
+      "end": 2708.84,
+      "text": "I wonder who dropped it."
+    },
+    {
+      "role": 6,
+      "start": 2708.84,
+      "end": 2712.1,
+      "text": "It is a beautiful brooch."
+    },
+    {
+      "role": 11,
+      "start": 2712.1,
+      "end": 2714.43,
+      "text": "It is a handsome bracelet."
+    },
+    {
+      "role": 6,
+      "start": 2714.43,
+      "end": 2717.26,
+      "text": "It isn’t a bracelet. It’s a brooch."
+    },
+    {
+      "role": 11,
+      "start": 2717.26,
+      "end": 2720.04,
+      "text": "It can be used as a bracelet."
+    },
+    {
+      "role": 0,
+      "start": 2720.04,
+      "end": 2729.74,
+      "text": "Takes it from her, and, pulling out a green letter-case, puts the ornament carefully in it, and replaces the whole thing in his breast-pocket with the most perfect sang froid."
+    },
+    {
+      "role": 6,
+      "start": 2729.74,
+      "end": 2731.41,
+      "text": "What are you doing?"
+    },
+    {
+      "role": 11,
+      "start": 2731.41,
+      "end": 2735.93,
+      "text": "Miss Mabel, I am going to make a rather strange request to you."
+    },
+    {
+      "role": 0,
+      "start": 2735.93,
+      "end": 2737.32,
+      "text": "Eagerly."
+    },
+    {
+      "role": 6,
+      "start": 2737.32,
+      "end": 2741.89,
+      "text": "Oh, pray do! I have been waiting for it all the evening."
+    },
+    {
+      "role": 0,
+      "start": 2741.89,
+      "end": 2744.98,
+      "text": "Is a little taken aback, but recovers himself."
+    },
+    {
+      "role": 11,
+      "start": 2744.98,
+      "end": 2753.15,
+      "text": "Don’t mention to anybody that I have taken charge of this brooch. Should any one write and claim it, let me know at once."
+    },
+    {
+      "role": 6,
+      "start": 2753.15,
+      "end": 2755.4,
+      "text": "That is a strange request."
+    },
+    {
+      "role": 11,
+      "start": 2755.4,
+      "end": 2761.48,
+      "text": "Well, you see I gave this brooch to somebody once, years ago."
+    },
+    {
+      "role": 6,
+      "start": 2761.48,
+      "end": 2763.32,
+      "text": "You did?"
+    },
+    {
+      "role": 11,
+      "start": 2763.32,
+      "end": 2764.94,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 2764.94,
+      "end": 2769.01,
+      "text": "Lady Chiltern enters alone. The other guests have gone."
+    },
+    {
+      "role": 6,
+      "start": 2769.01,
+      "end": 2773.16,
+      "text": "Then I shall certainly bid you good-night. Good-night, Gertrude!"
+    },
+    {
+      "role": 0,
+      "start": 2773.16,
+      "end": 2774.38,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 2774.38,
+      "end": 2776.24,
+      "text": "Good-night, dear!"
+    },
+    {
+      "role": 0,
+      "start": 2776.24,
+      "end": 2777.68,
+      "text": "To Lord Goring."
+    },
+    {
+      "role": 5,
+      "start": 2777.68,
+      "end": 2781.57,
+      "text": "You saw whom Lady Markby brought here to-night?"
+    },
+    {
+      "role": 11,
+      "start": 2781.57,
+      "end": 2787.42,
+      "text": "Yes. It was an unpleasant surprise. What did she come here for?"
+    },
+    {
+      "role": 5,
+      "start": 2787.42,
+      "end": 2795.74,
+      "text": "Apparently to try and lure Robert to uphold some fraudulent scheme in which she is interested. The Argentine Canal, in fact."
+    },
+    {
+      "role": 11,
+      "start": 2795.74,
+      "end": 2798.64,
+      "text": "She has mistaken her man, hasn’t she?"
+    },
+    {
+      "role": 5,
+      "start": 2798.64,
+      "end": 2803.72,
+      "text": "She is incapable of understanding an upright nature like my husband’s!"
+    },
+    {
+      "role": 11,
+      "start": 2803.72,
+      "end": 2814.54,
+      "text": "Yes. I should fancy she came to grief if she tried to get Robert into her toils. It is extraordinary what astounding mistakes clever women make."
+    },
+    {
+      "role": 5,
+      "start": 2814.54,
+      "end": 2819.8,
+      "text": "I don’t call women of that kind clever. I call them stupid!"
+    },
+    {
+      "role": 11,
+      "start": 2819.8,
+      "end": 2823.7,
+      "text": "Same thing often. Good-night, Lady Chiltern!"
+    },
+    {
+      "role": 5,
+      "start": 2823.7,
+      "end": 2825.79,
+      "text": "Good-night!"
+    },
+    {
+      "role": 0,
+      "start": 2825.79,
+      "end": 2828.08,
+      "text": "Enter Sir Robert Chiltern."
+    },
+    {
+      "role": 10,
+      "start": 2828.08,
+      "end": 2832.42,
+      "text": "My dear Arthur, you are not going? Do stop a little!"
+    },
+    {
+      "role": 11,
+      "start": 2832.42,
+      "end": 2846.28,
+      "text": "Afraid I can’t, thanks. I have promised to look in at the Hartlocks’. I believe they have got a mauve Hungarian band that plays mauve Hungarian music. See you soon. Good-bye!"
+    },
+    {
+      "role": 0,
+      "start": 2846.28,
+      "end": 2847.67,
+      "text": "Exit."
+    },
+    {
+      "role": 10,
+      "start": 2847.67,
+      "end": 2850.31,
+      "text": "How beautiful you look to-night, Gertrude!"
+    },
+    {
+      "role": 5,
+      "start": 2850.31,
+      "end": 2858.68,
+      "text": "Robert, it is not true, is it? You are not going to lend your support to this Argentine speculation? You couldn’t!"
+    },
+    {
+      "role": 0,
+      "start": 2858.68,
+      "end": 2859.87,
+      "text": "Starting."
+    },
+    {
+      "role": 10,
+      "start": 2859.87,
+      "end": 2862.38,
+      "text": "Who told you I intended to do so?"
+    },
+    {
+      "role": 5,
+      "start": 2862.38,
+      "end": 2873.87,
+      "text": "That woman who has just gone out, Mrs. Cheveley, as she calls herself now. She seemed to taunt me with it. Robert, I know this woman. You don’t. We were at school together."
+    },
+    {
+      "role": 5,
+      "start": 2873.87,
+      "end": 2890.73,
+      "text": "She was untruthful, dishonest, an evil influence on every one whose trust or friendship she could win. I hated, I despised her. She stole things, she was a thief. She was sent away for being a thief. Why do you let her influence you?"
+    },
+    {
+      "role": 10,
+      "start": 2890.73,
+      "end": 2904.2,
+      "text": "Gertrude, what you tell me may be true, but it happened many years ago. It is best forgotten! Mrs. Cheveley may have changed since then. No one should be entirely judged by their past."
+    },
+    {
+      "role": 0,
+      "start": 2904.2,
+      "end": 2905.24,
+      "text": "Sadly."
+    },
+    {
+      "role": 5,
+      "start": 2905.24,
+      "end": 2912.64,
+      "text": "One’s past is what one is. It is the only way by which people should be judged."
+    },
+    {
+      "role": 10,
+      "start": 2912.64,
+      "end": 2915.0,
+      "text": "That is a hard saying, Gertrude!"
+    },
+    {
+      "role": 5,
+      "start": 2915.0,
+      "end": 2929.94,
+      "text": "It is a true saying, Robert. And what did she mean by boasting that she had got you to lend your support, your name, to a thing I have heard you describe as the most dishonest and fraudulent scheme there has ever been in political life?"
+    },
+    {
+      "role": 0,
+      "start": 2929.94,
+      "end": 2931.73,
+      "text": "Biting his lip."
+    },
+    {
+      "role": 10,
+      "start": 2931.73,
+      "end": 2937.38,
+      "text": "I was mistaken in the view I took. We all may make mistakes."
+    },
+    {
+      "role": 5,
+      "start": 2937.38,
+      "end": 2945.58,
+      "text": "But you told me yesterday that you had received the report from the Commission, and that it entirely condemned the whole thing."
+    },
+    {
+      "role": 0,
+      "start": 2945.58,
+      "end": 2947.57,
+      "text": "Walking up and down."
+    },
+    {
+      "role": 10,
+      "start": 2947.57,
+      "end": 2963.07,
+      "text": "I have reasons now to believe that the Commission was prejudiced, or, at any rate, misinformed. Besides, Gertrude, public and private life are different things. They have different laws, and move on different lines."
+    },
+    {
+      "role": 5,
+      "start": 2963.07,
+      "end": 2968.23,
+      "text": "They should both represent man at his highest. I see no difference between them."
+    },
+    {
+      "role": 0,
+      "start": 2968.23,
+      "end": 2969.58,
+      "text": "Stopping."
+    },
+    {
+      "role": 10,
+      "start": 2969.58,
+      "end": 2976.32,
+      "text": "In the present case, on a matter of practical politics, I have changed my mind. That is all."
+    },
+    {
+      "role": 5,
+      "start": 2976.32,
+      "end": 2978.0,
+      "text": "All!"
+    },
+    {
+      "role": 0,
+      "start": 2978.0,
+      "end": 2979.81,
+      "text": "Sternly."
+    },
+    {
+      "role": 10,
+      "start": 2979.81,
+      "end": 2981.12,
+      "text": "Yes!"
+    },
+    {
+      "role": 5,
+      "start": 2981.12,
+      "end": 2993.08,
+      "text": "Robert! Oh! it is horrible that I should have to ask you such a question—Robert, are you telling me the whole truth?"
+    },
+    {
+      "role": 10,
+      "start": 2993.08,
+      "end": 2996.07,
+      "text": "Why do you ask me such a question?"
+    },
+    {
+      "role": 0,
+      "start": 2996.07,
+      "end": 2997.78,
+      "text": "After a pause."
+    },
+    {
+      "role": 5,
+      "start": 2997.78,
+      "end": 3001.01,
+      "text": "Why do you not answer it?"
+    },
+    {
+      "role": 0,
+      "start": 3001.01,
+      "end": 3002.35,
+      "text": "Sitting down."
+    },
+    {
+      "role": 10,
+      "start": 3002.35,
+      "end": 3021.74,
+      "text": "Gertrude, truth is a very complex thing, and politics is a very complex business. There are wheels within wheels. One may be under certain obligations to people that one must pay. Sooner or later in political life one has to compromise. Every one does."
+    },
+    {
+      "role": 5,
+      "start": 3021.74,
+      "end": 3031.45,
+      "text": "Compromise? Robert, why do you talk so differently to-night from the way I have always heard you talk? Why are you changed?"
+    },
+    {
+      "role": 10,
+      "start": 3031.45,
+      "end": 3036.13,
+      "text": "I am not changed. But circumstances alter things."
+    },
+    {
+      "role": 5,
+      "start": 3036.13,
+      "end": 3040.32,
+      "text": "Circumstances should never alter principles!"
+    },
+    {
+      "role": 10,
+      "start": 3040.32,
+      "end": 3042.17,
+      "text": "But if I told you—"
+    },
+    {
+      "role": 5,
+      "start": 3042.17,
+      "end": 3044.09,
+      "text": "What?"
+    },
+    {
+      "role": 10,
+      "start": 3044.09,
+      "end": 3047.84,
+      "text": "That it was necessary, vitally necessary?"
+    },
+    {
+      "role": 5,
+      "start": 3047.84,
+      "end": 3064.14,
+      "text": "It can never be necessary to do what is not honourable. Or if it be necessary, then what is it that I have loved! But it is not, Robert; tell me it is not. Why should it be? What gain would you get? Money? We have no need of that!"
+    },
+    {
+      "role": 5,
+      "start": 3064.14,
+      "end": 3082.76,
+      "text": "And money that comes from a tainted source is a degradation. Power? But power is nothing in itself. It is power to do good that is fine—that, and that only. What is it, then? Robert, tell me why you are going to do this dishonourable thing!"
+    },
+    {
+      "role": 10,
+      "start": 3082.76,
+      "end": 3090.58,
+      "text": "Gertrude, you have no right to use that word. I told you it was a question of rational compromise. It is no more than that."
+    },
+    {
+      "role": 5,
+      "start": 3090.58,
+      "end": 3103.87,
+      "text": "Robert, that is all very well for other men, for men who treat life simply as a sordid speculation; but not for you, Robert, not for you. You are different. All your life you have stood apart from others."
+    },
+    {
+      "role": 5,
+      "start": 3103.87,
+      "end": 3119.95,
+      "text": "You have never let the world soil you. To the world, as to myself, you have been an ideal always. Oh! be that ideal still. That great inheritance throw not away—that tower of ivory do not destroy."
+    },
+    {
+      "role": 5,
+      "start": 3119.95,
+      "end": 3139.07,
+      "text": "Robert, men can love what is beneath them—things unworthy, stained, dishonoured. We women worship when we love; and when we lose our worship, we lose everything. Oh! don’t kill my love for you, don’t kill that!"
+    },
+    {
+      "role": 10,
+      "start": 3139.07,
+      "end": 3140.29,
+      "text": "Gertrude!"
+    },
+    {
+      "role": 5,
+      "start": 3140.29,
+      "end": 3151.85,
+      "text": "I know that there are men with horrible secrets in their lives—men who have done some shameful thing, and who in some critical moment have to pay for it, by doing some other act of shame—oh!"
+    },
+    {
+      "role": 5,
+      "start": 3151.85,
+      "end": 3161.62,
+      "text": "don’t tell me you are such as they are! Robert, is there in your life any secret dishonour or disgrace? Tell me, tell me at once, that—"
+    },
+    {
+      "role": 10,
+      "start": 3161.62,
+      "end": 3162.66,
+      "text": "That what?"
+    },
+    {
+      "role": 0,
+      "start": 3162.66,
+      "end": 3165.2,
+      "text": "Speaking very slowly."
+    },
+    {
+      "role": 5,
+      "start": 3165.2,
+      "end": 3168.78,
+      "text": "That our lives may drift apart."
+    },
+    {
+      "role": 10,
+      "start": 3168.78,
+      "end": 3170.5,
+      "text": "Drift apart?"
+    },
+    {
+      "role": 5,
+      "start": 3170.5,
+      "end": 3176.83,
+      "text": "That they may be entirely separate. It would be better for us both."
+    },
+    {
+      "role": 10,
+      "start": 3176.83,
+      "end": 3181.21,
+      "text": "Gertrude, there is nothing in my past life that you might not know."
+    },
+    {
+      "role": 5,
+      "start": 3181.21,
+      "end": 3193.21,
+      "text": "I was sure of it, Robert, I was sure of it. But why did you say those dreadful things, things so unlike your real self? Don’t let us ever talk about the subject again."
+    },
+    {
+      "role": 5,
+      "start": 3193.21,
+      "end": 3203.28,
+      "text": "You will write, won’t you, to Mrs. Cheveley, and tell her that you cannot support this scandalous scheme of hers? If you have given her any promise you must take it back, that is all!"
+    },
+    {
+      "role": 10,
+      "start": 3203.28,
+      "end": 3206.45,
+      "text": "Must I write and tell her that?"
+    },
+    {
+      "role": 5,
+      "start": 3206.45,
+      "end": 3209.42,
+      "text": "Surely, Robert! What else is there to do?"
+    },
+    {
+      "role": 10,
+      "start": 3209.42,
+      "end": 3213.41,
+      "text": "I might see her personally. It would be better."
+    },
+    {
+      "role": 5,
+      "start": 3213.41,
+      "end": 3230.64,
+      "text": "You must never see her again, Robert. She is not a woman you should ever speak to. She is not worthy to talk to a man like you. No; you must write to her at once, now, this moment, and let your letter show her that your decision is quite irrevocable!"
+    },
+    {
+      "role": 10,
+      "start": 3230.64,
+      "end": 3232.53,
+      "text": "Write this moment!"
+    },
+    {
+      "role": 5,
+      "start": 3232.53,
+      "end": 3234.74,
+      "text": "Yes."
+    },
+    {
+      "role": 10,
+      "start": 3234.74,
+      "end": 3238.88,
+      "text": "But it is so late. It is close on twelve."
+    },
+    {
+      "role": 5,
+      "start": 3238.88,
+      "end": 3249.24,
+      "text": "That makes no matter. She must know at once that she has been mistaken in you—and that you are not a man to do anything base or underhand or dishonourable."
+    },
+    {
+      "role": 5,
+      "start": 3249.24,
+      "end": 3262.51,
+      "text": "Write here, Robert. Write that you decline to support this scheme of hers, as you hold it to be a dishonest scheme. Yes—write the word dishonest. She knows what that word means."
+    },
+    {
+      "role": 0,
+      "start": 3262.51,
+      "end": 3267.68,
+      "text": "Sir Robert Chiltern sits down and writes a letter. His wife takes it up and reads it."
+    },
+    {
+      "role": 5,
+      "start": 3267.68,
+      "end": 3270.51,
+      "text": "Yes; that will do."
+    },
+    {
+      "role": 0,
+      "start": 3270.51,
+      "end": 3271.51,
+      "text": "Rings bell."
+    },
+    {
+      "role": 5,
+      "start": 3271.51,
+      "end": 3273.39,
+      "text": "And now the envelope."
+    },
+    {
+      "role": 0,
+      "start": 3273.39,
+      "end": 3276.7,
+      "text": "He writes the envelope slowly. Enter Mason."
+    },
+    {
+      "role": 5,
+      "start": 3276.7,
+      "end": 3281.95,
+      "text": "Have this letter sent at once to Claridge’s Hotel. There is no answer."
+    },
+    {
+      "role": 0,
+      "start": 3281.95,
+      "end": 3287.34,
+      "text": "Exit Mason. Lady Chiltern kneels down beside her husband, and puts her arms around him."
+    },
+    {
+      "role": 5,
+      "start": 3287.34,
+      "end": 3300.52,
+      "text": "Robert, love gives one an instinct to things. I feel to-night that I have saved you from something that might have been a danger to you, from something that might have made men honour you less than they do."
+    },
+    {
+      "role": 5,
+      "start": 3300.52,
+      "end": 3320.12,
+      "text": "I don’t think you realise sufficiently, Robert, that you have brought into the political life of our time a nobler atmosphere, a finer attitude towards life, a freer air of purer aims and higher ideals—I know it, and for that I love you, Robert."
+    },
+    {
+      "role": 10,
+      "start": 3320.12,
+      "end": 3324.59,
+      "text": "Oh, love me always, Gertrude, love me always!"
+    },
+    {
+      "role": 5,
+      "start": 3324.59,
+      "end": 3334.09,
+      "text": "I will love you always, because you will always be worthy of love. We needs must love the highest when we see it!"
+    },
+    {
+      "role": 0,
+      "start": 3334.09,
+      "end": 3338.45,
+      "text": "Kisses him and rises and goes out."
+    },
+    {
+      "role": 0,
+      "start": 3338.45,
+      "end": 3351.26,
+      "text": "Sir Robert Chiltern walks up and down for a moment; then sits down and buries his face in his hands. The Servant enters and begins pulling out the lights. Sir Robert Chiltern looks up."
+    },
+    {
+      "role": 10,
+      "start": 3351.26,
+      "end": 3355.98,
+      "text": "Put out the lights, Mason, put out the lights!"
+    },
+    {
+      "role": 0,
+      "start": 3355.98,
+      "end": 3367.82,
+      "text": "The Servant puts out the lights. The room becomes almost dark. The only light there is comes from the great chandelier that hangs over the staircase and illumines the tapestry of the Triumph of Love."
+    },
+    {
+      "role": 0,
+      "start": 3367.82,
+      "end": 3367.82,
+      "text": "Act drop."
+    }
+  ]
+}

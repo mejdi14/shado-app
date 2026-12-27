@@ -1,0 +1,607 @@
+{
+  "id": "cyrano-3-2",
+  "title": "De Guiche Takes His Leave",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "De Guiche",
+    "Duenna"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "alanmapstone",
+    "gloriana"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:07:46.17–00:12:58.33",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 312.16,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.94,
+      "text": "Roxane, De Guiche, the duenna standing a little way off."
+    },
+    {
+      "role": 0,
+      "start": 4.94,
+      "end": 6.76,
+      "text": "Courtesying to De Guiche."
+    },
+    {
+      "role": 1,
+      "start": 6.76,
+      "end": 8.03,
+      "text": "I was going out."
+    },
+    {
+      "role": 2,
+      "start": 8.03,
+      "end": 10.03,
+      "text": "I come to take my leave."
+    },
+    {
+      "role": 1,
+      "start": 10.03,
+      "end": 11.29,
+      "text": "Whither go you?"
+    },
+    {
+      "role": 2,
+      "start": 11.29,
+      "end": 12.53,
+      "text": "To the war."
+    },
+    {
+      "role": 1,
+      "start": 12.53,
+      "end": 13.39,
+      "text": "Ah!"
+    },
+    {
+      "role": 2,
+      "start": 13.39,
+      "end": 15.25,
+      "text": "Ay, to-night."
+    },
+    {
+      "role": 1,
+      "start": 15.25,
+      "end": 16.33,
+      "text": "Oh!"
+    },
+    {
+      "role": 2,
+      "start": 16.33,
+      "end": 20.1,
+      "text": "I am ordered away. We are to besiege Arras."
+    },
+    {
+      "role": 1,
+      "start": 20.1,
+      "end": 22.35,
+      "text": "Ah—to besiege?…"
+    },
+    {
+      "role": 2,
+      "start": 22.35,
+      "end": 25.87,
+      "text": "Ay. My going moves you not, meseems."
+    },
+    {
+      "role": 1,
+      "start": 25.87,
+      "end": 26.73,
+      "text": "Nay…"
+    },
+    {
+      "role": 2,
+      "start": 26.73,
+      "end": 35.92,
+      "text": "I am grieved to the core of the heart. Shall I again behold you?… When? I know not. Heard you that I am named commander?…"
+    },
+    {
+      "role": 0,
+      "start": 35.92,
+      "end": 37.21,
+      "text": "Indifferently."
+    },
+    {
+      "role": 1,
+      "start": 37.21,
+      "end": 38.67,
+      "text": "Bravo!"
+    },
+    {
+      "role": 2,
+      "start": 38.67,
+      "end": 40.46,
+      "text": "Of the Guards regiment."
+    },
+    {
+      "role": 0,
+      "start": 40.46,
+      "end": 41.36,
+      "text": "Startled."
+    },
+    {
+      "role": 1,
+      "start": 41.36,
+      "end": 43.22,
+      "text": "What! the Guards?"
+    },
+    {
+      "role": 2,
+      "start": 43.22,
+      "end": 52.05,
+      "text": "Ay, where serves your cousin, the swaggering boaster. I will find a way to revenge myself on him at Arras."
+    },
+    {
+      "role": 0,
+      "start": 52.05,
+      "end": 52.96,
+      "text": "Choking."
+    },
+    {
+      "role": 1,
+      "start": 52.96,
+      "end": 56.23,
+      "text": "What mean you? The Guards go to Arras?"
+    },
+    {
+      "role": 0,
+      "start": 56.23,
+      "end": 56.23,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 56.23,
+      "end": 59.7,
+      "text": "Bethink you, is it not my own regiment?"
+    },
+    {
+      "role": 0,
+      "start": 59.7,
+      "end": 62.25,
+      "text": "Falling seated on the bench—aside."
+    },
+    {
+      "role": 1,
+      "start": 62.25,
+      "end": 63.23,
+      "text": "Christian!"
+    },
+    {
+      "role": 2,
+      "start": 63.23,
+      "end": 64.55,
+      "text": "What ails you?"
+    },
+    {
+      "role": 0,
+      "start": 64.55,
+      "end": 64.55,
+      "text": "Moved deeply."
+    },
+    {
+      "role": 1,
+      "start": 64.55,
+      "end": 69.49,
+      "text": "Oh—I am in despair! The man one loves!—at the war!"
+    },
+    {
+      "role": 0,
+      "start": 69.49,
+      "end": 71.58,
+      "text": "Surprised and delighted."
+    },
+    {
+      "role": 2,
+      "start": 71.58,
+      "end": 78.36,
+      "text": "You say such sweet words to me! 'Tis the first time!—and just when I must quit you!"
+    },
+    {
+      "role": 0,
+      "start": 78.36,
+      "end": 80.52,
+      "text": "Collected, and fanning herself."
+    },
+    {
+      "role": 1,
+      "start": 80.52,
+      "end": 84.43,
+      "text": "Thus,—you would fain revenge your grudge against my cousin?"
+    },
+    {
+      "role": 2,
+      "start": 84.43,
+      "end": 87.17,
+      "text": "My fair lady is on his side?"
+    },
+    {
+      "role": 1,
+      "start": 87.17,
+      "end": 88.95,
+      "text": "Nay,—against him!"
+    },
+    {
+      "role": 2,
+      "start": 88.95,
+      "end": 90.71,
+      "text": "Do you see him often?"
+    },
+    {
+      "role": 1,
+      "start": 90.71,
+      "end": 92.23,
+      "text": "But very rarely."
+    },
+    {
+      "role": 2,
+      "start": 92.23,
+      "end": 100.9,
+      "text": "He is ever to be met now in company with one of the cadets,… one New—villen—viller—"
+    },
+    {
+      "role": 1,
+      "start": 100.9,
+      "end": 102.65,
+      "text": "Of high stature?"
+    },
+    {
+      "role": 2,
+      "start": 102.65,
+      "end": 104.02,
+      "text": "Fair-haired!"
+    },
+    {
+      "role": 1,
+      "start": 104.02,
+      "end": 106.72,
+      "text": "Ay, a red-headed fellow!"
+    },
+    {
+      "role": 2,
+      "start": 106.72,
+      "end": 107.83,
+      "text": "Handsome!…"
+    },
+    {
+      "role": 1,
+      "start": 107.83,
+      "end": 108.74,
+      "text": "Tut!"
+    },
+    {
+      "role": 2,
+      "start": 108.74,
+      "end": 110.5,
+      "text": "But dull-witted."
+    },
+    {
+      "role": 1,
+      "start": 110.5,
+      "end": 112.5,
+      "text": "One would think so, to look at him!"
+    },
+    {
+      "role": 0,
+      "start": 112.5,
+      "end": 113.91,
+      "text": "Changing her tone."
+    },
+    {
+      "role": 1,
+      "start": 113.91,
+      "end": 130.32,
+      "text": "How mean you to play your revenge on Cyrano? Perchance you think to put him i' the thick of the shots? Nay, believe me, that were a poor vengeance—he would love such a post better than aught else! I know the way to wound his pride far more keenly!"
+    },
+    {
+      "role": 2,
+      "start": 130.32,
+      "end": 132.12,
+      "text": "What then? Tell…"
+    },
+    {
+      "role": 1,
+      "start": 132.12,
+      "end": 150.38,
+      "text": "If, when the regiment march to Arras, he were left here with his beloved boon companions, the Cadets, to sit with crossed arms so long as the war lasted! There is your method, would you enrage a man of his kind; cheat him of his chance of mortal danger, and you punish him right fiercely."
+    },
+    {
+      "role": 0,
+      "start": 150.38,
+      "end": 151.53,
+      "text": "Coming nearer."
+    },
+    {
+      "role": 2,
+      "start": 151.53,
+      "end": 157.87,
+      "text": "O woman! woman! Who but a woman had e'er devised so subtle a trick?"
+    },
+    {
+      "role": 1,
+      "start": 157.87,
+      "end": 167.2,
+      "text": "See you not how he will eat out his heart, while his friends gnaw their thick fists for that they are deprived of the battle? So are you best avenged."
+    },
+    {
+      "role": 2,
+      "start": 167.2,
+      "end": 169.65,
+      "text": "You love me, then, a little?"
+    },
+    {
+      "role": 0,
+      "start": 169.65,
+      "end": 170.79,
+      "text": "She smiles."
+    },
+    {
+      "role": 2,
+      "start": 170.79,
+      "end": 177.93,
+      "text": "I would fain—seeing you thus espouse my cause, Roxane—believe it a proof of love!"
+    },
+    {
+      "role": 1,
+      "start": 177.93,
+      "end": 179.4,
+      "text": "'Tis a proof of love!"
+    },
+    {
+      "role": 0,
+      "start": 179.4,
+      "end": 181.52,
+      "text": "Showing some sealed papers."
+    },
+    {
+      "role": 2,
+      "start": 181.52,
+      "end": 188.37,
+      "text": "Here are the marching orders; they will be sent instantly to each company—except—"
+    },
+    {
+      "role": 0,
+      "start": 188.37,
+      "end": 189.61,
+      "text": "He detaches one."
+    },
+    {
+      "role": 2,
+      "start": 189.61,
+      "end": 192.89,
+      "text": "—This one! 'Tis that of the Cadets."
+    },
+    {
+      "role": 0,
+      "start": 192.89,
+      "end": 194.45,
+      "text": "He puts it in his pocket."
+    },
+    {
+      "role": 2,
+      "start": 194.45,
+      "end": 196.03,
+      "text": "This I keep."
+    },
+    {
+      "role": 0,
+      "start": 196.03,
+      "end": 197.03,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 197.03,
+      "end": 205.94,
+      "text": "Ha! ha! ha! Cyrano! His love of battle!… So you can play tricks on people?… you, of all ladies!"
+    },
+    {
+      "role": 1,
+      "start": 205.94,
+      "end": 207.39,
+      "text": "Sometimes!"
+    },
+    {
+      "role": 0,
+      "start": 207.39,
+      "end": 208.78,
+      "text": "Coming close to her."
+    },
+    {
+      "role": 2,
+      "start": 208.78,
+      "end": 222.03,
+      "text": "Oh! how I love you!—to distraction! Listen! To-night—true, I ought to start—but—how leave you now that I feel your heart is touched!"
+    },
+    {
+      "role": 2,
+      "start": 222.03,
+      "end": 239.96,
+      "text": "Hard by, in the Rue d'Orleans, is a convent founded by Father Athanasius, the syndic of the Capuchins. True that no layman may enter—but—I can settle that with the good Fathers! Their habit sleeves are wide enough to hide me in."
+    },
+    {
+      "role": 2,
+      "start": 239.96,
+      "end": 255.95,
+      "text": "'Tis they who serve Richelieu's private chapel: and from respect to the uncle, fear the nephew. All will deem me gone. I will come to you, masked. Give me leave to wait till tomorrow, sweet Lady Fanciful!"
+    },
+    {
+      "role": 1,
+      "start": 255.95,
+      "end": 259.29,
+      "text": "But, of this be rumored, your glory…"
+    },
+    {
+      "role": 2,
+      "start": 259.29,
+      "end": 260.26,
+      "text": "Bah!"
+    },
+    {
+      "role": 1,
+      "start": 260.26,
+      "end": 262.95,
+      "text": "But the siege—Arras…"
+    },
+    {
+      "role": 2,
+      "start": 262.95,
+      "end": 267.21,
+      "text": "'Twill take its chance. Grant but permission."
+    },
+    {
+      "role": 1,
+      "start": 267.21,
+      "end": 268.33,
+      "text": "No!"
+    },
+    {
+      "role": 2,
+      "start": 268.33,
+      "end": 269.68,
+      "text": "Give me leave!"
+    },
+    {
+      "role": 0,
+      "start": 269.68,
+      "end": 270.65,
+      "text": "Tenderly."
+    },
+    {
+      "role": 1,
+      "start": 270.65,
+      "end": 273.37,
+      "text": "It were my duty to forbid you!"
+    },
+    {
+      "role": 2,
+      "start": 273.37,
+      "end": 274.05,
+      "text": "Ah!"
+    },
+    {
+      "role": 1,
+      "start": 274.05,
+      "end": 275.59,
+      "text": "You must go!"
+    },
+    {
+      "role": 0,
+      "start": 275.59,
+      "end": 276.57,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 276.57,
+      "end": 278.04,
+      "text": "Christian stays here."
+    },
+    {
+      "role": 0,
+      "start": 278.04,
+      "end": 278.93,
+      "text": "Aloud."
+    },
+    {
+      "role": 1,
+      "start": 278.93,
+      "end": 282.15,
+      "text": "I would have you heroic—Antoine!"
+    },
+    {
+      "role": 2,
+      "start": 282.15,
+      "end": 286.8,
+      "text": "O heavenly word! You love, then, him?…"
+    },
+    {
+      "role": 1,
+      "start": 286.8,
+      "end": 288.8,
+      "text": "…For whom I trembled."
+    },
+    {
+      "role": 0,
+      "start": 288.8,
+      "end": 290.15,
+      "text": "In an ecstasy."
+    },
+    {
+      "role": 2,
+      "start": 290.15,
+      "end": 291.86,
+      "text": "Ah! I go then!"
+    },
+    {
+      "role": 0,
+      "start": 291.86,
+      "end": 293.34,
+      "text": "He kisses her hand."
+    },
+    {
+      "role": 2,
+      "start": 293.34,
+      "end": 294.58,
+      "text": "Are you content?"
+    },
+    {
+      "role": 1,
+      "start": 294.58,
+      "end": 296.02,
+      "text": "Yes, my friend!"
+    },
+    {
+      "role": 0,
+      "start": 296.02,
+      "end": 298.24,
+      "text": "He goes out."
+    },
+    {
+      "role": 0,
+      "start": 298.24,
+      "end": 300.82,
+      "text": "Making behind his back a mocking courtesy."
+    },
+    {
+      "role": 3,
+      "start": 300.82,
+      "end": 302.56,
+      "text": "Yes, my friend!"
+    },
+    {
+      "role": 0,
+      "start": 302.56,
+      "end": 303.49,
+      "text": "To the duenna."
+    },
+    {
+      "role": 1,
+      "start": 303.49,
+      "end": 309.3,
+      "text": "Not a word of what I have done. Cyrano would never pardon me for stealing his fighting from him!"
+    },
+    {
+      "role": 0,
+      "start": 309.3,
+      "end": 311.18,
+      "text": "She calls toward the house."
+    },
+    {
+      "role": 1,
+      "start": 311.18,
+      "end": 312.16,
+      "text": "Cousin!"
+    }
+  ]
+}

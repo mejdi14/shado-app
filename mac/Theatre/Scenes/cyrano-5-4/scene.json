@@ -1,0 +1,121 @@
+{
+  "id": "cyrano-5-4",
+  "title": "Roxane Waits",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act V, Scene IV",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Sister Martha",
+    "Sister"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "hggarrett",
+    "CaprishaPage (Second Sister)"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_06_rostand_64kb.mp3",
+  "sourceRange": "00:11:17.58–00:12:32.49",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 74.91,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.59,
+      "text": "Roxane alone. Two sisters, for a moment."
+    },
+    {
+      "role": 1,
+      "start": 4.59,
+      "end": 15.75,
+      "text": "Ah! what a beauty in September's close! My sorrow's eased. April's joy dazzled it, But autumn wins it with her dying calm."
+    },
+    {
+      "role": 0,
+      "start": 15.75,
+      "end": 22.96,
+      "text": "She seats herself at the embroidery frame. Two sisters come out of the house, and bring a large armchair under the tree."
+    },
+    {
+      "role": 1,
+      "start": 22.96,
+      "end": 28.21,
+      "text": "There comes the famous armchair where he sits, Dear faithful friend!"
+    },
+    {
+      "role": 2,
+      "start": 28.21,
+      "end": 30.0,
+      "text": "It is the parlor's best!"
+    },
+    {
+      "role": 1,
+      "start": 30.0,
+      "end": 31.15,
+      "text": "Thanks, sister."
+    },
+    {
+      "role": 0,
+      "start": 31.15,
+      "end": 32.69,
+      "text": "The sisters go."
+    },
+    {
+      "role": 1,
+      "start": 32.69,
+      "end": 34.07,
+      "text": "He'll be here now."
+    },
+    {
+      "role": 0,
+      "start": 34.07,
+      "end": 36.99,
+      "text": "She seats herself. A clock strikes."
+    },
+    {
+      "role": 1,
+      "start": 36.99,
+      "end": 54.12,
+      "text": "The hour strikes.—My silks?—Why, now, the hour's struck! How strange To be behind his time, at last, to-day! Perhaps the portress—where's my thimble?… Here!—Is preaching to him."
+    },
+    {
+      "role": 0,
+      "start": 54.12,
+      "end": 54.12,
+      "text": "A pause."
+    },
+    {
+      "role": 1,
+      "start": 54.12,
+      "end": 61.53,
+      "text": "Yes, she must be preaching! Surely he must come soon!—Ah, a dead leaf!—"
+    },
+    {
+      "role": 0,
+      "start": 61.53,
+      "end": 64.13,
+      "text": "She brushes off the leaf from her work."
+    },
+    {
+      "role": 1,
+      "start": 64.13,
+      "end": 70.34,
+      "text": "Nothing, besides, could—scissors?—In my bag!—Could hinder him…"
+    },
+    {
+      "role": 0,
+      "start": 70.34,
+      "end": 72.95,
+      "text": "Coming to the steps."
+    },
+    {
+      "role": 3,
+      "start": 72.95,
+      "end": 74.91,
+      "text": "Monsieur de Bergerac."
+    }
+  ]
+}

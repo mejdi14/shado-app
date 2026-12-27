@@ -1,0 +1,587 @@
+{
+  "id": "stoops-5-3",
+  "title": "The Mistakes Explained",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act V, Scene III",
+  "roles": [
+    "Narrator",
+    "Sir Charles Marlow",
+    "Kate Hardcastle",
+    "Marlow",
+    "Mr. Hardcastle",
+    "Mrs. Hardcastle",
+    "Hastings",
+    "Miss Neville",
+    "Tony Lumpkin"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "David Lawrence",
+    "Arielle Lipshaw",
+    "bala",
+    "Bob Neufeld",
+    "Availle",
+    "Brett W. Downey",
+    "Charlotte Duckett",
+    "ToddHW"
+  ],
+  "sourceURL": "https://archive.org/download/shestoops_1305_librivox/shestoops_5_goldsmith_64kb.mp3",
+  "sourceRange": "00:16:24.36–00:25:41.01, 00:25:43.38–00:25:45.04, 00:25:41.01–00:25:43.38, 00:25:45.04–00:26:17.03",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 592.67,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 1.43,
+      "text": "Scene changes."
+    },
+    {
+      "role": 0,
+      "start": 1.43,
+      "end": 3.96,
+      "text": "Enter Sir Charles and Miss Hardcastle."
+    },
+    {
+      "role": 1,
+      "start": 3.96,
+      "end": 17.87,
+      "text": "What a situation am I in! If what you say appears, I shall then find a guilty son. If what he says be true, I shall then lose one that, of all others, I most wished for a daughter."
+    },
+    {
+      "role": 2,
+      "start": 17.87,
+      "end": 27.81,
+      "text": "I am proud of your approbation, and to show I merit it, if you place yourselves as I directed, you shall hear his explicit declaration. But he comes."
+    },
+    {
+      "role": 1,
+      "start": 27.81,
+      "end": 30.99,
+      "text": "I’ll to your father, and keep him to the appointment."
+    },
+    {
+      "role": 0,
+      "start": 30.99,
+      "end": 32.81,
+      "text": "Exit Sir Charles."
+    },
+    {
+      "role": 0,
+      "start": 32.81,
+      "end": 34.45,
+      "text": "Enter Marlow."
+    },
+    {
+      "role": 3,
+      "start": 34.45,
+      "end": 43.32,
+      "text": "Though prepared for setting out, I come once more to take leave; nor did I, till this moment, know the pain I feel in the separation."
+    },
+    {
+      "role": 0,
+      "start": 43.32,
+      "end": 45.46,
+      "text": "In her own natural manner."
+    },
+    {
+      "role": 2,
+      "start": 45.46,
+      "end": 57.56,
+      "text": "I believe sufferings cannot be very great, sir, which you can so easily remove. A day or two longer, perhaps, might lessen your uneasiness, by showing the little value of what you now think proper to regret."
+    },
+    {
+      "role": 0,
+      "start": 57.56,
+      "end": 58.82,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 58.82,
+      "end": 61.53,
+      "text": "This girl every moment improves upon me."
+    },
+    {
+      "role": 0,
+      "start": 61.53,
+      "end": 62.7,
+      "text": "To her."
+    },
+    {
+      "role": 3,
+      "start": 62.7,
+      "end": 70.63,
+      "text": "It must not be, madam. I have already trifled too long with my heart. My very pride begins to submit to my passion."
+    },
+    {
+      "role": 3,
+      "start": 70.63,
+      "end": 83.61,
+      "text": "The disparity of education and fortune, the anger of a parent, and the contempt of my equals, begin to lose their weight; and nothing can restore me to myself but this painful effort of resolution."
+    },
+    {
+      "role": 2,
+      "start": 83.61,
+      "end": 96.41,
+      "text": "Then go, sir: I’ll urge nothing more to detain you. Though my family be as good as hers you came down to visit, and my education, I hope, not inferior, what are these advantages without equal affluence?"
+    },
+    {
+      "role": 2,
+      "start": 96.41,
+      "end": 106.59,
+      "text": "I must remain contented with the slight approbation of imputed merit; I must have only the mockery of your addresses, while all your serious aims are fixed on fortune."
+    },
+    {
+      "role": 0,
+      "start": 106.59,
+      "end": 110.19,
+      "text": "Enter Hardcastle and Sir Charles from behind."
+    },
+    {
+      "role": 1,
+      "start": 110.19,
+      "end": 112.25,
+      "text": "Here, behind this screen."
+    },
+    {
+      "role": 4,
+      "start": 112.25,
+      "end": 120.07,
+      "text": "Ay, ay; make no noise. I’ll engage my Kate covers him with confusion at last."
+    },
+    {
+      "role": 3,
+      "start": 120.07,
+      "end": 137.84,
+      "text": "By heavens, madam! fortune was ever my smallest consideration. Your beauty at first caught my eye; for who could see that without emotion? But every moment that I converse with you steals in some new grace, heightens the picture, and gives it stronger expression."
+    },
+    {
+      "role": 3,
+      "start": 137.84,
+      "end": 149.79,
+      "text": "What at first seemed rustic plainness, now appears refined simplicity. What seemed forward assurance, now strikes me as the result of courageous innocence and conscious virtue."
+    },
+    {
+      "role": 1,
+      "start": 149.79,
+      "end": 152.58,
+      "text": "What can it mean? He amazes me!"
+    },
+    {
+      "role": 4,
+      "start": 152.58,
+      "end": 155.8,
+      "text": "I told you how it would be. Hush!"
+    },
+    {
+      "role": 3,
+      "start": 155.8,
+      "end": 164.38,
+      "text": "I am now determined to stay, madam; and I have too good an opinion of my father’s discernment, when he sees you, to doubt his approbation."
+    },
+    {
+      "role": 2,
+      "start": 164.38,
+      "end": 173.02,
+      "text": "No, Mr. Marlow, I will not, cannot detain you. Do you think I could suffer a connexion in which there is the smallest room for repentance?"
+    },
+    {
+      "role": 2,
+      "start": 173.02,
+      "end": 183.63,
+      "text": "Do you think I would take the mean advantage of a transient passion, to load you with confusion? Do you think I could ever relish that happiness which was acquired by lessening yours?"
+    },
+    {
+      "role": 3,
+      "start": 183.63,
+      "end": 193.21,
+      "text": "By all that’s good, I can have no happiness but what’s in your power to grant me! Nor shall I ever feel repentance but in not having seen your merits before."
+    },
+    {
+      "role": 3,
+      "start": 193.21,
+      "end": 203.32,
+      "text": "I will stay even contrary to your wishes; and though you should persist to shun me, I will make my respectful assiduities atone for the levity of my past conduct."
+    },
+    {
+      "role": 2,
+      "start": 203.32,
+      "end": 212.38,
+      "text": "Sir, I must entreat you’ll desist. As our acquaintance began, so let it end, in indifference. I might have given an hour or two to levity;"
+    },
+    {
+      "role": 2,
+      "start": 212.38,
+      "end": 226.3,
+      "text": "but seriously, Mr. Marlow, do you think I could ever submit to a connexion where I must appear mercenary, and you imprudent? Do you think I could ever catch at the confident addresses of a secure admirer?"
+    },
+    {
+      "role": 0,
+      "start": 226.3,
+      "end": 227.32,
+      "text": "Kneeling."
+    },
+    {
+      "role": 3,
+      "start": 227.32,
+      "end": 238.09,
+      "text": "Does this look like security? Does this look like confidence? No, madam, every moment that shows me your merit, only serves to increase my diffidence and confusion. Here let me continue—"
+    },
+    {
+      "role": 1,
+      "start": 238.09,
+      "end": 248.51,
+      "text": "I can hold it no longer. Charles, Charles, how hast thou deceived me! Is this your indifference, your uninteresting conversation?"
+    },
+    {
+      "role": 4,
+      "start": 248.51,
+      "end": 254.77,
+      "text": "Your cold contempt; your formal interview! What have you to say now?"
+    },
+    {
+      "role": 3,
+      "start": 254.77,
+      "end": 258.11,
+      "text": "That I’m all amazement! What can it mean?"
+    },
+    {
+      "role": 4,
+      "start": 258.11,
+      "end": 270.18,
+      "text": "It means that you can say and unsay things at pleasure: that you can address a lady in private, and deny it in public: that you have one story for us, and another for my daughter."
+    },
+    {
+      "role": 3,
+      "start": 270.18,
+      "end": 273.11,
+      "text": "Daughter!—This lady your daughter?"
+    },
+    {
+      "role": 4,
+      "start": 273.11,
+      "end": 278.74,
+      "text": "Yes, sir, my only daughter; my Kate; whose else should she be?"
+    },
+    {
+      "role": 3,
+      "start": 278.74,
+      "end": 280.84,
+      "text": "Oh, the devil!"
+    },
+    {
+      "role": 2,
+      "start": 280.84,
+      "end": 286.19,
+      "text": "Yes, sir, that very identical tall squinting lady you were pleased to take me for;"
+    },
+    {
+      "role": 0,
+      "start": 286.19,
+      "end": 287.27,
+      "text": "Courtseying."
+    },
+    {
+      "role": 2,
+      "start": 287.27,
+      "end": 297.36,
+      "text": "she that you addressed as the mild, modest, sentimental man of gravity, and the bold, forward, agreeable Rattle of the Ladies’ Club. Ha! ha! ha!"
+    },
+    {
+      "role": 3,
+      "start": 297.36,
+      "end": 299.99,
+      "text": "Zounds! there’s no bearing this; it’s worse than death!"
+    },
+    {
+      "role": 2,
+      "start": 299.99,
+      "end": 303.59,
+      "text": "In which of your characters, sir, will you give us leave to address you?"
+    },
+    {
+      "role": 2,
+      "start": 303.59,
+      "end": 318.36,
+      "text": "As the faltering gentleman, with looks on the ground, that speaks just to be heard, and hates hypocrisy; or the loud confident creature, that keeps it up with Mrs. Mantrap, and old Miss Biddy Buckskin, till three in the morning? Ha! ha! ha!"
+    },
+    {
+      "role": 3,
+      "start": 318.36,
+      "end": 325.44,
+      "text": "O, curse on my noisy head. I never attempted to be impudent yet, that I was not taken down. I must be gone."
+    },
+    {
+      "role": 4,
+      "start": 325.44,
+      "end": 344.14,
+      "text": "By the hand of my body, but you shall not. I see it was all a mistake, and I am rejoiced to find it. You shall not, sir, I tell you. I know she’ll forgive you. Won’t you forgive him, Kate? We’ll all forgive you. Take courage, man."
+    },
+    {
+      "role": 0,
+      "start": 344.14,
+      "end": 347.77,
+      "text": "They retire, she tormenting him, to the back scene."
+    },
+    {
+      "role": 0,
+      "start": 347.77,
+      "end": 350.49,
+      "text": "Enter Mrs. Hardcastle and Tony."
+    },
+    {
+      "role": 5,
+      "start": 350.49,
+      "end": 356.25,
+      "text": "So, so, they’re gone off. Let them go, I care not."
+    },
+    {
+      "role": 4,
+      "start": 356.25,
+      "end": 357.8,
+      "text": "Who gone?"
+    },
+    {
+      "role": 5,
+      "start": 357.8,
+      "end": 367.38,
+      "text": "My dutiful niece and her gentleman, Mr. Hastings, from town. He who came down with our modest visitor here."
+    },
+    {
+      "role": 1,
+      "start": 367.38,
+      "end": 375.34,
+      "text": "Who, my honest George Hastings? As worthy a fellow as lives, and the girl could not have made a more prudent choice."
+    },
+    {
+      "role": 4,
+      "start": 375.34,
+      "end": 380.11,
+      "text": "Then, by the hand of my body, I’m proud of the connexion."
+    },
+    {
+      "role": 5,
+      "start": 380.11,
+      "end": 389.86,
+      "text": "Well, if he has taken away the lady, he has not taken her fortune; that remains in this family to console us for her loss."
+    },
+    {
+      "role": 4,
+      "start": 389.86,
+      "end": 393.95,
+      "text": "Sure, Dorothy, you would not be so mercenary?"
+    },
+    {
+      "role": 5,
+      "start": 393.95,
+      "end": 397.23,
+      "text": "Ay, that’s my affair, not yours."
+    },
+    {
+      "role": 4,
+      "start": 397.23,
+      "end": 405.3,
+      "text": "But you know if your son, when of age, refuses to marry his cousin, her whole fortune is then at her own disposal."
+    },
+    {
+      "role": 5,
+      "start": 405.3,
+      "end": 412.47,
+      "text": "Ay, but he’s not of age, and she has not thought proper to wait for his refusal."
+    },
+    {
+      "role": 0,
+      "start": 412.47,
+      "end": 415.16,
+      "text": "Enter Hastings and Miss Neville."
+    },
+    {
+      "role": 0,
+      "start": 415.16,
+      "end": 416.54,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 416.54,
+      "end": 422.8,
+      "text": "What, returned so soon! I begin not to like it."
+    },
+    {
+      "role": 0,
+      "start": 422.8,
+      "end": 424.42,
+      "text": "To Hardcastle."
+    },
+    {
+      "role": 6,
+      "start": 424.42,
+      "end": 439.53,
+      "text": "For my late attempt to fly off with your niece let my present confusion be my punishment. We are now come back, to appeal from your justice to your humanity. By her father’s consent, I first paid her my addresses, and our passions were first founded in duty."
+    },
+    {
+      "role": 7,
+      "start": 439.53,
+      "end": 457.38,
+      "text": "Since his death, I have been obliged to stoop to dissimulation to avoid oppression. In an hour of levity, I was ready to give up my fortune to secure my choice. But I am now recovered from the delusion, and hope from your tenderness what is denied me from a nearer connexion."
+    },
+    {
+      "role": 5,
+      "start": 457.38,
+      "end": 462.38,
+      "text": "Pshaw, pshaw! this is all but the whining end of a modern novel."
+    },
+    {
+      "role": 4,
+      "start": 462.38,
+      "end": 474.69,
+      "text": "Be it what it will, I’m glad they’re come back to reclaim their due. Come hither, Tony, boy. Do you refuse this lady’s hand whom I now offer you?"
+    },
+    {
+      "role": 8,
+      "start": 474.69,
+      "end": 480.35,
+      "text": "What signifies my refusing? You know I can’t refuse her till I’m of age, father."
+    },
+    {
+      "role": 4,
+      "start": 480.35,
+      "end": 498.19,
+      "text": "While I thought concealing your age, boy, was likely to conduce to your improvement, I concurred with your mother’s desire to keep it secret. But since I find she turns it to a wrong use, I must now declare you have been of age these three months."
+    },
+    {
+      "role": 8,
+      "start": 498.19,
+      "end": 501.11,
+      "text": "Of age! Am I of age, father?"
+    },
+    {
+      "role": 4,
+      "start": 501.11,
+      "end": 503.19,
+      "text": "Above three months."
+    },
+    {
+      "role": 8,
+      "start": 503.19,
+      "end": 506.32,
+      "text": "Then you’ll see the first use I’ll make of my liberty."
+    },
+    {
+      "role": 0,
+      "start": 506.32,
+      "end": 508.54,
+      "text": "Taking Miss Neville’s hand."
+    },
+    {
+      "role": 8,
+      "start": 508.54,
+      "end": 526.67,
+      "text": "Witness all men by these presents, that I, Anthony Lumpkin, Esquire, of BLANK place, refuse you, Constantia Neville, spinster, of no place at all, for my true and lawful wife. So Constance Neville may marry whom she pleases, and Tony Lumpkin is his own man again."
+    },
+    {
+      "role": 1,
+      "start": 526.67,
+      "end": 528.2,
+      "text": "O brave ’squire!"
+    },
+    {
+      "role": 6,
+      "start": 528.2,
+      "end": 529.65,
+      "text": "My worthy friend!"
+    },
+    {
+      "role": 5,
+      "start": 529.65,
+      "end": 532.71,
+      "text": "My undutiful offspring!"
+    },
+    {
+      "role": 3,
+      "start": 532.71,
+      "end": 545.52,
+      "text": "Joy, my dear George! I give you joy sincerely. And could I prevail upon my little tyrant here to be less arbitrary, I should be the happiest man alive, if you would return me the favour."
+    },
+    {
+      "role": 0,
+      "start": 545.52,
+      "end": 547.32,
+      "text": "To Miss Hardcastle."
+    },
+    {
+      "role": 6,
+      "start": 547.32,
+      "end": 556.65,
+      "text": "Come, madam, you are now driven to the very last scene of all your contrivances. I know you like him, I’m sure he loves you, and you must and shall have him."
+    },
+    {
+      "role": 0,
+      "start": 556.65,
+      "end": 558.31,
+      "text": "Joining their hands."
+    },
+    {
+      "role": 4,
+      "start": 558.31,
+      "end": 572.19,
+      "text": "And I say so too. And, Mr. Marlow, if she makes as good a wife as she has a daughter, I don’t believe you’ll ever repent your bargain. So now to supper."
+    },
+    {
+      "role": 4,
+      "start": 572.19,
+      "end": 590.75,
+      "text": "To-morrow we shall gather all the poor of the parish about us, and the mistakes of the night shall be crowned with a merry morning. So, boy, take her; and as you have been mistaken in the mistress, my wish is, that you may never be mistaken in the wife."
+    },
+    {
+      "role": 0,
+      "start": 590.75,
+      "end": 592.67,
+      "text": "Exeunt Omnes."
+    },
+    {
+      "role": 0,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "Epilogue spoken by Miss Hardcastle."
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "WELL, having stoop’d to conquer with success, And gain’d a husband without aid from dress, Still, as a Bar-maid, I could wish it too, As I have conquer’d him, to conquer you: And let me say, for all your resolution, That pretty Bar-maids have done execution."
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "Our life is all a play, compos’d to please, ‘We have our exits and our entrances.’ The First Act shows the simple country maid, Harmless and young, of ev’ry thing afraid; Blushes when hir’d, and, with unmeaning action, ‘I hopes as how to give you satisfaction.’"
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "Her Second Act displays a livelier scene— Th’ unblushing Bar-maid of a country inn, Who whisks about the house, at market caters, Talks loud, coquets the guests, and scolds the waiters."
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "Next the scene shifts to town, and there she soars, The chop-house toast of ogling connoisseurs. On ’Squires and Cits she there displays her arts, And on the gridiron broils her lovers’ hearts: And as she smiles, her triumphs to complete, Even Common-Councilmen forget to eat."
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "The Fourth Act shows her wedded to the ’Squire, And Madam now begins to hold it higher; Pretends to taste, at Operas cries caro, And quits her Nancy Dawson, for Che faro, Doats upon dancing, and in all her pride, Swims round the room, the Heinel of Cheapside;"
+    },
+    {
+      "role": 2,
+      "start": 592.67,
+      "end": 592.67,
+      "text": "Ogles and leers with artificial skill, ’Till having lost in age the power to kill, She sits all night at cards, and ogles at spadille. Such, through our lives, the eventful history— The Fifth and Last Act still remains for me. The Bar-maid now for your protection prays. Turns Female Barrister, and pleads for Bayes."
+    }
+  ]
+}

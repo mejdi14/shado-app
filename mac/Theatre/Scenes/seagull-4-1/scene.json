@@ -1,0 +1,2475 @@
+{
+  "id": "seagull-4-1",
+  "title": "Treplev’s writing room, two years later",
+  "play": "The Seagull",
+  "author": "Anton Chekhov",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Masha",
+    "Medviedenko",
+    "Paulina",
+    "Dorn",
+    "Sorin",
+    "Treplev",
+    "Shamraeff",
+    "Arkadina",
+    "Trigorin",
+    "Nina"
+  ],
+  "readers": [
+    "Hannah Dowell",
+    "Philippa",
+    "Ernst Pattynama",
+    "TriciaG",
+    "Robert Steiner",
+    "Glenn Simonsen",
+    "mb",
+    "John Eddings",
+    "Ruth Golding",
+    "Derrick George",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/seagull_0903_librivox/theseagull_4_chekhov_64kb.mp3",
+  "sourceRange": "00:00:17.82–00:34:34.75",
+  "textURL": "https://www.gutenberg.org/ebooks/1754",
+  "duration": 2056.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.67,
+      "text": "A sitting-room in Sorin’s house, which has been converted into a writing-room for Treplev. To the right and left are doors leading into inner rooms, and in the centre is a glass door opening onto a terrace."
+    },
+    {
+      "role": 0,
+      "start": 12.67,
+      "end": 29.16,
+      "text": "Besides the usual furniture of a sitting-room there is a writing-desk in the right-hand corner of the room. There is a Turkish divan near the door on the left, and shelves full of books stand against the walls. Books are lying scattered about on the windowsills and chairs."
+    },
+    {
+      "role": 0,
+      "start": 29.16,
+      "end": 44.2,
+      "text": "It is evening. The room is dimly lighted by a shaded lamp on a table. The wind moans in the tree tops and whistles down the chimney. The watchman in the garden is heard sounding his rattle. Medviedenko and Masha come in."
+    },
+    {
+      "role": 0,
+      "start": 44.2,
+      "end": 44.2,
+      "text": "Calling Treplev."
+    },
+    {
+      "role": 1,
+      "start": 44.2,
+      "end": 46.77,
+      "text": "Mr. Constantine, where are you?"
+    },
+    {
+      "role": 0,
+      "start": 46.77,
+      "end": 48.18,
+      "text": "Looking about her."
+    },
+    {
+      "role": 1,
+      "start": 48.18,
+      "end": 55.4,
+      "text": "There is no one here. His old uncle is forever asking for Constantine, and can’t live without him for an instant."
+    },
+    {
+      "role": 2,
+      "start": 55.4,
+      "end": 57.77,
+      "text": "He dreads being left alone."
+    },
+    {
+      "role": 0,
+      "start": 57.77,
+      "end": 59.96,
+      "text": "Listening to the wind."
+    },
+    {
+      "role": 2,
+      "start": 59.96,
+      "end": 65.12,
+      "text": "This is a wild night. We have had this storm for two days."
+    },
+    {
+      "role": 0,
+      "start": 65.12,
+      "end": 66.95,
+      "text": "Turning up the lamp."
+    },
+    {
+      "role": 1,
+      "start": 66.95,
+      "end": 69.6,
+      "text": "The waves on the lake are enormous."
+    },
+    {
+      "role": 2,
+      "start": 69.6,
+      "end": 87.83,
+      "text": "It is very dark in the garden. Do you know, I think that old theatre ought to be knocked down. It is still standing there, naked and hideous as a skeleton, with the curtain flapping in the wind. I thought I heard a voice weeping in it as I passed there last night."
+    },
+    {
+      "role": 1,
+      "start": 87.83,
+      "end": 90.65,
+      "text": "What an idea!"
+    },
+    {
+      "role": 0,
+      "start": 90.65,
+      "end": 90.65,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 90.65,
+      "end": 93.4,
+      "text": "Come home with me, Masha."
+    },
+    {
+      "role": 0,
+      "start": 93.4,
+      "end": 95.1,
+      "text": "Shaking her head."
+    },
+    {
+      "role": 1,
+      "start": 95.1,
+      "end": 96.94,
+      "text": "I shall spend the night here."
+    },
+    {
+      "role": 0,
+      "start": 96.94,
+      "end": 96.94,
+      "text": "Imploringly."
+    },
+    {
+      "role": 2,
+      "start": 96.94,
+      "end": 100.82,
+      "text": "Do come, Masha. The baby must be hungry."
+    },
+    {
+      "role": 1,
+      "start": 100.82,
+      "end": 104.54,
+      "text": "Nonsense, Matriona will feed it."
+    },
+    {
+      "role": 0,
+      "start": 104.54,
+      "end": 104.54,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 104.54,
+      "end": 108.73,
+      "text": "It is a pity to leave him three nights without his mother."
+    },
+    {
+      "role": 1,
+      "start": 108.73,
+      "end": 118.56,
+      "text": "You are getting too tiresome. You used sometimes to talk of other things besides home and the baby, home and the baby. That is all I ever hear from you now."
+    },
+    {
+      "role": 2,
+      "start": 118.56,
+      "end": 120.1,
+      "text": "Come home, Masha."
+    },
+    {
+      "role": 1,
+      "start": 120.1,
+      "end": 121.99,
+      "text": "You can go home if you want to."
+    },
+    {
+      "role": 2,
+      "start": 121.99,
+      "end": 124.09,
+      "text": "Your father won’t give me a horse."
+    },
+    {
+      "role": 1,
+      "start": 124.09,
+      "end": 125.99,
+      "text": "Yes, he will; ask him."
+    },
+    {
+      "role": 2,
+      "start": 125.99,
+      "end": 130.83,
+      "text": "I think I shall. Are you coming home to-morrow?"
+    },
+    {
+      "role": 1,
+      "start": 130.83,
+      "end": 135.49,
+      "text": "Yes, yes, to-morrow."
+    },
+    {
+      "role": 0,
+      "start": 135.49,
+      "end": 149.71,
+      "text": "She takes snuff. Treplev and Paulina come in. Treplev is carrying some pillows and a blanket, and Paulina is carrying sheets and pillow cases. They lay them on the divan, and Treplev goes and sits down at his desk."
+    },
+    {
+      "role": 1,
+      "start": 149.71,
+      "end": 151.57,
+      "text": "Who is that for, mother?"
+    },
+    {
+      "role": 3,
+      "start": 151.57,
+      "end": 155.63,
+      "text": "Mr. Sorin asked to sleep in Constantine’s room to-night."
+    },
+    {
+      "role": 1,
+      "start": 155.63,
+      "end": 157.47,
+      "text": "Let me make the bed."
+    },
+    {
+      "role": 0,
+      "start": 157.47,
+      "end": 163.93,
+      "text": "She makes the bed. Paulina goes up to the desk and looks at the manuscripts lying on it."
+    },
+    {
+      "role": 0,
+      "start": 163.93,
+      "end": 163.93,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 163.93,
+      "end": 168.23,
+      "text": "Well, I am going. Good-bye, Masha."
+    },
+    {
+      "role": 0,
+      "start": 168.23,
+      "end": 170.29,
+      "text": "He kisses his wife’s hand."
+    },
+    {
+      "role": 2,
+      "start": 170.29,
+      "end": 171.4,
+      "text": "Good-bye, mother."
+    },
+    {
+      "role": 0,
+      "start": 171.4,
+      "end": 174.04,
+      "text": "He tries to kiss his mother-in-law’s hand."
+    },
+    {
+      "role": 0,
+      "start": 174.04,
+      "end": 174.04,
+      "text": "Crossly."
+    },
+    {
+      "role": 3,
+      "start": 174.04,
+      "end": 176.06,
+      "text": "Be off, in God’s name!"
+    },
+    {
+      "role": 0,
+      "start": 176.06,
+      "end": 181.25,
+      "text": "Treplev shakes hands with him in silence, and Medviedenko goes out."
+    },
+    {
+      "role": 0,
+      "start": 181.25,
+      "end": 181.25,
+      "text": "Looking at the manuscripts."
+    },
+    {
+      "role": 3,
+      "start": 181.25,
+      "end": 189.45,
+      "text": "No one ever dreamed, Constantine, that you would one day turn into a real author. The magazines pay you well for your stories."
+    },
+    {
+      "role": 0,
+      "start": 189.45,
+      "end": 191.5,
+      "text": "She strokes his hair."
+    },
+    {
+      "role": 3,
+      "start": 191.5,
+      "end": 198.3,
+      "text": "You have grown handsome, too. Dear, kind Constantine, be a little nicer to my Masha."
+    },
+    {
+      "role": 0,
+      "start": 198.3,
+      "end": 199.94,
+      "text": "Still making the bed."
+    },
+    {
+      "role": 1,
+      "start": 199.94,
+      "end": 202.08,
+      "text": "Leave him alone, mother."
+    },
+    {
+      "role": 3,
+      "start": 202.08,
+      "end": 204.41,
+      "text": "She is a sweet child."
+    },
+    {
+      "role": 0,
+      "start": 204.41,
+      "end": 204.41,
+      "text": "A pause."
+    },
+    {
+      "role": 3,
+      "start": 204.41,
+      "end": 209.83,
+      "text": "A woman, Constantine, asks only for kind looks. I know that from experience."
+    },
+    {
+      "role": 0,
+      "start": 209.83,
+      "end": 213.86,
+      "text": "Treplev gets up from his desk and goes out without a word."
+    },
+    {
+      "role": 1,
+      "start": 213.86,
+      "end": 217.6,
+      "text": "There now! You have vexed him. I told you not to bother him."
+    },
+    {
+      "role": 3,
+      "start": 217.6,
+      "end": 219.7,
+      "text": "I am sorry for you, Masha."
+    },
+    {
+      "role": 1,
+      "start": 219.7,
+      "end": 221.82,
+      "text": "Much I need your pity!"
+    },
+    {
+      "role": 3,
+      "start": 221.82,
+      "end": 225.74,
+      "text": "My heart aches for you. I see how things are, and understand."
+    },
+    {
+      "role": 1,
+      "start": 225.74,
+      "end": 237.79,
+      "text": "You see what doesn’t exist. Hopeless love is only found in novels. It is a trifle; all one has to do is to keep a tight rein on oneself, and keep one’s head clear."
+    },
+    {
+      "role": 1,
+      "start": 237.79,
+      "end": 252.7,
+      "text": "Love must be plucked out the moment it springs up in the heart. My husband has been promised a school in another district, and when we have once left this place I shall forget it all. I shall tear my passion out by the roots."
+    },
+    {
+      "role": 0,
+      "start": 252.7,
+      "end": 256.92,
+      "text": "The notes of a melancholy waltz are heard in the distance."
+    },
+    {
+      "role": 3,
+      "start": 256.92,
+      "end": 260.87,
+      "text": "Constantine is playing. That means he is sad."
+    },
+    {
+      "role": 0,
+      "start": 260.87,
+      "end": 264.4,
+      "text": "Masha silently waltzes a few turns to the music."
+    },
+    {
+      "role": 1,
+      "start": 264.4,
+      "end": 277.15,
+      "text": "The great thing, mother, is not to have him continually in sight. If my Simon could only get his remove I should forget it all in a month or two. It is a trifle."
+    },
+    {
+      "role": 0,
+      "start": 277.15,
+      "end": 283.72,
+      "text": "Dorn and Medviedenko come in through the door on the left, wheeling Sorin in an arm-chair."
+    },
+    {
+      "role": 2,
+      "start": 283.72,
+      "end": 289.07,
+      "text": "I have six mouths to feed now, and flour is at seventy kopecks."
+    },
+    {
+      "role": 4,
+      "start": 289.07,
+      "end": 291.3,
+      "text": "A hard riddle to solve!"
+    },
+    {
+      "role": 2,
+      "start": 291.3,
+      "end": 298.25,
+      "text": "It is easy for you to make light of it. You are rich enough to scatter money to your chickens, if you wanted to."
+    },
+    {
+      "role": 4,
+      "start": 298.25,
+      "end": 299.93,
+      "text": "You think I am rich?"
+    },
+    {
+      "role": 4,
+      "start": 299.93,
+      "end": 317.9,
+      "text": "My friend, after practising for thirty years, during which I could not call my soul my own for one minute of the night or day, I succeeded at last in scraping together one thousand roubles, all of which went, not long ago, in a trip which I took abroad. I haven’t a penny."
+    },
+    {
+      "role": 0,
+      "start": 317.9,
+      "end": 319.65,
+      "text": "To her husband."
+    },
+    {
+      "role": 1,
+      "start": 319.65,
+      "end": 321.56,
+      "text": "So you didn’t go home after all?"
+    },
+    {
+      "role": 0,
+      "start": 321.56,
+      "end": 321.56,
+      "text": "Apologetically."
+    },
+    {
+      "role": 2,
+      "start": 321.56,
+      "end": 324.48,
+      "text": "How can I go home when they won’t give me a horse?"
+    },
+    {
+      "role": 0,
+      "start": 324.48,
+      "end": 324.48,
+      "text": "Under her breath, with bitter anger."
+    },
+    {
+      "role": 1,
+      "start": 324.48,
+      "end": 327.41,
+      "text": "Would I might never see your face again!"
+    },
+    {
+      "role": 0,
+      "start": 327.41,
+      "end": 339.08,
+      "text": "Sorin in his chair is wheeled to the left-hand side of the room. Paulina, Masha, and Dorn sit down beside him. Medviedenko stands sadly aside."
+    },
+    {
+      "role": 4,
+      "start": 339.08,
+      "end": 344.18,
+      "text": "What a lot of changes you have made here! You have turned this sitting-room into a library."
+    },
+    {
+      "role": 1,
+      "start": 344.18,
+      "end": 351.4,
+      "text": "Constantine likes to work in this room, because from it he can step out into the garden to meditate whenever he feels like it."
+    },
+    {
+      "role": 0,
+      "start": 351.4,
+      "end": 353.75,
+      "text": "The watchman’s rattle is heard."
+    },
+    {
+      "role": 5,
+      "start": 353.75,
+      "end": 355.76,
+      "text": "Where is my sister?"
+    },
+    {
+      "role": 4,
+      "start": 355.76,
+      "end": 360.68,
+      "text": "She has gone to the station to meet Trigorin. She will soon be back."
+    },
+    {
+      "role": 5,
+      "start": 360.68,
+      "end": 365.41,
+      "text": "I must be dangerously ill if you had to send for my sister."
+    },
+    {
+      "role": 0,
+      "start": 365.41,
+      "end": 365.41,
+      "text": "He falls silent for a moment."
+    },
+    {
+      "role": 5,
+      "start": 365.41,
+      "end": 374.59,
+      "text": "A nice business this is! Here I am dangerously ill, and you won’t even give me any medicine."
+    },
+    {
+      "role": 4,
+      "start": 374.59,
+      "end": 380.41,
+      "text": "What shall I prescribe for you? Camomile tea? Soda? Quinine?"
+    },
+    {
+      "role": 5,
+      "start": 380.41,
+      "end": 383.89,
+      "text": "Don’t inflict any of your discussions on me again."
+    },
+    {
+      "role": 0,
+      "start": 383.89,
+      "end": 385.88,
+      "text": "He nods toward the sofa."
+    },
+    {
+      "role": 5,
+      "start": 385.88,
+      "end": 387.54,
+      "text": "Is that bed for me?"
+    },
+    {
+      "role": 3,
+      "start": 387.54,
+      "end": 389.34,
+      "text": "Yes, for you, sir."
+    },
+    {
+      "role": 5,
+      "start": 389.34,
+      "end": 391.06,
+      "text": "Thank you."
+    },
+    {
+      "role": 0,
+      "start": 391.06,
+      "end": 391.06,
+      "text": "Sings."
+    },
+    {
+      "role": 4,
+      "start": 391.06,
+      "end": 396.7,
+      "text": "“The moon swims in the sky to-night.”"
+    },
+    {
+      "role": 5,
+      "start": 396.7,
+      "end": 414.92,
+      "text": "I am going to give Constantine an idea for a story. It shall be called “The Man Who Wished—L’Homme qui a voulu.” When I was young, I wished to become an author; I failed. I wished to be an orator; I speak abominably,"
+    },
+    {
+      "role": 0,
+      "start": 414.92,
+      "end": 414.92,
+      "text": "Exciting himself."
+    },
+    {
+      "role": 5,
+      "start": 414.92,
+      "end": 430.67,
+      "text": "with my eternal “and all, and all,” dragging each sentence on and on until I sometimes break out into a sweat all over. I wished to marry, and I didn’t; I wished to live in the city, and here I am ending my days in the country, and all."
+    },
+    {
+      "role": 4,
+      "start": 430.67,
+      "end": 435.63,
+      "text": "You wished to become State Councillor, and—you are one!"
+    },
+    {
+      "role": 0,
+      "start": 435.63,
+      "end": 435.63,
+      "text": "Laughing."
+    },
+    {
+      "role": 5,
+      "start": 435.63,
+      "end": 439.68,
+      "text": "I didn’t try for that, it came of its own accord."
+    },
+    {
+      "role": 4,
+      "start": 439.68,
+      "end": 444.78,
+      "text": "Come, you must admit that it is petty to cavil at life at sixty-two years of age."
+    },
+    {
+      "role": 5,
+      "start": 444.78,
+      "end": 448.47,
+      "text": "You are pig-headed! Can’t you see I want to live?"
+    },
+    {
+      "role": 4,
+      "start": 448.47,
+      "end": 453.61,
+      "text": "That is futile. Nature has commanded that every life shall come to an end."
+    },
+    {
+      "role": 5,
+      "start": 453.61,
+      "end": 464.17,
+      "text": "You speak like a man who is satiated with life. Your thirst for it is quenched, and so you are calm and indifferent, but even you dread death."
+    },
+    {
+      "role": 4,
+      "start": 464.17,
+      "end": 469.08,
+      "text": "The fear of death is an animal passion which must be overcome."
+    },
+    {
+      "role": 4,
+      "start": 469.08,
+      "end": 486.37,
+      "text": "Only those who believe in a future life and tremble for sins committed, can logically fear death; but you, for one thing, don’t believe in a future life, and for another, you haven’t committed any sins. You have served as a Councillor for twenty-five years, that is all."
+    },
+    {
+      "role": 0,
+      "start": 486.37,
+      "end": 486.37,
+      "text": "Laughing."
+    },
+    {
+      "role": 5,
+      "start": 486.37,
+      "end": 489.23,
+      "text": "Twenty-eight years!"
+    },
+    {
+      "role": 0,
+      "start": 489.23,
+      "end": 499.19,
+      "text": "Treplev comes in and sits down on a stool at Sorin’s feet. Masha fixes her eyes on his face and never once tears them away."
+    },
+    {
+      "role": 4,
+      "start": 499.19,
+      "end": 501.99,
+      "text": "We are keeping Constantine from his work."
+    },
+    {
+      "role": 6,
+      "start": 501.99,
+      "end": 503.9,
+      "text": "No matter."
+    },
+    {
+      "role": 0,
+      "start": 503.9,
+      "end": 503.9,
+      "text": "A pause."
+    },
+    {
+      "role": 2,
+      "start": 503.9,
+      "end": 510.9,
+      "text": "Of all the cities you visited when you were abroad, Doctor, which one did you like the best?"
+    },
+    {
+      "role": 4,
+      "start": 510.9,
+      "end": 512.44,
+      "text": "Genoa."
+    },
+    {
+      "role": 6,
+      "start": 512.44,
+      "end": 514.22,
+      "text": "Why Genoa?"
+    },
+    {
+      "role": 4,
+      "start": 514.22,
+      "end": 527.17,
+      "text": "Because there is such a splendid crowd in its streets. When you leave the hotel in the evening, and throw yourself into the heart of that throng, and move with it without aim or object, swept along, hither and thither,"
+    },
+    {
+      "role": 4,
+      "start": 527.17,
+      "end": 540.79,
+      "text": "their life seems to be yours, their soul flows into you, and you begin to believe at last in a great world spirit, like the one in your play that Nina Zarietchnaya acted. By the way, where is Nina now? Is she well?"
+    },
+    {
+      "role": 6,
+      "start": 540.79,
+      "end": 542.43,
+      "text": "I believe so."
+    },
+    {
+      "role": 4,
+      "start": 542.43,
+      "end": 546.82,
+      "text": "I hear she has led rather a strange life; what happened?"
+    },
+    {
+      "role": 6,
+      "start": 546.82,
+      "end": 549.75,
+      "text": "It is a long story, Doctor."
+    },
+    {
+      "role": 4,
+      "start": 549.75,
+      "end": 552.07,
+      "text": "Tell it shortly."
+    },
+    {
+      "role": 0,
+      "start": 552.07,
+      "end": 552.07,
+      "text": "A pause."
+    },
+    {
+      "role": 6,
+      "start": 552.07,
+      "end": 557.61,
+      "text": "She ran away from home and joined Trigorin; you know that?"
+    },
+    {
+      "role": 4,
+      "start": 557.61,
+      "end": 558.97,
+      "text": "Yes."
+    },
+    {
+      "role": 6,
+      "start": 558.97,
+      "end": 569.07,
+      "text": "She had a child that died. Trigorin soon tired of her and returned to his former ties, as might have been expected."
+    },
+    {
+      "role": 6,
+      "start": 569.07,
+      "end": 583.8,
+      "text": "He had never broken them, indeed, but out of weakness of character had always vacillated between the two. As far as I can make out from what I have heard, Nina’s domestic life has not been altogether a success."
+    },
+    {
+      "role": 4,
+      "start": 583.8,
+      "end": 585.68,
+      "text": "What about her acting?"
+    },
+    {
+      "role": 6,
+      "start": 585.68,
+      "end": 596.85,
+      "text": "I believe she made an even worse failure of that. She made her debut on the stage of the Summer Theatre in Moscow, and afterward made a tour of the country towns."
+    },
+    {
+      "role": 6,
+      "start": 596.85,
+      "end": 617.3,
+      "text": "At that time I never let her out of my sight, and wherever she went I followed. She always attempted great and difficult parts, but her delivery was harsh and monotonous, and her gestures heavy and crude. She shrieked and died well at times, but those were but moments."
+    },
+    {
+      "role": 4,
+      "start": 617.3,
+      "end": 619.76,
+      "text": "Then she really has a talent for acting?"
+    },
+    {
+      "role": 6,
+      "start": 619.76,
+      "end": 636.05,
+      "text": "I never could make out. I believe she has. I saw her, but she refused to see me, and her servant would never admit me to her rooms. I appreciated her feelings, and did not insist upon a meeting."
+    },
+    {
+      "role": 0,
+      "start": 636.05,
+      "end": 636.05,
+      "text": "A pause."
+    },
+    {
+      "role": 6,
+      "start": 636.05,
+      "end": 657.7,
+      "text": "What more can I tell you? She sometimes writes to me now that I have come home, such clever, sympathetic letters, full of warm feeling. She never complains, but I can tell that she is profoundly unhappy; not a line but speaks to me of an aching, breaking nerve."
+    },
+    {
+      "role": 6,
+      "start": 657.7,
+      "end": 674.66,
+      "text": "She has one strange fancy; she always signs herself “The Sea-gull.” The miller in “Rusalka” called himself “The Crow,” and so she repeats in all her letters that she is a sea-gull. She is here now."
+    },
+    {
+      "role": 4,
+      "start": 674.66,
+      "end": 676.68,
+      "text": "What do you mean by “here?”"
+    },
+    {
+      "role": 6,
+      "start": 676.68,
+      "end": 690.08,
+      "text": "In the village, at the inn. She has been there for five days. I should have gone to see her, but Masha here went, and she refuses to see any one. Some one told me she had been seen wandering in the fields a mile from here yesterday evening."
+    },
+    {
+      "role": 2,
+      "start": 690.08,
+      "end": 699.81,
+      "text": "Yes, I saw her. She was walking away from here in the direction of the village. I asked her why she had not been to see us. She said she would come."
+    },
+    {
+      "role": 6,
+      "start": 699.81,
+      "end": 701.8,
+      "text": "But she won’t."
+    },
+    {
+      "role": 0,
+      "start": 701.8,
+      "end": 701.8,
+      "text": "A pause."
+    },
+    {
+      "role": 6,
+      "start": 701.8,
+      "end": 708.89,
+      "text": "Her father and stepmother have disowned her. They have even put watchmen all around their estate to keep her away."
+    },
+    {
+      "role": 0,
+      "start": 708.89,
+      "end": 711.68,
+      "text": "He goes with the doctor toward the desk."
+    },
+    {
+      "role": 6,
+      "start": 711.68,
+      "end": 717.6,
+      "text": "How easy it is, Doctor, to be a philosopher on paper, and how difficult in real life!"
+    },
+    {
+      "role": 5,
+      "start": 717.6,
+      "end": 723.94,
+      "text": "She was a beautiful girl. Even the State Councillor himself was in love with her for a time."
+    },
+    {
+      "role": 4,
+      "start": 723.94,
+      "end": 726.16,
+      "text": "You old Lovelace, you!"
+    },
+    {
+      "role": 0,
+      "start": 726.16,
+      "end": 728.57,
+      "text": "Shamraeff’s laugh is heard."
+    },
+    {
+      "role": 3,
+      "start": 728.57,
+      "end": 731.01,
+      "text": "They are coming back from the station."
+    },
+    {
+      "role": 6,
+      "start": 731.01,
+      "end": 733.47,
+      "text": "Yes, I hear my mother’s voice."
+    },
+    {
+      "role": 0,
+      "start": 733.47,
+      "end": 738.12,
+      "text": "Arkadina and Trigorin come in, followed by Shamraeff."
+    },
+    {
+      "role": 7,
+      "start": 738.12,
+      "end": 750.61,
+      "text": "We all grow old and wither, my lady, while you alone, with your light dress, your gay spirits, and your grace, keep the secret of eternal youth."
+    },
+    {
+      "role": 8,
+      "start": 750.61,
+      "end": 755.66,
+      "text": "You are still trying to turn my head, you tiresome old man."
+    },
+    {
+      "role": 0,
+      "start": 755.66,
+      "end": 756.9,
+      "text": "To Sorin."
+    },
+    {
+      "role": 9,
+      "start": 756.9,
+      "end": 761.68,
+      "text": "How do you do, Peter? What, still ill? How silly of you!"
+    },
+    {
+      "role": 0,
+      "start": 761.68,
+      "end": 761.68,
+      "text": "With evident pleasure, as he catches sight of Masha."
+    },
+    {
+      "role": 9,
+      "start": 761.68,
+      "end": 764.87,
+      "text": "How are you, Miss Masha?"
+    },
+    {
+      "role": 1,
+      "start": 764.87,
+      "end": 766.85,
+      "text": "So you recognised me?"
+    },
+    {
+      "role": 0,
+      "start": 766.85,
+      "end": 768.58,
+      "text": "She shakes hands with him."
+    },
+    {
+      "role": 9,
+      "start": 768.58,
+      "end": 770.0,
+      "text": "Did you marry him?"
+    },
+    {
+      "role": 1,
+      "start": 770.0,
+      "end": 771.11,
+      "text": "Long ago."
+    },
+    {
+      "role": 9,
+      "start": 771.11,
+      "end": 772.49,
+      "text": "You are happy now?"
+    },
+    {
+      "role": 0,
+      "start": 772.49,
+      "end": 778.53,
+      "text": "He bows to Dorn and Medviedenko, and then goes hesitatingly toward Treplev."
+    },
+    {
+      "role": 9,
+      "start": 778.53,
+      "end": 784.37,
+      "text": "Your mother says you have forgotten the past and are no longer angry with me."
+    },
+    {
+      "role": 0,
+      "start": 784.37,
+      "end": 786.82,
+      "text": "Treplev gives him his hand."
+    },
+    {
+      "role": 0,
+      "start": 786.82,
+      "end": 787.94,
+      "text": "To her son."
+    },
+    {
+      "role": 8,
+      "start": 787.94,
+      "end": 792.68,
+      "text": "Here is a magazine that Boris has brought you with your latest story in it."
+    },
+    {
+      "role": 0,
+      "start": 792.68,
+      "end": 795.27,
+      "text": "To Trigorin, as he takes the magazine."
+    },
+    {
+      "role": 6,
+      "start": 795.27,
+      "end": 798.35,
+      "text": "Many thanks; you are very kind."
+    },
+    {
+      "role": 9,
+      "start": 798.35,
+      "end": 811.97,
+      "text": "Your admirers all send you their regards. Every one in Moscow and St. Petersburg is interested in you, and all ply me with questions about you. They ask me what you look like, how old you are, whether you are fair or dark."
+    },
+    {
+      "role": 9,
+      "start": 811.97,
+      "end": 821.64,
+      "text": "For some reason they all think that you are no longer young, and no one knows who you are, as you always write under an assumed name. You are as great a mystery as the Man in the Iron Mask."
+    },
+    {
+      "role": 6,
+      "start": 821.64,
+      "end": 823.61,
+      "text": "Do you expect to be here long?"
+    },
+    {
+      "role": 9,
+      "start": 823.61,
+      "end": 834.26,
+      "text": "No, I must go back to Moscow to-morrow. I am finishing another novel, and have promised something to a magazine besides. In fact, it is the same old business."
+    },
+    {
+      "role": 0,
+      "start": 834.26,
+      "end": 847.31,
+      "text": "During their conversation Arkadina and Paulina have put up a card-table in the centre of the room; Shamraeff lights the candles and arranges the chairs, then fetches a box of lotto from the cupboard."
+    },
+    {
+      "role": 9,
+      "start": 847.31,
+      "end": 859.27,
+      "text": "The weather has given me a rough welcome. The wind is frightful. If it goes down by morning I shall go fishing in the lake, and shall have a look at the garden and the spot—do you remember?—where your play was given."
+    },
+    {
+      "role": 9,
+      "start": 859.27,
+      "end": 863.58,
+      "text": "I remember the piece very well, but should like to see again where the scene was laid."
+    },
+    {
+      "role": 0,
+      "start": 863.58,
+      "end": 865.64,
+      "text": "To her father."
+    },
+    {
+      "role": 1,
+      "start": 865.64,
+      "end": 869.93,
+      "text": "Father, do please let my husband have a horse. He ought to go home."
+    },
+    {
+      "role": 0,
+      "start": 869.93,
+      "end": 869.93,
+      "text": "Angrily."
+    },
+    {
+      "role": 7,
+      "start": 869.93,
+      "end": 871.98,
+      "text": "A horse to go home with!"
+    },
+    {
+      "role": 0,
+      "start": 871.98,
+      "end": 871.98,
+      "text": "Sternly."
+    },
+    {
+      "role": 7,
+      "start": 871.98,
+      "end": 877.98,
+      "text": "You know the horses have just been to the station. I can’t send them out again."
+    },
+    {
+      "role": 1,
+      "start": 877.98,
+      "end": 880.47,
+      "text": "But there are other horses."
+    },
+    {
+      "role": 0,
+      "start": 880.47,
+      "end": 883.21,
+      "text": "Seeing that her father remains silent."
+    },
+    {
+      "role": 1,
+      "start": 883.21,
+      "end": 885.54,
+      "text": "You are impossible!"
+    },
+    {
+      "role": 2,
+      "start": 885.54,
+      "end": 887.74,
+      "text": "I shall go on foot, Masha."
+    },
+    {
+      "role": 0,
+      "start": 887.74,
+      "end": 887.74,
+      "text": "With a sigh."
+    },
+    {
+      "role": 3,
+      "start": 887.74,
+      "end": 889.9,
+      "text": "On foot in this weather?"
+    },
+    {
+      "role": 0,
+      "start": 889.9,
+      "end": 892.31,
+      "text": "She takes a seat at the card-table."
+    },
+    {
+      "role": 3,
+      "start": 892.31,
+      "end": 894.37,
+      "text": "Shall we begin?"
+    },
+    {
+      "role": 2,
+      "start": 894.37,
+      "end": 897.29,
+      "text": "It is only six miles. Good-bye."
+    },
+    {
+      "role": 0,
+      "start": 897.29,
+      "end": 899.56,
+      "text": "He kisses his wife’s hand;."
+    },
+    {
+      "role": 2,
+      "start": 899.56,
+      "end": 900.72,
+      "text": "Good-bye, mother."
+    },
+    {
+      "role": 0,
+      "start": 900.72,
+      "end": 903.9,
+      "text": "His mother-in-law gives him her hand unwillingly."
+    },
+    {
+      "role": 2,
+      "start": 903.9,
+      "end": 907.27,
+      "text": "I should not have troubled you all, but the baby—"
+    },
+    {
+      "role": 0,
+      "start": 907.27,
+      "end": 908.89,
+      "text": "He bows to every one."
+    },
+    {
+      "role": 2,
+      "start": 908.89,
+      "end": 909.8,
+      "text": "Good-bye."
+    },
+    {
+      "role": 0,
+      "start": 909.8,
+      "end": 912.93,
+      "text": "He goes out with an apologetic air."
+    },
+    {
+      "role": 7,
+      "start": 912.93,
+      "end": 916.77,
+      "text": "He will get there all right, he is not a major-general."
+    },
+    {
+      "role": 3,
+      "start": 916.77,
+      "end": 921.41,
+      "text": "Come, let us begin. Don’t let us waste time, we shall soon be called to supper."
+    },
+    {
+      "role": 0,
+      "start": 921.41,
+      "end": 926.27,
+      "text": "Shamraeff, Masha, and Dorn sit down at the card-table."
+    },
+    {
+      "role": 0,
+      "start": 926.27,
+      "end": 927.54,
+      "text": "To Trigorin."
+    },
+    {
+      "role": 8,
+      "start": 927.54,
+      "end": 942.68,
+      "text": "When the long autumn evenings descend on us we while away the time here by playing lotto. Look at this old set; we used it when our mother played with us as children. Don’t you want to take a hand in the game with us until supper time?"
+    },
+    {
+      "role": 0,
+      "start": 942.68,
+      "end": 945.41,
+      "text": "She and Trigorin sit down at the table."
+    },
+    {
+      "role": 8,
+      "start": 945.41,
+      "end": 949.95,
+      "text": "It is a monotonous game, but it is all right when one gets used to it."
+    },
+    {
+      "role": 0,
+      "start": 949.95,
+      "end": 953.41,
+      "text": "She deals three cards to each of the players."
+    },
+    {
+      "role": 0,
+      "start": 953.41,
+      "end": 956.06,
+      "text": "Looking through the pages of the magazine."
+    },
+    {
+      "role": 6,
+      "start": 956.06,
+      "end": 959.74,
+      "text": "He has read his own story, and hasn’t even cut the pages of mine."
+    },
+    {
+      "role": 0,
+      "start": 959.74,
+      "end": 967.66,
+      "text": "He lays the magazine on his desk and goes toward the door on the right, stopping as he passes his mother to give her a kiss."
+    },
+    {
+      "role": 8,
+      "start": 967.66,
+      "end": 970.02,
+      "text": "Won’t you play, Constantine?"
+    },
+    {
+      "role": 6,
+      "start": 970.02,
+      "end": 975.21,
+      "text": "No, excuse me please, I don’t feel like it. I am going to take a turn through the rooms."
+    },
+    {
+      "role": 0,
+      "start": 975.21,
+      "end": 977.22,
+      "text": "He goes out."
+    },
+    {
+      "role": 1,
+      "start": 977.22,
+      "end": 982.06,
+      "text": "Are you all ready? I shall begin: twenty-two."
+    },
+    {
+      "role": 8,
+      "start": 982.06,
+      "end": 983.95,
+      "text": "Here it is."
+    },
+    {
+      "role": 1,
+      "start": 983.95,
+      "end": 985.97,
+      "text": "Three."
+    },
+    {
+      "role": 4,
+      "start": 985.97,
+      "end": 986.94,
+      "text": "Right."
+    },
+    {
+      "role": 1,
+      "start": 986.94,
+      "end": 992.96,
+      "text": "Have you put down three? Eight. Eighty-one. Ten."
+    },
+    {
+      "role": 7,
+      "start": 992.96,
+      "end": 994.94,
+      "text": "Don’t go so fast."
+    },
+    {
+      "role": 8,
+      "start": 994.94,
+      "end": 1000.88,
+      "text": "Could you believe it? I am still dazed by the reception they gave me in Kharkoff."
+    },
+    {
+      "role": 1,
+      "start": 1000.88,
+      "end": 1003.1,
+      "text": "Thirty-four."
+    },
+    {
+      "role": 0,
+      "start": 1003.1,
+      "end": 1006.36,
+      "text": "The notes of a melancholy waltz are heard."
+    },
+    {
+      "role": 8,
+      "start": 1006.36,
+      "end": 1014.84,
+      "text": "The students gave me an ovation; they sent me three baskets of flowers, a wreath, and this thing here."
+    },
+    {
+      "role": 0,
+      "start": 1014.84,
+      "end": 1019.29,
+      "text": "She unclasps a brooch from her breast and lays it on the table."
+    },
+    {
+      "role": 7,
+      "start": 1019.29,
+      "end": 1022.05,
+      "text": "There is something worth while!"
+    },
+    {
+      "role": 1,
+      "start": 1022.05,
+      "end": 1023.67,
+      "text": "Fifty."
+    },
+    {
+      "role": 4,
+      "start": 1023.67,
+      "end": 1025.8,
+      "text": "Fifty, did you say?"
+    },
+    {
+      "role": 8,
+      "start": 1025.8,
+      "end": 1032.39,
+      "text": "I wore a perfectly magnificent dress; I am no fool when it comes to clothes."
+    },
+    {
+      "role": 3,
+      "start": 1032.39,
+      "end": 1036.63,
+      "text": "Constantine is playing again; the poor boy is sad."
+    },
+    {
+      "role": 7,
+      "start": 1036.63,
+      "end": 1040.52,
+      "text": "He has been severely criticised in the papers."
+    },
+    {
+      "role": 1,
+      "start": 1040.52,
+      "end": 1042.59,
+      "text": "Seventy-seven."
+    },
+    {
+      "role": 8,
+      "start": 1042.59,
+      "end": 1045.32,
+      "text": "They want to attract attention to him."
+    },
+    {
+      "role": 9,
+      "start": 1045.32,
+      "end": 1061.61,
+      "text": "He doesn’t seem able to make a success, he can’t somehow strike the right note. There is an odd vagueness about his writings that sometimes verges on delirium. He has never created a single living character."
+    },
+    {
+      "role": 1,
+      "start": 1061.61,
+      "end": 1063.18,
+      "text": "Eleven."
+    },
+    {
+      "role": 8,
+      "start": 1063.18,
+      "end": 1065.42,
+      "text": "Are you bored, Peter?"
+    },
+    {
+      "role": 0,
+      "start": 1065.42,
+      "end": 1065.42,
+      "text": "A pause."
+    },
+    {
+      "role": 8,
+      "start": 1065.42,
+      "end": 1067.38,
+      "text": "He is asleep."
+    },
+    {
+      "role": 4,
+      "start": 1067.38,
+      "end": 1070.5,
+      "text": "The Councillor is taking a nap."
+    },
+    {
+      "role": 1,
+      "start": 1070.5,
+      "end": 1073.17,
+      "text": "Seven. Ninety."
+    },
+    {
+      "role": 9,
+      "start": 1073.17,
+      "end": 1082.71,
+      "text": "Do you think I should write if I lived in such a place as this, on the shore of this lake? Never! I should overcome my passion, and give my life up to the catching of fish."
+    },
+    {
+      "role": 1,
+      "start": 1082.71,
+      "end": 1083.98,
+      "text": "Twenty-eight."
+    },
+    {
+      "role": 9,
+      "start": 1083.98,
+      "end": 1088.6,
+      "text": "And if I caught a perch or a bass, what bliss it would be!"
+    },
+    {
+      "role": 4,
+      "start": 1088.6,
+      "end": 1098.65,
+      "text": "I have great faith in Constantine. I know there is something in him. He thinks in images; his stories are vivid and full of colour, and always affect me deeply."
+    },
+    {
+      "role": 4,
+      "start": 1098.65,
+      "end": 1111.17,
+      "text": "It is only a pity that he has no definite object in view. He creates impressions, and nothing more, and one cannot go far on impressions alone. Are you glad, madam, that you have an author for a son?"
+    },
+    {
+      "role": 8,
+      "start": 1111.17,
+      "end": 1116.53,
+      "text": "Just think, I have never read anything of his; I never have time."
+    },
+    {
+      "role": 1,
+      "start": 1116.53,
+      "end": 1118.99,
+      "text": "Twenty-six."
+    },
+    {
+      "role": 0,
+      "start": 1118.99,
+      "end": 1124.11,
+      "text": "Treplev comes in quietly and sits down at his table."
+    },
+    {
+      "role": 0,
+      "start": 1124.11,
+      "end": 1125.91,
+      "text": "To Trigorin."
+    },
+    {
+      "role": 7,
+      "start": 1125.91,
+      "end": 1129.56,
+      "text": "We have something here that belongs to you, sir."
+    },
+    {
+      "role": 9,
+      "start": 1129.56,
+      "end": 1130.88,
+      "text": "What is it?"
+    },
+    {
+      "role": 7,
+      "start": 1130.88,
+      "end": 1136.73,
+      "text": "You told me to have the sea-gull stuffed that Mr. Constantine killed some time ago."
+    },
+    {
+      "role": 9,
+      "start": 1136.73,
+      "end": 1137.8,
+      "text": "Did I?"
+    },
+    {
+      "role": 0,
+      "start": 1137.8,
+      "end": 1137.8,
+      "text": "Thoughtfully."
+    },
+    {
+      "role": 9,
+      "start": 1137.8,
+      "end": 1140.32,
+      "text": "I don’t remember."
+    },
+    {
+      "role": 1,
+      "start": 1140.32,
+      "end": 1142.98,
+      "text": "Sixty-one. One."
+    },
+    {
+      "role": 0,
+      "start": 1142.98,
+      "end": 1147.06,
+      "text": "Treplev throws open the window and stands listening."
+    },
+    {
+      "role": 6,
+      "start": 1147.06,
+      "end": 1152.19,
+      "text": "How dark the night is! I wonder what makes me so restless."
+    },
+    {
+      "role": 8,
+      "start": 1152.19,
+      "end": 1156.15,
+      "text": "Shut the window, Constantine, there is a draught here."
+    },
+    {
+      "role": 0,
+      "start": 1156.15,
+      "end": 1158.34,
+      "text": "Treplev shuts the window."
+    },
+    {
+      "role": 1,
+      "start": 1158.34,
+      "end": 1159.62,
+      "text": "Ninety-eight."
+    },
+    {
+      "role": 9,
+      "start": 1159.62,
+      "end": 1161.78,
+      "text": "See, my card is full."
+    },
+    {
+      "role": 0,
+      "start": 1161.78,
+      "end": 1161.78,
+      "text": "Gaily."
+    },
+    {
+      "role": 8,
+      "start": 1161.78,
+      "end": 1164.24,
+      "text": "Bravo! Bravo!"
+    },
+    {
+      "role": 7,
+      "start": 1164.24,
+      "end": 1165.52,
+      "text": "Bravo!"
+    },
+    {
+      "role": 8,
+      "start": 1165.52,
+      "end": 1170.41,
+      "text": "Wherever he goes and whatever he does, that man always has good luck."
+    },
+    {
+      "role": 0,
+      "start": 1170.41,
+      "end": 1171.99,
+      "text": "She gets up."
+    },
+    {
+      "role": 8,
+      "start": 1171.99,
+      "end": 1180.34,
+      "text": "And now, come to supper. Our renowned guest did not have any dinner to-day. We can continue our game later."
+    },
+    {
+      "role": 0,
+      "start": 1180.34,
+      "end": 1181.77,
+      "text": "To her son."
+    },
+    {
+      "role": 8,
+      "start": 1181.77,
+      "end": 1185.68,
+      "text": "Come, Constantine, leave your writing and come to supper."
+    },
+    {
+      "role": 6,
+      "start": 1185.68,
+      "end": 1189.56,
+      "text": "I don’t want anything to eat, mother; I am not hungry."
+    },
+    {
+      "role": 8,
+      "start": 1189.56,
+      "end": 1191.36,
+      "text": "As you please."
+    },
+    {
+      "role": 0,
+      "start": 1191.36,
+      "end": 1193.06,
+      "text": "She wakes Sorin."
+    },
+    {
+      "role": 8,
+      "start": 1193.06,
+      "end": 1195.01,
+      "text": "Come to supper, Peter."
+    },
+    {
+      "role": 0,
+      "start": 1195.01,
+      "end": 1196.96,
+      "text": "She takes Shamraeff’s arm."
+    },
+    {
+      "role": 8,
+      "start": 1196.96,
+      "end": 1201.24,
+      "text": "Let me tell you about my reception in Kharkoff."
+    },
+    {
+      "role": 0,
+      "start": 1201.24,
+      "end": 1218.3,
+      "text": "Paulina blows out the candles on the table, then she and Dorn roll Sorin’s chair out of the room, and all go out through the door on the left, except Treplev, who is left alone. Treplev prepares to write. He runs his eye over what he has already written."
+    },
+    {
+      "role": 6,
+      "start": 1218.3,
+      "end": 1227.0,
+      "text": "I have talked a great deal about new forms of art, but I feel myself gradually slipping into the beaten track."
+    },
+    {
+      "role": 0,
+      "start": 1227.0,
+      "end": 1228.66,
+      "text": "He reads."
+    },
+    {
+      "role": 6,
+      "start": 1228.66,
+      "end": 1242.48,
+      "text": "“The placard cried it from the wall—a pale face in a frame of dusky hair”—cried—frame—that is stupid."
+    },
+    {
+      "role": 0,
+      "start": 1242.48,
+      "end": 1245.36,
+      "text": "He scratches out what he has written."
+    },
+    {
+      "role": 6,
+      "start": 1245.36,
+      "end": 1258.71,
+      "text": "I shall begin again from the place where my hero is wakened by the noise of the rain, but what follows must go. This description of a moonlight night is long and stilted."
+    },
+    {
+      "role": 6,
+      "start": 1258.71,
+      "end": 1274.9,
+      "text": "Trigorin has worked out a process of his own, and descriptions are easy for him. He writes that the neck of a broken bottle lying on the bank glittered in the moonlight, and that the shadows lay black under the mill-wheel."
+    },
+    {
+      "role": 6,
+      "start": 1274.9,
+      "end": 1291.8,
+      "text": "There you have a moonlight night before your eyes, but I speak of the shimmering light, the twinkling stars, the distant sounds of a piano melting into the still and scented air, and the result is abominable."
+    },
+    {
+      "role": 0,
+      "start": 1291.8,
+      "end": 1291.8,
+      "text": "A pause."
+    },
+    {
+      "role": 6,
+      "start": 1291.8,
+      "end": 1308.01,
+      "text": "The conviction is gradually forcing itself upon me that good literature is not a question of forms new or old, but of ideas that must pour freely from the author’s heart, without his bothering his head about any forms whatsoever."
+    },
+    {
+      "role": 0,
+      "start": 1308.01,
+      "end": 1312.19,
+      "text": "A knock is heard at the window nearest the table."
+    },
+    {
+      "role": 6,
+      "start": 1312.19,
+      "end": 1314.3,
+      "text": "What was that?"
+    },
+    {
+      "role": 0,
+      "start": 1314.3,
+      "end": 1316.17,
+      "text": "He looks out of the window."
+    },
+    {
+      "role": 6,
+      "start": 1316.17,
+      "end": 1317.98,
+      "text": "I can’t see anything."
+    },
+    {
+      "role": 0,
+      "start": 1317.98,
+      "end": 1322.27,
+      "text": "He opens the glass door and looks out into the garden."
+    },
+    {
+      "role": 6,
+      "start": 1322.27,
+      "end": 1325.74,
+      "text": "I heard some one run down the steps."
+    },
+    {
+      "role": 0,
+      "start": 1325.74,
+      "end": 1325.74,
+      "text": "He calls."
+    },
+    {
+      "role": 6,
+      "start": 1325.74,
+      "end": 1328.31,
+      "text": "Who is there?"
+    },
+    {
+      "role": 0,
+      "start": 1328.31,
+      "end": 1335.66,
+      "text": "He goes out, and is heard walking quickly along the terrace. In a few minutes he comes back with Nina Zarietchnaya."
+    },
+    {
+      "role": 6,
+      "start": 1335.66,
+      "end": 1338.32,
+      "text": "Oh, Nina, Nina!"
+    },
+    {
+      "role": 0,
+      "start": 1338.32,
+      "end": 1342.81,
+      "text": "Nina lays her head on Treplev’s breast and stifles her sobs."
+    },
+    {
+      "role": 0,
+      "start": 1342.81,
+      "end": 1342.81,
+      "text": "Deeply moved."
+    },
+    {
+      "role": 6,
+      "start": 1342.81,
+      "end": 1352.84,
+      "text": "Nina, Nina! It is you—you! I felt you would come; all day my heart has been aching for you."
+    },
+    {
+      "role": 0,
+      "start": 1352.84,
+      "end": 1355.63,
+      "text": "He takes off her hat and cloak."
+    },
+    {
+      "role": 6,
+      "start": 1355.63,
+      "end": 1362.79,
+      "text": "My darling, my beloved has come back to me! We mustn’t cry, we mustn’t cry."
+    },
+    {
+      "role": 10,
+      "start": 1362.79,
+      "end": 1364.27,
+      "text": "There is some one here."
+    },
+    {
+      "role": 6,
+      "start": 1364.27,
+      "end": 1365.71,
+      "text": "No one is here."
+    },
+    {
+      "role": 10,
+      "start": 1365.71,
+      "end": 1368.26,
+      "text": "Lock the door, some one might come."
+    },
+    {
+      "role": 6,
+      "start": 1368.26,
+      "end": 1369.79,
+      "text": "No one will come in."
+    },
+    {
+      "role": 10,
+      "start": 1369.79,
+      "end": 1372.59,
+      "text": "I know your mother is here. Lock the door."
+    },
+    {
+      "role": 0,
+      "start": 1372.59,
+      "end": 1376.54,
+      "text": "Treplev locks the door on the right and comes back to Nina."
+    },
+    {
+      "role": 6,
+      "start": 1376.54,
+      "end": 1379.9,
+      "text": "There is no lock on that one. I shall put a chair against it."
+    },
+    {
+      "role": 0,
+      "start": 1379.9,
+      "end": 1382.17,
+      "text": "He puts an arm-chair against the door."
+    },
+    {
+      "role": 6,
+      "start": 1382.17,
+      "end": 1385.48,
+      "text": "Don’t be frightened, no one shall come in."
+    },
+    {
+      "role": 0,
+      "start": 1385.48,
+      "end": 1388.06,
+      "text": "Gazing intently into his face."
+    },
+    {
+      "role": 10,
+      "start": 1388.06,
+      "end": 1389.46,
+      "text": "Let me look at you."
+    },
+    {
+      "role": 0,
+      "start": 1389.46,
+      "end": 1391.02,
+      "text": "She looks about her."
+    },
+    {
+      "role": 10,
+      "start": 1391.02,
+      "end": 1397.3,
+      "text": "It is warm and comfortable in here. This used to be a sitting-room. Have I changed much?"
+    },
+    {
+      "role": 6,
+      "start": 1397.3,
+      "end": 1408.62,
+      "text": "Yes, you have grown thinner, and your eyes are larger than they were. Nina, it seems so strange to see you! Why didn’t you let me go to you?"
+    },
+    {
+      "role": 6,
+      "start": 1408.62,
+      "end": 1421.26,
+      "text": "Why didn’t you come sooner to me? You have been here nearly a week, I know. I have been several times each day to where you live, and have stood like a beggar beneath your window."
+    },
+    {
+      "role": 10,
+      "start": 1421.26,
+      "end": 1431.15,
+      "text": "I was afraid you might hate me. I dream every night that you look at me without recognising me. I have been wandering about on the shores of the lake ever since I came back."
+    },
+    {
+      "role": 10,
+      "start": 1431.15,
+      "end": 1437.25,
+      "text": "I have often been near your house, but I have never had the courage to come in. Let us sit down."
+    },
+    {
+      "role": 0,
+      "start": 1437.25,
+      "end": 1438.82,
+      "text": "They sit down."
+    },
+    {
+      "role": 10,
+      "start": 1438.82,
+      "end": 1447.3,
+      "text": "Let us sit down and talk our hearts out. It is so quiet and warm in here. Do you hear the wind whistling outside?"
+    },
+    {
+      "role": 10,
+      "start": 1447.3,
+      "end": 1461.45,
+      "text": "As Turgenieff says, “Happy is he who can sit at night under the roof of his home, who has a warm corner in which to take refuge.” I am a sea-gull—and yet—no."
+    },
+    {
+      "role": 0,
+      "start": 1461.45,
+      "end": 1464.37,
+      "text": "She passes her hand across her forehead."
+    },
+    {
+      "role": 10,
+      "start": 1464.37,
+      "end": 1474.56,
+      "text": "What was I saying? Oh, yes, Turgenieff. He says, “and God help all houseless wanderers.”"
+    },
+    {
+      "role": 0,
+      "start": 1474.56,
+      "end": 1474.56,
+      "text": "She sobs."
+    },
+    {
+      "role": 6,
+      "start": 1474.56,
+      "end": 1477.88,
+      "text": "Nina! You are crying again, Nina!"
+    },
+    {
+      "role": 10,
+      "start": 1477.88,
+      "end": 1489.31,
+      "text": "It is all right. I shall feel better after this. I have not cried for two years. I went into the garden last night to see if our old theatre were still standing."
+    },
+    {
+      "role": 10,
+      "start": 1489.31,
+      "end": 1501.88,
+      "text": "I see it is. I wept there for the first time in two years, and my heart grew lighter, and my soul saw more clearly again. See, I am not crying now."
+    },
+    {
+      "role": 0,
+      "start": 1501.88,
+      "end": 1504.63,
+      "text": "She takes his hand in hers."
+    },
+    {
+      "role": 10,
+      "start": 1504.63,
+      "end": 1521.31,
+      "text": "So you are an author now, and I am an actress. We have both been sucked into the whirlpool. My life used to be as happy as a child’s; I used to wake singing in the morning; I loved you and dreamt of fame, and what is the reality?"
+    },
+    {
+      "role": 10,
+      "start": 1521.31,
+      "end": 1535.35,
+      "text": "To-morrow morning early I must start for Eltz by train in a third-class carriage, with a lot of peasants, and at Eltz the educated trades-people will pursue me with compliments. It is a rough life."
+    },
+    {
+      "role": 6,
+      "start": 1535.35,
+      "end": 1537.96,
+      "text": "Why are you going to Eltz?"
+    },
+    {
+      "role": 10,
+      "start": 1537.96,
+      "end": 1543.46,
+      "text": "I have accepted an engagement there for the winter. It is time for me to go."
+    },
+    {
+      "role": 6,
+      "start": 1543.46,
+      "end": 1558.66,
+      "text": "Nina, I have cursed you, and hated you, and torn up your photograph, and yet I have known every minute of my life that my heart and soul were yours for ever. To cease from loving you is beyond my power."
+    },
+    {
+      "role": 6,
+      "start": 1558.66,
+      "end": 1575.53,
+      "text": "I have suffered continually from the time I lost you and began to write, and my life has been almost unendurable. My youth was suddenly plucked from me then, and I seem now to have lived in this world for ninety years."
+    },
+    {
+      "role": 6,
+      "start": 1575.53,
+      "end": 1588.55,
+      "text": "I have called out to you, I have kissed the ground you walked on, wherever I looked I have seen your face before my eyes, and the smile that had illumined for me the best years of my life."
+    },
+    {
+      "role": 0,
+      "start": 1588.55,
+      "end": 1588.55,
+      "text": "Despairingly."
+    },
+    {
+      "role": 10,
+      "start": 1588.55,
+      "end": 1592.19,
+      "text": "Why, why does he talk to me like this?"
+    },
+    {
+      "role": 6,
+      "start": 1592.19,
+      "end": 1610.82,
+      "text": "I am quite alone, unwarmed by any attachment. I am as cold as if I were living in a cave. Whatever I write is dry and gloomy and harsh. Stay here, Nina, I beseech you, or else let me go away with you."
+    },
+    {
+      "role": 0,
+      "start": 1610.82,
+      "end": 1613.97,
+      "text": "Nina quickly puts on her coat and hat."
+    },
+    {
+      "role": 6,
+      "start": 1613.97,
+      "end": 1618.04,
+      "text": "Nina, why do you do that? For God’s sake, Nina!"
+    },
+    {
+      "role": 0,
+      "start": 1618.04,
+      "end": 1620.76,
+      "text": "He watches her as she dresses. A pause."
+    },
+    {
+      "role": 10,
+      "start": 1620.76,
+      "end": 1630.31,
+      "text": "My carriage is at the gate. Do not come out to see me off. I shall find the way alone."
+    },
+    {
+      "role": 0,
+      "start": 1630.31,
+      "end": 1630.31,
+      "text": "Weeping."
+    },
+    {
+      "role": 10,
+      "start": 1630.31,
+      "end": 1632.24,
+      "text": "Let me have some water."
+    },
+    {
+      "role": 0,
+      "start": 1632.24,
+      "end": 1635.5,
+      "text": "Treplev hands her a glass of water."
+    },
+    {
+      "role": 6,
+      "start": 1635.5,
+      "end": 1637.18,
+      "text": "Where are you going?"
+    },
+    {
+      "role": 10,
+      "start": 1637.18,
+      "end": 1640.48,
+      "text": "Back to the village. Is your mother here?"
+    },
+    {
+      "role": 6,
+      "start": 1640.48,
+      "end": 1645.42,
+      "text": "Yes, my uncle fell ill on Thursday, and we telegraphed for her to come."
+    },
+    {
+      "role": 10,
+      "start": 1645.42,
+      "end": 1650.57,
+      "text": "Why do you say that you have kissed the ground I walked on? You should kill me rather."
+    },
+    {
+      "role": 0,
+      "start": 1650.57,
+      "end": 1652.56,
+      "text": "She bends over the table."
+    },
+    {
+      "role": 10,
+      "start": 1652.56,
+      "end": 1657.96,
+      "text": "I am so tired. If I could only rest—rest."
+    },
+    {
+      "role": 0,
+      "start": 1657.96,
+      "end": 1659.84,
+      "text": "She raises her head."
+    },
+    {
+      "role": 10,
+      "start": 1659.84,
+      "end": 1664.83,
+      "text": "I am a sea-gull—no—no, I am an actress."
+    },
+    {
+      "role": 0,
+      "start": 1664.83,
+      "end": 1673.25,
+      "text": "She hears Arkadina and Trigorin laughing in the distance, runs to the door on the left and looks through the keyhole."
+    },
+    {
+      "role": 10,
+      "start": 1673.25,
+      "end": 1674.61,
+      "text": "He is there too."
+    },
+    {
+      "role": 0,
+      "start": 1674.61,
+      "end": 1676.59,
+      "text": "She goes back to Treplev."
+    },
+    {
+      "role": 10,
+      "start": 1676.59,
+      "end": 1689.25,
+      "text": "Ah, well—no matter. He does not believe in the theatre; he used to laugh at my dreams, so that little by little I became down-hearted and ceased to believe in it too."
+    },
+    {
+      "role": 10,
+      "start": 1689.25,
+      "end": 1706.33,
+      "text": "Then came all the cares of love, the continual anxiety about my little one, so that I soon grew trivial and spiritless, and played my parts without meaning. I never knew what to do with my hands, and I could not walk properly or control my voice."
+    },
+    {
+      "role": 10,
+      "start": 1706.33,
+      "end": 1718.66,
+      "text": "You cannot imagine the state of mind of one who knows as he goes through a play how terribly badly he is acting. I am a sea-gull—no—no, that is not what I meant to say."
+    },
+    {
+      "role": 10,
+      "start": 1718.66,
+      "end": 1731.33,
+      "text": "Do you remember how you shot a seagull once? A man chanced to pass that way and destroyed it out of idleness. That is an idea for a short story, but it is not what I meant to say."
+    },
+    {
+      "role": 0,
+      "start": 1731.33,
+      "end": 1733.89,
+      "text": "She passes her hand across her forehead."
+    },
+    {
+      "role": 10,
+      "start": 1733.89,
+      "end": 1749.11,
+      "text": "What was I saying? Oh, yes, the stage. I have changed now. Now I am a real actress. I act with joy, with exaltation, I am intoxicated by it, and feel that I am superb."
+    },
+    {
+      "role": 10,
+      "start": 1749.11,
+      "end": 1760.39,
+      "text": "I have been walking and walking, and thinking and thinking, ever since I have been here, and I feel the strength of my spirit growing in me every day."
+    },
+    {
+      "role": 10,
+      "start": 1760.39,
+      "end": 1776.48,
+      "text": "I know now, I understand at last, Constantine, that for us, whether we write or act, it is not the honour and glory of which I have dreamt that is important, it is the strength to endure."
+    },
+    {
+      "role": 10,
+      "start": 1776.48,
+      "end": 1789.28,
+      "text": "One must know how to bear one’s cross, and one must have faith. I believe, and so do not suffer so much, and when I think of my calling I do not fear life."
+    },
+    {
+      "role": 0,
+      "start": 1789.28,
+      "end": 1789.28,
+      "text": "Sadly."
+    },
+    {
+      "role": 6,
+      "start": 1789.28,
+      "end": 1806.98,
+      "text": "You have found your way, you know where you are going, but I am still groping in a chaos of phantoms and dreams, not knowing whom and what end I am serving by it all. I do not believe in anything, and I do not know what my calling is."
+    },
+    {
+      "role": 0,
+      "start": 1806.98,
+      "end": 1808.18,
+      "text": "Listening."
+    },
+    {
+      "role": 10,
+      "start": 1808.18,
+      "end": 1818.98,
+      "text": "Hush! I must go. Good-bye. When I have become a famous actress you must come and see me. Will you promise to come? But now—"
+    },
+    {
+      "role": 0,
+      "start": 1818.98,
+      "end": 1820.9,
+      "text": "She takes his hand."
+    },
+    {
+      "role": 10,
+      "start": 1820.9,
+      "end": 1827.19,
+      "text": "it is late. I can hardly stand. I am fainting. I am hungry."
+    },
+    {
+      "role": 6,
+      "start": 1827.19,
+      "end": 1829.78,
+      "text": "Stay, and let me bring you some supper."
+    },
+    {
+      "role": 10,
+      "start": 1829.78,
+      "end": 1849.84,
+      "text": "No, no—and don’t come out, I can find the way alone. My carriage is not far away. So she brought him back with her? However, what difference can that make to me? Don’t tell Trigorin anything when you see him. I love him—I love him even more than I used to."
+    },
+    {
+      "role": 10,
+      "start": 1849.84,
+      "end": 1876.16,
+      "text": "It is an idea for a short story. I love him—I love him passionately—I love him to despair. Have you forgotten, Constantine, how pleasant the old times were? What a gay, bright, gentle, pure life we led? How a feeling as sweet and tender as a flower blossomed in our hearts? Do you remember,"
+    },
+    {
+      "role": 0,
+      "start": 1876.16,
+      "end": 1876.16,
+      "text": "She recites."
+    },
+    {
+      "role": 10,
+      "start": 1876.16,
+      "end": 1904.51,
+      "text": "“All men and beasts, lions, eagles, and quails, horned stags, geese, spiders, silent fish that inhabit the waves, starfish from the sea, and creatures invisible to the eye—in one word, life—all, all life, completing the dreary round set before it, has died out at last."
+    },
+    {
+      "role": 10,
+      "start": 1904.51,
+      "end": 1923.63,
+      "text": "A thousand years have passed since the earth last bore a living creature on its breast, and the unhappy moon now lights her lamp in vain. No longer are the cries of storks heard in the meadows, or the drone of beetles in the groves of limes—”"
+    },
+    {
+      "role": 0,
+      "start": 1923.63,
+      "end": 1929.15,
+      "text": "She embraces Treplev impetuously and runs out onto the terrace."
+    },
+    {
+      "role": 0,
+      "start": 1929.15,
+      "end": 1929.15,
+      "text": "After a pause."
+    },
+    {
+      "role": 6,
+      "start": 1929.15,
+      "end": 1936.08,
+      "text": "It would be a pity if she were seen in the garden. My mother would be distressed."
+    },
+    {
+      "role": 0,
+      "start": 1936.08,
+      "end": 1946.12,
+      "text": "He stands for several minutes tearing up his manuscripts and throwing them under the table, then unlocks the door on the right and goes out."
+    },
+    {
+      "role": 0,
+      "start": 1946.12,
+      "end": 1949.29,
+      "text": "Trying to force open the door on the left."
+    },
+    {
+      "role": 4,
+      "start": 1949.29,
+      "end": 1952.21,
+      "text": "Odd! This door seems to be locked."
+    },
+    {
+      "role": 0,
+      "start": 1952.21,
+      "end": 1956.24,
+      "text": "He comes in and puts the chair back in its former place."
+    },
+    {
+      "role": 4,
+      "start": 1956.24,
+      "end": 1958.05,
+      "text": "This is like a hurdle race."
+    },
+    {
+      "role": 0,
+      "start": 1958.05,
+      "end": 1966.57,
+      "text": "Arkadina and Paulina come in, followed by Jacob carrying some bottles; then come Masha, Shamraeff, and Trigorin."
+    },
+    {
+      "role": 8,
+      "start": 1966.57,
+      "end": 1973.15,
+      "text": "Put the claret and the beer here, on the table, so that we can drink while we are playing. Sit down, friends."
+    },
+    {
+      "role": 3,
+      "start": 1973.15,
+      "end": 1975.03,
+      "text": "And bring the tea at once."
+    },
+    {
+      "role": 0,
+      "start": 1975.03,
+      "end": 1981.05,
+      "text": "She lights the candles and takes her seat at the card-table. Shamraeff leads Trigorin to the cupboard."
+    },
+    {
+      "role": 7,
+      "start": 1981.05,
+      "end": 1983.99,
+      "text": "Here is the stuffed sea-gull I was telling you about."
+    },
+    {
+      "role": 0,
+      "start": 1983.99,
+      "end": 1986.56,
+      "text": "He takes the sea-gull out of the cupboard."
+    },
+    {
+      "role": 7,
+      "start": 1986.56,
+      "end": 1988.46,
+      "text": "You told me to have it done."
+    },
+    {
+      "role": 0,
+      "start": 1988.46,
+      "end": 1990.19,
+      "text": "Looking at the bird."
+    },
+    {
+      "role": 9,
+      "start": 1990.19,
+      "end": 1993.71,
+      "text": "I don’t remember a thing about it, not a thing."
+    },
+    {
+      "role": 0,
+      "start": 1993.71,
+      "end": 1997.22,
+      "text": "A shot is heard. Every one jumps."
+    },
+    {
+      "role": 0,
+      "start": 1997.22,
+      "end": 1997.22,
+      "text": "Frightened."
+    },
+    {
+      "role": 8,
+      "start": 1997.22,
+      "end": 1998.59,
+      "text": "What was that?"
+    },
+    {
+      "role": 4,
+      "start": 1998.59,
+      "end": 2003.65,
+      "text": "Nothing at all; probably one of my medicine bottles has blown up. Don’t worry."
+    },
+    {
+      "role": 0,
+      "start": 2003.65,
+      "end": 2008.03,
+      "text": "He goes out through the door on the right, and comes back in a few moments."
+    },
+    {
+      "role": 4,
+      "start": 2008.03,
+      "end": 2012.3,
+      "text": "It is as I thought, a flask of ether has exploded."
+    },
+    {
+      "role": 0,
+      "start": 2012.3,
+      "end": 2012.3,
+      "text": "He sings."
+    },
+    {
+      "role": 4,
+      "start": 2012.3,
+      "end": 2017.81,
+      "text": "“Spellbound once more I stand before thee.”"
+    },
+    {
+      "role": 0,
+      "start": 2017.81,
+      "end": 2019.82,
+      "text": "Sitting down at the table."
+    },
+    {
+      "role": 8,
+      "start": 2019.82,
+      "end": 2023.96,
+      "text": "Heavens! I was really frightened. That noise reminded me of—"
+    },
+    {
+      "role": 0,
+      "start": 2023.96,
+      "end": 2026.17,
+      "text": "She covers her face with her hands."
+    },
+    {
+      "role": 8,
+      "start": 2026.17,
+      "end": 2029.15,
+      "text": "Everything is black before my eyes."
+    },
+    {
+      "role": 0,
+      "start": 2029.15,
+      "end": 2033.44,
+      "text": "Looking through the pages of a magazine, to Trigorin."
+    },
+    {
+      "role": 4,
+      "start": 2033.44,
+      "end": 2040.62,
+      "text": "There was an article from America in this magazine about two months ago that I wanted to ask you about, among other things."
+    },
+    {
+      "role": 0,
+      "start": 2040.62,
+      "end": 2043.38,
+      "text": "He leads Trigorin to the front of the stage."
+    },
+    {
+      "role": 4,
+      "start": 2043.38,
+      "end": 2046.17,
+      "text": "I am very much interested in this question."
+    },
+    {
+      "role": 0,
+      "start": 2046.17,
+      "end": 2048.59,
+      "text": "He lowers his voice and whispers."
+    },
+    {
+      "role": 4,
+      "start": 2048.59,
+      "end": 2055.22,
+      "text": "You must take Madame Arkadina away from here; what I wanted to say was, that Constantine has shot himself."
+    },
+    {
+      "role": 0,
+      "start": 2055.22,
+      "end": 2056.93,
+      "text": "The curtain falls."
+    }
+  ]
+}

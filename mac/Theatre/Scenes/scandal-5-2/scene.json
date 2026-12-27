@@ -1,0 +1,1085 @@
+{
+  "id": "scandal-5-2",
+  "title": "Rumours at Sir Peter’s House",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act V, Scene II",
+  "roles": [
+    "Narrator",
+    "Servant",
+    "Mrs. Candour",
+    "Sir Benjamin Backbite",
+    "Lady Sneerwell",
+    "Crabtree",
+    "Sir Oliver Surface",
+    "Sir Peter Teazle",
+    "Rowley"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Caprisha Page",
+    "Libby Gohn",
+    "Robin King",
+    "Arielle Lipshaw",
+    "Alan Mapstone",
+    "Todd",
+    "Algy Pug",
+    "Chuck Williamson"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_5_sheridan_64kb.mp3",
+  "sourceRange": "00:08:26.17–00:16:13.72, 00:16:14.68–00:16:18.29, 00:16:13.72–00:16:14.68, 00:16:18.29–00:21:17.78, 00:21:19.34–00:21:20.88, 00:21:17.78–00:21:19.34, 00:21:20.88–00:22:54.35",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 868.18,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.43,
+      "text": "At Sir Peter’s House."
+    },
+    {
+      "role": 0,
+      "start": 3.43,
+      "end": 6.32,
+      "text": "Enter Mrs. Candour and Servant."
+    },
+    {
+      "role": 1,
+      "start": 6.32,
+      "end": 9.52,
+      "text": "Indeed Ma'am, my Lady will see nobody at Present."
+    },
+    {
+      "role": 2,
+      "start": 9.52,
+      "end": 12.48,
+      "text": "Did you tell her it was her Friend Mrs. Candour—"
+    },
+    {
+      "role": 1,
+      "start": 12.48,
+      "end": 15.44,
+      "text": "Yes Ma'am but she begs you will excuse her—"
+    },
+    {
+      "role": 2,
+      "start": 15.44,
+      "end": 21.5,
+      "text": "Do go again—I shall be glad to see her if it be only for a moment—for I am sure she must be in great Distress"
+    },
+    {
+      "role": 0,
+      "start": 21.5,
+      "end": 22.93,
+      "text": "Exit Maid."
+    },
+    {
+      "role": 2,
+      "start": 22.93,
+      "end": 34.56,
+      "text": "—Dear Heart—how provoking!—I'm not mistress of half the circumstances!—We shall have the whole affair in the newspapers with the Names of the Parties at length before I have dropt the story at a dozen houses."
+    },
+    {
+      "role": 0,
+      "start": 34.56,
+      "end": 36.83,
+      "text": "Enter Sir Benjamin."
+    },
+    {
+      "role": 2,
+      "start": 36.83,
+      "end": 40.12,
+      "text": "Sir Benjamin you have heard, I suppose—"
+    },
+    {
+      "role": 3,
+      "start": 40.12,
+      "end": 42.96,
+      "text": "Of Lady Teazle and Mr. Surface—"
+    },
+    {
+      "role": 2,
+      "start": 42.96,
+      "end": 44.91,
+      "text": "And Sir Peter's Discovery—"
+    },
+    {
+      "role": 3,
+      "start": 44.91,
+      "end": 48.07,
+      "text": "O the strangest Piece of Business to be sure—"
+    },
+    {
+      "role": 2,
+      "start": 48.07,
+      "end": 53.6,
+      "text": "Well I never was so surprised in my life!—I am so sorry for all Parties—indeed,"
+    },
+    {
+      "role": 3,
+      "start": 53.6,
+      "end": 60.25,
+      "text": "Now I don't Pity Sir Peter at all—he was so extravagant—partial to Mr. Surface—"
+    },
+    {
+      "role": 2,
+      "start": 60.25,
+      "end": 64.78,
+      "text": "Mr. Surface!—why 'twas with Charles Lady Teazle was detected."
+    },
+    {
+      "role": 3,
+      "start": 64.78,
+      "end": 69.53,
+      "text": "No such thing Mr. Surface is the gallant."
+    },
+    {
+      "role": 2,
+      "start": 69.53,
+      "end": 75.86,
+      "text": "No—no—Charles is the man—'twas Mr. Surface brought Sir Peter on purpose to discover them—"
+    },
+    {
+      "role": 3,
+      "start": 75.86,
+      "end": 78.14,
+      "text": "I tell you I have it from one—"
+    },
+    {
+      "role": 2,
+      "start": 78.14,
+      "end": 79.82,
+      "text": "And I have it from one—"
+    },
+    {
+      "role": 3,
+      "start": 79.82,
+      "end": 81.61,
+      "text": "Who had it from one who had it—"
+    },
+    {
+      "role": 2,
+      "start": 81.61,
+      "end": 86.49,
+      "text": "From one immediately—but here comes Lady Sneerwell—perhaps she knows the whole affair."
+    },
+    {
+      "role": 0,
+      "start": 86.49,
+      "end": 88.29,
+      "text": "Enter Lady Sneerwell."
+    },
+    {
+      "role": 4,
+      "start": 88.29,
+      "end": 94.85,
+      "text": "So—my dear Mrs. Candour Here's a sad affair of our Friend Teazle—"
+    },
+    {
+      "role": 2,
+      "start": 94.85,
+      "end": 97.94,
+      "text": "Aye my dear Friend, who could have thought it."
+    },
+    {
+      "role": 4,
+      "start": 97.94,
+      "end": 103.86,
+      "text": "Well there is no trusting to appearances; tho'—indeed she was always too lively for me."
+    },
+    {
+      "role": 2,
+      "start": 103.86,
+      "end": 109.16,
+      "text": "To be sure, her manners were a little too—free—but she was very young—"
+    },
+    {
+      "role": 4,
+      "start": 109.16,
+      "end": 112.27,
+      "text": "And had indeed some good Qualities."
+    },
+    {
+      "role": 2,
+      "start": 112.27,
+      "end": 116.52,
+      "text": "So she had indeed—but have you heard the Particulars?"
+    },
+    {
+      "role": 4,
+      "start": 116.52,
+      "end": 120.24,
+      "text": "No—but everybody says that Mr. Surface—"
+    },
+    {
+      "role": 3,
+      "start": 120.24,
+      "end": 124.78,
+      "text": "Aye there I told you—Mr. Surface was the Man."
+    },
+    {
+      "role": 2,
+      "start": 124.78,
+      "end": 128.52,
+      "text": "No—no—indeed the assignation was with Charles—"
+    },
+    {
+      "role": 4,
+      "start": 128.52,
+      "end": 132.45,
+      "text": "With Charles!—You alarm me Mrs. Candour!"
+    },
+    {
+      "role": 2,
+      "start": 132.45,
+      "end": 138.56,
+      "text": "Yes—yes He was the Lover—Mr. Surface—do him justice—was only the Informer."
+    },
+    {
+      "role": 3,
+      "start": 138.56,
+      "end": 148.14,
+      "text": "Well I'll not dispute with you Mrs. Candour—but be it which it may—I hope that Sir Peter's wound will not—"
+    },
+    {
+      "role": 2,
+      "start": 148.14,
+      "end": 152.21,
+      "text": "Sir Peter's wound! O mercy! I didn't hear a word of their Fighting—"
+    },
+    {
+      "role": 4,
+      "start": 152.21,
+      "end": 153.78,
+      "text": "Nor I a syllable!"
+    },
+    {
+      "role": 3,
+      "start": 153.78,
+      "end": 158.03,
+      "text": "No—what no mention of the Duel—"
+    },
+    {
+      "role": 2,
+      "start": 158.03,
+      "end": 159.36,
+      "text": "Not a word—"
+    },
+    {
+      "role": 3,
+      "start": 159.36,
+      "end": 164.49,
+      "text": "O, Lord—yes—yes—they fought before they left the Room."
+    },
+    {
+      "role": 4,
+      "start": 164.49,
+      "end": 166.15,
+      "text": "Pray let us hear."
+    },
+    {
+      "role": 2,
+      "start": 166.15,
+      "end": 168.47,
+      "text": "Aye—do oblige—us with the Duel—"
+    },
+    {
+      "role": 3,
+      "start": 168.47,
+      "end": 175.77,
+      "text": "'Sir'—says Sir Peter—immediately after the Discovery, 'you are a most ungrateful Fellow.'"
+    },
+    {
+      "role": 2,
+      "start": 175.77,
+      "end": 177.28,
+      "text": "Aye to Charles—"
+    },
+    {
+      "role": 3,
+      "start": 177.28,
+      "end": 189.83,
+      "text": "No, no—to Mr. Surface—'a most ungrateful Fellow; and old as I am, Sir,' says He, 'I insist on immediate satisfaction.'"
+    },
+    {
+      "role": 2,
+      "start": 189.83,
+      "end": 195.58,
+      "text": "Aye that must have been to Charles for 'tis very unlikely Mr. Surface should go to fight in his own House."
+    },
+    {
+      "role": 3,
+      "start": 195.58,
+      "end": 216.17,
+      "text": "Gad's Life, Ma'am, not at all—giving me immediate satisfaction—on this, Madam—Lady Teazle seeing Sir Peter in such Danger—ran out of the Room in strong Hysterics—and Charles after her calling out for Hartshorn and Water! Then Madam—they began to fight with Swords—"
+    },
+    {
+      "role": 0,
+      "start": 216.17,
+      "end": 217.72,
+      "text": "Enter Crabtree."
+    },
+    {
+      "role": 5,
+      "start": 217.72,
+      "end": 223.32,
+      "text": "With Pistols—Nephew—I have it from undoubted authority."
+    },
+    {
+      "role": 2,
+      "start": 223.32,
+      "end": 226.3,
+      "text": "Oh, Mr. Crabtree then it is all true—"
+    },
+    {
+      "role": 5,
+      "start": 226.3,
+      "end": 231.21,
+      "text": "Too true indeed Ma'am, and Sir Peter Dangerously wounded—"
+    },
+    {
+      "role": 3,
+      "start": 231.21,
+      "end": 234.63,
+      "text": "By a thrust in second—quite thro' his left side"
+    },
+    {
+      "role": 5,
+      "start": 234.63,
+      "end": 237.33,
+      "text": "By a Bullet lodged in the Thorax—"
+    },
+    {
+      "role": 2,
+      "start": 237.33,
+      "end": 239.76,
+      "text": "Mercy—on me! Poor Sir Peter—"
+    },
+    {
+      "role": 5,
+      "start": 239.76,
+      "end": 243.87,
+      "text": "Yes, ma'am tho' Charles would have avoided the matter if he could—"
+    },
+    {
+      "role": 2,
+      "start": 243.87,
+      "end": 246.0,
+      "text": "I knew Charles was the Person—"
+    },
+    {
+      "role": 3,
+      "start": 246.0,
+      "end": 248.9,
+      "text": "O my Unkle I see knows nothing of the matter—"
+    },
+    {
+      "role": 5,
+      "start": 248.9,
+      "end": 252.77,
+      "text": "But Sir Peter tax'd him with the basest ingratitude—"
+    },
+    {
+      "role": 3,
+      "start": 252.77,
+      "end": 255.07,
+      "text": "That I told you, you know—"
+    },
+    {
+      "role": 5,
+      "start": 255.07,
+      "end": 259.41,
+      "text": "Do Nephew let me speak—and insisted on immediate—"
+    },
+    {
+      "role": 3,
+      "start": 259.41,
+      "end": 260.46,
+      "text": "Just as I said—"
+    },
+    {
+      "role": 5,
+      "start": 260.46,
+      "end": 282.21,
+      "text": "Odds life! Nephew allow others to know something too—A Pair of Pistols lay on the Bureau—for Mr. Surface—it seems, had come home the Night before late from Salt-Hill where He had been to see the Montem with a Friend, who has a Son at Eton—so unluckily the Pistols were left Charged—"
+    },
+    {
+      "role": 3,
+      "start": 282.21,
+      "end": 282.21,
+      "text": "I heard nothing of this—"
+    },
+    {
+      "role": 5,
+      "start": 282.21,
+      "end": 293.57,
+      "text": "Sir Peter forced Charles to take one and they fired—it seems pretty nearly together—Charles's shot took Place as I tell you—and Sir Peter's miss'd—"
+    },
+    {
+      "role": 5,
+      "start": 293.57,
+      "end": 309.96,
+      "text": "but what is very extraordinary the Ball struck against a little Bronze Pliny that stood over the Fire Place—grazed out of the window at a right angle—and wounded the Postman, who was just coming to the Door with a double letter from Northamptonshire."
+    },
+    {
+      "role": 3,
+      "start": 309.96,
+      "end": 315.98,
+      "text": "My Unkle's account is more circumstantial I must confess—but I believe mine is the true one for all that."
+    },
+    {
+      "role": 4,
+      "start": 315.98,
+      "end": 322.7,
+      "text": "I am more interested in this Affair than they imagine—and must have better information.—"
+    },
+    {
+      "role": 0,
+      "start": 322.7,
+      "end": 324.45,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 324.45,
+      "end": 328.73,
+      "text": "Ah! Lady Sneerwell's alarm is very easily accounted for.—"
+    },
+    {
+      "role": 5,
+      "start": 328.73,
+      "end": 333.66,
+      "text": "Yes yes, they certainly DO say—but that's neither here nor there."
+    },
+    {
+      "role": 2,
+      "start": 333.66,
+      "end": 336.3,
+      "text": "But pray where is Sir Peter at present—"
+    },
+    {
+      "role": 5,
+      "start": 336.3,
+      "end": 343.27,
+      "text": "Oh! they—brought him home and He is now in the House, tho' the Servants are order'd to deny it—"
+    },
+    {
+      "role": 2,
+      "start": 343.27,
+      "end": 347.16,
+      "text": "I believe so—and Lady Teazle—I suppose attending him—"
+    },
+    {
+      "role": 5,
+      "start": 347.16,
+      "end": 351.03,
+      "text": "Yes yes—and I saw one of the Faculty enter just before me—"
+    },
+    {
+      "role": 3,
+      "start": 351.03,
+      "end": 353.51,
+      "text": "Hey—who comes here—"
+    },
+    {
+      "role": 5,
+      "start": 353.51,
+      "end": 357.12,
+      "text": "Oh, this is He—the Physician depend on't."
+    },
+    {
+      "role": 2,
+      "start": 357.12,
+      "end": 360.73,
+      "text": "O certainly it must be the Physician and now we shall know—"
+    },
+    {
+      "role": 0,
+      "start": 360.73,
+      "end": 362.89,
+      "text": "Enter Sir Oliver."
+    },
+    {
+      "role": 5,
+      "start": 362.89,
+      "end": 365.36,
+      "text": "Well, Doctor—what Hopes?"
+    },
+    {
+      "role": 2,
+      "start": 365.36,
+      "end": 367.97,
+      "text": "Aye Doctor how's your Patient?"
+    },
+    {
+      "role": 3,
+      "start": 367.97,
+      "end": 371.87,
+      "text": "Now Doctor isn't it a wound with a small sword—"
+    },
+    {
+      "role": 5,
+      "start": 371.87,
+      "end": 374.76,
+      "text": "A bullet lodged in the Thorax—for a hundred!"
+    },
+    {
+      "role": 6,
+      "start": 374.76,
+      "end": 381.5,
+      "text": "Doctor!—a wound with a small sword! and a Bullet in the Thorax!—oon's are you mad, good People?"
+    },
+    {
+      "role": 3,
+      "start": 381.5,
+      "end": 384.07,
+      "text": "Perhaps, Sir, you are not a Doctor."
+    },
+    {
+      "role": 6,
+      "start": 384.07,
+      "end": 387.26,
+      "text": "Truly Sir I am to thank you for my degree If I am."
+    },
+    {
+      "role": 5,
+      "start": 387.26,
+      "end": 393.71,
+      "text": "Only a Friend of Sir Peter's then I presume—but, sir, you must have heard of this accident—"
+    },
+    {
+      "role": 6,
+      "start": 393.71,
+      "end": 394.98,
+      "text": "Not a word!"
+    },
+    {
+      "role": 5,
+      "start": 394.98,
+      "end": 398.05,
+      "text": "Not of his being dangerously wounded?"
+    },
+    {
+      "role": 6,
+      "start": 398.05,
+      "end": 399.66,
+      "text": "The Devil he is!"
+    },
+    {
+      "role": 3,
+      "start": 399.66,
+      "end": 401.65,
+      "text": "Run thro' the Body—"
+    },
+    {
+      "role": 5,
+      "start": 401.65,
+      "end": 403.24,
+      "text": "Shot in the breast—"
+    },
+    {
+      "role": 3,
+      "start": 403.24,
+      "end": 405.59,
+      "text": "By one Mr. Surface—"
+    },
+    {
+      "role": 5,
+      "start": 405.59,
+      "end": 407.26,
+      "text": "Aye the younger."
+    },
+    {
+      "role": 6,
+      "start": 407.26,
+      "end": 414.7,
+      "text": "Hey! what the plague! you seem to differ strangely in your accounts—however you agree that Sir Peter is dangerously wounded."
+    },
+    {
+      "role": 3,
+      "start": 414.7,
+      "end": 417.12,
+      "text": "Oh yes, we agree in that."
+    },
+    {
+      "role": 5,
+      "start": 417.12,
+      "end": 420.47,
+      "text": "Yes, yes, I believe there can be no doubt in that."
+    },
+    {
+      "role": 6,
+      "start": 420.47,
+      "end": 429.97,
+      "text": "Then, upon my word, for a person in that Situation, he is the most imprudent man alive—For here he comes walking as if nothing at all was the matter."
+    },
+    {
+      "role": 0,
+      "start": 429.97,
+      "end": 431.92,
+      "text": "Enter Sir Peter."
+    },
+    {
+      "role": 6,
+      "start": 431.92,
+      "end": 437.82,
+      "text": "Odd's heart, sir Peter! you are come in good time I promise you, for we had just given you over!"
+    },
+    {
+      "role": 3,
+      "start": 437.82,
+      "end": 440.85,
+      "text": "'Egad, Uncle this is the most sudden Recovery!"
+    },
+    {
+      "role": 6,
+      "start": 440.85,
+      "end": 446.47,
+      "text": "Why, man, what do you do out of Bed with a Small Sword through your Body, and a Bullet lodg'd in your Thorax?"
+    },
+    {
+      "role": 7,
+      "start": 446.47,
+      "end": 449.13,
+      "text": "A Small Sword and a Bullet—"
+    },
+    {
+      "role": 6,
+      "start": 449.13,
+      "end": 455.17,
+      "text": "Aye these Gentlemen would have kill'd you without Law or Physic, and wanted to dub me a Doctor to make me an accomplice."
+    },
+    {
+      "role": 7,
+      "start": 455.17,
+      "end": 457.47,
+      "text": "Why! what is all this?"
+    },
+    {
+      "role": 3,
+      "start": 457.47,
+      "end": 467.55,
+      "text": "We rejoice, Sir Peter, that the Story of the Duel is not true—and are sincerely sorry for your other Misfortune."
+    },
+    {
+      "role": 7,
+      "start": 467.55,
+      "end": 471.16,
+      "text": "So—so—all over the Town already!"
+    },
+    {
+      "role": 0,
+      "start": 471.16,
+      "end": 472.12,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 472.12,
+      "end": 477.63,
+      "text": "Tho', Sir Peter, you were certainly vastly to blame to marry at all at your years."
+    },
+    {
+      "role": 7,
+      "start": 477.63,
+      "end": 480.51,
+      "text": "Sir, what Business is that of yours?"
+    },
+    {
+      "role": 2,
+      "start": 480.51,
+      "end": 485.06,
+      "text": "Tho' Indeed, as Sir Peter made so good a Husband, he's very much to be pitied."
+    },
+    {
+      "role": 7,
+      "start": 485.06,
+      "end": 489.18,
+      "text": "Plague on your pity, Ma'am, I desire none of it."
+    },
+    {
+      "role": 3,
+      "start": 489.18,
+      "end": 494.11,
+      "text": "However Sir Peter, you must not mind the Laughing and jests you will meet with on the occasion."
+    },
+    {
+      "role": 7,
+      "start": 494.11,
+      "end": 497.35,
+      "text": "Sir, I desire to be master in my own house."
+    },
+    {
+      "role": 5,
+      "start": 497.35,
+      "end": 500.94,
+      "text": "'Tis no Uncommon Case, that's one comfort."
+    },
+    {
+      "role": 7,
+      "start": 500.94,
+      "end": 507.93,
+      "text": "I insist on being left to myself, without ceremony,—I insist on your leaving my house directly!"
+    },
+    {
+      "role": 2,
+      "start": 507.93,
+      "end": 512.77,
+      "text": "Well, well, we are going and depend on't, we'll make the best report of you we can."
+    },
+    {
+      "role": 7,
+      "start": 512.77,
+      "end": 515.65,
+      "text": "Leave my house!"
+    },
+    {
+      "role": 5,
+      "start": 515.65,
+      "end": 518.61,
+      "text": "And tell how hardly you have been treated."
+    },
+    {
+      "role": 7,
+      "start": 518.61,
+      "end": 521.38,
+      "text": "Leave my House—"
+    },
+    {
+      "role": 3,
+      "start": 521.38,
+      "end": 524.86,
+      "text": "And how patiently you bear it."
+    },
+    {
+      "role": 7,
+      "start": 524.86,
+      "end": 532.32,
+      "text": "Friends! Vipers! Furies! Oh that their own Venom would choke them!"
+    },
+    {
+      "role": 6,
+      "start": 532.32,
+      "end": 535.82,
+      "text": "They are very provoking indeed, Sir Peter."
+    },
+    {
+      "role": 0,
+      "start": 535.82,
+      "end": 537.13,
+      "text": "Enter Rowley."
+    },
+    {
+      "role": 8,
+      "start": 537.13,
+      "end": 542.29,
+      "text": "I heard high words: what has ruffled you Sir Peter—"
+    },
+    {
+      "role": 7,
+      "start": 542.29,
+      "end": 548.14,
+      "text": "Pshaw what signifies asking—do I ever pass a Day without my Vexations?"
+    },
+    {
+      "role": 6,
+      "start": 548.14,
+      "end": 554.65,
+      "text": "Well I'm not Inquisitive—I come only to tell you, that I have seen both my Nephews in the manner we proposed."
+    },
+    {
+      "role": 7,
+      "start": 554.65,
+      "end": 557.01,
+      "text": "A Precious Couple they are!"
+    },
+    {
+      "role": 8,
+      "start": 557.01,
+      "end": 565.29,
+      "text": "Yes and Sir Oliver—is convinced that your judgment was right Sir Peter."
+    },
+    {
+      "role": 6,
+      "start": 565.29,
+      "end": 568.95,
+      "text": "Yes I find Joseph is Indeed the Man after all."
+    },
+    {
+      "role": 8,
+      "start": 568.95,
+      "end": 574.62,
+      "text": "Aye as Sir Peter says, He's a man of Sentiment."
+    },
+    {
+      "role": 6,
+      "start": 574.62,
+      "end": 577.25,
+      "text": "And acts up to the Sentiments he professes."
+    },
+    {
+      "role": 8,
+      "start": 577.25,
+      "end": 581.08,
+      "text": "It certainly is Edification to hear him talk."
+    },
+    {
+      "role": 6,
+      "start": 581.08,
+      "end": 589.03,
+      "text": "Oh, He's a model for the young men of the age! But how's this, Sir Peter? you don't Join us in your Friend Joseph's Praise as I expected."
+    },
+    {
+      "role": 7,
+      "start": 589.03,
+      "end": 595.87,
+      "text": "Sir Oliver, we live in a damned wicked world, and the fewer we praise the better."
+    },
+    {
+      "role": 8,
+      "start": 595.87,
+      "end": 603.26,
+      "text": "What do YOU say so, Sir Peter—who were never mistaken in your Life?"
+    },
+    {
+      "role": 7,
+      "start": 603.26,
+      "end": 612.24,
+      "text": "Pshaw—Plague on you both—I see by your sneering you have heard—the whole affair—I shall go mad among you!"
+    },
+    {
+      "role": 8,
+      "start": 612.24,
+      "end": 629.01,
+      "text": "Then to fret you no longer Sir Peter—we are indeed acquainted with it all—I met Lady Teazle coming from Mr. Surface's so humbled, that she deigned to request ME to be her advocate with you—"
+    },
+    {
+      "role": 7,
+      "start": 629.01,
+      "end": 631.17,
+      "text": "And does Sir Oliver know all too?"
+    },
+    {
+      "role": 6,
+      "start": 631.17,
+      "end": 632.61,
+      "text": "Every circumstance!"
+    },
+    {
+      "role": 7,
+      "start": 632.61,
+      "end": 635.91,
+      "text": "What of the closet and the screen—hey?"
+    },
+    {
+      "role": 6,
+      "start": 635.91,
+      "end": 642.2,
+      "text": "Yes yes—and the little French Milliner. Oh, I have been vastly diverted with the story! ha! ha! ha!"
+    },
+    {
+      "role": 7,
+      "start": 642.2,
+      "end": 643.9,
+      "text": "'Twas very pleasant!"
+    },
+    {
+      "role": 6,
+      "start": 643.9,
+      "end": 649.06,
+      "text": "I never laugh'd more in my life, I assure you: ha! ha!"
+    },
+    {
+      "role": 7,
+      "start": 649.06,
+      "end": 652.56,
+      "text": "O vastly diverting! ha! ha!"
+    },
+    {
+      "role": 8,
+      "start": 652.56,
+      "end": 664.95,
+      "text": "To be sure Joseph with his Sentiments! ha! ha!"
+    },
+    {
+      "role": 7,
+      "start": 664.95,
+      "end": 670.94,
+      "text": "Yes his sentiments! ha! ha! a hypocritical Villain!"
+    },
+    {
+      "role": 6,
+      "start": 670.94,
+      "end": 676.17,
+      "text": "Aye and that Rogue Charles—to pull Sir Peter out of the closet: ha! ha!"
+    },
+    {
+      "role": 7,
+      "start": 676.17,
+      "end": 680.66,
+      "text": "Ha! ha! 'twas devilish entertaining to be sure—"
+    },
+    {
+      "role": 6,
+      "start": 680.66,
+      "end": 689.27,
+      "text": "Ha! ha! Egad, Sir Peter I should like to have seen your Face when the screen was thrown down—ha! ha!"
+    },
+    {
+      "role": 7,
+      "start": 689.27,
+      "end": 697.78,
+      "text": "Yes, my face when the Screen was thrown down: ha! ha! ha! O I must never show my head again!"
+    },
+    {
+      "role": 6,
+      "start": 697.78,
+      "end": 705.42,
+      "text": "But come—come it isn't fair to laugh at you neither my old Friend—tho' upon my soul I can't help it—"
+    },
+    {
+      "role": 7,
+      "start": 705.42,
+      "end": 720.63,
+      "text": "O pray don't restrain your mirth on my account: it does not hurt me at all—I laugh at the whole affair myself—Yes—yes—I think being a standing Jest for all one's acquaintance a very happy situation—"
+    },
+    {
+      "role": 7,
+      "start": 720.63,
+      "end": 730.88,
+      "text": "O yes—and then of a morning to read the Paragraphs about Mr. S—, Lady T—, and Sir P—, will be so entertaining!—I shall certainly leave town tomorrow and never look mankind in the Face again!"
+    },
+    {
+      "role": 8,
+      "start": 730.88,
+      "end": 748.18,
+      "text": "Without affectation Sir Peter, you may despise the ridicule of Fools—but I see Lady Teazle going towards the next Room—I am sure you must desire a Reconciliation as earnestly as she does."
+    },
+    {
+      "role": 6,
+      "start": 748.18,
+      "end": 762.67,
+      "text": "Perhaps MY being here prevents her coming to you—well I'll leave honest Rowley to mediate between you; but he must bring you all presently to Mr. Surface's—where I am now returning—if not to reclaim a Libertine, at least to expose Hypocrisy."
+    },
+    {
+      "role": 7,
+      "start": 762.67,
+      "end": 771.61,
+      "text": "Ah! I'll be present at your discovering yourself there with all my heart; though 'tis a vile unlucky Place for discoveries."
+    },
+    {
+      "role": 6,
+      "start": 771.61,
+      "end": 771.61,
+      "text": "However it is very convenient to the carrying on of my Plot that you all live so near one another!"
+    },
+    {
+      "role": 0,
+      "start": 771.61,
+      "end": 773.15,
+      "text": "Exit Sir Oliver."
+    },
+    {
+      "role": 8,
+      "start": 773.15,
+      "end": 774.71,
+      "text": "We'll follow—"
+    },
+    {
+      "role": 7,
+      "start": 774.71,
+      "end": 777.59,
+      "text": "She is not coming here you see, Rowley—"
+    },
+    {
+      "role": 8,
+      "start": 777.59,
+      "end": 787.74,
+      "text": "No but she has left the Door of that Room open you perceive.—see she is in Tears—!"
+    },
+    {
+      "role": 7,
+      "start": 787.74,
+      "end": 787.74,
+      "text": "She seems indeed to wish I should go to her.—how dejected she appears—"
+    },
+    {
+      "role": 8,
+      "start": 787.74,
+      "end": 787.74,
+      "text": "And will you refrain from comforting her—"
+    },
+    {
+      "role": 7,
+      "start": 787.74,
+      "end": 795.7,
+      "text": "Certainly a little mortification appears very becoming in a wife—don't you think it will do her good to let her Pine a little."
+    },
+    {
+      "role": 8,
+      "start": 795.7,
+      "end": 799.01,
+      "text": "O this is ungenerous in you—"
+    },
+    {
+      "role": 7,
+      "start": 799.01,
+      "end": 806.48,
+      "text": "Well I know not what to think—you remember Rowley the Letter I found of her's—evidently intended for Charles?"
+    },
+    {
+      "role": 8,
+      "start": 806.48,
+      "end": 818.76,
+      "text": "A mere forgery, Sir Peter—laid in your way on Purpose—this is one of the Points which I intend Snake shall give you conviction on—"
+    },
+    {
+      "role": 7,
+      "start": 818.76,
+      "end": 830.19,
+      "text": "I wish I were once satisfied of that—She looks this way—what a remarkably elegant Turn of the Head she has! Rowley I'll go to her—"
+    },
+    {
+      "role": 8,
+      "start": 830.19,
+      "end": 831.39,
+      "text": "Certainly—"
+    },
+    {
+      "role": 7,
+      "start": 831.39,
+      "end": 836.82,
+      "text": "Tho' when it is known that we are reconciled, People will laugh at me ten times more!"
+    },
+    {
+      "role": 8,
+      "start": 836.82,
+      "end": 843.38,
+      "text": "Let—them laugh—and retort their malice only by showing them you are happy in spite of it."
+    },
+    {
+      "role": 7,
+      "start": 843.38,
+      "end": 850.26,
+      "text": "Efaith so I will—and, if I'm not mistaken we may yet be the happiest couple in the country—"
+    },
+    {
+      "role": 8,
+      "start": 850.26,
+      "end": 854.74,
+      "text": "Nay Sir Peter—He who once lays aside suspicion—"
+    },
+    {
+      "role": 7,
+      "start": 854.74,
+      "end": 866.26,
+      "text": "Hold Master Rowley—if you have any Regard for me—never let me hear you utter anything like a Sentiment. I have had enough of THEM to serve me the rest of my Life."
+    },
+    {
+      "role": 0,
+      "start": 866.26,
+      "end": 868.18,
+      "text": "Exeunt."
+    }
+  ]
+}

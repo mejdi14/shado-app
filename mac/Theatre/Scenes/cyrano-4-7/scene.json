@@ -1,0 +1,671 @@
+{
+  "id": "cyrano-4-7",
+  "title": "De Guiche Stays to Fight",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene VII",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "First Cadet",
+    "Second Cadet",
+    "Carbon de Castel-Jaloux",
+    "Cadet",
+    "Another Cadet",
+    "Roxane",
+    "Cyrano",
+    "Third Cadet",
+    "Christian",
+    "Pikemen"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "DSayers",
+    "gloriana",
+    "ToddHW",
+    "LibriVox cast",
+    "LibriVox cast",
+    "musicalheart1",
+    "Adamski",
+    "msfry",
+    "catrose",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:32:35.21–00:37:01.14",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 265.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.1,
+      "text": "The same. De Guiche."
+    },
+    {
+      "role": 1,
+      "start": 3.1,
+      "end": 5.28,
+      "text": "It smells good here."
+    },
+    {
+      "role": 0,
+      "start": 5.28,
+      "end": 6.13,
+      "text": "Humming."
+    },
+    {
+      "role": 2,
+      "start": 6.13,
+      "end": 9.7,
+      "text": "Lo! Lo-lo!"
+    },
+    {
+      "role": 0,
+      "start": 9.7,
+      "end": 10.76,
+      "text": "Looking at him."
+    },
+    {
+      "role": 1,
+      "start": 10.76,
+      "end": 14.0,
+      "text": "What is the matter?—You are very red."
+    },
+    {
+      "role": 2,
+      "start": 14.0,
+      "end": 20.5,
+      "text": "The matter?—Nothing!—'Tis my blood—boiling at the thought of the coming battle!"
+    },
+    {
+      "role": 3,
+      "start": 20.5,
+      "end": 22.12,
+      "text": "Poum, poum—poum…"
+    },
+    {
+      "role": 0,
+      "start": 22.12,
+      "end": 23.2,
+      "text": "Turning round."
+    },
+    {
+      "role": 1,
+      "start": 23.2,
+      "end": 24.06,
+      "text": "What's that?"
+    },
+    {
+      "role": 0,
+      "start": 24.06,
+      "end": 25.45,
+      "text": "Slightly drunk."
+    },
+    {
+      "role": 3,
+      "start": 25.45,
+      "end": 27.97,
+      "text": "Nothing!…'Tis a song!—a little…"
+    },
+    {
+      "role": 1,
+      "start": 27.97,
+      "end": 29.83,
+      "text": "You are merry, my friend!"
+    },
+    {
+      "role": 3,
+      "start": 29.83,
+      "end": 32.82,
+      "text": "The approach of danger is intoxicating!"
+    },
+    {
+      "role": 0,
+      "start": 32.82,
+      "end": 36.03,
+      "text": "Calling Carbon de Castel-Jaloux, to give him an order."
+    },
+    {
+      "role": 1,
+      "start": 36.03,
+      "end": 37.47,
+      "text": "Captain! I…"
+    },
+    {
+      "role": 0,
+      "start": 37.47,
+      "end": 39.68,
+      "text": "He stops short on seeing him."
+    },
+    {
+      "role": 1,
+      "start": 39.68,
+      "end": 43.4,
+      "text": "Plague take me! but you look bravely, too!"
+    },
+    {
+      "role": 0,
+      "start": 43.4,
+      "end": 48.24,
+      "text": "Crimson in the face, hiding a bottle behind his back, with an evasive movement."
+    },
+    {
+      "role": 4,
+      "start": 48.24,
+      "end": 49.67,
+      "text": "Oh!…"
+    },
+    {
+      "role": 1,
+      "start": 49.67,
+      "end": 54.26,
+      "text": "I have one cannon left, and have had it carried there—"
+    },
+    {
+      "role": 0,
+      "start": 54.26,
+      "end": 56.09,
+      "text": "He points behind the scenes."
+    },
+    {
+      "role": 1,
+      "start": 56.09,
+      "end": 60.12,
+      "text": "—in that corner… Your men can use it in case of need."
+    },
+    {
+      "role": 0,
+      "start": 60.12,
+      "end": 61.55,
+      "text": "Reeling slightly."
+    },
+    {
+      "role": 5,
+      "start": 61.55,
+      "end": 63.18,
+      "text": "Charming attention!"
+    },
+    {
+      "role": 0,
+      "start": 63.18,
+      "end": 64.76,
+      "text": "With a gracious smile."
+    },
+    {
+      "role": 6,
+      "start": 64.76,
+      "end": 66.47,
+      "text": "Kind solicitude!"
+    },
+    {
+      "role": 1,
+      "start": 66.47,
+      "end": 69.01,
+      "text": "How? they are all gone crazy?"
+    },
+    {
+      "role": 0,
+      "start": 69.01,
+      "end": 69.01,
+      "text": "Drily."
+    },
+    {
+      "role": 1,
+      "start": 69.01,
+      "end": 73.28,
+      "text": "As you are not used to cannon, beware of the recoil."
+    },
+    {
+      "role": 2,
+      "start": 73.28,
+      "end": 73.86,
+      "text": "Pooh!"
+    },
+    {
+      "role": 0,
+      "start": 73.86,
+      "end": 76.09,
+      "text": "Furious, going up to him."
+    },
+    {
+      "role": 1,
+      "start": 76.09,
+      "end": 76.55,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 76.55,
+      "end": 81.14,
+      "text": "Gascon cannons never recoil!"
+    },
+    {
+      "role": 0,
+      "start": 81.14,
+      "end": 83.66,
+      "text": "Taking him by the arm and shaking him."
+    },
+    {
+      "role": 1,
+      "start": 83.66,
+      "end": 86.25,
+      "text": "You are tipsy!—but what with?"
+    },
+    {
+      "role": 0,
+      "start": 86.25,
+      "end": 86.25,
+      "text": "Grandiloquently."
+    },
+    {
+      "role": 2,
+      "start": 86.25,
+      "end": 90.26,
+      "text": "—With the smell of powder!"
+    },
+    {
+      "role": 0,
+      "start": 90.26,
+      "end": 94.91,
+      "text": "Shrugging his shoulders and pushing him away, then going quickly to Roxane."
+    },
+    {
+      "role": 1,
+      "start": 94.91,
+      "end": 98.33,
+      "text": "Briefly, Madame, what decision do you deign to take?"
+    },
+    {
+      "role": 7,
+      "start": 98.33,
+      "end": 99.57,
+      "text": "I stay here."
+    },
+    {
+      "role": 1,
+      "start": 99.57,
+      "end": 101.08,
+      "text": "You must fly!"
+    },
+    {
+      "role": 7,
+      "start": 101.08,
+      "end": 102.99,
+      "text": "No! I will stay."
+    },
+    {
+      "role": 1,
+      "start": 102.99,
+      "end": 106.24,
+      "text": "Since things are thus, give me a musket, one of you!"
+    },
+    {
+      "role": 4,
+      "start": 106.24,
+      "end": 107.27,
+      "text": "Wherefore?"
+    },
+    {
+      "role": 1,
+      "start": 107.27,
+      "end": 110.18,
+      "text": "Because I too—mean to remain."
+    },
+    {
+      "role": 8,
+      "start": 110.18,
+      "end": 113.19,
+      "text": "At last! This is true valor, Sir!"
+    },
+    {
+      "role": 2,
+      "start": 113.19,
+      "end": 119.47,
+      "text": "Then you are Gascon after all, spite of your lace collar?"
+    },
+    {
+      "role": 7,
+      "start": 119.47,
+      "end": 120.65,
+      "text": "What is all this?"
+    },
+    {
+      "role": 1,
+      "start": 120.65,
+      "end": 122.77,
+      "text": "I leave no woman in peril."
+    },
+    {
+      "role": 0,
+      "start": 122.77,
+      "end": 124.99,
+      "text": "To the first."
+    },
+    {
+      "role": 3,
+      "start": 124.99,
+      "end": 128.53,
+      "text": "Hark you! Think you not we might give him something to eat?"
+    },
+    {
+      "role": 0,
+      "start": 128.53,
+      "end": 131.29,
+      "text": "All the viands reappear as if by magic."
+    },
+    {
+      "role": 0,
+      "start": 131.29,
+      "end": 132.55,
+      "text": "Whose eyes sparkle."
+    },
+    {
+      "role": 1,
+      "start": 132.55,
+      "end": 133.61,
+      "text": "Victuals!"
+    },
+    {
+      "role": 9,
+      "start": 133.61,
+      "end": 136.84,
+      "text": "Yes, you'll see them coming from under every coat!"
+    },
+    {
+      "role": 0,
+      "start": 136.84,
+      "end": 138.9,
+      "text": "Controlling himself, haughtily."
+    },
+    {
+      "role": 1,
+      "start": 138.9,
+      "end": 141.89,
+      "text": "Do you think I will eat your leavings?"
+    },
+    {
+      "role": 0,
+      "start": 141.89,
+      "end": 143.11,
+      "text": "Saluting him."
+    },
+    {
+      "role": 8,
+      "start": 143.11,
+      "end": 144.56,
+      "text": "You make progress."
+    },
+    {
+      "role": 0,
+      "start": 144.56,
+      "end": 144.56,
+      "text": "Proudly, with a light touch of accent on the word 'breaking'."
+    },
+    {
+      "role": 1,
+      "start": 144.56,
+      "end": 148.47,
+      "text": "I will fight without br-r-eaking my fast!"
+    },
+    {
+      "role": 0,
+      "start": 148.47,
+      "end": 149.78,
+      "text": "With wild delight."
+    },
+    {
+      "role": 2,
+      "start": 149.78,
+      "end": 154.15,
+      "text": "Br-r-r-eaking! He has got the accent!"
+    },
+    {
+      "role": 0,
+      "start": 154.15,
+      "end": 155.49,
+      "text": "Laughing."
+    },
+    {
+      "role": 1,
+      "start": 155.49,
+      "end": 156.26,
+      "text": "I?"
+    },
+    {
+      "role": 2,
+      "start": 156.26,
+      "end": 158.65,
+      "text": "'Tis a Gascon!"
+    },
+    {
+      "role": 0,
+      "start": 158.65,
+      "end": 161.93,
+      "text": "All begin to dance."
+    },
+    {
+      "role": 0,
+      "start": 161.93,
+      "end": 165.32,
+      "text": "Who had disappeared behind the rampart, reappearing on the ridge."
+    },
+    {
+      "role": 4,
+      "start": 165.32,
+      "end": 169.27,
+      "text": "I have drawn my pikemen up in line. They are a resolute troop."
+    },
+    {
+      "role": 0,
+      "start": 169.27,
+      "end": 173.46,
+      "text": "He points to a row of pikes, the tops of which are seen over the ridge."
+    },
+    {
+      "role": 0,
+      "start": 173.46,
+      "end": 174.77,
+      "text": "Bowing to Roxane."
+    },
+    {
+      "role": 1,
+      "start": 174.77,
+      "end": 179.14,
+      "text": "Will you accept my hand, and accompany me while I review them?"
+    },
+    {
+      "role": 0,
+      "start": 179.14,
+      "end": 183.84,
+      "text": "She takes it, and they go up toward the rampart. All uncover and follow them."
+    },
+    {
+      "role": 0,
+      "start": 183.84,
+      "end": 185.85,
+      "text": "Going to Cyrano, eagerly."
+    },
+    {
+      "role": 10,
+      "start": 185.85,
+      "end": 187.09,
+      "text": "Tell me quickly!"
+    },
+    {
+      "role": 0,
+      "start": 187.09,
+      "end": 195.45,
+      "text": "As Roxane appears on the ridge, the tops of the lances disappear, lowered for the salute, and a shout is raised. She bows."
+    },
+    {
+      "role": 0,
+      "start": 195.45,
+      "end": 196.48,
+      "text": "Outside."
+    },
+    {
+      "role": 11,
+      "start": 196.48,
+      "end": 197.51,
+      "text": "Vivat!"
+    },
+    {
+      "role": 10,
+      "start": 197.51,
+      "end": 199.05,
+      "text": "What is this secret?"
+    },
+    {
+      "role": 8,
+      "start": 199.05,
+      "end": 200.76,
+      "text": "If Roxane should…"
+    },
+    {
+      "role": 10,
+      "start": 200.76,
+      "end": 201.52,
+      "text": "Should?…"
+    },
+    {
+      "role": 8,
+      "start": 201.52,
+      "end": 203.08,
+      "text": "Speak of the letters?…"
+    },
+    {
+      "role": 10,
+      "start": 203.08,
+      "end": 203.86,
+      "text": "Yes, I know!…"
+    },
+    {
+      "role": 8,
+      "start": 203.86,
+      "end": 206.68,
+      "text": "Do not spoil all by seeming surprised…"
+    },
+    {
+      "role": 10,
+      "start": 206.68,
+      "end": 207.24,
+      "text": "At what?"
+    },
+    {
+      "role": 8,
+      "start": 207.24,
+      "end": 215.25,
+      "text": "I must explain to you!… Oh! 'tis no great matter—I but thought of it to-day on seeing her. You have…"
+    },
+    {
+      "role": 10,
+      "start": 215.25,
+      "end": 216.23,
+      "text": "Tell quickly!"
+    },
+    {
+      "role": 8,
+      "start": 216.23,
+      "end": 220.8,
+      "text": "You have… written to her oftener than you think…"
+    },
+    {
+      "role": 10,
+      "start": 220.8,
+      "end": 221.68,
+      "text": "How so?"
+    },
+    {
+      "role": 8,
+      "start": 221.68,
+      "end": 230.88,
+      "text": "Thus, 'faith! I had taken it in hand to express your flame for you!… At times I wrote without saying, 'I am writing!'"
+    },
+    {
+      "role": 10,
+      "start": 230.88,
+      "end": 231.59,
+      "text": "Ah!…"
+    },
+    {
+      "role": 8,
+      "start": 231.59,
+      "end": 232.74,
+      "text": "'Tis simple enough!"
+    },
+    {
+      "role": 10,
+      "start": 232.74,
+      "end": 237.61,
+      "text": "But how did you contrive, since we have been cut off, thus… to?…"
+    },
+    {
+      "role": 8,
+      "start": 237.61,
+      "end": 240.99,
+      "text": "…Oh! before dawn… I was able to get through…"
+    },
+    {
+      "role": 0,
+      "start": 240.99,
+      "end": 242.38,
+      "text": "Folding his arms."
+    },
+    {
+      "role": 10,
+      "start": 242.38,
+      "end": 250.34,
+      "text": "That was simple, too? And how oft, pray you, have I written?… Twice in the week?… Three times?… Four?…"
+    },
+    {
+      "role": 8,
+      "start": 250.34,
+      "end": 251.56,
+      "text": "More often still."
+    },
+    {
+      "role": 10,
+      "start": 251.56,
+      "end": 252.94,
+      "text": "What! Every day?"
+    },
+    {
+      "role": 8,
+      "start": 252.94,
+      "end": 255.89,
+      "text": "Yes, every day,—twice."
+    },
+    {
+      "role": 0,
+      "start": 255.89,
+      "end": 255.89,
+      "text": "Violently."
+    },
+    {
+      "role": 10,
+      "start": 255.89,
+      "end": 259.71,
+      "text": "And that became so mad a joy for you, that you braved death…"
+    },
+    {
+      "role": 0,
+      "start": 259.71,
+      "end": 261.48,
+      "text": "Seeing Roxane returning."
+    },
+    {
+      "role": 8,
+      "start": 261.48,
+      "end": 263.72,
+      "text": "Hush! Not before her!"
+    },
+    {
+      "role": 0,
+      "start": 263.72,
+      "end": 265.93,
+      "text": "He goes hurriedly into his tent."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "id": "cyrano-1-7",
+  "title": "To the Porte de Nesle",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene VII",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Le Bret",
+    "Voice from the Stage",
+    "Cuigy",
+    "Brissaille",
+    "Lignière",
+    "Actress",
+    "Another Actress",
+    "All the Women",
+    "Jodelet",
+    "All"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "Algy Pug",
+    "LibriVox cast",
+    "arnaldo4455",
+    "Kristingj",
+    "gloriana",
+    "hggarrett",
+    "JoFriday21",
+    "LibriVox cast",
+    "ElleyKat",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:52:02.70–00:56:57.65",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 294.95,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.24,
+      "text": "Cyrano, Le Bret. Then actors, actresses, Cuigy, Brissaille, Lignière, the porter, the violinists."
+    },
+    {
+      "role": 0,
+      "start": 9.24,
+      "end": 10.98,
+      "text": "Falling into Le Bret's arms."
+    },
+    {
+      "role": 1,
+      "start": 10.98,
+      "end": 13.68,
+      "text": "A rendezvous… from her!…"
+    },
+    {
+      "role": 2,
+      "start": 13.68,
+      "end": 15.39,
+      "text": "You're sad no more!"
+    },
+    {
+      "role": 1,
+      "start": 15.39,
+      "end": 19.48,
+      "text": "Ah! Let the world go burn! She knows I live!"
+    },
+    {
+      "role": 2,
+      "start": 19.48,
+      "end": 21.78,
+      "text": "Now you'll be calm, I hope?"
+    },
+    {
+      "role": 0,
+      "start": 21.78,
+      "end": 23.61,
+      "text": "Beside himself for joy."
+    },
+    {
+      "role": 1,
+      "start": 23.61,
+      "end": 36.11,
+      "text": "Calm? I now calm? I'll be frenetic, frantic,—raving mad! Oh, for an army to attack!—a host! I've ten hearts in my breast; a score of arms; No dwarfs to cleave in twain!…"
+    },
+    {
+      "role": 0,
+      "start": 36.11,
+      "end": 36.11,
+      "text": "Wildly."
+    },
+    {
+      "role": 1,
+      "start": 36.11,
+      "end": 38.27,
+      "text": "No! Giants now!"
+    },
+    {
+      "role": 0,
+      "start": 38.27,
+      "end": 47.75,
+      "text": "For a few moments the shadows of the actors have been moving on the stage, whispers are heard—the rehearsal is beginning. The violinists are in their places."
+    },
+    {
+      "role": 3,
+      "start": 47.75,
+      "end": 51.07,
+      "text": "Hollo there! Silence! We rehearse!"
+    },
+    {
+      "role": 0,
+      "start": 51.07,
+      "end": 51.07,
+      "text": "Laughing."
+    },
+    {
+      "role": 1,
+      "start": 51.07,
+      "end": 53.02,
+      "text": "We go!"
+    },
+    {
+      "role": 0,
+      "start": 53.02,
+      "end": 60.21,
+      "text": "He moves away. By the big door enter Cuigy, Brissaille, and some officers, holding up Lignière, who is drunk."
+    },
+    {
+      "role": 4,
+      "start": 60.21,
+      "end": 61.58,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 1,
+      "start": 61.58,
+      "end": 63.33,
+      "text": "Well, what now?"
+    },
+    {
+      "role": 4,
+      "start": 63.33,
+      "end": 65.7,
+      "text": "A lusty thrush They're bringing you!"
+    },
+    {
+      "role": 0,
+      "start": 65.7,
+      "end": 67.24,
+      "text": "Recognizing him."
+    },
+    {
+      "role": 1,
+      "start": 67.24,
+      "end": 69.9,
+      "text": "Lignière!… What has chanced?"
+    },
+    {
+      "role": 4,
+      "start": 69.9,
+      "end": 70.89,
+      "text": "He seeks you!"
+    },
+    {
+      "role": 5,
+      "start": 70.89,
+      "end": 72.31,
+      "text": "He dare not go home!"
+    },
+    {
+      "role": 1,
+      "start": 72.31,
+      "end": 73.19,
+      "text": "Why not?"
+    },
+    {
+      "role": 0,
+      "start": 73.19,
+      "end": 74.98,
+      "text": "In a husky voice, showing him a crumpled letter."
+    },
+    {
+      "role": 6,
+      "start": 74.98,
+      "end": 95.7,
+      "text": "This letter warns me… that a hundred men… Revenge that threatens me… that song, you know—At the Porte de Nesle. To get to my own house I must pass there… I dare not!… Give me leave To sleep to-night beneath your roof! Allow…"
+    },
+    {
+      "role": 1,
+      "start": 95.7,
+      "end": 98.63,
+      "text": "A hundred men? You'll sleep in your own bed!"
+    },
+    {
+      "role": 0,
+      "start": 98.63,
+      "end": 98.63,
+      "text": "Frightened."
+    },
+    {
+      "role": 6,
+      "start": 98.63,
+      "end": 99.58,
+      "text": "But—"
+    },
+    {
+      "role": 0,
+      "start": 99.58,
+      "end": 105.04,
+      "text": "In a terrible voice, showing him the lighted lantern held by the porter, who is listening curiously."
+    },
+    {
+      "role": 1,
+      "start": 105.04,
+      "end": 106.73,
+      "text": "Take the lantern."
+    },
+    {
+      "role": 0,
+      "start": 106.73,
+      "end": 108.18,
+      "text": "Lignière seizes it."
+    },
+    {
+      "role": 1,
+      "start": 108.18,
+      "end": 113.06,
+      "text": "Let us start! I swear That I will make your bed to-night myself!"
+    },
+    {
+      "role": 0,
+      "start": 113.06,
+      "end": 114.3,
+      "text": "To the officers."
+    },
+    {
+      "role": 1,
+      "start": 114.3,
+      "end": 117.31,
+      "text": "Follow; some stay behind, as witnesses!"
+    },
+    {
+      "role": 4,
+      "start": 117.31,
+      "end": 118.52,
+      "text": "A hundred!…"
+    },
+    {
+      "role": 1,
+      "start": 118.52,
+      "end": 121.57,
+      "text": "Less, to-night—would be too few!"
+    },
+    {
+      "role": 0,
+      "start": 121.57,
+      "end": 126.78,
+      "text": "The actors and actresses, in their costumes, have come down from the stage, and are listening."
+    },
+    {
+      "role": 2,
+      "start": 126.78,
+      "end": 128.78,
+      "text": "But why embroil yourself?"
+    },
+    {
+      "role": 1,
+      "start": 128.78,
+      "end": 130.68,
+      "text": "Le Bret who scolds!"
+    },
+    {
+      "role": 2,
+      "start": 130.68,
+      "end": 132.71,
+      "text": "That worthless drunkard!—"
+    },
+    {
+      "role": 0,
+      "start": 132.71,
+      "end": 134.78,
+      "text": "Slapping Lignière on the shoulder."
+    },
+    {
+      "role": 1,
+      "start": 134.78,
+      "end": 155.53,
+      "text": "Wherefore? For this cause;—This wine-barrel, this cask of Burgundy, Did, on a day, an action full of grace; As he was leaving church, he saw his love Take holy water—he, who is affeared At water's taste, ran quickly to the stoup, And drank it all, to the last drop!…"
+    },
+    {
+      "role": 7,
+      "start": 155.53,
+      "end": 157.7,
+      "text": "Indeed, that was a graceful thing!"
+    },
+    {
+      "role": 1,
+      "start": 157.7,
+      "end": 160.4,
+      "text": "Ay, was it not?"
+    },
+    {
+      "role": 0,
+      "start": 160.4,
+      "end": 161.3,
+      "text": "To the others."
+    },
+    {
+      "role": 7,
+      "start": 161.3,
+      "end": 163.85,
+      "text": "But why a hundred men 'gainst one poor rhymer?"
+    },
+    {
+      "role": 1,
+      "start": 163.85,
+      "end": 164.6,
+      "text": "March!"
+    },
+    {
+      "role": 0,
+      "start": 164.6,
+      "end": 165.81,
+      "text": "To the officers."
+    },
+    {
+      "role": 1,
+      "start": 165.81,
+      "end": 174.39,
+      "text": "Gentlemen, when you shall see me charge, Bear me no succor, none, whate'er the odds!"
+    },
+    {
+      "role": 0,
+      "start": 174.39,
+      "end": 175.67,
+      "text": "Jumping from the stage."
+    },
+    {
+      "role": 8,
+      "start": 175.67,
+      "end": 177.27,
+      "text": "Oh! I shall come and see!"
+    },
+    {
+      "role": 1,
+      "start": 177.27,
+      "end": 178.15,
+      "text": "Come, then!"
+    },
+    {
+      "role": 0,
+      "start": 178.15,
+      "end": 181.07,
+      "text": "Jumping down—to an old actor."
+    },
+    {
+      "role": 8,
+      "start": 181.07,
+      "end": 182.07,
+      "text": "And you?…"
+    },
+    {
+      "role": 1,
+      "start": 182.07,
+      "end": 193.82,
+      "text": "Come all—the Doctor, Isabel, Leander, Come, for you shall add, in a motley swarm, The farce Italian to this Spanish drama!"
+    },
+    {
+      "role": 0,
+      "start": 193.82,
+      "end": 195.24,
+      "text": "Dancing for joy."
+    },
+    {
+      "role": 9,
+      "start": 195.24,
+      "end": 198.74,
+      "text": "Bravo!—a mantle, quick!—my hood!"
+    },
+    {
+      "role": 10,
+      "start": 198.74,
+      "end": 199.64,
+      "text": "Come on!"
+    },
+    {
+      "role": 1,
+      "start": 199.64,
+      "end": 203.15,
+      "text": "Play us a march, gentlemen of the band!"
+    },
+    {
+      "role": 0,
+      "start": 203.15,
+      "end": 209.25,
+      "text": "The violinists join the procession, which is forming. They take the footlights, and divide them for torches."
+    },
+    {
+      "role": 1,
+      "start": 209.25,
+      "end": 216.12,
+      "text": "Brave officers! next, women in costume, And, twenty paces on—"
+    },
+    {
+      "role": 0,
+      "start": 216.12,
+      "end": 217.47,
+      "text": "He takes his place."
+    },
+    {
+      "role": 1,
+      "start": 217.47,
+      "end": 236.31,
+      "text": "I all alone, Beneath the plume that Glory lends, herself, To deck my beaver—proud as Scipio!…—You hear me?—I forbid you succor me!—One, two three! Porter, open wide the doors!"
+    },
+    {
+      "role": 0,
+      "start": 236.31,
+      "end": 240.99,
+      "text": "The porter opens the doors; a view of old Paris in the moonlight is seen."
+    },
+    {
+      "role": 1,
+      "start": 240.99,
+      "end": 264.68,
+      "text": "Ah!… Paris wrapped in night! half nebulous: The moonlight streams o'er the blue-shadowed roofs; A lovely frame for this wild battle-scene; Beneath the vapor's floating scarves, the Seine Trembles, mysterious, like a magic mirror, And, shortly, you shall see what you shall see!"
+    },
+    {
+      "role": 11,
+      "start": 264.68,
+      "end": 266.78,
+      "text": "To the Porte de Nesle!"
+    },
+    {
+      "role": 0,
+      "start": 266.78,
+      "end": 268.41,
+      "text": "Standing on the threshold."
+    },
+    {
+      "role": 1,
+      "start": 268.41,
+      "end": 270.76,
+      "text": "Ay, to the Porte de Nesle!"
+    },
+    {
+      "role": 0,
+      "start": 270.76,
+      "end": 272.26,
+      "text": "Turning to the actress."
+    },
+    {
+      "role": 1,
+      "start": 272.26,
+      "end": 276.98,
+      "text": "Did you not ask, young lady, for what cause Against this rhymer fivescore men were sent?"
+    },
+    {
+      "role": 0,
+      "start": 276.98,
+      "end": 278.27,
+      "text": "He draws his sword; then, calmly."
+    },
+    {
+      "role": 1,
+      "start": 278.27,
+      "end": 281.56,
+      "text": "'Twas that they knew him for a friend of mine!"
+    },
+    {
+      "role": 0,
+      "start": 281.56,
+      "end": 293.83,
+      "text": "He goes out. Lignière staggers first after him, then the actresses on the officers' arms—the actors. The procession starts to the sound of the violins and in the faint light of the candles."
+    },
+    {
+      "role": 0,
+      "start": 293.83,
+      "end": 294.95,
+      "text": "Curtain."
+    }
+  ]
+}

@@ -1,0 +1,887 @@
+{
+  "id": "cyrano-3-11",
+  "title": "The Man from the Moon",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene XI",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:38:52.18–00:48:27.91",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 575.73,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.04,
+      "text": "Cyrano, De Guiche."
+    },
+    {
+      "role": 0,
+      "start": 3.04,
+      "end": 5.84,
+      "text": "Who enters, masked, feeling his way in the dark."
+    },
+    {
+      "role": 1,
+      "start": 5.84,
+      "end": 8.69,
+      "text": "What can that cursed Friar be about?"
+    },
+    {
+      "role": 2,
+      "start": 8.69,
+      "end": 11.98,
+      "text": "The devil!… If he knows my voice!"
+    },
+    {
+      "role": 0,
+      "start": 11.98,
+      "end": 16.99,
+      "text": "Letting go with one hand, he pretends to turn an invisible key. Solemnly."
+    },
+    {
+      "role": 2,
+      "start": 16.99,
+      "end": 25.37,
+      "text": "Cric! Crac! Assume thou, Cyrano, to serve the turn, The accent of thy native Bergerac!…"
+    },
+    {
+      "role": 0,
+      "start": 25.37,
+      "end": 26.98,
+      "text": "Looking at the house."
+    },
+    {
+      "role": 1,
+      "start": 26.98,
+      "end": 31.18,
+      "text": "'Tis there. I see dim,—this mask hinders me!"
+    },
+    {
+      "role": 0,
+      "start": 31.18,
+      "end": 46.59,
+      "text": "He is about to enter, when Cyrano leaps from the balcony, holding on to the branch, which bends, dropping him between the door and De Guiche; he pretends to fall heavily, as from a great height, and lies flat on the ground, motionless, as if stunned. De Guiche starts back."
+    },
+    {
+      "role": 1,
+      "start": 46.59,
+      "end": 47.63,
+      "text": "What's this?"
+    },
+    {
+      "role": 0,
+      "start": 47.63,
+      "end": 53.84,
+      "text": "When he looks up, the branch has sprung back into its place. He sees only the sky, and is lost in amazement."
+    },
+    {
+      "role": 1,
+      "start": 53.84,
+      "end": 55.6,
+      "text": "Where fell that man from?"
+    },
+    {
+      "role": 0,
+      "start": 55.6,
+      "end": 58.46,
+      "text": "Sitting up, and speaking with a Gascon accent."
+    },
+    {
+      "role": 2,
+      "start": 58.46,
+      "end": 60.39,
+      "text": "From the moon!"
+    },
+    {
+      "role": 1,
+      "start": 60.39,
+      "end": 61.13,
+      "text": "From?…"
+    },
+    {
+      "role": 0,
+      "start": 61.13,
+      "end": 62.63,
+      "text": "In a dreamy voice."
+    },
+    {
+      "role": 2,
+      "start": 62.63,
+      "end": 64.19,
+      "text": "What's o'clock?"
+    },
+    {
+      "role": 1,
+      "start": 64.19,
+      "end": 66.31,
+      "text": "He's lost his mind, for sure!"
+    },
+    {
+      "role": 2,
+      "start": 66.31,
+      "end": 71.21,
+      "text": "What hour? What country this? What month? What day?"
+    },
+    {
+      "role": 1,
+      "start": 71.21,
+      "end": 72.0,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 72.0,
+      "end": 74.64,
+      "text": "I am stupefied!"
+    },
+    {
+      "role": 1,
+      "start": 74.64,
+      "end": 75.56,
+      "text": "Sir!"
+    },
+    {
+      "role": 2,
+      "start": 75.56,
+      "end": 79.47,
+      "text": "Like a bomb I fell from the moon!"
+    },
+    {
+      "role": 0,
+      "start": 79.47,
+      "end": 80.72,
+      "text": "Impatiently."
+    },
+    {
+      "role": 1,
+      "start": 80.72,
+      "end": 81.67,
+      "text": "Come now!"
+    },
+    {
+      "role": 0,
+      "start": 81.67,
+      "end": 83.84,
+      "text": "Rising, in a terrible voice."
+    },
+    {
+      "role": 2,
+      "start": 83.84,
+      "end": 86.05,
+      "text": "I say,—the moon!"
+    },
+    {
+      "role": 0,
+      "start": 86.05,
+      "end": 87.03,
+      "text": "Recoiling."
+    },
+    {
+      "role": 1,
+      "start": 87.03,
+      "end": 90.57,
+      "text": "Good, good! let it be so!… He's raving mad!"
+    },
+    {
+      "role": 0,
+      "start": 90.57,
+      "end": 91.75,
+      "text": "Walking up to him."
+    },
+    {
+      "role": 2,
+      "start": 91.75,
+      "end": 95.13,
+      "text": "I say from the moon! I mean no metaphor!…"
+    },
+    {
+      "role": 1,
+      "start": 95.13,
+      "end": 95.94,
+      "text": "But…"
+    },
+    {
+      "role": 2,
+      "start": 95.94,
+      "end": 106.01,
+      "text": "Was't a hundred years—a minute, since?—I cannot guess what time that fall embraced!—That I was in that saffron-colored ball?"
+    },
+    {
+      "role": 0,
+      "start": 106.01,
+      "end": 107.58,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 1,
+      "start": 107.58,
+      "end": 109.38,
+      "text": "Good! let me pass!"
+    },
+    {
+      "role": 0,
+      "start": 109.38,
+      "end": 110.73,
+      "text": "Intercepting him."
+    },
+    {
+      "role": 2,
+      "start": 110.73,
+      "end": 120.39,
+      "text": "Where am I? Tell the truth! Fear not to tell! Oh, spare me not! Where? where? Have I fallen like a shooting star?"
+    },
+    {
+      "role": 1,
+      "start": 120.39,
+      "end": 121.52,
+      "text": "Morbleu!"
+    },
+    {
+      "role": 2,
+      "start": 121.52,
+      "end": 135.7,
+      "text": "The fall was lightning-quick! no time to choose Where I should fall—I know not where it be! Oh, tell me! Is it on a moon or earth, that my posterior weight has landed me?"
+    },
+    {
+      "role": 1,
+      "start": 135.7,
+      "end": 137.09,
+      "text": "I tell you, Sir…"
+    },
+    {
+      "role": 0,
+      "start": 137.09,
+      "end": 140.48,
+      "text": "With a screech of terror, which makes De Guiche start back."
+    },
+    {
+      "role": 2,
+      "start": 140.48,
+      "end": 146.55,
+      "text": "No? Can it be? I'm on A planet where men have black faces?"
+    },
+    {
+      "role": 0,
+      "start": 146.55,
+      "end": 148.3,
+      "text": "Putting a hand to his face."
+    },
+    {
+      "role": 1,
+      "start": 148.3,
+      "end": 148.88,
+      "text": "What?"
+    },
+    {
+      "role": 0,
+      "start": 148.88,
+      "end": 150.35,
+      "text": "Feigning great alarm."
+    },
+    {
+      "role": 2,
+      "start": 150.35,
+      "end": 153.43,
+      "text": "Am I in Africa? A native you?"
+    },
+    {
+      "role": 0,
+      "start": 153.43,
+      "end": 155.14,
+      "text": "Who has remembered his mask."
+    },
+    {
+      "role": 1,
+      "start": 155.14,
+      "end": 156.55,
+      "text": "This mask of mine…"
+    },
+    {
+      "role": 0,
+      "start": 156.55,
+      "end": 158.08,
+      "text": "Pretending to be reassured."
+    },
+    {
+      "role": 2,
+      "start": 158.08,
+      "end": 161.85,
+      "text": "In Venice? ha!—or Rome?"
+    },
+    {
+      "role": 0,
+      "start": 161.85,
+      "end": 163.06,
+      "text": "Trying to pass."
+    },
+    {
+      "role": 1,
+      "start": 163.06,
+      "end": 164.5,
+      "text": "A lady waits…"
+    },
+    {
+      "role": 0,
+      "start": 164.5,
+      "end": 165.71,
+      "text": "Quite reassured."
+    },
+    {
+      "role": 2,
+      "start": 165.71,
+      "end": 169.16,
+      "text": "Oh-ho! I am in Paris!"
+    },
+    {
+      "role": 0,
+      "start": 169.16,
+      "end": 171.0,
+      "text": "Smiling in spite of himself."
+    },
+    {
+      "role": 1,
+      "start": 171.0,
+      "end": 172.63,
+      "text": "The fool is comical!"
+    },
+    {
+      "role": 2,
+      "start": 172.63,
+      "end": 173.66,
+      "text": "You laugh?"
+    },
+    {
+      "role": 1,
+      "start": 173.66,
+      "end": 176.13,
+      "text": "I laugh, But would get by!"
+    },
+    {
+      "role": 0,
+      "start": 176.13,
+      "end": 177.62,
+      "text": "Beaming with joy."
+    },
+    {
+      "role": 2,
+      "start": 177.62,
+      "end": 180.09,
+      "text": "I have shot back to Paris!"
+    },
+    {
+      "role": 0,
+      "start": 180.09,
+      "end": 183.6,
+      "text": "Quite at ease, laughing, dusting himself, bowing."
+    },
+    {
+      "role": 2,
+      "start": 183.6,
+      "end": 196.81,
+      "text": "Come—pardon me—by the last water-spout, Covered with ether,—accident of travel! My eyes still full of star-dust, and my spurs Encumbered by the planets' filaments!"
+    },
+    {
+      "role": 0,
+      "start": 196.81,
+      "end": 198.59,
+      "text": "Picking something off his sleeve."
+    },
+    {
+      "role": 2,
+      "start": 198.59,
+      "end": 201.85,
+      "text": "Ha! on my doublet?—ah, a comet's hair!…"
+    },
+    {
+      "role": 0,
+      "start": 201.85,
+      "end": 203.93,
+      "text": "He puffs as if to blow it away."
+    },
+    {
+      "role": 0,
+      "start": 203.93,
+      "end": 205.26,
+      "text": "Beside himself."
+    },
+    {
+      "role": 1,
+      "start": 205.26,
+      "end": 206.1,
+      "text": "Sir!…"
+    },
+    {
+      "role": 0,
+      "start": 206.1,
+      "end": 211.43,
+      "text": "Just as he is about to pass, holds out his leg as if to show him something and stops him."
+    },
+    {
+      "role": 2,
+      "start": 211.43,
+      "end": 232.4,
+      "text": "In my leg—the calf—there is a tooth Of the Great Bear, and, passing Neptune close, I would avoid his trident's point, and fell, Thus sitting, plump, right in the Scales! My weight Is marked, still registered, up there in heaven!"
+    },
+    {
+      "role": 0,
+      "start": 232.4,
+      "end": 237.45,
+      "text": "Hurriedly preventing De Guiche from passing, and detaining him by the button of his doublet."
+    },
+    {
+      "role": 2,
+      "start": 237.45,
+      "end": 243.43,
+      "text": "I swear to you that if you squeezed my nose It would spout milk!"
+    },
+    {
+      "role": 1,
+      "start": 243.43,
+      "end": 244.53,
+      "text": "Milk?"
+    },
+    {
+      "role": 2,
+      "start": 244.53,
+      "end": 246.81,
+      "text": "From the Milky Way!"
+    },
+    {
+      "role": 1,
+      "start": 246.81,
+      "end": 248.75,
+      "text": "Oh, go to hell!"
+    },
+    {
+      "role": 0,
+      "start": 248.75,
+      "end": 250.18,
+      "text": "Crossing his arms."
+    },
+    {
+      "role": 2,
+      "start": 250.18,
+      "end": 261.48,
+      "text": "I fall, Sir, out of heaven! Now, would you credit it, that as I fell I saw that Sirius wears a nightcap? True!"
+    },
+    {
+      "role": 0,
+      "start": 261.48,
+      "end": 262.66,
+      "text": "Confidentially."
+    },
+    {
+      "role": 2,
+      "start": 262.66,
+      "end": 266.3,
+      "text": "The other Bear is still too small to bite."
+    },
+    {
+      "role": 0,
+      "start": 266.3,
+      "end": 267.22,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 267.22,
+      "end": 271.35,
+      "text": "I went through the Lyre, but I snapped a cord;"
+    },
+    {
+      "role": 0,
+      "start": 271.35,
+      "end": 272.68,
+      "text": "Grandiloquent."
+    },
+    {
+      "role": 2,
+      "start": 272.68,
+      "end": 286.68,
+      "text": "I mean to write the whole thing in a book; The small gold stars, that, wrapped up in my cloak, I carried safe away at no small risks, Will serve for asterisks i' the printed page!"
+    },
+    {
+      "role": 1,
+      "start": 286.68,
+      "end": 289.18,
+      "text": "Come, make an end! I want…"
+    },
+    {
+      "role": 2,
+      "start": 289.18,
+      "end": 291.71,
+      "text": "Oh-ho! You are sly!"
+    },
+    {
+      "role": 1,
+      "start": 291.71,
+      "end": 292.51,
+      "text": "Sir!"
+    },
+    {
+      "role": 2,
+      "start": 292.51,
+      "end": 300.55,
+      "text": "You would worm all out of me!—the way The moon is made, and if men breathe and live In its rotund cucurbita?"
+    },
+    {
+      "role": 0,
+      "start": 300.55,
+      "end": 301.51,
+      "text": "Angrily."
+    },
+    {
+      "role": 1,
+      "start": 301.51,
+      "end": 302.93,
+      "text": "No, no! I want…"
+    },
+    {
+      "role": 2,
+      "start": 302.93,
+      "end": 308.83,
+      "text": "Ha, ha!—to know how I got up? Hark, it was by a method all my own."
+    },
+    {
+      "role": 0,
+      "start": 308.83,
+      "end": 309.66,
+      "text": "Wearied."
+    },
+    {
+      "role": 1,
+      "start": 309.66,
+      "end": 310.72,
+      "text": "He's mad!"
+    },
+    {
+      "role": 0,
+      "start": 310.72,
+      "end": 311.99,
+      "text": "Contemptuously."
+    },
+    {
+      "role": 2,
+      "start": 311.99,
+      "end": 321.74,
+      "text": "No! not for me the stupid eagle Of Regiomontanus, nor the timid Pigeon of Archytas—neither of those!"
+    },
+    {
+      "role": 1,
+      "start": 321.74,
+      "end": 324.96,
+      "text": "Ay, 'tis a fool! But 'tis a learned fool!"
+    },
+    {
+      "role": 2,
+      "start": 324.96,
+      "end": 327.82,
+      "text": "No imitator I of other men!"
+    },
+    {
+      "role": 0,
+      "start": 327.82,
+      "end": 335.05,
+      "text": "De Guiche has succeeded in getting by, and goes toward Roxane's door. Cyrano follows him, ready to stop him by force."
+    },
+    {
+      "role": 2,
+      "start": 335.05,
+      "end": 338.69,
+      "text": "Six novel methods, all, this brain invented!"
+    },
+    {
+      "role": 0,
+      "start": 338.69,
+      "end": 339.8,
+      "text": "Turning round."
+    },
+    {
+      "role": 1,
+      "start": 339.8,
+      "end": 340.8,
+      "text": "Six?"
+    },
+    {
+      "role": 0,
+      "start": 340.8,
+      "end": 341.94,
+      "text": "Volubly."
+    },
+    {
+      "role": 2,
+      "start": 341.94,
+      "end": 360.73,
+      "text": "First, with body naked as your hand, Festooned about with crystal flacons, full O' th' tears the early morning dew distils; My body to the sun's fierce rays exposed To let it suck me up, as 't sucks the dew!"
+    },
+    {
+      "role": 0,
+      "start": 360.73,
+      "end": 363.87,
+      "text": "Surprised, making one step toward Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 363.87,
+      "end": 366.1,
+      "text": "Ah! that makes one!"
+    },
+    {
+      "role": 0,
+      "start": 366.1,
+      "end": 369.21,
+      "text": "Stepping back, and enticing him further away."
+    },
+    {
+      "role": 2,
+      "start": 369.21,
+      "end": 383.89,
+      "text": "And then, the second way, To generate wind—for my impetus—To rarefy air, in a cedar case, By mirrors placed icosahedron-wise."
+    },
+    {
+      "role": 0,
+      "start": 383.89,
+      "end": 385.39,
+      "text": "Making another step."
+    },
+    {
+      "role": 1,
+      "start": 385.39,
+      "end": 386.14,
+      "text": "Two!"
+    },
+    {
+      "role": 0,
+      "start": 386.14,
+      "end": 387.85,
+      "text": "Still stepping backward."
+    },
+    {
+      "role": 2,
+      "start": 387.85,
+      "end": 405.21,
+      "text": "Or—for I have some mechanic skill—To make a grasshopper, with springs of steel, And launch myself by quick succeeding fires Saltpeter-fed to the stars' pastures blue!"
+    },
+    {
+      "role": 0,
+      "start": 405.21,
+      "end": 408.98,
+      "text": "Unconsciously following him and counting on his fingers."
+    },
+    {
+      "role": 1,
+      "start": 408.98,
+      "end": 410.07,
+      "text": "Three!"
+    },
+    {
+      "role": 2,
+      "start": 410.07,
+      "end": 420.2,
+      "text": "Or (since fumes have property to mount)—To charge a globe with fumes, sufficiently To carry me aloft!"
+    },
+    {
+      "role": 0,
+      "start": 420.2,
+      "end": 422.83,
+      "text": "Same play, more and more astonished."
+    },
+    {
+      "role": 1,
+      "start": 422.83,
+      "end": 424.49,
+      "text": "Well, that makes four!"
+    },
+    {
+      "role": 2,
+      "start": 424.49,
+      "end": 435.85,
+      "text": "Or smear myself with marrow from a bull, Since, at the lowest point of Zodiac, Phoebus well loves to suck that marrow up!"
+    },
+    {
+      "role": 0,
+      "start": 435.85,
+      "end": 436.83,
+      "text": "Amazed."
+    },
+    {
+      "role": 1,
+      "start": 436.83,
+      "end": 437.87,
+      "text": "Five!"
+    },
+    {
+      "role": 0,
+      "start": 437.87,
+      "end": 443.16,
+      "text": "Who, while speaking, had drawn him to the other side of the square near a bench."
+    },
+    {
+      "role": 2,
+      "start": 443.16,
+      "end": 469.39,
+      "text": "Sitting on an iron platform—thence To throw a magnet in the air. This is A method well conceived—the magnet flown, Infallibly the iron will pursue: Then quick! relaunch your magnet, and you thus Can mount and mount unmeasured distances!"
+    },
+    {
+      "role": 1,
+      "start": 469.39,
+      "end": 474.64,
+      "text": "Here are six excellent expedients! Which of the six chose you?"
+    },
+    {
+      "role": 2,
+      "start": 474.64,
+      "end": 476.94,
+      "text": "Why, none!—a seventh!"
+    },
+    {
+      "role": 1,
+      "start": 476.94,
+      "end": 479.08,
+      "text": "Astonishing! What was it?"
+    },
+    {
+      "role": 2,
+      "start": 479.08,
+      "end": 480.55,
+      "text": "I'll recount."
+    },
+    {
+      "role": 1,
+      "start": 480.55,
+      "end": 483.62,
+      "text": "This wild eccentric becomes interesting!"
+    },
+    {
+      "role": 0,
+      "start": 483.62,
+      "end": 487.41,
+      "text": "Making a noise like the waves, with weird gestures."
+    },
+    {
+      "role": 2,
+      "start": 487.41,
+      "end": 489.68,
+      "text": "Houuh! Houuh!"
+    },
+    {
+      "role": 1,
+      "start": 489.68,
+      "end": 490.67,
+      "text": "Well."
+    },
+    {
+      "role": 2,
+      "start": 490.67,
+      "end": 492.27,
+      "text": "You have guessed?"
+    },
+    {
+      "role": 1,
+      "start": 492.27,
+      "end": 493.33,
+      "text": "Not I!"
+    },
+    {
+      "role": 2,
+      "start": 493.33,
+      "end": 524.88,
+      "text": "The tide! I' th' witching hour when the moon woos the wave, I laid me, fresh from a sea-bath, on the shore—And, failing not to put head foremost—for The hair holds the sea-water in its mesh—I rose in air, straight! straight! like angel's flight, And mounted, mounted, gently, effortless,… When lo! a sudden shock! Then…"
+    },
+    {
+      "role": 0,
+      "start": 524.88,
+      "end": 528.36,
+      "text": "Overcome by curiosity, sitting down on the bench."
+    },
+    {
+      "role": 1,
+      "start": 528.36,
+      "end": 529.26,
+      "text": "Then?"
+    },
+    {
+      "role": 2,
+      "start": 529.26,
+      "end": 530.87,
+      "text": "Oh! then…"
+    },
+    {
+      "role": 0,
+      "start": 530.87,
+      "end": 533.58,
+      "text": "Suddenly returning to his natural voice."
+    },
+    {
+      "role": 2,
+      "start": 533.58,
+      "end": 538.34,
+      "text": "The quarter's gone—I'll hinder you no more: The marriage-vows are made."
+    },
+    {
+      "role": 0,
+      "start": 538.34,
+      "end": 539.51,
+      "text": "Springing up."
+    },
+    {
+      "role": 1,
+      "start": 539.51,
+      "end": 542.7,
+      "text": "What? Am I mad? That voice?"
+    },
+    {
+      "role": 0,
+      "start": 542.7,
+      "end": 549.86,
+      "text": "The house-door opens. Lackeys appear carrying lighted candelabra. Light. Cyrano gracefully uncovers."
+    },
+    {
+      "role": 1,
+      "start": 549.86,
+      "end": 552.46,
+      "text": "That nose—Cyrano?"
+    },
+    {
+      "role": 0,
+      "start": 552.46,
+      "end": 553.46,
+      "text": "Bowing."
+    },
+    {
+      "role": 2,
+      "start": 553.46,
+      "end": 558.1,
+      "text": "Cyrano. While we were chatting, they have plighted troth."
+    },
+    {
+      "role": 1,
+      "start": 558.1,
+      "end": 558.93,
+      "text": "Who?"
+    },
+    {
+      "role": 0,
+      "start": 558.93,
+      "end": 574.56,
+      "text": "He turns round. Tableau. Behind the lackeys appear Roxane and Christian, holding each other by the hand. The friar follows them, smiling. Ragueneau also holds a candlestick. The duenna closes the rear, bewildered, having made a hasty toilet."
+    },
+    {
+      "role": 1,
+      "start": 574.56,
+      "end": 575.73,
+      "text": "Heavens!"
+    }
+  ]
+}

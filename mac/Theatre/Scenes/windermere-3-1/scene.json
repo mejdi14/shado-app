@@ -1,0 +1,1863 @@
+{
+  "id": "windermere-3-1",
+  "title": "Lord Darlington’s Rooms",
+  "play": "Lady Windermere’s Fan",
+  "author": "Oscar Wilde",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Lady Windermere",
+    "Mrs. Erlynne",
+    "Lord Augustus",
+    "Dumby",
+    "Lord Windermere",
+    "Lord Darlington",
+    "Cecil Graham"
+  ],
+  "readers": [
+    "Annoying Twit",
+    "Kristin Hughes",
+    "Elizabeth Klett",
+    "Chrystian J. Gonzalez",
+    "Geoff Cowgill",
+    "Joe Earley",
+    "Simon Taylor",
+    "Chugosh"
+  ],
+  "sourceURL": "https://archive.org/download/lady_windermeres_fan_1002_librivox/windermere_3_wilde_64kb.mp3",
+  "sourceRange": "00:00:20.39–00:22:47.13, 00:22:49.27–00:22:51.29, 00:22:47.13–00:22:49.27, 00:22:51.29–00:27:39.19",
+  "textURL": "https://www.gutenberg.org/ebooks/790",
+  "duration": 1638.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 21.05,
+      "text": "Lord Darlington’s Rooms. A large sofa is in front of fireplace R. At the back of the stage a curtain is drawn across the window. Doors L. and R. Table R. with writing materials. Table C. with syphons, glasses, and Tantalus frame. Table L. with cigar and cigarette box. Lamps lit."
+    },
+    {
+      "role": 0,
+      "start": 21.05,
+      "end": 23.47,
+      "text": "Standing by the fireplace."
+    },
+    {
+      "role": 1,
+      "start": 23.47,
+      "end": 39.75,
+      "text": "Why doesn’t he come? This waiting is horrible. He should be here. Why is he not here, to wake by passionate words some fire within me? I am cold—cold as a loveless thing. Arthur must have read my letter by this time."
+    },
+    {
+      "role": 1,
+      "start": 39.75,
+      "end": 57.67,
+      "text": "If he cared for me, he would have come after me, would have taken me back by force. But he doesn’t care. He’s entrammelled by this woman—fascinated by her—dominated by her. If a woman wants to hold a man, she has merely to appeal to what is worst in him."
+    },
+    {
+      "role": 1,
+      "start": 57.67,
+      "end": 70.43,
+      "text": "We make gods of men and they leave us. Others make brutes of them and they fawn and are faithful. How hideous life is! … Oh! it was mad of me to come here, horribly mad."
+    },
+    {
+      "role": 1,
+      "start": 70.43,
+      "end": 83.99,
+      "text": "And yet, which is the worst, I wonder, to be at the mercy of a man who loves one, or the wife of a man who in one’s own house dishonours one? What woman knows? What woman in the whole world?"
+    },
+    {
+      "role": 1,
+      "start": 83.99,
+      "end": 98.32,
+      "text": "But will he love me always, this man to whom I am giving my life? What do I bring him? Lips that have lost the note of joy, eyes that are blinded by tears, chill hands and icy heart."
+    },
+    {
+      "role": 1,
+      "start": 98.32,
+      "end": 117.74,
+      "text": "I bring him nothing. I must go back—no; I can’t go back, my letter has put me in their power—Arthur would not take me back! That fatal letter! No! Lord Darlington leaves England to-morrow. I will go with him—I have no choice."
+    },
+    {
+      "role": 0,
+      "start": 117.74,
+      "end": 121.83,
+      "text": "Sits down for a few moments. Then starts up and puts on her cloak."
+    },
+    {
+      "role": 1,
+      "start": 121.83,
+      "end": 134.05,
+      "text": "No, no! I will go back, let Arthur do with me what he pleases. I can’t wait here. It has been madness my coming. I must go at once. As for Lord Darlington—Oh!"
+    },
+    {
+      "role": 1,
+      "start": 134.05,
+      "end": 144.53,
+      "text": "here he is! What shall I do? What can I say to him? Will he let me go away at all? I have heard that men are brutal, horrible … Oh!"
+    },
+    {
+      "role": 0,
+      "start": 144.53,
+      "end": 146.87,
+      "text": "Hides her face in her hands."
+    },
+    {
+      "role": 0,
+      "start": 146.87,
+      "end": 149.2,
+      "text": "Enter Mrs. Erlynne L."
+    },
+    {
+      "role": 2,
+      "start": 149.2,
+      "end": 150.78,
+      "text": "Lady Windermere!"
+    },
+    {
+      "role": 0,
+      "start": 150.78,
+      "end": 154.75,
+      "text": "Lady Windermere starts and looks up. Then recoils in contempt."
+    },
+    {
+      "role": 2,
+      "start": 154.75,
+      "end": 160.73,
+      "text": "Thank Heaven I am in time. You must go back to your husband’s house immediately."
+    },
+    {
+      "role": 1,
+      "start": 160.73,
+      "end": 161.99,
+      "text": "Must?"
+    },
+    {
+      "role": 0,
+      "start": 161.99,
+      "end": 161.99,
+      "text": "Authoritatively."
+    },
+    {
+      "role": 2,
+      "start": 161.99,
+      "end": 168.43,
+      "text": "Yes, you must! There is not a second to be lost. Lord Darlington may return at any moment."
+    },
+    {
+      "role": 1,
+      "start": 168.43,
+      "end": 169.93,
+      "text": "Don’t come near me!"
+    },
+    {
+      "role": 2,
+      "start": 169.93,
+      "end": 182.4,
+      "text": "Oh! You are on the brink of ruin, you are on the brink of a hideous precipice. You must leave this place at once, my carriage is waiting at the corner of the street. You must come with me and drive straight home."
+    },
+    {
+      "role": 0,
+      "start": 182.4,
+      "end": 186.37,
+      "text": "Lady Windermere throws off her cloak and flings it on the sofa."
+    },
+    {
+      "role": 2,
+      "start": 186.37,
+      "end": 187.96,
+      "text": "What are you doing?"
+    },
+    {
+      "role": 1,
+      "start": 187.96,
+      "end": 201.44,
+      "text": "Mrs. Erlynne—if you had not come here, I would have gone back. But now that I see you, I feel that nothing in the whole world would induce me to live under the same roof as Lord Windermere. You fill me with horror."
+    },
+    {
+      "role": 1,
+      "start": 201.44,
+      "end": 214.19,
+      "text": "There is something about you that stirs the wildest—rage within me. And I know why you are here. My husband sent you to lure me back that I might serve as a blind to whatever relations exist between you and him."
+    },
+    {
+      "role": 2,
+      "start": 214.19,
+      "end": 217.63,
+      "text": "Oh! You don’t think that—you can’t."
+    },
+    {
+      "role": 1,
+      "start": 217.63,
+      "end": 231.9,
+      "text": "Go back to my husband, Mrs. Erlynne. He belongs to you and not to me. I suppose he is afraid of a scandal. Men are such cowards. They outrage every law of the world, and are afraid of the world’s tongue."
+    },
+    {
+      "role": 1,
+      "start": 231.9,
+      "end": 246.07,
+      "text": "But he had better prepare himself. He shall have a scandal. He shall have the worst scandal there has been in London for years. He shall see his name in every vile paper, mine on every hideous placard."
+    },
+    {
+      "role": 2,
+      "start": 246.07,
+      "end": 248.22,
+      "text": "No—no—"
+    },
+    {
+      "role": 1,
+      "start": 248.22,
+      "end": 264.87,
+      "text": "Yes! he shall. Had he come himself, I admit I would have gone back to the life of degradation you and he had prepared for me—I was going back—but to stay himself at home, and to send you as his messenger—oh! it was infamous—infamous."
+    },
+    {
+      "role": 0,
+      "start": 264.87,
+      "end": 266.28,
+      "text": "C."
+    },
+    {
+      "role": 2,
+      "start": 266.28,
+      "end": 280.62,
+      "text": "Lady Windermere, you wrong me horribly—you wrong your husband horribly. He doesn’t know you are here—he thinks you are safe in your own house. He thinks you are asleep in your own room. He never read the mad letter you wrote to him!"
+    },
+    {
+      "role": 0,
+      "start": 280.62,
+      "end": 281.47,
+      "text": "R."
+    },
+    {
+      "role": 1,
+      "start": 281.47,
+      "end": 282.86,
+      "text": "Never read it!"
+    },
+    {
+      "role": 2,
+      "start": 282.86,
+      "end": 285.74,
+      "text": "No—he knows nothing about it."
+    },
+    {
+      "role": 1,
+      "start": 285.74,
+      "end": 287.93,
+      "text": "How simple you think me!"
+    },
+    {
+      "role": 0,
+      "start": 287.93,
+      "end": 289.32,
+      "text": "Going to her."
+    },
+    {
+      "role": 1,
+      "start": 289.32,
+      "end": 291.21,
+      "text": "You are lying to me!"
+    },
+    {
+      "role": 0,
+      "start": 291.21,
+      "end": 292.75,
+      "text": "Restraining herself."
+    },
+    {
+      "role": 2,
+      "start": 292.75,
+      "end": 296.33,
+      "text": "I am not. I am telling you the truth."
+    },
+    {
+      "role": 1,
+      "start": 296.33,
+      "end": 310.99,
+      "text": "If my husband didn’t read my letter, how is it that you are here? Who told you I had left the house you were shameless enough to enter? Who told you where I had gone to? My husband told you, and sent you to decoy me back."
+    },
+    {
+      "role": 0,
+      "start": 310.99,
+      "end": 312.42,
+      "text": "Crosses L."
+    },
+    {
+      "role": 0,
+      "start": 312.42,
+      "end": 314.05,
+      "text": "R.C."
+    },
+    {
+      "role": 2,
+      "start": 314.05,
+      "end": 320.12,
+      "text": "Your husband has never seen the letter. I—saw it, I opened it. I—read it."
+    },
+    {
+      "role": 0,
+      "start": 320.12,
+      "end": 321.52,
+      "text": "Turning to her."
+    },
+    {
+      "role": 1,
+      "start": 321.52,
+      "end": 326.14,
+      "text": "You opened a letter of mine to my husband? You wouldn’t dare!"
+    },
+    {
+      "role": 2,
+      "start": 326.14,
+      "end": 340.3,
+      "text": "Dare! Oh! to save you from the abyss into which you are falling, there is nothing in the world I would not dare, nothing in the whole world. Here is the letter. Your husband has never read it. He never shall read it."
+    },
+    {
+      "role": 0,
+      "start": 340.3,
+      "end": 342.03,
+      "text": "Going to fireplace."
+    },
+    {
+      "role": 2,
+      "start": 342.03,
+      "end": 344.06,
+      "text": "It should never have been written."
+    },
+    {
+      "role": 0,
+      "start": 344.06,
+      "end": 346.99,
+      "text": "Tears it and throws it into the fire."
+    },
+    {
+      "role": 0,
+      "start": 346.99,
+      "end": 350.16,
+      "text": "With infinite contempt in her voice and look."
+    },
+    {
+      "role": 1,
+      "start": 350.16,
+      "end": 356.87,
+      "text": "How do I know that that was my letter after all? You seem to think the commonest device can take me in!"
+    },
+    {
+      "role": 2,
+      "start": 356.87,
+      "end": 372.68,
+      "text": "Oh! why do you disbelieve everything I tell you? What object do you think I have in coming here, except to save you from utter ruin, to save you from the consequence of a hideous mistake? That letter that is burnt now was your letter. I swear it to you!"
+    },
+    {
+      "role": 0,
+      "start": 372.68,
+      "end": 372.68,
+      "text": "Slowly."
+    },
+    {
+      "role": 1,
+      "start": 372.68,
+      "end": 382.58,
+      "text": "You took good care to burn it before I had examined it. I cannot trust you. You, whose whole life is a lie, could you speak the truth about anything?"
+    },
+    {
+      "role": 0,
+      "start": 382.58,
+      "end": 383.88,
+      "text": "Sits down."
+    },
+    {
+      "role": 0,
+      "start": 383.88,
+      "end": 383.88,
+      "text": "Hurriedly."
+    },
+    {
+      "role": 2,
+      "start": 383.88,
+      "end": 391.35,
+      "text": "Think as you like about me—say what you choose against me, but go back, go back to the husband you love."
+    },
+    {
+      "role": 0,
+      "start": 391.35,
+      "end": 391.35,
+      "text": "Sullenly."
+    },
+    {
+      "role": 1,
+      "start": 391.35,
+      "end": 393.29,
+      "text": "I do not love him!"
+    },
+    {
+      "role": 2,
+      "start": 393.29,
+      "end": 396.39,
+      "text": "You do, and you know that he loves you."
+    },
+    {
+      "role": 1,
+      "start": 396.39,
+      "end": 410.12,
+      "text": "He does not understand what love is. He understands it as little as you do—but I see what you want. It would be a great advantage for you to get me back. Dear Heaven! what a life I would have then!"
+    },
+    {
+      "role": 1,
+      "start": 410.12,
+      "end": 423.41,
+      "text": "Living at the mercy of a woman who has neither mercy nor pity in her, a woman whom it is an infamy to meet, a degradation to know, a vile woman, a woman who comes between husband and wife!"
+    },
+    {
+      "role": 0,
+      "start": 423.41,
+      "end": 425.45,
+      "text": "With a gesture of despair."
+    },
+    {
+      "role": 2,
+      "start": 425.45,
+      "end": 440.0,
+      "text": "Lady Windermere, Lady Windermere, don’t say such terrible things. You don’t know how terrible they are, how terrible and how unjust. Listen, you must listen!"
+    },
+    {
+      "role": 2,
+      "start": 440.0,
+      "end": 451.1,
+      "text": "Only go back to your husband, and I promise you never to communicate with him again on any pretext—never to see him—never to have anything to do with his life or yours."
+    },
+    {
+      "role": 2,
+      "start": 451.1,
+      "end": 460.3,
+      "text": "The money that he gave me, he gave me not through love, but through hatred, not in worship, but in contempt. The hold I have over him—"
+    },
+    {
+      "role": 0,
+      "start": 460.3,
+      "end": 461.43,
+      "text": "Rising."
+    },
+    {
+      "role": 1,
+      "start": 461.43,
+      "end": 463.67,
+      "text": "Ah! you admit you have a hold!"
+    },
+    {
+      "role": 2,
+      "start": 463.67,
+      "end": 470.11,
+      "text": "Yes, and I will tell you what it is. It is his love for you, Lady Windermere."
+    },
+    {
+      "role": 1,
+      "start": 470.11,
+      "end": 472.47,
+      "text": "You expect me to believe that?"
+    },
+    {
+      "role": 2,
+      "start": 472.47,
+      "end": 492.96,
+      "text": "You must believe it! It is true. It is his love for you that has made him submit to—oh! call it what you like, tyranny, threats, anything you choose. But it is his love for you. His desire to spare you—shame, yes, shame and disgrace."
+    },
+    {
+      "role": 1,
+      "start": 492.96,
+      "end": 497.55,
+      "text": "What do you mean? You are insolent! What have I to do with you?"
+    },
+    {
+      "role": 0,
+      "start": 497.55,
+      "end": 497.55,
+      "text": "Humbly."
+    },
+    {
+      "role": 2,
+      "start": 497.55,
+      "end": 512.72,
+      "text": "Nothing. I know it—but I tell you that your husband loves you—that you may never meet with such love again in your whole life—that such love you will never meet—and that if you throw it away,"
+    },
+    {
+      "role": 2,
+      "start": 512.72,
+      "end": 522.9,
+      "text": "the day may come when you will starve for love and it will not be given to you, beg for love and it will be denied you—Oh! Arthur loves you!"
+    },
+    {
+      "role": 1,
+      "start": 522.9,
+      "end": 526.99,
+      "text": "Arthur? And you tell me there is nothing between you?"
+    },
+    {
+      "role": 2,
+      "start": 526.99,
+      "end": 546.06,
+      "text": "Lady Windermere, before Heaven your husband is guiltless of all offence towards you! And I—I tell you that had it ever occurred to me that such a monstrous suspicion would have entered your mind, I would have died rather than have crossed your life or his—oh! died, gladly died!"
+    },
+    {
+      "role": 0,
+      "start": 546.06,
+      "end": 548.2,
+      "text": "Moves away to sofa R."
+    },
+    {
+      "role": 1,
+      "start": 548.2,
+      "end": 555.84,
+      "text": "You talk as if you had a heart. Women like you have no hearts. Heart is not in you. You are bought and sold."
+    },
+    {
+      "role": 0,
+      "start": 555.84,
+      "end": 557.54,
+      "text": "Sits L.C."
+    },
+    {
+      "role": 0,
+      "start": 557.54,
+      "end": 569.38,
+      "text": "Starts, with a gesture of pain. Then restrains herself, and comes over to where Lady Windermere is sitting. As she speaks, she stretches out her hands towards her, but does not dare to touch her."
+    },
+    {
+      "role": 2,
+      "start": 569.38,
+      "end": 584.16,
+      "text": "Believe what you choose about me. I am not worth a moment’s sorrow. But don’t spoil your beautiful young life on my account! You don’t know what may be in store for you, unless you leave this house at once."
+    },
+    {
+      "role": 2,
+      "start": 584.16,
+      "end": 602.99,
+      "text": "You don’t know what it is to fall into the pit, to be despised, mocked, abandoned, sneered at—to be an outcast! to find the door shut against one, to have to creep in by hideous byways, afraid every moment lest the mask should be stripped from one’s face,"
+    },
+    {
+      "role": 2,
+      "start": 602.99,
+      "end": 621.35,
+      "text": "and all the while to hear the laughter, the horrible laughter of the world, a thing more tragic than all the tears the world has ever shed. You don’t know what it is. One pays for one’s sin, and then one pays again, and all one’s life one pays."
+    },
+    {
+      "role": 2,
+      "start": 621.35,
+      "end": 641.74,
+      "text": "You must never know that.—As for me, if suffering be an expiation, then at this moment I have expiated all my faults, whatever they have been; for to-night you have made a heart in one who had it not, made it and broken it.—But let that pass."
+    },
+    {
+      "role": 2,
+      "start": 641.74,
+      "end": 655.07,
+      "text": "I may have wrecked my own life, but I will not let you wreck yours. You—why, you are a mere girl, you would be lost. You haven’t got the kind of brains that enables a woman to get back. You have neither the wit nor the courage."
+    },
+    {
+      "role": 2,
+      "start": 655.07,
+      "end": 670.3,
+      "text": "You couldn’t stand dishonour! No! Go back, Lady Windermere, to the husband who loves you, whom you love. You have a child, Lady Windermere. Go back to that child who even now, in pain or in joy, may be calling to you."
+    },
+    {
+      "role": 0,
+      "start": 670.3,
+      "end": 672.89,
+      "text": "Lady Windermere rises."
+    },
+    {
+      "role": 2,
+      "start": 672.89,
+      "end": 684.39,
+      "text": "God gave you that child. He will require from you that you make his life fine, that you watch over him. What answer will you make to God if his life is ruined through you?"
+    },
+    {
+      "role": 2,
+      "start": 684.39,
+      "end": 695.65,
+      "text": "Back to your house, Lady Windermere—your husband loves you! He has never swerved for a moment from the love he bears you. But even if he had a thousand loves, you must stay with your child."
+    },
+    {
+      "role": 2,
+      "start": 695.65,
+      "end": 706.58,
+      "text": "If he was harsh to you, you must stay with your child. If he ill-treated you, you must stay with your child. If he abandoned you, your place is with your child."
+    },
+    {
+      "role": 0,
+      "start": 706.58,
+      "end": 710.88,
+      "text": "Lady Windermere bursts into tears and buries her face in her hands."
+    },
+    {
+      "role": 0,
+      "start": 710.88,
+      "end": 712.68,
+      "text": "Rushing to her."
+    },
+    {
+      "role": 2,
+      "start": 712.68,
+      "end": 714.84,
+      "text": "Lady Windermere!"
+    },
+    {
+      "role": 0,
+      "start": 714.84,
+      "end": 719.12,
+      "text": "Holding out her hands to her, helplessly, as a child might do."
+    },
+    {
+      "role": 1,
+      "start": 719.12,
+      "end": 722.12,
+      "text": "Take me home. Take me home."
+    },
+    {
+      "role": 0,
+      "start": 722.12,
+      "end": 727.84,
+      "text": "Is about to embrace her. Then restrains herself. There is a look of wonderful joy in her face."
+    },
+    {
+      "role": 2,
+      "start": 727.84,
+      "end": 731.03,
+      "text": "Come! Where is your cloak?"
+    },
+    {
+      "role": 0,
+      "start": 731.03,
+      "end": 732.96,
+      "text": "Getting it from sofa."
+    },
+    {
+      "role": 2,
+      "start": 732.96,
+      "end": 736.45,
+      "text": "Here. Put it on. Come at once!"
+    },
+    {
+      "role": 0,
+      "start": 736.45,
+      "end": 738.2,
+      "text": "They go to the door."
+    },
+    {
+      "role": 1,
+      "start": 738.2,
+      "end": 741.46,
+      "text": "Stop! Don’t you hear voices?"
+    },
+    {
+      "role": 2,
+      "start": 741.46,
+      "end": 743.75,
+      "text": "No, no! There was no one!"
+    },
+    {
+      "role": 1,
+      "start": 743.75,
+      "end": 754.99,
+      "text": "Yes, there is! Listen! Oh! that is my husband’s voice! He is coming in! Save me! Oh, it’s some plot! You have sent for him."
+    },
+    {
+      "role": 0,
+      "start": 754.99,
+      "end": 756.91,
+      "text": "Voices outside."
+    },
+    {
+      "role": 2,
+      "start": 756.91,
+      "end": 763.42,
+      "text": "Silence! I’m here to save you, if I can. But I fear it is too late! There!"
+    },
+    {
+      "role": 0,
+      "start": 763.42,
+      "end": 765.78,
+      "text": "Points to the curtain across the window."
+    },
+    {
+      "role": 2,
+      "start": 765.78,
+      "end": 770.0,
+      "text": "The first chance you have, slip out, if you ever get a chance!"
+    },
+    {
+      "role": 1,
+      "start": 770.0,
+      "end": 771.43,
+      "text": "But you?"
+    },
+    {
+      "role": 2,
+      "start": 771.43,
+      "end": 774.41,
+      "text": "Oh! never mind me. I’ll face them."
+    },
+    {
+      "role": 0,
+      "start": 774.41,
+      "end": 778.04,
+      "text": "Lady Windermere hides herself behind the curtain."
+    },
+    {
+      "role": 0,
+      "start": 778.04,
+      "end": 779.78,
+      "text": "Outside."
+    },
+    {
+      "role": 3,
+      "start": 779.78,
+      "end": 783.21,
+      "text": "Nonsense, dear Windermere, you must not leave me!"
+    },
+    {
+      "role": 2,
+      "start": 783.21,
+      "end": 787.55,
+      "text": "Lord Augustus! Then it is I who am lost!"
+    },
+    {
+      "role": 0,
+      "start": 787.55,
+      "end": 793.15,
+      "text": "Hesitates for a moment, then looks round and sees door R., and exits through it."
+    },
+    {
+      "role": 0,
+      "start": 793.15,
+      "end": 800.77,
+      "text": "Enter Lord Darlington, Mr. Dumby, Lord Windermere, Lord Augustus Lorton, and Mr. Cecil Graham."
+    },
+    {
+      "role": 4,
+      "start": 800.77,
+      "end": 807.42,
+      "text": "What a nuisance their turning us out of the club at this hour! It’s only two o’clock."
+    },
+    {
+      "role": 0,
+      "start": 807.42,
+      "end": 809.52,
+      "text": "Sinks into a chair."
+    },
+    {
+      "role": 4,
+      "start": 809.52,
+      "end": 816.98,
+      "text": "The lively part of the evening is only just beginning."
+    },
+    {
+      "role": 0,
+      "start": 816.98,
+      "end": 819.45,
+      "text": "Yawns and closes his eyes."
+    },
+    {
+      "role": 5,
+      "start": 819.45,
+      "end": 829.36,
+      "text": "It is very good of you, Lord Darlington, allowing Augustus to force our company on you, but I’m afraid I can’t stay long."
+    },
+    {
+      "role": 6,
+      "start": 829.36,
+      "end": 834.06,
+      "text": "Really! I am so sorry! You’ll take a cigar, won’t you?"
+    },
+    {
+      "role": 5,
+      "start": 834.06,
+      "end": 835.7,
+      "text": "Thanks!"
+    },
+    {
+      "role": 0,
+      "start": 835.7,
+      "end": 837.29,
+      "text": "Sits down."
+    },
+    {
+      "role": 0,
+      "start": 837.29,
+      "end": 839.04,
+      "text": "To Lord Windermere."
+    },
+    {
+      "role": 3,
+      "start": 839.04,
+      "end": 845.52,
+      "text": "My dear boy, you must not dream of going. I have a great deal to talk to you about, of demmed importance, too."
+    },
+    {
+      "role": 0,
+      "start": 845.52,
+      "end": 848.24,
+      "text": "Sits down with him at L. table."
+    },
+    {
+      "role": 7,
+      "start": 848.24,
+      "end": 853.76,
+      "text": "Oh! We all know what that is! Tuppy can’t talk about anything but Mrs. Erlynne."
+    },
+    {
+      "role": 5,
+      "start": 853.76,
+      "end": 857.83,
+      "text": "Well, that is no business of yours, is it, Cecil?"
+    },
+    {
+      "role": 7,
+      "start": 857.83,
+      "end": 864.78,
+      "text": "None! That is why it interests me. My own business always bores me to death. I prefer other people’s."
+    },
+    {
+      "role": 6,
+      "start": 864.78,
+      "end": 869.63,
+      "text": "Have something to drink, you fellows. Cecil, you’ll have a whisky and soda?"
+    },
+    {
+      "role": 7,
+      "start": 869.63,
+      "end": 871.41,
+      "text": "Thanks."
+    },
+    {
+      "role": 0,
+      "start": 871.41,
+      "end": 873.98,
+      "text": "Goes to table with Lord Darlington."
+    },
+    {
+      "role": 7,
+      "start": 873.98,
+      "end": 877.67,
+      "text": "Mrs. Erlynne looked very handsome to-night, didn’t she?"
+    },
+    {
+      "role": 6,
+      "start": 877.67,
+      "end": 880.43,
+      "text": "I am not one of her admirers."
+    },
+    {
+      "role": 7,
+      "start": 880.43,
+      "end": 889.76,
+      "text": "I usen’t to be, but I am now. Why! she actually made me introduce her to poor dear Aunt Caroline. I believe she is going to lunch there."
+    },
+    {
+      "role": 0,
+      "start": 889.76,
+      "end": 891.15,
+      "text": "In Purple."
+    },
+    {
+      "role": 6,
+      "start": 891.15,
+      "end": 892.27,
+      "text": "No?"
+    },
+    {
+      "role": 7,
+      "start": 892.27,
+      "end": 894.36,
+      "text": "She is, really."
+    },
+    {
+      "role": 6,
+      "start": 894.36,
+      "end": 900.56,
+      "text": "Excuse me, you fellows. I’m going away to-morrow. And I have to write a few letters."
+    },
+    {
+      "role": 0,
+      "start": 900.56,
+      "end": 903.37,
+      "text": "Goes to writing table and sits down."
+    },
+    {
+      "role": 4,
+      "start": 903.37,
+      "end": 905.91,
+      "text": "Clever woman, Mrs. Erlynne."
+    },
+    {
+      "role": 7,
+      "start": 905.91,
+      "end": 909.18,
+      "text": "Hallo, Dumby! I thought you were asleep."
+    },
+    {
+      "role": 4,
+      "start": 909.18,
+      "end": 912.28,
+      "text": "I am, I usually am!"
+    },
+    {
+      "role": 3,
+      "start": 912.28,
+      "end": 919.74,
+      "text": "A very clever woman. Knows perfectly well what a demmed fool I am—knows it as well as I do myself."
+    },
+    {
+      "role": 0,
+      "start": 919.74,
+      "end": 922.7,
+      "text": "Cecil Graham comes towards him laughing."
+    },
+    {
+      "role": 3,
+      "start": 922.7,
+      "end": 930.03,
+      "text": "Ah, you may laugh, my boy, but it is a great thing to come across a woman who thoroughly understands one."
+    },
+    {
+      "role": 4,
+      "start": 930.03,
+      "end": 935.03,
+      "text": "It is an awfully dangerous thing. They always end by marrying one."
+    },
+    {
+      "role": 7,
+      "start": 935.03,
+      "end": 943.81,
+      "text": "But I thought, Tuppy, you were never going to see her again! Yes! you told me so yesterday evening at the club. You said you’d heard—"
+    },
+    {
+      "role": 0,
+      "start": 943.81,
+      "end": 945.46,
+      "text": "Whispering to him."
+    },
+    {
+      "role": 3,
+      "start": 945.46,
+      "end": 948.07,
+      "text": "Oh, she’s explained that."
+    },
+    {
+      "role": 7,
+      "start": 948.07,
+      "end": 950.67,
+      "text": "And the Wiesbaden affair?"
+    },
+    {
+      "role": 3,
+      "start": 950.67,
+      "end": 953.43,
+      "text": "She’s explained that too."
+    },
+    {
+      "role": 4,
+      "start": 953.43,
+      "end": 957.08,
+      "text": "And her income, Tuppy? Has she explained that?"
+    },
+    {
+      "role": 0,
+      "start": 957.08,
+      "end": 958.93,
+      "text": "In a very serious voice."
+    },
+    {
+      "role": 3,
+      "start": 958.93,
+      "end": 961.51,
+      "text": "She’s going to explain that to-morrow."
+    },
+    {
+      "role": 0,
+      "start": 961.51,
+      "end": 964.44,
+      "text": "Cecil Graham goes back to C. table."
+    },
+    {
+      "role": 4,
+      "start": 964.44,
+      "end": 975.25,
+      "text": "Awfully commercial, women nowadays. Our grandmothers threw their caps over the mills, of course, but, by Jove, their granddaughters only throw their caps over mills that can raise the wind for them."
+    },
+    {
+      "role": 3,
+      "start": 975.25,
+      "end": 978.91,
+      "text": "You want to make her out a wicked woman. She is not!"
+    },
+    {
+      "role": 7,
+      "start": 978.91,
+      "end": 985.62,
+      "text": "Oh! Wicked women bother one. Good women bore one. That is the only difference between them."
+    },
+    {
+      "role": 0,
+      "start": 985.62,
+      "end": 987.37,
+      "text": "Puffing a cigar."
+    },
+    {
+      "role": 3,
+      "start": 987.37,
+      "end": 989.88,
+      "text": "Mrs. Erlynne has a future before her."
+    },
+    {
+      "role": 4,
+      "start": 989.88,
+      "end": 993.11,
+      "text": "Mrs. Erlynne has a past before her."
+    },
+    {
+      "role": 3,
+      "start": 993.11,
+      "end": 998.45,
+      "text": "I prefer women with a past. They’re always so demmed amusing to talk to."
+    },
+    {
+      "role": 7,
+      "start": 998.45,
+      "end": 1003.34,
+      "text": "Well, you’ll have lots of topics of conversation with her, Tuppy."
+    },
+    {
+      "role": 0,
+      "start": 1003.34,
+      "end": 1005.58,
+      "text": "Rising and going to him."
+    },
+    {
+      "role": 3,
+      "start": 1005.58,
+      "end": 1010.55,
+      "text": "You’re getting annoying, dear-boy; you’re getting demmed annoying."
+    },
+    {
+      "role": 0,
+      "start": 1010.55,
+      "end": 1013.42,
+      "text": "Puts his hands on his shoulders."
+    },
+    {
+      "role": 7,
+      "start": 1013.42,
+      "end": 1020.55,
+      "text": "Now, Tuppy, you’ve lost your figure and you’ve lost your character. Don’t lose your temper; you have only got one."
+    },
+    {
+      "role": 3,
+      "start": 1020.55,
+      "end": 1024.45,
+      "text": "My dear boy, if I wasn’t the most good-natured man in London—"
+    },
+    {
+      "role": 7,
+      "start": 1024.45,
+      "end": 1027.39,
+      "text": "We’d treat you with more respect, wouldn’t we, Tuppy?"
+    },
+    {
+      "role": 0,
+      "start": 1027.39,
+      "end": 1028.88,
+      "text": "Strolls away."
+    },
+    {
+      "role": 4,
+      "start": 1028.88,
+      "end": 1035.58,
+      "text": "The youth of the present day are quite monstrous. They have absolutely no respect for dyed hair."
+    },
+    {
+      "role": 0,
+      "start": 1035.58,
+      "end": 1038.15,
+      "text": "Lord Augustus looks round angrily."
+    },
+    {
+      "role": 7,
+      "start": 1038.15,
+      "end": 1041.98,
+      "text": "Mrs. Erlynne has a very great respect for dear Tuppy."
+    },
+    {
+      "role": 4,
+      "start": 1041.98,
+      "end": 1051.66,
+      "text": "Then Mrs. Erlynne sets an admirable example to the rest of her sex. It is perfectly brutal the way most women nowadays behave to men who are not their husbands."
+    },
+    {
+      "role": 5,
+      "start": 1051.66,
+      "end": 1067.88,
+      "text": "Dumby, you are ridiculous, and Cecil, you let your tongue run away with you. You must leave Mrs. Erlynne alone. You don’t really know anything about her, and you’re always talking scandal against her."
+    },
+    {
+      "role": 0,
+      "start": 1067.88,
+      "end": 1070.54,
+      "text": "Coming towards him L.C."
+    },
+    {
+      "role": 7,
+      "start": 1070.54,
+      "end": 1076.61,
+      "text": "My dear Arthur, I never talk scandal. I only talk gossip."
+    },
+    {
+      "role": 5,
+      "start": 1076.61,
+      "end": 1081.2,
+      "text": "What is the difference between scandal and gossip?"
+    },
+    {
+      "role": 7,
+      "start": 1081.2,
+      "end": 1099.04,
+      "text": "Oh! gossip is charming! History is merely gossip. But scandal is gossip made tedious by morality. Now, I never moralise. A man who moralises is usually a hypocrite, and a woman who moralises is invariably plain."
+    },
+    {
+      "role": 7,
+      "start": 1099.04,
+      "end": 1108.43,
+      "text": "There is nothing in the whole world so unbecoming to a woman as a Nonconformist conscience. And most women know it, I’m glad to say."
+    },
+    {
+      "role": 3,
+      "start": 1108.43,
+      "end": 1112.37,
+      "text": "Just my sentiments, dear boy, just my sentiments."
+    },
+    {
+      "role": 7,
+      "start": 1112.37,
+      "end": 1118.57,
+      "text": "Sorry to hear it, Tuppy; whenever people agree with me, I always feel I must be wrong."
+    },
+    {
+      "role": 3,
+      "start": 1118.57,
+      "end": 1121.19,
+      "text": "My dear boy, when I was your age—"
+    },
+    {
+      "role": 7,
+      "start": 1121.19,
+      "end": 1125.16,
+      "text": "But you never were, Tuppy, and you never will be."
+    },
+    {
+      "role": 0,
+      "start": 1125.16,
+      "end": 1126.75,
+      "text": "Goes up C."
+    },
+    {
+      "role": 7,
+      "start": 1126.75,
+      "end": 1132.31,
+      "text": "I say, Darlington, let us have some cards. You’ll play, Arthur, won’t you?"
+    },
+    {
+      "role": 5,
+      "start": 1132.31,
+      "end": 1134.73,
+      "text": "No, thanks, Cecil."
+    },
+    {
+      "role": 0,
+      "start": 1134.73,
+      "end": 1136.08,
+      "text": "With a sigh."
+    },
+    {
+      "role": 4,
+      "start": 1136.08,
+      "end": 1144.64,
+      "text": "Good heavens! how marriage ruins a man! It’s as demoralising as cigarettes, and far more expensive."
+    },
+    {
+      "role": 7,
+      "start": 1144.64,
+      "end": 1147.11,
+      "text": "You’ll play, of course, Tuppy?"
+    },
+    {
+      "role": 0,
+      "start": 1147.11,
+      "end": 1150.23,
+      "text": "Pouring himself out a brandy and soda at table."
+    },
+    {
+      "role": 3,
+      "start": 1150.23,
+      "end": 1154.18,
+      "text": "Can’t, dear boy. Promised Mrs. Erlynne never to play or drink again."
+    },
+    {
+      "role": 7,
+      "start": 1154.18,
+      "end": 1165.68,
+      "text": "Now, my dear Tuppy, don’t be led astray into the paths of virtue. Reformed, you would be perfectly tedious. That is the worst of women. They always want one to be good."
+    },
+    {
+      "role": 7,
+      "start": 1165.68,
+      "end": 1175.23,
+      "text": "And if we are good, when they meet us, they don’t love us at all. They like to find us quite irretrievably bad, and to leave us quite unattractively good."
+    },
+    {
+      "role": 0,
+      "start": 1175.23,
+      "end": 1178.96,
+      "text": "Rising from R. table, where he has been writing letters."
+    },
+    {
+      "role": 6,
+      "start": 1178.96,
+      "end": 1181.6,
+      "text": "They always do find us bad!"
+    },
+    {
+      "role": 4,
+      "start": 1181.6,
+      "end": 1186.64,
+      "text": "I don’t think we are bad. I think we are all good, except Tuppy."
+    },
+    {
+      "role": 6,
+      "start": 1186.64,
+      "end": 1195.14,
+      "text": "No, we are all in the gutter, but some of us are looking at the stars."
+    },
+    {
+      "role": 0,
+      "start": 1195.14,
+      "end": 1197.41,
+      "text": "Sits down at C. table."
+    },
+    {
+      "role": 4,
+      "start": 1197.41,
+      "end": 1205.46,
+      "text": "We are all in the gutter, but some of us are looking at the stars? Upon my word, you are very romantic to-night, Darlington."
+    },
+    {
+      "role": 7,
+      "start": 1205.46,
+      "end": 1210.61,
+      "text": "Too romantic! You must be in love. Who is the girl?"
+    },
+    {
+      "role": 6,
+      "start": 1210.61,
+      "end": 1216.41,
+      "text": "The woman I love is not free, or thinks she isn’t."
+    },
+    {
+      "role": 0,
+      "start": 1216.41,
+      "end": 1220.54,
+      "text": "Glances instinctively at Lord Windermere while he speaks."
+    },
+    {
+      "role": 7,
+      "start": 1220.54,
+      "end": 1230.51,
+      "text": "A married woman, then! Well, there’s nothing in the world like the devotion of a married woman. It’s a thing no married man knows anything about."
+    },
+    {
+      "role": 6,
+      "start": 1230.51,
+      "end": 1238.56,
+      "text": "Oh! she doesn’t love me. She is a good woman. She is the only good woman I have ever met in my life."
+    },
+    {
+      "role": 7,
+      "start": 1238.56,
+      "end": 1242.26,
+      "text": "The only good woman you have ever met in your life?"
+    },
+    {
+      "role": 6,
+      "start": 1242.26,
+      "end": 1243.88,
+      "text": "Yes!"
+    },
+    {
+      "role": 0,
+      "start": 1243.88,
+      "end": 1245.83,
+      "text": "Lighting a cigarette."
+    },
+    {
+      "role": 7,
+      "start": 1245.83,
+      "end": 1259.12,
+      "text": "Well, you are a lucky fellow! Why, I have met hundreds of good women. I never seem to meet any but good women. The world is perfectly packed with good women. To know them is a middle-class education."
+    },
+    {
+      "role": 6,
+      "start": 1259.12,
+      "end": 1265.45,
+      "text": "This woman has purity and innocence. She has everything we men have lost."
+    },
+    {
+      "role": 7,
+      "start": 1265.45,
+      "end": 1275.77,
+      "text": "My dear fellow, what on earth should we men do going about with purity and innocence? A carefully thought-out buttonhole is much more effective."
+    },
+    {
+      "role": 4,
+      "start": 1275.77,
+      "end": 1278.08,
+      "text": "She doesn’t really love you then?"
+    },
+    {
+      "role": 6,
+      "start": 1278.08,
+      "end": 1280.5,
+      "text": "No, she does not!"
+    },
+    {
+      "role": 4,
+      "start": 1280.5,
+      "end": 1291.92,
+      "text": "I congratulate you, my dear fellow. In this world there are only two tragedies. One is not getting what one wants, and the other is getting it."
+    },
+    {
+      "role": 4,
+      "start": 1291.92,
+      "end": 1302.2,
+      "text": "The last is much the worst; the last is a real tragedy! But I am interested to hear she does not love you. How long could you love a woman who didn’t love you, Cecil?"
+    },
+    {
+      "role": 7,
+      "start": 1302.2,
+      "end": 1306.35,
+      "text": "A woman who didn’t love me? Oh, all my life!"
+    },
+    {
+      "role": 4,
+      "start": 1306.35,
+      "end": 1310.57,
+      "text": "So could I. But it’s so difficult to meet one."
+    },
+    {
+      "role": 6,
+      "start": 1310.57,
+      "end": 1313.26,
+      "text": "How can you be so conceited, DUMBY?"
+    },
+    {
+      "role": 4,
+      "start": 1313.26,
+      "end": 1330.37,
+      "text": "I didn’t say it as a matter of conceit. I said it as a matter of regret. I have been wildly, madly adored. I am sorry I have. It has been an immense nuisance. I should like to be allowed a little time to myself now and then."
+    },
+    {
+      "role": 0,
+      "start": 1330.37,
+      "end": 1331.79,
+      "text": "Looking round."
+    },
+    {
+      "role": 3,
+      "start": 1331.79,
+      "end": 1334.92,
+      "text": "Time to educate yourself, I suppose."
+    },
+    {
+      "role": 4,
+      "start": 1334.92,
+      "end": 1340.67,
+      "text": "No, time to forget all I have learned. That is much more important, dear Tuppy."
+    },
+    {
+      "role": 0,
+      "start": 1340.67,
+      "end": 1343.87,
+      "text": "Lord Augustus moves uneasily in his chair."
+    },
+    {
+      "role": 6,
+      "start": 1343.87,
+      "end": 1346.74,
+      "text": "What cynics you fellows are!"
+    },
+    {
+      "role": 7,
+      "start": 1346.74,
+      "end": 1348.76,
+      "text": "What is a cynic?"
+    },
+    {
+      "role": 0,
+      "start": 1348.76,
+      "end": 1350.9,
+      "text": "Sitting on the back of the sofa."
+    },
+    {
+      "role": 6,
+      "start": 1350.9,
+      "end": 1356.62,
+      "text": "A man who knows the price of everything and the value of nothing."
+    },
+    {
+      "role": 7,
+      "start": 1356.62,
+      "end": 1367.19,
+      "text": "And a sentimentalist, my dear Darlington, is a man who sees an absurd value in everything, and doesn’t know the market price of any single thing."
+    },
+    {
+      "role": 6,
+      "start": 1367.19,
+      "end": 1373.03,
+      "text": "You always amuse me, Cecil. You talk as if you were a man of experience."
+    },
+    {
+      "role": 7,
+      "start": 1373.03,
+      "end": 1374.29,
+      "text": "I am."
+    },
+    {
+      "role": 0,
+      "start": 1374.29,
+      "end": 1376.54,
+      "text": "Moves up to front off fireplace."
+    },
+    {
+      "role": 6,
+      "start": 1376.54,
+      "end": 1378.56,
+      "text": "You are far too young!"
+    },
+    {
+      "role": 7,
+      "start": 1378.56,
+      "end": 1390.69,
+      "text": "That is a great error. Experience is a question of instinct about life. I have got it. Tuppy hasn’t. Experience is the name Tuppy gives to his mistakes. That is all."
+    },
+    {
+      "role": 0,
+      "start": 1390.69,
+      "end": 1393.56,
+      "text": "Lord Augustus looks round indignantly."
+    },
+    {
+      "role": 4,
+      "start": 1393.56,
+      "end": 1397.83,
+      "text": "Experience is the name every one gives to their mistakes."
+    },
+    {
+      "role": 0,
+      "start": 1397.83,
+      "end": 1400.54,
+      "text": "Standing with his back to the fireplace."
+    },
+    {
+      "role": 7,
+      "start": 1400.54,
+      "end": 1402.62,
+      "text": "One shouldn’t commit any."
+    },
+    {
+      "role": 0,
+      "start": 1402.62,
+      "end": 1405.66,
+      "text": "Sees Lady Windermere’S fan on sofa."
+    },
+    {
+      "role": 4,
+      "start": 1405.66,
+      "end": 1408.58,
+      "text": "Life would be very dull without them."
+    },
+    {
+      "role": 7,
+      "start": 1408.58,
+      "end": 1414.5,
+      "text": "Of course you are quite faithful to this woman you are in love with, Darlington, to this good woman?"
+    },
+    {
+      "role": 6,
+      "start": 1414.5,
+      "end": 1428.03,
+      "text": "Cecil, if one really loves a woman, all other women in the world become absolutely meaningless to one. Love changes one—I am changed."
+    },
+    {
+      "role": 7,
+      "start": 1428.03,
+      "end": 1434.14,
+      "text": "Dear me! How very interesting! Tuppy, I want to talk to you."
+    },
+    {
+      "role": 0,
+      "start": 1434.14,
+      "end": 1436.71,
+      "text": "Lord Augustus takes no notice."
+    },
+    {
+      "role": 4,
+      "start": 1436.71,
+      "end": 1440.76,
+      "text": "It’s no use talking to Tuppy. You might just as well talk to a brick wall."
+    },
+    {
+      "role": 7,
+      "start": 1440.76,
+      "end": 1447.62,
+      "text": "But I like talking to a brick wall—it’s the only thing in the world that never contradicts me! Tuppy!"
+    },
+    {
+      "role": 3,
+      "start": 1447.62,
+      "end": 1450.16,
+      "text": "Well, what is it? What is it?"
+    },
+    {
+      "role": 0,
+      "start": 1450.16,
+      "end": 1452.8,
+      "text": "Rising and going over to Cecil Graham."
+    },
+    {
+      "role": 7,
+      "start": 1452.8,
+      "end": 1456.29,
+      "text": "Come over here. I want you particularly."
+    },
+    {
+      "role": 0,
+      "start": 1456.29,
+      "end": 1457.33,
+      "text": "Aside."
+    },
+    {
+      "role": 7,
+      "start": 1457.33,
+      "end": 1466.87,
+      "text": "Darlington has been moralising and talking about the purity of love, and that sort of thing, and he has got some woman in his rooms all the time."
+    },
+    {
+      "role": 3,
+      "start": 1466.87,
+      "end": 1469.94,
+      "text": "No, really! really!"
+    },
+    {
+      "role": 0,
+      "start": 1469.94,
+      "end": 1471.76,
+      "text": "In a low voice."
+    },
+    {
+      "role": 7,
+      "start": 1471.76,
+      "end": 1474.58,
+      "text": "Yes, here is her fan."
+    },
+    {
+      "role": 0,
+      "start": 1474.58,
+      "end": 1476.31,
+      "text": "Points to the fan."
+    },
+    {
+      "role": 0,
+      "start": 1476.31,
+      "end": 1477.55,
+      "text": "Chuckling."
+    },
+    {
+      "role": 3,
+      "start": 1477.55,
+      "end": 1480.97,
+      "text": "By Jove! By Jove!"
+    },
+    {
+      "role": 0,
+      "start": 1480.97,
+      "end": 1482.8,
+      "text": "Up by door."
+    },
+    {
+      "role": 5,
+      "start": 1482.8,
+      "end": 1495.54,
+      "text": "I am really off now, Lord Darlington. I am sorry you are leaving England so soon. Pray call on us when you come back! My wife and I will be charmed to see you!"
+    },
+    {
+      "role": 0,
+      "start": 1495.54,
+      "end": 1497.68,
+      "text": "Upstage with Lord Windermere."
+    },
+    {
+      "role": 6,
+      "start": 1497.68,
+      "end": 1502.54,
+      "text": "I am afraid I shall be away for many years. Good-night!"
+    },
+    {
+      "role": 7,
+      "start": 1502.54,
+      "end": 1504.29,
+      "text": "Arthur!"
+    },
+    {
+      "role": 5,
+      "start": 1504.29,
+      "end": 1505.65,
+      "text": "What?"
+    },
+    {
+      "role": 7,
+      "start": 1505.65,
+      "end": 1509.73,
+      "text": "I want to speak to you for a moment. No, do come!"
+    },
+    {
+      "role": 0,
+      "start": 1509.73,
+      "end": 1511.25,
+      "text": "Putting on his coat."
+    },
+    {
+      "role": 5,
+      "start": 1511.25,
+      "end": 1513.56,
+      "text": "I can’t—I’m off!"
+    },
+    {
+      "role": 7,
+      "start": 1513.56,
+      "end": 1518.62,
+      "text": "It is something very particular. It will interest you enormously."
+    },
+    {
+      "role": 0,
+      "start": 1518.62,
+      "end": 1519.88,
+      "text": "Smiling."
+    },
+    {
+      "role": 5,
+      "start": 1519.88,
+      "end": 1522.79,
+      "text": "It is some of your nonsense, Cecil."
+    },
+    {
+      "role": 7,
+      "start": 1522.79,
+      "end": 1525.23,
+      "text": "It isn’t! It isn’t really."
+    },
+    {
+      "role": 0,
+      "start": 1525.23,
+      "end": 1526.57,
+      "text": "Going to him."
+    },
+    {
+      "role": 3,
+      "start": 1526.57,
+      "end": 1532.94,
+      "text": "My dear fellow, you mustn’t go yet. I have a lot to talk to you about. And Cecil has something to show you."
+    },
+    {
+      "role": 0,
+      "start": 1532.94,
+      "end": 1534.29,
+      "text": "Walking over."
+    },
+    {
+      "role": 5,
+      "start": 1534.29,
+      "end": 1536.27,
+      "text": "Well, what is it?"
+    },
+    {
+      "role": 7,
+      "start": 1536.27,
+      "end": 1543.76,
+      "text": "Darlington has got a woman here in his rooms. Here is her fan. Amusing, isn’t it?"
+    },
+    {
+      "role": 0,
+      "start": 1543.76,
+      "end": 1543.76,
+      "text": "A pause."
+    },
+    {
+      "role": 5,
+      "start": 1543.76,
+      "end": 1546.33,
+      "text": "Good God!"
+    },
+    {
+      "role": 0,
+      "start": 1546.33,
+      "end": 1549.08,
+      "text": "Seizes the fan—Dumby rises."
+    },
+    {
+      "role": 7,
+      "start": 1549.08,
+      "end": 1550.83,
+      "text": "What is the matter?"
+    },
+    {
+      "role": 5,
+      "start": 1550.83,
+      "end": 1552.8,
+      "text": "Lord Darlington!"
+    },
+    {
+      "role": 0,
+      "start": 1552.8,
+      "end": 1554.18,
+      "text": "Turning round."
+    },
+    {
+      "role": 6,
+      "start": 1554.18,
+      "end": 1555.17,
+      "text": "Yes!"
+    },
+    {
+      "role": 5,
+      "start": 1555.17,
+      "end": 1562.7,
+      "text": "What is my wife’s fan doing here in your rooms? Hands off, Cecil. Don’t touch me."
+    },
+    {
+      "role": 6,
+      "start": 1562.7,
+      "end": 1564.45,
+      "text": "Your wife’s fan?"
+    },
+    {
+      "role": 5,
+      "start": 1564.45,
+      "end": 1567.07,
+      "text": "Yes, here it is!"
+    },
+    {
+      "role": 0,
+      "start": 1567.07,
+      "end": 1568.83,
+      "text": "Walking towards him."
+    },
+    {
+      "role": 6,
+      "start": 1568.83,
+      "end": 1570.41,
+      "text": "I don’t know!"
+    },
+    {
+      "role": 5,
+      "start": 1570.41,
+      "end": 1577.72,
+      "text": "You must know. I demand an explanation. Don’t hold me, you fool."
+    },
+    {
+      "role": 0,
+      "start": 1577.72,
+      "end": 1577.72,
+      "text": "To Cecil Graham."
+    },
+    {
+      "role": 0,
+      "start": 1577.72,
+      "end": 1577.72,
+      "text": "Aside."
+    },
+    {
+      "role": 6,
+      "start": 1577.72,
+      "end": 1580.49,
+      "text": "She is here after all!"
+    },
+    {
+      "role": 5,
+      "start": 1580.49,
+      "end": 1588.67,
+      "text": "Speak, sir! Why is my wife’s fan here? Answer me! By God! I’ll search your rooms, and if my wife’s here, I’ll—"
+    },
+    {
+      "role": 0,
+      "start": 1588.67,
+      "end": 1589.68,
+      "text": "Moves."
+    },
+    {
+      "role": 6,
+      "start": 1589.68,
+      "end": 1594.49,
+      "text": "You shall not search my rooms. You have no right to do so. I forbid you!"
+    },
+    {
+      "role": 5,
+      "start": 1594.49,
+      "end": 1601.49,
+      "text": "You scoundrel! I’ll not leave your room till I have searched every corner of it! What moves behind that curtain?"
+    },
+    {
+      "role": 0,
+      "start": 1601.49,
+      "end": 1604.06,
+      "text": "Rushes towards the curtain C."
+    },
+    {
+      "role": 0,
+      "start": 1604.06,
+      "end": 1606.13,
+      "text": "Enters behind R."
+    },
+    {
+      "role": 2,
+      "start": 1606.13,
+      "end": 1607.86,
+      "text": "Lord Windermere!"
+    },
+    {
+      "role": 5,
+      "start": 1607.86,
+      "end": 1609.76,
+      "text": "Mrs. Erlynne!"
+    },
+    {
+      "role": 0,
+      "start": 1609.76,
+      "end": 1616.64,
+      "text": "Every one starts and turns round. Lady Windermere slips out from behind the curtain and glides from the room L."
+    },
+    {
+      "role": 2,
+      "start": 1616.64,
+      "end": 1624.52,
+      "text": "I am afraid I took your wife’s fan in mistake for my own, when I was leaving your house to-night. I am so sorry."
+    },
+    {
+      "role": 0,
+      "start": 1624.52,
+      "end": 1637.1,
+      "text": "Takes fan from him. Lord Windermere looks at her in contempt. Lord Darlington in mingled astonishment and anger. Lord Augustus turns away. The other men smile at each other."
+    },
+    {
+      "role": 0,
+      "start": 1637.1,
+      "end": 1638.8,
+      "text": "Act drop."
+    }
+  ]
+}

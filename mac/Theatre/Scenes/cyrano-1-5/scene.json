@@ -1,0 +1,505 @@
+{
+  "id": "cyrano-1-5",
+  "title": "Cyrano Confides in Le Bret",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Le Bret",
+    "Porter"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "Algy Pug",
+    "patrickjeaton"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:45:02.05–00:50:57.02",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 354.97,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Cyrano, Le Bret."
+    },
+    {
+      "role": 0,
+      "start": 1.8,
+      "end": 2.89,
+      "text": "To Le Bret."
+    },
+    {
+      "role": 1,
+      "start": 2.89,
+      "end": 4.83,
+      "text": "Now talk—I listen."
+    },
+    {
+      "role": 0,
+      "start": 4.83,
+      "end": 8.76,
+      "text": "He stands at the buffet, and placing before him first the macaroon."
+    },
+    {
+      "role": 1,
+      "start": 8.76,
+      "end": 9.38,
+      "text": "Dinner!…"
+    },
+    {
+      "role": 0,
+      "start": 9.38,
+      "end": 10.53,
+      "text": "Then the grapes."
+    },
+    {
+      "role": 1,
+      "start": 10.53,
+      "end": 11.52,
+      "text": "Dessert!…"
+    },
+    {
+      "role": 0,
+      "start": 11.52,
+      "end": 13.11,
+      "text": "Then the glass of water."
+    },
+    {
+      "role": 1,
+      "start": 13.11,
+      "end": 14.34,
+      "text": "Wine!…"
+    },
+    {
+      "role": 0,
+      "start": 14.34,
+      "end": 15.47,
+      "text": "He seats himself."
+    },
+    {
+      "role": 1,
+      "start": 15.47,
+      "end": 21.94,
+      "text": "So! And now to table! Ah! I was hungry, friend, nay, ravenous!"
+    },
+    {
+      "role": 0,
+      "start": 21.94,
+      "end": 22.71,
+      "text": "Eating."
+    },
+    {
+      "role": 1,
+      "start": 22.71,
+      "end": 23.46,
+      "text": "You said—?"
+    },
+    {
+      "role": 2,
+      "start": 23.46,
+      "end": 34.05,
+      "text": "These fops, would-be belligerent, Will, if you heed them only, turn your head!… Ask people of good sense if you would know The effect of your fine insolence—"
+    },
+    {
+      "role": 0,
+      "start": 34.05,
+      "end": 35.52,
+      "text": "Finishing his macaroon."
+    },
+    {
+      "role": 1,
+      "start": 35.52,
+      "end": 37.01,
+      "text": "Enormous!"
+    },
+    {
+      "role": 2,
+      "start": 37.01,
+      "end": 38.31,
+      "text": "The Cardinal…"
+    },
+    {
+      "role": 0,
+      "start": 38.31,
+      "end": 39.17,
+      "text": "Radiant."
+    },
+    {
+      "role": 1,
+      "start": 39.17,
+      "end": 40.77,
+      "text": "The Cardinal—was there?"
+    },
+    {
+      "role": 2,
+      "start": 40.77,
+      "end": 42.04,
+      "text": "Must have thought it…"
+    },
+    {
+      "role": 1,
+      "start": 42.04,
+      "end": 43.53,
+      "text": "Original, i' faith!"
+    },
+    {
+      "role": 2,
+      "start": 43.53,
+      "end": 44.19,
+      "text": "But…"
+    },
+    {
+      "role": 1,
+      "start": 44.19,
+      "end": 49.25,
+      "text": "He's an author. 'Twill not fail to please him That I should mar a brother-author's play."
+    },
+    {
+      "role": 2,
+      "start": 49.25,
+      "end": 52.19,
+      "text": "You make too many enemies by far!"
+    },
+    {
+      "role": 0,
+      "start": 52.19,
+      "end": 53.69,
+      "text": "Eating his grapes."
+    },
+    {
+      "role": 1,
+      "start": 53.69,
+      "end": 56.57,
+      "text": "How many think you I have made to-night?"
+    },
+    {
+      "role": 2,
+      "start": 56.57,
+      "end": 59.71,
+      "text": "Forty, no less, not counting ladies."
+    },
+    {
+      "role": 1,
+      "start": 59.71,
+      "end": 60.62,
+      "text": "Count!"
+    },
+    {
+      "role": 2,
+      "start": 60.62,
+      "end": 68.07,
+      "text": "Montfleury first, the bourgeois, then De Guiche, The Viscount, Baro, the Academy…"
+    },
+    {
+      "role": 1,
+      "start": 68.07,
+      "end": 70.11,
+      "text": "Enough! I am o'erjoyed!"
+    },
+    {
+      "role": 2,
+      "start": 70.11,
+      "end": 76.73,
+      "text": "But these strange ways, Where will they lead you, at the end? Explain Your system—come!"
+    },
+    {
+      "role": 1,
+      "start": 76.73,
+      "end": 83.35,
+      "text": "I in a labyrinth Was lost—too many different paths to choose; I took…"
+    },
+    {
+      "role": 2,
+      "start": 83.35,
+      "end": 84.41,
+      "text": "Which?"
+    },
+    {
+      "role": 1,
+      "start": 84.41,
+      "end": 90.32,
+      "text": "Oh! by far the simplest path… Decided to be admirable in all!"
+    },
+    {
+      "role": 0,
+      "start": 90.32,
+      "end": 91.94,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 2,
+      "start": 91.94,
+      "end": 97.53,
+      "text": "So be it! But the motive of your hate To Montfleury—come, tell me!"
+    },
+    {
+      "role": 0,
+      "start": 97.53,
+      "end": 98.51,
+      "text": "Rising."
+    },
+    {
+      "role": 1,
+      "start": 98.51,
+      "end": 116.06,
+      "text": "This Silenus, Big-bellied, coarse, still deems himself a peril—A danger to the love of lovely ladies, And, while he sputters out his actor's part, Makes sheep's eyes at their boxes—goggling frog!"
+    },
+    {
+      "role": 1,
+      "start": 116.06,
+      "end": 126.14,
+      "text": "I hate him since the evening he presumed To raise his eyes to hers… Meseemed I saw A slug crawl slavering o'er a flower's petals!"
+    },
+    {
+      "role": 0,
+      "start": 126.14,
+      "end": 127.44,
+      "text": "Stupefied."
+    },
+    {
+      "role": 2,
+      "start": 127.44,
+      "end": 131.29,
+      "text": "How now? What? Can it be…?"
+    },
+    {
+      "role": 0,
+      "start": 131.29,
+      "end": 132.96,
+      "text": "Laughing bitterly."
+    },
+    {
+      "role": 1,
+      "start": 132.96,
+      "end": 134.7,
+      "text": "That I should love?…"
+    },
+    {
+      "role": 0,
+      "start": 134.7,
+      "end": 135.88,
+      "text": "Changing his tone, gravely."
+    },
+    {
+      "role": 1,
+      "start": 135.88,
+      "end": 136.94,
+      "text": "I love."
+    },
+    {
+      "role": 2,
+      "start": 136.94,
+      "end": 140.03,
+      "text": "And may I know?… You never said…"
+    },
+    {
+      "role": 1,
+      "start": 140.03,
+      "end": 165.35,
+      "text": "Come now, bethink you!… The fond hope to be Beloved, e'en by some poor graceless lady, Is, by this nose of mine for aye bereft me;—This lengthy nose which, go where'er I will, Pokes yet a quarter-mile ahead of me; But I may love—and who? 'Tis Fate's decree I love the fairest—how were't otherwise?"
+    },
+    {
+      "role": 2,
+      "start": 165.35,
+      "end": 166.51,
+      "text": "The fairest?…"
+    },
+    {
+      "role": 1,
+      "start": 166.51,
+      "end": 174.81,
+      "text": "Ay, the fairest of the world, Most brilliant—most refined—most golden-haired!"
+    },
+    {
+      "role": 2,
+      "start": 174.81,
+      "end": 176.31,
+      "text": "Who is this lady?"
+    },
+    {
+      "role": 1,
+      "start": 176.31,
+      "end": 191.25,
+      "text": "She's a danger mortal, All unsuspicious—full of charms unconscious, Like a sweet perfumed rose—a snare of nature, Within whose petals Cupid lurks in ambush!"
+    },
+    {
+      "role": 1,
+      "start": 191.25,
+      "end": 218.13,
+      "text": "He who has seen her smile has known perfection,—Instilling into trifles grace's essence, Divinity in every careless gesture; Not Venus' self can mount her conch blown sea-ward, As she can step into her chaise a porteurs, Nor Dian fleet across the woods spring-flowered, Light as my Lady o'er the stones of Paris!…"
+    },
+    {
+      "role": 2,
+      "start": 218.13,
+      "end": 220.9,
+      "text": "Sapristi! all is clear!"
+    },
+    {
+      "role": 1,
+      "start": 220.9,
+      "end": 222.86,
+      "text": "As spiderwebs!"
+    },
+    {
+      "role": 2,
+      "start": 222.86,
+      "end": 225.44,
+      "text": "Your cousin, Madeleine Robin?"
+    },
+    {
+      "role": 1,
+      "start": 225.44,
+      "end": 226.77,
+      "text": "Roxane!"
+    },
+    {
+      "role": 2,
+      "start": 226.77,
+      "end": 232.75,
+      "text": "Well, but so much the better! Tell her so! She saw your triumph here this very night!"
+    },
+    {
+      "role": 1,
+      "start": 232.75,
+      "end": 253.25,
+      "text": "Look well at me—then tell me, with what hope This vile protuberance can inspire my heart! I do not lull me with illusions—yet At times I'm weak: in evening hours dim I enter some fair pleasance, perfumed sweet; With my poor ugly devil of a nose I scent spring's essence—"
+    },
+    {
+      "role": 1,
+      "start": 253.25,
+      "end": 271.34,
+      "text": "in the silver rays I see some knight—a lady on his arm, And think 'To saunter thus 'neath the moonshine, I were fain to have my lady, too, beside!' Thought soars to ecstasy… O sudden fall!—The shadow of my profile on the wall!"
+    },
+    {
+      "role": 0,
+      "start": 271.34,
+      "end": 271.34,
+      "text": "Tenderly."
+    },
+    {
+      "role": 2,
+      "start": 271.34,
+      "end": 272.89,
+      "text": "My friend!…"
+    },
+    {
+      "role": 1,
+      "start": 272.89,
+      "end": 279.85,
+      "text": "My friend, at times 'tis hard, 'tis bitter, To feel my loneliness—my own ill-favor…"
+    },
+    {
+      "role": 0,
+      "start": 279.85,
+      "end": 281.09,
+      "text": "Taking his hand."
+    },
+    {
+      "role": 2,
+      "start": 281.09,
+      "end": 281.97,
+      "text": "You weep?"
+    },
+    {
+      "role": 1,
+      "start": 281.97,
+      "end": 297.95,
+      "text": "No, never! Think, how vilely suited Adown this nose a tear its passage tracing! I never will, while of myself I'm master, let the divinity of tears—their beauty Be wedded to such common ugly grossness."
+    },
+    {
+      "role": 1,
+      "start": 297.95,
+      "end": 309.59,
+      "text": "Nothing more solemn than a tear—sublimer; And I would not by weeping turn to laughter The grave emotion that a tear engenders!"
+    },
+    {
+      "role": 2,
+      "start": 309.59,
+      "end": 313.97,
+      "text": "Never be sad! What's love?—a chance of Fortune!"
+    },
+    {
+      "role": 0,
+      "start": 313.97,
+      "end": 315.23,
+      "text": "Shaking his head."
+    },
+    {
+      "role": 1,
+      "start": 315.23,
+      "end": 321.75,
+      "text": "Look I a Caesar to woo Cleopatra? A Tito to aspire to Berenice?"
+    },
+    {
+      "role": 2,
+      "start": 321.75,
+      "end": 329.85,
+      "text": "Your courage and your wit!—The little maid Who offered you refreshment even now, Her eyes did not abhor you—you saw well!"
+    },
+    {
+      "role": 0,
+      "start": 329.85,
+      "end": 330.66,
+      "text": "Impressed."
+    },
+    {
+      "role": 1,
+      "start": 330.66,
+      "end": 331.09,
+      "text": "True!"
+    },
+    {
+      "role": 2,
+      "start": 331.09,
+      "end": 337.19,
+      "text": "Well, how then?… I saw Roxane herself Was death-pale as she watched the duel."
+    },
+    {
+      "role": 1,
+      "start": 337.19,
+      "end": 338.02,
+      "text": "Pale?"
+    },
+    {
+      "role": 2,
+      "start": 338.02,
+      "end": 342.57,
+      "text": "Her heart, her fancy, are already caught! Put it to th' touch!"
+    },
+    {
+      "role": 1,
+      "start": 342.57,
+      "end": 346.92,
+      "text": "That she may mock my face? That is the one thing on this earth I fear!"
+    },
+    {
+      "role": 0,
+      "start": 346.92,
+      "end": 349.13,
+      "text": "Introducing some one to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 349.13,
+      "end": 351.17,
+      "text": "Sir, some one asks for you…"
+    },
+    {
+      "role": 0,
+      "start": 351.17,
+      "end": 352.72,
+      "text": "Seeing the duenna."
+    },
+    {
+      "role": 1,
+      "start": 352.72,
+      "end": 354.97,
+      "text": "God! her duenna!"
+    }
+  ]
+}

@@ -1,0 +1,1097 @@
+{
+  "id": "cyrano-4-10",
+  "title": "The Battle of Arras",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene X",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Cyrano",
+    "Le Bret",
+    "Carbon de Castel-Jaloux",
+    "Christian",
+    "De Guiche",
+    "Enemy Voice",
+    "Cadets",
+    "Ragueneau",
+    "Cadet",
+    "Spanish Officer"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "Adamski",
+    "Algy Pug",
+    "ToddHW",
+    "catrose",
+    "alanmapstone",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibbyG",
+    "LibriVox cast",
+    "arnaldo4455"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:43:24.43–00:51:04.32",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 459.89,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.81,
+      "text": "Roxane, Cyrano. Then Le Bret, Carbon de Castel-Jaloux, the cadets, Ragueneau, De Guiche, etc."
+    },
+    {
+      "role": 1,
+      "start": 8.81,
+      "end": 10.55,
+      "text": "Important, how?"
+    },
+    {
+      "role": 0,
+      "start": 10.55,
+      "end": 12.45,
+      "text": "In despair. to Roxane."
+    },
+    {
+      "role": 2,
+      "start": 12.45,
+      "end": 17.76,
+      "text": "He's gone! 'Tis naught!—Oh, you know how he sees Importance in a trifle!"
+    },
+    {
+      "role": 0,
+      "start": 17.76,
+      "end": 18.63,
+      "text": "Warmly."
+    },
+    {
+      "role": 1,
+      "start": 18.63,
+      "end": 23.0,
+      "text": "Did he doubt Of what I said?—Ah, yes, I saw he doubted!"
+    },
+    {
+      "role": 0,
+      "start": 23.0,
+      "end": 24.37,
+      "text": "Taking her hand."
+    },
+    {
+      "role": 2,
+      "start": 24.37,
+      "end": 26.96,
+      "text": "But are you sure you told him all the truth?"
+    },
+    {
+      "role": 1,
+      "start": 26.96,
+      "end": 29.39,
+      "text": "Yes, I would love him were he…"
+    },
+    {
+      "role": 0,
+      "start": 29.39,
+      "end": 30.68,
+      "text": "She hesitates."
+    },
+    {
+      "role": 2,
+      "start": 30.68,
+      "end": 34.38,
+      "text": "Does that word Embarrass you before my face, Roxane?"
+    },
+    {
+      "role": 1,
+      "start": 34.38,
+      "end": 35.31,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 35.31,
+      "end": 36.8,
+      "text": "Smiling sadly."
+    },
+    {
+      "role": 2,
+      "start": 36.8,
+      "end": 41.29,
+      "text": "'Twill not hurt me! Say it! If he were Ugly!…"
+    },
+    {
+      "role": 1,
+      "start": 41.29,
+      "end": 42.46,
+      "text": "Yes, ugly!"
+    },
+    {
+      "role": 0,
+      "start": 42.46,
+      "end": 44.43,
+      "text": "Musket report outside."
+    },
+    {
+      "role": 1,
+      "start": 44.43,
+      "end": 46.26,
+      "text": "Hark! I hear a shot!"
+    },
+    {
+      "role": 0,
+      "start": 46.26,
+      "end": 46.26,
+      "text": "Ardently."
+    },
+    {
+      "role": 2,
+      "start": 46.26,
+      "end": 47.25,
+      "text": "Hideous!"
+    },
+    {
+      "role": 1,
+      "start": 47.25,
+      "end": 48.84,
+      "text": "Hideous! yes!"
+    },
+    {
+      "role": 2,
+      "start": 48.84,
+      "end": 50.1,
+      "text": "Disfigured."
+    },
+    {
+      "role": 1,
+      "start": 50.1,
+      "end": 50.72,
+      "text": "Ay!"
+    },
+    {
+      "role": 2,
+      "start": 50.72,
+      "end": 51.64,
+      "text": "Grotesque?"
+    },
+    {
+      "role": 1,
+      "start": 51.64,
+      "end": 53.92,
+      "text": "He could not be grotesque to me!"
+    },
+    {
+      "role": 2,
+      "start": 53.92,
+      "end": 55.33,
+      "text": "You'd love the same?…"
+    },
+    {
+      "role": 1,
+      "start": 55.33,
+      "end": 58.1,
+      "text": "The same—nay, even more!"
+    },
+    {
+      "role": 0,
+      "start": 58.1,
+      "end": 61.1,
+      "text": "Losing command over himself—aside."
+    },
+    {
+      "role": 2,
+      "start": 61.1,
+      "end": 65.44,
+      "text": "My God! it's true, perchance, love waits me there!"
+    },
+    {
+      "role": 0,
+      "start": 65.44,
+      "end": 66.39,
+      "text": "To Roxane."
+    },
+    {
+      "role": 2,
+      "start": 66.39,
+      "end": 69.34,
+      "text": "I… Roxane… listen…"
+    },
+    {
+      "role": 0,
+      "start": 69.34,
+      "end": 72.25,
+      "text": "Entering hurriedly—to Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 72.25,
+      "end": 73.22,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 73.22,
+      "end": 74.19,
+      "text": "Turning round."
+    },
+    {
+      "role": 2,
+      "start": 74.19,
+      "end": 74.69,
+      "text": "What?"
+    },
+    {
+      "role": 3,
+      "start": 74.69,
+      "end": 75.5,
+      "text": "Hush!"
+    },
+    {
+      "role": 0,
+      "start": 75.5,
+      "end": 77.25,
+      "text": "He whispers something to him."
+    },
+    {
+      "role": 0,
+      "start": 77.25,
+      "end": 79.95,
+      "text": "Letting go Roxane's hand and exclaiming."
+    },
+    {
+      "role": 2,
+      "start": 79.95,
+      "end": 81.39,
+      "text": "Ah, God!"
+    },
+    {
+      "role": 1,
+      "start": 81.39,
+      "end": 82.38,
+      "text": "What is it?"
+    },
+    {
+      "role": 0,
+      "start": 82.38,
+      "end": 84.0,
+      "text": "To himself—stunned."
+    },
+    {
+      "role": 2,
+      "start": 84.0,
+      "end": 85.23,
+      "text": "All is over now."
+    },
+    {
+      "role": 0,
+      "start": 85.23,
+      "end": 86.87,
+      "text": "Renewed reports."
+    },
+    {
+      "role": 1,
+      "start": 86.87,
+      "end": 90.44,
+      "text": "What is the matter? Hark! another shot!"
+    },
+    {
+      "role": 0,
+      "start": 90.44,
+      "end": 92.53,
+      "text": "She goes up to look outside."
+    },
+    {
+      "role": 2,
+      "start": 92.53,
+      "end": 96.05,
+      "text": "It is too late, now I can never tell!"
+    },
+    {
+      "role": 0,
+      "start": 96.05,
+      "end": 97.46,
+      "text": "Trying to rush out."
+    },
+    {
+      "role": 1,
+      "start": 97.46,
+      "end": 98.87,
+      "text": "What has chanced?"
+    },
+    {
+      "role": 0,
+      "start": 98.87,
+      "end": 100.25,
+      "text": "Rushing to stop her."
+    },
+    {
+      "role": 2,
+      "start": 100.25,
+      "end": 100.93,
+      "text": "Nothing!"
+    },
+    {
+      "role": 0,
+      "start": 100.93,
+      "end": 107.14,
+      "text": "Some cadets enter, trying to hide something they are carrying, and close round it to prevent Roxane approaching."
+    },
+    {
+      "role": 1,
+      "start": 107.14,
+      "end": 108.03,
+      "text": "And those men?"
+    },
+    {
+      "role": 0,
+      "start": 108.03,
+      "end": 109.85,
+      "text": "Cyrano draws her away."
+    },
+    {
+      "role": 1,
+      "start": 109.85,
+      "end": 112.14,
+      "text": "What were you just about to say before…?"
+    },
+    {
+      "role": 2,
+      "start": 112.14,
+      "end": 116.29,
+      "text": "What was I saying? Nothing now, I swear!"
+    },
+    {
+      "role": 0,
+      "start": 116.29,
+      "end": 116.29,
+      "text": "Solemnly."
+    },
+    {
+      "role": 2,
+      "start": 116.29,
+      "end": 120.43,
+      "text": "I swear that Christian's soul, his nature, were…"
+    },
+    {
+      "role": 0,
+      "start": 120.43,
+      "end": 122.25,
+      "text": "Hastily correcting himself."
+    },
+    {
+      "role": 2,
+      "start": 122.25,
+      "end": 126.01,
+      "text": "Nay, that they are, the noblest, greatest…"
+    },
+    {
+      "role": 1,
+      "start": 126.01,
+      "end": 127.47,
+      "text": "Were?"
+    },
+    {
+      "role": 0,
+      "start": 127.47,
+      "end": 127.47,
+      "text": "With a loud scream."
+    },
+    {
+      "role": 1,
+      "start": 127.47,
+      "end": 128.88,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 128.88,
+      "end": 131.38,
+      "text": "She rushes up, pushing every one aside."
+    },
+    {
+      "role": 2,
+      "start": 131.38,
+      "end": 132.86,
+      "text": "All is over now!"
+    },
+    {
+      "role": 0,
+      "start": 132.86,
+      "end": 135.97,
+      "text": "Seeing Christian lying on the ground, wrapped in his cloak."
+    },
+    {
+      "role": 1,
+      "start": 135.97,
+      "end": 137.26,
+      "text": "O Christian!"
+    },
+    {
+      "role": 0,
+      "start": 137.26,
+      "end": 138.24,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 3,
+      "start": 138.24,
+      "end": 141.11,
+      "text": "Struck by first shot of the enemy!"
+    },
+    {
+      "role": 0,
+      "start": 141.11,
+      "end": 148.57,
+      "text": "Roxane flings herself down by Christian. Fresh reports of cannon—clash of arms—clamor—beating of drums."
+    },
+    {
+      "role": 0,
+      "start": 148.57,
+      "end": 150.68,
+      "text": "With sword in the air."
+    },
+    {
+      "role": 4,
+      "start": 150.68,
+      "end": 152.85,
+      "text": "O come! Your muskets."
+    },
+    {
+      "role": 0,
+      "start": 152.85,
+      "end": 156.85,
+      "text": "Followed by the cadets, he passes to the other side of the ramparts."
+    },
+    {
+      "role": 1,
+      "start": 156.85,
+      "end": 157.81,
+      "text": "Christian!"
+    },
+    {
+      "role": 0,
+      "start": 157.81,
+      "end": 158.98,
+      "text": "From the other side."
+    },
+    {
+      "role": 4,
+      "start": 158.98,
+      "end": 161.02,
+      "text": "Ho! make haste!"
+    },
+    {
+      "role": 1,
+      "start": 161.02,
+      "end": 162.39,
+      "text": "Christian!"
+    },
+    {
+      "role": 4,
+      "start": 162.39,
+      "end": 164.38,
+      "text": "FORM LINE!"
+    },
+    {
+      "role": 1,
+      "start": 164.38,
+      "end": 165.56,
+      "text": "Christian!"
+    },
+    {
+      "role": 4,
+      "start": 165.56,
+      "end": 166.93,
+      "text": "HANDLE YOUR MATCH!"
+    },
+    {
+      "role": 0,
+      "start": 166.93,
+      "end": 170.93,
+      "text": "Ragueneau rushes up, bringing water in a helmet."
+    },
+    {
+      "role": 0,
+      "start": 170.93,
+      "end": 172.43,
+      "text": "In a dying voice."
+    },
+    {
+      "role": 5,
+      "start": 172.43,
+      "end": 174.55,
+      "text": "Roxane!"
+    },
+    {
+      "role": 0,
+      "start": 174.55,
+      "end": 183.72,
+      "text": "Quickly, whispering into Christian's ear, while Roxane distractedly tears a piece of linen from his breast, which she dips into the water, trying to stanch the bleeding."
+    },
+    {
+      "role": 2,
+      "start": 183.72,
+      "end": 186.93,
+      "text": "I told her all. She loves you still."
+    },
+    {
+      "role": 0,
+      "start": 186.93,
+      "end": 189.26,
+      "text": "Christian closes his eyes."
+    },
+    {
+      "role": 1,
+      "start": 189.26,
+      "end": 190.96,
+      "text": "How, my sweet love?"
+    },
+    {
+      "role": 4,
+      "start": 190.96,
+      "end": 193.05,
+      "text": "DRAW RAMRODS!"
+    },
+    {
+      "role": 0,
+      "start": 193.05,
+      "end": 193.91,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 193.91,
+      "end": 194.97,
+      "text": "He is not dead?"
+    },
+    {
+      "role": 4,
+      "start": 194.97,
+      "end": 197.31,
+      "text": "OPEN YOUR CHARGES WITH YOUR TEETH!"
+    },
+    {
+      "role": 1,
+      "start": 197.31,
+      "end": 199.79,
+      "text": "His cheek Grows cold against my own!"
+    },
+    {
+      "role": 4,
+      "start": 199.79,
+      "end": 201.98,
+      "text": "READY! PRESENT!"
+    },
+    {
+      "role": 0,
+      "start": 201.98,
+      "end": 204.73,
+      "text": "Seeing a letter in Christian's doublet."
+    },
+    {
+      "role": 1,
+      "start": 204.73,
+      "end": 207.52,
+      "text": "A letter!… 'Tis for me!"
+    },
+    {
+      "role": 0,
+      "start": 207.52,
+      "end": 208.89,
+      "text": "She opens it."
+    },
+    {
+      "role": 0,
+      "start": 208.89,
+      "end": 209.83,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 209.83,
+      "end": 210.77,
+      "text": "My letter!"
+    },
+    {
+      "role": 4,
+      "start": 210.77,
+      "end": 211.89,
+      "text": "FIRE!"
+    },
+    {
+      "role": 0,
+      "start": 211.89,
+      "end": 215.69,
+      "text": "Musket reports—shouts—noise of battle."
+    },
+    {
+      "role": 0,
+      "start": 215.69,
+      "end": 219.73,
+      "text": "Trying to disengage his hand, which Roxane on her knees is holding."
+    },
+    {
+      "role": 2,
+      "start": 219.73,
+      "end": 222.69,
+      "text": "But, Roxane, hark, they fight!"
+    },
+    {
+      "role": 0,
+      "start": 222.69,
+      "end": 223.87,
+      "text": "Detaining him."
+    },
+    {
+      "role": 1,
+      "start": 223.87,
+      "end": 230.38,
+      "text": "Stay yet awhile. For he is dead. You knew him, you alone."
+    },
+    {
+      "role": 0,
+      "start": 230.38,
+      "end": 230.38,
+      "text": "Weeping quietly."
+    },
+    {
+      "role": 1,
+      "start": 230.38,
+      "end": 235.02,
+      "text": "Ah, was not his a beauteous soul, a soul Wondrous!"
+    },
+    {
+      "role": 0,
+      "start": 235.02,
+      "end": 236.89,
+      "text": "Standing up—bareheaded."
+    },
+    {
+      "role": 2,
+      "start": 236.89,
+      "end": 238.06,
+      "text": "Ay, Roxane."
+    },
+    {
+      "role": 1,
+      "start": 238.06,
+      "end": 239.46,
+      "text": "An inspired poet?"
+    },
+    {
+      "role": 2,
+      "start": 239.46,
+      "end": 241.82,
+      "text": "Ay, Roxane."
+    },
+    {
+      "role": 1,
+      "start": 241.82,
+      "end": 244.06,
+      "text": "And a mind sublime?"
+    },
+    {
+      "role": 2,
+      "start": 244.06,
+      "end": 245.2,
+      "text": "Oh, yes!"
+    },
+    {
+      "role": 1,
+      "start": 245.2,
+      "end": 250.88,
+      "text": "A heart too deep for common minds to plumb, A spirit subtle, charming?"
+    },
+    {
+      "role": 0,
+      "start": 250.88,
+      "end": 250.88,
+      "text": "Firmly."
+    },
+    {
+      "role": 2,
+      "start": 250.88,
+      "end": 252.98,
+      "text": "Ay, Roxane."
+    },
+    {
+      "role": 0,
+      "start": 252.98,
+      "end": 255.79,
+      "text": "Flinging herself on the dead body."
+    },
+    {
+      "role": 1,
+      "start": 255.79,
+      "end": 257.54,
+      "text": "Dead, my love!"
+    },
+    {
+      "role": 0,
+      "start": 257.54,
+      "end": 259.56,
+      "text": "Aside—drawing his sword."
+    },
+    {
+      "role": 2,
+      "start": 259.56,
+      "end": 266.6,
+      "text": "Ay, and let me die to-day, Since, all unconscious, she mourns me—in him!"
+    },
+    {
+      "role": 0,
+      "start": 266.6,
+      "end": 269.02,
+      "text": "Sounds of trumpets in the distance."
+    },
+    {
+      "role": 0,
+      "start": 269.02,
+      "end": 274.64,
+      "text": "Appearing on the ramparts—bareheaded—with a wound on his forehead—in a voice of thunder."
+    },
+    {
+      "role": 6,
+      "start": 274.64,
+      "end": 284.32,
+      "text": "It is the signal! Trumpet flourishes! The French bring the provisions into camp! Hold but the place awhile!"
+    },
+    {
+      "role": 1,
+      "start": 284.32,
+      "end": 289.83,
+      "text": "See, there is blood Upon the letter—tears!"
+    },
+    {
+      "role": 0,
+      "start": 289.83,
+      "end": 291.18,
+      "text": "Outside—shouting."
+    },
+    {
+      "role": 7,
+      "start": 291.18,
+      "end": 293.7,
+      "text": "Surrender!"
+    },
+    {
+      "role": 8,
+      "start": 293.7,
+      "end": 294.1,
+      "text": "No!"
+    },
+    {
+      "role": 0,
+      "start": 294.1,
+      "end": 298.73,
+      "text": "Standing on the top of his carriage, watches the battle over the edge of the ramparts."
+    },
+    {
+      "role": 9,
+      "start": 298.73,
+      "end": 300.41,
+      "text": "The danger's ever greater!"
+    },
+    {
+      "role": 0,
+      "start": 300.41,
+      "end": 302.12,
+      "text": "To De Guiche—pointing to Roxane."
+    },
+    {
+      "role": 2,
+      "start": 302.12,
+      "end": 304.46,
+      "text": "I will charge! Take her away!"
+    },
+    {
+      "role": 0,
+      "start": 304.46,
+      "end": 305.77,
+      "text": "Kissing the letter—in a half-extinguished voice."
+    },
+    {
+      "role": 1,
+      "start": 305.77,
+      "end": 309.74,
+      "text": "O God! his tears! his blood!…"
+    },
+    {
+      "role": 0,
+      "start": 309.74,
+      "end": 313.08,
+      "text": "Jumping down from the carriage and rushing toward her."
+    },
+    {
+      "role": 9,
+      "start": 313.08,
+      "end": 314.41,
+      "text": "She's swooned away!"
+    },
+    {
+      "role": 0,
+      "start": 314.41,
+      "end": 317.01,
+      "text": "On the rampart—to the cadets—with fury."
+    },
+    {
+      "role": 6,
+      "start": 317.01,
+      "end": 318.54,
+      "text": "Stand fast!"
+    },
+    {
+      "role": 0,
+      "start": 318.54,
+      "end": 319.41,
+      "text": "Outside."
+    },
+    {
+      "role": 7,
+      "start": 319.41,
+      "end": 321.46,
+      "text": "Lay down your arms!"
+    },
+    {
+      "role": 8,
+      "start": 321.46,
+      "end": 322.93,
+      "text": "No!"
+    },
+    {
+      "role": 0,
+      "start": 322.93,
+      "end": 323.69,
+      "text": "To De Guiche."
+    },
+    {
+      "role": 2,
+      "start": 323.69,
+      "end": 325.96,
+      "text": "Now that you have proved your valor, Sir,"
+    },
+    {
+      "role": 0,
+      "start": 325.96,
+      "end": 327.18,
+      "text": "Pointing to Roxane."
+    },
+    {
+      "role": 2,
+      "start": 327.18,
+      "end": 328.99,
+      "text": "Fly, and save her!"
+    },
+    {
+      "role": 0,
+      "start": 328.99,
+      "end": 332.29,
+      "text": "Rushing to Roxane, and carrying her away in his arms."
+    },
+    {
+      "role": 6,
+      "start": 332.29,
+      "end": 336.8,
+      "text": "So be it! Gain but time, The victory's ours!"
+    },
+    {
+      "role": 2,
+      "start": 336.8,
+      "end": 337.37,
+      "text": "Good."
+    },
+    {
+      "role": 0,
+      "start": 337.37,
+      "end": 342.95,
+      "text": "Calling out to Roxane, whom De Guiche, aided by Ragueneau, is bearing away in a fainting condition."
+    },
+    {
+      "role": 2,
+      "start": 342.95,
+      "end": 344.58,
+      "text": "Farewell, Roxane!"
+    },
+    {
+      "role": 0,
+      "start": 344.58,
+      "end": 354.54,
+      "text": "Tumult. Shouts. Cadets reappear, wounded, falling on the scene. Cyrano, rushing to the battle, is stopped by Carbon de Castel-Jaloux, who is streaming with blood."
+    },
+    {
+      "role": 4,
+      "start": 354.54,
+      "end": 357.86,
+      "text": "We are breaking! I am wounded—wounded twice!"
+    },
+    {
+      "role": 0,
+      "start": 357.86,
+      "end": 359.71,
+      "text": "Shouting to the Gascons."
+    },
+    {
+      "role": 2,
+      "start": 359.71,
+      "end": 364.33,
+      "text": "GASCONS! HO, GASCONS! NEVER TURN YOUR BACKS!"
+    },
+    {
+      "role": 0,
+      "start": 364.33,
+      "end": 366.38,
+      "text": "To Carbon, whom he is supporting."
+    },
+    {
+      "role": 2,
+      "start": 366.38,
+      "end": 373.85,
+      "text": "Have no fear! I have two deaths to avenge: My friend who's slain;—and my dead happiness!"
+    },
+    {
+      "role": 0,
+      "start": 373.85,
+      "end": 379.58,
+      "text": "They come down, Cyrano brandishing the lance to which is attached Roxane's handkerchief."
+    },
+    {
+      "role": 2,
+      "start": 379.58,
+      "end": 383.68,
+      "text": "Float there! laced kerchief broidered with her name!"
+    },
+    {
+      "role": 0,
+      "start": 383.68,
+      "end": 386.68,
+      "text": "He sticks it in the ground and shouts to the cadets."
+    },
+    {
+      "role": 2,
+      "start": 386.68,
+      "end": 389.59,
+      "text": "FALL ON THEM, GASCONS! CRUSH THEM!"
+    },
+    {
+      "role": 0,
+      "start": 389.59,
+      "end": 390.58,
+      "text": "To the fifer."
+    },
+    {
+      "role": 2,
+      "start": 390.58,
+      "end": 392.13,
+      "text": "Fifer, play!"
+    },
+    {
+      "role": 0,
+      "start": 392.13,
+      "end": 409.04,
+      "text": "The fife plays. The wounded try to rise. Some cadets, falling one over the other down the slope, group themselves round Cyrano and the little flag. The carriage is crowded with men inside and outside, and, bristling with arquebuses, is turned into a fortress."
+    },
+    {
+      "role": 0,
+      "start": 409.04,
+      "end": 413.25,
+      "text": "Appearing on the crest, beaten backward, but still fighting, cries."
+    },
+    {
+      "role": 10,
+      "start": 413.25,
+      "end": 416.11,
+      "text": "They're climbing the redoubt!"
+    },
+    {
+      "role": 0,
+      "start": 416.11,
+      "end": 419.6,
+      "text": "And falls dead."
+    },
+    {
+      "role": 2,
+      "start": 419.6,
+      "end": 421.39,
+      "text": "Let us salute them!"
+    },
+    {
+      "role": 0,
+      "start": 421.39,
+      "end": 427.93,
+      "text": "The rampart is covered instantly by a formidable row of enemies. The standards of the Imperialists are raised."
+    },
+    {
+      "role": 2,
+      "start": 427.93,
+      "end": 428.76,
+      "text": "Fire!"
+    },
+    {
+      "role": 0,
+      "start": 428.76,
+      "end": 430.37,
+      "text": "General discharge."
+    },
+    {
+      "role": 7,
+      "start": 430.37,
+      "end": 430.94,
+      "text": "Fire!"
+    },
+    {
+      "role": 0,
+      "start": 430.94,
+      "end": 436.17,
+      "text": "A deadly answering volley. The cadets fall on all sides."
+    },
+    {
+      "role": 0,
+      "start": 436.17,
+      "end": 437.04,
+      "text": "Uncovering."
+    },
+    {
+      "role": 11,
+      "start": 437.04,
+      "end": 439.66,
+      "text": "Who are these men who rush on death?"
+    },
+    {
+      "role": 0,
+      "start": 439.66,
+      "end": 442.83,
+      "text": "Reciting, erect, amid a storm of bullets."
+    },
+    {
+      "role": 2,
+      "start": 442.83,
+      "end": 451.72,
+      "text": "The bold Cadets of Gascony, Of Carbon of Castel-Jaloux! Brawling, swaggering boastfully,"
+    },
+    {
+      "role": 0,
+      "start": 451.72,
+      "end": 454.98,
+      "text": "He rushes forward, followed by a few survivors."
+    },
+    {
+      "role": 2,
+      "start": 454.98,
+      "end": 456.84,
+      "text": "The bold Cadets…"
+    },
+    {
+      "role": 0,
+      "start": 456.84,
+      "end": 459.04,
+      "text": "His voice is drowned in the battle."
+    },
+    {
+      "role": 0,
+      "start": 459.04,
+      "end": 459.89,
+      "text": "Curtain."
+    }
+  ]
+}

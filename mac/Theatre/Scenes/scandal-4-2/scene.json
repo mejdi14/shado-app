@@ -1,0 +1,165 @@
+{
+  "id": "scandal-4-2",
+  "title": "The Parlour",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Moses",
+    "Sir Oliver Surface",
+    "Rowley",
+    "Trip"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "David Olson",
+    "Todd",
+    "Chuck Williamson",
+    "Amanda Friday"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_4_sheridan_64kb.mp3",
+  "sourceRange": "00:11:48.82–00:13:50.89",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 122.07,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.4,
+      "text": "The Parlour."
+    },
+    {
+      "role": 0,
+      "start": 3.4,
+      "end": 6.87,
+      "text": "Enter Sir Oliver and Moses."
+    },
+    {
+      "role": 1,
+      "start": 6.87,
+      "end": 15.92,
+      "text": "Well sir, I think as Sir Peter said you have seen Mr. Charles in high Glory—'tis great Pity He's so extravagant."
+    },
+    {
+      "role": 2,
+      "start": 15.92,
+      "end": 19.23,
+      "text": "True—but he would not sell my Picture—"
+    },
+    {
+      "role": 1,
+      "start": 19.23,
+      "end": 21.59,
+      "text": "And loves wine and women so much—"
+    },
+    {
+      "role": 2,
+      "start": 21.59,
+      "end": 24.09,
+      "text": "But He wouldn't sell my Picture."
+    },
+    {
+      "role": 1,
+      "start": 24.09,
+      "end": 25.66,
+      "text": "And game so deep—"
+    },
+    {
+      "role": 2,
+      "start": 25.66,
+      "end": 30.33,
+      "text": "But He wouldn't sell my Picture. O—here's Rowley!"
+    },
+    {
+      "role": 0,
+      "start": 30.33,
+      "end": 31.61,
+      "text": "Enter Rowley."
+    },
+    {
+      "role": 3,
+      "start": 31.61,
+      "end": 36.13,
+      "text": "So—Sir Oliver—I find you have made a Purchase—"
+    },
+    {
+      "role": 2,
+      "start": 36.13,
+      "end": 41.87,
+      "text": "Yes—yes—our young Rake has parted with his Ancestors like old Tapestry—sold Judges and Generals by the foot—and maiden Aunts as cheap as broken China.—"
+    },
+    {
+      "role": 3,
+      "start": 41.87,
+      "end": 53.06,
+      "text": "And here has he commissioned me to re-deliver you Part of the purchase-money—I mean tho' in your necessitous character of old Stanley—"
+    },
+    {
+      "role": 1,
+      "start": 53.06,
+      "end": 57.28,
+      "text": "Ah! there is the Pity of all! He is so damned charitable."
+    },
+    {
+      "role": 3,
+      "start": 57.28,
+      "end": 67.12,
+      "text": "And I left a Hosier and two Tailors in the Hall—who I'm sure won't be paid, and this hundred would satisfy 'em."
+    },
+    {
+      "role": 2,
+      "start": 67.12,
+      "end": 77.3,
+      "text": "Well—well—I'll pay his debts and his Benevolences too—I'll take care of old Stanley—myself—But now I am no more a Broker, and you shall introduce me to the elder Brother as Stanley—"
+    },
+    {
+      "role": 3,
+      "start": 77.3,
+      "end": 83.69,
+      "text": "Not yet a while—Sir Peter I know means to call there about this time."
+    },
+    {
+      "role": 0,
+      "start": 83.69,
+      "end": 84.98,
+      "text": "Enter Trip."
+    },
+    {
+      "role": 4,
+      "start": 84.98,
+      "end": 91.84,
+      "text": "O Gentlemen—I beg Pardon for not showing you out—this way—Moses, a word."
+    },
+    {
+      "role": 0,
+      "start": 91.84,
+      "end": 94.41,
+      "text": "Exit Trip with Moses."
+    },
+    {
+      "role": 2,
+      "start": 94.41,
+      "end": 102.89,
+      "text": "There's a Fellow for you—Would you believe it that Puppy intercepted the Jew, on our coming, and wanted to raise money before he got to his master!"
+    },
+    {
+      "role": 3,
+      "start": 102.89,
+      "end": 104.56,
+      "text": "Indeed!"
+    },
+    {
+      "role": 2,
+      "start": 104.56,
+      "end": 120.4,
+      "text": "Yes—they are now planning an annuity Business—Ah Master Rowley, in my Day Servants were content with the Follies of their Masters when they were worn a little Thread Bare but now they have their Vices like their Birth Day cloaths with the gloss on."
+    },
+    {
+      "role": 0,
+      "start": 120.4,
+      "end": 122.07,
+      "text": "Exeunt."
+    }
+  ]
+}

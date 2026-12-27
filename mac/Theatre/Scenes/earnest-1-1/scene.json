@@ -1,0 +1,2633 @@
+{
+  "id": "earnest-1-1",
+  "title": "Algernon’s Flat in Half-Moon Street",
+  "play": "The Importance of Being Earnest",
+  "author": "Oscar Wilde",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Algernon",
+    "Lane",
+    "Jack",
+    "Lady Bracknell",
+    "Gwendolen"
+  ],
+  "readers": [
+    "Tiffany Halla Colonna",
+    "John Fricker",
+    "Algy Pug",
+    "Dublin Gothic",
+    "Ruth Golding",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/importanceofbeingearnest_1205_librivox/importanceofbeingearnest_1_wilde_64kb.mp3",
+  "sourceRange": "00:01:16.16–00:44:55.16",
+  "textURL": "https://www.gutenberg.org/ebooks/844",
+  "duration": 2619.0,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.12,
+      "text": "Morning-room in Algernon’s flat in Half-Moon Street. The room is luxuriously and artistically furnished. The sound of a piano is heard in the adjoining room."
+    },
+    {
+      "role": 0,
+      "start": 12.12,
+      "end": 19.43,
+      "text": "Lane is arranging afternoon tea on the table, and after the music has ceased, Algernon enters."
+    },
+    {
+      "role": 1,
+      "start": 19.43,
+      "end": 21.78,
+      "text": "Did you hear what I was playing, Lane?"
+    },
+    {
+      "role": 2,
+      "start": 21.78,
+      "end": 24.68,
+      "text": "I didn’t think it polite to listen, sir."
+    },
+    {
+      "role": 1,
+      "start": 24.68,
+      "end": 39.3,
+      "text": "I’m sorry for that, for your sake. I don’t play accurately—any one can play accurately—but I play with wonderful expression. As far as the piano is concerned, sentiment is my forte. I keep science for Life."
+    },
+    {
+      "role": 2,
+      "start": 39.3,
+      "end": 41.11,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 1,
+      "start": 41.11,
+      "end": 46.12,
+      "text": "And, speaking of the science of Life, have you got the cucumber sandwiches cut for Lady Bracknell?"
+    },
+    {
+      "role": 2,
+      "start": 46.12,
+      "end": 47.91,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 0,
+      "start": 47.91,
+      "end": 50.3,
+      "text": "Hands them on a salver."
+    },
+    {
+      "role": 0,
+      "start": 50.3,
+      "end": 54.43,
+      "text": "Inspects them, takes two, and sits down on the sofa."
+    },
+    {
+      "role": 1,
+      "start": 54.43,
+      "end": 64.37,
+      "text": "Oh! … by the way, Lane, I see from your book that on Thursday night, when Lord Shoreman and Mr. Worthing were dining with me, eight bottles of champagne are entered as having been consumed."
+    },
+    {
+      "role": 2,
+      "start": 64.37,
+      "end": 67.65,
+      "text": "Yes, sir; eight bottles and a pint."
+    },
+    {
+      "role": 1,
+      "start": 67.65,
+      "end": 74.52,
+      "text": "Why is it that at a bachelor’s establishment the servants invariably drink the champagne? I ask merely for information."
+    },
+    {
+      "role": 2,
+      "start": 74.52,
+      "end": 84.96,
+      "text": "I attribute it to the superior quality of the wine, sir. I have often observed that in married households the champagne is rarely of a first-rate brand."
+    },
+    {
+      "role": 1,
+      "start": 84.96,
+      "end": 88.65,
+      "text": "Good heavens! Is marriage so demoralising as that?"
+    },
+    {
+      "role": 2,
+      "start": 88.65,
+      "end": 103.04,
+      "text": "I believe it is a very pleasant state, sir. I have had very little experience of it myself up to the present. I have only been married once. That was in consequence of a misunderstanding between myself and a young person."
+    },
+    {
+      "role": 0,
+      "start": 103.04,
+      "end": 103.04,
+      "text": "Languidly."
+    },
+    {
+      "role": 1,
+      "start": 103.04,
+      "end": 107.06,
+      "text": "I don’t know that I am much interested in your family life, Lane."
+    },
+    {
+      "role": 2,
+      "start": 107.06,
+      "end": 112.27,
+      "text": "No, sir; it is not a very interesting subject. I never think of it myself."
+    },
+    {
+      "role": 1,
+      "start": 112.27,
+      "end": 116.07,
+      "text": "Very natural, I am sure. That will do, Lane, thank you."
+    },
+    {
+      "role": 2,
+      "start": 116.07,
+      "end": 117.34,
+      "text": "Thank you, sir."
+    },
+    {
+      "role": 0,
+      "start": 117.34,
+      "end": 118.83,
+      "text": "Lane goes out."
+    },
+    {
+      "role": 1,
+      "start": 118.83,
+      "end": 131.65,
+      "text": "Lane’s views on marriage seem somewhat lax. Really, if the lower orders don’t set us a good example, what on earth is the use of them? They seem, as a class, to have absolutely no sense of moral responsibility."
+    },
+    {
+      "role": 0,
+      "start": 131.65,
+      "end": 132.95,
+      "text": "Enter Lane."
+    },
+    {
+      "role": 2,
+      "start": 132.95,
+      "end": 135.43,
+      "text": "Mr. Ernest Worthing."
+    },
+    {
+      "role": 0,
+      "start": 135.43,
+      "end": 136.9,
+      "text": "Enter Jack."
+    },
+    {
+      "role": 0,
+      "start": 136.9,
+      "end": 138.56,
+      "text": "Lane goes out."
+    },
+    {
+      "role": 1,
+      "start": 138.56,
+      "end": 142.73,
+      "text": "How are you, my dear Ernest? What brings you up to town?"
+    },
+    {
+      "role": 3,
+      "start": 142.73,
+      "end": 149.72,
+      "text": "Oh, pleasure, pleasure! What else should bring one anywhere? Eating as usual, I see, Algy!"
+    },
+    {
+      "role": 0,
+      "start": 149.72,
+      "end": 149.72,
+      "text": "Stiffly."
+    },
+    {
+      "role": 1,
+      "start": 149.72,
+      "end": 157.3,
+      "text": "I believe it is customary in good society to take some slight refreshment at five o’clock. Where have you been since last Thursday?"
+    },
+    {
+      "role": 0,
+      "start": 157.3,
+      "end": 159.16,
+      "text": "Sitting down on the sofa."
+    },
+    {
+      "role": 3,
+      "start": 159.16,
+      "end": 160.21,
+      "text": "In the country."
+    },
+    {
+      "role": 1,
+      "start": 160.21,
+      "end": 162.57,
+      "text": "What on earth do you do there?"
+    },
+    {
+      "role": 0,
+      "start": 162.57,
+      "end": 164.33,
+      "text": "Pulling off his gloves."
+    },
+    {
+      "role": 3,
+      "start": 164.33,
+      "end": 172.65,
+      "text": "When one is in town one amuses oneself. When one is in the country one amuses other people. It is excessively boring."
+    },
+    {
+      "role": 1,
+      "start": 172.65,
+      "end": 175.25,
+      "text": "And who are the people you amuse?"
+    },
+    {
+      "role": 0,
+      "start": 175.25,
+      "end": 175.25,
+      "text": "Airily."
+    },
+    {
+      "role": 3,
+      "start": 175.25,
+      "end": 177.91,
+      "text": "Oh, neighbours, neighbours."
+    },
+    {
+      "role": 1,
+      "start": 177.91,
+      "end": 180.24,
+      "text": "Got nice neighbours in your part of Shropshire?"
+    },
+    {
+      "role": 3,
+      "start": 180.24,
+      "end": 183.0,
+      "text": "Perfectly horrid! Never speak to one of them."
+    },
+    {
+      "role": 1,
+      "start": 183.0,
+      "end": 186.23,
+      "text": "How immensely you must amuse them!"
+    },
+    {
+      "role": 0,
+      "start": 186.23,
+      "end": 188.83,
+      "text": "Goes over and takes sandwich."
+    },
+    {
+      "role": 1,
+      "start": 188.83,
+      "end": 191.81,
+      "text": "By the way, Shropshire is your county, is it not?"
+    },
+    {
+      "role": 3,
+      "start": 191.81,
+      "end": 207.03,
+      "text": "Eh? Shropshire? Yes, of course. Hallo! Why all these cups? Why cucumber sandwiches? Why such reckless extravagance in one so young? Who is coming to tea?"
+    },
+    {
+      "role": 1,
+      "start": 207.03,
+      "end": 210.32,
+      "text": "Oh! merely Aunt Augusta and Gwendolen."
+    },
+    {
+      "role": 3,
+      "start": 210.32,
+      "end": 212.13,
+      "text": "How perfectly delightful!"
+    },
+    {
+      "role": 1,
+      "start": 212.13,
+      "end": 217.03,
+      "text": "Yes, that is all very well; but I am afraid Aunt Augusta won’t quite approve of your being here."
+    },
+    {
+      "role": 3,
+      "start": 217.03,
+      "end": 218.41,
+      "text": "May I ask why?"
+    },
+    {
+      "role": 1,
+      "start": 218.41,
+      "end": 226.23,
+      "text": "My dear fellow, the way you flirt with Gwendolen is perfectly disgraceful. It is almost as bad as the way Gwendolen flirts with you."
+    },
+    {
+      "role": 3,
+      "start": 226.23,
+      "end": 231.41,
+      "text": "I am in love with Gwendolen. I have come up to town expressly to propose to her."
+    },
+    {
+      "role": 1,
+      "start": 231.41,
+      "end": 235.28,
+      "text": "I thought you had come up for pleasure? … I call that business."
+    },
+    {
+      "role": 3,
+      "start": 235.28,
+      "end": 237.6,
+      "text": "How utterly unromantic you are!"
+    },
+    {
+      "role": 1,
+      "start": 237.6,
+      "end": 249.84,
+      "text": "I really don’t see anything romantic in proposing. It is very romantic to be in love. But there is nothing romantic about a definite proposal. Why, one may be accepted."
+    },
+    {
+      "role": 1,
+      "start": 249.84,
+      "end": 260.66,
+      "text": "One usually is, I believe. Then the excitement is all over. The very essence of romance is uncertainty. If ever I get married, I’ll certainly try to forget the fact."
+    },
+    {
+      "role": 3,
+      "start": 260.66,
+      "end": 269.58,
+      "text": "I have no doubt about that, dear Algy. The Divorce Court was specially invented for people whose memories are so curiously constituted."
+    },
+    {
+      "role": 1,
+      "start": 269.58,
+      "end": 274.94,
+      "text": "Oh! there is no use speculating on that subject. Divorces are made in Heaven—"
+    },
+    {
+      "role": 0,
+      "start": 274.94,
+      "end": 279.91,
+      "text": "Jack puts out his hand to take a sandwich. Algernon at once interferes."
+    },
+    {
+      "role": 1,
+      "start": 279.91,
+      "end": 285.57,
+      "text": "Please don’t touch the cucumber sandwiches. They are ordered specially for Aunt Augusta."
+    },
+    {
+      "role": 0,
+      "start": 285.57,
+      "end": 287.28,
+      "text": "Takes one and eats it."
+    },
+    {
+      "role": 3,
+      "start": 287.28,
+      "end": 289.49,
+      "text": "Well, you have been eating them all the time."
+    },
+    {
+      "role": 1,
+      "start": 289.49,
+      "end": 293.23,
+      "text": "That is quite a different matter. She is my aunt."
+    },
+    {
+      "role": 0,
+      "start": 293.23,
+      "end": 295.01,
+      "text": "Takes plate from below."
+    },
+    {
+      "role": 1,
+      "start": 295.01,
+      "end": 301.14,
+      "text": "Have some bread and butter. The bread and butter is for Gwendolen. Gwendolen is devoted to bread and butter."
+    },
+    {
+      "role": 0,
+      "start": 301.14,
+      "end": 303.9,
+      "text": "Advancing to table and helping himself."
+    },
+    {
+      "role": 3,
+      "start": 303.9,
+      "end": 306.65,
+      "text": "And very good bread and butter it is too."
+    },
+    {
+      "role": 1,
+      "start": 306.65,
+      "end": 317.3,
+      "text": "Well, my dear fellow, you need not eat as if you were going to eat it all. You behave as if you were married to her already. You are not married to her already, and I don’t think you ever will be."
+    },
+    {
+      "role": 3,
+      "start": 317.3,
+      "end": 319.27,
+      "text": "Why on earth do you say that?"
+    },
+    {
+      "role": 1,
+      "start": 319.27,
+      "end": 324.9,
+      "text": "Well, in the first place girls never marry the men they flirt with. Girls don’t think it right."
+    },
+    {
+      "role": 3,
+      "start": 324.9,
+      "end": 326.76,
+      "text": "Oh, that is nonsense!"
+    },
+    {
+      "role": 1,
+      "start": 326.76,
+      "end": 336.34,
+      "text": "It isn’t. It is a great truth. It accounts for the extraordinary number of bachelors that one sees all over the place. In the second place, I don’t give my consent."
+    },
+    {
+      "role": 3,
+      "start": 336.34,
+      "end": 337.5,
+      "text": "Your consent!"
+    },
+    {
+      "role": 1,
+      "start": 337.5,
+      "end": 346.52,
+      "text": "My dear fellow, Gwendolen is my first cousin. And before I allow you to marry her, you will have to clear up the whole question of Cecily."
+    },
+    {
+      "role": 0,
+      "start": 346.52,
+      "end": 347.76,
+      "text": "Rings bell."
+    },
+    {
+      "role": 3,
+      "start": 347.76,
+      "end": 355.71,
+      "text": "Cecily! What on earth do you mean? What do you mean, Algy, by Cecily! I don’t know any one of the name of Cecily."
+    },
+    {
+      "role": 0,
+      "start": 355.71,
+      "end": 356.99,
+      "text": "Enter Lane."
+    },
+    {
+      "role": 1,
+      "start": 356.99,
+      "end": 361.7,
+      "text": "Bring me that cigarette case Mr. Worthing left in the smoking-room the last time he dined here."
+    },
+    {
+      "role": 2,
+      "start": 361.7,
+      "end": 363.42,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 0,
+      "start": 363.42,
+      "end": 365.11,
+      "text": "Lane goes out."
+    },
+    {
+      "role": 3,
+      "start": 365.11,
+      "end": 378.03,
+      "text": "Do you mean to say you have had my cigarette case all this time? I wish to goodness you had let me know. I have been writing frantic letters to Scotland Yard about it. I was very nearly offering a large reward."
+    },
+    {
+      "role": 1,
+      "start": 378.03,
+      "end": 382.66,
+      "text": "Well, I wish you would offer one. I happen to be more than usually hard up."
+    },
+    {
+      "role": 3,
+      "start": 382.66,
+      "end": 386.92,
+      "text": "There is no good offering a large reward now that the thing is found."
+    },
+    {
+      "role": 0,
+      "start": 386.92,
+      "end": 393.56,
+      "text": "Enter Lane with the cigarette case on a salver. Algernon takes it at once. Lane goes out."
+    },
+    {
+      "role": 1,
+      "start": 393.56,
+      "end": 396.53,
+      "text": "I think that is rather mean of you, Ernest, I must say."
+    },
+    {
+      "role": 0,
+      "start": 396.53,
+      "end": 399.24,
+      "text": "Opens case and examines it."
+    },
+    {
+      "role": 1,
+      "start": 399.24,
+      "end": 406.08,
+      "text": "However, it makes no matter, for, now that I look at the inscription inside, I find that the thing isn’t yours after all."
+    },
+    {
+      "role": 3,
+      "start": 406.08,
+      "end": 407.72,
+      "text": "Of course it’s mine."
+    },
+    {
+      "role": 0,
+      "start": 407.72,
+      "end": 409.03,
+      "text": "Moving to him."
+    },
+    {
+      "role": 3,
+      "start": 409.03,
+      "end": 419.81,
+      "text": "You have seen me with it a hundred times, and you have no right whatsoever to read what is written inside. It is a very ungentlemanly thing to read a private cigarette case."
+    },
+    {
+      "role": 1,
+      "start": 419.81,
+      "end": 429.15,
+      "text": "Oh! it is absurd to have a hard and fast rule about what one should read and what one shouldn’t. More than half of modern culture depends on what one shouldn’t read."
+    },
+    {
+      "role": 3,
+      "start": 429.15,
+      "end": 439.01,
+      "text": "I am quite aware of the fact, and I don’t propose to discuss modern culture. It isn’t the sort of thing one should talk of in private. I simply want my cigarette case back."
+    },
+    {
+      "role": 1,
+      "start": 439.01,
+      "end": 450.15,
+      "text": "Yes; but this isn’t your cigarette case. This cigarette case is a present from some one of the name of Cecily, and you said you didn’t know any one of that name."
+    },
+    {
+      "role": 3,
+      "start": 450.15,
+      "end": 453.41,
+      "text": "Well, if you want to know, Cecily happens to be my aunt."
+    },
+    {
+      "role": 1,
+      "start": 453.41,
+      "end": 454.48,
+      "text": "Your aunt!"
+    },
+    {
+      "role": 3,
+      "start": 454.48,
+      "end": 461.1,
+      "text": "Yes. Charming old lady she is, too. Lives at Tunbridge Wells. Just give it back to me, Algy."
+    },
+    {
+      "role": 0,
+      "start": 461.1,
+      "end": 463.24,
+      "text": "Retreating to back of sofa."
+    },
+    {
+      "role": 1,
+      "start": 463.24,
+      "end": 469.05,
+      "text": "But why does she call herself little Cecily if she is your aunt and lives at Tunbridge Wells?"
+    },
+    {
+      "role": 0,
+      "start": 469.05,
+      "end": 469.05,
+      "text": "Reading."
+    },
+    {
+      "role": 1,
+      "start": 469.05,
+      "end": 472.83,
+      "text": "‘From little Cecily with her fondest love.’"
+    },
+    {
+      "role": 0,
+      "start": 472.83,
+      "end": 475.47,
+      "text": "Moving to sofa and kneeling upon it."
+    },
+    {
+      "role": 3,
+      "start": 475.47,
+      "end": 485.96,
+      "text": "My dear fellow, what on earth is there in that? Some aunts are tall, some aunts are not tall. That is a matter that surely an aunt may be allowed to decide for herself."
+    },
+    {
+      "role": 3,
+      "start": 485.96,
+      "end": 494.25,
+      "text": "You seem to think that every aunt should be exactly like your aunt! That is absurd! For Heaven’s sake give me back my cigarette case."
+    },
+    {
+      "role": 0,
+      "start": 494.25,
+      "end": 496.51,
+      "text": "Follows Algernon round the room."
+    },
+    {
+      "role": 1,
+      "start": 496.51,
+      "end": 505.58,
+      "text": "Yes. But why does your aunt call you her uncle? ‘From little Cecily, with her fondest love to her dear Uncle Jack.’"
+    },
+    {
+      "role": 1,
+      "start": 505.58,
+      "end": 520.59,
+      "text": "There is no objection, I admit, to an aunt being a small aunt, but why an aunt, no matter what her size may be, should call her own nephew her uncle, I can’t quite make out. Besides, your name isn’t Jack at all; it is Ernest."
+    },
+    {
+      "role": 3,
+      "start": 520.59,
+      "end": 522.5,
+      "text": "It isn’t Ernest; it’s Jack."
+    },
+    {
+      "role": 1,
+      "start": 522.5,
+      "end": 532.55,
+      "text": "You have always told me it was Ernest. I have introduced you to every one as Ernest. You answer to the name of Ernest. You look as if your name was Ernest."
+    },
+    {
+      "role": 1,
+      "start": 532.55,
+      "end": 542.66,
+      "text": "You are the most earnest-looking person I ever saw in my life. It is perfectly absurd your saying that your name isn’t Ernest. It’s on your cards. Here is one of them."
+    },
+    {
+      "role": 0,
+      "start": 542.66,
+      "end": 544.36,
+      "text": "Taking it from case."
+    },
+    {
+      "role": 1,
+      "start": 544.36,
+      "end": 554.48,
+      "text": "‘Mr. Ernest Worthing, B. 4, The Albany.’ I’ll keep this as a proof that your name is Ernest if ever you attempt to deny it to me, or to Gwendolen, or to any one else."
+    },
+    {
+      "role": 0,
+      "start": 554.48,
+      "end": 556.59,
+      "text": "Puts the card in his pocket."
+    },
+    {
+      "role": 3,
+      "start": 556.59,
+      "end": 563.58,
+      "text": "Well, my name is Ernest in town and Jack in the country, and the cigarette case was given to me in the country."
+    },
+    {
+      "role": 1,
+      "start": 563.58,
+      "end": 574.59,
+      "text": "Yes, but that does not account for the fact that your small Aunt Cecily, who lives at Tunbridge Wells, calls you her dear uncle. Come, old boy, you had much better have the thing out at once."
+    },
+    {
+      "role": 3,
+      "start": 574.59,
+      "end": 585.15,
+      "text": "My dear Algy, you talk exactly as if you were a dentist. It is very vulgar to talk like a dentist when one isn’t a dentist. It produces a false impression."
+    },
+    {
+      "role": 1,
+      "start": 585.15,
+      "end": 597.54,
+      "text": "Well, that is exactly what dentists always do. Now, go on! Tell me the whole thing. I may mention that I have always suspected you of being a confirmed and secret Bunburyist; and I am quite sure of it now."
+    },
+    {
+      "role": 3,
+      "start": 597.54,
+      "end": 602.34,
+      "text": "Bunburyist? What on earth do you mean by a Bunburyist?"
+    },
+    {
+      "role": 1,
+      "start": 602.34,
+      "end": 611.42,
+      "text": "I’ll reveal to you the meaning of that incomparable expression as soon as you are kind enough to inform me why you are Ernest in town and Jack in the country."
+    },
+    {
+      "role": 3,
+      "start": 611.42,
+      "end": 614.3,
+      "text": "Well, produce my cigarette case first."
+    },
+    {
+      "role": 1,
+      "start": 614.3,
+      "end": 615.35,
+      "text": "Here it is."
+    },
+    {
+      "role": 0,
+      "start": 615.35,
+      "end": 617.22,
+      "text": "Hands cigarette case."
+    },
+    {
+      "role": 1,
+      "start": 617.22,
+      "end": 621.1,
+      "text": "Now produce your explanation, and pray make it improbable."
+    },
+    {
+      "role": 0,
+      "start": 621.1,
+      "end": 622.69,
+      "text": "Sits on sofa."
+    },
+    {
+      "role": 3,
+      "start": 622.69,
+      "end": 639.44,
+      "text": "My dear fellow, there is nothing improbable about my explanation at all. In fact it’s perfectly ordinary. Old Mr. Thomas Cardew, who adopted me when I was a little boy, made me in his will guardian to his grand-daughter, Miss Cecily Cardew."
+    },
+    {
+      "role": 3,
+      "start": 639.44,
+      "end": 651.25,
+      "text": "Cecily, who addresses me as her uncle from motives of respect that you could not possibly appreciate, lives at my place in the country under the charge of her admirable governess, Miss Prism."
+    },
+    {
+      "role": 1,
+      "start": 651.25,
+      "end": 653.61,
+      "text": "Where is that place in the country, by the way?"
+    },
+    {
+      "role": 3,
+      "start": 653.61,
+      "end": 660.77,
+      "text": "That is nothing to you, dear boy. You are not going to be invited … I may tell you candidly that the place is not in Shropshire."
+    },
+    {
+      "role": 1,
+      "start": 660.77,
+      "end": 672.44,
+      "text": "I suspected that, my dear fellow! I have Bunburyed all over Shropshire on two separate occasions. Now, go on. Why are you Ernest in town and Jack in the country?"
+    },
+    {
+      "role": 3,
+      "start": 672.44,
+      "end": 689.59,
+      "text": "My dear Algy, I don’t know whether you will be able to understand my real motives. You are hardly serious enough. When one is placed in the position of guardian, one has to adopt a very high moral tone on all subjects. It’s one’s duty to do so."
+    },
+    {
+      "role": 3,
+      "start": 689.59,
+      "end": 706.24,
+      "text": "And as a high moral tone can hardly be said to conduce very much to either one’s health or one’s happiness, in order to get up to town I have always pretended to have a younger brother of the name of Ernest, who lives in the Albany, and gets into the most dreadful scrapes."
+    },
+    {
+      "role": 3,
+      "start": 706.24,
+      "end": 709.31,
+      "text": "That, my dear Algy, is the whole truth pure and simple."
+    },
+    {
+      "role": 1,
+      "start": 709.31,
+      "end": 718.9,
+      "text": "The truth is rarely pure and never simple. Modern life would be very tedious if it were either, and modern literature a complete impossibility!"
+    },
+    {
+      "role": 3,
+      "start": 718.9,
+      "end": 720.97,
+      "text": "That wouldn’t be at all a bad thing."
+    },
+    {
+      "role": 1,
+      "start": 720.97,
+      "end": 730.07,
+      "text": "Literary criticism is not your forte, my dear fellow. Don’t try it. You should leave that to people who haven’t been at a University. They do it so well in the daily papers."
+    },
+    {
+      "role": 1,
+      "start": 730.07,
+      "end": 739.31,
+      "text": "What you really are is a Bunburyist. I was quite right in saying you were a Bunburyist. You are one of the most advanced Bunburyists I know."
+    },
+    {
+      "role": 3,
+      "start": 739.31,
+      "end": 740.94,
+      "text": "What on earth do you mean?"
+    },
+    {
+      "role": 1,
+      "start": 740.94,
+      "end": 756.73,
+      "text": "You have invented a very useful younger brother called Ernest, in order that you may be able to come up to town as often as you like. I have invented an invaluable permanent invalid called Bunbury, in order that I may be able to go down into the country whenever I choose."
+    },
+    {
+      "role": 1,
+      "start": 756.73,
+      "end": 770.56,
+      "text": "Bunbury is perfectly invaluable. If it wasn’t for Bunbury’s extraordinary bad health, for instance, I wouldn’t be able to dine with you at Willis’s to-night, for I have been really engaged to Aunt Augusta for more than a week."
+    },
+    {
+      "role": 3,
+      "start": 770.56,
+      "end": 773.65,
+      "text": "I haven’t asked you to dine with me anywhere to-night."
+    },
+    {
+      "role": 1,
+      "start": 773.65,
+      "end": 782.69,
+      "text": "I know. You are absurdly careless about sending out invitations. It is very foolish of you. Nothing annoys people so much as not receiving invitations."
+    },
+    {
+      "role": 3,
+      "start": 782.69,
+      "end": 785.23,
+      "text": "You had much better dine with your Aunt Augusta."
+    },
+    {
+      "role": 1,
+      "start": 785.23,
+      "end": 794.85,
+      "text": "I haven’t the smallest intention of doing anything of the kind. To begin with, I dined there on Monday, and once a week is quite enough to dine with one’s own relations."
+    },
+    {
+      "role": 1,
+      "start": 794.85,
+      "end": 806.88,
+      "text": "In the second place, whenever I do dine there I am always treated as a member of the family, and sent down with either no woman at all, or two. In the third place, I know perfectly well whom she will place me next to, to-night."
+    },
+    {
+      "role": 1,
+      "start": 806.88,
+      "end": 826.24,
+      "text": "She will place me next Mary Farquhar, who always flirts with her own husband across the dinner-table. That is not very pleasant. Indeed, it is not even decent … and that sort of thing is enormously on the increase. The amount of women in London who flirt with their own husbands is perfectly scandalous."
+    },
+    {
+      "role": 1,
+      "start": 826.24,
+      "end": 838.95,
+      "text": "It looks so bad. It is simply washing one’s clean linen in public. Besides, now that I know you to be a confirmed Bunburyist I naturally want to talk to you about Bunburying. I want to tell you the rules."
+    },
+    {
+      "role": 3,
+      "start": 838.95,
+      "end": 850.55,
+      "text": "I’m not a Bunburyist at all. If Gwendolen accepts me, I am going to kill my brother, indeed I think I’ll kill him in any case. Cecily is a little too much interested in him."
+    },
+    {
+      "role": 3,
+      "start": 850.55,
+      "end": 861.39,
+      "text": "It is rather a bore. So I am going to get rid of Ernest. And I strongly advise you to do the same with Mr… with your invalid friend who has the absurd name."
+    },
+    {
+      "role": 1,
+      "start": 861.39,
+      "end": 874.09,
+      "text": "Nothing will induce me to part with Bunbury, and if you ever get married, which seems to me extremely problematic, you will be very glad to know Bunbury. A man who marries without knowing Bunbury has a very tedious time of it."
+    },
+    {
+      "role": 3,
+      "start": 874.09,
+      "end": 883.76,
+      "text": "That is nonsense. If I marry a charming girl like Gwendolen, and she is the only girl I ever saw in my life that I would marry, I certainly won’t want to know Bunbury."
+    },
+    {
+      "role": 1,
+      "start": 883.76,
+      "end": 891.06,
+      "text": "Then your wife will. You don’t seem to realise, that in married life three is company and two is none."
+    },
+    {
+      "role": 0,
+      "start": 891.06,
+      "end": 891.06,
+      "text": "Sententiously."
+    },
+    {
+      "role": 3,
+      "start": 891.06,
+      "end": 898.13,
+      "text": "That, my dear young friend, is the theory that the corrupt French Drama has been propounding for the last fifty years."
+    },
+    {
+      "role": 1,
+      "start": 898.13,
+      "end": 902.41,
+      "text": "Yes; and that the happy English home has proved in half the time."
+    },
+    {
+      "role": 3,
+      "start": 902.41,
+      "end": 906.68,
+      "text": "For heaven’s sake, don’t try to be cynical. It’s perfectly easy to be cynical."
+    },
+    {
+      "role": 1,
+      "start": 906.68,
+      "end": 913.34,
+      "text": "My dear fellow, it isn’t easy to be anything nowadays. There’s such a lot of beastly competition about."
+    },
+    {
+      "role": 0,
+      "start": 913.34,
+      "end": 915.74,
+      "text": "The sound of an electric bell is heard."
+    },
+    {
+      "role": 1,
+      "start": 915.74,
+      "end": 930.01,
+      "text": "Ah! that must be Aunt Augusta. Only relatives, or creditors, ever ring in that Wagnerian manner. Now, if I get her out of the way for ten minutes, so that you can have an opportunity for proposing to Gwendolen, may I dine with you to-night at Willis’s?"
+    },
+    {
+      "role": 3,
+      "start": 930.01,
+      "end": 932.29,
+      "text": "I suppose so, if you want to."
+    },
+    {
+      "role": 1,
+      "start": 932.29,
+      "end": 939.84,
+      "text": "Yes, but you must be serious about it. I hate people who are not serious about meals. It is so shallow of them."
+    },
+    {
+      "role": 0,
+      "start": 939.84,
+      "end": 941.17,
+      "text": "Enter Lane."
+    },
+    {
+      "role": 2,
+      "start": 941.17,
+      "end": 944.78,
+      "text": "Lady Bracknell and Miss Fairfax."
+    },
+    {
+      "role": 0,
+      "start": 944.78,
+      "end": 949.96,
+      "text": "Algernon goes forward to meet them. Enter Lady Bracknell and Gwendolen."
+    },
+    {
+      "role": 4,
+      "start": 949.96,
+      "end": 956.22,
+      "text": "Good afternoon, dear Algernon, I hope you are behaving very well."
+    },
+    {
+      "role": 1,
+      "start": 956.22,
+      "end": 959.0,
+      "text": "I’m feeling very well, Aunt Augusta."
+    },
+    {
+      "role": 4,
+      "start": 959.0,
+      "end": 966.45,
+      "text": "That’s not quite the same thing. In fact the two things rarely go together."
+    },
+    {
+      "role": 0,
+      "start": 966.45,
+      "end": 970.41,
+      "text": "Sees Jack and bows to him with icy coldness."
+    },
+    {
+      "role": 0,
+      "start": 970.41,
+      "end": 972.04,
+      "text": "To Gwendolen."
+    },
+    {
+      "role": 1,
+      "start": 972.04,
+      "end": 974.06,
+      "text": "Dear me, you are smart!"
+    },
+    {
+      "role": 5,
+      "start": 974.06,
+      "end": 978.06,
+      "text": "I am always smart! Am I not, Mr. Worthing?"
+    },
+    {
+      "role": 3,
+      "start": 978.06,
+      "end": 980.6,
+      "text": "You’re quite perfect, Miss Fairfax."
+    },
+    {
+      "role": 5,
+      "start": 980.6,
+      "end": 991.22,
+      "text": "Oh! I hope I am not that. It would leave no room for developments, and I intend to develop in many directions."
+    },
+    {
+      "role": 0,
+      "start": 991.22,
+      "end": 994.51,
+      "text": "Gwendolen and Jack sit down together in the corner."
+    },
+    {
+      "role": 4,
+      "start": 994.51,
+      "end": 1005.58,
+      "text": "I’m sorry if we are a little late, Algernon, but I was obliged to call on dear Lady Harbury. I hadn’t been there since her poor husband’s death."
+    },
+    {
+      "role": 4,
+      "start": 1005.58,
+      "end": 1019.7,
+      "text": "I never saw a woman so altered; she looks quite twenty years younger. And now I’ll have a cup of tea, and one of those nice cucumber sandwiches you promised me."
+    },
+    {
+      "role": 1,
+      "start": 1019.7,
+      "end": 1021.7,
+      "text": "Certainly, Aunt Augusta."
+    },
+    {
+      "role": 0,
+      "start": 1021.7,
+      "end": 1024.32,
+      "text": "Goes over to tea-table."
+    },
+    {
+      "role": 4,
+      "start": 1024.32,
+      "end": 1026.81,
+      "text": "Won’t you come and sit here, Gwendolen?"
+    },
+    {
+      "role": 5,
+      "start": 1026.81,
+      "end": 1030.15,
+      "text": "Thanks, mamma, I’m quite comfortable where I am."
+    },
+    {
+      "role": 0,
+      "start": 1030.15,
+      "end": 1032.61,
+      "text": "Picking up empty plate in horror."
+    },
+    {
+      "role": 1,
+      "start": 1032.61,
+      "end": 1038.66,
+      "text": "Good heavens! Lane! Why are there no cucumber sandwiches? I ordered them specially."
+    },
+    {
+      "role": 0,
+      "start": 1038.66,
+      "end": 1038.66,
+      "text": "Gravely."
+    },
+    {
+      "role": 2,
+      "start": 1038.66,
+      "end": 1044.65,
+      "text": "There were no cucumbers in the market this morning, sir. I went down twice."
+    },
+    {
+      "role": 1,
+      "start": 1044.65,
+      "end": 1046.77,
+      "text": "No cucumbers!"
+    },
+    {
+      "role": 2,
+      "start": 1046.77,
+      "end": 1050.33,
+      "text": "No, sir. Not even for ready money."
+    },
+    {
+      "role": 1,
+      "start": 1050.33,
+      "end": 1052.95,
+      "text": "That will do, Lane, thank you."
+    },
+    {
+      "role": 2,
+      "start": 1052.95,
+      "end": 1054.43,
+      "text": "Thank you, sir."
+    },
+    {
+      "role": 0,
+      "start": 1054.43,
+      "end": 1055.71,
+      "text": "Goes out."
+    },
+    {
+      "role": 1,
+      "start": 1055.71,
+      "end": 1061.58,
+      "text": "I am greatly distressed, Aunt Augusta, about there being no cucumbers, not even for ready money."
+    },
+    {
+      "role": 4,
+      "start": 1061.58,
+      "end": 1072.59,
+      "text": "It really makes no matter, Algernon. I had some crumpets with Lady Harbury, who seems to me to be living entirely for pleasure now."
+    },
+    {
+      "role": 1,
+      "start": 1072.59,
+      "end": 1076.16,
+      "text": "I hear her hair has turned quite gold from grief."
+    },
+    {
+      "role": 4,
+      "start": 1076.16,
+      "end": 1083.33,
+      "text": "It certainly has changed its colour. From what cause I, of course, cannot say."
+    },
+    {
+      "role": 0,
+      "start": 1083.33,
+      "end": 1086.06,
+      "text": "Algernon crosses and hands tea."
+    },
+    {
+      "role": 4,
+      "start": 1086.06,
+      "end": 1104.3,
+      "text": "Thank you. I’ve quite a treat for you to-night, Algernon. I am going to send you down with Mary Farquhar. She is such a nice woman, and so attentive to her husband. It’s delightful to watch them."
+    },
+    {
+      "role": 1,
+      "start": 1104.3,
+      "end": 1109.95,
+      "text": "I am afraid, Aunt Augusta, I shall have to give up the pleasure of dining with you to-night after all."
+    },
+    {
+      "role": 0,
+      "start": 1109.95,
+      "end": 1109.95,
+      "text": "Frowning."
+    },
+    {
+      "role": 4,
+      "start": 1109.95,
+      "end": 1122.92,
+      "text": "I hope not, Algernon. It would put my table completely out. Your uncle would have to dine upstairs. Fortunately he is accustomed to that."
+    },
+    {
+      "role": 1,
+      "start": 1122.92,
+      "end": 1134.19,
+      "text": "It is a great bore, and, I need hardly say, a terrible disappointment to me, but the fact is I have just had a telegram to say that my poor friend Bunbury is very ill again."
+    },
+    {
+      "role": 0,
+      "start": 1134.19,
+      "end": 1136.48,
+      "text": "Exchanges glances with Jack."
+    },
+    {
+      "role": 1,
+      "start": 1136.48,
+      "end": 1139.02,
+      "text": "They seem to think I should be with him."
+    },
+    {
+      "role": 4,
+      "start": 1139.02,
+      "end": 1147.02,
+      "text": "It is very strange. This Mr. Bunbury seems to suffer from curiously bad health."
+    },
+    {
+      "role": 1,
+      "start": 1147.02,
+      "end": 1150.53,
+      "text": "Yes; poor Bunbury is a dreadful invalid."
+    },
+    {
+      "role": 4,
+      "start": 1150.53,
+      "end": 1170.01,
+      "text": "Well, I must say, Algernon, that I think it is high time that Mr. Bunbury made up his mind whether he was going to live or to die. This shilly-shallying with the question is absurd. Nor do I in any way approve of the modern sympathy with invalids."
+    },
+    {
+      "role": 4,
+      "start": 1170.01,
+      "end": 1187.04,
+      "text": "I consider it morbid. Illness of any kind is hardly a thing to be encouraged in others. Health is the primary duty of life. I am always telling that to your poor uncle, but he never seems to take much notice …"
+    },
+    {
+      "role": 4,
+      "start": 1187.04,
+      "end": 1204.63,
+      "text": "as far as any improvement in his ailment goes. I should be much obliged if you would ask Mr. Bunbury, from me, to be kind enough not to have a relapse on Saturday, for I rely on you to arrange my music for me."
+    },
+    {
+      "role": 4,
+      "start": 1204.63,
+      "end": 1219.06,
+      "text": "It is my last reception, and one wants something that will encourage conversation, particularly at the end of the season when every one has practically said whatever they had to say, which, in most cases, was probably not much."
+    },
+    {
+      "role": 1,
+      "start": 1219.06,
+      "end": 1230.13,
+      "text": "I’ll speak to Bunbury, Aunt Augusta, if he is still conscious, and I think I can promise you he’ll be all right by Saturday. Of course the music is a great difficulty."
+    },
+    {
+      "role": 1,
+      "start": 1230.13,
+      "end": 1241.73,
+      "text": "You see, if one plays good music, people don’t listen, and if one plays bad music people don’t talk. But I’ll run over the programme I’ve drawn out, if you will kindly come into the next room for a moment."
+    },
+    {
+      "role": 4,
+      "start": 1241.73,
+      "end": 1245.11,
+      "text": "Thank you, Algernon. It is very thoughtful of you."
+    },
+    {
+      "role": 0,
+      "start": 1245.11,
+      "end": 1247.5,
+      "text": "Rising, and following Algernon."
+    },
+    {
+      "role": 4,
+      "start": 1247.5,
+      "end": 1265.37,
+      "text": "I’m sure the programme will be delightful, after a few expurgations. French songs I cannot possibly allow. People always seem to think that they are improper, and either look shocked, which is vulgar, or laugh, which is worse."
+    },
+    {
+      "role": 4,
+      "start": 1265.37,
+      "end": 1277.18,
+      "text": "But German sounds a thoroughly respectable language, and indeed, I believe is so. Gwendolen, you will accompany me."
+    },
+    {
+      "role": 5,
+      "start": 1277.18,
+      "end": 1278.83,
+      "text": "Certainly, mamma."
+    },
+    {
+      "role": 0,
+      "start": 1278.83,
+      "end": 1284.26,
+      "text": "Lady Bracknell and Algernon go into the music-room, Gwendolen remains behind."
+    },
+    {
+      "role": 3,
+      "start": 1284.26,
+      "end": 1286.59,
+      "text": "Charming day it has been, Miss Fairfax."
+    },
+    {
+      "role": 5,
+      "start": 1286.59,
+      "end": 1299.31,
+      "text": "Pray don’t talk to me about the weather, Mr. Worthing. Whenever people talk to me about the weather, I always feel quite certain that they mean something else. And that makes me so nervous."
+    },
+    {
+      "role": 3,
+      "start": 1299.31,
+      "end": 1300.93,
+      "text": "I do mean something else."
+    },
+    {
+      "role": 5,
+      "start": 1300.93,
+      "end": 1304.75,
+      "text": "I thought so. In fact, I am never wrong."
+    },
+    {
+      "role": 3,
+      "start": 1304.75,
+      "end": 1309.89,
+      "text": "And I would like to be allowed to take advantage of Lady Bracknell’s temporary absence …"
+    },
+    {
+      "role": 5,
+      "start": 1309.89,
+      "end": 1317.71,
+      "text": "I would certainly advise you to do so. Mamma has a way of coming back suddenly into a room that I have often had to speak to her about."
+    },
+    {
+      "role": 0,
+      "start": 1317.71,
+      "end": 1317.71,
+      "text": "Nervously."
+    },
+    {
+      "role": 3,
+      "start": 1317.71,
+      "end": 1326.79,
+      "text": "Miss Fairfax, ever since I met you I have admired you more than any girl … I have ever met since … I met you."
+    },
+    {
+      "role": 5,
+      "start": 1326.79,
+      "end": 1343.86,
+      "text": "Yes, I am quite well aware of the fact. And I often wish that in public, at any rate, you had been more demonstrative. For me you have always had an irresistible fascination. Even before I met you I was far from indifferent to you."
+    },
+    {
+      "role": 0,
+      "start": 1343.86,
+      "end": 1346.28,
+      "text": "Jack looks at her in amazement."
+    },
+    {
+      "role": 5,
+      "start": 1346.28,
+      "end": 1367.5,
+      "text": "We live, as I hope you know, Mr. Worthing, in an age of ideals. The fact is constantly mentioned in the more expensive monthly magazines, and has reached the provincial pulpits, I am told; and my ideal has always been to love some one of the name of Ernest."
+    },
+    {
+      "role": 5,
+      "start": 1367.5,
+      "end": 1380.75,
+      "text": "There is something in that name that inspires absolute confidence. The moment Algernon first mentioned to me that he had a friend called Ernest, I knew I was destined to love you."
+    },
+    {
+      "role": 3,
+      "start": 1380.75,
+      "end": 1382.85,
+      "text": "You really love me, Gwendolen?"
+    },
+    {
+      "role": 5,
+      "start": 1382.85,
+      "end": 1384.55,
+      "text": "Passionately!"
+    },
+    {
+      "role": 3,
+      "start": 1384.55,
+      "end": 1387.78,
+      "text": "Darling! You don’t know how happy you’ve made me."
+    },
+    {
+      "role": 5,
+      "start": 1387.78,
+      "end": 1390.18,
+      "text": "My own Ernest!"
+    },
+    {
+      "role": 3,
+      "start": 1390.18,
+      "end": 1394.66,
+      "text": "But you don’t really mean to say that you couldn’t love me if my name wasn’t Ernest?"
+    },
+    {
+      "role": 5,
+      "start": 1394.66,
+      "end": 1396.58,
+      "text": "But your name is Ernest."
+    },
+    {
+      "role": 3,
+      "start": 1396.58,
+      "end": 1402.12,
+      "text": "Yes, I know it is. But supposing it was something else? Do you mean to say you couldn’t love me then?"
+    },
+    {
+      "role": 0,
+      "start": 1402.12,
+      "end": 1402.12,
+      "text": "Glibly."
+    },
+    {
+      "role": 5,
+      "start": 1402.12,
+      "end": 1412.53,
+      "text": "Ah! that is clearly a metaphysical speculation, and like most metaphysical speculations has very little reference at all to the actual facts of real life, as we know them."
+    },
+    {
+      "role": 3,
+      "start": 1412.53,
+      "end": 1420.17,
+      "text": "Personally, darling, to speak quite candidly, I don’t much care about the name of Ernest … I don’t think the name suits me at all."
+    },
+    {
+      "role": 5,
+      "start": 1420.17,
+      "end": 1430.95,
+      "text": "It suits you perfectly. It is a divine name. It has a music of its own. It produces vibrations."
+    },
+    {
+      "role": 3,
+      "start": 1430.95,
+      "end": 1440.12,
+      "text": "Well, really, Gwendolen, I must say that I think there are lots of other much nicer names. I think Jack, for instance, a charming name."
+    },
+    {
+      "role": 5,
+      "start": 1440.12,
+      "end": 1459.77,
+      "text": "Jack? … No, there is very little music in the name Jack, if any at all, indeed. It does not thrill. It produces absolutely no vibrations … I have known several Jacks, and they all, without exception, were more than usually plain."
+    },
+    {
+      "role": 5,
+      "start": 1459.77,
+      "end": 1477.21,
+      "text": "Besides, Jack is a notorious domesticity for John! And I pity any woman who is married to a man called John. She would probably never be allowed to know the entrancing pleasure of a single moment’s solitude. The only really safe name is Ernest."
+    },
+    {
+      "role": 3,
+      "start": 1477.21,
+      "end": 1482.92,
+      "text": "Gwendolen, I must get christened at once—I mean we must get married at once. There is no time to be lost."
+    },
+    {
+      "role": 5,
+      "start": 1482.92,
+      "end": 1484.91,
+      "text": "Married, Mr. Worthing?"
+    },
+    {
+      "role": 0,
+      "start": 1484.91,
+      "end": 1484.91,
+      "text": "Astounded."
+    },
+    {
+      "role": 3,
+      "start": 1484.91,
+      "end": 1495.25,
+      "text": "Well … surely. You know that I love you, and you led me to believe, Miss Fairfax, that you were not absolutely indifferent to me."
+    },
+    {
+      "role": 5,
+      "start": 1495.25,
+      "end": 1504.6,
+      "text": "I adore you. But you haven’t proposed to me yet. Nothing has been said at all about marriage. The subject has not even been touched on."
+    },
+    {
+      "role": 3,
+      "start": 1504.6,
+      "end": 1507.41,
+      "text": "Well … may I propose to you now?"
+    },
+    {
+      "role": 5,
+      "start": 1507.41,
+      "end": 1520.65,
+      "text": "I think it would be an admirable opportunity. And to spare you any possible disappointment, Mr. Worthing, I think it only fair to tell you quite frankly before-hand that I am fully determined to accept you."
+    },
+    {
+      "role": 3,
+      "start": 1520.65,
+      "end": 1521.77,
+      "text": "Gwendolen!"
+    },
+    {
+      "role": 5,
+      "start": 1521.77,
+      "end": 1525.85,
+      "text": "Yes, Mr. Worthing, what have you got to say to me?"
+    },
+    {
+      "role": 3,
+      "start": 1525.85,
+      "end": 1527.73,
+      "text": "You know what I have got to say to you."
+    },
+    {
+      "role": 5,
+      "start": 1527.73,
+      "end": 1531.15,
+      "text": "Yes, but you don’t say it."
+    },
+    {
+      "role": 3,
+      "start": 1531.15,
+      "end": 1533.6,
+      "text": "Gwendolen, will you marry me?"
+    },
+    {
+      "role": 0,
+      "start": 1533.6,
+      "end": 1535.17,
+      "text": "Goes on his knees."
+    },
+    {
+      "role": 5,
+      "start": 1535.17,
+      "end": 1544.08,
+      "text": "Of course I will, darling. How long you have been about it! I am afraid you have had very little experience in how to propose."
+    },
+    {
+      "role": 3,
+      "start": 1544.08,
+      "end": 1548.52,
+      "text": "My own one, I have never loved any one in the world but you."
+    },
+    {
+      "role": 5,
+      "start": 1548.52,
+      "end": 1569.33,
+      "text": "Yes, but men often propose for practice. I know my brother Gerald does. All my girl-friends tell me so. What wonderfully blue eyes you have, Ernest! They are quite, quite, blue. I hope you will always look at me just like that, especially when there are other people present."
+    },
+    {
+      "role": 0,
+      "start": 1569.33,
+      "end": 1571.19,
+      "text": "Enter Lady Bracknell."
+    },
+    {
+      "role": 4,
+      "start": 1571.19,
+      "end": 1581.96,
+      "text": "Mr. Worthing! Rise, sir, from this semi-recumbent posture. It is most indecorous."
+    },
+    {
+      "role": 5,
+      "start": 1581.96,
+      "end": 1583.32,
+      "text": "Mamma!"
+    },
+    {
+      "role": 0,
+      "start": 1583.32,
+      "end": 1586.19,
+      "text": "He tries to rise; she restrains him."
+    },
+    {
+      "role": 5,
+      "start": 1586.19,
+      "end": 1593.23,
+      "text": "I must beg you to retire. This is no place for you. Besides, Mr. Worthing has not quite finished yet."
+    },
+    {
+      "role": 4,
+      "start": 1593.23,
+      "end": 1596.58,
+      "text": "Finished what, may I ask?"
+    },
+    {
+      "role": 5,
+      "start": 1596.58,
+      "end": 1599.35,
+      "text": "I am engaged to Mr. Worthing, mamma."
+    },
+    {
+      "role": 0,
+      "start": 1599.35,
+      "end": 1600.87,
+      "text": "They rise together."
+    },
+    {
+      "role": 4,
+      "start": 1600.87,
+      "end": 1622.48,
+      "text": "Pardon me, you are not engaged to any one. When you do become engaged to some one, I, or your father, should his health permit him, will inform you of the fact. An engagement should come on a young girl as a surprise, pleasant or unpleasant, as the case may be."
+    },
+    {
+      "role": 4,
+      "start": 1622.48,
+      "end": 1639.23,
+      "text": "It is hardly a matter that she could be allowed to arrange for herself … And now I have a few questions to put to you, Mr. Worthing. While I am making these inquiries, you, Gwendolen, will wait for me below in the carriage."
+    },
+    {
+      "role": 0,
+      "start": 1639.23,
+      "end": 1639.23,
+      "text": "Reproachfully."
+    },
+    {
+      "role": 5,
+      "start": 1639.23,
+      "end": 1640.63,
+      "text": "Mamma!"
+    },
+    {
+      "role": 4,
+      "start": 1640.63,
+      "end": 1643.66,
+      "text": "In the carriage, Gwendolen!"
+    },
+    {
+      "role": 0,
+      "start": 1643.66,
+      "end": 1656.36,
+      "text": "Gwendolen goes to the door. She and Jack blow kisses to each other behind Lady Bracknell’s back. Lady Bracknell looks vaguely about as if she could not understand what the noise was. Finally turns round."
+    },
+    {
+      "role": 4,
+      "start": 1656.36,
+      "end": 1660.16,
+      "text": "Gwendolen, the carriage!"
+    },
+    {
+      "role": 5,
+      "start": 1660.16,
+      "end": 1661.79,
+      "text": "Yes, mamma."
+    },
+    {
+      "role": 0,
+      "start": 1661.79,
+      "end": 1664.83,
+      "text": "Goes out, looking back at Jack."
+    },
+    {
+      "role": 0,
+      "start": 1664.83,
+      "end": 1666.39,
+      "text": "Sitting down."
+    },
+    {
+      "role": 4,
+      "start": 1666.39,
+      "end": 1668.83,
+      "text": "You can take a seat, Mr. Worthing."
+    },
+    {
+      "role": 0,
+      "start": 1668.83,
+      "end": 1671.88,
+      "text": "Looks in her pocket for note-book and pencil."
+    },
+    {
+      "role": 3,
+      "start": 1671.88,
+      "end": 1674.67,
+      "text": "Thank you, Lady Bracknell, I prefer standing."
+    },
+    {
+      "role": 0,
+      "start": 1674.67,
+      "end": 1677.17,
+      "text": "Pencil and note-book in hand."
+    },
+    {
+      "role": 4,
+      "start": 1677.17,
+      "end": 1687.94,
+      "text": "I feel bound to tell you that you are not down on my list of eligible young men, although I have the same list as the dear Duchess of Bolton has."
+    },
+    {
+      "role": 4,
+      "start": 1687.94,
+      "end": 1700.54,
+      "text": "We work together, in fact. However, I am quite ready to enter your name, should your answers be what a really affectionate mother requires. Do you smoke?"
+    },
+    {
+      "role": 3,
+      "start": 1700.54,
+      "end": 1703.15,
+      "text": "Well, yes, I must admit I smoke."
+    },
+    {
+      "role": 4,
+      "start": 1703.15,
+      "end": 1715.22,
+      "text": "I am glad to hear it. A man should always have an occupation of some kind. There are far too many idle men in London as it is. How old are you?"
+    },
+    {
+      "role": 3,
+      "start": 1715.22,
+      "end": 1716.72,
+      "text": "Twenty-nine."
+    },
+    {
+      "role": 4,
+      "start": 1716.72,
+      "end": 1731.63,
+      "text": "A very good age to be married at. I have always been of opinion that a man who desires to get married should know either everything or nothing. Which do you know?"
+    },
+    {
+      "role": 0,
+      "start": 1731.63,
+      "end": 1731.63,
+      "text": "After some hesitation."
+    },
+    {
+      "role": 3,
+      "start": 1731.63,
+      "end": 1734.38,
+      "text": "I know nothing, Lady Bracknell."
+    },
+    {
+      "role": 4,
+      "start": 1734.38,
+      "end": 1755.6,
+      "text": "I am pleased to hear it. I do not approve of anything that tampers with natural ignorance. Ignorance is like a delicate exotic fruit; touch it and the bloom is gone. The whole theory of modern education is radically unsound."
+    },
+    {
+      "role": 4,
+      "start": 1755.6,
+      "end": 1773.77,
+      "text": "Fortunately in England, at any rate, education produces no effect whatsoever. If it did, it would prove a serious danger to the upper classes, and probably lead to acts of violence in Grosvenor Square. What is your income?"
+    },
+    {
+      "role": 3,
+      "start": 1773.77,
+      "end": 1776.0,
+      "text": "Between seven and eight thousand a year."
+    },
+    {
+      "role": 0,
+      "start": 1776.0,
+      "end": 1778.12,
+      "text": "Makes a note in her book."
+    },
+    {
+      "role": 4,
+      "start": 1778.12,
+      "end": 1780.55,
+      "text": "In land, or in investments?"
+    },
+    {
+      "role": 3,
+      "start": 1780.55,
+      "end": 1782.3,
+      "text": "In investments, chiefly."
+    },
+    {
+      "role": 4,
+      "start": 1782.3,
+      "end": 1804.23,
+      "text": "That is satisfactory. What between the duties expected of one during one’s lifetime, and the duties exacted from one after one’s death, land has ceased to be either a profit or a pleasure. It gives one position, and prevents one from keeping it up. That’s all that can be said about land."
+    },
+    {
+      "role": 3,
+      "start": 1804.23,
+      "end": 1818.06,
+      "text": "I have a country house with some land, of course, attached to it, about fifteen hundred acres, I believe; but I don’t depend on that for my real income. In fact, as far as I can make out, the poachers are the only people who make anything out of it."
+    },
+    {
+      "role": 4,
+      "start": 1818.06,
+      "end": 1836.29,
+      "text": "A country house! How many bedrooms? Well, that point can be cleared up afterwards. You have a town house, I hope? A girl with a simple, unspoiled nature, like Gwendolen, could hardly be expected to reside in the country."
+    },
+    {
+      "role": 3,
+      "start": 1836.29,
+      "end": 1845.02,
+      "text": "Well, I own a house in Belgrave Square, but it is let by the year to Lady Bloxham. Of course, I can get it back whenever I like, at six months’ notice."
+    },
+    {
+      "role": 4,
+      "start": 1845.02,
+      "end": 1848.92,
+      "text": "Lady Bloxham? I don’t know her."
+    },
+    {
+      "role": 3,
+      "start": 1848.92,
+      "end": 1854.94,
+      "text": "Oh, she goes about very little. She is a lady considerably advanced in years."
+    },
+    {
+      "role": 4,
+      "start": 1854.94,
+      "end": 1861.96,
+      "text": "Ah, nowadays that is no guarantee of respectability of character. What number in Belgrave Square?"
+    },
+    {
+      "role": 3,
+      "start": 1861.96,
+      "end": 1863.48,
+      "text": "149."
+    },
+    {
+      "role": 0,
+      "start": 1863.48,
+      "end": 1865.27,
+      "text": "Shaking her head."
+    },
+    {
+      "role": 4,
+      "start": 1865.27,
+      "end": 1873.03,
+      "text": "The unfashionable side. I thought there was something. However, that could easily be altered."
+    },
+    {
+      "role": 3,
+      "start": 1873.03,
+      "end": 1875.08,
+      "text": "Do you mean the fashion, or the side?"
+    },
+    {
+      "role": 0,
+      "start": 1875.08,
+      "end": 1875.08,
+      "text": "Sternly."
+    },
+    {
+      "role": 4,
+      "start": 1875.08,
+      "end": 1880.45,
+      "text": "Both, if necessary, I presume. What are your politics?"
+    },
+    {
+      "role": 3,
+      "start": 1880.45,
+      "end": 1885.52,
+      "text": "Well, I am afraid I really have none. I am a Liberal Unionist."
+    },
+    {
+      "role": 4,
+      "start": 1885.52,
+      "end": 1897.45,
+      "text": "Oh, they count as Tories. They dine with us. Or come in the evening, at any rate. Now to minor matters. Are your parents living?"
+    },
+    {
+      "role": 3,
+      "start": 1897.45,
+      "end": 1899.58,
+      "text": "I have lost both my parents."
+    },
+    {
+      "role": 4,
+      "start": 1899.58,
+      "end": 1925.68,
+      "text": "To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness. Who was your father? He was evidently a man of some wealth. Was he born in what the Radical papers call the purple of commerce, or did he rise from the ranks of the aristocracy?"
+    },
+    {
+      "role": 3,
+      "start": 1925.68,
+      "end": 1941.91,
+      "text": "I am afraid I really don’t know. The fact is, Lady Bracknell, I said I had lost my parents. It would be nearer the truth to say that my parents seem to have lost me … I don’t actually know who I am by birth. I was … well, I was found."
+    },
+    {
+      "role": 4,
+      "start": 1941.91,
+      "end": 1943.51,
+      "text": "Found!"
+    },
+    {
+      "role": 3,
+      "start": 1943.51,
+      "end": 1961.28,
+      "text": "The late Mr. Thomas Cardew, an old gentleman of a very charitable and kindly disposition, found me, and gave me the name of Worthing, because he happened to have a first-class ticket for Worthing in his pocket at the time. Worthing is a place in Sussex. It is a seaside resort."
+    },
+    {
+      "role": 4,
+      "start": 1961.28,
+      "end": 1969.75,
+      "text": "Where did the charitable gentleman who had a first-class ticket for this seaside resort find you?"
+    },
+    {
+      "role": 0,
+      "start": 1969.75,
+      "end": 1969.75,
+      "text": "Gravely."
+    },
+    {
+      "role": 3,
+      "start": 1969.75,
+      "end": 1971.14,
+      "text": "In a hand-bag."
+    },
+    {
+      "role": 4,
+      "start": 1971.14,
+      "end": 1974.35,
+      "text": "A hand-bag?"
+    },
+    {
+      "role": 0,
+      "start": 1974.35,
+      "end": 1974.35,
+      "text": "Very seriously."
+    },
+    {
+      "role": 3,
+      "start": 1974.35,
+      "end": 1983.63,
+      "text": "Yes, Lady Bracknell. I was in a hand-bag—a somewhat large, black leather hand-bag, with handles to it—an ordinary hand-bag in fact."
+    },
+    {
+      "role": 4,
+      "start": 1983.63,
+      "end": 1993.52,
+      "text": "In what locality did this Mr. James, or Thomas, Cardew come across this ordinary hand-bag?"
+    },
+    {
+      "role": 3,
+      "start": 1993.52,
+      "end": 1998.2,
+      "text": "In the cloak-room at Victoria Station. It was given to him in mistake for his own."
+    },
+    {
+      "role": 4,
+      "start": 1998.2,
+      "end": 2002.62,
+      "text": "The cloak-room at Victoria Station?"
+    },
+    {
+      "role": 3,
+      "start": 2002.62,
+      "end": 2004.19,
+      "text": "Yes. The Brighton line."
+    },
+    {
+      "role": 4,
+      "start": 2004.19,
+      "end": 2012.66,
+      "text": "The line is immaterial. Mr. Worthing, I confess I feel somewhat bewildered by what you have just told me."
+    },
+    {
+      "role": 4,
+      "start": 2012.66,
+      "end": 2034.68,
+      "text": "To be born, or at any rate bred, in a hand-bag, whether it had handles or not, seems to me to display a contempt for the ordinary decencies of family life that reminds one of the worst excesses of the French Revolution. And I presume you know what that unfortunate movement led to?"
+    },
+    {
+      "role": 4,
+      "start": 2034.68,
+      "end": 2059.54,
+      "text": "As for the particular locality in which the hand-bag was found, a cloak-room at a railway station might serve to conceal a social indiscretion—has probably, indeed, been used for that purpose before now—but it could hardly be regarded as an assured basis for a recognised position in good society."
+    },
+    {
+      "role": 3,
+      "start": 2059.54,
+      "end": 2067.25,
+      "text": "May I ask you then what you would advise me to do? I need hardly say I would do anything in the world to ensure Gwendolen’s happiness."
+    },
+    {
+      "role": 4,
+      "start": 2067.25,
+      "end": 2083.95,
+      "text": "I would strongly advise you, Mr. Worthing, to try and acquire some relations as soon as possible, and to make a definite effort to produce at any rate one parent, of either sex, before the season is quite over."
+    },
+    {
+      "role": 3,
+      "start": 2083.95,
+      "end": 2094.89,
+      "text": "Well, I don’t see how I could possibly manage to do that. I can produce the hand-bag at any moment. It is in my dressing-room at home. I really think that should satisfy you, Lady Bracknell."
+    },
+    {
+      "role": 4,
+      "start": 2094.89,
+      "end": 2120.52,
+      "text": "Me, sir! What has it to do with me? You can hardly imagine that I and Lord Bracknell would dream of allowing our only daughter—a girl brought up with the utmost care—to marry into a cloak-room, and form an alliance with a parcel? Good morning, Mr. Worthing!"
+    },
+    {
+      "role": 0,
+      "start": 2120.52,
+      "end": 2124.71,
+      "text": "Lady Bracknell sweeps out in majestic indignation."
+    },
+    {
+      "role": 3,
+      "start": 2124.71,
+      "end": 2126.12,
+      "text": "Good morning!"
+    },
+    {
+      "role": 0,
+      "start": 2126.12,
+      "end": 2133.61,
+      "text": "Algernon, from the other room, strikes up the Wedding March. Jack looks perfectly furious, and goes to the door."
+    },
+    {
+      "role": 3,
+      "start": 2133.61,
+      "end": 2138.03,
+      "text": "For goodness’ sake don’t play that ghastly tune, Algy. How idiotic you are!"
+    },
+    {
+      "role": 0,
+      "start": 2138.03,
+      "end": 2141.58,
+      "text": "The music stops and Algernon enters cheerily."
+    },
+    {
+      "role": 1,
+      "start": 2141.58,
+      "end": 2153.12,
+      "text": "Didn’t it go off all right, old boy? You don’t mean to say Gwendolen refused you? I know it is a way she has. She is always refusing people. I think it is most ill-natured of her."
+    },
+    {
+      "role": 3,
+      "start": 2153.12,
+      "end": 2169.38,
+      "text": "Oh, Gwendolen is as right as a trivet. As far as she is concerned, we are engaged. Her mother is perfectly unbearable. Never met such a Gorgon … I don’t really know what a Gorgon is like, but I am quite sure that Lady Bracknell is one."
+    },
+    {
+      "role": 3,
+      "start": 2169.38,
+      "end": 2179.34,
+      "text": "In any case, she is a monster, without being a myth, which is rather unfair … I beg your pardon, Algy, I suppose I shouldn’t talk about your own aunt in that way before you."
+    },
+    {
+      "role": 1,
+      "start": 2179.34,
+      "end": 2194.61,
+      "text": "My dear boy, I love hearing my relations abused. It is the only thing that makes me put up with them at all. Relations are simply a tedious pack of people, who haven’t got the remotest knowledge of how to live, nor the smallest instinct about when to die."
+    },
+    {
+      "role": 3,
+      "start": 2194.61,
+      "end": 2196.32,
+      "text": "Oh, that is nonsense!"
+    },
+    {
+      "role": 1,
+      "start": 2196.32,
+      "end": 2197.49,
+      "text": "It isn’t!"
+    },
+    {
+      "role": 3,
+      "start": 2197.49,
+      "end": 2202.12,
+      "text": "Well, I won’t argue about the matter. You always want to argue about things."
+    },
+    {
+      "role": 1,
+      "start": 2202.12,
+      "end": 2205.46,
+      "text": "That is exactly what things were originally made for."
+    },
+    {
+      "role": 3,
+      "start": 2205.46,
+      "end": 2208.65,
+      "text": "Upon my word, if I thought that, I’d shoot myself …"
+    },
+    {
+      "role": 0,
+      "start": 2208.65,
+      "end": 2208.65,
+      "text": "A pause."
+    },
+    {
+      "role": 3,
+      "start": 2208.65,
+      "end": 2215.78,
+      "text": "You don’t think there is any chance of Gwendolen becoming like her mother in about a hundred and fifty years, do you, Algy?"
+    },
+    {
+      "role": 1,
+      "start": 2215.78,
+      "end": 2223.14,
+      "text": "All women become like their mothers. That is their tragedy. No man does. That’s his."
+    },
+    {
+      "role": 3,
+      "start": 2223.14,
+      "end": 2224.29,
+      "text": "Is that clever?"
+    },
+    {
+      "role": 1,
+      "start": 2224.29,
+      "end": 2230.24,
+      "text": "It is perfectly phrased! and quite as true as any observation in civilised life should be."
+    },
+    {
+      "role": 3,
+      "start": 2230.24,
+      "end": 2243.03,
+      "text": "I am sick to death of cleverness. Everybody is clever nowadays. You can’t go anywhere without meeting clever people. The thing has become an absolute public nuisance. I wish to goodness we had a few fools left."
+    },
+    {
+      "role": 1,
+      "start": 2243.03,
+      "end": 2244.24,
+      "text": "We have."
+    },
+    {
+      "role": 3,
+      "start": 2244.24,
+      "end": 2247.74,
+      "text": "I should extremely like to meet them. What do they talk about?"
+    },
+    {
+      "role": 1,
+      "start": 2247.74,
+      "end": 2251.65,
+      "text": "The fools? Oh! about the clever people, of course."
+    },
+    {
+      "role": 3,
+      "start": 2251.65,
+      "end": 2253.22,
+      "text": "What fools!"
+    },
+    {
+      "role": 1,
+      "start": 2253.22,
+      "end": 2258.9,
+      "text": "By the way, did you tell Gwendolen the truth about your being Ernest in town, and Jack in the country?"
+    },
+    {
+      "role": 0,
+      "start": 2258.9,
+      "end": 2258.9,
+      "text": "In a very patronising manner."
+    },
+    {
+      "role": 3,
+      "start": 2258.9,
+      "end": 2268.92,
+      "text": "My dear fellow, the truth isn’t quite the sort of thing one tells to a nice, sweet, refined girl. What extraordinary ideas you have about the way to behave to a woman!"
+    },
+    {
+      "role": 1,
+      "start": 2268.92,
+      "end": 2276.37,
+      "text": "The only way to behave to a woman is to make love to her, if she is pretty, and to some one else, if she is plain."
+    },
+    {
+      "role": 3,
+      "start": 2276.37,
+      "end": 2277.98,
+      "text": "Oh, that is nonsense."
+    },
+    {
+      "role": 1,
+      "start": 2277.98,
+      "end": 2281.71,
+      "text": "What about your brother? What about the profligate Ernest?"
+    },
+    {
+      "role": 3,
+      "start": 2281.71,
+      "end": 2291.49,
+      "text": "Oh, before the end of the week I shall have got rid of him. I’ll say he died in Paris of apoplexy. Lots of people die of apoplexy, quite suddenly, don’t they?"
+    },
+    {
+      "role": 1,
+      "start": 2291.49,
+      "end": 2298.85,
+      "text": "Yes, but it’s hereditary, my dear fellow. It’s a sort of thing that runs in families. You had much better say a severe chill."
+    },
+    {
+      "role": 3,
+      "start": 2298.85,
+      "end": 2303.19,
+      "text": "You are sure a severe chill isn’t hereditary, or anything of that kind?"
+    },
+    {
+      "role": 1,
+      "start": 2303.19,
+      "end": 2304.6,
+      "text": "Of course it isn’t!"
+    },
+    {
+      "role": 3,
+      "start": 2304.6,
+      "end": 2311.86,
+      "text": "Very well, then. My poor brother Ernest is carried off suddenly, in Paris, by a severe chill. That gets rid of him."
+    },
+    {
+      "role": 1,
+      "start": 2311.86,
+      "end": 2322.21,
+      "text": "But I thought you said that … Miss Cardew was a little too much interested in your poor brother Ernest? Won’t she feel his loss a good deal?"
+    },
+    {
+      "role": 3,
+      "start": 2322.21,
+      "end": 2333.39,
+      "text": "Oh, that is all right. Cecily is not a silly romantic girl, I am glad to say. She has got a capital appetite, goes long walks, and pays no attention at all to her lessons."
+    },
+    {
+      "role": 1,
+      "start": 2333.39,
+      "end": 2335.61,
+      "text": "I would rather like to see Cecily."
+    },
+    {
+      "role": 3,
+      "start": 2335.61,
+      "end": 2341.81,
+      "text": "I will take very good care you never do. She is excessively pretty, and she is only just eighteen."
+    },
+    {
+      "role": 1,
+      "start": 2341.81,
+      "end": 2347.02,
+      "text": "Have you told Gwendolen yet that you have an excessively pretty ward who is only just eighteen?"
+    },
+    {
+      "role": 3,
+      "start": 2347.02,
+      "end": 2359.73,
+      "text": "Oh! one doesn’t blurt these things out to people. Cecily and Gwendolen are perfectly certain to be extremely great friends. I’ll bet you anything you like that half an hour after they have met, they will be calling each other sister."
+    },
+    {
+      "role": 1,
+      "start": 2359.73,
+      "end": 2371.06,
+      "text": "Women only do that when they have called each other a lot of other things first. Now, my dear boy, if we want to get a good table at Willis’s, we really must go and dress. Do you know it is nearly seven?"
+    },
+    {
+      "role": 0,
+      "start": 2371.06,
+      "end": 2371.06,
+      "text": "Irritably."
+    },
+    {
+      "role": 3,
+      "start": 2371.06,
+      "end": 2373.0,
+      "text": "Oh! It always is nearly seven."
+    },
+    {
+      "role": 1,
+      "start": 2373.0,
+      "end": 2374.6,
+      "text": "Well, I’m hungry."
+    },
+    {
+      "role": 3,
+      "start": 2374.6,
+      "end": 2376.33,
+      "text": "I never knew you when you weren’t …"
+    },
+    {
+      "role": 1,
+      "start": 2376.33,
+      "end": 2379.24,
+      "text": "What shall we do after dinner? Go to a theatre?"
+    },
+    {
+      "role": 3,
+      "start": 2379.24,
+      "end": 2380.83,
+      "text": "Oh no! I loathe listening."
+    },
+    {
+      "role": 1,
+      "start": 2380.83,
+      "end": 2382.78,
+      "text": "Well, let us go to the Club?"
+    },
+    {
+      "role": 3,
+      "start": 2382.78,
+      "end": 2384.23,
+      "text": "Oh, no! I hate talking."
+    },
+    {
+      "role": 1,
+      "start": 2384.23,
+      "end": 2387.3,
+      "text": "Well, we might trot round to the Empire at ten?"
+    },
+    {
+      "role": 3,
+      "start": 2387.3,
+      "end": 2390.6,
+      "text": "Oh, no! I can’t bear looking at things. It is so silly."
+    },
+    {
+      "role": 1,
+      "start": 2390.6,
+      "end": 2392.64,
+      "text": "Well, what shall we do?"
+    },
+    {
+      "role": 3,
+      "start": 2392.64,
+      "end": 2393.59,
+      "text": "Nothing!"
+    },
+    {
+      "role": 1,
+      "start": 2393.59,
+      "end": 2401.02,
+      "text": "It is awfully hard work doing nothing. However, I don’t mind hard work where there is no definite object of any kind."
+    },
+    {
+      "role": 0,
+      "start": 2401.02,
+      "end": 2402.31,
+      "text": "Enter Lane."
+    },
+    {
+      "role": 2,
+      "start": 2402.31,
+      "end": 2404.45,
+      "text": "Miss Fairfax."
+    },
+    {
+      "role": 0,
+      "start": 2404.45,
+      "end": 2407.3,
+      "text": "Enter Gwendolen. Lane goes out."
+    },
+    {
+      "role": 1,
+      "start": 2407.3,
+      "end": 2409.39,
+      "text": "Gwendolen, upon my word!"
+    },
+    {
+      "role": 5,
+      "start": 2409.39,
+      "end": 2414.95,
+      "text": "Algy, kindly turn your back. I have something very particular to say to Mr. Worthing."
+    },
+    {
+      "role": 1,
+      "start": 2414.95,
+      "end": 2418.18,
+      "text": "Really, Gwendolen, I don’t think I can allow this at all."
+    },
+    {
+      "role": 5,
+      "start": 2418.18,
+      "end": 2425.25,
+      "text": "Algy, you always adopt a strictly immoral attitude towards life. You are not quite old enough to do that."
+    },
+    {
+      "role": 0,
+      "start": 2425.25,
+      "end": 2428.06,
+      "text": "Algernon retires to the fireplace."
+    },
+    {
+      "role": 3,
+      "start": 2428.06,
+      "end": 2429.91,
+      "text": "My own darling!"
+    },
+    {
+      "role": 5,
+      "start": 2429.91,
+      "end": 2444.65,
+      "text": "Ernest, we may never be married. From the expression on mamma’s face I fear we never shall. Few parents nowadays pay any regard to what their children say to them. The old-fashioned respect for the young is fast dying out."
+    },
+    {
+      "role": 5,
+      "start": 2444.65,
+      "end": 2462.26,
+      "text": "Whatever influence I ever had over mamma, I lost at the age of three. But although she may prevent us from becoming man and wife, and I may marry some one else, and marry often, nothing that she can possibly do can alter my eternal devotion to you."
+    },
+    {
+      "role": 3,
+      "start": 2462.26,
+      "end": 2463.72,
+      "text": "Dear Gwendolen!"
+    },
+    {
+      "role": 5,
+      "start": 2463.72,
+      "end": 2477.94,
+      "text": "The story of your romantic origin, as related to me by mamma, with unpleasing comments, has naturally stirred the deeper fibres of my nature. Your Christian name has an irresistible fascination."
+    },
+    {
+      "role": 5,
+      "start": 2477.94,
+      "end": 2487.23,
+      "text": "The simplicity of your character makes you exquisitely incomprehensible to me. Your town address at the Albany I have. What is your address in the country?"
+    },
+    {
+      "role": 3,
+      "start": 2487.23,
+      "end": 2489.87,
+      "text": "The Manor House, Woolton, Hertfordshire."
+    },
+    {
+      "role": 0,
+      "start": 2489.87,
+      "end": 2498.54,
+      "text": "Algernon, who has been carefully listening, smiles to himself, and writes the address on his shirt-cuff. Then picks up the Railway Guide."
+    },
+    {
+      "role": 5,
+      "start": 2498.54,
+      "end": 2510.36,
+      "text": "There is a good postal service, I suppose? It may be necessary to do something desperate. That of course will require serious consideration. I will communicate with you daily."
+    },
+    {
+      "role": 3,
+      "start": 2510.36,
+      "end": 2511.82,
+      "text": "My own one!"
+    },
+    {
+      "role": 5,
+      "start": 2511.82,
+      "end": 2514.08,
+      "text": "How long do you remain in town?"
+    },
+    {
+      "role": 3,
+      "start": 2514.08,
+      "end": 2515.11,
+      "text": "Till Monday."
+    },
+    {
+      "role": 5,
+      "start": 2515.11,
+      "end": 2518.77,
+      "text": "Good! Algy, you may turn round now."
+    },
+    {
+      "role": 1,
+      "start": 2518.77,
+      "end": 2521.18,
+      "text": "Thanks, I’ve turned round already."
+    },
+    {
+      "role": 5,
+      "start": 2521.18,
+      "end": 2523.35,
+      "text": "You may also ring the bell."
+    },
+    {
+      "role": 3,
+      "start": 2523.35,
+      "end": 2526.86,
+      "text": "You will let me see you to your carriage, my own darling?"
+    },
+    {
+      "role": 5,
+      "start": 2526.86,
+      "end": 2528.22,
+      "text": "Certainly."
+    },
+    {
+      "role": 0,
+      "start": 2528.22,
+      "end": 2530.43,
+      "text": "To Lane, who now enters."
+    },
+    {
+      "role": 3,
+      "start": 2530.43,
+      "end": 2532.51,
+      "text": "I will see Miss Fairfax out."
+    },
+    {
+      "role": 2,
+      "start": 2532.51,
+      "end": 2534.28,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 0,
+      "start": 2534.28,
+      "end": 2536.7,
+      "text": "Jack and Gwendolen go off."
+    },
+    {
+      "role": 0,
+      "start": 2536.7,
+      "end": 2547.25,
+      "text": "Lane presents several letters on a salver to Algernon. It is to be surmised that they are bills, as Algernon, after looking at the envelopes, tears them up."
+    },
+    {
+      "role": 1,
+      "start": 2547.25,
+      "end": 2549.74,
+      "text": "A glass of sherry, Lane."
+    },
+    {
+      "role": 2,
+      "start": 2549.74,
+      "end": 2551.08,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 1,
+      "start": 2551.08,
+      "end": 2554.45,
+      "text": "To-morrow, Lane, I’m going Bunburying."
+    },
+    {
+      "role": 2,
+      "start": 2554.45,
+      "end": 2555.55,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 1,
+      "start": 2555.55,
+      "end": 2563.29,
+      "text": "I shall probably not be back till Monday. You can put up my dress clothes, my smoking jacket, and all the Bunbury suits …"
+    },
+    {
+      "role": 2,
+      "start": 2563.29,
+      "end": 2564.59,
+      "text": "Yes, sir."
+    },
+    {
+      "role": 0,
+      "start": 2564.59,
+      "end": 2566.07,
+      "text": "Handing sherry."
+    },
+    {
+      "role": 1,
+      "start": 2566.07,
+      "end": 2569.08,
+      "text": "I hope to-morrow will be a fine day, Lane."
+    },
+    {
+      "role": 2,
+      "start": 2569.08,
+      "end": 2571.1,
+      "text": "It never is, sir."
+    },
+    {
+      "role": 1,
+      "start": 2571.1,
+      "end": 2573.85,
+      "text": "Lane, you’re a perfect pessimist."
+    },
+    {
+      "role": 2,
+      "start": 2573.85,
+      "end": 2577.35,
+      "text": "I do my best to give satisfaction, sir."
+    },
+    {
+      "role": 0,
+      "start": 2577.35,
+      "end": 2579.95,
+      "text": "Enter Jack. Lane goes off."
+    },
+    {
+      "role": 3,
+      "start": 2579.95,
+      "end": 2584.99,
+      "text": "There’s a sensible, intellectual girl! the only girl I ever cared for in my life."
+    },
+    {
+      "role": 0,
+      "start": 2584.99,
+      "end": 2587.37,
+      "text": "Algernon is laughing immoderately."
+    },
+    {
+      "role": 3,
+      "start": 2587.37,
+      "end": 2589.24,
+      "text": "What on earth are you so amused at?"
+    },
+    {
+      "role": 1,
+      "start": 2589.24,
+      "end": 2593.85,
+      "text": "Oh, I’m a little anxious about poor Bunbury, that is all."
+    },
+    {
+      "role": 3,
+      "start": 2593.85,
+      "end": 2599.07,
+      "text": "If you don’t take care, your friend Bunbury will get you into a serious scrape some day."
+    },
+    {
+      "role": 1,
+      "start": 2599.07,
+      "end": 2603.72,
+      "text": "I love scrapes. They are the only things that are never serious."
+    },
+    {
+      "role": 3,
+      "start": 2603.72,
+      "end": 2608.07,
+      "text": "Oh, that’s nonsense, Algy. You never talk anything but nonsense."
+    },
+    {
+      "role": 1,
+      "start": 2608.07,
+      "end": 2609.8,
+      "text": "Nobody ever does."
+    },
+    {
+      "role": 0,
+      "start": 2609.8,
+      "end": 2619.0,
+      "text": "Jack looks indignantly at him, and leaves the room. Algernon lights a cigarette, reads his shirt-cuff, and smiles."
+    },
+    {
+      "role": 0,
+      "start": 2619.0,
+      "end": 2619.0,
+      "text": "Act drop."
+    }
+  ]
+}

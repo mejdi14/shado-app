@@ -1,0 +1,697 @@
+{
+  "id": "cyrano-2-6",
+  "title": "Roxane’s Confession",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene VI",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Roxane",
+    "Duenna"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "musicalheart1",
+    "gloriana"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:17:40.14–00:24:34.31",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 414.17,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.75,
+      "text": "Cyrano, Roxane."
+    },
+    {
+      "role": 1,
+      "start": 3.75,
+      "end": 14.81,
+      "text": "Blessed be the moment when you condescend—Remembering that humbly I exist—To come to meet me, and to say… to tell?…"
+    },
+    {
+      "role": 0,
+      "start": 14.81,
+      "end": 16.89,
+      "text": "Who has unmasked."
+    },
+    {
+      "role": 2,
+      "start": 16.89,
+      "end": 27.12,
+      "text": "To thank you first of all. That dandy count, Whom you checkmated in brave sword-play Last night,… he is the man whom a great lord, Desirous of my favor…"
+    },
+    {
+      "role": 1,
+      "start": 27.12,
+      "end": 28.75,
+      "text": "Ha, De Guiche?"
+    },
+    {
+      "role": 0,
+      "start": 28.75,
+      "end": 30.55,
+      "text": "Casting down her eyes."
+    },
+    {
+      "role": 2,
+      "start": 30.55,
+      "end": 34.03,
+      "text": "Sought to impose on me… for husband…"
+    },
+    {
+      "role": 1,
+      "start": 34.03,
+      "end": 39.49,
+      "text": "Ay! Husband!—dupe-husband!… Husband a la mode!"
+    },
+    {
+      "role": 0,
+      "start": 39.49,
+      "end": 40.48,
+      "text": "Bowing."
+    },
+    {
+      "role": 1,
+      "start": 40.48,
+      "end": 49.08,
+      "text": "Then I fought, happy chance! sweet lady, not For my ill favor—but your favors fair!"
+    },
+    {
+      "role": 2,
+      "start": 49.08,
+      "end": 57.17,
+      "text": "Confession next!… But, ere I make my shrift, You must be once again that brother-friend With whom I used to play by the lake-side!…"
+    },
+    {
+      "role": 1,
+      "start": 57.17,
+      "end": 61.7,
+      "text": "Ay, you would come each spring to Bergerac!"
+    },
+    {
+      "role": 2,
+      "start": 61.7,
+      "end": 64.5,
+      "text": "Mind you the reeds you cut to make your swords?…"
+    },
+    {
+      "role": 1,
+      "start": 64.5,
+      "end": 68.99,
+      "text": "While you wove corn-straw plaits for your dolls' hair!"
+    },
+    {
+      "role": 2,
+      "start": 68.99,
+      "end": 70.94,
+      "text": "Those were the days of games!…"
+    },
+    {
+      "role": 1,
+      "start": 70.94,
+      "end": 72.82,
+      "text": "And blackberries!…"
+    },
+    {
+      "role": 2,
+      "start": 72.82,
+      "end": 75.24,
+      "text": "In those days you did everything I bid!…"
+    },
+    {
+      "role": 1,
+      "start": 75.24,
+      "end": 79.05,
+      "text": "Roxane, in her short frock, was Madeleine…"
+    },
+    {
+      "role": 2,
+      "start": 79.05,
+      "end": 80.52,
+      "text": "Was I fair then?"
+    },
+    {
+      "role": 1,
+      "start": 80.52,
+      "end": 82.91,
+      "text": "You were not ill to see!"
+    },
+    {
+      "role": 2,
+      "start": 82.91,
+      "end": 92.37,
+      "text": "Ofttimes, with hands all bloody from a fall, You'd run to me! Then—aping mother-ways—I, in a voice would-be severe, would chide,—"
+    },
+    {
+      "role": 0,
+      "start": 92.37,
+      "end": 93.94,
+      "text": "She takes his hand."
+    },
+    {
+      "role": 2,
+      "start": 93.94,
+      "end": 96.91,
+      "text": "'What is this scratch, again, that I see here?'"
+    },
+    {
+      "role": 0,
+      "start": 96.91,
+      "end": 99.12,
+      "text": "She starts, surprised."
+    },
+    {
+      "role": 2,
+      "start": 99.12,
+      "end": 103.18,
+      "text": "Oh! 'Tis too much! What's this?"
+    },
+    {
+      "role": 0,
+      "start": 103.18,
+      "end": 105.98,
+      "text": "Cyrano tries to draw away his hand."
+    },
+    {
+      "role": 2,
+      "start": 105.98,
+      "end": 113.27,
+      "text": "No, let me see! At your age, fie! Where did you get that scratch?"
+    },
+    {
+      "role": 1,
+      "start": 113.27,
+      "end": 116.22,
+      "text": "I got it—playing at the Porte de Nesle."
+    },
+    {
+      "role": 0,
+      "start": 116.22,
+      "end": 121.57,
+      "text": "Seating herself by the table, and dipping her handkerchief in a glass of water."
+    },
+    {
+      "role": 2,
+      "start": 121.57,
+      "end": 122.37,
+      "text": "Give here!"
+    },
+    {
+      "role": 0,
+      "start": 122.37,
+      "end": 123.94,
+      "text": "Sitting by her."
+    },
+    {
+      "role": 1,
+      "start": 123.94,
+      "end": 127.56,
+      "text": "So soft! so gay maternal-sweet!"
+    },
+    {
+      "role": 2,
+      "start": 127.56,
+      "end": 131.77,
+      "text": "And tell me, while I wipe away the blood, How many 'gainst you?"
+    },
+    {
+      "role": 1,
+      "start": 131.77,
+      "end": 134.27,
+      "text": "Oh! A hundred—near."
+    },
+    {
+      "role": 2,
+      "start": 134.27,
+      "end": 135.96,
+      "text": "Come, tell me!"
+    },
+    {
+      "role": 1,
+      "start": 135.96,
+      "end": 141.23,
+      "text": "No, let be. But you, come tell The thing, just now, you dared not…"
+    },
+    {
+      "role": 0,
+      "start": 141.23,
+      "end": 142.69,
+      "text": "Keeping his hand."
+    },
+    {
+      "role": 2,
+      "start": 142.69,
+      "end": 155.48,
+      "text": "Now, I dare! The scent of those old days emboldens me! Yes, now I dare. Listen. I am in love."
+    },
+    {
+      "role": 1,
+      "start": 155.48,
+      "end": 156.6,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 156.6,
+      "end": 158.7,
+      "text": "But with one who knows not."
+    },
+    {
+      "role": 1,
+      "start": 158.7,
+      "end": 159.84,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 159.84,
+      "end": 161.03,
+      "text": "Not yet."
+    },
+    {
+      "role": 1,
+      "start": 161.03,
+      "end": 162.69,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 162.69,
+      "end": 166.63,
+      "text": "But who, if he knows not, soon shall learn."
+    },
+    {
+      "role": 1,
+      "start": 166.63,
+      "end": 167.91,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 167.91,
+      "end": 174.06,
+      "text": "A poor youth who all this time has loved Timidly, from afar, and dares not speak…"
+    },
+    {
+      "role": 1,
+      "start": 174.06,
+      "end": 175.9,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 175.9,
+      "end": 182.18,
+      "text": "Leave your hand; why, it is fever-hot!—But I have seen love trembling on his lips."
+    },
+    {
+      "role": 1,
+      "start": 182.18,
+      "end": 183.23,
+      "text": "Ah!…"
+    },
+    {
+      "role": 0,
+      "start": 183.23,
+      "end": 185.98,
+      "text": "Bandaging his hand with her handkerchief."
+    },
+    {
+      "role": 2,
+      "start": 185.98,
+      "end": 191.89,
+      "text": "And to think of it! that he by chance—Yes, cousin, he is of your regiment!"
+    },
+    {
+      "role": 1,
+      "start": 191.89,
+      "end": 192.86,
+      "text": "Ah!…"
+    },
+    {
+      "role": 0,
+      "start": 192.86,
+      "end": 192.86,
+      "text": "Laughing."
+    },
+    {
+      "role": 2,
+      "start": 192.86,
+      "end": 195.25,
+      "text": "—Is cadet in your own company!"
+    },
+    {
+      "role": 1,
+      "start": 195.25,
+      "end": 196.05,
+      "text": "Ah!…"
+    },
+    {
+      "role": 2,
+      "start": 196.05,
+      "end": 203.55,
+      "text": "On his brow he bears the genius-stamp; He is proud, noble, young, intrepid, fair…"
+    },
+    {
+      "role": 0,
+      "start": 203.55,
+      "end": 205.87,
+      "text": "Rising suddenly, very pale."
+    },
+    {
+      "role": 1,
+      "start": 205.87,
+      "end": 206.53,
+      "text": "Fair!"
+    },
+    {
+      "role": 2,
+      "start": 206.53,
+      "end": 207.98,
+      "text": "Why, what ails you?"
+    },
+    {
+      "role": 1,
+      "start": 207.98,
+      "end": 209.87,
+      "text": "Nothing; 'tis…"
+    },
+    {
+      "role": 0,
+      "start": 209.87,
+      "end": 212.13,
+      "text": "He shows his hand, smiling."
+    },
+    {
+      "role": 1,
+      "start": 212.13,
+      "end": 213.25,
+      "text": "This scratch!"
+    },
+    {
+      "role": 2,
+      "start": 213.25,
+      "end": 220.06,
+      "text": "I love him; all is said. But you must know I have only seen him at the Comedy…"
+    },
+    {
+      "role": 1,
+      "start": 220.06,
+      "end": 222.83,
+      "text": "How? You have never spoken?"
+    },
+    {
+      "role": 2,
+      "start": 222.83,
+      "end": 224.3,
+      "text": "Eyes can speak."
+    },
+    {
+      "role": 1,
+      "start": 224.3,
+      "end": 226.71,
+      "text": "How know you then that he…?"
+    },
+    {
+      "role": 2,
+      "start": 226.71,
+      "end": 234.51,
+      "text": "Oh! people talk 'Neath the limes in the Place Royale… Gossip's chat Has let me know…"
+    },
+    {
+      "role": 1,
+      "start": 234.51,
+      "end": 235.76,
+      "text": "He is cadet?"
+    },
+    {
+      "role": 2,
+      "start": 235.76,
+      "end": 236.81,
+      "text": "In the Guards."
+    },
+    {
+      "role": 1,
+      "start": 236.81,
+      "end": 237.87,
+      "text": "His name?"
+    },
+    {
+      "role": 2,
+      "start": 237.87,
+      "end": 240.62,
+      "text": "Baron Christian de Neuvillette."
+    },
+    {
+      "role": 1,
+      "start": 240.62,
+      "end": 244.06,
+      "text": "How now?… He is not of the Guards!"
+    },
+    {
+      "role": 2,
+      "start": 244.06,
+      "end": 249.16,
+      "text": "To-day He is not join your ranks, under Captain Carbon de Castel-Jaloux."
+    },
+    {
+      "role": 1,
+      "start": 249.16,
+      "end": 256.27,
+      "text": "Ah, how quick, How quick the heart has flown!… But, my poor child…"
+    },
+    {
+      "role": 0,
+      "start": 256.27,
+      "end": 257.37,
+      "text": "Opening the door."
+    },
+    {
+      "role": 3,
+      "start": 257.37,
+      "end": 259.94,
+      "text": "The cakes are eaten, Monsieur Bergerac!"
+    },
+    {
+      "role": 1,
+      "start": 259.94,
+      "end": 262.27,
+      "text": "Then read the verses printed on the bags!"
+    },
+    {
+      "role": 0,
+      "start": 262.27,
+      "end": 263.34,
+      "text": "She goes out."
+    },
+    {
+      "role": 1,
+      "start": 263.34,
+      "end": 272.88,
+      "text": "…My poor child, you who love but flowing words, Bright wit,—what if he be a lout unskilled?"
+    },
+    {
+      "role": 2,
+      "start": 272.88,
+      "end": 276.73,
+      "text": "No, his bright locks, like D'Urfe's heroes…"
+    },
+    {
+      "role": 1,
+      "start": 276.73,
+      "end": 282.1,
+      "text": "Ah! A well-curled pate, and witless tongue, perchance!"
+    },
+    {
+      "role": 2,
+      "start": 282.1,
+      "end": 287.24,
+      "text": "Ah no! I guess—I feel—his words are fair!"
+    },
+    {
+      "role": 1,
+      "start": 287.24,
+      "end": 292.66,
+      "text": "All words are fair that lurk 'neath fair mustache!—Suppose he were a fool!…"
+    },
+    {
+      "role": 0,
+      "start": 292.66,
+      "end": 294.06,
+      "text": "Stamping her foot."
+    },
+    {
+      "role": 2,
+      "start": 294.06,
+      "end": 295.68,
+      "text": "Then bury me!"
+    },
+    {
+      "role": 0,
+      "start": 295.68,
+      "end": 297.08,
+      "text": "After a pause."
+    },
+    {
+      "role": 1,
+      "start": 297.08,
+      "end": 303.8,
+      "text": "Was it to tell me this you brought me here? I fail to see what use this serves, Madame."
+    },
+    {
+      "role": 2,
+      "start": 303.8,
+      "end": 310.28,
+      "text": "Nay, but I felt a terror, here, in the heart, On learning yesterday you were Gascons All of your company…"
+    },
+    {
+      "role": 1,
+      "start": 310.28,
+      "end": 320.48,
+      "text": "And we provoke All beardless sprigs that favor dares admit 'Midst us pure Gascons—(pure! Heaven save the mark!) They told you that as well?"
+    },
+    {
+      "role": 2,
+      "start": 320.48,
+      "end": 323.02,
+      "text": "Ah! Think how I Trembled for him!"
+    },
+    {
+      "role": 0,
+      "start": 323.02,
+      "end": 324.45,
+      "text": "Between his teeth."
+    },
+    {
+      "role": 1,
+      "start": 324.45,
+      "end": 326.38,
+      "text": "Not causelessly!"
+    },
+    {
+      "role": 2,
+      "start": 326.38,
+      "end": 341.59,
+      "text": "But when Last night I saw you,—brave, invincible,—Punish that dandy, fearless hold your own Against those brutes, I thought—I thought, if he Whom all fear, all—if he would only…"
+    },
+    {
+      "role": 1,
+      "start": 341.59,
+      "end": 344.81,
+      "text": "Good. I will befriend your little Baron."
+    },
+    {
+      "role": 2,
+      "start": 344.81,
+      "end": 351.46,
+      "text": "Ah! You'll promise me you will do this for me? I've always held you as a tender friend."
+    },
+    {
+      "role": 1,
+      "start": 351.46,
+      "end": 352.6,
+      "text": "Ay, ay."
+    },
+    {
+      "role": 2,
+      "start": 352.6,
+      "end": 354.54,
+      "text": "Then you will be his friend?"
+    },
+    {
+      "role": 1,
+      "start": 354.54,
+      "end": 355.66,
+      "text": "I swear!"
+    },
+    {
+      "role": 2,
+      "start": 355.66,
+      "end": 358.27,
+      "text": "And he shall fight no duels, promise!"
+    },
+    {
+      "role": 1,
+      "start": 358.27,
+      "end": 359.06,
+      "text": "None."
+    },
+    {
+      "role": 2,
+      "start": 359.06,
+      "end": 362.73,
+      "text": "You are kind, cousin! Now I must be gone."
+    },
+    {
+      "role": 0,
+      "start": 362.73,
+      "end": 367.33,
+      "text": "She puts on her mask and veil quickly; then, absently."
+    },
+    {
+      "role": 2,
+      "start": 367.33,
+      "end": 375.65,
+      "text": "You have not told me of your last night's fray. Ah, but it must have been a hero-fight!…—Bid him to write."
+    },
+    {
+      "role": 0,
+      "start": 375.65,
+      "end": 378.25,
+      "text": "She sends him a kiss with her fingers."
+    },
+    {
+      "role": 2,
+      "start": 378.25,
+      "end": 379.68,
+      "text": "How good you are!"
+    },
+    {
+      "role": 1,
+      "start": 379.68,
+      "end": 380.77,
+      "text": "Ay! Ay!"
+    },
+    {
+      "role": 2,
+      "start": 380.77,
+      "end": 388.12,
+      "text": "A hundred men against you? Now, farewell.—We are great friends?"
+    },
+    {
+      "role": 1,
+      "start": 388.12,
+      "end": 389.56,
+      "text": "Ay, ay!"
+    },
+    {
+      "role": 2,
+      "start": 389.56,
+      "end": 398.87,
+      "text": "Oh, bid him write! You'll tell me all one day—A hundred men!—Ah, brave!… How brave!"
+    },
+    {
+      "role": 0,
+      "start": 398.87,
+      "end": 400.48,
+      "text": "Bowing to her."
+    },
+    {
+      "role": 1,
+      "start": 400.48,
+      "end": 403.23,
+      "text": "I have fought better since."
+    },
+    {
+      "role": 0,
+      "start": 403.23,
+      "end": 414.17,
+      "text": "She goes out. Cyrano stands motionless, with eyes on the ground. A silence. The door (right) opens. Ragueneau looks in."
+    }
+  ]
+}

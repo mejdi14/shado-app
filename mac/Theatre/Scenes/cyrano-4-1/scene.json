@@ -1,0 +1,377 @@
+{
+  "id": "cyrano-4-1",
+  "title": "The Siege of Arras",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Le Bret",
+    "Carbon de Castel-Jaloux",
+    "Cadet",
+    "Sentinel",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "Algy Pug",
+    "ToddHW",
+    "LibriVox cast",
+    "Kristingj",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:00:27.85–00:04:16.43",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 228.58,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.79,
+      "text": "Post occupied by company of Carbon de Castel-Jaloux at the siege of Arras."
+    },
+    {
+      "role": 0,
+      "start": 5.79,
+      "end": 23.0,
+      "text": "In the background an embankment across the whole stage. Beyond, view of plain extending to the horizon. The country covered with intrenchments. The walls of Arras and the outlines of its roofs against the sky in the distance."
+    },
+    {
+      "role": 0,
+      "start": 23.0,
+      "end": 40.65,
+      "text": "Tents. Arms strewn about, drums, etc. Day is breaking with a faint glimmer of yellow sunrise in the east. Sentinels at different points. Watch-fires. The cadets of Gascony, wrapped in their mantles, are sleeping."
+    },
+    {
+      "role": 0,
+      "start": 40.65,
+      "end": 57.36,
+      "text": "Carbon de Castel-Jaloux and Le Bret are keeping watch. They are very pale and thin. Christian sleeps among the others in his cloak in the foreground, his face illuminated by the fire. Silence."
+    },
+    {
+      "role": 0,
+      "start": 57.36,
+      "end": 63.55,
+      "text": "Christian, Carbon de Castel-Jaloux, Le Bret, the cadets, then Cyrano."
+    },
+    {
+      "role": 1,
+      "start": 63.55,
+      "end": 65.05,
+      "text": "'Tis terrible."
+    },
+    {
+      "role": 2,
+      "start": 65.05,
+      "end": 67.02,
+      "text": "Not a morsel left."
+    },
+    {
+      "role": 1,
+      "start": 67.02,
+      "end": 69.02,
+      "text": "Mordioux!"
+    },
+    {
+      "role": 0,
+      "start": 69.02,
+      "end": 71.18,
+      "text": "Making a sign that he should speak lower."
+    },
+    {
+      "role": 2,
+      "start": 71.18,
+      "end": 74.87,
+      "text": "Curse under your breath. You will awake them."
+    },
+    {
+      "role": 0,
+      "start": 74.87,
+      "end": 76.08,
+      "text": "To the cadets."
+    },
+    {
+      "role": 2,
+      "start": 76.08,
+      "end": 77.71,
+      "text": "Hush! Sleep on."
+    },
+    {
+      "role": 0,
+      "start": 77.71,
+      "end": 78.79,
+      "text": "To Le Bret."
+    },
+    {
+      "role": 2,
+      "start": 78.79,
+      "end": 80.86,
+      "text": "He who sleeps, dines!"
+    },
+    {
+      "role": 1,
+      "start": 80.86,
+      "end": 85.95,
+      "text": "But that is sorry comfort for the sleepless!… What starvation!"
+    },
+    {
+      "role": 0,
+      "start": 85.95,
+      "end": 88.28,
+      "text": "Firing is heard in the distance."
+    },
+    {
+      "role": 2,
+      "start": 88.28,
+      "end": 92.54,
+      "text": "Oh, plague take their firing! 'Twill wake my sons."
+    },
+    {
+      "role": 0,
+      "start": 92.54,
+      "end": 95.16,
+      "text": "To the cadets, who lift up their heads."
+    },
+    {
+      "role": 2,
+      "start": 95.16,
+      "end": 96.4,
+      "text": "Sleep on!"
+    },
+    {
+      "role": 0,
+      "start": 96.4,
+      "end": 100.66,
+      "text": "Firing is again heard, nearer this time."
+    },
+    {
+      "role": 0,
+      "start": 100.66,
+      "end": 101.35,
+      "text": "Moving."
+    },
+    {
+      "role": 3,
+      "start": 101.35,
+      "end": 103.75,
+      "text": "The devil!… Again."
+    },
+    {
+      "role": 2,
+      "start": 103.75,
+      "end": 106.71,
+      "text": "'Tis nothing! 'Tis Cyrano coming back!"
+    },
+    {
+      "role": 0,
+      "start": 106.71,
+      "end": 111.46,
+      "text": "Those who have lifted up their heads prepare to sleep again."
+    },
+    {
+      "role": 0,
+      "start": 111.46,
+      "end": 112.46,
+      "text": "From without."
+    },
+    {
+      "role": 4,
+      "start": 112.46,
+      "end": 114.66,
+      "text": "Ventrebieu! Who goes there?"
+    },
+    {
+      "role": 5,
+      "start": 114.66,
+      "end": 115.81,
+      "text": "Bergerac."
+    },
+    {
+      "role": 0,
+      "start": 115.81,
+      "end": 117.33,
+      "text": "Who is on the redoubt."
+    },
+    {
+      "role": 4,
+      "start": 117.33,
+      "end": 119.4,
+      "text": "Ventrebieu! Who goes there?"
+    },
+    {
+      "role": 0,
+      "start": 119.4,
+      "end": 120.85,
+      "text": "Appearing at the top."
+    },
+    {
+      "role": 5,
+      "start": 120.85,
+      "end": 122.61,
+      "text": "Bergerac, idiot!"
+    },
+    {
+      "role": 0,
+      "start": 122.61,
+      "end": 126.39,
+      "text": "He comes down; Le Bret advances anxiously to meet him."
+    },
+    {
+      "role": 1,
+      "start": 126.39,
+      "end": 127.44,
+      "text": "Heavens!"
+    },
+    {
+      "role": 0,
+      "start": 127.44,
+      "end": 130.62,
+      "text": "Making signs that he should not awake the others."
+    },
+    {
+      "role": 5,
+      "start": 130.62,
+      "end": 131.49,
+      "text": "Hush!"
+    },
+    {
+      "role": 1,
+      "start": 131.49,
+      "end": 132.6,
+      "text": "Wounded?"
+    },
+    {
+      "role": 5,
+      "start": 132.6,
+      "end": 137.93,
+      "text": "Oh! you know it has become their custom to shoot at me every morning and to miss me."
+    },
+    {
+      "role": 1,
+      "start": 137.93,
+      "end": 143.08,
+      "text": "This passes all! To take letters at each day's dawn. To risk…"
+    },
+    {
+      "role": 0,
+      "start": 143.08,
+      "end": 144.83,
+      "text": "Stopping before Christian."
+    },
+    {
+      "role": 5,
+      "start": 144.83,
+      "end": 147.37,
+      "text": "I promised he should write often."
+    },
+    {
+      "role": 0,
+      "start": 147.37,
+      "end": 148.51,
+      "text": "He looks at him."
+    },
+    {
+      "role": 5,
+      "start": 148.51,
+      "end": 158.17,
+      "text": "He sleeps. How pale he is! But how handsome still, despite his sufferings. If his poor little lady-love knew that he is dying of hunger…"
+    },
+    {
+      "role": 1,
+      "start": 158.17,
+      "end": 159.93,
+      "text": "Get you quick to bed."
+    },
+    {
+      "role": 5,
+      "start": 159.93,
+      "end": 169.55,
+      "text": "Nay, never scold, Le Bret. I ran but little risk. I have found me a spot to pass the Spanish lines, where each night they lie drunk."
+    },
+    {
+      "role": 1,
+      "start": 169.55,
+      "end": 172.46,
+      "text": "You should try to bring us back provision."
+    },
+    {
+      "role": 5,
+      "start": 172.46,
+      "end": 183.92,
+      "text": "A man must carry no weight who would get by there! But there will be surprise for us this night. The French will eat or die… if I mistake not!"
+    },
+    {
+      "role": 1,
+      "start": 183.92,
+      "end": 185.84,
+      "text": "Oh!… tell me!…"
+    },
+    {
+      "role": 5,
+      "start": 185.84,
+      "end": 190.44,
+      "text": "Nay, not yet. I am not certain… You will see!"
+    },
+    {
+      "role": 2,
+      "start": 190.44,
+      "end": 194.16,
+      "text": "It is disgraceful that we should starve while we're besieging!"
+    },
+    {
+      "role": 1,
+      "start": 194.16,
+      "end": 205.38,
+      "text": "Alas, how full of complication is this siege of Arras! To think that while we are besieging, we should ourselves be caught in a trap and besieged by the Cardinal Infante of Spain."
+    },
+    {
+      "role": 5,
+      "start": 205.38,
+      "end": 209.54,
+      "text": "It were well done if he should be besieged in his turn."
+    },
+    {
+      "role": 1,
+      "start": 209.54,
+      "end": 211.09,
+      "text": "I am in earnest."
+    },
+    {
+      "role": 5,
+      "start": 211.09,
+      "end": 212.61,
+      "text": "Oh! indeed!"
+    },
+    {
+      "role": 1,
+      "start": 212.61,
+      "end": 219.56,
+      "text": "To think you risk a life so precious… for the sake of a letter… Thankless one."
+    },
+    {
+      "role": 0,
+      "start": 219.56,
+      "end": 221.91,
+      "text": "Seeing him turning to enter the tent."
+    },
+    {
+      "role": 1,
+      "start": 221.91,
+      "end": 223.21,
+      "text": "Where are you going?"
+    },
+    {
+      "role": 5,
+      "start": 223.21,
+      "end": 225.8,
+      "text": "I am going to write another."
+    },
+    {
+      "role": 0,
+      "start": 225.8,
+      "end": 228.58,
+      "text": "He enters the tent and disappears."
+    }
+  ]
+}

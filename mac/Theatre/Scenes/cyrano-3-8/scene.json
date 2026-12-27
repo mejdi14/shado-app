@@ -1,0 +1,71 @@
+{
+  "id": "cyrano-3-8",
+  "title": "A Plea for a Kiss",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene VIII",
+  "roles": [
+    "Narrator",
+    "Christian",
+    "Cyrano"
+  ],
+  "readers": [
+    "balaonspace",
+    "catrose",
+    "Adamski"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:30:13.48–00:30:41.62",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 28.14,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.69,
+      "text": "Cyrano, Christian."
+    },
+    {
+      "role": 1,
+      "start": 3.69,
+      "end": 5.47,
+      "text": "Oh! win for me that kiss…"
+    },
+    {
+      "role": 2,
+      "start": 5.47,
+      "end": 6.24,
+      "text": "No!"
+    },
+    {
+      "role": 1,
+      "start": 6.24,
+      "end": 7.51,
+      "text": "Soon or late!…"
+    },
+    {
+      "role": 2,
+      "start": 7.51,
+      "end": 19.11,
+      "text": "'Tis true! The moment of intoxication—Of madness,—when your mouths are sure to meet Thanks to your fair mustache—and her rose lips!"
+    },
+    {
+      "role": 0,
+      "start": 19.11,
+      "end": 20.51,
+      "text": "To himself."
+    },
+    {
+      "role": 2,
+      "start": 20.51,
+      "end": 22.97,
+      "text": "I'd fainer it should come thanks to…"
+    },
+    {
+      "role": 0,
+      "start": 22.97,
+      "end": 28.14,
+      "text": "A sound of shutters reopening. Christian goes in again under the balcony."
+    }
+  ]
+}

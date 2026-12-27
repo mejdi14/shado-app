@@ -1,0 +1,313 @@
+{
+  "id": "cyrano-3-9",
+  "title": "Roxane’s Kiss",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act III, Scene IX",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Cyrano",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "Adamski",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_04_rostand_64kb.mp3",
+  "sourceRange": "00:30:41.62–00:34:34.14",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 232.52,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.42,
+      "text": "Cyrano, Christian, Roxane."
+    },
+    {
+      "role": 0,
+      "start": 4.42,
+      "end": 6.51,
+      "text": "Coming out on the balcony."
+    },
+    {
+      "role": 1,
+      "start": 6.51,
+      "end": 9.42,
+      "text": "Still there? We spoke of a…"
+    },
+    {
+      "role": 2,
+      "start": 9.42,
+      "end": 21.51,
+      "text": "A kiss! The word is sweet. I see not why your lip should shrink from it; If the word burns it,—what would the kiss do? Oh!"
+    },
+    {
+      "role": 2,
+      "start": 21.51,
+      "end": 48.24,
+      "text": "let it not your bashfulness affright; Have you not, all this time, insensibly, Left badinage aside, and unalarmed Glided from smile to sigh,—from sigh to weeping? Glide gently, imperceptibly, still onward—From tear to kiss,—a moment's thrill!—a heartbeat!"
+    },
+    {
+      "role": 1,
+      "start": 48.24,
+      "end": 50.16,
+      "text": "Hush! hush!"
+    },
+    {
+      "role": 2,
+      "start": 50.16,
+      "end": 71.5,
+      "text": "A kiss, when all is said,—what is it? An oath that's ratified,—a sealed promise, A heart's avowal claiming confirmation,—A rose-dot on the 'i' of 'adoration,'—A secret that to mouth, not ear, is whispered,—"
+    },
+    {
+      "role": 2,
+      "start": 71.5,
+      "end": 88.7,
+      "text": "Brush of a bee's wing, that makes time eternal,—Communion perfumed like the spring's wild flowers,—The heart's relieving in the heart's outbreathing, When to the lips the soul's flood rises, brimming!"
+    },
+    {
+      "role": 1,
+      "start": 88.7,
+      "end": 91.19,
+      "text": "Hush! hush!"
+    },
+    {
+      "role": 2,
+      "start": 91.19,
+      "end": 103.13,
+      "text": "A kiss, Madame, is honorable: The Queen of France, to a most favored lord Did grant a kiss—the Queen herself!"
+    },
+    {
+      "role": 1,
+      "start": 103.13,
+      "end": 104.37,
+      "text": "What then?"
+    },
+    {
+      "role": 0,
+      "start": 104.37,
+      "end": 106.22,
+      "text": "Speaking more warmly."
+    },
+    {
+      "role": 2,
+      "start": 106.22,
+      "end": 118.93,
+      "text": "Buckingham suffered dumbly,—so have I,—Adored his Queen, as loyally as I,—Was sad, but faithful,—so am I…"
+    },
+    {
+      "role": 1,
+      "start": 118.93,
+      "end": 121.2,
+      "text": "And you Are fair as Buckingham!"
+    },
+    {
+      "role": 0,
+      "start": 121.2,
+      "end": 123.67,
+      "text": "Aside—suddenly cooled."
+    },
+    {
+      "role": 2,
+      "start": 123.67,
+      "end": 126.24,
+      "text": "True,—I forgot!"
+    },
+    {
+      "role": 1,
+      "start": 126.24,
+      "end": 129.89,
+      "text": "Must I then bid thee mount to cull this flower?"
+    },
+    {
+      "role": 0,
+      "start": 129.89,
+      "end": 132.07,
+      "text": "Pushing Christian toward the balcony."
+    },
+    {
+      "role": 2,
+      "start": 132.07,
+      "end": 132.95,
+      "text": "Mount!"
+    },
+    {
+      "role": 1,
+      "start": 132.95,
+      "end": 134.58,
+      "text": "This heart-breathing!…"
+    },
+    {
+      "role": 2,
+      "start": 134.58,
+      "end": 135.64,
+      "text": "Mount!"
+    },
+    {
+      "role": 1,
+      "start": 135.64,
+      "end": 137.92,
+      "text": "This brush of bee's wing!…"
+    },
+    {
+      "role": 2,
+      "start": 137.92,
+      "end": 139.33,
+      "text": "Mount!"
+    },
+    {
+      "role": 0,
+      "start": 139.33,
+      "end": 140.53,
+      "text": "Hesitating."
+    },
+    {
+      "role": 3,
+      "start": 140.53,
+      "end": 143.46,
+      "text": "But I feel now, as though 'twere ill done!"
+    },
+    {
+      "role": 1,
+      "start": 143.46,
+      "end": 145.75,
+      "text": "This moment infinite!…"
+    },
+    {
+      "role": 0,
+      "start": 145.75,
+      "end": 147.12,
+      "text": "Still pushing him."
+    },
+    {
+      "role": 2,
+      "start": 147.12,
+      "end": 149.91,
+      "text": "Come, blockhead, mount!"
+    },
+    {
+      "role": 0,
+      "start": 149.91,
+      "end": 157.61,
+      "text": "Christian springs forward, and by means of the bench, the branches, and the pillars, climbs to the balcony and strides over it."
+    },
+    {
+      "role": 3,
+      "start": 157.61,
+      "end": 159.14,
+      "text": "Ah, Roxane!"
+    },
+    {
+      "role": 0,
+      "start": 159.14,
+      "end": 162.93,
+      "text": "He takes her in his arms, and bends over her lips."
+    },
+    {
+      "role": 2,
+      "start": 162.93,
+      "end": 180.16,
+      "text": "Aie! Strange pain that wrings my heart! The kiss, love's feast, so near! I, Lazarus, Lie at the gate in darkness."
+    },
+    {
+      "role": 2,
+      "start": 180.16,
+      "end": 202.08,
+      "text": "Yet to me Falls still a crumb or two from the rich man's board—Ay, 'tis my heart receives thee, Roxane—mine! For on the lips you press you kiss as well The words I spoke just now!—my words—my words!"
+    },
+    {
+      "role": 0,
+      "start": 202.08,
+      "end": 203.52,
+      "text": "The lutes play."
+    },
+    {
+      "role": 2,
+      "start": 203.52,
+      "end": 207.12,
+      "text": "A sad air,—a gay air: the monk!"
+    },
+    {
+      "role": 0,
+      "start": 207.12,
+      "end": 211.43,
+      "text": "He begins to run as if he came from a long way off, and cries out."
+    },
+    {
+      "role": 2,
+      "start": 211.43,
+      "end": 212.39,
+      "text": "Hola!"
+    },
+    {
+      "role": 1,
+      "start": 212.39,
+      "end": 213.45,
+      "text": "Who is it?"
+    },
+    {
+      "role": 2,
+      "start": 213.45,
+      "end": 218.08,
+      "text": "I—I was but passing by… Is Christian there?"
+    },
+    {
+      "role": 0,
+      "start": 218.08,
+      "end": 219.06,
+      "text": "Astonished."
+    },
+    {
+      "role": 3,
+      "start": 219.06,
+      "end": 220.01,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 1,
+      "start": 220.01,
+      "end": 221.6,
+      "text": "Good-day, cousin!"
+    },
+    {
+      "role": 2,
+      "start": 221.6,
+      "end": 223.49,
+      "text": "Cousin, good-day!"
+    },
+    {
+      "role": 1,
+      "start": 223.49,
+      "end": 224.44,
+      "text": "I'm coming!"
+    },
+    {
+      "role": 0,
+      "start": 224.44,
+      "end": 228.79,
+      "text": "She disappears into the house. At the back re-enter the friar."
+    },
+    {
+      "role": 0,
+      "start": 228.79,
+      "end": 229.89,
+      "text": "Seeing him."
+    },
+    {
+      "role": 3,
+      "start": 229.89,
+      "end": 230.87,
+      "text": "Back again!"
+    },
+    {
+      "role": 0,
+      "start": 230.87,
+      "end": 232.52,
+      "text": "He follows Roxane."
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "id": "cyrano-4-4",
+  "title": "The White Scarf",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene IV",
+  "roles": [
+    "Narrator",
+    "De Guiche",
+    "Carbon de Castel-Jaloux",
+    "Cyrano",
+    "All",
+    "Sentinel",
+    "First Cadet",
+    "Christian",
+    "Cries",
+    "Roxane"
+  ],
+  "readers": [
+    "balaonspace",
+    "alanmapstone",
+    "ToddHW",
+    "Adamski",
+    "LibriVox cast",
+    "Kristingj",
+    "DSayers",
+    "catrose",
+    "LibriVox cast",
+    "musicalheart1"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:12:29.26–00:21:30.72",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 541.46,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.23,
+      "text": "The same. De Guiche."
+    },
+    {
+      "role": 0,
+      "start": 3.23,
+      "end": 4.18,
+      "text": "To Carbon."
+    },
+    {
+      "role": 1,
+      "start": 4.18,
+      "end": 5.31,
+      "text": "Good-day!"
+    },
+    {
+      "role": 0,
+      "start": 5.31,
+      "end": 9.07,
+      "text": "They examine each other. Aside, with satisfaction."
+    },
+    {
+      "role": 1,
+      "start": 9.07,
+      "end": 10.41,
+      "text": "He's green."
+    },
+    {
+      "role": 0,
+      "start": 10.41,
+      "end": 11.22,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 11.22,
+      "end": 13.32,
+      "text": "He has nothing left but eyes."
+    },
+    {
+      "role": 0,
+      "start": 13.32,
+      "end": 15.0,
+      "text": "Looking at the cadets."
+    },
+    {
+      "role": 1,
+      "start": 15.0,
+      "end": 38.03,
+      "text": "Here are the rebels! Ay, Sirs, on all sides I hear that in your ranks you scoff at me; That the Cadets, these loutish, mountain-bred, Poor country squires, and barons of Perigord, Scarce find for me—their Colonel—a disdain Sufficient!"
+    },
+    {
+      "role": 1,
+      "start": 38.03,
+      "end": 55.8,
+      "text": "call me plotter, wily courtier! It does not please their mightiness to see A point-lace collar on my steel cuirass,—And they enrage, because a man, in sooth, May be no ragged-robin, yet a Gascon!"
+    },
+    {
+      "role": 0,
+      "start": 55.8,
+      "end": 58.14,
+      "text": "Silence. All smoke and play."
+    },
+    {
+      "role": 1,
+      "start": 58.14,
+      "end": 62.28,
+      "text": "Shall I command your Captain punish you? No."
+    },
+    {
+      "role": 2,
+      "start": 62.28,
+      "end": 65.44,
+      "text": "I am free, moreover,—will not punish—"
+    },
+    {
+      "role": 1,
+      "start": 65.44,
+      "end": 66.26,
+      "text": "Ah!"
+    },
+    {
+      "role": 2,
+      "start": 66.26,
+      "end": 71.06,
+      "text": "I have paid my company—'tis mine. I bow but to headquarters."
+    },
+    {
+      "role": 1,
+      "start": 71.06,
+      "end": 74.76,
+      "text": "So?—in faith! That will suffice."
+    },
+    {
+      "role": 0,
+      "start": 74.76,
+      "end": 76.86,
+      "text": "Addressing himself to the cadets."
+    },
+    {
+      "role": 1,
+      "start": 76.86,
+      "end": 96.08,
+      "text": "I can despise your taunts 'Tis well known how I bear me in the war; At Bapaume, yesterday, they saw the rage With which I beat back the Count of Bucquoi; Assembling my own men, I fell on his, And charged three separate times!"
+    },
+    {
+      "role": 0,
+      "start": 96.08,
+      "end": 98.48,
+      "text": "Without lifting his eyes from his book."
+    },
+    {
+      "role": 3,
+      "start": 98.48,
+      "end": 100.0,
+      "text": "And your white scarf?"
+    },
+    {
+      "role": 0,
+      "start": 100.0,
+      "end": 102.07,
+      "text": "Surprised and gratified."
+    },
+    {
+      "role": 1,
+      "start": 102.07,
+      "end": 120.35,
+      "text": "You know that detail?… Troth! It happened thus: While caracoling to recall the troops For the third charge, a band of fugitives Bore me with them, close by the hostile ranks: I was in peril—capture, sudden death!—"
+    },
+    {
+      "role": 1,
+      "start": 120.35,
+      "end": 141.81,
+      "text": "When I thought of the good expedient To loosen and let fall the scarf which told My military rank; thus I contrived—Without attention waked—to leave the foes, And suddenly returning, reinforced With my own men, to scatter them! And now,—What say you, Sir?"
+    },
+    {
+      "role": 0,
+      "start": 141.81,
+      "end": 150.66,
+      "text": "The cadets pretend not to be listening, but the cards and the dice-boxes remain suspended in their hands, the smoke of their pipes in their cheeks. They wait."
+    },
+    {
+      "role": 3,
+      "start": 150.66,
+      "end": 159.9,
+      "text": "I say, that Henri Quatre Had not, by any dangerous odds, been forced To strip himself of his white helmet plume."
+    },
+    {
+      "role": 0,
+      "start": 159.9,
+      "end": 165.12,
+      "text": "Silent delight. The cards fall, the dice rattle. The smoke is puffed."
+    },
+    {
+      "role": 1,
+      "start": 165.12,
+      "end": 167.09,
+      "text": "The ruse succeeded, though!"
+    },
+    {
+      "role": 0,
+      "start": 167.09,
+      "end": 170.08,
+      "text": "Same suspension of play, etc."
+    },
+    {
+      "role": 3,
+      "start": 170.08,
+      "end": 177.52,
+      "text": "Oh, may be! But One does not lightly abdicate the honor To serve as target to the enemy"
+    },
+    {
+      "role": 0,
+      "start": 177.52,
+      "end": 181.64,
+      "text": "Cards, dice, fall again, and the cadets smoke with evident delight."
+    },
+    {
+      "role": 3,
+      "start": 181.64,
+      "end": 190.55,
+      "text": "Had I been present when your scarf fell low,—Our courage, Sir, is of a different sort—I would have picked it up and put it on."
+    },
+    {
+      "role": 1,
+      "start": 190.55,
+      "end": 193.81,
+      "text": "Oh, ay! Another Gascon boast!"
+    },
+    {
+      "role": 3,
+      "start": 193.81,
+      "end": 201.3,
+      "text": "A boast? Lend it to me. I pledge myself, to-night,—With it across my breast,—to lead th' assault."
+    },
+    {
+      "role": 1,
+      "start": 201.3,
+      "end": 213.82,
+      "text": "Another Gascon vaunt! You know the scarf Lies with the enemy, upon the brink Of the stream,… the place is riddled now with shot,—No one can fetch it hither!"
+    },
+    {
+      "role": 0,
+      "start": 213.82,
+      "end": 217.41,
+      "text": "Drawing the scarf from his pocket, and holding it out to him."
+    },
+    {
+      "role": 3,
+      "start": 217.41,
+      "end": 218.67,
+      "text": "Here it is."
+    },
+    {
+      "role": 0,
+      "start": 218.67,
+      "end": 233.56,
+      "text": "Silence. The cadets stifle their laughter in their cards and dice-boxes. De Guiche turns and looks at them; they instantly become grave, and set to play. One of them whistles indifferently the air just played by the fifer."
+    },
+    {
+      "role": 0,
+      "start": 233.56,
+      "end": 234.72,
+      "text": "Taking the scarf."
+    },
+    {
+      "role": 1,
+      "start": 234.72,
+      "end": 242.95,
+      "text": "I thank you. It will now enable me To make a signal,—that I had forborne To make—till now."
+    },
+    {
+      "role": 0,
+      "start": 242.95,
+      "end": 246.84,
+      "text": "He goes to the rampart, climbs it, and waves the scarf thrice."
+    },
+    {
+      "role": 4,
+      "start": 246.84,
+      "end": 249.2,
+      "text": "What's that?"
+    },
+    {
+      "role": 0,
+      "start": 249.2,
+      "end": 250.64,
+      "text": "From the top of the rampart."
+    },
+    {
+      "role": 5,
+      "start": 250.64,
+      "end": 253.57,
+      "text": "See you yon man Down there, who runs?…"
+    },
+    {
+      "role": 0,
+      "start": 253.57,
+      "end": 254.62,
+      "text": "Descending."
+    },
+    {
+      "role": 1,
+      "start": 254.62,
+      "end": 269.88,
+      "text": "'Tis a false Spanish spy Who is extremely useful to my ends. The news he carries to the enemy Are those I prompt him with—so, in a word, We have an influence on their decisions!"
+    },
+    {
+      "role": 3,
+      "start": 269.88,
+      "end": 271.26,
+      "text": "Scoundrel!"
+    },
+    {
+      "role": 0,
+      "start": 271.26,
+      "end": 273.45,
+      "text": "Carelessly knotting on his scarf."
+    },
+    {
+      "role": 1,
+      "start": 273.45,
+      "end": 291.62,
+      "text": "'Tis opportune. What were we saying? Ah! I have news for you. Last evening—To victual us—the Marshal did attempt A final effort:—secretly he went To Dourlens, where the King's provisions be."
+    },
+    {
+      "role": 1,
+      "start": 291.62,
+      "end": 305.59,
+      "text": "But—to return to camp more easily—He took with him a goodly force of troops. Those who attacked us now would have fine sport! Half of the army's absent from the camp!"
+    },
+    {
+      "role": 2,
+      "start": 305.59,
+      "end": 310.06,
+      "text": "Ay, if the Spaniards knew, 'twere ill for us, But they know nothing of it?"
+    },
+    {
+      "role": 1,
+      "start": 310.06,
+      "end": 313.42,
+      "text": "Oh! they know. They will attack us."
+    },
+    {
+      "role": 2,
+      "start": 313.42,
+      "end": 314.18,
+      "text": "Ah!"
+    },
+    {
+      "role": 1,
+      "start": 314.18,
+      "end": 338.64,
+      "text": "For my false spy Came to warn me of their attack. He said, 'I can decide the point for their assault; Where would you have it? I will tell them 'tis The least defended—they'll attempt you there.' I answered, 'Good. Go out of camp, but watch My signal. Choose the point from whence it comes.'"
+    },
+    {
+      "role": 0,
+      "start": 338.64,
+      "end": 339.65,
+      "text": "To cadets."
+    },
+    {
+      "role": 2,
+      "start": 339.65,
+      "end": 340.66,
+      "text": "Make ready!"
+    },
+    {
+      "role": 0,
+      "start": 340.66,
+      "end": 344.6,
+      "text": "All rise; sounds of swords and belts being buckled."
+    },
+    {
+      "role": 1,
+      "start": 344.6,
+      "end": 346.21,
+      "text": "'Twill be in an hour."
+    },
+    {
+      "role": 6,
+      "start": 346.21,
+      "end": 347.16,
+      "text": "Good!…"
+    },
+    {
+      "role": 0,
+      "start": 347.16,
+      "end": 350.57,
+      "text": "They all sit down again and take up their games."
+    },
+    {
+      "role": 0,
+      "start": 350.57,
+      "end": 351.4,
+      "text": "To Carbon."
+    },
+    {
+      "role": 1,
+      "start": 351.4,
+      "end": 355.12,
+      "text": "Time must be gained. The Marshal will return."
+    },
+    {
+      "role": 2,
+      "start": 355.12,
+      "end": 356.08,
+      "text": "How gain it?"
+    },
+    {
+      "role": 1,
+      "start": 356.08,
+      "end": 360.27,
+      "text": "You will all be good enough To let yourselves to be killed."
+    },
+    {
+      "role": 3,
+      "start": 360.27,
+      "end": 362.61,
+      "text": "Vengeance! oho!"
+    },
+    {
+      "role": 1,
+      "start": 362.61,
+      "end": 380.09,
+      "text": "I do not say that, if I loved you well, I had chosen you and yours,—but, as things stand,—Your courage yielding to no corps the palm—I serve my King, and serve my grudge as well."
+    },
+    {
+      "role": 3,
+      "start": 380.09,
+      "end": 382.45,
+      "text": "Permit that I express my gratitude…"
+    },
+    {
+      "role": 1,
+      "start": 382.45,
+      "end": 389.9,
+      "text": "I know you love to fight against five score; You will not now complain of paltry odds."
+    },
+    {
+      "role": 0,
+      "start": 389.9,
+      "end": 391.67,
+      "text": "He goes up with Carbon."
+    },
+    {
+      "role": 0,
+      "start": 391.67,
+      "end": 392.93,
+      "text": "To the cadets."
+    },
+    {
+      "role": 3,
+      "start": 392.93,
+      "end": 403.62,
+      "text": "We shall add to the Gascon coat of arms, With its six bars of blue and gold, one more—The blood-red bar that was a-missing there!"
+    },
+    {
+      "role": 0,
+      "start": 403.62,
+      "end": 413.62,
+      "text": "De Guiche speaks in a low voice with Carbon at the back. Orders are given. Preparations go forward. Cyrano goes up to Christian, who stands with crossed arms."
+    },
+    {
+      "role": 0,
+      "start": 413.62,
+      "end": 416.13,
+      "text": "Putting his hand on Christian's shoulder."
+    },
+    {
+      "role": 3,
+      "start": 416.13,
+      "end": 417.17,
+      "text": "Christian!"
+    },
+    {
+      "role": 0,
+      "start": 417.17,
+      "end": 418.39,
+      "text": "Shaking his head."
+    },
+    {
+      "role": 7,
+      "start": 418.39,
+      "end": 419.29,
+      "text": "Roxane!"
+    },
+    {
+      "role": 3,
+      "start": 419.29,
+      "end": 420.41,
+      "text": "Alas!"
+    },
+    {
+      "role": 7,
+      "start": 420.41,
+      "end": 423.74,
+      "text": "At least, I'd send My heart's farewell to her in a fair letter!…"
+    },
+    {
+      "role": 3,
+      "start": 423.74,
+      "end": 426.58,
+      "text": "I had suspicion it would be to-day,"
+    },
+    {
+      "role": 0,
+      "start": 426.58,
+      "end": 428.84,
+      "text": "He draws a letter out of his doublet."
+    },
+    {
+      "role": 3,
+      "start": 428.84,
+      "end": 430.47,
+      "text": "And had already writ…"
+    },
+    {
+      "role": 7,
+      "start": 430.47,
+      "end": 431.33,
+      "text": "Show!"
+    },
+    {
+      "role": 3,
+      "start": 431.33,
+      "end": 432.09,
+      "text": "Will you…?"
+    },
+    {
+      "role": 0,
+      "start": 432.09,
+      "end": 433.13,
+      "text": "Taking the letter."
+    },
+    {
+      "role": 7,
+      "start": 433.13,
+      "end": 433.71,
+      "text": "Ay!"
+    },
+    {
+      "role": 0,
+      "start": 433.71,
+      "end": 435.21,
+      "text": "He opens and reads it."
+    },
+    {
+      "role": 7,
+      "start": 435.21,
+      "end": 435.8,
+      "text": "Hold!"
+    },
+    {
+      "role": 3,
+      "start": 435.8,
+      "end": 436.35,
+      "text": "What?"
+    },
+    {
+      "role": 7,
+      "start": 436.35,
+      "end": 437.61,
+      "text": "This little spot!"
+    },
+    {
+      "role": 0,
+      "start": 437.61,
+      "end": 440.13,
+      "text": "Taking the letter, with an innocent look."
+    },
+    {
+      "role": 3,
+      "start": 440.13,
+      "end": 440.94,
+      "text": "A spot?"
+    },
+    {
+      "role": 7,
+      "start": 440.94,
+      "end": 441.92,
+      "text": "A tear!"
+    },
+    {
+      "role": 3,
+      "start": 441.92,
+      "end": 454.54,
+      "text": "Poets, at last,—by dint of counterfeiting—Take counterfeit for true—that is the charm! This farewell letter,—it was passing sad, I wept myself in writing it!"
+    },
+    {
+      "role": 7,
+      "start": 454.54,
+      "end": 456.31,
+      "text": "Wept? why?"
+    },
+    {
+      "role": 3,
+      "start": 456.31,
+      "end": 467.13,
+      "text": "Oh!… death itself is hardly terrible,…—But, ne'er to see her more! That is death's sting!—For… I shall never…"
+    },
+    {
+      "role": 0,
+      "start": 467.13,
+      "end": 468.74,
+      "text": "Christian looks at him."
+    },
+    {
+      "role": 3,
+      "start": 468.74,
+      "end": 469.59,
+      "text": "We shall…"
+    },
+    {
+      "role": 0,
+      "start": 469.59,
+      "end": 470.37,
+      "text": "Quickly."
+    },
+    {
+      "role": 3,
+      "start": 470.37,
+      "end": 471.99,
+      "text": "I mean, you…"
+    },
+    {
+      "role": 0,
+      "start": 471.99,
+      "end": 473.73,
+      "text": "Snatching the letter from him."
+    },
+    {
+      "role": 7,
+      "start": 473.73,
+      "end": 474.79,
+      "text": "Give me that letter!"
+    },
+    {
+      "role": 0,
+      "start": 474.79,
+      "end": 477.13,
+      "text": "A rumor, far off in the camp."
+    },
+    {
+      "role": 5,
+      "start": 477.13,
+      "end": 479.22,
+      "text": "Who goes there? Halloo!"
+    },
+    {
+      "role": 0,
+      "start": 479.22,
+      "end": 482.18,
+      "text": "Shots—voices—carriage-bells."
+    },
+    {
+      "role": 2,
+      "start": 482.18,
+      "end": 483.17,
+      "text": "What is it?"
+    },
+    {
+      "role": 0,
+      "start": 483.17,
+      "end": 484.36,
+      "text": "On the rampart."
+    },
+    {
+      "role": 5,
+      "start": 484.36,
+      "end": 485.57,
+      "text": "'Tis a carriage!"
+    },
+    {
+      "role": 0,
+      "start": 485.57,
+      "end": 487.0,
+      "text": "All rush to see."
+    },
+    {
+      "role": 8,
+      "start": 487.0,
+      "end": 497.74,
+      "text": "In the camp? It enters!—It comes from the enemy!—Fire!—No!—The coachman cries!—What does he say?—'On the King's service!'"
+    },
+    {
+      "role": 0,
+      "start": 497.74,
+      "end": 501.56,
+      "text": "Everyone is on the rampart, staring. The bells come nearer."
+    },
+    {
+      "role": 1,
+      "start": 501.56,
+      "end": 504.12,
+      "text": "The King's service? How?"
+    },
+    {
+      "role": 0,
+      "start": 504.12,
+      "end": 506.59,
+      "text": "All descend and draw up in line."
+    },
+    {
+      "role": 2,
+      "start": 506.59,
+      "end": 508.1,
+      "text": "Uncover, all!"
+    },
+    {
+      "role": 1,
+      "start": 508.1,
+      "end": 514.14,
+      "text": "The King's! Draw up in line! Let him describe his curve as it befits!"
+    },
+    {
+      "role": 0,
+      "start": 514.14,
+      "end": 523.34,
+      "text": "The carriage enters at full speed covered with dust and mud. The curtains are drawn close. Two lackeys behind. It is pulled up suddenly."
+    },
+    {
+      "role": 2,
+      "start": 523.34,
+      "end": 524.53,
+      "text": "Beat a salute!"
+    },
+    {
+      "role": 0,
+      "start": 524.53,
+      "end": 527.33,
+      "text": "A roll of drums. The cadets uncover."
+    },
+    {
+      "role": 1,
+      "start": 527.33,
+      "end": 529.12,
+      "text": "Lower the carriage-steps!"
+    },
+    {
+      "role": 0,
+      "start": 529.12,
+      "end": 532.81,
+      "text": "Two cadets rush forward. The door opens."
+    },
+    {
+      "role": 0,
+      "start": 532.81,
+      "end": 534.58,
+      "text": "Jumping down from the carriage."
+    },
+    {
+      "role": 9,
+      "start": 534.58,
+      "end": 535.5,
+      "text": "Good-day!"
+    },
+    {
+      "role": 0,
+      "start": 535.5,
+      "end": 541.46,
+      "text": "All are bowing to the ground, but at the sound of a woman's voice every head is instantly raised."
+    }
+  ]
+}

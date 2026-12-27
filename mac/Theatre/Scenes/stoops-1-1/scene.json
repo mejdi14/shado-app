@@ -1,0 +1,673 @@
+{
+  "id": "stoops-1-1",
+  "title": "A Chamber in the Hardcastles’ House",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Mr. Woodward",
+    "Mrs. Hardcastle",
+    "Mr. Hardcastle",
+    "Tony Lumpkin",
+    "Kate Hardcastle",
+    "Miss Neville"
+  ],
+  "readers": [
+    "Laurie Anne Walden",
+    "zaanta",
+    "Availle",
+    "Bob Neufeld",
+    "ToddHW",
+    "Arielle Lipshaw",
+    "Charlotte Duckett"
+  ],
+  "sourceURL": "https://librivox.org/she-stoops-to-conquer-by-oliver-goldsmith/",
+  "sourceRange": "Prologue 00:01:17.47–00:03:57.94, Act I 00:00:16.96–00:12:39.24",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 902.75,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.72,
+      "text": "Prologue by David Garrick."
+    },
+    {
+      "role": 0,
+      "start": 2.72,
+      "end": 8.09,
+      "text": "Enter Mr. Woodward, dressed in black, and holding a handkerchief to his eyes."
+    },
+    {
+      "role": 1,
+      "start": 8.09,
+      "end": 24.35,
+      "text": "Excuse me, sirs, I pray—I can’t yet speak—I’m crying now—and have been all the week. “’Tis not alone this mourning suit,” good masters: “I’ve that within”—for which there are no plasters! Pray, would you know the reason why I’m crying?"
+    },
+    {
+      "role": 1,
+      "start": 24.35,
+      "end": 41.03,
+      "text": "The Comic Muse, long sick, is now a-dying! And if she goes, my tears will never stop; For as a player, I can’t squeeze out one drop: I am undone, that’s all—shall lose my bread—I’d rather, but that’s nothing—lose my head."
+    },
+    {
+      "role": 1,
+      "start": 41.03,
+      "end": 60.73,
+      "text": "When the sweet maid is laid upon the bier, Shuter and I shall be chief mourners here. To her a mawkish drab of spurious breed, Who deals in sentimentals, will succeed! Poor Ned and I are dead to all intents; We can as soon speak Greek as sentiments!"
+    },
+    {
+      "role": 1,
+      "start": 60.73,
+      "end": 72.94,
+      "text": "Both nervous grown, to keep our spirits up. We now and then take down a hearty cup. What shall we do? If Comedy forsake us, They’ll turn us out, and no one else will take us."
+    },
+    {
+      "role": 1,
+      "start": 72.94,
+      "end": 93.82,
+      "text": "But why can’t I be moral?—Let me try—My heart thus pressing—fixed my face and eye—With a sententious look, that nothing means, (Faces are blocks in sentimental scenes) Thus I begin: “All is not gold that glitters, Pleasure seems sweet, but proves a glass of bitters."
+    },
+    {
+      "role": 1,
+      "start": 93.82,
+      "end": 106.66,
+      "text": "When Ignorance enters, Folly is at hand: Learning is better far than house and land. Let not your virtue trip; who trips may stumble, And virtue is not virtue, if she tumble.”"
+    },
+    {
+      "role": 1,
+      "start": 106.66,
+      "end": 118.58,
+      "text": "I give it up—morals won’t do for me; To make you laugh, I must play tragedy. One hope remains—hearing the maid was ill, A Doctor comes this night to show his skill."
+    },
+    {
+      "role": 1,
+      "start": 118.58,
+      "end": 137.59,
+      "text": "To cheer her heart, and give your muscles motion, He, in Five Draughts prepar’d, presents a potion: A kind of magic charm—for be assur’d, If you will swallow it, the maid is cur’d: But desperate the Doctor, and her case is, If you reject the dose, and make wry faces!"
+    },
+    {
+      "role": 1,
+      "start": 137.59,
+      "end": 160.47,
+      "text": "This truth he boasts, will boast it while he lives, No poisonous drugs are mixed in what he gives. Should he succeed, you’ll give him his degree; If not, within he will receive no fee! The College YOU, must his pretensions back, Pronounce him Regular, or dub him Quack."
+    },
+    {
+      "role": 0,
+      "start": 160.47,
+      "end": 163.49,
+      "text": "A Chamber in an old-fashioned House."
+    },
+    {
+      "role": 0,
+      "start": 163.49,
+      "end": 167.23,
+      "text": "Enter Mrs. Hardcastle and Mr. Hardcastle."
+    },
+    {
+      "role": 2,
+      "start": 167.23,
+      "end": 187.18,
+      "text": "I vow, Mr. Hardcastle, you’re very particular. Is there a creature in the whole country but ourselves, that does not take a trip to town now and then, to rub off the rust a little? There’s the two Miss Hoggs, and our neighbour Mrs. Grigsby, go to take a month’s polishing every winter."
+    },
+    {
+      "role": 3,
+      "start": 187.18,
+      "end": 197.72,
+      "text": "Ay, and bring back vanity and affectation to last them the whole year. I wonder why London cannot keep its own fools at home!"
+    },
+    {
+      "role": 3,
+      "start": 197.72,
+      "end": 211.42,
+      "text": "In my time, the follies of the town crept slowly among us, but now they travel faster than a stage-coach. Its fopperies come down not only as inside passengers, but in the very basket."
+    },
+    {
+      "role": 2,
+      "start": 211.42,
+      "end": 226.23,
+      "text": "Ay, your times were fine times indeed; you have been telling us of them for many a long year. Here we live in an old rumbling mansion, that looks for all the world like an inn, but that we never see company."
+    },
+    {
+      "role": 2,
+      "start": 226.23,
+      "end": 243.76,
+      "text": "Our best visitors are old Mrs. Oddfish, the curate’s wife, and little Cripplegate, the lame dancing-master; and all our entertainment your old stories of Prince Eugene and the Duke of Marlborough. I hate such old-fashioned trumpery."
+    },
+    {
+      "role": 3,
+      "start": 243.76,
+      "end": 256.47,
+      "text": "And I love it. I love everything that’s old: old friends, old times, old manners, old books, old wine; and I believe, Dorothy,"
+    },
+    {
+      "role": 0,
+      "start": 256.47,
+      "end": 257.76,
+      "text": "Taking her hand."
+    },
+    {
+      "role": 3,
+      "start": 257.76,
+      "end": 261.81,
+      "text": "you’ll own I have been pretty fond of an old wife."
+    },
+    {
+      "role": 2,
+      "start": 261.81,
+      "end": 279.27,
+      "text": "Lord, Mr. Hardcastle, you’re for ever at your Dorothys and your old wifes. You may be a Darby, but I’ll be no Joan, I promise you. I’m not so old as you’d make me, by more than one good year. Add twenty to twenty, and make money of that."
+    },
+    {
+      "role": 3,
+      "start": 279.27,
+      "end": 285.99,
+      "text": "Let me see; twenty added to twenty makes just fifty and seven."
+    },
+    {
+      "role": 2,
+      "start": 285.99,
+      "end": 298.07,
+      "text": "It’s false, Mr. Hardcastle; I was but twenty when I was brought to bed of Tony, that I had by Mr. Lumpkin, my first husband; and he’s not come to years of discretion yet."
+    },
+    {
+      "role": 3,
+      "start": 298.07,
+      "end": 304.47,
+      "text": "Nor ever will, I dare answer for him. Ay, you have taught him finely."
+    },
+    {
+      "role": 2,
+      "start": 304.47,
+      "end": 316.09,
+      "text": "No matter. Tony Lumpkin has a good fortune. My son is not to live by his learning. I don’t think a boy wants much learning to spend fifteen hundred a year."
+    },
+    {
+      "role": 3,
+      "start": 316.09,
+      "end": 321.5,
+      "text": "Learning, quotha! a mere composition of tricks and mischief."
+    },
+    {
+      "role": 2,
+      "start": 321.5,
+      "end": 329.95,
+      "text": "Humour, my dear; nothing but humour. Come, Mr. Hardcastle, you must allow the boy a little humour."
+    },
+    {
+      "role": 3,
+      "start": 329.95,
+      "end": 350.36,
+      "text": "I’d sooner allow him a horse-pond. If burning the footmen’s shoes, frightening the maids, and worrying the kittens be humour, he has it. It was but yesterday he fastened my wig to the back of my chair, and when I went to make a bow, I popt my bald head in Mrs. Frizzle’s face."
+    },
+    {
+      "role": 2,
+      "start": 350.36,
+      "end": 365.17,
+      "text": "And am I to blame? The poor boy was always too sickly to do any good. A school would be his death. When he comes to be a little stronger, who knows what a year or two’s Latin may do for him?"
+    },
+    {
+      "role": 3,
+      "start": 365.17,
+      "end": 374.24,
+      "text": "Latin for him! A cat and fiddle. No, no; the alehouse and the stable are the only schools he’ll ever go to."
+    },
+    {
+      "role": 2,
+      "start": 374.24,
+      "end": 384.74,
+      "text": "Well, we must not snub the poor boy now, for I believe we shan’t have him long among us. Anybody that looks in his face may see he’s consumptive."
+    },
+    {
+      "role": 3,
+      "start": 384.74,
+      "end": 388.96,
+      "text": "Ay, if growing too fat be one of the symptoms."
+    },
+    {
+      "role": 2,
+      "start": 388.96,
+      "end": 391.58,
+      "text": "He coughs sometimes."
+    },
+    {
+      "role": 3,
+      "start": 391.58,
+      "end": 394.75,
+      "text": "Yes, when his liquor goes the wrong way."
+    },
+    {
+      "role": 2,
+      "start": 394.75,
+      "end": 398.16,
+      "text": "I’m actually afraid of his lungs."
+    },
+    {
+      "role": 3,
+      "start": 398.16,
+      "end": 403.39,
+      "text": "And truly so am I; for he sometimes whoops like a speaking trumpet—"
+    },
+    {
+      "role": 0,
+      "start": 403.39,
+      "end": 410.82,
+      "text": "Tony hallooing behind the scenes."
+    },
+    {
+      "role": 3,
+      "start": 410.82,
+      "end": 416.13,
+      "text": "—O, there he goes—a very consumptive figure, truly."
+    },
+    {
+      "role": 0,
+      "start": 416.13,
+      "end": 418.87,
+      "text": "Enter Tony, crossing the stage."
+    },
+    {
+      "role": 2,
+      "start": 418.87,
+      "end": 426.26,
+      "text": "Tony, where are you going, my charmer? Won’t you give papa and I a little of your company, lovee?"
+    },
+    {
+      "role": 4,
+      "start": 426.26,
+      "end": 429.11,
+      "text": "I’m in haste, mother; I cannot stay."
+    },
+    {
+      "role": 2,
+      "start": 429.11,
+      "end": 435.0,
+      "text": "You shan’t venture out this raw evening, my dear; you look most shockingly."
+    },
+    {
+      "role": 4,
+      "start": 435.0,
+      "end": 441.94,
+      "text": "I can’t stay, I tell you. The Three Pigeons expects me down every moment. There’s some fun going forward."
+    },
+    {
+      "role": 3,
+      "start": 441.94,
+      "end": 446.93,
+      "text": "Ay; the alehouse, the old place: I thought so."
+    },
+    {
+      "role": 2,
+      "start": 446.93,
+      "end": 450.42,
+      "text": "A low, paltry set of fellows."
+    },
+    {
+      "role": 4,
+      "start": 450.42,
+      "end": 461.66,
+      "text": "Not so low, neither. There’s Dick Muggins the exciseman, Jack Slang the horse doctor, Little Aminadab that grinds the music box, and Tom Twist that spins the pewter platter."
+    },
+    {
+      "role": 2,
+      "start": 461.66,
+      "end": 465.95,
+      "text": "Pray, my dear, disappoint them for one night at least."
+    },
+    {
+      "role": 4,
+      "start": 465.95,
+      "end": 472.2,
+      "text": "As for disappointing them, I should not so much mind; but I can’t abide to disappoint myself."
+    },
+    {
+      "role": 0,
+      "start": 472.2,
+      "end": 473.75,
+      "text": "Detaining him."
+    },
+    {
+      "role": 2,
+      "start": 473.75,
+      "end": 475.32,
+      "text": "You shan’t go."
+    },
+    {
+      "role": 4,
+      "start": 475.32,
+      "end": 477.31,
+      "text": "I will, I tell you."
+    },
+    {
+      "role": 2,
+      "start": 477.31,
+      "end": 479.36,
+      "text": "I say you shan’t."
+    },
+    {
+      "role": 4,
+      "start": 479.36,
+      "end": 482.08,
+      "text": "We’ll see which is strongest, you or I."
+    },
+    {
+      "role": 0,
+      "start": 482.08,
+      "end": 484.54,
+      "text": "Exit, hauling her out."
+    },
+    {
+      "role": 0,
+      "start": 484.54,
+      "end": 486.01,
+      "text": "Solus."
+    },
+    {
+      "role": 3,
+      "start": 486.01,
+      "end": 499.58,
+      "text": "Ay, there goes a pair that only spoil each other. But is not the whole age in a combination to drive sense and discretion out of doors? There’s my pretty darling Kate!"
+    },
+    {
+      "role": 3,
+      "start": 499.58,
+      "end": 510.98,
+      "text": "the fashions of the times have almost infected her too. By living a year or two in town, she is as fond of gauze and French frippery as the best of them."
+    },
+    {
+      "role": 0,
+      "start": 510.98,
+      "end": 513.15,
+      "text": "Enter Miss Hardcastle."
+    },
+    {
+      "role": 3,
+      "start": 513.15,
+      "end": 531.43,
+      "text": "Blessings on my pretty innocence! drest out as usual, my Kate. Goodness! What a quantity of superfluous silk hast thou got about thee, girl! I could never teach the fools of this age, that the indigent world could be clothed out of the trimmings of the vain."
+    },
+    {
+      "role": 5,
+      "start": 531.43,
+      "end": 542.2,
+      "text": "You know our agreement, sir. You allow me the morning to receive and pay visits, and to dress in my own manner; and in the evening I put on my housewife’s dress to please you."
+    },
+    {
+      "role": 3,
+      "start": 542.2,
+      "end": 553.11,
+      "text": "Well, remember, I insist on the terms of our agreement; and, by the bye, I believe I shall have occasion to try your obedience this very evening."
+    },
+    {
+      "role": 5,
+      "start": 553.11,
+      "end": 556.86,
+      "text": "I protest, sir, I don’t comprehend your meaning."
+    },
+    {
+      "role": 3,
+      "start": 556.86,
+      "end": 573.76,
+      "text": "Then to be plain with you, Kate, I expect the young gentleman I have chosen to be your husband from town this very day. I have his father’s letter, in which he informs me his son is set out, and that he intends to follow himself shortly after."
+    },
+    {
+      "role": 5,
+      "start": 573.76,
+      "end": 589.5,
+      "text": "Indeed! I wish I had known something of this before. Bless me, how shall I behave? It’s a thousand to one I shan’t like him; our meeting will be so formal, and so like a thing of business, that I shall find no room for friendship or esteem."
+    },
+    {
+      "role": 3,
+      "start": 589.5,
+      "end": 603.38,
+      "text": "Depend upon it, child, I’ll never control your choice; but Mr. Marlow, whom I have pitched upon, is the son of my old friend, Sir Charles Marlow, of whom you have heard me talk so often."
+    },
+    {
+      "role": 3,
+      "start": 603.38,
+      "end": 614.26,
+      "text": "The young gentleman has been bred a scholar, and is designed for an employment in the service of his country. I am told he’s a man of an excellent understanding."
+    },
+    {
+      "role": 5,
+      "start": 614.26,
+      "end": 615.23,
+      "text": "Is he?"
+    },
+    {
+      "role": 3,
+      "start": 615.23,
+      "end": 617.13,
+      "text": "Very generous."
+    },
+    {
+      "role": 5,
+      "start": 617.13,
+      "end": 619.02,
+      "text": "I believe I shall like him."
+    },
+    {
+      "role": 3,
+      "start": 619.02,
+      "end": 621.38,
+      "text": "Young and brave."
+    },
+    {
+      "role": 5,
+      "start": 621.38,
+      "end": 623.43,
+      "text": "I’m sure I shall like him."
+    },
+    {
+      "role": 3,
+      "start": 623.43,
+      "end": 626.49,
+      "text": "And very handsome."
+    },
+    {
+      "role": 5,
+      "start": 626.49,
+      "end": 629.07,
+      "text": "My dear papa, say no more,"
+    },
+    {
+      "role": 0,
+      "start": 629.07,
+      "end": 630.7,
+      "text": "Kissing his hand."
+    },
+    {
+      "role": 5,
+      "start": 630.7,
+      "end": 633.23,
+      "text": "he’s mine; I’ll have him."
+    },
+    {
+      "role": 3,
+      "start": 633.23,
+      "end": 640.81,
+      "text": "And, to crown all, Kate, he’s one of the most bashful and reserved young fellows in all the world."
+    },
+    {
+      "role": 5,
+      "start": 640.81,
+      "end": 653.58,
+      "text": "Eh! you have frozen me to death again. That word RESERVED has undone all the rest of his accomplishments. A reserved lover, it is said, always makes a suspicious husband."
+    },
+    {
+      "role": 3,
+      "start": 653.58,
+      "end": 664.82,
+      "text": "On the contrary, modesty seldom resides in a breast that is not enriched with nobler virtues. It was the very feature in his character that first struck me."
+    },
+    {
+      "role": 5,
+      "start": 664.82,
+      "end": 677.31,
+      "text": "He must have more striking features to catch me, I promise you. However, if he be so young, so handsome, and so everything as you mention, I believe he’ll do still. I think I’ll have him."
+    },
+    {
+      "role": 3,
+      "start": 677.31,
+      "end": 685.43,
+      "text": "Ay, Kate, but there is still an obstacle. It’s more than an even wager he may not have you."
+    },
+    {
+      "role": 5,
+      "start": 685.43,
+      "end": 701.26,
+      "text": "My dear papa, why will you mortify one so?—Well, if he refuses, instead of breaking my heart at his indifference, I’ll only break my glass for its flattery, set my cap to some newer fashion, and look out for some less difficult admirer."
+    },
+    {
+      "role": 3,
+      "start": 701.26,
+      "end": 715.96,
+      "text": "Bravely resolved! In the mean time I’ll go prepare the servants for his reception: as we seldom see company, they want as much training as a company of recruits the first day’s muster."
+    },
+    {
+      "role": 0,
+      "start": 715.96,
+      "end": 717.67,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 717.67,
+      "end": 718.96,
+      "text": "Alone."
+    },
+    {
+      "role": 5,
+      "start": 718.96,
+      "end": 736.22,
+      "text": "Lud, this news of papa’s puts me all in a flutter. Young, handsome: these he put last; but I put them foremost. Sensible, good-natured; I like all that. But then reserved and sheepish; that’s much against him."
+    },
+    {
+      "role": 5,
+      "start": 736.22,
+      "end": 747.37,
+      "text": "Yet can’t he be cured of his timidity, by being taught to be proud of his wife? Yes, and can’t I—But I vow I’m disposing of the husband before I have secured the lover."
+    },
+    {
+      "role": 0,
+      "start": 747.37,
+      "end": 749.3,
+      "text": "Enter Miss Neville."
+    },
+    {
+      "role": 5,
+      "start": 749.3,
+      "end": 761.39,
+      "text": "I’m glad you’re come, Neville, my dear. Tell me, Constance, how do I look this evening? Is there anything whimsical about me? Is it one of my well-looking days, child? Am I in face to-day?"
+    },
+    {
+      "role": 6,
+      "start": 761.39,
+      "end": 775.71,
+      "text": "Perfectly, my dear. Yet now I look again—bless me!—sure no accident has happened among the canary birds or the gold fishes. Has your brother or the cat been meddling? or has the last novel been too moving?"
+    },
+    {
+      "role": 5,
+      "start": 775.71,
+      "end": 783.91,
+      "text": "No; nothing of all this. I have been threatened—I can scarce get it out—I have been threatened with a lover."
+    },
+    {
+      "role": 6,
+      "start": 783.91,
+      "end": 786.06,
+      "text": "And his name—"
+    },
+    {
+      "role": 5,
+      "start": 786.06,
+      "end": 788.46,
+      "text": "Is Marlow."
+    },
+    {
+      "role": 6,
+      "start": 788.46,
+      "end": 790.02,
+      "text": "Indeed!"
+    },
+    {
+      "role": 5,
+      "start": 790.02,
+      "end": 792.45,
+      "text": "The son of Sir Charles Marlow."
+    },
+    {
+      "role": 6,
+      "start": 792.45,
+      "end": 801.62,
+      "text": "As I live, the most intimate friend of Mr. Hastings, my admirer. They are never asunder. I believe you must have seen him when we lived in town."
+    },
+    {
+      "role": 5,
+      "start": 801.62,
+      "end": 803.06,
+      "text": "Never."
+    },
+    {
+      "role": 6,
+      "start": 803.06,
+      "end": 817.41,
+      "text": "He’s a very singular character, I assure you. Among women of reputation and virtue he is the modestest man alive; but his acquaintance give him a very different character among creatures of another stamp: you understand me."
+    },
+    {
+      "role": 5,
+      "start": 817.41,
+      "end": 834.29,
+      "text": "An odd character indeed. I shall never be able to manage him. What shall I do? Pshaw, think no more of him, but trust to occurrences for success. But how goes on your own affair, my dear? has my mother been courting you for my brother Tony as usual?"
+    },
+    {
+      "role": 6,
+      "start": 834.29,
+      "end": 843.84,
+      "text": "I have just come from one of our agreeable tete-a-tetes. She has been saying a hundred tender things, and setting off her pretty monster as the very pink of perfection."
+    },
+    {
+      "role": 5,
+      "start": 843.84,
+      "end": 858.74,
+      "text": "And her partiality is such, that she actually thinks him so. A fortune like yours is no small temptation. Besides, as she has the sole management of it, I’m not surprised to see her unwilling to let it go out of the family."
+    },
+    {
+      "role": 6,
+      "start": 858.74,
+      "end": 870.64,
+      "text": "A fortune like mine, which chiefly consists in jewels, is no such mighty temptation. But at any rate, if my dear Hastings be but constant, I make no doubt to be too hard for her at last."
+    },
+    {
+      "role": 6,
+      "start": 870.64,
+      "end": 877.56,
+      "text": "However, I let her suppose that I am in love with her son; and she never once dreams that my affections are fixed upon another."
+    },
+    {
+      "role": 5,
+      "start": 877.56,
+      "end": 883.31,
+      "text": "My good brother holds out stoutly. I could almost love him for hating you so."
+    },
+    {
+      "role": 6,
+      "start": 883.31,
+      "end": 897.83,
+      "text": "It is a good-natured creature at bottom, and I’m sure would wish to see me married to anybody but himself. But my aunt’s bell rings for our afternoon’s walk round the improvements. Allons! Courage is necessary, as our affairs are critical."
+    },
+    {
+      "role": 5,
+      "start": 897.83,
+      "end": 901.16,
+      "text": "“Would it were bed-time, and all were well.”"
+    },
+    {
+      "role": 0,
+      "start": 901.16,
+      "end": 902.75,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "id": "scandal-5-3",
+  "title": "The Reckoning in the Library",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act V, Scene III",
+  "roles": [
+    "Narrator",
+    "Lady Sneerwell",
+    "Joseph Surface",
+    "Sir Oliver Surface",
+    "Charles Surface",
+    "Sir Peter Teazle",
+    "Lady Teazle",
+    "Rowley",
+    "Maria",
+    "Snake"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Arielle Lipshaw",
+    "mb",
+    "Todd",
+    "DublinGothic",
+    "Algy Pug",
+    "Elizabeth Klett",
+    "Chuck Williamson",
+    "Charlotte Duckett",
+    "Ernst Pattynama"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_5_sheridan_64kb.mp3",
+  "sourceRange": "00:22:54.35–00:37:03.13, 00:37:04.59–00:37:13.53, 00:37:03.13–00:37:04.59, 00:37:13.53–00:40:24.67",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 1050.32,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.68,
+      "text": "The Library."
+    },
+    {
+      "role": 0,
+      "start": 4.68,
+      "end": 7.74,
+      "text": "Surface and Lady Sneerwell."
+    },
+    {
+      "role": 1,
+      "start": 7.74,
+      "end": 17.69,
+      "text": "Impossible! will not Sir Peter immediately be reconciled to CHARLES? and of consequence no longer oppose his union with MARIA? the thought is Distraction to me!"
+    },
+    {
+      "role": 2,
+      "start": 17.69,
+      "end": 19.97,
+      "text": "Can Passion—furnish a Remedy?"
+    },
+    {
+      "role": 1,
+      "start": 19.97,
+      "end": 25.97,
+      "text": "No—nor cunning either. O I was a Fool, an Ideot—to league with such a Blunderer!"
+    },
+    {
+      "role": 2,
+      "start": 25.97,
+      "end": 32.78,
+      "text": "Surely Lady Sneerwell I am the greatest Sufferer—yet you see I bear the accident with Calmness."
+    },
+    {
+      "role": 1,
+      "start": 32.78,
+      "end": 47.66,
+      "text": "Because the Disappointment hasn't reached your HEART—your interest only attached you to Maria—had you felt for her—what I have for that ungrateful Libertine—neither your Temper nor Hypocrisy could prevent your showing the sharpness of your Vexation."
+    },
+    {
+      "role": 2,
+      "start": 47.66,
+      "end": 51.39,
+      "text": "But why should your Reproaches fall on me for this Disappointment?"
+    },
+    {
+      "role": 1,
+      "start": 51.39,
+      "end": 66.28,
+      "text": "Are not you the cause of it? what had you to bate in your Pursuit of Maria to pervert Lady Teazle by the way.—had you not a sufficient field for your Roguery in blinding Sir Peter and supplanting your Brother—I hate such an avarice of crimes—'tis an unfair monopoly and never prospers."
+    },
+    {
+      "role": 2,
+      "start": 66.28,
+      "end": 76.32,
+      "text": "Well I admit I have been to blame—I confess I deviated from the direct Road of wrong but I don't think we're so totally defeated neither."
+    },
+    {
+      "role": 1,
+      "start": 76.32,
+      "end": 77.17,
+      "text": "No!"
+    },
+    {
+      "role": 2,
+      "start": 77.17,
+      "end": 80.39,
+      "text": "You tell me you have made a trial of Snake since we met—and that you still believe him faithful to us—"
+    },
+    {
+      "role": 1,
+      "start": 80.39,
+      "end": 81.74,
+      "text": "I do believe so."
+    },
+    {
+      "role": 2,
+      "start": 81.74,
+      "end": 94.57,
+      "text": "And that he has undertaken should it be necessary—to swear and prove that Charles is at this Time contracted by vows and Honour to your Ladyship—which some of his former letters to you will serve to support—"
+    },
+    {
+      "role": 1,
+      "start": 94.57,
+      "end": 96.85,
+      "text": "This, indeed, might have assisted—"
+    },
+    {
+      "role": 2,
+      "start": 96.85,
+      "end": 108.06,
+      "text": "Come—come it is not too late yet—but hark! this is probably my Unkle Sir Oliver—retire to that Room—we'll consult further when He's gone.—"
+    },
+    {
+      "role": 1,
+      "start": 108.06,
+      "end": 109.89,
+      "text": "Well but if HE should find you out to—"
+    },
+    {
+      "role": 2,
+      "start": 109.89,
+      "end": 119.53,
+      "text": "O I have no fear of that—Sir Peter will hold his tongue for his own credit sake—and you may depend on't I shall soon Discover Sir Oliver's weak side!—"
+    },
+    {
+      "role": 1,
+      "start": 119.53,
+      "end": 125.24,
+      "text": "I have no diffidence of your abilities—only be constant to one roguery at a time—"
+    },
+    {
+      "role": 0,
+      "start": 125.24,
+      "end": 127.03,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 127.03,
+      "end": 142.85,
+      "text": "I will—I will—So 'tis confounded hard after such bad Fortune, to be baited by one's confederate in evil—well at all events my character is so much better than Charles's, that I certainly—"
+    },
+    {
+      "role": 2,
+      "start": 142.85,
+      "end": 154.68,
+      "text": "hey—what!—this is not Sir Oliver—but old Stanley again!—Plague on't that He should return to teaze me just now—I shall have Sir Oliver come and find him here—and—"
+    },
+    {
+      "role": 0,
+      "start": 154.68,
+      "end": 156.91,
+      "text": "Enter Sir Oliver."
+    },
+    {
+      "role": 2,
+      "start": 156.91,
+      "end": 163.35,
+      "text": "Gad's life, Mr. Stanley—why have you come back to plague me at this time? you must not stay now upon my word!"
+    },
+    {
+      "role": 3,
+      "start": 163.35,
+      "end": 170.41,
+      "text": "Sir—I hear your Unkle Oliver is expected here—and tho' He has been so penurious to you, I'll try what He'll do for me—"
+    },
+    {
+      "role": 2,
+      "start": 170.41,
+      "end": 178.03,
+      "text": "Sir! 'tis impossible for you to stay now—so I must beg—come any other time and I promise you you shall be assisted."
+    },
+    {
+      "role": 3,
+      "start": 178.03,
+      "end": 181.27,
+      "text": "No—Sir Oliver and I must be acquainted—"
+    },
+    {
+      "role": 2,
+      "start": 181.27,
+      "end": 185.8,
+      "text": "Zounds Sir then I insist on your quitting the—Room directly—"
+    },
+    {
+      "role": 3,
+      "start": 185.8,
+      "end": 186.96,
+      "text": "Nay Sir—"
+    },
+    {
+      "role": 2,
+      "start": 186.96,
+      "end": 196.33,
+      "text": "Sir—I insist on't—here William show this Gentleman out. Since you compel me Sir—not one moment—this is such insolence."
+    },
+    {
+      "role": 0,
+      "start": 196.33,
+      "end": 198.05,
+      "text": "Going to push him out."
+    },
+    {
+      "role": 0,
+      "start": 198.05,
+      "end": 200.13,
+      "text": "Enter Charles."
+    },
+    {
+      "role": 4,
+      "start": 200.13,
+      "end": 211.74,
+      "text": "Heyday! what's the matter now?—what the Devil have you got hold of my little Broker here! Zounds—Brother, don't hurt little Premium. What's the matter—my little Fellow?"
+    },
+    {
+      "role": 2,
+      "start": 211.74,
+      "end": 214.41,
+      "text": "So! He has been with you, too, has He—"
+    },
+    {
+      "role": 4,
+      "start": 214.41,
+      "end": 223.64,
+      "text": "To be sure He has! Why, 'tis as honest a little—But sure Joseph you have not been borrowing money too have you?"
+    },
+    {
+      "role": 2,
+      "start": 223.64,
+      "end": 228.84,
+      "text": "Borrowing—no!—But, Brother—you know sure we expect Sir Oliver every—"
+    },
+    {
+      "role": 4,
+      "start": 228.84,
+      "end": 234.18,
+      "text": "O Gad, that's true—Noll mustn't find the little Broker here to be sure—"
+    },
+    {
+      "role": 2,
+      "start": 234.18,
+      "end": 236.51,
+      "text": "Yet Mr. Stanley insists—"
+    },
+    {
+      "role": 4,
+      "start": 236.51,
+      "end": 239.12,
+      "text": "Stanley—why his name's Premium—"
+    },
+    {
+      "role": 2,
+      "start": 239.12,
+      "end": 240.39,
+      "text": "No no Stanley."
+    },
+    {
+      "role": 4,
+      "start": 240.39,
+      "end": 241.7,
+      "text": "No, no—Premium."
+    },
+    {
+      "role": 2,
+      "start": 241.7,
+      "end": 243.47,
+      "text": "Well no matter which—but—"
+    },
+    {
+      "role": 4,
+      "start": 243.47,
+      "end": 254.54,
+      "text": "Aye aye Stanley or Premium, 'tis the same thing as you say—for I suppose He goes by half a hundred Names, besides A. B's at the Coffee-House."
+    },
+    {
+      "role": 0,
+      "start": 254.54,
+      "end": 255.02,
+      "text": "Knock."
+    },
+    {
+      "role": 2,
+      "start": 255.02,
+      "end": 259.84,
+      "text": "'Sdeath—here's Sir Oliver at the Door—Now I beg—Mr. Stanley—"
+    },
+    {
+      "role": 4,
+      "start": 259.84,
+      "end": 262.82,
+      "text": "Aye aye and I beg Mr. Premium—"
+    },
+    {
+      "role": 3,
+      "start": 262.82,
+      "end": 263.91,
+      "text": "Gentlemen—"
+    },
+    {
+      "role": 2,
+      "start": 263.91,
+      "end": 266.2,
+      "text": "Sir, by Heaven you shall go—"
+    },
+    {
+      "role": 4,
+      "start": 266.2,
+      "end": 268.04,
+      "text": "Aye out with him certainly—"
+    },
+    {
+      "role": 3,
+      "start": 268.04,
+      "end": 269.22,
+      "text": "This violence—"
+    },
+    {
+      "role": 2,
+      "start": 269.22,
+      "end": 271.02,
+      "text": "'Tis your own Fault."
+    },
+    {
+      "role": 4,
+      "start": 271.02,
+      "end": 272.54,
+      "text": "Out with him to be sure."
+    },
+    {
+      "role": 0,
+      "start": 272.54,
+      "end": 275.24,
+      "text": "Both forcing Sir Oliver out."
+    },
+    {
+      "role": 0,
+      "start": 275.24,
+      "end": 279.78,
+      "text": "Enter Sir Peter Teazle, Lady Teazle, Maria, and Rowley."
+    },
+    {
+      "role": 5,
+      "start": 279.78,
+      "end": 289.83,
+      "text": "My old Friend, Sir Oliver!—hey! what in the name of wonder!—Here are dutiful Nephews!—assault their Unkle at his first Visit!"
+    },
+    {
+      "role": 6,
+      "start": 289.83,
+      "end": 293.71,
+      "text": "Indeed Sir Oliver 'twas well we came in to rescue you."
+    },
+    {
+      "role": 7,
+      "start": 293.71,
+      "end": 301.99,
+      "text": "Truly it was—for I perceive Sir Oliver the character of old Stanley was no Protection to you."
+    },
+    {
+      "role": 3,
+      "start": 301.99,
+      "end": 314.95,
+      "text": "Nor of Premium either—the necessities of the former could not extort a shilling from that benevolent Gentleman; and with the other I stood a chance of faring worse than my Ancestors, and being knocked down without being bid for."
+    },
+    {
+      "role": 2,
+      "start": 314.95,
+      "end": 315.85,
+      "text": "Charles!"
+    },
+    {
+      "role": 4,
+      "start": 315.85,
+      "end": 316.76,
+      "text": "Joseph!"
+    },
+    {
+      "role": 2,
+      "start": 316.76,
+      "end": 318.41,
+      "text": "'Tis compleat!"
+    },
+    {
+      "role": 4,
+      "start": 318.41,
+      "end": 319.33,
+      "text": "Very!"
+    },
+    {
+      "role": 3,
+      "start": 319.33,
+      "end": 339.83,
+      "text": "Sir Peter—my Friend and Rowley too—look on that elder Nephew of mine—You know what He has already received from my Bounty and you know also how gladly I would have look'd on half my Fortune as held in trust for him—judge then my Disappointment in discovering him to be destitute of Truth—Charity—and Gratitude—"
+    },
+    {
+      "role": 5,
+      "start": 339.83,
+      "end": 349.24,
+      "text": "Sir Oliver—I should be more surprized at this Declaration, if I had not myself found him to be selfish—treacherous and Hypocritical."
+    },
+    {
+      "role": 6,
+      "start": 349.24,
+      "end": 355.52,
+      "text": "And if the Gentleman pleads not guilty to these pray let him call ME to his Character."
+    },
+    {
+      "role": 5,
+      "start": 355.52,
+      "end": 365.87,
+      "text": "Then I believe we need add no more—if He knows himself He will consider it as the most perfect Punishment that He is known to the world—"
+    },
+    {
+      "role": 4,
+      "start": 365.87,
+      "end": 371.37,
+      "text": "If they talk this way to Honesty—what will they say to ME by and bye!"
+    },
+    {
+      "role": 3,
+      "start": 371.37,
+      "end": 373.93,
+      "text": "As for that Prodigal—his Brother there—"
+    },
+    {
+      "role": 4,
+      "start": 373.93,
+      "end": 380.62,
+      "text": "Aye now comes my Turn—the damn'd Family Pictures will ruin me—"
+    },
+    {
+      "role": 2,
+      "start": 380.62,
+      "end": 384.88,
+      "text": "Sir Oliver—Unkle—will you honour me with a hearing—"
+    },
+    {
+      "role": 4,
+      "start": 384.88,
+      "end": 390.88,
+      "text": "I wish Joseph now would make one of his long speeches and I might recollect myself a little—"
+    },
+    {
+      "role": 3,
+      "start": 390.88,
+      "end": 395.08,
+      "text": "And I suppose you would undertake to vindicate yourself entirely—"
+    },
+    {
+      "role": 2,
+      "start": 395.08,
+      "end": 396.49,
+      "text": "I trust I could—"
+    },
+    {
+      "role": 3,
+      "start": 396.49,
+      "end": 396.49,
+      "text": "Nay—if you desert your Roguery in its Distress and try to be justified—you have even less principle than I thought you had.—"
+    },
+    {
+      "role": 0,
+      "start": 396.49,
+      "end": 396.49,
+      "text": "To Charles Surface."
+    },
+    {
+      "role": 3,
+      "start": 396.49,
+      "end": 400.49,
+      "text": "Well, Sir—and YOU could JUSTIFY yourself too I suppose—"
+    },
+    {
+      "role": 4,
+      "start": 400.49,
+      "end": 402.5,
+      "text": "Not that I know of, Sir Oliver."
+    },
+    {
+      "role": 3,
+      "start": 402.5,
+      "end": 406.52,
+      "text": "What! little Premium has been let too much into the secret I presume."
+    },
+    {
+      "role": 4,
+      "start": 406.52,
+      "end": 412.73,
+      "text": "True—Sir—but they were Family Secrets, and should not be mentioned again you know."
+    },
+    {
+      "role": 7,
+      "start": 412.73,
+      "end": 418.91,
+      "text": "Come Sir Oliver I know you cannot speak of Charles's Follies with anger."
+    },
+    {
+      "role": 3,
+      "start": 418.91,
+      "end": 432.3,
+      "text": "Odd's heart no more I can—nor with gravity either—Sir Peter do you know the Rogue bargain'd with me for all his Ancestors—sold me judges and Generals by the Foot, and Maiden Aunts as cheap as broken China!"
+    },
+    {
+      "role": 4,
+      "start": 432.3,
+      "end": 445.45,
+      "text": "To be sure, Sir Oliver, I did make a little free with the Family Canvas that's the truth on't:—my Ancestors may certainly rise in judgment against me there's no denying it—"
+    },
+    {
+      "role": 4,
+      "start": 445.45,
+      "end": 466.58,
+      "text": "but believe me sincere when I tell you, and upon my soul I would not say so if I was not—that if I do not appear mortified at the exposure of my Follies, it is because I feel at this moment the warmest satisfaction in seeing you, my liberal benefactor."
+    },
+    {
+      "role": 3,
+      "start": 466.58,
+      "end": 473.67,
+      "text": "Charles—I believe you—give me your hand again: the ill-looking little fellow over the Couch has made your Peace."
+    },
+    {
+      "role": 4,
+      "start": 473.67,
+      "end": 477.83,
+      "text": "Then Sir—my Gratitude to the original is still encreased."
+    },
+    {
+      "role": 0,
+      "start": 477.83,
+      "end": 477.83,
+      "text": "Advancing."
+    },
+    {
+      "role": 6,
+      "start": 477.83,
+      "end": 486.22,
+      "text": "Yet I believe, Sir Oliver, here is one whom Charles is still more anxious to be reconciled to."
+    },
+    {
+      "role": 3,
+      "start": 486.22,
+      "end": 493.08,
+      "text": "O I have heard of his Attachment there—and, with the young Lady's Pardon if I construe right that Blush—"
+    },
+    {
+      "role": 5,
+      "start": 493.08,
+      "end": 496.01,
+      "text": "Well—Child—speak your sentiments—you know—we are going to be reconciled to Charles—"
+    },
+    {
+      "role": 8,
+      "start": 496.01,
+      "end": 507.89,
+      "text": "Sir—I have little to say—but that I shall rejoice to hear that He is happy—For me—whatever claim I had to his Affection—I willing resign to one who has a better title."
+    },
+    {
+      "role": 4,
+      "start": 507.89,
+      "end": 509.2,
+      "text": "How Maria!"
+    },
+    {
+      "role": 5,
+      "start": 509.2,
+      "end": 521.07,
+      "text": "Heyday—what's the mystery now? while he appeared an incorrigible Rake, you would give your hand to no one else and now that He's likely to reform I'll warrant You won't have him!"
+    },
+    {
+      "role": 8,
+      "start": 521.07,
+      "end": 523.95,
+      "text": "His own Heart—and Lady Sneerwell know the cause."
+    },
+    {
+      "role": 4,
+      "start": 523.95,
+      "end": 525.34,
+      "text": "Lady Sneerwell!"
+    },
+    {
+      "role": 2,
+      "start": 525.34,
+      "end": 536.11,
+      "text": "Brother it is with great concern—I am obliged to speak on this Point, but my Regard to justice obliges me—and Lady Sneerwell's injuries can no longer—be concealed—"
+    },
+    {
+      "role": 0,
+      "start": 536.11,
+      "end": 537.79,
+      "text": "Goes to the Door."
+    },
+    {
+      "role": 0,
+      "start": 537.79,
+      "end": 539.91,
+      "text": "Enter Lady Sneerwell."
+    },
+    {
+      "role": 5,
+      "start": 539.91,
+      "end": 546.96,
+      "text": "Soh! another French milliner egad! He has one in every Room in the House I suppose—"
+    },
+    {
+      "role": 1,
+      "start": 546.96,
+      "end": 555.15,
+      "text": "Ungrateful Charles! Well may you be surprised and feel for the indelicate situation which your Perfidy has forced me into."
+    },
+    {
+      "role": 4,
+      "start": 555.15,
+      "end": 561.25,
+      "text": "Pray Unkle, is this another Plot of yours? for as I have Life I don't understand it."
+    },
+    {
+      "role": 2,
+      "start": 561.25,
+      "end": 567.13,
+      "text": "I believe Sir there is but the evidence of one Person more necessary to make it extremely clear."
+    },
+    {
+      "role": 5,
+      "start": 567.13,
+      "end": 576.64,
+      "text": "And that Person—I imagine, is Mr. Snake—Rowley—you were perfectly right to bring him with us—and pray let him appear."
+    },
+    {
+      "role": 7,
+      "start": 576.64,
+      "end": 578.46,
+      "text": "Walk in, Mr. Snake—"
+    },
+    {
+      "role": 0,
+      "start": 578.46,
+      "end": 579.75,
+      "text": "Enter Snake."
+    },
+    {
+      "role": 7,
+      "start": 579.75,
+      "end": 593.08,
+      "text": "I thought his Testimony might be wanted—however it happens unluckily that He comes to confront Lady Sneerwell and not to support her—"
+    },
+    {
+      "role": 1,
+      "start": 593.08,
+      "end": 599.7,
+      "text": "A Villain!—Treacherous to me at last! Speak, Fellow, have you too conspired against me?"
+    },
+    {
+      "role": 9,
+      "start": 599.7,
+      "end": 613.81,
+      "text": "I beg your Ladyship—ten thousand Pardons—you paid me extremely Liberally for the Lie in question—but I unfortunately have been offer'd double to speak the Truth."
+    },
+    {
+      "role": 1,
+      "start": 613.81,
+      "end": 617.19,
+      "text": "The Torments of Shame and Disappointment on you all!"
+    },
+    {
+      "role": 6,
+      "start": 617.19,
+      "end": 634.24,
+      "text": "Hold—Lady Sneerwell—before you go let me thank you for the trouble you and that Gentleman have taken in writing Letters from me to Charles and answering them yourself—and let me also request you to make my Respects to the Scandalous College—"
+    },
+    {
+      "role": 6,
+      "start": 634.24,
+      "end": 648.97,
+      "text": "of which you are President—and inform them that Lady Teazle, Licentiate, begs leave to return the diploma they granted her—as she leaves off Practice and kills Characters no longer."
+    },
+    {
+      "role": 1,
+      "start": 648.97,
+      "end": 655.55,
+      "text": "Provoking—insolent!—may your Husband live these fifty years!"
+    },
+    {
+      "role": 0,
+      "start": 655.55,
+      "end": 656.58,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 656.58,
+      "end": 659.75,
+      "text": "Oons what a Fury—"
+    },
+    {
+      "role": 6,
+      "start": 659.75,
+      "end": 662.06,
+      "text": "A malicious Creature indeed!"
+    },
+    {
+      "role": 5,
+      "start": 662.06,
+      "end": 664.9,
+      "text": "Hey—not for her last wish?—"
+    },
+    {
+      "role": 6,
+      "start": 664.9,
+      "end": 666.36,
+      "text": "O No—"
+    },
+    {
+      "role": 3,
+      "start": 666.36,
+      "end": 669.07,
+      "text": "Well Sir, and what have you to say now?"
+    },
+    {
+      "role": 2,
+      "start": 669.07,
+      "end": 690.38,
+      "text": "Sir, I am so confounded, to find that Lady Sneerwell could be guilty of suborning Mr. Snake in this manner to impose on us all that I know not what to say—however, lest her Revengeful Spirit should prompt her to injure my Brother I had certainly better follow her directly."
+    },
+    {
+      "role": 0,
+      "start": 690.38,
+      "end": 691.42,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 691.42,
+      "end": 694.1,
+      "text": "Moral to the last drop!"
+    },
+    {
+      "role": 3,
+      "start": 694.1,
+      "end": 700.43,
+      "text": "Aye and marry her Joseph if you can.—Oil and Vinegar egad:—you'll do very well together."
+    },
+    {
+      "role": 7,
+      "start": 700.43,
+      "end": 705.0,
+      "text": "I believe we have no more occasion for Mr. Snake at Present—"
+    },
+    {
+      "role": 9,
+      "start": 705.0,
+      "end": 712.78,
+      "text": "Before I go—I beg Pardon once for all for whatever uneasiness I have been the humble instrument of causing to the Parties present."
+    },
+    {
+      "role": 5,
+      "start": 712.78,
+      "end": 717.31,
+      "text": "Well—well you have made atonement by a good Deed at last—"
+    },
+    {
+      "role": 9,
+      "start": 717.31,
+      "end": 720.77,
+      "text": "But I must Request of the Company that it shall never be known—"
+    },
+    {
+      "role": 5,
+      "start": 720.77,
+      "end": 727.35,
+      "text": "Hey!—what the Plague—are you ashamed of having done a right thing once in your life?"
+    },
+    {
+      "role": 9,
+      "start": 727.35,
+      "end": 741.1,
+      "text": "Ah: Sir—consider I live by the Badness of my Character!—I have nothing but my Infamy to depend on!—and, if it were once known that I had been betray'd into an honest Action, I should lose every Friend I have in the world."
+    },
+    {
+      "role": 3,
+      "start": 741.1,
+      "end": 745.5,
+      "text": "Well—well we'll not traduce you by saying anything to your Praise never fear."
+    },
+    {
+      "role": 0,
+      "start": 745.5,
+      "end": 749.15,
+      "text": "Exit Snake."
+    },
+    {
+      "role": 5,
+      "start": 749.15,
+      "end": 749.15,
+      "text": "There's a precious Rogue—Yet that fellow is a Writer and a Critic."
+    },
+    {
+      "role": 6,
+      "start": 749.15,
+      "end": 754.66,
+      "text": "See, Sir Oliver, there needs no persuasion now to reconcile your Nephew and Maria—"
+    },
+    {
+      "role": 3,
+      "start": 754.66,
+      "end": 760.49,
+      "text": "Aye—aye—that's as it should be and egad we'll have the wedding to-morrow morning—"
+    },
+    {
+      "role": 4,
+      "start": 760.49,
+      "end": 762.11,
+      "text": "Thank you, dear Unkle!"
+    },
+    {
+      "role": 5,
+      "start": 762.11,
+      "end": 766.55,
+      "text": "What! you rogue don't you ask the Girl's consent first—"
+    },
+    {
+      "role": 4,
+      "start": 766.55,
+      "end": 772.72,
+      "text": "Oh, I have done that a long time—above a minute ago—and She has look'd yes—"
+    },
+    {
+      "role": 8,
+      "start": 772.72,
+      "end": 777.54,
+      "text": "For Shame—Charles—I protest Sir Peter, there has not been a word—"
+    },
+    {
+      "role": 3,
+      "start": 777.54,
+      "end": 782.21,
+      "text": "Well then the fewer the Better—may your love for each other never know—abatement."
+    },
+    {
+      "role": 5,
+      "start": 782.21,
+      "end": 788.81,
+      "text": "And may you live as happily together as Lady Teazle and I—intend to do—"
+    },
+    {
+      "role": 4,
+      "start": 788.81,
+      "end": 795.84,
+      "text": "Rowley my old Friend—I am sure you congratulate me and I suspect too that I owe you much."
+    },
+    {
+      "role": 3,
+      "start": 795.84,
+      "end": 798.17,
+      "text": "You do, indeed, Charles—"
+    },
+    {
+      "role": 7,
+      "start": 798.17,
+      "end": 810.5,
+      "text": "If my Efforts to serve you had not succeeded you would have been in my debt for the attempt—but deserve to be happy—and you over-repay me."
+    },
+    {
+      "role": 5,
+      "start": 810.5,
+      "end": 814.43,
+      "text": "Aye honest Rowley always said you would reform."
+    },
+    {
+      "role": 4,
+      "start": 814.43,
+      "end": 832.05,
+      "text": "Why as to reforming Sir Peter I'll make no promises—and that I take to be a proof that I intend to set about it—But here shall be my Monitor—my gentle Guide.—ah! can I leave the Virtuous path those Eyes illumine?"
+    },
+    {
+      "role": 4,
+      "start": 832.05,
+      "end": 857.72,
+      "text": "Tho' thou, dear Maid, should'st waive thy Beauty's Sway,—Thou still must Rule—because I will obey: An humbled fugitive from Folly View, No sanctuary near but Love and YOU: You can indeed each anxious Fear remove, For even Scandal dies if you approve."
+    },
+    {
+      "role": 0,
+      "start": 857.72,
+      "end": 859.18,
+      "text": "To the audience."
+    },
+    {
+      "role": 0,
+      "start": 859.18,
+      "end": 863.06,
+      "text": "Epilogue by George Colman, spoken by Lady Teazle."
+    },
+    {
+      "role": 6,
+      "start": 863.06,
+      "end": 880.74,
+      "text": "I, who was late so volatile and gay, Like a trade-wind must now blow all one way, Bend all my cares, my studies, and my vows, To one dull rusty weathercock—my spouse!"
+    },
+    {
+      "role": 6,
+      "start": 880.74,
+      "end": 904.2,
+      "text": "So wills our virtuous bard—the motley Bayes Of crying epilogues and laughing plays! Old bachelors, who marry smart young wives, Learn from our play to regulate your lives: Each bring his dear to town, all faults upon her—London will prove the very source of honour."
+    },
+    {
+      "role": 6,
+      "start": 904.2,
+      "end": 921.2,
+      "text": "Plunged fairly in, like a cold bath it serves, When principles relax, to brace the nerves: Such is my case; and yet I must deplore That the gay dream of dissipation's o'er. And say, ye fair!"
+    },
+    {
+      "role": 6,
+      "start": 921.2,
+      "end": 937.56,
+      "text": "was ever lively wife, Born with a genius for the highest life, Like me untimely blasted in her bloom, Like me condemn'd to such a dismal doom? Save money—when I just knew how to waste it!"
+    },
+    {
+      "role": 6,
+      "start": 937.56,
+      "end": 955.53,
+      "text": "Leave London—just as I began to taste it! Must I then watch the early crowing cock, The melancholy ticking of a clock; In a lone rustic hall for ever pounded, With dogs, cats, rats, and squalling brats surrounded?"
+    },
+    {
+      "role": 6,
+      "start": 955.53,
+      "end": 969.37,
+      "text": "With humble curate can I now retire, (While good Sir Peter boozes with the squire,) And at backgammon mortify my soul, That pants for loo, or flutters at a vole? Seven's the main!"
+    },
+    {
+      "role": 6,
+      "start": 969.37,
+      "end": 989.8,
+      "text": "Dear sound that must expire, Lost at hot cockles round a Christmas fire; The transient hour of fashion too soon spent, Farewell the tranquil mind, farewell content! Farewell the plumed head, the cushion'd tete, That takes the cushion from its proper seat!"
+    },
+    {
+      "role": 6,
+      "start": 989.8,
+      "end": 1010.05,
+      "text": "That spirit-stirring drum!—card drums I mean, Spadille—odd trick—pam—basto—king and queen! And you, ye knockers, that, with brazen throat, The welcome visitors' approach denote; Farewell all quality of high renown, Pride, pomp, and circumstance of glorious town!"
+    },
+    {
+      "role": 6,
+      "start": 1010.05,
+      "end": 1026.43,
+      "text": "Farewell! your revels I partake no more, And Lady Teazle's occupation's o'er! All this I told our bard; he smiled, and said 'twas clear, I ought to play deep tragedy next year."
+    },
+    {
+      "role": 6,
+      "start": 1026.43,
+      "end": 1050.32,
+      "text": "Meanwhile he drew wise morals from his play, And in these solemn periods stalk'd away:—\"Bless'd were the fair like you; her faults who stopp'd, And closed her follies when the curtain dropp'd! No more in vice or error to engage, Or play the fool at large on life's great stage.\""
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "cyrano-4-8",
+  "title": "The Power of the Letters",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act IV, Scene VIII",
+  "roles": [
+    "Narrator",
+    "Roxane",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "musicalheart1",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_05_rostand_64kb.mp3",
+  "sourceRange": "00:37:01.14–00:41:19.86",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 258.72,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.42,
+      "text": "Roxane, Christian. In the distance cadets coming and going. Carbon and De Guiche give orders."
+    },
+    {
+      "role": 0,
+      "start": 8.42,
+      "end": 9.52,
+      "text": "Running up to Christian."
+    },
+    {
+      "role": 1,
+      "start": 9.52,
+      "end": 11.68,
+      "text": "Ah, Christian, at last!…"
+    },
+    {
+      "role": 0,
+      "start": 11.68,
+      "end": 13.26,
+      "text": "Taking her hands."
+    },
+    {
+      "role": 2,
+      "start": 13.26,
+      "end": 21.05,
+      "text": "Now tell me why—Why, by these fearful paths so perilous—Across these ranks of ribald soldiery, You have come?"
+    },
+    {
+      "role": 1,
+      "start": 21.05,
+      "end": 23.87,
+      "text": "Love, your letters brought me here!"
+    },
+    {
+      "role": 2,
+      "start": 23.87,
+      "end": 24.89,
+      "text": "What say you?"
+    },
+    {
+      "role": 1,
+      "start": 24.89,
+      "end": 37.76,
+      "text": "'Tis your fault if I ran risks! Your letters turned my head! Ah! all this month, How many!—and the last one ever bettered The one that went before!"
+    },
+    {
+      "role": 2,
+      "start": 37.76,
+      "end": 40.82,
+      "text": "What!—for a few Inconsequent love-letters!"
+    },
+    {
+      "role": 1,
+      "start": 40.82,
+      "end": 66.51,
+      "text": "Hold your peace! Ah! you cannot conceive it! Ever since That night, when, in a voice all new to me, Under my window you revealed your soul—Ah! ever since I have adored you! Now Your letters all this whole month long!—meseemed As if I heard that voice so tender, true, Sheltering, close!"
+    },
+    {
+      "role": 1,
+      "start": 66.51,
+      "end": 85.6,
+      "text": "Thy fault, I say! It drew me, The voice o' th' night! Oh! wise Penelope Would ne'er have stayed to broider on her hearthstone, If her Ulysses could have writ such letters! But would have cast away her silken bobbins, And fled to join him, mad for love as Helen!"
+    },
+    {
+      "role": 2,
+      "start": 85.6,
+      "end": 86.42,
+      "text": "But…"
+    },
+    {
+      "role": 1,
+      "start": 86.42,
+      "end": 108.37,
+      "text": "I read, read again—grew faint for love; I was thine utterly. Each separate page Was like a fluttering flower-petal, loosed From your own soul, and wafted thus to mine. Imprinted in each burning word was love Sincere, all-powerful…"
+    },
+    {
+      "role": 2,
+      "start": 108.37,
+      "end": 111.92,
+      "text": "A love sincere! Can that be felt, Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 111.92,
+      "end": 113.78,
+      "text": "Ay, that it can!"
+    },
+    {
+      "role": 2,
+      "start": 113.78,
+      "end": 114.86,
+      "text": "You come…?"
+    },
+    {
+      "role": 1,
+      "start": 114.86,
+      "end": 129.95,
+      "text": "O, Christian, my true lord, I come—(Were I to throw myself, here, at your knees, You would raise me—but 'tis my soul I lay At your feet—you can raise it nevermore!)—I come to crave your pardon."
+    },
+    {
+      "role": 1,
+      "start": 129.95,
+      "end": 140.02,
+      "text": "(Ay, 'tis time To sue for pardon, now that death may come!) For the insult done to you when, frivolous, At first I loved you only for your face!"
+    },
+    {
+      "role": 0,
+      "start": 140.02,
+      "end": 141.24,
+      "text": "Horror-stricken."
+    },
+    {
+      "role": 2,
+      "start": 141.24,
+      "end": 142.08,
+      "text": "Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 142.08,
+      "end": 154.16,
+      "text": "And later, love—less frivolous—Like a bird that spreads its wings, but can not fly—Arrested by your beauty, by your soul Drawn close—I loved for both at once!"
+    },
+    {
+      "role": 2,
+      "start": 154.16,
+      "end": 155.38,
+      "text": "And now?"
+    },
+    {
+      "role": 1,
+      "start": 155.38,
+      "end": 162.6,
+      "text": "Ah! you yourself have triumphed o'er yourself, And now, I love you only for your soul!"
+    },
+    {
+      "role": 0,
+      "start": 162.6,
+      "end": 164.0,
+      "text": "Stepping backward."
+    },
+    {
+      "role": 2,
+      "start": 164.0,
+      "end": 164.94,
+      "text": "Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 164.94,
+      "end": 185.08,
+      "text": "Be happy. To be loved for beauty—A poor disguise that time so soon wears threadbare—Must be to noble souls—to souls aspiring—A torture. Your dear thoughts have now effaced That beauty that so won me at the outset. Now I see clearer—and I no more see it!"
+    },
+    {
+      "role": 2,
+      "start": 185.08,
+      "end": 185.78,
+      "text": "Oh!…"
+    },
+    {
+      "role": 1,
+      "start": 185.78,
+      "end": 187.55,
+      "text": "You are doubtful of such victory?"
+    },
+    {
+      "role": 0,
+      "start": 187.55,
+      "end": 187.55,
+      "text": "Pained."
+    },
+    {
+      "role": 2,
+      "start": 187.55,
+      "end": 188.45,
+      "text": "Roxane!"
+    },
+    {
+      "role": 1,
+      "start": 188.45,
+      "end": 192.22,
+      "text": "I see you cannot yet believe it. Such love…?"
+    },
+    {
+      "role": 2,
+      "start": 192.22,
+      "end": 197.0,
+      "text": "I do not ask such love as that! I would be loved more simply; for…"
+    },
+    {
+      "role": 1,
+      "start": 197.0,
+      "end": 203.96,
+      "text": "For that Which they have all in turns loved in thee?—Shame! Oh! be loved henceforth in a better way!"
+    },
+    {
+      "role": 2,
+      "start": 203.96,
+      "end": 205.81,
+      "text": "No! the first love was best!"
+    },
+    {
+      "role": 1,
+      "start": 205.81,
+      "end": 218.0,
+      "text": "Ah! how you err! 'Tis now that I love best—love well! 'Tis that Which is thy true self, see!—that I adore! Were your brilliance dimmed…"
+    },
+    {
+      "role": 2,
+      "start": 218.0,
+      "end": 218.72,
+      "text": "Hush!"
+    },
+    {
+      "role": 1,
+      "start": 218.72,
+      "end": 222.6,
+      "text": "I should love still! Ay, if your beauty should to-day depart…"
+    },
+    {
+      "role": 2,
+      "start": 222.6,
+      "end": 223.96,
+      "text": "Say not so!"
+    },
+    {
+      "role": 1,
+      "start": 223.96,
+      "end": 225.51,
+      "text": "Ay, I say it!"
+    },
+    {
+      "role": 2,
+      "start": 225.51,
+      "end": 227.04,
+      "text": "Ugly? How?"
+    },
+    {
+      "role": 1,
+      "start": 227.04,
+      "end": 229.58,
+      "text": "Ugly! I swear I'd love you still!"
+    },
+    {
+      "role": 2,
+      "start": 229.58,
+      "end": 230.63,
+      "text": "My God!"
+    },
+    {
+      "role": 1,
+      "start": 230.63,
+      "end": 232.54,
+      "text": "Are you content at last?"
+    },
+    {
+      "role": 0,
+      "start": 232.54,
+      "end": 234.13,
+      "text": "In a choked voice."
+    },
+    {
+      "role": 2,
+      "start": 234.13,
+      "end": 234.8,
+      "text": "Ay!…"
+    },
+    {
+      "role": 1,
+      "start": 234.8,
+      "end": 235.65,
+      "text": "What is wrong?"
+    },
+    {
+      "role": 0,
+      "start": 235.65,
+      "end": 237.35,
+      "text": "Gently pushing her away."
+    },
+    {
+      "role": 2,
+      "start": 237.35,
+      "end": 241.64,
+      "text": "Nothing… I have two words to say:—one second…"
+    },
+    {
+      "role": 1,
+      "start": 241.64,
+      "end": 242.2,
+      "text": "But?…"
+    },
+    {
+      "role": 0,
+      "start": 242.2,
+      "end": 243.69,
+      "text": "Pointing to the cadets."
+    },
+    {
+      "role": 2,
+      "start": 243.69,
+      "end": 252.46,
+      "text": "Those poor fellows, shortly doomed to death,—My love deprives them of the sight of you: Go,—speak to them—smile on them ere they die!"
+    },
+    {
+      "role": 0,
+      "start": 252.46,
+      "end": 254.01,
+      "text": "Deeply affected."
+    },
+    {
+      "role": 1,
+      "start": 254.01,
+      "end": 255.1,
+      "text": "Dear Christian!…"
+    },
+    {
+      "role": 0,
+      "start": 255.1,
+      "end": 258.72,
+      "text": "She goes up to the cadets, who respectfully crowd round her."
+    }
+  ]
+}

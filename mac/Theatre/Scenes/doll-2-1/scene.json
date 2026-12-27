@@ -1,0 +1,3645 @@
+{
+  "id": "doll-2-1",
+  "title": "Christmas Day",
+  "play": "A Doll’s House",
+  "author": "Henrik Ibsen",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Nora",
+    "Nurse",
+    "Mrs Linde",
+    "Torvald",
+    "Maid",
+    "Doctor Rank",
+    "Krogstad"
+  ],
+  "readers": [
+    "Aleithia",
+    "Elizabeth Klett",
+    "Alana Jordan",
+    "Miranda Stinson",
+    "David Muncaster",
+    "Anna Simon",
+    "Andy",
+    "Jordan Schneider"
+  ],
+  "sourceURL": "https://archive.org/download/dolls_house_0812_librivox/dollhouse_02_ibsen_64kb.mp3",
+  "sourceRange": "00:00:21.00–00:44:50.99",
+  "textURL": "https://www.gutenberg.org/ebooks/2542",
+  "duration": 2669.99,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 19.2,
+      "text": "The same scene. The Christmas Tree is in the corner by the piano, stripped of its ornaments and with burnt-down candle-ends on its dishevelled branches. Nora’s cloak and hat are lying on the sofa. She is alone in the room, walking about uneasily. She stops by the sofa and takes up her cloak."
+    },
+    {
+      "role": 0,
+      "start": 19.2,
+      "end": 20.71,
+      "text": "Drops her cloak."
+    },
+    {
+      "role": 1,
+      "start": 20.71,
+      "end": 22.1,
+      "text": "Someone is coming now!"
+    },
+    {
+      "role": 0,
+      "start": 22.1,
+      "end": 24.08,
+      "text": "Goes to the door and listens."
+    },
+    {
+      "role": 1,
+      "start": 24.08,
+      "end": 33.07,
+      "text": "No—it is no one. Of course, no one will come today, Christmas Day—nor tomorrow either. But, perhaps—"
+    },
+    {
+      "role": 0,
+      "start": 33.07,
+      "end": 35.5,
+      "text": "Opens the door and looks out."
+    },
+    {
+      "role": 1,
+      "start": 35.5,
+      "end": 39.34,
+      "text": "No, nothing in the letterbox; it is quite empty."
+    },
+    {
+      "role": 0,
+      "start": 39.34,
+      "end": 40.74,
+      "text": "Comes forward."
+    },
+    {
+      "role": 1,
+      "start": 40.74,
+      "end": 50.07,
+      "text": "What rubbish! of course he can’t be in earnest about it. Such a thing couldn’t happen; it is impossible—I have three little children."
+    },
+    {
+      "role": 0,
+      "start": 50.07,
+      "end": 54.62,
+      "text": "Enter the Nurse from the room on the left, carrying a big cardboard box."
+    },
+    {
+      "role": 2,
+      "start": 54.62,
+      "end": 57.56,
+      "text": "At last I have found the box with the fancy dress."
+    },
+    {
+      "role": 1,
+      "start": 57.56,
+      "end": 59.77,
+      "text": "Thanks; put it on the table."
+    },
+    {
+      "role": 0,
+      "start": 59.77,
+      "end": 60.97,
+      "text": "Doing so."
+    },
+    {
+      "role": 2,
+      "start": 60.97,
+      "end": 63.4,
+      "text": "But it is very much in want of mending."
+    },
+    {
+      "role": 1,
+      "start": 63.4,
+      "end": 66.53,
+      "text": "I should like to tear it into a hundred thousand pieces."
+    },
+    {
+      "role": 2,
+      "start": 66.53,
+      "end": 71.85,
+      "text": "What an idea! It can easily be put in order—just a little patience."
+    },
+    {
+      "role": 1,
+      "start": 71.85,
+      "end": 75.44,
+      "text": "Yes, I will go and get Mrs Linde to come and help me with it."
+    },
+    {
+      "role": 2,
+      "start": 75.44,
+      "end": 81.34,
+      "text": "What, out again? In this horrible weather? You will catch cold, ma’am, and make yourself ill."
+    },
+    {
+      "role": 1,
+      "start": 81.34,
+      "end": 85.72,
+      "text": "Well, worse than that might happen. How are the children?"
+    },
+    {
+      "role": 2,
+      "start": 85.72,
+      "end": 89.03,
+      "text": "The poor little souls are playing with their Christmas presents, but—"
+    },
+    {
+      "role": 1,
+      "start": 89.03,
+      "end": 91.03,
+      "text": "Do they ask much for me?"
+    },
+    {
+      "role": 2,
+      "start": 91.03,
+      "end": 94.78,
+      "text": "You see, they are so accustomed to have their mamma with them."
+    },
+    {
+      "role": 1,
+      "start": 94.78,
+      "end": 100.08,
+      "text": "Yes, but, nurse, I shall not be able to be so much with them now as I was before."
+    },
+    {
+      "role": 2,
+      "start": 100.08,
+      "end": 104.5,
+      "text": "Oh well, young children easily get accustomed to anything."
+    },
+    {
+      "role": 1,
+      "start": 104.5,
+      "end": 110.84,
+      "text": "Do you think so? Do you think they would forget their mother if she went away altogether?"
+    },
+    {
+      "role": 2,
+      "start": 110.84,
+      "end": 113.73,
+      "text": "Good heavens!—went away altogether?"
+    },
+    {
+      "role": 1,
+      "start": 113.73,
+      "end": 121.75,
+      "text": "Nurse, I want you to tell me something I have often wondered about—how could you have the heart to put your own child out among strangers?"
+    },
+    {
+      "role": 2,
+      "start": 121.75,
+      "end": 126.26,
+      "text": "I was obliged to, if I wanted to be little Nora’s nurse."
+    },
+    {
+      "role": 1,
+      "start": 126.26,
+      "end": 129.62,
+      "text": "Yes, but how could you be willing to do it?"
+    },
+    {
+      "role": 2,
+      "start": 129.62,
+      "end": 139.8,
+      "text": "What, when I was going to get such a good place by it? A poor girl who has got into trouble should be glad to. Besides, that wicked man didn’t do a single thing for me."
+    },
+    {
+      "role": 1,
+      "start": 139.8,
+      "end": 142.77,
+      "text": "But I suppose your daughter has quite forgotten you."
+    },
+    {
+      "role": 2,
+      "start": 142.77,
+      "end": 148.47,
+      "text": "No, indeed she hasn’t. She wrote to me when she was confirmed, and when she was married."
+    },
+    {
+      "role": 0,
+      "start": 148.47,
+      "end": 151.07,
+      "text": "Putting her arms round her neck."
+    },
+    {
+      "role": 1,
+      "start": 151.07,
+      "end": 154.99,
+      "text": "Dear old Anne, you were a good mother to me when I was little."
+    },
+    {
+      "role": 2,
+      "start": 154.99,
+      "end": 159.26,
+      "text": "Little Nora, poor dear, had no other mother but me."
+    },
+    {
+      "role": 1,
+      "start": 159.26,
+      "end": 165.81,
+      "text": "And if my little ones had no other mother, I am sure you would—What nonsense I am talking!"
+    },
+    {
+      "role": 0,
+      "start": 165.81,
+      "end": 167.41,
+      "text": "Opens the box."
+    },
+    {
+      "role": 1,
+      "start": 167.41,
+      "end": 173.12,
+      "text": "Go in to them. Now I must—. You will see tomorrow how charming I shall look."
+    },
+    {
+      "role": 2,
+      "start": 173.12,
+      "end": 177.01,
+      "text": "I am sure there will be no one at the ball so charming as you, ma’am."
+    },
+    {
+      "role": 0,
+      "start": 177.01,
+      "end": 180.23,
+      "text": "Goes into the room on the left."
+    },
+    {
+      "role": 0,
+      "start": 180.23,
+      "end": 184.78,
+      "text": "Begins to unpack the box, but soon pushes it away from her."
+    },
+    {
+      "role": 1,
+      "start": 184.78,
+      "end": 196.6,
+      "text": "If only I dared go out. If only no one would come. If only I could be sure nothing would happen here in the meantime. Stuff and nonsense! No one will come."
+    },
+    {
+      "role": 1,
+      "start": 196.6,
+      "end": 211.7,
+      "text": "Only I mustn’t think about it. I will brush my muff. What lovely, lovely gloves! Out of my thoughts, out of my thoughts! One, two, three, four, five, six—"
+    },
+    {
+      "role": 0,
+      "start": 211.7,
+      "end": 213.05,
+      "text": "Screams."
+    },
+    {
+      "role": 1,
+      "start": 213.05,
+      "end": 215.03,
+      "text": "Ah! there is someone coming—."
+    },
+    {
+      "role": 0,
+      "start": 215.03,
+      "end": 219.8,
+      "text": "Makes a movement towards the door, but stands irresolute."
+    },
+    {
+      "role": 0,
+      "start": 219.8,
+      "end": 224.1,
+      "text": "Enter Mrs Linde from the hall, where she has taken off her cloak and hat."
+    },
+    {
+      "role": 1,
+      "start": 224.1,
+      "end": 231.47,
+      "text": "Oh, it’s you, Christine. There is no one else out there, is there? How good of you to come!"
+    },
+    {
+      "role": 3,
+      "start": 231.47,
+      "end": 233.66,
+      "text": "I heard you were up asking for me."
+    },
+    {
+      "role": 1,
+      "start": 233.66,
+      "end": 242.72,
+      "text": "Yes, I was passing by. As a matter of fact, it is something you could help me with. Let us sit down here on the sofa. Look here."
+    },
+    {
+      "role": 1,
+      "start": 242.72,
+      "end": 252.7,
+      "text": "Tomorrow evening there is to be a fancy-dress ball at the Stenborgs’, who live above us; and Torvald wants me to go as a Neapolitan fisher-girl, and dance the Tarantella that I learned at Capri."
+    },
+    {
+      "role": 3,
+      "start": 252.7,
+      "end": 255.93,
+      "text": "I see; you are going to keep up the character."
+    },
+    {
+      "role": 1,
+      "start": 255.93,
+      "end": 265.6,
+      "text": "Yes, Torvald wants me to. Look, here is the dress; Torvald had it made for me there, but now it is all so torn, and I haven’t any idea—"
+    },
+    {
+      "role": 3,
+      "start": 265.6,
+      "end": 273.7,
+      "text": "We will easily put that right. It is only some of the trimming come unsewn here and there. Needle and thread? Now then, that’s all we want."
+    },
+    {
+      "role": 1,
+      "start": 273.7,
+      "end": 276.0,
+      "text": "It is nice of you."
+    },
+    {
+      "role": 0,
+      "start": 276.0,
+      "end": 277.01,
+      "text": "Sewing."
+    },
+    {
+      "role": 3,
+      "start": 277.01,
+      "end": 288.85,
+      "text": "So you are going to be dressed up tomorrow Nora. I will tell you what—I shall come in for a moment and see you in your fine feathers. But I have completely forgotten to thank you for a delightful evening yesterday."
+    },
+    {
+      "role": 0,
+      "start": 288.85,
+      "end": 291.69,
+      "text": "Gets up, and crosses the stage."
+    },
+    {
+      "role": 1,
+      "start": 291.69,
+      "end": 302.3,
+      "text": "Well, I don’t think yesterday was as pleasant as usual. You ought to have come to town a little earlier, Christine. Certainly Torvald does understand how to make a house dainty and attractive."
+    },
+    {
+      "role": 3,
+      "start": 302.3,
+      "end": 311.0,
+      "text": "And so do you, it seems to me; you are not your father’s daughter for nothing. But tell me, is Doctor Rank always as depressed as he was yesterday?"
+    },
+    {
+      "role": 1,
+      "start": 311.0,
+      "end": 329.7,
+      "text": "No; yesterday it was very noticeable. I must tell you that he suffers from a very dangerous disease. He has consumption of the spine, poor creature. His father was a horrible man who committed all sorts of excesses; and that is why his son was sickly from childhood, do you understand?"
+    },
+    {
+      "role": 0,
+      "start": 329.7,
+      "end": 331.41,
+      "text": "Dropping her sewing."
+    },
+    {
+      "role": 3,
+      "start": 331.41,
+      "end": 335.74,
+      "text": "But, my dearest Nora, how do you know anything about such things?"
+    },
+    {
+      "role": 0,
+      "start": 335.74,
+      "end": 337.25,
+      "text": "Walking about."
+    },
+    {
+      "role": 1,
+      "start": 337.25,
+      "end": 346.55,
+      "text": "Pooh! When you have three children, you get visits now and then from—from married women, who know something of medical matters, and they talk about one thing and another."
+    },
+    {
+      "role": 0,
+      "start": 346.55,
+      "end": 350.27,
+      "text": "Goes on sewing. A short silence."
+    },
+    {
+      "role": 3,
+      "start": 350.27,
+      "end": 353.0,
+      "text": "Does Doctor Rank come here everyday?"
+    },
+    {
+      "role": 1,
+      "start": 353.0,
+      "end": 361.56,
+      "text": "Everyday regularly. He is Torvald’s most intimate friend, and a great friend of mine too. He is just like one of the family."
+    },
+    {
+      "role": 3,
+      "start": 361.56,
+      "end": 371.23,
+      "text": "But tell me this—is he perfectly sincere? I mean, isn’t he the kind of man that is very anxious to make himself agreeable?"
+    },
+    {
+      "role": 1,
+      "start": 371.23,
+      "end": 374.28,
+      "text": "Not in the least. What makes you think that?"
+    },
+    {
+      "role": 3,
+      "start": 374.28,
+      "end": 386.78,
+      "text": "When you introduced him to me yesterday, he declared he had often heard my name mentioned in this house; but afterwards I noticed that your husband hadn’t the slightest idea who I was. So how could Doctor Rank—?"
+    },
+    {
+      "role": 1,
+      "start": 386.78,
+      "end": 393.72,
+      "text": "That is quite right, Christine. Torvald is so absurdly fond of me that he wants me absolutely to himself, as he says."
+    },
+    {
+      "role": 1,
+      "start": 393.72,
+      "end": 405.2,
+      "text": "At first he used to seem almost jealous if I mentioned any of the dear folk at home, so naturally I gave up doing so. But I often talk about such things with Doctor Rank, because he likes hearing about them."
+    },
+    {
+      "role": 3,
+      "start": 405.2,
+      "end": 418.97,
+      "text": "Listen to me, Nora. You are still very like a child in many things, and I am older than you in many ways and have a little more experience. Let me tell you this—you ought to make an end of it with Doctor Rank."
+    },
+    {
+      "role": 1,
+      "start": 418.97,
+      "end": 421.26,
+      "text": "What ought I to make an end of?"
+    },
+    {
+      "role": 3,
+      "start": 421.26,
+      "end": 427.74,
+      "text": "Of two things, I think. Yesterday you talked some nonsense about a rich admirer who was to leave you money—"
+    },
+    {
+      "role": 1,
+      "start": 427.74,
+      "end": 432.41,
+      "text": "An admirer who doesn’t exist, unfortunately! But what then?"
+    },
+    {
+      "role": 3,
+      "start": 432.41,
+      "end": 434.79,
+      "text": "Is Doctor Rank a man of means?"
+    },
+    {
+      "role": 1,
+      "start": 434.79,
+      "end": 436.71,
+      "text": "Yes, he is."
+    },
+    {
+      "role": 3,
+      "start": 436.71,
+      "end": 438.88,
+      "text": "And has no one to provide for?"
+    },
+    {
+      "role": 1,
+      "start": 438.88,
+      "end": 441.06,
+      "text": "No, no one; but—"
+    },
+    {
+      "role": 3,
+      "start": 441.06,
+      "end": 442.75,
+      "text": "And comes here everyday?"
+    },
+    {
+      "role": 1,
+      "start": 442.75,
+      "end": 444.37,
+      "text": "Yes, I told you so."
+    },
+    {
+      "role": 3,
+      "start": 444.37,
+      "end": 448.0,
+      "text": "But how can this well-bred man be so tactless?"
+    },
+    {
+      "role": 1,
+      "start": 448.0,
+      "end": 450.11,
+      "text": "I don’t understand you at all."
+    },
+    {
+      "role": 3,
+      "start": 450.11,
+      "end": 456.59,
+      "text": "Don’t prevaricate, Nora. Do you suppose I don’t guess who lent you the two hundred and fifty pounds?"
+    },
+    {
+      "role": 1,
+      "start": 456.59,
+      "end": 466.86,
+      "text": "Are you out of your senses? How can you think of such a thing! A friend of ours, who comes here everyday! Do you realise what a horribly painful position that would be?"
+    },
+    {
+      "role": 3,
+      "start": 466.86,
+      "end": 468.61,
+      "text": "Then it really isn’t he?"
+    },
+    {
+      "role": 1,
+      "start": 468.61,
+      "end": 478.4,
+      "text": "No, certainly not. It would never have entered into my head for a moment. Besides, he had no money to lend then; he came into his money afterwards."
+    },
+    {
+      "role": 3,
+      "start": 478.4,
+      "end": 481.38,
+      "text": "Well, I think that was lucky for you, my dear Nora."
+    },
+    {
+      "role": 1,
+      "start": 481.38,
+      "end": 487.63,
+      "text": "No, it would never have come into my head to ask Doctor Rank. Although I am quite sure that if I had asked him—"
+    },
+    {
+      "role": 3,
+      "start": 487.63,
+      "end": 488.53,
+      "text": "But of course you won’t."
+    },
+    {
+      "role": 1,
+      "start": 488.53,
+      "end": 494.93,
+      "text": "Of course not. I have no reason to think it could possibly be necessary. But I am quite sure that if I told Doctor Rank—"
+    },
+    {
+      "role": 3,
+      "start": 494.93,
+      "end": 497.08,
+      "text": "Behind your husband’s back?"
+    },
+    {
+      "role": 1,
+      "start": 497.08,
+      "end": 504.24,
+      "text": "I must make an end of it with the other one, and that will be behind his back too. I must make an end of it with him."
+    },
+    {
+      "role": 3,
+      "start": 504.24,
+      "end": 506.61,
+      "text": "Yes, that is what I told you yesterday, but—"
+    },
+    {
+      "role": 0,
+      "start": 506.61,
+      "end": 508.03,
+      "text": "Walking up and down."
+    },
+    {
+      "role": 1,
+      "start": 508.03,
+      "end": 511.82,
+      "text": "A man can put a thing like that straight much easier than a woman—"
+    },
+    {
+      "role": 3,
+      "start": 511.82,
+      "end": 513.61,
+      "text": "One’s husband, yes."
+    },
+    {
+      "role": 1,
+      "start": 513.61,
+      "end": 514.75,
+      "text": "Nonsense!"
+    },
+    {
+      "role": 0,
+      "start": 514.75,
+      "end": 516.18,
+      "text": "Standing still."
+    },
+    {
+      "role": 1,
+      "start": 516.18,
+      "end": 519.09,
+      "text": "When you pay off a debt you get your bond back, don’t you?"
+    },
+    {
+      "role": 3,
+      "start": 519.09,
+      "end": 521.25,
+      "text": "Yes, as a matter of course."
+    },
+    {
+      "role": 1,
+      "start": 521.25,
+      "end": 527.5,
+      "text": "And can tear it into a hundred thousand pieces, and burn it up—the nasty dirty paper!"
+    },
+    {
+      "role": 0,
+      "start": 527.5,
+      "end": 531.64,
+      "text": "Looks hard at her, lays down her sewing and gets up slowly."
+    },
+    {
+      "role": 3,
+      "start": 531.64,
+      "end": 534.16,
+      "text": "Nora, you are concealing something from me."
+    },
+    {
+      "role": 1,
+      "start": 534.16,
+      "end": 535.78,
+      "text": "Do I look as if I were?"
+    },
+    {
+      "role": 3,
+      "start": 535.78,
+      "end": 540.75,
+      "text": "Something has happened to you since yesterday morning. Nora, what is it?"
+    },
+    {
+      "role": 0,
+      "start": 540.75,
+      "end": 542.71,
+      "text": "Going nearer to her."
+    },
+    {
+      "role": 1,
+      "start": 542.71,
+      "end": 544.15,
+      "text": "Christine!"
+    },
+    {
+      "role": 0,
+      "start": 544.15,
+      "end": 545.25,
+      "text": "Listens."
+    },
+    {
+      "role": 1,
+      "start": 545.25,
+      "end": 555.56,
+      "text": "Hush! there’s Torvald come home. Do you mind going in to the children for the present? Torvald can’t bear to see dressmaking going on. Let Anne help you."
+    },
+    {
+      "role": 0,
+      "start": 555.56,
+      "end": 558.02,
+      "text": "Gathering some of the things together."
+    },
+    {
+      "role": 3,
+      "start": 558.02,
+      "end": 562.76,
+      "text": "Certainly—but I am not going away from here until we have had it out with one another."
+    },
+    {
+      "role": 0,
+      "start": 562.76,
+      "end": 567.51,
+      "text": "She goes into the room on the left, as Helmer comes in from the hall."
+    },
+    {
+      "role": 0,
+      "start": 567.51,
+      "end": 569.23,
+      "text": "Going up to Helmer."
+    },
+    {
+      "role": 1,
+      "start": 569.23,
+      "end": 571.88,
+      "text": "I have wanted you so much, Torvald dear."
+    },
+    {
+      "role": 4,
+      "start": 571.88,
+      "end": 573.61,
+      "text": "Was that the dressmaker?"
+    },
+    {
+      "role": 1,
+      "start": 573.61,
+      "end": 579.93,
+      "text": "No, it was Christine; she is helping me to put my dress in order. You will see I shall look quite smart."
+    },
+    {
+      "role": 4,
+      "start": 579.93,
+      "end": 582.3,
+      "text": "Wasn’t that a happy thought of mine, now?"
+    },
+    {
+      "role": 1,
+      "start": 582.3,
+      "end": 587.05,
+      "text": "Splendid! But don’t you think it is nice of me, too, to do as you wish?"
+    },
+    {
+      "role": 4,
+      "start": 587.05,
+      "end": 600.75,
+      "text": "Nice?—because you do as your husband wishes? Well, well, you little rogue, I am sure you did not mean it in that way. But I am not going to disturb you; you will want to be trying on your dress, I expect."
+    },
+    {
+      "role": 1,
+      "start": 600.75,
+      "end": 602.99,
+      "text": "I suppose you are going to work."
+    },
+    {
+      "role": 4,
+      "start": 602.99,
+      "end": 603.88,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 603.88,
+      "end": 606.12,
+      "text": "Shows her a bundle of papers."
+    },
+    {
+      "role": 4,
+      "start": 606.12,
+      "end": 609.26,
+      "text": "Look at that. I have just been into the bank."
+    },
+    {
+      "role": 0,
+      "start": 609.26,
+      "end": 611.47,
+      "text": "Turns to go into his room."
+    },
+    {
+      "role": 1,
+      "start": 611.47,
+      "end": 612.83,
+      "text": "Torvald."
+    },
+    {
+      "role": 4,
+      "start": 612.83,
+      "end": 613.76,
+      "text": "Yes."
+    },
+    {
+      "role": 1,
+      "start": 613.76,
+      "end": 618.45,
+      "text": "If your little squirrel were to ask you for something very, very prettily—?"
+    },
+    {
+      "role": 4,
+      "start": 618.45,
+      "end": 619.43,
+      "text": "What then?"
+    },
+    {
+      "role": 1,
+      "start": 619.43,
+      "end": 621.13,
+      "text": "Would you do it?"
+    },
+    {
+      "role": 4,
+      "start": 621.13,
+      "end": 623.96,
+      "text": "I should like to hear what it is, first."
+    },
+    {
+      "role": 1,
+      "start": 623.96,
+      "end": 629.33,
+      "text": "Your squirrel would run about and do all her tricks if you would be nice, and do what she wants."
+    },
+    {
+      "role": 4,
+      "start": 629.33,
+      "end": 630.59,
+      "text": "Speak plainly."
+    },
+    {
+      "role": 1,
+      "start": 630.59,
+      "end": 635.85,
+      "text": "Your skylark would chirp about in every room, with her song rising and falling—"
+    },
+    {
+      "role": 4,
+      "start": 635.85,
+      "end": 638.4,
+      "text": "Well, my skylark does that anyhow."
+    },
+    {
+      "role": 1,
+      "start": 638.4,
+      "end": 642.28,
+      "text": "I would play the fairy and dance for you in the moonlight, Torvald."
+    },
+    {
+      "role": 4,
+      "start": 642.28,
+      "end": 645.85,
+      "text": "Nora—you surely don’t mean that request you made to me this morning?"
+    },
+    {
+      "role": 0,
+      "start": 645.85,
+      "end": 647.62,
+      "text": "Going near him."
+    },
+    {
+      "role": 1,
+      "start": 647.62,
+      "end": 651.15,
+      "text": "Yes, Torvald, I beg you so earnestly—"
+    },
+    {
+      "role": 4,
+      "start": 651.15,
+      "end": 654.06,
+      "text": "Have you really the courage to open up that question again?"
+    },
+    {
+      "role": 1,
+      "start": 654.06,
+      "end": 659.46,
+      "text": "Yes, dear, you must do as I ask; you must let Krogstad keep his post in the bank."
+    },
+    {
+      "role": 4,
+      "start": 659.46,
+      "end": 664.39,
+      "text": "My dear Nora, it is his post that I have arranged Mrs Linde shall have."
+    },
+    {
+      "role": 1,
+      "start": 664.39,
+      "end": 670.76,
+      "text": "Yes, you have been awfully kind about that; but you could just as well dismiss some other clerk instead of Krogstad."
+    },
+    {
+      "role": 4,
+      "start": 670.76,
+      "end": 679.27,
+      "text": "This is simply incredible obstinacy! Because you chose to give him a thoughtless promise that you would speak for him, I am expected to—"
+    },
+    {
+      "role": 1,
+      "start": 679.27,
+      "end": 692.39,
+      "text": "That isn’t the reason, Torvald. It is for your own sake. This fellow writes in the most scurrilous newspapers; you have told me so yourself. He can do you an unspeakable amount of harm. I am frightened to death of him—"
+    },
+    {
+      "role": 4,
+      "start": 692.39,
+      "end": 697.37,
+      "text": "Ah, I understand; it is recollections of the past that scare you."
+    },
+    {
+      "role": 1,
+      "start": 697.37,
+      "end": 698.73,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 4,
+      "start": 698.73,
+      "end": 701.21,
+      "text": "Naturally you are thinking of your father."
+    },
+    {
+      "role": 1,
+      "start": 701.21,
+      "end": 709.85,
+      "text": "Yes—yes, of course. Just recall to your mind what these malicious creatures wrote in the papers about papa, and how horribly they slandered him."
+    },
+    {
+      "role": 1,
+      "start": 709.85,
+      "end": 718.23,
+      "text": "I believe they would have procured his dismissal if the Department had not sent you over to inquire into it, and if you had not been so kindly disposed and helpful to him."
+    },
+    {
+      "role": 4,
+      "start": 718.23,
+      "end": 733.62,
+      "text": "My little Nora, there is an important difference between your father and me. Your father’s reputation as a public official was not above suspicion. Mine is, and I hope it will continue to be so, as long as I hold my office."
+    },
+    {
+      "role": 1,
+      "start": 733.62,
+      "end": 748.73,
+      "text": "You never can tell what mischief these men may contrive. We ought to be so well off, so snug and happy here in our peaceful home, and have no cares—you and I and the children, Torvald! That is why I beg you so earnestly—"
+    },
+    {
+      "role": 4,
+      "start": 748.73,
+      "end": 764.44,
+      "text": "And it is just by interceding for him that you make it impossible for me to keep him. It is already known at the Bank that I mean to dismiss Krogstad. Is it to get about now that the new manager has changed his mind at his wife’s bidding—"
+    },
+    {
+      "role": 1,
+      "start": 764.44,
+      "end": 766.07,
+      "text": "And what if it did?"
+    },
+    {
+      "role": 4,
+      "start": 766.07,
+      "end": 783.07,
+      "text": "Of course!—if only this obstinate little person can get her way! Do you suppose I am going to make myself ridiculous before my whole staff, to let people think that I am a man to be swayed by all sorts of outside influence?"
+    },
+    {
+      "role": 4,
+      "start": 783.07,
+      "end": 794.49,
+      "text": "I should very soon feel the consequences of it, I can tell you! And besides, there is one thing that makes it quite impossible for me to have Krogstad in the Bank as long as I am manager."
+    },
+    {
+      "role": 1,
+      "start": 794.49,
+      "end": 795.91,
+      "text": "Whatever is that?"
+    },
+    {
+      "role": 4,
+      "start": 795.91,
+      "end": 799.87,
+      "text": "His moral failings I might perhaps have overlooked, if necessary—"
+    },
+    {
+      "role": 1,
+      "start": 799.87,
+      "end": 801.65,
+      "text": "Yes, you could—couldn’t you?"
+    },
+    {
+      "role": 4,
+      "start": 801.65,
+      "end": 811.91,
+      "text": "And I hear he is a good worker, too. But I knew him when we were boys. It was one of those rash friendships that so often prove an incubus in afterlife."
+    },
+    {
+      "role": 4,
+      "start": 811.91,
+      "end": 823.11,
+      "text": "I may as well tell you plainly, we were once on very intimate terms with one another. But this tactless fellow lays no restraint on himself when other people are present."
+    },
+    {
+      "role": 4,
+      "start": 823.11,
+      "end": 838.12,
+      "text": "On the contrary, he thinks it gives him the right to adopt a familiar tone with me, and every minute it is “I say, Helmer, old fellow!” and that sort of thing. I assure you it is extremely painful for me. He would make my position in the Bank intolerable."
+    },
+    {
+      "role": 1,
+      "start": 838.12,
+      "end": 840.8,
+      "text": "Torvald, I don’t believe you mean that."
+    },
+    {
+      "role": 4,
+      "start": 840.8,
+      "end": 842.44,
+      "text": "Don’t you? Why not?"
+    },
+    {
+      "role": 1,
+      "start": 842.44,
+      "end": 845.8,
+      "text": "Because it is such a narrow-minded way of looking at things."
+    },
+    {
+      "role": 4,
+      "start": 845.8,
+      "end": 850.6,
+      "text": "What are you saying? Narrow-minded? Do you think I am narrow-minded?"
+    },
+    {
+      "role": 1,
+      "start": 850.6,
+      "end": 855.27,
+      "text": "No, just the opposite, dear—and it is exactly for that reason."
+    },
+    {
+      "role": 4,
+      "start": 855.27,
+      "end": 865.1,
+      "text": "It’s the same thing. You say my point of view is narrow-minded, so I must be so too. Narrow-minded! Very well—I must put an end to this."
+    },
+    {
+      "role": 0,
+      "start": 865.1,
+      "end": 867.46,
+      "text": "Goes to the hall door and calls."
+    },
+    {
+      "role": 4,
+      "start": 867.46,
+      "end": 868.43,
+      "text": "Helen!"
+    },
+    {
+      "role": 1,
+      "start": 868.43,
+      "end": 870.17,
+      "text": "What are you going to do?"
+    },
+    {
+      "role": 0,
+      "start": 870.17,
+      "end": 872.16,
+      "text": "Looking among his papers."
+    },
+    {
+      "role": 4,
+      "start": 872.16,
+      "end": 873.24,
+      "text": "Settle it."
+    },
+    {
+      "role": 0,
+      "start": 873.24,
+      "end": 874.64,
+      "text": "Enter Maid."
+    },
+    {
+      "role": 4,
+      "start": 874.64,
+      "end": 884.3,
+      "text": "Look here; take this letter and go downstairs with it at once. Find a messenger and tell him to deliver it, and be quick. The address is on it, and here is the money."
+    },
+    {
+      "role": 5,
+      "start": 884.3,
+      "end": 885.35,
+      "text": "Very well, sir."
+    },
+    {
+      "role": 0,
+      "start": 885.35,
+      "end": 886.98,
+      "text": "Exit with the letter."
+    },
+    {
+      "role": 0,
+      "start": 886.98,
+      "end": 888.69,
+      "text": "Putting his papers together."
+    },
+    {
+      "role": 4,
+      "start": 888.69,
+      "end": 890.79,
+      "text": "Now then, little Miss Obstinate."
+    },
+    {
+      "role": 0,
+      "start": 890.79,
+      "end": 892.01,
+      "text": "Breathlessly."
+    },
+    {
+      "role": 1,
+      "start": 892.01,
+      "end": 894.31,
+      "text": "Torvald—what was that letter?"
+    },
+    {
+      "role": 4,
+      "start": 894.31,
+      "end": 896.04,
+      "text": "Krogstad’s dismissal."
+    },
+    {
+      "role": 1,
+      "start": 896.04,
+      "end": 911.49,
+      "text": "Call her back, Torvald! There is still time. Oh Torvald, call her back! Do it for my sake—for your own sake—for the children’s sake! Do you hear me, Torvald? Call her back! You don’t know what that letter can bring upon us."
+    },
+    {
+      "role": 4,
+      "start": 911.49,
+      "end": 913.52,
+      "text": "It’s too late."
+    },
+    {
+      "role": 1,
+      "start": 913.52,
+      "end": 916.13,
+      "text": "Yes, it’s too late."
+    },
+    {
+      "role": 4,
+      "start": 916.13,
+      "end": 935.88,
+      "text": "My dear Nora, I can forgive the anxiety you are in, although really it is an insult to me. It is, indeed. Isn’t it an insult to think that I should be afraid of a starving quill-driver’s vengeance? But I forgive you nevertheless, because it is such eloquent witness to your great love for me."
+    },
+    {
+      "role": 0,
+      "start": 935.88,
+      "end": 938.31,
+      "text": "Takes her in his arms."
+    },
+    {
+      "role": 4,
+      "start": 938.31,
+      "end": 952.18,
+      "text": "And that is as it should be, my own darling Nora. Come what will, you may be sure I shall have both courage and strength if they be needed. You will see I am man enough to take everything upon myself."
+    },
+    {
+      "role": 0,
+      "start": 952.18,
+      "end": 954.22,
+      "text": "In a horror-stricken voice."
+    },
+    {
+      "role": 1,
+      "start": 954.22,
+      "end": 956.12,
+      "text": "What do you mean by that?"
+    },
+    {
+      "role": 4,
+      "start": 956.12,
+      "end": 957.38,
+      "text": "Everything, I say—"
+    },
+    {
+      "role": 0,
+      "start": 957.38,
+      "end": 959.05,
+      "text": "Recovering herself."
+    },
+    {
+      "role": 1,
+      "start": 959.05,
+      "end": 960.91,
+      "text": "You will never have to do that."
+    },
+    {
+      "role": 4,
+      "start": 960.91,
+      "end": 966.82,
+      "text": "That’s right. Well, we will share it, Nora, as man and wife should. That is how it shall be."
+    },
+    {
+      "role": 0,
+      "start": 966.82,
+      "end": 968.03,
+      "text": "Caressing her."
+    },
+    {
+      "role": 4,
+      "start": 968.03,
+      "end": 982.01,
+      "text": "Are you content now? There! There!—not these frightened dove’s eyes! The whole thing is only the wildest fancy!—Now, you must go and play through the Tarantella and practise with your tambourine."
+    },
+    {
+      "role": 4,
+      "start": 982.01,
+      "end": 988.89,
+      "text": "I shall go into the inner office and shut the door, and I shall hear nothing; you can make as much noise as you please."
+    },
+    {
+      "role": 0,
+      "start": 988.89,
+      "end": 990.66,
+      "text": "Turns back at the door."
+    },
+    {
+      "role": 4,
+      "start": 990.66,
+      "end": 993.99,
+      "text": "And when Rank comes, tell him where he will find me."
+    },
+    {
+      "role": 0,
+      "start": 993.99,
+      "end": 999.11,
+      "text": "Nods to her, takes his papers and goes into his room, and shuts the door after him."
+    },
+    {
+      "role": 0,
+      "start": 999.11,
+      "end": 1004.05,
+      "text": "Bewildered with anxiety, stands as if rooted to the spot, and whispers."
+    },
+    {
+      "role": 1,
+      "start": 1004.05,
+      "end": 1021.1,
+      "text": "He was capable of doing it. He will do it. He will do it in spite of everything.—No, not that! Never, never! Anything rather than that! Oh, for some help, some way out of it!"
+    },
+    {
+      "role": 0,
+      "start": 1021.1,
+      "end": 1022.7,
+      "text": "The door-bell rings."
+    },
+    {
+      "role": 1,
+      "start": 1022.7,
+      "end": 1028.05,
+      "text": "Doctor Rank! Anything rather than that—anything, whatever it is!"
+    },
+    {
+      "role": 0,
+      "start": 1028.05,
+      "end": 1040.49,
+      "text": "She puts her hands over her face, pulls herself together, goes to the door and opens it. Rank is standing without, hanging up his coat. During the following dialogue it begins to grow dark."
+    },
+    {
+      "role": 1,
+      "start": 1040.49,
+      "end": 1047.18,
+      "text": "Good day, Doctor Rank. I knew your ring. But you mustn’t go in to Torvald now; I think he is busy with something."
+    },
+    {
+      "role": 6,
+      "start": 1047.18,
+      "end": 1048.32,
+      "text": "And you?"
+    },
+    {
+      "role": 0,
+      "start": 1048.32,
+      "end": 1050.97,
+      "text": "Brings him in and shuts the door after him."
+    },
+    {
+      "role": 1,
+      "start": 1050.97,
+      "end": 1054.05,
+      "text": "Oh, you know very well I always have time for you."
+    },
+    {
+      "role": 6,
+      "start": 1054.05,
+      "end": 1059.05,
+      "text": "Thank you. I shall make use of as much of it as I can."
+    },
+    {
+      "role": 1,
+      "start": 1059.05,
+      "end": 1062.55,
+      "text": "What do you mean by that? As much of it as you can?"
+    },
+    {
+      "role": 6,
+      "start": 1062.55,
+      "end": 1064.85,
+      "text": "Well, does that alarm you?"
+    },
+    {
+      "role": 1,
+      "start": 1064.85,
+      "end": 1069.11,
+      "text": "It was such a strange way of putting it. Is anything likely to happen?"
+    },
+    {
+      "role": 6,
+      "start": 1069.11,
+      "end": 1077.02,
+      "text": "Nothing but what I have long been prepared for. But I certainly didn’t expect it to happen so soon."
+    },
+    {
+      "role": 0,
+      "start": 1077.02,
+      "end": 1078.76,
+      "text": "Gripping him by the arm."
+    },
+    {
+      "role": 1,
+      "start": 1078.76,
+      "end": 1082.26,
+      "text": "What have you found out? Doctor Rank, you must tell me."
+    },
+    {
+      "role": 0,
+      "start": 1082.26,
+      "end": 1084.29,
+      "text": "Sitting down by the stove."
+    },
+    {
+      "role": 6,
+      "start": 1084.29,
+      "end": 1087.89,
+      "text": "It is all up with me. And it can’t be helped."
+    },
+    {
+      "role": 0,
+      "start": 1087.89,
+      "end": 1089.67,
+      "text": "With a sigh of relief."
+    },
+    {
+      "role": 1,
+      "start": 1089.67,
+      "end": 1091.36,
+      "text": "Is it about yourself?"
+    },
+    {
+      "role": 6,
+      "start": 1091.36,
+      "end": 1108.08,
+      "text": "Who else? It is no use lying to one’s self. I am the most wretched of all my patients, Mrs Helmer. Lately I have been taking stock of my internal economy. Bankrupt! Probably within a month I shall lie rotting in the churchyard."
+    },
+    {
+      "role": 1,
+      "start": 1108.08,
+      "end": 1110.45,
+      "text": "What an ugly thing to say!"
+    },
+    {
+      "role": 6,
+      "start": 1110.45,
+      "end": 1122.73,
+      "text": "The thing itself is cursedly ugly, and the worst of it is that I shall have to face so much more that is ugly before that. I shall only make one more examination of myself;"
+    },
+    {
+      "role": 6,
+      "start": 1122.73,
+      "end": 1140.78,
+      "text": "when I have done that, I shall know pretty certainly when it will be that the horrors of dissolution will begin. There is something I want to tell you. Helmer’s refined nature gives him an unconquerable disgust at everything that is ugly; I won’t have him in my sick-room."
+    },
+    {
+      "role": 1,
+      "start": 1140.78,
+      "end": 1142.48,
+      "text": "Oh, but, Doctor Rank—"
+    },
+    {
+      "role": 6,
+      "start": 1142.48,
+      "end": 1159.78,
+      "text": "I won’t have him there. Not on any account. I bar my door to him. As soon as I am quite certain that the worst has come, I shall send you my card with a black cross on it, and then you will know that the loathsome end has begun."
+    },
+    {
+      "role": 1,
+      "start": 1159.78,
+      "end": 1165.16,
+      "text": "You are quite absurd today. And I wanted you so much to be in a really good humour."
+    },
+    {
+      "role": 6,
+      "start": 1165.16,
+      "end": 1180.95,
+      "text": "With death stalking beside me?—To have to pay this penalty for another man’s sin? Is there any justice in that? And in every single family, in one way or another, some such inexorable retribution is being exacted—"
+    },
+    {
+      "role": 0,
+      "start": 1180.95,
+      "end": 1183.57,
+      "text": "Putting her hands over her ears."
+    },
+    {
+      "role": 1,
+      "start": 1183.57,
+      "end": 1187.59,
+      "text": "Rubbish! Do talk of something cheerful."
+    },
+    {
+      "role": 6,
+      "start": 1187.59,
+      "end": 1198.87,
+      "text": "Oh, it’s a mere laughing matter, the whole thing. My poor innocent spine has to suffer for my father’s youthful amusements."
+    },
+    {
+      "role": 0,
+      "start": 1198.87,
+      "end": 1201.16,
+      "text": "Sitting at the table on the left."
+    },
+    {
+      "role": 1,
+      "start": 1201.16,
+      "end": 1206.55,
+      "text": "I suppose you mean that he was too partial to asparagus and pate de foie gras, don’t you?"
+    },
+    {
+      "role": 6,
+      "start": 1206.55,
+      "end": 1209.63,
+      "text": "Yes, and to truffles."
+    },
+    {
+      "role": 1,
+      "start": 1209.63,
+      "end": 1213.91,
+      "text": "Truffles, yes. And oysters too, I suppose?"
+    },
+    {
+      "role": 6,
+      "start": 1213.91,
+      "end": 1216.65,
+      "text": "Oysters, of course, that goes without saying."
+    },
+    {
+      "role": 1,
+      "start": 1216.65,
+      "end": 1223.82,
+      "text": "And heaps of port and champagne. It is sad that all these nice things should take their revenge on our bones."
+    },
+    {
+      "role": 6,
+      "start": 1223.82,
+      "end": 1231.62,
+      "text": "Especially that they should revenge themselves on the unlucky bones of those who have not had the satisfaction of enjoying them."
+    },
+    {
+      "role": 1,
+      "start": 1231.62,
+      "end": 1234.75,
+      "text": "Yes, that’s the saddest part of it all."
+    },
+    {
+      "role": 0,
+      "start": 1234.75,
+      "end": 1236.53,
+      "text": "With a searching look at her."
+    },
+    {
+      "role": 6,
+      "start": 1236.53,
+      "end": 1237.89,
+      "text": "Hm!—"
+    },
+    {
+      "role": 0,
+      "start": 1237.89,
+      "end": 1239.89,
+      "text": "After a short pause."
+    },
+    {
+      "role": 1,
+      "start": 1239.89,
+      "end": 1241.15,
+      "text": "Why did you smile?"
+    },
+    {
+      "role": 6,
+      "start": 1241.15,
+      "end": 1243.07,
+      "text": "No, it was you that laughed."
+    },
+    {
+      "role": 1,
+      "start": 1243.07,
+      "end": 1246.57,
+      "text": "No, it was you that smiled, Doctor Rank!"
+    },
+    {
+      "role": 0,
+      "start": 1246.57,
+      "end": 1247.92,
+      "text": "Rising."
+    },
+    {
+      "role": 6,
+      "start": 1247.92,
+      "end": 1250.49,
+      "text": "You are a greater rascal than I thought."
+    },
+    {
+      "role": 1,
+      "start": 1250.49,
+      "end": 1252.51,
+      "text": "I am in a silly mood today."
+    },
+    {
+      "role": 6,
+      "start": 1252.51,
+      "end": 1254.03,
+      "text": "So it seems."
+    },
+    {
+      "role": 0,
+      "start": 1254.03,
+      "end": 1256.22,
+      "text": "Putting her hands on his shoulders."
+    },
+    {
+      "role": 1,
+      "start": 1256.22,
+      "end": 1261.84,
+      "text": "Dear, dear Doctor Rank, death mustn’t take you away from Torvald and me."
+    },
+    {
+      "role": 6,
+      "start": 1261.84,
+      "end": 1268.92,
+      "text": "It is a loss you would easily recover from. Those who are gone are soon forgotten."
+    },
+    {
+      "role": 0,
+      "start": 1268.92,
+      "end": 1271.0,
+      "text": "Looking at him anxiously."
+    },
+    {
+      "role": 1,
+      "start": 1271.0,
+      "end": 1272.5,
+      "text": "Do you believe that?"
+    },
+    {
+      "role": 6,
+      "start": 1272.5,
+      "end": 1274.87,
+      "text": "People form new ties, and then—"
+    },
+    {
+      "role": 1,
+      "start": 1274.87,
+      "end": 1276.59,
+      "text": "Who will form new ties?"
+    },
+    {
+      "role": 6,
+      "start": 1276.59,
+      "end": 1285.89,
+      "text": "Both you and Helmer, when I am gone. You yourself are already on the high road to it, I think. What did that Mrs Linde want here last night?"
+    },
+    {
+      "role": 1,
+      "start": 1285.89,
+      "end": 1289.52,
+      "text": "Oho!—you don’t mean to say you are jealous of poor Christine?"
+    },
+    {
+      "role": 6,
+      "start": 1289.52,
+      "end": 1297.97,
+      "text": "Yes, I am. She will be my successor in this house. When I am done for, this woman will—"
+    },
+    {
+      "role": 1,
+      "start": 1297.97,
+      "end": 1301.3,
+      "text": "Hush! don’t speak so loud. She is in that room."
+    },
+    {
+      "role": 6,
+      "start": 1301.3,
+      "end": 1303.6,
+      "text": "Today again. There, you see."
+    },
+    {
+      "role": 1,
+      "start": 1303.6,
+      "end": 1309.38,
+      "text": "She has only come to sew my dress for me. Bless my soul, how unreasonable you are!"
+    },
+    {
+      "role": 0,
+      "start": 1309.38,
+      "end": 1311.24,
+      "text": "Sits down on the sofa."
+    },
+    {
+      "role": 1,
+      "start": 1311.24,
+      "end": 1320.46,
+      "text": "Be nice now, Doctor Rank, and tomorrow you will see how beautifully I shall dance, and you can imagine I am doing it all for you—and for Torvald too, of course."
+    },
+    {
+      "role": 0,
+      "start": 1320.46,
+      "end": 1323.47,
+      "text": "Takes various things out of the box."
+    },
+    {
+      "role": 1,
+      "start": 1323.47,
+      "end": 1327.21,
+      "text": "Doctor Rank, come and sit down here, and I will show you something."
+    },
+    {
+      "role": 0,
+      "start": 1327.21,
+      "end": 1328.65,
+      "text": "Sitting down."
+    },
+    {
+      "role": 6,
+      "start": 1328.65,
+      "end": 1329.99,
+      "text": "What is it?"
+    },
+    {
+      "role": 1,
+      "start": 1329.99,
+      "end": 1331.89,
+      "text": "Just look at those!"
+    },
+    {
+      "role": 6,
+      "start": 1331.89,
+      "end": 1333.82,
+      "text": "Silk stockings."
+    },
+    {
+      "role": 1,
+      "start": 1333.82,
+      "end": 1346.69,
+      "text": "Flesh-coloured. Aren’t they lovely? It is so dark here now, but tomorrow—. No, no, no! you must only look at the feet. Oh well, you may have leave to look at the legs too."
+    },
+    {
+      "role": 6,
+      "start": 1346.69,
+      "end": 1348.15,
+      "text": "Hm!—"
+    },
+    {
+      "role": 1,
+      "start": 1348.15,
+      "end": 1352.02,
+      "text": "Why are you looking so critical? Don’t you think they will fit me?"
+    },
+    {
+      "role": 6,
+      "start": 1352.02,
+      "end": 1355.14,
+      "text": "I have no means of forming an opinion about that."
+    },
+    {
+      "role": 0,
+      "start": 1355.14,
+      "end": 1356.95,
+      "text": "Looks at him for a moment."
+    },
+    {
+      "role": 1,
+      "start": 1356.95,
+      "end": 1358.37,
+      "text": "For shame!"
+    },
+    {
+      "role": 0,
+      "start": 1358.37,
+      "end": 1360.93,
+      "text": "Hits him lightly on the ear with the stockings."
+    },
+    {
+      "role": 1,
+      "start": 1360.93,
+      "end": 1362.82,
+      "text": "That’s to punish you."
+    },
+    {
+      "role": 0,
+      "start": 1362.82,
+      "end": 1364.79,
+      "text": "Folds them up again."
+    },
+    {
+      "role": 6,
+      "start": 1364.79,
+      "end": 1368.97,
+      "text": "And what other nice things am I to be allowed to see?"
+    },
+    {
+      "role": 1,
+      "start": 1368.97,
+      "end": 1372.22,
+      "text": "Not a single thing more, for being so naughty."
+    },
+    {
+      "role": 0,
+      "start": 1372.22,
+      "end": 1375.97,
+      "text": "She looks among the things, humming to herself."
+    },
+    {
+      "role": 0,
+      "start": 1375.97,
+      "end": 1377.87,
+      "text": "After a short silence."
+    },
+    {
+      "role": 6,
+      "start": 1377.87,
+      "end": 1387.24,
+      "text": "When I am sitting here, talking to you as intimately as this, I cannot imagine for a moment what would have become of me if I had never come into this house."
+    },
+    {
+      "role": 0,
+      "start": 1387.24,
+      "end": 1388.58,
+      "text": "Smiling."
+    },
+    {
+      "role": 1,
+      "start": 1388.58,
+      "end": 1391.65,
+      "text": "I believe you do feel thoroughly at home with us."
+    },
+    {
+      "role": 0,
+      "start": 1391.65,
+      "end": 1395.09,
+      "text": "In a lower voice, looking straight in front of him."
+    },
+    {
+      "role": 6,
+      "start": 1395.09,
+      "end": 1397.59,
+      "text": "And to be obliged to leave it all—"
+    },
+    {
+      "role": 1,
+      "start": 1397.59,
+      "end": 1400.2,
+      "text": "Nonsense, you are not going to leave it."
+    },
+    {
+      "role": 0,
+      "start": 1400.2,
+      "end": 1401.42,
+      "text": "As before."
+    },
+    {
+      "role": 6,
+      "start": 1401.42,
+      "end": 1415.73,
+      "text": "And not be able to leave behind one the slightest token of one’s gratitude, scarcely even a fleeting regret—nothing but an empty place which the first comer can fill as well as any other."
+    },
+    {
+      "role": 1,
+      "start": 1415.73,
+      "end": 1419.55,
+      "text": "And if I asked you now for a—? No!"
+    },
+    {
+      "role": 6,
+      "start": 1419.55,
+      "end": 1421.58,
+      "text": "For what?"
+    },
+    {
+      "role": 1,
+      "start": 1421.58,
+      "end": 1424.11,
+      "text": "For a big proof of your friendship—"
+    },
+    {
+      "role": 6,
+      "start": 1424.11,
+      "end": 1425.33,
+      "text": "Yes, yes!"
+    },
+    {
+      "role": 1,
+      "start": 1425.33,
+      "end": 1427.82,
+      "text": "I mean a tremendously big favour—"
+    },
+    {
+      "role": 6,
+      "start": 1427.82,
+      "end": 1430.74,
+      "text": "Would you really make me so happy for once?"
+    },
+    {
+      "role": 1,
+      "start": 1430.74,
+      "end": 1433.88,
+      "text": "Ah, but you don’t know what it is yet."
+    },
+    {
+      "role": 6,
+      "start": 1433.88,
+      "end": 1435.45,
+      "text": "No—but tell me."
+    },
+    {
+      "role": 1,
+      "start": 1435.45,
+      "end": 1441.72,
+      "text": "I really can’t, Doctor Rank. It is something out of all reason; it means advice, and help, and a favour—"
+    },
+    {
+      "role": 6,
+      "start": 1441.72,
+      "end": 1450.02,
+      "text": "The bigger a thing it is the better. I can’t conceive what it is you mean. Do tell me. Haven’t I your confidence?"
+    },
+    {
+      "role": 1,
+      "start": 1450.02,
+      "end": 1463.08,
+      "text": "More than anyone else. I know you are my truest and best friend, and so I will tell you what it is. Well, Doctor Rank, it is something you must help me to prevent."
+    },
+    {
+      "role": 1,
+      "start": 1463.08,
+      "end": 1471.73,
+      "text": "You know how devotedly, how inexpressibly deeply Torvald loves me; he would never for a moment hesitate to give his life for me."
+    },
+    {
+      "role": 0,
+      "start": 1471.73,
+      "end": 1473.24,
+      "text": "Leaning towards her."
+    },
+    {
+      "role": 6,
+      "start": 1473.24,
+      "end": 1478.12,
+      "text": "Nora—do you think he is the only one—?"
+    },
+    {
+      "role": 0,
+      "start": 1478.12,
+      "end": 1479.63,
+      "text": "With a slight start."
+    },
+    {
+      "role": 1,
+      "start": 1479.63,
+      "end": 1481.14,
+      "text": "The only one—?"
+    },
+    {
+      "role": 6,
+      "start": 1481.14,
+      "end": 1485.45,
+      "text": "The only one who would gladly give his life for your sake."
+    },
+    {
+      "role": 0,
+      "start": 1485.45,
+      "end": 1486.45,
+      "text": "Sadly."
+    },
+    {
+      "role": 1,
+      "start": 1486.45,
+      "end": 1487.78,
+      "text": "Is that it?"
+    },
+    {
+      "role": 6,
+      "start": 1487.78,
+      "end": 1499.71,
+      "text": "I was determined you should know it before I went away, and there will never be a better opportunity than this. Now you know it, Nora. And now you know, too, that you can trust me as you would trust no one else."
+    },
+    {
+      "role": 0,
+      "start": 1499.71,
+      "end": 1502.28,
+      "text": "Rises, deliberately and quietly."
+    },
+    {
+      "role": 1,
+      "start": 1502.28,
+      "end": 1503.97,
+      "text": "Let me pass."
+    },
+    {
+      "role": 0,
+      "start": 1503.97,
+      "end": 1507.78,
+      "text": "Makes room for her to pass him, but sits still."
+    },
+    {
+      "role": 6,
+      "start": 1507.78,
+      "end": 1509.36,
+      "text": "Nora!"
+    },
+    {
+      "role": 0,
+      "start": 1509.36,
+      "end": 1510.74,
+      "text": "At the hall door."
+    },
+    {
+      "role": 1,
+      "start": 1510.74,
+      "end": 1512.63,
+      "text": "Helen, bring in the lamp."
+    },
+    {
+      "role": 0,
+      "start": 1512.63,
+      "end": 1514.47,
+      "text": "Goes over to the stove."
+    },
+    {
+      "role": 1,
+      "start": 1514.47,
+      "end": 1520.11,
+      "text": "Dear Doctor Rank, that was really horrid of you."
+    },
+    {
+      "role": 6,
+      "start": 1520.11,
+      "end": 1524.43,
+      "text": "To have loved you as much as anyone else does? Was that horrid?"
+    },
+    {
+      "role": 1,
+      "start": 1524.43,
+      "end": 1528.69,
+      "text": "No, but to go and tell me so. There was really no need—"
+    },
+    {
+      "role": 6,
+      "start": 1528.69,
+      "end": 1532.12,
+      "text": "What do you mean? Did you know—?"
+    },
+    {
+      "role": 0,
+      "start": 1532.12,
+      "end": 1536.1,
+      "text": "Maid enters with lamp, puts it down on the table, and goes out."
+    },
+    {
+      "role": 6,
+      "start": 1536.1,
+      "end": 1541.07,
+      "text": "Nora—Mrs Helmer—tell me, had you any idea of this?"
+    },
+    {
+      "role": 1,
+      "start": 1541.07,
+      "end": 1550.7,
+      "text": "Oh, how do I know whether I had or whether I hadn’t? I really can’t tell you—To think you could be so clumsy, Doctor Rank! We were getting on so nicely."
+    },
+    {
+      "role": 6,
+      "start": 1550.7,
+      "end": 1557.68,
+      "text": "Well, at all events you know now that you can command me, body and soul. So won’t you speak out?"
+    },
+    {
+      "role": 0,
+      "start": 1557.68,
+      "end": 1558.94,
+      "text": "Looking at him."
+    },
+    {
+      "role": 1,
+      "start": 1558.94,
+      "end": 1560.95,
+      "text": "After what happened?"
+    },
+    {
+      "role": 6,
+      "start": 1560.95,
+      "end": 1564.03,
+      "text": "I beg you to let me know what it is."
+    },
+    {
+      "role": 1,
+      "start": 1564.03,
+      "end": 1565.83,
+      "text": "I can’t tell you anything now."
+    },
+    {
+      "role": 6,
+      "start": 1565.83,
+      "end": 1572.6,
+      "text": "Yes, yes. You mustn’t punish me in that way. Let me have permission to do for you whatever a man may do."
+    },
+    {
+      "role": 1,
+      "start": 1572.6,
+      "end": 1584.83,
+      "text": "You can do nothing for me now. Besides, I really don’t need any help at all. You will find that the whole thing is merely fancy on my part. It really is so—of course it is!"
+    },
+    {
+      "role": 0,
+      "start": 1584.83,
+      "end": 1588.31,
+      "text": "Sits down in the rocking-chair, and looks at him with a smile."
+    },
+    {
+      "role": 1,
+      "start": 1588.31,
+      "end": 1594.84,
+      "text": "You are a nice sort of man, Doctor Rank!—don’t you feel ashamed of yourself, now the lamp has come?"
+    },
+    {
+      "role": 6,
+      "start": 1594.84,
+      "end": 1599.04,
+      "text": "Not a bit. But perhaps I had better go—for ever?"
+    },
+    {
+      "role": 1,
+      "start": 1599.04,
+      "end": 1607.89,
+      "text": "No, indeed, you shall not. Of course you must come here just as before. You know very well Torvald can’t do without you."
+    },
+    {
+      "role": 6,
+      "start": 1607.89,
+      "end": 1610.07,
+      "text": "Yes, but you?"
+    },
+    {
+      "role": 1,
+      "start": 1610.07,
+      "end": 1613.61,
+      "text": "Oh, I am always tremendously pleased when you come."
+    },
+    {
+      "role": 6,
+      "start": 1613.61,
+      "end": 1623.65,
+      "text": "It is just that, that put me on the wrong track. You are a riddle to me. I have often thought that you would almost as soon be in my company as in Helmer’s."
+    },
+    {
+      "role": 1,
+      "start": 1623.65,
+      "end": 1631.39,
+      "text": "Yes—you see there are some people one loves best, and others whom one would almost always rather have as companions."
+    },
+    {
+      "role": 6,
+      "start": 1631.39,
+      "end": 1634.19,
+      "text": "Yes, there is something in that."
+    },
+    {
+      "role": 1,
+      "start": 1634.19,
+      "end": 1646.18,
+      "text": "When I was at home, of course I loved papa best. But I always thought it tremendous fun if I could steal down into the maids’ room, because they never moralised at all, and talked to each other about such entertaining things."
+    },
+    {
+      "role": 6,
+      "start": 1646.18,
+      "end": 1649.9,
+      "text": "I see—it is their place I have taken."
+    },
+    {
+      "role": 0,
+      "start": 1649.9,
+      "end": 1651.99,
+      "text": "Jumping up and going to him."
+    },
+    {
+      "role": 1,
+      "start": 1651.99,
+      "end": 1660.71,
+      "text": "Oh, dear, nice Doctor Rank, I never meant that at all. But surely you can understand that being with Torvald is a little like being with papa—"
+    },
+    {
+      "role": 0,
+      "start": 1660.71,
+      "end": 1662.53,
+      "text": "Enter Maid from the hall."
+    },
+    {
+      "role": 5,
+      "start": 1662.53,
+      "end": 1663.6,
+      "text": "If you please, ma’am."
+    },
+    {
+      "role": 0,
+      "start": 1663.6,
+      "end": 1666.51,
+      "text": "Whispers and hands her a card."
+    },
+    {
+      "role": 0,
+      "start": 1666.51,
+      "end": 1668.21,
+      "text": "Glancing at the card."
+    },
+    {
+      "role": 1,
+      "start": 1668.21,
+      "end": 1669.31,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 1669.31,
+      "end": 1671.01,
+      "text": "Puts it in her pocket."
+    },
+    {
+      "role": 6,
+      "start": 1671.01,
+      "end": 1672.71,
+      "text": "Is there anything wrong?"
+    },
+    {
+      "role": 1,
+      "start": 1672.71,
+      "end": 1678.24,
+      "text": "No, no, not in the least. It is only something—it is my new dress—"
+    },
+    {
+      "role": 6,
+      "start": 1678.24,
+      "end": 1680.93,
+      "text": "What? Your dress is lying there."
+    },
+    {
+      "role": 1,
+      "start": 1680.93,
+      "end": 1687.12,
+      "text": "Oh, yes, that one; but this is another. I ordered it. Torvald mustn’t know about it—"
+    },
+    {
+      "role": 6,
+      "start": 1687.12,
+      "end": 1691.01,
+      "text": "Oho! Then that was the great secret."
+    },
+    {
+      "role": 1,
+      "start": 1691.01,
+      "end": 1696.07,
+      "text": "Of course. Just go in to him; he is sitting in the inner room. Keep him as long as—"
+    },
+    {
+      "role": 6,
+      "start": 1696.07,
+      "end": 1698.6,
+      "text": "Make your mind easy; I won’t let him escape."
+    },
+    {
+      "role": 0,
+      "start": 1698.6,
+      "end": 1701.08,
+      "text": "Goes into Helmer’s room."
+    },
+    {
+      "role": 0,
+      "start": 1701.08,
+      "end": 1702.39,
+      "text": "To the Maid."
+    },
+    {
+      "role": 1,
+      "start": 1702.39,
+      "end": 1704.56,
+      "text": "And he is standing waiting in the kitchen?"
+    },
+    {
+      "role": 5,
+      "start": 1704.56,
+      "end": 1706.66,
+      "text": "Yes; he came up the back stairs."
+    },
+    {
+      "role": 1,
+      "start": 1706.66,
+      "end": 1708.74,
+      "text": "But didn’t you tell him no one was in?"
+    },
+    {
+      "role": 5,
+      "start": 1708.74,
+      "end": 1710.23,
+      "text": "Yes, but it was no good."
+    },
+    {
+      "role": 1,
+      "start": 1710.23,
+      "end": 1711.8,
+      "text": "He won’t go away?"
+    },
+    {
+      "role": 5,
+      "start": 1711.8,
+      "end": 1714.84,
+      "text": "No; he says he won’t until he has seen you, ma’am."
+    },
+    {
+      "role": 1,
+      "start": 1714.84,
+      "end": 1723.78,
+      "text": "Well, let him come in—but quietly. Helen, you mustn’t say anything about it to anyone. It is a surprise for my husband."
+    },
+    {
+      "role": 5,
+      "start": 1723.78,
+      "end": 1725.89,
+      "text": "Yes, ma’am, I quite understand."
+    },
+    {
+      "role": 0,
+      "start": 1725.89,
+      "end": 1726.79,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 1726.79,
+      "end": 1738.17,
+      "text": "This dreadful thing is going to happen! It will happen in spite of me! No, no, no, it can’t happen—it shan’t happen!"
+    },
+    {
+      "role": 0,
+      "start": 1738.17,
+      "end": 1748.82,
+      "text": "She bolts the door of Helmer’s room. The Maid opens the hall door for Krogstad and shuts it after him. He is wearing a fur coat, high boots and a fur cap."
+    },
+    {
+      "role": 0,
+      "start": 1748.82,
+      "end": 1750.58,
+      "text": "Advancing towards him."
+    },
+    {
+      "role": 1,
+      "start": 1750.58,
+      "end": 1753.01,
+      "text": "Speak low—my husband is at home."
+    },
+    {
+      "role": 7,
+      "start": 1753.01,
+      "end": 1754.09,
+      "text": "No matter about that."
+    },
+    {
+      "role": 1,
+      "start": 1754.09,
+      "end": 1755.82,
+      "text": "What do you want of me?"
+    },
+    {
+      "role": 7,
+      "start": 1755.82,
+      "end": 1757.69,
+      "text": "An explanation of something."
+    },
+    {
+      "role": 1,
+      "start": 1757.69,
+      "end": 1759.53,
+      "text": "Make haste then. What is it?"
+    },
+    {
+      "role": 7,
+      "start": 1759.53,
+      "end": 1763.31,
+      "text": "You know, I suppose, that I have got my dismissal."
+    },
+    {
+      "role": 1,
+      "start": 1763.31,
+      "end": 1768.93,
+      "text": "I couldn’t prevent it, Mr. Krogstad. I fought as hard as I could on your side, but it was no good."
+    },
+    {
+      "role": 7,
+      "start": 1768.93,
+      "end": 1775.43,
+      "text": "Does your husband love you so little, then? He knows what I can expose you to, and yet he ventures—"
+    },
+    {
+      "role": 1,
+      "start": 1775.43,
+      "end": 1778.38,
+      "text": "How can you suppose that he has any knowledge of the sort?"
+    },
+    {
+      "role": 7,
+      "start": 1778.38,
+      "end": 1785.03,
+      "text": "I didn’t suppose so at all. It would not be the least like our dear Torvald Helmer to show so much courage—"
+    },
+    {
+      "role": 1,
+      "start": 1785.03,
+      "end": 1788.71,
+      "text": "Mr. Krogstad, a little respect for my husband, please."
+    },
+    {
+      "role": 7,
+      "start": 1788.71,
+      "end": 1801.89,
+      "text": "Certainly—all the respect he deserves. But since you have kept the matter so carefully to yourself, I make bold to suppose that you have a little clearer idea, than you had yesterday, of what it actually is that you have done?"
+    },
+    {
+      "role": 1,
+      "start": 1801.89,
+      "end": 1803.76,
+      "text": "More than you could ever teach me."
+    },
+    {
+      "role": 7,
+      "start": 1803.76,
+      "end": 1807.14,
+      "text": "Yes, such a bad lawyer as I am."
+    },
+    {
+      "role": 1,
+      "start": 1807.14,
+      "end": 1809.27,
+      "text": "What is it you want of me?"
+    },
+    {
+      "role": 7,
+      "start": 1809.27,
+      "end": 1823.01,
+      "text": "Only to see how you were, Mrs Helmer. I have been thinking about you all day long. A mere cashier, a quill-driver, a—well, a man like me—even he has a little of what is called feeling, you know."
+    },
+    {
+      "role": 1,
+      "start": 1823.01,
+      "end": 1826.26,
+      "text": "Show it, then; think of my little children."
+    },
+    {
+      "role": 7,
+      "start": 1826.26,
+      "end": 1838.56,
+      "text": "Have you and your husband thought of mine? But never mind about that. I only wanted to tell you that you need not take this matter too seriously. In the first place there will be no accusation made on my part."
+    },
+    {
+      "role": 1,
+      "start": 1838.56,
+      "end": 1842.15,
+      "text": "No, of course not; I was sure of that."
+    },
+    {
+      "role": 7,
+      "start": 1842.15,
+      "end": 1851.26,
+      "text": "The whole thing can be arranged amicably; there is no reason why anyone should know anything about it. It will remain a secret between us three."
+    },
+    {
+      "role": 1,
+      "start": 1851.26,
+      "end": 1854.2,
+      "text": "My husband must never get to know anything about it."
+    },
+    {
+      "role": 7,
+      "start": 1854.2,
+      "end": 1859.33,
+      "text": "How will you be able to prevent it? Am I to understand that you can pay the balance that is owing?"
+    },
+    {
+      "role": 1,
+      "start": 1859.33,
+      "end": 1861.37,
+      "text": "No, not just at present."
+    },
+    {
+      "role": 7,
+      "start": 1861.37,
+      "end": 1864.84,
+      "text": "Or perhaps that you have some expedient for raising the money soon?"
+    },
+    {
+      "role": 1,
+      "start": 1864.84,
+      "end": 1867.42,
+      "text": "No expedient that I mean to make use of."
+    },
+    {
+      "role": 7,
+      "start": 1867.42,
+      "end": 1875.54,
+      "text": "Well, in any case, it would have been of no use to you now. If you stood there with ever so much money in your hand, I would never part with your bond."
+    },
+    {
+      "role": 1,
+      "start": 1875.54,
+      "end": 1878.03,
+      "text": "Tell me what purpose you mean to put it to."
+    },
+    {
+      "role": 7,
+      "start": 1878.03,
+      "end": 1890.22,
+      "text": "I shall only preserve it—keep it in my possession. No one who is not concerned in the matter shall have the slightest hint of it. So that if the thought of it has driven you to any desperate resolution—"
+    },
+    {
+      "role": 1,
+      "start": 1890.22,
+      "end": 1891.35,
+      "text": "It has."
+    },
+    {
+      "role": 7,
+      "start": 1891.35,
+      "end": 1894.15,
+      "text": "If you had it in your mind to run away from your home—"
+    },
+    {
+      "role": 1,
+      "start": 1894.15,
+      "end": 1895.15,
+      "text": "I had."
+    },
+    {
+      "role": 7,
+      "start": 1895.15,
+      "end": 1897.6,
+      "text": "Or even something worse—"
+    },
+    {
+      "role": 1,
+      "start": 1897.6,
+      "end": 1898.92,
+      "text": "How could you know that?"
+    },
+    {
+      "role": 7,
+      "start": 1898.92,
+      "end": 1899.91,
+      "text": "Give up the idea."
+    },
+    {
+      "role": 1,
+      "start": 1899.91,
+      "end": 1901.87,
+      "text": "How did you know I had thought of that?"
+    },
+    {
+      "role": 7,
+      "start": 1901.87,
+      "end": 1907.88,
+      "text": "Most of us think of that at first. I did, too—but I hadn’t the courage."
+    },
+    {
+      "role": 0,
+      "start": 1907.88,
+      "end": 1908.84,
+      "text": "Faintly."
+    },
+    {
+      "role": 1,
+      "start": 1908.84,
+      "end": 1910.38,
+      "text": "No more had I."
+    },
+    {
+      "role": 0,
+      "start": 1910.38,
+      "end": 1912.2,
+      "text": "In a tone of relief."
+    },
+    {
+      "role": 7,
+      "start": 1912.2,
+      "end": 1917.96,
+      "text": "No, that’s it, isn’t it—you hadn’t the courage either?"
+    },
+    {
+      "role": 1,
+      "start": 1917.96,
+      "end": 1922.22,
+      "text": "No, I haven’t—I haven’t."
+    },
+    {
+      "role": 7,
+      "start": 1922.22,
+      "end": 1932.09,
+      "text": "Besides, it would have been a great piece of folly. Once the first storm at home is over—. I have a letter for your husband in my pocket."
+    },
+    {
+      "role": 1,
+      "start": 1932.09,
+      "end": 1934.01,
+      "text": "Telling him everything?"
+    },
+    {
+      "role": 7,
+      "start": 1934.01,
+      "end": 1936.58,
+      "text": "In as lenient a manner as I possibly could."
+    },
+    {
+      "role": 0,
+      "start": 1936.58,
+      "end": 1937.63,
+      "text": "Quickly."
+    },
+    {
+      "role": 1,
+      "start": 1937.63,
+      "end": 1942.22,
+      "text": "He mustn’t get the letter. Tear it up. I will find some means of getting money."
+    },
+    {
+      "role": 7,
+      "start": 1942.22,
+      "end": 1945.69,
+      "text": "Excuse me, Mrs Helmer, but I think I told you just now—"
+    },
+    {
+      "role": 1,
+      "start": 1945.69,
+      "end": 1952.46,
+      "text": "I am not speaking of what I owe you. Tell me what sum you are asking my husband for, and I will get the money."
+    },
+    {
+      "role": 7,
+      "start": 1952.46,
+      "end": 1955.2,
+      "text": "I am not asking your husband for a penny."
+    },
+    {
+      "role": 1,
+      "start": 1955.2,
+      "end": 1956.97,
+      "text": "What do you want, then?"
+    },
+    {
+      "role": 7,
+      "start": 1956.97,
+      "end": 1965.46,
+      "text": "I will tell you. I want to rehabilitate myself, Mrs Helmer; I want to get on; and in that your husband must help me."
+    },
+    {
+      "role": 7,
+      "start": 1965.46,
+      "end": 1977.2,
+      "text": "For the last year and a half I have not had a hand in anything dishonourable, amid all that time I have been struggling in most restricted circumstances. I was content to work my way up step by step."
+    },
+    {
+      "role": 7,
+      "start": 1977.2,
+      "end": 1990.47,
+      "text": "Now I am turned out, and I am not going to be satisfied with merely being taken into favour again. I want to get on, I tell you. I want to get into the Bank again, in a higher position. Your husband must make a place for me—"
+    },
+    {
+      "role": 1,
+      "start": 1990.47,
+      "end": 1992.39,
+      "text": "That he will never do!"
+    },
+    {
+      "role": 7,
+      "start": 1992.39,
+      "end": 2008.75,
+      "text": "He will; I know him; he dare not protest. And as soon as I am in there again with him, then you will see! Within a year I shall be the manager’s right hand. It will be Nils Krogstad and not Torvald Helmer who manages the Bank."
+    },
+    {
+      "role": 1,
+      "start": 2008.75,
+      "end": 2011.37,
+      "text": "That’s a thing you will never see!"
+    },
+    {
+      "role": 7,
+      "start": 2011.37,
+      "end": 2012.73,
+      "text": "Do you mean that you will—?"
+    },
+    {
+      "role": 1,
+      "start": 2012.73,
+      "end": 2014.98,
+      "text": "I have courage enough for it now."
+    },
+    {
+      "role": 7,
+      "start": 2014.98,
+      "end": 2020.35,
+      "text": "Oh, you can’t frighten me. A fine, spoilt lady like you—"
+    },
+    {
+      "role": 1,
+      "start": 2020.35,
+      "end": 2022.75,
+      "text": "You will see, you will see."
+    },
+    {
+      "role": 7,
+      "start": 2022.75,
+      "end": 2036.2,
+      "text": "Under the ice, perhaps? Down into the cold, coal-black water? And then, in the spring, to float up to the surface, all horrible and unrecognisable, with your hair fallen out—"
+    },
+    {
+      "role": 1,
+      "start": 2036.2,
+      "end": 2038.06,
+      "text": "You can’t frighten me."
+    },
+    {
+      "role": 7,
+      "start": 2038.06,
+      "end": 2050.47,
+      "text": "Nor you me. People don’t do such things, Mrs Helmer. Besides, what use would it be? I should have him completely in my power all the same."
+    },
+    {
+      "role": 1,
+      "start": 2050.47,
+      "end": 2053.22,
+      "text": "Afterwards? When I am no longer—"
+    },
+    {
+      "role": 7,
+      "start": 2053.22,
+      "end": 2056.7,
+      "text": "Have you forgotten that it is I who have the keeping of your reputation?"
+    },
+    {
+      "role": 0,
+      "start": 2056.7,
+      "end": 2059.72,
+      "text": "Nora stands speechlessly looking at him."
+    },
+    {
+      "role": 7,
+      "start": 2059.72,
+      "end": 2078.78,
+      "text": "Well, now, I have warned you. Do not do anything foolish. When Helmer has had my letter, I shall expect a message from him. And be sure you remember that it is your husband himself who has forced me into such ways as this again. I will never forgive him for that. Goodbye, Mrs Helmer."
+    },
+    {
+      "role": 0,
+      "start": 2078.78,
+      "end": 2081.22,
+      "text": "Exit through the hall."
+    },
+    {
+      "role": 0,
+      "start": 2081.22,
+      "end": 2085.47,
+      "text": "Goes to the hall door, opens it slightly and listens."
+    },
+    {
+      "role": 1,
+      "start": 2085.47,
+      "end": 2092.75,
+      "text": "He is going. He is not putting the letter in the box. Oh no, no! that’s impossible!"
+    },
+    {
+      "role": 0,
+      "start": 2092.75,
+      "end": 2094.95,
+      "text": "Opens the door by degrees."
+    },
+    {
+      "role": 1,
+      "start": 2094.95,
+      "end": 2103.1,
+      "text": "What is that? He is standing outside. He is not going downstairs. Is he hesitating? Can he—?"
+    },
+    {
+      "role": 0,
+      "start": 2103.1,
+      "end": 2117.18,
+      "text": "A letter drops into the box; then Krogstad’s footsteps are heard, until they die away as he goes downstairs. Nora utters a stifled cry, and runs across the room to the table by the sofa. A short pause."
+    },
+    {
+      "role": 1,
+      "start": 2117.18,
+      "end": 2119.28,
+      "text": "In the letter-box."
+    },
+    {
+      "role": 0,
+      "start": 2119.28,
+      "end": 2121.53,
+      "text": "Steals across to the hall door."
+    },
+    {
+      "role": 1,
+      "start": 2121.53,
+      "end": 2128.34,
+      "text": "There it lies—Torvald, Torvald, there is no hope for us now!"
+    },
+    {
+      "role": 0,
+      "start": 2128.34,
+      "end": 2132.91,
+      "text": "Mrs Linde comes in from the room on the left, carrying the dress."
+    },
+    {
+      "role": 3,
+      "start": 2132.91,
+      "end": 2137.61,
+      "text": "There, I can’t see anything more to mend now. Would you like to try it on—?"
+    },
+    {
+      "role": 0,
+      "start": 2137.61,
+      "end": 2139.02,
+      "text": "In a hoarse whisper."
+    },
+    {
+      "role": 1,
+      "start": 2139.02,
+      "end": 2141.17,
+      "text": "Christine, come here."
+    },
+    {
+      "role": 0,
+      "start": 2141.17,
+      "end": 2143.79,
+      "text": "Throwing the dress down on the sofa."
+    },
+    {
+      "role": 3,
+      "start": 2143.79,
+      "end": 2147.93,
+      "text": "What is the matter with you? You look so agitated!"
+    },
+    {
+      "role": 1,
+      "start": 2147.93,
+      "end": 2153.27,
+      "text": "Come here. Do you see that letter? There, look—you can see it through the glass in the letter-box."
+    },
+    {
+      "role": 3,
+      "start": 2153.27,
+      "end": 2154.52,
+      "text": "Yes, I see it."
+    },
+    {
+      "role": 1,
+      "start": 2154.52,
+      "end": 2156.79,
+      "text": "That letter is from Krogstad."
+    },
+    {
+      "role": 3,
+      "start": 2156.79,
+      "end": 2160.77,
+      "text": "Nora—it was Krogstad who lent you the money!"
+    },
+    {
+      "role": 1,
+      "start": 2160.77,
+      "end": 2164.82,
+      "text": "Yes, and now Torvald will know all about it."
+    },
+    {
+      "role": 3,
+      "start": 2164.82,
+      "end": 2167.92,
+      "text": "Believe me, Nora, that’s the best thing for both of you."
+    },
+    {
+      "role": 1,
+      "start": 2167.92,
+      "end": 2171.64,
+      "text": "You don’t know all. I forged a name."
+    },
+    {
+      "role": 3,
+      "start": 2171.64,
+      "end": 2173.4,
+      "text": "Good heavens—!"
+    },
+    {
+      "role": 1,
+      "start": 2173.4,
+      "end": 2176.93,
+      "text": "I only want to say this to you, Christine—you must be my witness."
+    },
+    {
+      "role": 3,
+      "start": 2176.93,
+      "end": 2180.55,
+      "text": "Your witness? What do you mean? What am I to—?"
+    },
+    {
+      "role": 1,
+      "start": 2180.55,
+      "end": 2184.53,
+      "text": "If I should go out of my mind—and it might easily happen—"
+    },
+    {
+      "role": 3,
+      "start": 2184.53,
+      "end": 2185.39,
+      "text": "Nora!"
+    },
+    {
+      "role": 1,
+      "start": 2185.39,
+      "end": 2190.23,
+      "text": "Or if anything else should happen to me—anything, for instance, that might prevent my being here—"
+    },
+    {
+      "role": 3,
+      "start": 2190.23,
+      "end": 2193.53,
+      "text": "Nora! Nora! you are quite out of your mind."
+    },
+    {
+      "role": 1,
+      "start": 2193.53,
+      "end": 2199.25,
+      "text": "And if it should happen that there were some one who wanted to take all the responsibility, all the blame, you understand—"
+    },
+    {
+      "role": 3,
+      "start": 2199.25,
+      "end": 2202.6,
+      "text": "Yes, yes—but how can you suppose—?"
+    },
+    {
+      "role": 1,
+      "start": 2202.6,
+      "end": 2218.29,
+      "text": "Then you must be my witness, that it is not true, Christine. I am not out of my mind at all; I am in my right senses now, and I tell you no one else has known anything about it; I, and I alone, did the whole thing. Remember that."
+    },
+    {
+      "role": 3,
+      "start": 2218.29,
+      "end": 2222.38,
+      "text": "I will, indeed. But I don’t understand all this."
+    },
+    {
+      "role": 1,
+      "start": 2222.38,
+      "end": 2227.19,
+      "text": "How should you understand it? A wonderful thing is going to happen!"
+    },
+    {
+      "role": 3,
+      "start": 2227.19,
+      "end": 2227.19,
+      "text": "A wonderful thing?"
+    },
+    {
+      "role": 1,
+      "start": 2227.19,
+      "end": 2235.94,
+      "text": "Yes, a wonderful thing!—But it is so terrible, Christine; it mustn’t happen, not for all the world."
+    },
+    {
+      "role": 3,
+      "start": 2235.94,
+      "end": 2238.26,
+      "text": "I will go at once and see Krogstad."
+    },
+    {
+      "role": 1,
+      "start": 2238.26,
+      "end": 2240.6,
+      "text": "Don’t go to him; he will do you some harm."
+    },
+    {
+      "role": 3,
+      "start": 2240.6,
+      "end": 2244.76,
+      "text": "There was a time when he would gladly do anything for my sake."
+    },
+    {
+      "role": 1,
+      "start": 2244.76,
+      "end": 2246.64,
+      "text": "He?"
+    },
+    {
+      "role": 3,
+      "start": 2246.64,
+      "end": 2247.8,
+      "text": "Where does he live?"
+    },
+    {
+      "role": 1,
+      "start": 2247.8,
+      "end": 2250.67,
+      "text": "How should I know—? Yes,"
+    },
+    {
+      "role": 0,
+      "start": 2250.67,
+      "end": 2252.24,
+      "text": "Feeling in her pocket."
+    },
+    {
+      "role": 1,
+      "start": 2252.24,
+      "end": 2256.36,
+      "text": "here is his card. But the letter, the letter—!"
+    },
+    {
+      "role": 0,
+      "start": 2256.36,
+      "end": 2258.81,
+      "text": "Calls from his room, knocking at the door."
+    },
+    {
+      "role": 4,
+      "start": 2258.81,
+      "end": 2259.66,
+      "text": "Nora!"
+    },
+    {
+      "role": 0,
+      "start": 2259.66,
+      "end": 2261.24,
+      "text": "Cries out anxiously."
+    },
+    {
+      "role": 1,
+      "start": 2261.24,
+      "end": 2263.59,
+      "text": "Oh, what’s that? What do you want?"
+    },
+    {
+      "role": 4,
+      "start": 2263.59,
+      "end": 2268.28,
+      "text": "Don’t be so frightened. We are not coming in; you have locked the door. Are you trying on your dress?"
+    },
+    {
+      "role": 1,
+      "start": 2268.28,
+      "end": 2272.31,
+      "text": "Yes, that’s it. I look so nice, Torvald."
+    },
+    {
+      "role": 0,
+      "start": 2272.31,
+      "end": 2274.56,
+      "text": "Who has read the card."
+    },
+    {
+      "role": 3,
+      "start": 2274.56,
+      "end": 2276.66,
+      "text": "I see he lives at the corner here."
+    },
+    {
+      "role": 1,
+      "start": 2276.66,
+      "end": 2282.07,
+      "text": "Yes, but it’s no use. It is hopeless. The letter is lying there in the box."
+    },
+    {
+      "role": 3,
+      "start": 2282.07,
+      "end": 2283.99,
+      "text": "And your husband keeps the key?"
+    },
+    {
+      "role": 1,
+      "start": 2283.99,
+      "end": 2285.53,
+      "text": "Yes, always."
+    },
+    {
+      "role": 3,
+      "start": 2285.53,
+      "end": 2290.01,
+      "text": "Krogstad must ask for his letter back unread, he must find some pretence—"
+    },
+    {
+      "role": 1,
+      "start": 2290.01,
+      "end": 2293.0,
+      "text": "But it is just at this time that Torvald generally—"
+    },
+    {
+      "role": 3,
+      "start": 2293.0,
+      "end": 2298.68,
+      "text": "You must delay him. Go in to him in the meantime. I will come back as soon as I can."
+    },
+    {
+      "role": 0,
+      "start": 2298.68,
+      "end": 2301.34,
+      "text": "She goes out hurriedly through the hall door."
+    },
+    {
+      "role": 0,
+      "start": 2301.34,
+      "end": 2304.31,
+      "text": "Goes to Helmer’s door, opens it and peeps in."
+    },
+    {
+      "role": 1,
+      "start": 2304.31,
+      "end": 2305.36,
+      "text": "Torvald!"
+    },
+    {
+      "role": 0,
+      "start": 2305.36,
+      "end": 2306.43,
+      "text": "From the inner room."
+    },
+    {
+      "role": 4,
+      "start": 2306.43,
+      "end": 2311.93,
+      "text": "Well? May I venture at last to come into my own room again? Come along, Rank, now you will see—"
+    },
+    {
+      "role": 0,
+      "start": 2311.93,
+      "end": 2313.19,
+      "text": "Halting in the doorway."
+    },
+    {
+      "role": 4,
+      "start": 2313.19,
+      "end": 2314.93,
+      "text": "But what is this?"
+    },
+    {
+      "role": 1,
+      "start": 2314.93,
+      "end": 2316.33,
+      "text": "What is what, dear?"
+    },
+    {
+      "role": 4,
+      "start": 2316.33,
+      "end": 2319.31,
+      "text": "Rank led me to expect a splendid transformation."
+    },
+    {
+      "role": 0,
+      "start": 2319.31,
+      "end": 2320.5,
+      "text": "In the doorway."
+    },
+    {
+      "role": 6,
+      "start": 2320.5,
+      "end": 2324.86,
+      "text": "I understood so, but evidently I was mistaken."
+    },
+    {
+      "role": 1,
+      "start": 2324.86,
+      "end": 2329.76,
+      "text": "Yes, nobody is to have the chance of admiring me in my dress until tomorrow."
+    },
+    {
+      "role": 4,
+      "start": 2329.76,
+      "end": 2334.88,
+      "text": "But, my dear Nora, you look so worn out. Have you been practising too much?"
+    },
+    {
+      "role": 1,
+      "start": 2334.88,
+      "end": 2337.2,
+      "text": "No, I have not practised at all."
+    },
+    {
+      "role": 4,
+      "start": 2337.2,
+      "end": 2338.83,
+      "text": "But you will need to—"
+    },
+    {
+      "role": 1,
+      "start": 2338.83,
+      "end": 2345.98,
+      "text": "Yes, indeed I shall, Torvald. But I can’t get on a bit without you to help me; I have absolutely forgotten the whole thing."
+    },
+    {
+      "role": 4,
+      "start": 2345.98,
+      "end": 2348.34,
+      "text": "Oh, we will soon work it up again."
+    },
+    {
+      "role": 1,
+      "start": 2348.34,
+      "end": 2364.18,
+      "text": "Yes, help me, Torvald. Promise that you will! I am so nervous about it—all the people—. You must give yourself up to me entirely this evening. Not the tiniest bit of business—you mustn’t even take a pen in your hand. Will you promise, Torvald dear?"
+    },
+    {
+      "role": 4,
+      "start": 2364.18,
+      "end": 2373.84,
+      "text": "I promise. This evening I will be wholly and absolutely at your service, you helpless little mortal. Ah, by the way, first of all I will just—"
+    },
+    {
+      "role": 0,
+      "start": 2373.84,
+      "end": 2375.54,
+      "text": "Goes towards the hall door."
+    },
+    {
+      "role": 1,
+      "start": 2375.54,
+      "end": 2377.09,
+      "text": "What are you going to do there?"
+    },
+    {
+      "role": 4,
+      "start": 2377.09,
+      "end": 2379.05,
+      "text": "Only see if any letters have come."
+    },
+    {
+      "role": 1,
+      "start": 2379.05,
+      "end": 2381.51,
+      "text": "No, no! don’t do that, Torvald!"
+    },
+    {
+      "role": 4,
+      "start": 2381.51,
+      "end": 2382.39,
+      "text": "Why not?"
+    },
+    {
+      "role": 1,
+      "start": 2382.39,
+      "end": 2384.32,
+      "text": "Torvald, please don’t. There is nothing there."
+    },
+    {
+      "role": 4,
+      "start": 2384.32,
+      "end": 2385.89,
+      "text": "Well, let me look."
+    },
+    {
+      "role": 0,
+      "start": 2385.89,
+      "end": 2393.76,
+      "text": "Turns to go to the letter-box. Nora, at the piano, plays the first bars of the Tarantella. Helmer stops in the doorway."
+    },
+    {
+      "role": 4,
+      "start": 2393.76,
+      "end": 2394.74,
+      "text": "Aha!"
+    },
+    {
+      "role": 1,
+      "start": 2394.74,
+      "end": 2398.25,
+      "text": "I can’t dance tomorrow if I don’t practise with you."
+    },
+    {
+      "role": 0,
+      "start": 2398.25,
+      "end": 2399.77,
+      "text": "Going up to her."
+    },
+    {
+      "role": 4,
+      "start": 2399.77,
+      "end": 2401.88,
+      "text": "Are you really so afraid of it, dear?"
+    },
+    {
+      "role": 1,
+      "start": 2401.88,
+      "end": 2414.19,
+      "text": "Yes, so dreadfully afraid of it. Let me practise at once; there is time now, before we go to dinner. Sit down and play for me, Torvald dear; criticise me, and correct me as you play."
+    },
+    {
+      "role": 4,
+      "start": 2414.19,
+      "end": 2416.45,
+      "text": "With great pleasure, if you wish me to."
+    },
+    {
+      "role": 0,
+      "start": 2416.45,
+      "end": 2418.38,
+      "text": "Sits down at the piano."
+    },
+    {
+      "role": 0,
+      "start": 2418.38,
+      "end": 2427.74,
+      "text": "Takes out of the box a tambourine and a long variegated shawl. She hastily drapes the shawl round her. Then she springs to the front of the stage and calls out."
+    },
+    {
+      "role": 1,
+      "start": 2427.74,
+      "end": 2430.52,
+      "text": "Now play for me! I am going to dance!"
+    },
+    {
+      "role": 0,
+      "start": 2430.52,
+      "end": 2436.1,
+      "text": "Helmer plays and Nora dances. Rank stands by the piano behind Helmer, and looks on."
+    },
+    {
+      "role": 0,
+      "start": 2436.1,
+      "end": 2437.63,
+      "text": "As he plays."
+    },
+    {
+      "role": 4,
+      "start": 2437.63,
+      "end": 2439.01,
+      "text": "Slower, slower!"
+    },
+    {
+      "role": 1,
+      "start": 2439.01,
+      "end": 2440.95,
+      "text": "I can’t do it any other way."
+    },
+    {
+      "role": 4,
+      "start": 2440.95,
+      "end": 2442.68,
+      "text": "Not so violently, Nora!"
+    },
+    {
+      "role": 1,
+      "start": 2442.68,
+      "end": 2444.03,
+      "text": "This is the way."
+    },
+    {
+      "role": 0,
+      "start": 2444.03,
+      "end": 2445.31,
+      "text": "Stops playing."
+    },
+    {
+      "role": 4,
+      "start": 2445.31,
+      "end": 2448.22,
+      "text": "No, no—that is not a bit right."
+    },
+    {
+      "role": 0,
+      "start": 2448.22,
+      "end": 2450.75,
+      "text": "Laughing and swinging the tambourine."
+    },
+    {
+      "role": 1,
+      "start": 2450.75,
+      "end": 2452.69,
+      "text": "Didn’t I tell you so?"
+    },
+    {
+      "role": 6,
+      "start": 2452.69,
+      "end": 2454.49,
+      "text": "Let me play for her."
+    },
+    {
+      "role": 0,
+      "start": 2454.49,
+      "end": 2455.51,
+      "text": "Getting up."
+    },
+    {
+      "role": 4,
+      "start": 2455.51,
+      "end": 2457.93,
+      "text": "Yes, do. I can correct her better then."
+    },
+    {
+      "role": 0,
+      "start": 2457.93,
+      "end": 2468.94,
+      "text": "Rank sits down at the piano and plays. Nora dances more and more wildly. Helmer has taken up a position beside the stove, and during her dance gives her frequent instructions."
+    },
+    {
+      "role": 0,
+      "start": 2468.94,
+      "end": 2479.26,
+      "text": "She does not seem to hear him; her hair comes down and falls over her shoulders; she pays no attention to it, but goes on dancing. Enter Mrs Linde."
+    },
+    {
+      "role": 0,
+      "start": 2479.26,
+      "end": 2482.51,
+      "text": "Standing as if spell-bound in the doorway."
+    },
+    {
+      "role": 3,
+      "start": 2482.51,
+      "end": 2483.57,
+      "text": "Oh!—"
+    },
+    {
+      "role": 0,
+      "start": 2483.57,
+      "end": 2485.09,
+      "text": "As she dances."
+    },
+    {
+      "role": 1,
+      "start": 2485.09,
+      "end": 2487.11,
+      "text": "Such fun, Christine!"
+    },
+    {
+      "role": 4,
+      "start": 2487.11,
+      "end": 2491.97,
+      "text": "My dear darling Nora, you are dancing as if your life depended on it."
+    },
+    {
+      "role": 1,
+      "start": 2491.97,
+      "end": 2493.4,
+      "text": "So it does."
+    },
+    {
+      "role": 4,
+      "start": 2493.4,
+      "end": 2496.97,
+      "text": "Stop, Rank; this is sheer madness. Stop, I tell you!"
+    },
+    {
+      "role": 0,
+      "start": 2496.97,
+      "end": 2502.49,
+      "text": "Rank stops playing, and Nora suddenly stands still. Helmer goes up to her."
+    },
+    {
+      "role": 4,
+      "start": 2502.49,
+      "end": 2506.62,
+      "text": "I could never have believed it. You have forgotten everything I taught you."
+    },
+    {
+      "role": 0,
+      "start": 2506.62,
+      "end": 2508.48,
+      "text": "Throwing away the tambourine."
+    },
+    {
+      "role": 1,
+      "start": 2508.48,
+      "end": 2509.83,
+      "text": "There, you see."
+    },
+    {
+      "role": 4,
+      "start": 2509.83,
+      "end": 2511.78,
+      "text": "You will want a lot of coaching."
+    },
+    {
+      "role": 1,
+      "start": 2511.78,
+      "end": 2518.67,
+      "text": "Yes, you see how much I need it. You must coach me up to the last minute. Promise me that, Torvald!"
+    },
+    {
+      "role": 4,
+      "start": 2518.67,
+      "end": 2520.2,
+      "text": "You can depend on me."
+    },
+    {
+      "role": 1,
+      "start": 2520.2,
+      "end": 2527.11,
+      "text": "You must not think of anything but me, either today or tomorrow; you mustn’t open a single letter—not even open the letter-box—"
+    },
+    {
+      "role": 4,
+      "start": 2527.11,
+      "end": 2529.34,
+      "text": "Ah, you are still afraid of that fellow—"
+    },
+    {
+      "role": 1,
+      "start": 2529.34,
+      "end": 2531.09,
+      "text": "Yes, indeed I am."
+    },
+    {
+      "role": 4,
+      "start": 2531.09,
+      "end": 2535.68,
+      "text": "Nora, I can tell from your looks that there is a letter from him lying there."
+    },
+    {
+      "role": 1,
+      "start": 2535.68,
+      "end": 2544.52,
+      "text": "I don’t know; I think there is; but you must not read anything of that kind now. Nothing horrid must come between us until this is all over."
+    },
+    {
+      "role": 0,
+      "start": 2544.52,
+      "end": 2546.05,
+      "text": "Whispers to Helmer."
+    },
+    {
+      "role": 6,
+      "start": 2546.05,
+      "end": 2548.64,
+      "text": "You mustn’t contradict her."
+    },
+    {
+      "role": 0,
+      "start": 2548.64,
+      "end": 2550.42,
+      "text": "Taking her in his arms."
+    },
+    {
+      "role": 4,
+      "start": 2550.42,
+      "end": 2554.61,
+      "text": "The child shall have her way. But tomorrow night, after you have danced—"
+    },
+    {
+      "role": 1,
+      "start": 2554.61,
+      "end": 2556.72,
+      "text": "Then you will be free."
+    },
+    {
+      "role": 0,
+      "start": 2556.72,
+      "end": 2559.3,
+      "text": "The Maid appears in the doorway to the right."
+    },
+    {
+      "role": 5,
+      "start": 2559.3,
+      "end": 2560.97,
+      "text": "Dinner is served, ma’am."
+    },
+    {
+      "role": 1,
+      "start": 2560.97,
+      "end": 2562.82,
+      "text": "We will have champagne, Helen."
+    },
+    {
+      "role": 5,
+      "start": 2562.82,
+      "end": 2563.92,
+      "text": "Very good, ma’am."
+    },
+    {
+      "role": 0,
+      "start": 2563.92,
+      "end": 2565.32,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 2565.32,
+      "end": 2567.48,
+      "text": "Hullo!—are we going to have a banquet?"
+    },
+    {
+      "role": 1,
+      "start": 2567.48,
+      "end": 2571.82,
+      "text": "Yes, a champagne banquet until the small hours."
+    },
+    {
+      "role": 0,
+      "start": 2571.82,
+      "end": 2572.99,
+      "text": "Calls out."
+    },
+    {
+      "role": 1,
+      "start": 2572.99,
+      "end": 2577.11,
+      "text": "And a few macaroons, Helen—lots, just for once!"
+    },
+    {
+      "role": 4,
+      "start": 2577.11,
+      "end": 2583.9,
+      "text": "Come, come, don’t be so wild and nervous. Be my own little skylark, as you used."
+    },
+    {
+      "role": 1,
+      "start": 2583.9,
+      "end": 2593.03,
+      "text": "Yes, dear, I will. But go in now and you too, Doctor Rank. Christine, you must help me to do up my hair."
+    },
+    {
+      "role": 0,
+      "start": 2593.03,
+      "end": 2595.88,
+      "text": "Whispers to Helmer as they go out."
+    },
+    {
+      "role": 6,
+      "start": 2595.88,
+      "end": 2599.74,
+      "text": "I suppose there is nothing—she is not expecting anything?"
+    },
+    {
+      "role": 4,
+      "start": 2599.74,
+      "end": 2607.1,
+      "text": "Far from it, my dear fellow; it is simply nothing more than this childish nervousness I was telling you of."
+    },
+    {
+      "role": 0,
+      "start": 2607.1,
+      "end": 2610.38,
+      "text": "They go into the right-hand room."
+    },
+    {
+      "role": 1,
+      "start": 2610.38,
+      "end": 2612.21,
+      "text": "Well!"
+    },
+    {
+      "role": 3,
+      "start": 2612.21,
+      "end": 2613.98,
+      "text": "Gone out of town."
+    },
+    {
+      "role": 1,
+      "start": 2613.98,
+      "end": 2616.36,
+      "text": "I could tell from your face."
+    },
+    {
+      "role": 3,
+      "start": 2616.36,
+      "end": 2619.95,
+      "text": "He is coming home tomorrow evening. I wrote a note for him."
+    },
+    {
+      "role": 1,
+      "start": 2619.95,
+      "end": 2628.34,
+      "text": "You should have let it alone; you must prevent nothing. After all, it is splendid to be waiting for a wonderful thing to happen."
+    },
+    {
+      "role": 3,
+      "start": 2628.34,
+      "end": 2630.35,
+      "text": "What is it that you are waiting for?"
+    },
+    {
+      "role": 1,
+      "start": 2630.35,
+      "end": 2635.99,
+      "text": "Oh, you wouldn’t understand. Go in to them, I will come in a moment."
+    },
+    {
+      "role": 0,
+      "start": 2635.99,
+      "end": 2644.18,
+      "text": "Mrs Linde goes into the dining-room. Nora stands still for a little while, as if to compose herself. Then she looks at her watch."
+    },
+    {
+      "role": 1,
+      "start": 2644.18,
+      "end": 2660.39,
+      "text": "Five o’clock. Seven hours until midnight; and then four-and-twenty hours until the next midnight. Then the Tarantella will be over. Twenty-four and seven? Thirty-one hours to live."
+    },
+    {
+      "role": 0,
+      "start": 2660.39,
+      "end": 2662.63,
+      "text": "From the doorway on the right."
+    },
+    {
+      "role": 4,
+      "start": 2662.63,
+      "end": 2665.32,
+      "text": "Where’s my little skylark?"
+    },
+    {
+      "role": 0,
+      "start": 2665.32,
+      "end": 2668.55,
+      "text": "Going to him with her arms outstretched."
+    },
+    {
+      "role": 1,
+      "start": 2668.55,
+      "end": 2669.99,
+      "text": "Here she is!"
+    }
+  ]
+}

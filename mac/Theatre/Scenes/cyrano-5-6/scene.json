@@ -1,0 +1,603 @@
+{
+  "id": "cyrano-5-6",
+  "title": "The Last Duel",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act V, Scene VI",
+  "roles": [
+    "Narrator",
+    "Le Bret",
+    "Cyrano",
+    "Roxane",
+    "Ragueneau"
+  ],
+  "readers": [
+    "balaonspace",
+    "Algy Pug",
+    "Adamski",
+    "musicalheart1",
+    "LibbyG"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_06_rostand_64kb.mp3",
+  "sourceRange": "00:22:14.23–00:29:57.16",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 462.93,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.48,
+      "text": "The same. Le Bret and Ragueneau."
+    },
+    {
+      "role": 1,
+      "start": 4.48,
+      "end": 8.72,
+      "text": "What madness! Here? I knew it well!"
+    },
+    {
+      "role": 0,
+      "start": 8.72,
+      "end": 10.9,
+      "text": "Smiling and sitting up."
+    },
+    {
+      "role": 2,
+      "start": 10.9,
+      "end": 11.9,
+      "text": "What now?"
+    },
+    {
+      "role": 1,
+      "start": 11.9,
+      "end": 15.08,
+      "text": "He has brought his death by coming, Madame."
+    },
+    {
+      "role": 3,
+      "start": 15.08,
+      "end": 18.96,
+      "text": "God! Ah, then! that faintness of a moment since…?"
+    },
+    {
+      "role": 2,
+      "start": 18.96,
+      "end": 28.73,
+      "text": "Why, true! It interrupted the 'Gazette:' …Saturday, twenty-sixth, at dinner-time, Assassination of De Bergerac."
+    },
+    {
+      "role": 0,
+      "start": 28.73,
+      "end": 31.86,
+      "text": "He takes off his hat; they see his head bandaged."
+    },
+    {
+      "role": 3,
+      "start": 31.86,
+      "end": 40.35,
+      "text": "What says he? Cyrano!—His head all bound! Ah, what has chanced? How?—Who?…"
+    },
+    {
+      "role": 2,
+      "start": 40.35,
+      "end": 62.2,
+      "text": "'To be struck down, Pierced by sword i' the heart, from a hero's hand!' That I had dreamed. O mockery of Fate!—Killed, I! of all men—in an ambuscade! Struck from behind, and by a lackey's hand! 'Tis very well. I am foiled, foiled in all, Even in my death."
+    },
+    {
+      "role": 4,
+      "start": 62.2,
+      "end": 63.44,
+      "text": "Ah, Monsieur!…"
+    },
+    {
+      "role": 0,
+      "start": 63.44,
+      "end": 65.33,
+      "text": "Holding out his hand to him."
+    },
+    {
+      "role": 2,
+      "start": 65.33,
+      "end": 71.21,
+      "text": "Ragueneau, Weep not so bitterly!… What do you now, Old comrade?"
+    },
+    {
+      "role": 0,
+      "start": 71.21,
+      "end": 72.73,
+      "text": "Amid his tears."
+    },
+    {
+      "role": 4,
+      "start": 72.73,
+      "end": 75.07,
+      "text": "Trim the lights for Moliere's stage."
+    },
+    {
+      "role": 2,
+      "start": 75.07,
+      "end": 76.24,
+      "text": "Moliere!"
+    },
+    {
+      "role": 4,
+      "start": 76.24,
+      "end": 84.78,
+      "text": "Yes; but I shall leave to-morrow. I cannot bear it!—Yesterday, they played 'Scapin'—I saw he'd thieved a scene from you!"
+    },
+    {
+      "role": 1,
+      "start": 84.78,
+      "end": 87.33,
+      "text": "What! a whole scene?"
+    },
+    {
+      "role": 4,
+      "start": 87.33,
+      "end": 92.47,
+      "text": "Oh, yes, indeed, Monsieur, The famous one, 'Que Diable allait-il faire?'"
+    },
+    {
+      "role": 1,
+      "start": 92.47,
+      "end": 94.53,
+      "text": "Moliere has stolen that?"
+    },
+    {
+      "role": 2,
+      "start": 94.53,
+      "end": 96.38,
+      "text": "Tut! He did well!…"
+    },
+    {
+      "role": 0,
+      "start": 96.38,
+      "end": 97.32,
+      "text": "To Ragueneau."
+    },
+    {
+      "role": 2,
+      "start": 97.32,
+      "end": 101.51,
+      "text": "How went the scene? It told—I think it told?"
+    },
+    {
+      "role": 0,
+      "start": 101.51,
+      "end": 102.55,
+      "text": "Sobbing."
+    },
+    {
+      "role": 4,
+      "start": 102.55,
+      "end": 104.05,
+      "text": "Ah! how they laughed!"
+    },
+    {
+      "role": 2,
+      "start": 104.05,
+      "end": 108.68,
+      "text": "Look you, it was my life To be the prompter every one forgets!"
+    },
+    {
+      "role": 0,
+      "start": 108.68,
+      "end": 109.69,
+      "text": "To Roxane."
+    },
+    {
+      "role": 2,
+      "start": 109.69,
+      "end": 124.88,
+      "text": "That night when 'neath your window Christian spoke—Under your balcony, you remember? Well! There was the allegory of my whole life: I, in the shadow, at the ladder's foot, While others lightly mount to Love and Fame!"
+    },
+    {
+      "role": 2,
+      "start": 124.88,
+      "end": 137.39,
+      "text": "Just! very just! Here on the threshold drear Of death, I pay my tribute with the rest, To Moliere's genius,—Christian's fair face!"
+    },
+    {
+      "role": 0,
+      "start": 137.39,
+      "end": 143.89,
+      "text": "The chapel-bell chimes. The nuns are seen passing down the alley at the back, to say their office."
+    },
+    {
+      "role": 2,
+      "start": 143.89,
+      "end": 148.95,
+      "text": "Let them go pray, go pray, when the bell rings!"
+    },
+    {
+      "role": 0,
+      "start": 148.95,
+      "end": 150.55,
+      "text": "Rising and calling."
+    },
+    {
+      "role": 3,
+      "start": 150.55,
+      "end": 152.29,
+      "text": "Sister! Sister!"
+    },
+    {
+      "role": 0,
+      "start": 152.29,
+      "end": 153.57,
+      "text": "Holding her fast."
+    },
+    {
+      "role": 2,
+      "start": 153.57,
+      "end": 158.99,
+      "text": "Call no one. Leave me not; When you come back, I should be gone for aye."
+    },
+    {
+      "role": 0,
+      "start": 158.99,
+      "end": 162.96,
+      "text": "The nuns have all entered the chapel. The organ sounds."
+    },
+    {
+      "role": 2,
+      "start": 162.96,
+      "end": 167.07,
+      "text": "I was somewhat fain for music—hark! 'tis come."
+    },
+    {
+      "role": 3,
+      "start": 167.07,
+      "end": 169.7,
+      "text": "Live, for I love you!"
+    },
+    {
+      "role": 2,
+      "start": 169.7,
+      "end": 181.84,
+      "text": "No, In fairy tales When to the ill-starred Prince the lady says 'I love you!' all his ugliness fades fast—But I remain the same, up to the last!"
+    },
+    {
+      "role": 3,
+      "start": 181.84,
+      "end": 185.57,
+      "text": "I have marred your life—I, I!"
+    },
+    {
+      "role": 2,
+      "start": 185.57,
+      "end": 207.6,
+      "text": "You blessed my life! Never on me had rested woman's love. My mother even could not find me fair: I had no sister; and, when grown a man, I feared the mistress who would mock at me. But I have had your friendship—grace to you A woman's charm has passed across my path."
+    },
+    {
+      "role": 0,
+      "start": 207.6,
+      "end": 210.7,
+      "text": "Pointing to the moon, which is seen between the trees."
+    },
+    {
+      "role": 1,
+      "start": 210.7,
+      "end": 212.96,
+      "text": "Your other lady-love is come."
+    },
+    {
+      "role": 0,
+      "start": 212.96,
+      "end": 214.0,
+      "text": "Smiling."
+    },
+    {
+      "role": 2,
+      "start": 214.0,
+      "end": 215.24,
+      "text": "I see."
+    },
+    {
+      "role": 3,
+      "start": 215.24,
+      "end": 220.65,
+      "text": "I loved but once, yet twice I lose my love!"
+    },
+    {
+      "role": 2,
+      "start": 220.65,
+      "end": 227.44,
+      "text": "Hark you, Le Bret! I soon shall reach the moon. To-night, alone, with no projectile's aid!…"
+    },
+    {
+      "role": 1,
+      "start": 227.44,
+      "end": 228.86,
+      "text": "What are you saying?"
+    },
+    {
+      "role": 2,
+      "start": 228.86,
+      "end": 242.24,
+      "text": "I tell you, it is there, There, that they send me for my Paradise, There I shall find at last the souls I love, In exile,—Galileo—Socrates!"
+    },
+    {
+      "role": 0,
+      "start": 242.24,
+      "end": 242.24,
+      "text": "Rebelliously."
+    },
+    {
+      "role": 1,
+      "start": 242.24,
+      "end": 253.82,
+      "text": "No, no! It is too clumsy, too unjust! So great a heart! So great a poet! Die Like this? what, die…?"
+    },
+    {
+      "role": 2,
+      "start": 253.82,
+      "end": 257.21,
+      "text": "Hark to Le Bret, who scolds!"
+    },
+    {
+      "role": 0,
+      "start": 257.21,
+      "end": 257.21,
+      "text": "Weeping."
+    },
+    {
+      "role": 1,
+      "start": 257.21,
+      "end": 258.59,
+      "text": "Dear friend…"
+    },
+    {
+      "role": 0,
+      "start": 258.59,
+      "end": 261.0,
+      "text": "Starting up, his eyes wild."
+    },
+    {
+      "role": 2,
+      "start": 261.0,
+      "end": 266.94,
+      "text": "What ho! Cadets of Gascony! The elemental mass—ah yes! The hic…"
+    },
+    {
+      "role": 1,
+      "start": 266.94,
+      "end": 269.97,
+      "text": "His science still—he raves!"
+    },
+    {
+      "role": 2,
+      "start": 269.97,
+      "end": 271.72,
+      "text": "Copernicus Said…"
+    },
+    {
+      "role": 3,
+      "start": 271.72,
+      "end": 272.41,
+      "text": "Oh!"
+    },
+    {
+      "role": 2,
+      "start": 272.41,
+      "end": 291.1,
+      "text": "Mais que diable allait-il faire, Mais que diable allait-il faire dans cette galere?… Philosopher, metaphysician, Rhymer, brawler, and musician, Famed for his lunar expedition, And the unnumbered duels he fought,—And lover also,—"
+    },
+    {
+      "role": 2,
+      "start": 291.1,
+      "end": 306.9,
+      "text": "by interposition!—Here lies Hercule Savinien De Cyrano de Bergerac, Who was everything, yet was naught. I cry you pardon, but I may not stay; See, the moon-ray that comes to call me hence!"
+    },
+    {
+      "role": 0,
+      "start": 306.9,
+      "end": 314.44,
+      "text": "He has fallen back in his chair; the sobs of Roxane recall him to reality; he looks long at her, and, touching her veil."
+    },
+    {
+      "role": 2,
+      "start": 314.44,
+      "end": 329.89,
+      "text": "I would not bid you mourn less faithfully That good, brave Christian: I would only ask That when my body shall be cold in clay You wear those sable mourning weeds for two, And mourn awhile for me, in mourning him."
+    },
+    {
+      "role": 3,
+      "start": 329.89,
+      "end": 331.82,
+      "text": "I swear it you!…"
+    },
+    {
+      "role": 0,
+      "start": 331.82,
+      "end": 335.04,
+      "text": "Shivering violently, then suddenly rising."
+    },
+    {
+      "role": 2,
+      "start": 335.04,
+      "end": 338.45,
+      "text": "Not there! what, seated?—no!"
+    },
+    {
+      "role": 0,
+      "start": 338.45,
+      "end": 340.08,
+      "text": "They spring toward him."
+    },
+    {
+      "role": 2,
+      "start": 340.08,
+      "end": 341.57,
+      "text": "Let no one hold me up—"
+    },
+    {
+      "role": 0,
+      "start": 341.57,
+      "end": 343.92,
+      "text": "He props himself against the tree."
+    },
+    {
+      "role": 2,
+      "start": 343.92,
+      "end": 345.2,
+      "text": "Only the tree!"
+    },
+    {
+      "role": 0,
+      "start": 345.2,
+      "end": 346.37,
+      "text": "Silence."
+    },
+    {
+      "role": 2,
+      "start": 346.37,
+      "end": 352.76,
+      "text": "It comes. E'en now my feet have turned to stone, My hands are gloved with lead!"
+    },
+    {
+      "role": 0,
+      "start": 352.76,
+      "end": 354.07,
+      "text": "He stands erect."
+    },
+    {
+      "role": 2,
+      "start": 354.07,
+      "end": 357.75,
+      "text": "But since Death comes, I meet him still afoot,"
+    },
+    {
+      "role": 0,
+      "start": 357.75,
+      "end": 359.19,
+      "text": "He draws his sword."
+    },
+    {
+      "role": 2,
+      "start": 359.19,
+      "end": 360.71,
+      "text": "And sword in hand!"
+    },
+    {
+      "role": 1,
+      "start": 360.71,
+      "end": 361.96,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 361.96,
+      "end": 363.14,
+      "text": "Half fainting."
+    },
+    {
+      "role": 3,
+      "start": 363.14,
+      "end": 364.26,
+      "text": "Cyrano!"
+    },
+    {
+      "role": 0,
+      "start": 364.26,
+      "end": 366.32,
+      "text": "All shrink back in terror."
+    },
+    {
+      "role": 2,
+      "start": 366.32,
+      "end": 372.71,
+      "text": "Why, I well believe He dares to mock my nose? Ho! insolent!"
+    },
+    {
+      "role": 0,
+      "start": 372.71,
+      "end": 374.12,
+      "text": "He raises his sword."
+    },
+    {
+      "role": 2,
+      "start": 374.12,
+      "end": 391.96,
+      "text": "What say you? It is useless? Ay, I know But who fights ever hoping for success? I fought for lost cause, and for fruitless quest! You there, who are you!—You are thousands! Ah! I know you now, old enemies of mine! Falsehood!"
+    },
+    {
+      "role": 0,
+      "start": 391.96,
+      "end": 393.91,
+      "text": "He strikes in air with his sword."
+    },
+    {
+      "role": 2,
+      "start": 393.91,
+      "end": 399.35,
+      "text": "Have at you! Ha! and Compromise! Prejudice, Treachery!…"
+    },
+    {
+      "role": 0,
+      "start": 399.35,
+      "end": 400.43,
+      "text": "He strikes."
+    },
+    {
+      "role": 2,
+      "start": 400.43,
+      "end": 414.21,
+      "text": "Surrender, I? Parley? No, never! You too, Folly,—you? I know that you will lay me low at last; Let be! Yet I fall fighting, fighting still!"
+    },
+    {
+      "role": 0,
+      "start": 414.21,
+      "end": 417.65,
+      "text": "He makes passes in the air, and stops, breathless."
+    },
+    {
+      "role": 2,
+      "start": 417.65,
+      "end": 427.12,
+      "text": "You strip from me the laurel and the rose! Take all! Despite you there is yet one thing I hold against you all, and when, to-night,"
+    },
+    {
+      "role": 2,
+      "start": 427.12,
+      "end": 442.88,
+      "text": "I enter Christ's fair courts, and, lowly bowed, Sweep with doffed casque the heavens' threshold blue, One thing is left, that, void of stain or smutch, I bear away despite you."
+    },
+    {
+      "role": 0,
+      "start": 442.88,
+      "end": 452.2,
+      "text": "He springs forward, his sword raised; it falls from his hand; he staggers, falls back into the arms of Le Bret and Ragueneau."
+    },
+    {
+      "role": 0,
+      "start": 452.2,
+      "end": 454.39,
+      "text": "Bending and kissing his forehead."
+    },
+    {
+      "role": 3,
+      "start": 454.39,
+      "end": 455.43,
+      "text": "'Tis?…"
+    },
+    {
+      "role": 0,
+      "start": 455.43,
+      "end": 459.25,
+      "text": "Opening his eyes, recognizing her, and smiling."
+    },
+    {
+      "role": 2,
+      "start": 459.25,
+      "end": 461.7,
+      "text": "My panache."
+    },
+    {
+      "role": 0,
+      "start": 461.7,
+      "end": 462.93,
+      "text": "Curtain."
+    }
+  ]
+}

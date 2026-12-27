@@ -1,0 +1,2201 @@
+{
+  "id": "cyrano-1-4",
+  "title": "The Nose and the Duel",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Narrator",
+    "Montfleury",
+    "First Marquis",
+    "Cyrano",
+    "All the Marquises",
+    "Voice",
+    "Another Voice",
+    "Pit",
+    "Crowd",
+    "Burgher",
+    "Lady",
+    "Lord",
+    "Page",
+    "House",
+    "Boxes",
+    "Bellerose",
+    "Jodelet",
+    "Some",
+    "Others",
+    "Young Man",
+    "Precieuses",
+    "Le Bret",
+    "Bore",
+    "De Guiche",
+    "Viscount de Valvert",
+    "Trooper",
+    "Woman",
+    "Ragueneau",
+    "Woman’s Voice",
+    "Musketeer",
+    "Cuigy",
+    "Porter",
+    "Buffet-Girl"
+  ],
+  "readers": [
+    "balaonspace",
+    "BeniaminoMassimo",
+    "MrsHand",
+    "Adamski",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "rf",
+    "CaprishaPage",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibriVox cast",
+    "wib66",
+    "ElleyKat",
+    "LibriVox cast",
+    "LibriVox cast",
+    "dotandtittle",
+    "LibriVox cast",
+    "Algy Pug",
+    "readbyme",
+    "alanmapstone",
+    "msfry",
+    "LibriVox cast",
+    "LibriVox cast",
+    "LibbyG",
+    "LibriVox cast",
+    "dotandtittle",
+    "arnaldo4455",
+    "patrickjeaton",
+    "ElleyKat"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_02_rostand_64kb.mp3",
+  "sourceRange": "00:23:59.64–00:45:02.05",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 1262.41,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.91,
+      "text": "The same. Cyrano, then Bellerose, Jodelet."
+    },
+    {
+      "role": 0,
+      "start": 5.91,
+      "end": 7.14,
+      "text": "To the marquises."
+    },
+    {
+      "role": 1,
+      "start": 7.14,
+      "end": 9.08,
+      "text": "Come to my help, my lords!"
+    },
+    {
+      "role": 0,
+      "start": 9.08,
+      "end": 10.12,
+      "text": "Carelessly."
+    },
+    {
+      "role": 2,
+      "start": 10.12,
+      "end": 11.43,
+      "text": "Go on! Go on!"
+    },
+    {
+      "role": 3,
+      "start": 11.43,
+      "end": 18.1,
+      "text": "Fat man, take warning! If you go on, I Shall feel myself constrained to cuff your face!"
+    },
+    {
+      "role": 2,
+      "start": 18.1,
+      "end": 19.41,
+      "text": "Have done!"
+    },
+    {
+      "role": 3,
+      "start": 19.41,
+      "end": 25.52,
+      "text": "And if these lords hold not their tongue Shall feel constrained to make them taste my cane!"
+    },
+    {
+      "role": 0,
+      "start": 25.52,
+      "end": 26.33,
+      "text": "Rising."
+    },
+    {
+      "role": 4,
+      "start": 26.33,
+      "end": 28.35,
+      "text": "Enough!… Montfleury…"
+    },
+    {
+      "role": 3,
+      "start": 28.35,
+      "end": 32.36,
+      "text": "If he goes not quick I will cut off his ears and slit him up!"
+    },
+    {
+      "role": 5,
+      "start": 32.36,
+      "end": 32.95,
+      "text": "But…"
+    },
+    {
+      "role": 3,
+      "start": 32.95,
+      "end": 34.06,
+      "text": "Out he goes!"
+    },
+    {
+      "role": 6,
+      "start": 34.06,
+      "end": 34.89,
+      "text": "Yet…"
+    },
+    {
+      "role": 3,
+      "start": 34.89,
+      "end": 36.24,
+      "text": "Is he not gone yet?"
+    },
+    {
+      "role": 0,
+      "start": 36.24,
+      "end": 38.56,
+      "text": "He makes the gesture of turning up his cuffs."
+    },
+    {
+      "role": 3,
+      "start": 38.56,
+      "end": 46.21,
+      "text": "Good! I shall mount the stage now, buffet-wise, To carve this fine Italian sausage—thus!"
+    },
+    {
+      "role": 0,
+      "start": 46.21,
+      "end": 47.89,
+      "text": "Trying to be dignified."
+    },
+    {
+      "role": 1,
+      "start": 47.89,
+      "end": 52.31,
+      "text": "You outrage Thalia in insulting me!"
+    },
+    {
+      "role": 0,
+      "start": 52.31,
+      "end": 53.66,
+      "text": "Very politely."
+    },
+    {
+      "role": 3,
+      "start": 53.66,
+      "end": 69.72,
+      "text": "If that Muse, Sir, who knows you not at all, Could claim acquaintance with you—oh, believe (Seeing how urn-like, fat, and slow you are) That she would make you taste her buskin's sole!"
+    },
+    {
+      "role": 7,
+      "start": 69.72,
+      "end": 74.89,
+      "text": "Montfleury! Montfleury! Come—Baro's play!"
+    },
+    {
+      "role": 0,
+      "start": 74.89,
+      "end": 76.7,
+      "text": "To those who are calling out."
+    },
+    {
+      "role": 3,
+      "start": 76.7,
+      "end": 81.75,
+      "text": "I pray you have a care! If you go on My scabbard soon will render up its blade!"
+    },
+    {
+      "role": 0,
+      "start": 81.75,
+      "end": 84.07,
+      "text": "The circle round him widens."
+    },
+    {
+      "role": 0,
+      "start": 84.07,
+      "end": 86.71,
+      "text": "Drawing back."
+    },
+    {
+      "role": 8,
+      "start": 86.71,
+      "end": 87.56,
+      "text": "Take care!"
+    },
+    {
+      "role": 0,
+      "start": 87.56,
+      "end": 88.39,
+      "text": "To Montfleury."
+    },
+    {
+      "role": 3,
+      "start": 88.39,
+      "end": 90.57,
+      "text": "Leave the stage!"
+    },
+    {
+      "role": 0,
+      "start": 90.57,
+      "end": 92.14,
+      "text": "Coming near and grumbling."
+    },
+    {
+      "role": 8,
+      "start": 92.14,
+      "end": 93.78,
+      "text": "Oh!—"
+    },
+    {
+      "role": 3,
+      "start": 93.78,
+      "end": 95.16,
+      "text": "Did some one speak?"
+    },
+    {
+      "role": 0,
+      "start": 95.16,
+      "end": 96.53,
+      "text": "They draw back again."
+    },
+    {
+      "role": 0,
+      "start": 96.53,
+      "end": 98.85,
+      "text": "Singing at the back."
+    },
+    {
+      "role": 5,
+      "start": 98.85,
+      "end": 111.24,
+      "text": "Monsieur de Cyrano Displays his tyrannies: A fig for tyrants! What, ho! Come! Play us 'La Clorise!'"
+    },
+    {
+      "role": 0,
+      "start": 111.24,
+      "end": 111.24,
+      "text": "Singing."
+    },
+    {
+      "role": 7,
+      "start": 111.24,
+      "end": 114.1,
+      "text": "'La Clorise!' 'La Clorise!'…"
+    },
+    {
+      "role": 3,
+      "start": 114.1,
+      "end": 119.49,
+      "text": "Let me but hear once more that foolish rhyme, I slaughter every man of you."
+    },
+    {
+      "role": 9,
+      "start": 119.49,
+      "end": 121.48,
+      "text": "Oh! Samson?"
+    },
+    {
+      "role": 3,
+      "start": 121.48,
+      "end": 126.67,
+      "text": "Yes Samson! Will you lend your jawbone, Sir?"
+    },
+    {
+      "role": 0,
+      "start": 126.67,
+      "end": 128.54,
+      "text": "In the boxes."
+    },
+    {
+      "role": 10,
+      "start": 128.54,
+      "end": 129.81,
+      "text": "Outrageous!"
+    },
+    {
+      "role": 11,
+      "start": 129.81,
+      "end": 130.98,
+      "text": "Scandalous!"
+    },
+    {
+      "role": 9,
+      "start": 130.98,
+      "end": 132.6,
+      "text": "'Tis most annoying!"
+    },
+    {
+      "role": 12,
+      "start": 132.6,
+      "end": 136.57,
+      "text": "Fair good sport!"
+    },
+    {
+      "role": 7,
+      "start": 136.57,
+      "end": 138.32,
+      "text": "Kss!—Montfleury… Cyrano!"
+    },
+    {
+      "role": 3,
+      "start": 138.32,
+      "end": 139.39,
+      "text": "Silence!"
+    },
+    {
+      "role": 0,
+      "start": 139.39,
+      "end": 139.39,
+      "text": "Wildly excited."
+    },
+    {
+      "role": 7,
+      "start": 139.39,
+      "end": 143.25,
+      "text": "Ho-o-o-o-h! Quack! Cock-a-doodle-doo!"
+    },
+    {
+      "role": 3,
+      "start": 143.25,
+      "end": 144.22,
+      "text": "I order—"
+    },
+    {
+      "role": 12,
+      "start": 144.22,
+      "end": 145.12,
+      "text": "Miow!"
+    },
+    {
+      "role": 3,
+      "start": 145.12,
+      "end": 161.07,
+      "text": "I order silence, all! And challenge the whole pit collectively!—I write your names!—Approach, young heroes, here! Each in his turn! I cry the numbers out!—Now which of you will come to ope the lists?"
+    },
+    {
+      "role": 3,
+      "start": 161.07,
+      "end": 172.91,
+      "text": "You, Sir? No! You? No! The first duellist Shall be dispatched by me with honors due! Let all who long for death hold up their hands!"
+    },
+    {
+      "role": 0,
+      "start": 172.91,
+      "end": 174.15,
+      "text": "A silence."
+    },
+    {
+      "role": 3,
+      "start": 174.15,
+      "end": 183.76,
+      "text": "Modest? You fear to see my naked blade? Not one name?—Not one hand?—Good, I proceed!"
+    },
+    {
+      "role": 0,
+      "start": 183.76,
+      "end": 187.37,
+      "text": "Turning toward the stage, where Montfleury waits in an agony."
+    },
+    {
+      "role": 3,
+      "start": 187.37,
+      "end": 193.19,
+      "text": "The theater's too full, congested,—I Would clear it out… If not…"
+    },
+    {
+      "role": 0,
+      "start": 193.19,
+      "end": 194.71,
+      "text": "Puts his hand on his sword."
+    },
+    {
+      "role": 3,
+      "start": 194.71,
+      "end": 196.39,
+      "text": "The knife must act!"
+    },
+    {
+      "role": 1,
+      "start": 196.39,
+      "end": 198.0,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 198.0,
+      "end": 202.26,
+      "text": "Leaves his chair, and settles himself in the middle of the circle which has formed."
+    },
+    {
+      "role": 3,
+      "start": 202.26,
+      "end": 209.82,
+      "text": "I will clap my hands thrice, thus—full moon! At the third clap, eclipse yourself!"
+    },
+    {
+      "role": 0,
+      "start": 209.82,
+      "end": 209.82,
+      "text": "Amused."
+    },
+    {
+      "role": 7,
+      "start": 209.82,
+      "end": 211.16,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 211.16,
+      "end": 212.56,
+      "text": "Clapping his hands."
+    },
+    {
+      "role": 3,
+      "start": 212.56,
+      "end": 213.17,
+      "text": "One!"
+    },
+    {
+      "role": 1,
+      "start": 213.17,
+      "end": 214.16,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 214.16,
+      "end": 215.74,
+      "text": "In the boxes."
+    },
+    {
+      "role": 5,
+      "start": 215.74,
+      "end": 216.62,
+      "text": "Stay!"
+    },
+    {
+      "role": 7,
+      "start": 216.62,
+      "end": 221.1,
+      "text": "He stays… he goes… he stays…"
+    },
+    {
+      "role": 1,
+      "start": 221.1,
+      "end": 222.98,
+      "text": "I think… Gentlemen,…"
+    },
+    {
+      "role": 3,
+      "start": 222.98,
+      "end": 223.64,
+      "text": "Two!"
+    },
+    {
+      "role": 1,
+      "start": 223.64,
+      "end": 225.4,
+      "text": "I think 'twere wisest…"
+    },
+    {
+      "role": 3,
+      "start": 225.4,
+      "end": 226.32,
+      "text": "Three!"
+    },
+    {
+      "role": 0,
+      "start": 226.32,
+      "end": 232.25,
+      "text": "Montfleury disappears as through a trap. Tempest of laughs, whistling cries, etc."
+    },
+    {
+      "role": 13,
+      "start": 232.25,
+      "end": 234.41,
+      "text": "Coward… come back!"
+    },
+    {
+      "role": 0,
+      "start": 234.41,
+      "end": 238.25,
+      "text": "Delighted, sits back in his chair, arms crossed."
+    },
+    {
+      "role": 3,
+      "start": 238.25,
+      "end": 240.25,
+      "text": "Come back an if you dare!"
+    },
+    {
+      "role": 9,
+      "start": 240.25,
+      "end": 241.84,
+      "text": "Call for the orator!"
+    },
+    {
+      "role": 0,
+      "start": 241.84,
+      "end": 244.1,
+      "text": "Bellerose comes forward and bows."
+    },
+    {
+      "role": 14,
+      "start": 244.1,
+      "end": 246.18,
+      "text": "Ah! here's Bellerose!"
+    },
+    {
+      "role": 0,
+      "start": 246.18,
+      "end": 246.18,
+      "text": "Elegantly."
+    },
+    {
+      "role": 15,
+      "start": 246.18,
+      "end": 248.9,
+      "text": "My noble lords…"
+    },
+    {
+      "role": 7,
+      "start": 248.9,
+      "end": 250.86,
+      "text": "No! no! Jodelet!"
+    },
+    {
+      "role": 0,
+      "start": 250.86,
+      "end": 253.24,
+      "text": "Advancing, speaking through his nose."
+    },
+    {
+      "role": 16,
+      "start": 253.24,
+      "end": 254.14,
+      "text": "Calves!"
+    },
+    {
+      "role": 7,
+      "start": 254.14,
+      "end": 257.68,
+      "text": "Ah! bravo! good! go on!"
+    },
+    {
+      "role": 16,
+      "start": 257.68,
+      "end": 262.81,
+      "text": "No bravos, Sirs! The fat tragedian whom you all love Felt…"
+    },
+    {
+      "role": 7,
+      "start": 262.81,
+      "end": 264.21,
+      "text": "Coward!"
+    },
+    {
+      "role": 16,
+      "start": 264.21,
+      "end": 265.72,
+      "text": "…was obliged to go."
+    },
+    {
+      "role": 7,
+      "start": 265.72,
+      "end": 267.21,
+      "text": "Come back!"
+    },
+    {
+      "role": 17,
+      "start": 267.21,
+      "end": 268.3,
+      "text": "No!"
+    },
+    {
+      "role": 18,
+      "start": 268.3,
+      "end": 269.33,
+      "text": "Yes!"
+    },
+    {
+      "role": 0,
+      "start": 269.33,
+      "end": 271.23,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 19,
+      "start": 271.23,
+      "end": 276.54,
+      "text": "But pray, Sir, for what reason, say, Hate you Montfleury?"
+    },
+    {
+      "role": 0,
+      "start": 276.54,
+      "end": 278.51,
+      "text": "Graciously, still seated."
+    },
+    {
+      "role": 3,
+      "start": 278.51,
+      "end": 295.88,
+      "text": "Youthful gander, know I have two reasons—either will suffice. Primo. An actor villainous! who mouths, And heaves up like a bucket from a well The verses that should, bird-like, fly! Secundo—That is my secret…"
+    },
+    {
+      "role": 0,
+      "start": 295.88,
+      "end": 296.72,
+      "text": "Behind him."
+    },
+    {
+      "role": 9,
+      "start": 296.72,
+      "end": 302.13,
+      "text": "Shameful! You deprive us Of the 'Clorise!' I must insist…"
+    },
+    {
+      "role": 0,
+      "start": 302.13,
+      "end": 305.24,
+      "text": "Turning his chair toward the burgher, respectfully."
+    },
+    {
+      "role": 3,
+      "start": 305.24,
+      "end": 311.96,
+      "text": "Old mule! The verses of old Baro are not worth A doit! I'm glad to interrupt…"
+    },
+    {
+      "role": 0,
+      "start": 311.96,
+      "end": 313.78,
+      "text": "In the boxes."
+    },
+    {
+      "role": 20,
+      "start": 313.78,
+      "end": 318.24,
+      "text": "Our Baro!—My dear! How dares he venture!…"
+    },
+    {
+      "role": 0,
+      "start": 318.24,
+      "end": 320.92,
+      "text": "Turning his chair toward the boxes gallantly."
+    },
+    {
+      "role": 3,
+      "start": 320.92,
+      "end": 337.33,
+      "text": "Fairest ones, Radiate, bloom, hold to our lips the cup Of dreams intoxicating, Hebe-like! Or, when death strikes, charm death with your sweet smiles; Inspire our verse, but—criticise it not!"
+    },
+    {
+      "role": 15,
+      "start": 337.33,
+      "end": 340.14,
+      "text": "We must give back the entrance fees!"
+    },
+    {
+      "role": 0,
+      "start": 340.14,
+      "end": 342.23,
+      "text": "Turning his chair toward the stage."
+    },
+    {
+      "role": 3,
+      "start": 342.23,
+      "end": 350.99,
+      "text": "Bellerose, You make the first intelligent remark! Would I rend Thespis' sacred mantle? Nay!"
+    },
+    {
+      "role": 0,
+      "start": 350.99,
+      "end": 353.43,
+      "text": "He rises and throws a bag on the stage."
+    },
+    {
+      "role": 3,
+      "start": 353.43,
+      "end": 356.42,
+      "text": "Catch then the purse I throw, and hold your peace!"
+    },
+    {
+      "role": 0,
+      "start": 356.42,
+      "end": 356.42,
+      "text": "Dazzled."
+    },
+    {
+      "role": 13,
+      "start": 356.42,
+      "end": 359.25,
+      "text": "Ah! Oh!"
+    },
+    {
+      "role": 0,
+      "start": 359.25,
+      "end": 361.76,
+      "text": "Catching the purse dexterously and weighing it."
+    },
+    {
+      "role": 16,
+      "start": 361.76,
+      "end": 366.61,
+      "text": "At this price, you've authority To come each night, and stop 'Clorise,' Sir!"
+    },
+    {
+      "role": 7,
+      "start": 366.61,
+      "end": 369.69,
+      "text": "Ho!… Ho! Ho!…"
+    },
+    {
+      "role": 16,
+      "start": 369.69,
+      "end": 371.33,
+      "text": "E'en if you chase us in a pack!…"
+    },
+    {
+      "role": 15,
+      "start": 371.33,
+      "end": 372.52,
+      "text": "Clear out the hall!…"
+    },
+    {
+      "role": 16,
+      "start": 372.52,
+      "end": 374.33,
+      "text": "Get you all gone at once!"
+    },
+    {
+      "role": 0,
+      "start": 374.33,
+      "end": 391.76,
+      "text": "The people begin to go out, while Cyrano looks on with satisfaction. But the crowd soon stop on hearing the following scene, and remain where they are. The women, who, with their mantles on, are already standing up in the boxes, stop to listen, and finally reseat themselves."
+    },
+    {
+      "role": 0,
+      "start": 391.76,
+      "end": 393.29,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 21,
+      "start": 393.29,
+      "end": 395.17,
+      "text": "'Tis mad!…"
+    },
+    {
+      "role": 0,
+      "start": 395.17,
+      "end": 396.39,
+      "text": "Coming up to Cyrano."
+    },
+    {
+      "role": 22,
+      "start": 396.39,
+      "end": 402.61,
+      "text": "The actor Montfleury! 'Tis shameful! Why, he's protected by the Duke of Candal! Have you a patron?"
+    },
+    {
+      "role": 3,
+      "start": 402.61,
+      "end": 403.14,
+      "text": "No!"
+    },
+    {
+      "role": 22,
+      "start": 403.14,
+      "end": 404.03,
+      "text": "No patron?…"
+    },
+    {
+      "role": 3,
+      "start": 404.03,
+      "end": 404.6,
+      "text": "None!"
+    },
+    {
+      "role": 22,
+      "start": 404.6,
+      "end": 407.28,
+      "text": "What! no great lord to shield you with his name?"
+    },
+    {
+      "role": 0,
+      "start": 407.28,
+      "end": 407.28,
+      "text": "Irritated."
+    },
+    {
+      "role": 3,
+      "start": 407.28,
+      "end": 411.59,
+      "text": "No, I have told you twice! Must I repeat? No! no protector…"
+    },
+    {
+      "role": 0,
+      "start": 411.59,
+      "end": 412.85,
+      "text": "His hand on his sword."
+    },
+    {
+      "role": 3,
+      "start": 412.85,
+      "end": 414.45,
+      "text": "A protectress… here!"
+    },
+    {
+      "role": 22,
+      "start": 414.45,
+      "end": 415.82,
+      "text": "But you must leave the town?"
+    },
+    {
+      "role": 3,
+      "start": 415.82,
+      "end": 417.02,
+      "text": "Well, that depends!"
+    },
+    {
+      "role": 22,
+      "start": 417.02,
+      "end": 418.87,
+      "text": "The Duke has a long arm!"
+    },
+    {
+      "role": 3,
+      "start": 418.87,
+      "end": 424.58,
+      "text": "But not so long As mine, when it is lengthened out…"
+    },
+    {
+      "role": 0,
+      "start": 424.58,
+      "end": 425.69,
+      "text": "Shows his sword."
+    },
+    {
+      "role": 3,
+      "start": 425.69,
+      "end": 427.03,
+      "text": "As thus!"
+    },
+    {
+      "role": 22,
+      "start": 427.03,
+      "end": 428.53,
+      "text": "You think not to contend?"
+    },
+    {
+      "role": 3,
+      "start": 428.53,
+      "end": 429.7,
+      "text": "'Tis my idea!"
+    },
+    {
+      "role": 22,
+      "start": 429.7,
+      "end": 430.26,
+      "text": "But…"
+    },
+    {
+      "role": 3,
+      "start": 430.26,
+      "end": 432.1,
+      "text": "Show your heels! now!"
+    },
+    {
+      "role": 22,
+      "start": 432.1,
+      "end": 433.0,
+      "text": "But I…"
+    },
+    {
+      "role": 3,
+      "start": 433.0,
+      "end": 438.0,
+      "text": "Or tell me why you stare so at my nose!"
+    },
+    {
+      "role": 0,
+      "start": 438.0,
+      "end": 439.01,
+      "text": "Staggered."
+    },
+    {
+      "role": 22,
+      "start": 439.01,
+      "end": 439.78,
+      "text": "I…"
+    },
+    {
+      "role": 0,
+      "start": 439.78,
+      "end": 441.37,
+      "text": "Walking straight up to him."
+    },
+    {
+      "role": 3,
+      "start": 441.37,
+      "end": 443.64,
+      "text": "Well, what is there strange?"
+    },
+    {
+      "role": 0,
+      "start": 443.64,
+      "end": 444.71,
+      "text": "Drawing back."
+    },
+    {
+      "role": 22,
+      "start": 444.71,
+      "end": 446.05,
+      "text": "Your Grace mistakes!"
+    },
+    {
+      "role": 3,
+      "start": 446.05,
+      "end": 449.64,
+      "text": "How now? Is't soft and dangling, like a trunk?…"
+    },
+    {
+      "role": 0,
+      "start": 449.64,
+      "end": 450.49,
+      "text": "Same play."
+    },
+    {
+      "role": 22,
+      "start": 450.49,
+      "end": 451.19,
+      "text": "I never…"
+    },
+    {
+      "role": 3,
+      "start": 451.19,
+      "end": 453.56,
+      "text": "Is it crook'd, like an owl's beak?"
+    },
+    {
+      "role": 22,
+      "start": 453.56,
+      "end": 454.02,
+      "text": "I…"
+    },
+    {
+      "role": 3,
+      "start": 454.02,
+      "end": 455.54,
+      "text": "Do you see a wart upon the tip?"
+    },
+    {
+      "role": 22,
+      "start": 455.54,
+      "end": 456.28,
+      "text": "Nay…"
+    },
+    {
+      "role": 3,
+      "start": 456.28,
+      "end": 460.03,
+      "text": "Or a fly, that takes the air there? What Is there to stare at?"
+    },
+    {
+      "role": 22,
+      "start": 460.03,
+      "end": 461.02,
+      "text": "Oh…"
+    },
+    {
+      "role": 3,
+      "start": 461.02,
+      "end": 462.15,
+      "text": "What do you see?"
+    },
+    {
+      "role": 22,
+      "start": 462.15,
+      "end": 464.97,
+      "text": "But I was careful not to look—knew better."
+    },
+    {
+      "role": 3,
+      "start": 464.97,
+      "end": 467.73,
+      "text": "And why not look at it, an if you please?"
+    },
+    {
+      "role": 22,
+      "start": 467.73,
+      "end": 468.54,
+      "text": "I was…"
+    },
+    {
+      "role": 3,
+      "start": 468.54,
+      "end": 469.96,
+      "text": "Oh! it disgusts you!"
+    },
+    {
+      "role": 22,
+      "start": 469.96,
+      "end": 470.68,
+      "text": "Sir!"
+    },
+    {
+      "role": 3,
+      "start": 470.68,
+      "end": 473.03,
+      "text": "Its hue Unwholesome seems to you?"
+    },
+    {
+      "role": 22,
+      "start": 473.03,
+      "end": 473.99,
+      "text": "Sir!"
+    },
+    {
+      "role": 3,
+      "start": 473.99,
+      "end": 475.05,
+      "text": "Or its shape?"
+    },
+    {
+      "role": 22,
+      "start": 475.05,
+      "end": 477.14,
+      "text": "No, on the contrary!…"
+    },
+    {
+      "role": 3,
+      "start": 477.14,
+      "end": 481.99,
+      "text": "Why then that air Disparaging?—perchance you think it large?"
+    },
+    {
+      "role": 0,
+      "start": 481.99,
+      "end": 483.08,
+      "text": "Stammering."
+    },
+    {
+      "role": 22,
+      "start": 483.08,
+      "end": 486.51,
+      "text": "No, small, quite small—minute!"
+    },
+    {
+      "role": 3,
+      "start": 486.51,
+      "end": 492.74,
+      "text": "Minute! What now? Accuse me of a thing ridiculous! Small—my nose?"
+    },
+    {
+      "role": 22,
+      "start": 492.74,
+      "end": 494.08,
+      "text": "Heaven help me!"
+    },
+    {
+      "role": 3,
+      "start": 494.08,
+      "end": 515.29,
+      "text": "'Tis enormous! Old Flathead, empty-headed meddler, know That I am proud possessing such appendice. 'Tis well known, a big nose is indicative Of a soul affable, and kind, and courteous, Liberal, brave, just like myself, and such As you can never dare to dream yourself, Rascal contemptible!"
+    },
+    {
+      "role": 3,
+      "start": 515.29,
+      "end": 522.06,
+      "text": "For that witless face That my hand soon will come to cuff—is all As empty…"
+    },
+    {
+      "role": 0,
+      "start": 522.06,
+      "end": 522.92,
+      "text": "He cuffs him."
+    },
+    {
+      "role": 22,
+      "start": 522.92,
+      "end": 523.94,
+      "text": "Aie!"
+    },
+    {
+      "role": 3,
+      "start": 523.94,
+      "end": 532.36,
+      "text": "—of pride, of aspiration, Of feeling, poetry—of godlike spark Of all that appertains to my big nose,"
+    },
+    {
+      "role": 0,
+      "start": 532.36,
+      "end": 535.78,
+      "text": "He turns him by the shoulders, suiting the action to the word."
+    },
+    {
+      "role": 3,
+      "start": 535.78,
+      "end": 540.33,
+      "text": "As… what my boot will shortly come and kick!"
+    },
+    {
+      "role": 0,
+      "start": 540.33,
+      "end": 541.24,
+      "text": "Running away."
+    },
+    {
+      "role": 22,
+      "start": 541.24,
+      "end": 543.04,
+      "text": "Help! Call the Guard!"
+    },
+    {
+      "role": 3,
+      "start": 543.04,
+      "end": 558.99,
+      "text": "Take notice, boobies all, Who find my visage's center ornament A thing to jest at—that it is my wont—An if the jester's noble—ere we part To let him taste my steel, and not my boot!"
+    },
+    {
+      "role": 0,
+      "start": 558.99,
+      "end": 562.78,
+      "text": "Who, with the marquises, has come down from the stage."
+    },
+    {
+      "role": 23,
+      "start": 562.78,
+      "end": 566.94,
+      "text": "But he becomes a nuisance!"
+    },
+    {
+      "role": 0,
+      "start": 566.94,
+      "end": 568.22,
+      "text": "Shrugging his shoulders."
+    },
+    {
+      "role": 24,
+      "start": 568.22,
+      "end": 569.41,
+      "text": "Swaggerer!"
+    },
+    {
+      "role": 23,
+      "start": 569.41,
+      "end": 571.8,
+      "text": "Will no one put him down?…"
+    },
+    {
+      "role": 24,
+      "start": 571.8,
+      "end": 577.33,
+      "text": "No one? But wait! I'll treat him to… one of my quips!… See here!…"
+    },
+    {
+      "role": 0,
+      "start": 577.33,
+      "end": 581.53,
+      "text": "He goes up to Cyrano, who is watching him, and with a conceited air."
+    },
+    {
+      "role": 24,
+      "start": 581.53,
+      "end": 585.75,
+      "text": "Sir, your nose is… hmm… it is… very big!"
+    },
+    {
+      "role": 0,
+      "start": 585.75,
+      "end": 585.75,
+      "text": "Gravely."
+    },
+    {
+      "role": 3,
+      "start": 585.75,
+      "end": 586.78,
+      "text": "Very!"
+    },
+    {
+      "role": 0,
+      "start": 586.78,
+      "end": 586.78,
+      "text": "Laughing."
+    },
+    {
+      "role": 24,
+      "start": 586.78,
+      "end": 587.62,
+      "text": "Ha!"
+    },
+    {
+      "role": 0,
+      "start": 587.62,
+      "end": 587.62,
+      "text": "Imperturbably."
+    },
+    {
+      "role": 3,
+      "start": 587.62,
+      "end": 588.81,
+      "text": "Is that all?…"
+    },
+    {
+      "role": 24,
+      "start": 588.81,
+      "end": 589.99,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 3,
+      "start": 589.99,
+      "end": 600.5,
+      "text": "Ah no! young blade! That was a trifle short! You might have said at least a hundred things By varying the tone… like this, suppose,…"
+    },
+    {
+      "role": 3,
+      "start": 600.5,
+      "end": 605.35,
+      "text": "Aggressive: 'Sir, if I had such a nose I'd amputate it!'"
+    },
+    {
+      "role": 3,
+      "start": 605.35,
+      "end": 612.24,
+      "text": "Friendly: 'When you sup It must annoy you, dipping in your cup; You need a drinking-bowl of special shape!'"
+    },
+    {
+      "role": 3,
+      "start": 612.24,
+      "end": 619.74,
+      "text": "Descriptive: ''Tis a rock!… a peak!… a cape!—A cape, forsooth! 'Tis a peninsular!'"
+    },
+    {
+      "role": 3,
+      "start": 619.74,
+      "end": 627.69,
+      "text": "Curious: 'How serves that oblong capsular? For scissor-sheath? Or pot to hold your ink?'"
+    },
+    {
+      "role": 3,
+      "start": 627.69,
+      "end": 638.8,
+      "text": "Gracious: 'You love the little birds, I think? I see you've managed with a fond research To find their tiny claws a roomy perch!'"
+    },
+    {
+      "role": 3,
+      "start": 638.8,
+      "end": 651.1,
+      "text": "Truculent: 'When you smoke your pipe… suppose That the tobacco-smoke spouts from your nose—Do not the neighbors, as the fumes rise higher, Cry terror-struck: \"The chimney is afire\"?'"
+    },
+    {
+      "role": 3,
+      "start": 651.1,
+      "end": 658.47,
+      "text": "Considerate: 'Take care,… your head bowed low By such a weight… lest head o'er heels you go!'"
+    },
+    {
+      "role": 3,
+      "start": 658.47,
+      "end": 666.87,
+      "text": "Tender: 'Pray get a small umbrella made, Lest its bright color in the sun should fade!'"
+    },
+    {
+      "role": 3,
+      "start": 666.87,
+      "end": 678.91,
+      "text": "Pedantic: 'That beast Aristophanes Names Hippocamelelephantoles Must have possessed just such a solid lump Of flesh and bone, beneath his forehead's bump!'"
+    },
+    {
+      "role": 3,
+      "start": 678.91,
+      "end": 685.43,
+      "text": "Cavalier: 'The last fashion, friend, that hook? To hang your hat on? 'Tis a useful crook!'"
+    },
+    {
+      "role": 3,
+      "start": 685.43,
+      "end": 694.5,
+      "text": "Emphatic: 'No wind, O majestic nose, Can give THEE cold!—save when the mistral blows!'"
+    },
+    {
+      "role": 3,
+      "start": 694.5,
+      "end": 699.35,
+      "text": "Dramatic: 'When it bleeds, what a Red Sea!'"
+    },
+    {
+      "role": 3,
+      "start": 699.35,
+      "end": 702.89,
+      "text": "Admiring: 'Sign for a perfumery!'"
+    },
+    {
+      "role": 3,
+      "start": 702.89,
+      "end": 706.64,
+      "text": "Lyric: 'Is this a conch?… a Triton you?'"
+    },
+    {
+      "role": 3,
+      "start": 706.64,
+      "end": 710.55,
+      "text": "Simple: 'When is the monument on view?'"
+    },
+    {
+      "role": 3,
+      "start": 710.55,
+      "end": 716.96,
+      "text": "Rustic: 'That thing a nose? Marry-come-up! 'Tis a dwarf pumpkin, or a prize turnip!'"
+    },
+    {
+      "role": 3,
+      "start": 716.96,
+      "end": 720.27,
+      "text": "Military: 'Point against cavalry!'"
+    },
+    {
+      "role": 3,
+      "start": 720.27,
+      "end": 725.26,
+      "text": "Practical: 'Put it in a lottery! Assuredly 'twould be the biggest prize!'"
+    },
+    {
+      "role": 3,
+      "start": 725.26,
+      "end": 734.25,
+      "text": "Or… parodying Pyramus' sighs… 'Behold the nose that mars the harmony Of its master's phiz! blushing its treachery!'"
+    },
+    {
+      "role": 3,
+      "start": 734.25,
+      "end": 752.04,
+      "text": "—Such, my dear sir, is what you might have said, Had you of wit or letters the least jot: But, O most lamentable man!—of wit You never had an atom, and of letters You have three letters only!—they spell Ass!"
+    },
+    {
+      "role": 3,
+      "start": 752.04,
+      "end": 766.67,
+      "text": "And—had you had the necessary wit, To serve me all the pleasantries I quote Before this noble audience… e'en so, You would not have been let to utter one—Nay, not the half or quarter of such jest!"
+    },
+    {
+      "role": 3,
+      "start": 766.67,
+      "end": 772.8,
+      "text": "I take them from myself all in good part, But not from any other man that breathes!"
+    },
+    {
+      "role": 0,
+      "start": 772.8,
+      "end": 775.29,
+      "text": "Trying to draw away the dismayed viscount."
+    },
+    {
+      "role": 23,
+      "start": 775.29,
+      "end": 776.6,
+      "text": "Come away, Viscount!"
+    },
+    {
+      "role": 0,
+      "start": 776.6,
+      "end": 778.06,
+      "text": "Choking with rage."
+    },
+    {
+      "role": 24,
+      "start": 778.06,
+      "end": 787.52,
+      "text": "Hear his arrogance! A country lout who… who… has got no gloves! Who goes out without sleeve-knots, ribbons, lace!"
+    },
+    {
+      "role": 3,
+      "start": 787.52,
+      "end": 810.29,
+      "text": "True; all my elegances are within. I do not prank myself out, puppy-like; My toilet is more thorough, if less gay; I would not sally forth—a half-washed-out Affront upon my cheek—a conscience Yellow-eyed, bilious, from its sodden sleep, A ruffled honor,… scruples grimed and dull! I show no bravery of shining gems."
+    },
+    {
+      "role": 3,
+      "start": 810.29,
+      "end": 834.0,
+      "text": "Truth, Independence, are my fluttering plumes. 'Tis not my form I lace to make me slim, But brace my soul with efforts as with stays, Covered with exploits, not with ribbon-knots, My spirit bristling high like your mustaches, I, traversing the crowds and chattering groups Make Truth ring bravely out like clash of spurs!"
+    },
+    {
+      "role": 24,
+      "start": 834.0,
+      "end": 835.31,
+      "text": "But, Sir…"
+    },
+    {
+      "role": 3,
+      "start": 835.31,
+      "end": 845.78,
+      "text": "I wear no gloves? And what of that? I had one,… remnant of an old worn pair, And, knowing not what else to do with it, I threw it in the face of… some young fool."
+    },
+    {
+      "role": 24,
+      "start": 845.78,
+      "end": 850.03,
+      "text": "Base scoundrel! Rascally flat-footed lout!"
+    },
+    {
+      "role": 0,
+      "start": 850.03,
+      "end": 854.5,
+      "text": "Taking off his hat, and bowing as if the viscount had introduced himself."
+    },
+    {
+      "role": 3,
+      "start": 854.5,
+      "end": 860.43,
+      "text": "Ah?… and I, Cyrano Savinien Hercule de Bergerac"
+    },
+    {
+      "role": 0,
+      "start": 860.43,
+      "end": 861.41,
+      "text": "Laughter."
+    },
+    {
+      "role": 0,
+      "start": 861.41,
+      "end": 861.41,
+      "text": "Angrily."
+    },
+    {
+      "role": 24,
+      "start": 861.41,
+      "end": 862.76,
+      "text": "Buffoon!"
+    },
+    {
+      "role": 0,
+      "start": 862.76,
+      "end": 865.77,
+      "text": "Calling out as if he had been seized with the cramp."
+    },
+    {
+      "role": 3,
+      "start": 865.77,
+      "end": 867.4,
+      "text": "Aie! Aie!"
+    },
+    {
+      "role": 0,
+      "start": 867.4,
+      "end": 869.44,
+      "text": "Who was going away, turns back."
+    },
+    {
+      "role": 24,
+      "start": 869.44,
+      "end": 872.33,
+      "text": "What on earth is the fellow saying now?"
+    },
+    {
+      "role": 0,
+      "start": 872.33,
+      "end": 874.22,
+      "text": "With grimaces of pain."
+    },
+    {
+      "role": 3,
+      "start": 874.22,
+      "end": 883.38,
+      "text": "It must be moved—it's getting stiff, I vow,—This comes of leaving it in idleness! Aie!…"
+    },
+    {
+      "role": 24,
+      "start": 883.38,
+      "end": 884.93,
+      "text": "What ails you?"
+    },
+    {
+      "role": 3,
+      "start": 884.93,
+      "end": 888.93,
+      "text": "The cramp! cramp in my sword!"
+    },
+    {
+      "role": 0,
+      "start": 888.93,
+      "end": 890.22,
+      "text": "Drawing his sword."
+    },
+    {
+      "role": 24,
+      "start": 890.22,
+      "end": 890.94,
+      "text": "Good!"
+    },
+    {
+      "role": 3,
+      "start": 890.94,
+      "end": 893.67,
+      "text": "You shall feel a charming little stroke!"
+    },
+    {
+      "role": 0,
+      "start": 893.67,
+      "end": 894.94,
+      "text": "Contemptuously."
+    },
+    {
+      "role": 24,
+      "start": 894.94,
+      "end": 895.77,
+      "text": "Poet!…"
+    },
+    {
+      "role": 3,
+      "start": 895.77,
+      "end": 905.42,
+      "text": "Ay, poet, Sir! In proof of which, While we fence, presto! all extempore I will compose a ballade."
+    },
+    {
+      "role": 24,
+      "start": 905.42,
+      "end": 906.78,
+      "text": "A ballade?"
+    },
+    {
+      "role": 3,
+      "start": 906.78,
+      "end": 909.21,
+      "text": "Belike you know not what a ballade is."
+    },
+    {
+      "role": 24,
+      "start": 909.21,
+      "end": 910.14,
+      "text": "But…"
+    },
+    {
+      "role": 0,
+      "start": 910.14,
+      "end": 912.76,
+      "text": "Reciting, as if repeating a lesson."
+    },
+    {
+      "role": 3,
+      "start": 912.76,
+      "end": 919.11,
+      "text": "Know then that the ballade should contain Three eight-versed couplets…"
+    },
+    {
+      "role": 0,
+      "start": 919.11,
+      "end": 920.2,
+      "text": "Stamping."
+    },
+    {
+      "role": 24,
+      "start": 920.2,
+      "end": 921.25,
+      "text": "Oh!"
+    },
+    {
+      "role": 0,
+      "start": 921.25,
+      "end": 922.79,
+      "text": "Still reciting."
+    },
+    {
+      "role": 3,
+      "start": 922.79,
+      "end": 927.51,
+      "text": "And an envoi Of four lines…"
+    },
+    {
+      "role": 24,
+      "start": 927.51,
+      "end": 928.24,
+      "text": "You…"
+    },
+    {
+      "role": 3,
+      "start": 928.24,
+      "end": 933.39,
+      "text": "I'll make one while we fight; And touch you at the final line."
+    },
+    {
+      "role": 24,
+      "start": 933.39,
+      "end": 934.2,
+      "text": "No!"
+    },
+    {
+      "role": 3,
+      "start": 934.2,
+      "end": 934.87,
+      "text": "No?"
+    },
+    {
+      "role": 0,
+      "start": 934.87,
+      "end": 936.0,
+      "text": "Declaiming."
+    },
+    {
+      "role": 3,
+      "start": 936.0,
+      "end": 943.95,
+      "text": "The duel in Hotel of Burgundy—fought By De Bergerac and a good-for-naught!"
+    },
+    {
+      "role": 24,
+      "start": 943.95,
+      "end": 946.62,
+      "text": "What may that be, an if you please?"
+    },
+    {
+      "role": 3,
+      "start": 946.62,
+      "end": 947.2,
+      "text": "The title."
+    },
+    {
+      "role": 0,
+      "start": 947.2,
+      "end": 947.2,
+      "text": "In great excitement."
+    },
+    {
+      "role": 13,
+      "start": 947.2,
+      "end": 954.29,
+      "text": "Give room!—Good sport!—Make place!—Fair play!—No noise!"
+    },
+    {
+      "role": 0,
+      "start": 954.29,
+      "end": 974.31,
+      "text": "Tableau. A circle of curious spectators in the pit; the marquises and officers mingled with the common people; the pages climbing on each other's shoulders to see better. All the women standing up in the boxes. To the right, De Guiche and his retinue. Left, Le Bret, Ragueneau, Cyrano, etc."
+    },
+    {
+      "role": 0,
+      "start": 974.31,
+      "end": 976.34,
+      "text": "Shutting his eyes for a second."
+    },
+    {
+      "role": 3,
+      "start": 976.34,
+      "end": 980.48,
+      "text": "Wait while I choose my rhymes… I have them now!"
+    },
+    {
+      "role": 0,
+      "start": 980.48,
+      "end": 982.7,
+      "text": "He suits the action to each word."
+    },
+    {
+      "role": 3,
+      "start": 982.7,
+      "end": 1008.15,
+      "text": "I gayly doff my beaver low, And, freeing hand and heel, My heavy mantle off I throw, And I draw my polished steel; Graceful as Phoebus, round I wheel, Alert as Scaramouch, A word in your ear, Sir Spark, I steal—At the envoi's end, I touch!"
+    },
+    {
+      "role": 0,
+      "start": 1008.15,
+      "end": 1009.42,
+      "text": "They engage."
+    },
+    {
+      "role": 3,
+      "start": 1009.42,
+      "end": 1032.75,
+      "text": "Better for you had you lain low; Where skewer my cock? In the heel?—In the heart, your ribbon blue below?—In the hip, and make you kneel? Ho for the music of clashing steel!—What now?—A hit? Not much! 'Twill be in the paunch the stroke I steal, When, at the envoi, I touch."
+    },
+    {
+      "role": 3,
+      "start": 1032.75,
+      "end": 1060.07,
+      "text": "Oh, for a rhyme, a rhyme in o?—You wriggle, starch-white, my eel? A rhyme! a rhyme! The white feather you SHOW! Tac! I parry the point of your steel;—The point you hoped to make me feel; I open the line, now clutch Your spit, Sir Scullion—slow your zeal! At the envoi's end, I touch."
+    },
+    {
+      "role": 0,
+      "start": 1060.07,
+      "end": 1061.72,
+      "text": "He declaims solemnly."
+    },
+    {
+      "role": 3,
+      "start": 1061.72,
+      "end": 1073.05,
+      "text": "Envoi. Prince, pray Heaven for your soul's weal! I move a pace—lo, such! and such! Cut over—feint!"
+    },
+    {
+      "role": 0,
+      "start": 1073.05,
+      "end": 1073.91,
+      "text": "Thrusting."
+    },
+    {
+      "role": 3,
+      "start": 1073.91,
+      "end": 1076.06,
+      "text": "What ho! You reel?"
+    },
+    {
+      "role": 0,
+      "start": 1076.06,
+      "end": 1078.87,
+      "text": "The viscount staggers. Cyrano salutes."
+    },
+    {
+      "role": 3,
+      "start": 1078.87,
+      "end": 1083.07,
+      "text": "At the envoi's end, I touch!"
+    },
+    {
+      "role": 0,
+      "start": 1083.07,
+      "end": 1101.36,
+      "text": "Acclamations. Applause in the boxes. Flowers and handkerchiefs are thrown down. The officers surround Cyrano, congratulating him. Ragueneau dances for joy. Le Bret is happy, but anxious. The viscount's friends hold him up and bear him away."
+    },
+    {
+      "role": 0,
+      "start": 1101.36,
+      "end": 1101.36,
+      "text": "With one long shout."
+    },
+    {
+      "role": 8,
+      "start": 1101.36,
+      "end": 1102.96,
+      "text": "Ah!"
+    },
+    {
+      "role": 25,
+      "start": 1102.96,
+      "end": 1104.24,
+      "text": "'Tis superb!"
+    },
+    {
+      "role": 26,
+      "start": 1104.24,
+      "end": 1105.51,
+      "text": "A pretty stroke!"
+    },
+    {
+      "role": 27,
+      "start": 1105.51,
+      "end": 1106.5,
+      "text": "A marvel!"
+    },
+    {
+      "role": 2,
+      "start": 1106.5,
+      "end": 1107.5,
+      "text": "A novelty!"
+    },
+    {
+      "role": 21,
+      "start": 1107.5,
+      "end": 1109.5,
+      "text": "O madman!"
+    },
+    {
+      "role": 0,
+      "start": 1109.5,
+      "end": 1111.84,
+      "text": "Presses round Cyrano. Chorus of."
+    },
+    {
+      "role": 8,
+      "start": 1111.84,
+      "end": 1118.19,
+      "text": "Compliments! Bravo! Let me congratulate!… Quite unsurpassed!…"
+    },
+    {
+      "role": 28,
+      "start": 1118.19,
+      "end": 1120.58,
+      "text": "There is a hero for you!…"
+    },
+    {
+      "role": 0,
+      "start": 1120.58,
+      "end": 1123.3,
+      "text": "Advancing to Cyrano with outstretched hand."
+    },
+    {
+      "role": 29,
+      "start": 1123.3,
+      "end": 1134.72,
+      "text": "Sir, permit; Naught could be finer—I'm a judge I think; I stamped, i' faith!—to show my admiration!"
+    },
+    {
+      "role": 0,
+      "start": 1134.72,
+      "end": 1135.94,
+      "text": "He goes away."
+    },
+    {
+      "role": 0,
+      "start": 1135.94,
+      "end": 1136.97,
+      "text": "To Cuigy."
+    },
+    {
+      "role": 3,
+      "start": 1136.97,
+      "end": 1138.49,
+      "text": "Who is that gentleman?"
+    },
+    {
+      "role": 30,
+      "start": 1138.49,
+      "end": 1140.39,
+      "text": "Why—D'Artagnan!"
+    },
+    {
+      "role": 0,
+      "start": 1140.39,
+      "end": 1142.29,
+      "text": "To Cyrano, taking his arm."
+    },
+    {
+      "role": 21,
+      "start": 1142.29,
+      "end": 1143.54,
+      "text": "A word with you!…"
+    },
+    {
+      "role": 3,
+      "start": 1143.54,
+      "end": 1145.43,
+      "text": "Wait; let the rabble go!…"
+    },
+    {
+      "role": 0,
+      "start": 1145.43,
+      "end": 1146.47,
+      "text": "To Bellerose."
+    },
+    {
+      "role": 3,
+      "start": 1146.47,
+      "end": 1147.49,
+      "text": "May I stay?"
+    },
+    {
+      "role": 0,
+      "start": 1147.49,
+      "end": 1148.43,
+      "text": "Respectfully."
+    },
+    {
+      "role": 15,
+      "start": 1148.43,
+      "end": 1149.66,
+      "text": "Without doubt!"
+    },
+    {
+      "role": 0,
+      "start": 1149.66,
+      "end": 1152.43,
+      "text": "Cries are heard outside."
+    },
+    {
+      "role": 0,
+      "start": 1152.43,
+      "end": 1153.44,
+      "text": "Who has looked out."
+    },
+    {
+      "role": 16,
+      "start": 1153.44,
+      "end": 1155.25,
+      "text": "They hoot Montfleury!"
+    },
+    {
+      "role": 0,
+      "start": 1155.25,
+      "end": 1156.33,
+      "text": "Solemnly."
+    },
+    {
+      "role": 15,
+      "start": 1156.33,
+      "end": 1157.97,
+      "text": "Sic transit!…"
+    },
+    {
+      "role": 0,
+      "start": 1157.97,
+      "end": 1159.14,
+      "text": "To the porters."
+    },
+    {
+      "role": 15,
+      "start": 1159.14,
+      "end": 1167.04,
+      "text": "Sweep—close all, but leave the lights. We sup, but later on we must return, For a rehearsal of to-morrow's farce."
+    },
+    {
+      "role": 0,
+      "start": 1167.04,
+      "end": 1171.37,
+      "text": "Jodelet and Bellerose go out, bowing low to Cyrano."
+    },
+    {
+      "role": 0,
+      "start": 1171.37,
+      "end": 1173.04,
+      "text": "To Cyrano."
+    },
+    {
+      "role": 31,
+      "start": 1173.04,
+      "end": 1174.3,
+      "text": "You do not dine, Sir?"
+    },
+    {
+      "role": 3,
+      "start": 1174.3,
+      "end": 1174.95,
+      "text": "No."
+    },
+    {
+      "role": 0,
+      "start": 1174.95,
+      "end": 1176.38,
+      "text": "The porter goes out."
+    },
+    {
+      "role": 21,
+      "start": 1176.38,
+      "end": 1177.66,
+      "text": "Because?"
+    },
+    {
+      "role": 0,
+      "start": 1177.66,
+      "end": 1178.42,
+      "text": "Proudly."
+    },
+    {
+      "role": 3,
+      "start": 1178.42,
+      "end": 1179.67,
+      "text": "Because…"
+    },
+    {
+      "role": 0,
+      "start": 1179.67,
+      "end": 1181.96,
+      "text": "Changing his tone as the porter goes away."
+    },
+    {
+      "role": 3,
+      "start": 1181.96,
+      "end": 1183.39,
+      "text": "I have no money!…"
+    },
+    {
+      "role": 0,
+      "start": 1183.39,
+      "end": 1185.39,
+      "text": "With the action of throwing a bag."
+    },
+    {
+      "role": 21,
+      "start": 1185.39,
+      "end": 1187.87,
+      "text": "How! The bag of crowns?…"
+    },
+    {
+      "role": 3,
+      "start": 1187.87,
+      "end": 1191.39,
+      "text": "Paternal bounty, in a day, thou'rt sped!"
+    },
+    {
+      "role": 21,
+      "start": 1191.39,
+      "end": 1193.32,
+      "text": "How live the next month?…"
+    },
+    {
+      "role": 3,
+      "start": 1193.32,
+      "end": 1194.72,
+      "text": "I have nothing left."
+    },
+    {
+      "role": 21,
+      "start": 1194.72,
+      "end": 1195.85,
+      "text": "Folly!"
+    },
+    {
+      "role": 3,
+      "start": 1195.85,
+      "end": 1198.98,
+      "text": "But what a graceful action! Think!"
+    },
+    {
+      "role": 0,
+      "start": 1198.98,
+      "end": 1201.91,
+      "text": "Coughing, behind her counter."
+    },
+    {
+      "role": 32,
+      "start": 1201.91,
+      "end": 1202.88,
+      "text": "Hum!"
+    },
+    {
+      "role": 0,
+      "start": 1202.88,
+      "end": 1206.64,
+      "text": "Cyrano and Le Bret turn. She comes timidly forward."
+    },
+    {
+      "role": 32,
+      "start": 1206.64,
+      "end": 1210.06,
+      "text": "Sir, my heart mislikes to know you fast."
+    },
+    {
+      "role": 0,
+      "start": 1210.06,
+      "end": 1211.27,
+      "text": "Showing the buffet."
+    },
+    {
+      "role": 32,
+      "start": 1211.27,
+      "end": 1213.82,
+      "text": "See, all you need. Serve yourself!"
+    },
+    {
+      "role": 0,
+      "start": 1213.82,
+      "end": 1215.23,
+      "text": "Taking off his hat."
+    },
+    {
+      "role": 3,
+      "start": 1215.23,
+      "end": 1228.13,
+      "text": "Gentle child, Although my Gascon pride would else forbid To take the least bestowal from your hands, My fear of wounding you outweighs that pride, And bids accept…"
+    },
+    {
+      "role": 0,
+      "start": 1228.13,
+      "end": 1229.54,
+      "text": "He goes to the buffet."
+    },
+    {
+      "role": 3,
+      "start": 1229.54,
+      "end": 1232.32,
+      "text": "A trifle!… These few grapes."
+    },
+    {
+      "role": 0,
+      "start": 1232.32,
+      "end": 1235.74,
+      "text": "She offers him the whole bunch. He takes a few."
+    },
+    {
+      "role": 3,
+      "start": 1235.74,
+      "end": 1238.08,
+      "text": "Nay, but this bunch!…"
+    },
+    {
+      "role": 0,
+      "start": 1238.08,
+      "end": 1240.75,
+      "text": "She tries to give him wine, but he stops her."
+    },
+    {
+      "role": 3,
+      "start": 1240.75,
+      "end": 1245.64,
+      "text": "A glass of water fair!… And half a macaroon!"
+    },
+    {
+      "role": 0,
+      "start": 1245.64,
+      "end": 1247.47,
+      "text": "He gives back the other half."
+    },
+    {
+      "role": 21,
+      "start": 1247.47,
+      "end": 1249.1,
+      "text": "What foolery!"
+    },
+    {
+      "role": 32,
+      "start": 1249.1,
+      "end": 1250.55,
+      "text": "Take something else!"
+    },
+    {
+      "role": 3,
+      "start": 1250.55,
+      "end": 1254.87,
+      "text": "I take your hand to kiss."
+    },
+    {
+      "role": 0,
+      "start": 1254.87,
+      "end": 1257.77,
+      "text": "He kisses her hand as though she were a princess."
+    },
+    {
+      "role": 32,
+      "start": 1257.77,
+      "end": 1259.3,
+      "text": "Thank you, kind Sir!"
+    },
+    {
+      "role": 0,
+      "start": 1259.3,
+      "end": 1260.54,
+      "text": "She courtesies."
+    },
+    {
+      "role": 32,
+      "start": 1260.54,
+      "end": 1261.21,
+      "text": "Good-night."
+    },
+    {
+      "role": 0,
+      "start": 1261.21,
+      "end": 1262.41,
+      "text": "She goes out."
+    }
+  ]
+}

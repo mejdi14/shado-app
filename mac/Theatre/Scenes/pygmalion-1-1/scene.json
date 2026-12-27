@@ -1,0 +1,1759 @@
+{
+  "id": "pygmalion-1-1",
+  "title": "Covent Garden in the Rain",
+  "play": "Pygmalion",
+  "author": "George Bernard Shaw",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Clara",
+    "Mrs. Eynsford Hill",
+    "Bystander",
+    "Freddy",
+    "Eliza",
+    "Pickering",
+    "Higgins",
+    "Bystanders",
+    "Sarcastic Bystander"
+  ],
+  "readers": [
+    "Kirsten Ferreri & Mary Anderson",
+    "Susie G.",
+    "Gesine",
+    "Peter Yearsley",
+    "ianish",
+    "Kristin Hughes",
+    "Martin Clifton",
+    "Alex Foster",
+    "LibriVox cast",
+    "Peter Yearsley"
+  ],
+  "sourceURL": "https://archive.org/download/pygmalion_0906_librivox/pygmalion_act_1_64kb.mp3",
+  "sourceRange": "00:00:22.47–00:14:53.61",
+  "textURL": "https://www.gutenberg.org/ebooks/3825",
+  "duration": 871.14,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 18.94,
+      "text": "Covent Garden at 11.15 p.m. Torrents of heavy summer rain. Cab whistles blowing frantically in all directions. Pedestrians running for shelter into the market and under the portico of St. Paul’s Church, where there are already several people, among them a lady and her daughter in evening dress."
+    },
+    {
+      "role": 0,
+      "start": 18.94,
+      "end": 28.65,
+      "text": "They are all peering out gloomily at the rain, except one man with his back turned to the rest, who seems wholly preoccupied with a notebook in which he is writing busily."
+    },
+    {
+      "role": 0,
+      "start": 28.65,
+      "end": 31.39,
+      "text": "The church clock strikes the first quarter."
+    },
+    {
+      "role": 0,
+      "start": 31.39,
+      "end": 31.39,
+      "text": "In the space between the central pillars, close to the one on her left."
+    },
+    {
+      "role": 1,
+      "start": 31.39,
+      "end": 38.67,
+      "text": "I’m getting chilled to the bone. What can Freddy be doing all this time? He’s been gone twenty minutes."
+    },
+    {
+      "role": 0,
+      "start": 38.67,
+      "end": 38.67,
+      "text": "On her daughter’s right."
+    },
+    {
+      "role": 2,
+      "start": 38.67,
+      "end": 43.39,
+      "text": "Not so long. But he ought to have got us a cab by this."
+    },
+    {
+      "role": 0,
+      "start": 43.39,
+      "end": 43.39,
+      "text": "On the lady’s right."
+    },
+    {
+      "role": 3,
+      "start": 43.39,
+      "end": 49.41,
+      "text": "He won’t get no cab not until half-past eleven, missus, when they come back after dropping their theatre fares."
+    },
+    {
+      "role": 2,
+      "start": 49.41,
+      "end": 56.44,
+      "text": "But we must have a cab. We can’t stand here until half-past eleven. It’s too bad."
+    },
+    {
+      "role": 3,
+      "start": 56.44,
+      "end": 58.22,
+      "text": "Well, it ain’t my fault, missus."
+    },
+    {
+      "role": 1,
+      "start": 58.22,
+      "end": 62.74,
+      "text": "If Freddy had a bit of gumption, he would have got one at the theatre door."
+    },
+    {
+      "role": 2,
+      "start": 62.74,
+      "end": 64.83,
+      "text": "What could he have done, poor boy?"
+    },
+    {
+      "role": 1,
+      "start": 64.83,
+      "end": 68.03,
+      "text": "Other people got cabs. Why couldn’t he?"
+    },
+    {
+      "role": 0,
+      "start": 68.03,
+      "end": 79.16,
+      "text": "Freddy rushes in out of the rain from the Southampton Street side, and comes between them closing a dripping umbrella. He is a young man of twenty, in evening dress, very wet around the ankles."
+    },
+    {
+      "role": 1,
+      "start": 79.16,
+      "end": 81.74,
+      "text": "Well, haven’t you got a cab?"
+    },
+    {
+      "role": 4,
+      "start": 81.74,
+      "end": 84.04,
+      "text": "There’s not one to be had for love or money."
+    },
+    {
+      "role": 2,
+      "start": 84.04,
+      "end": 87.82,
+      "text": "Oh, Freddy, there must be one. You can’t have tried."
+    },
+    {
+      "role": 1,
+      "start": 87.82,
+      "end": 92.26,
+      "text": "It’s too tiresome. Do you expect us to go and get one ourselves?"
+    },
+    {
+      "role": 4,
+      "start": 92.26,
+      "end": 104.45,
+      "text": "I tell you they’re all engaged. The rain was so sudden: nobody was prepared; and everybody had to take a cab. I’ve been to Charing Cross one way and nearly to Ludgate Circus the other; and they were all engaged."
+    },
+    {
+      "role": 2,
+      "start": 104.45,
+      "end": 106.13,
+      "text": "Did you try Trafalgar Square?"
+    },
+    {
+      "role": 4,
+      "start": 106.13,
+      "end": 108.36,
+      "text": "There wasn’t one at Trafalgar Square."
+    },
+    {
+      "role": 1,
+      "start": 108.36,
+      "end": 109.71,
+      "text": "Did you try?"
+    },
+    {
+      "role": 4,
+      "start": 109.71,
+      "end": 114.16,
+      "text": "I tried as far as Charing Cross Station. Did you expect me to walk to Hammersmith?"
+    },
+    {
+      "role": 1,
+      "start": 114.16,
+      "end": 116.03,
+      "text": "You haven’t tried at all."
+    },
+    {
+      "role": 2,
+      "start": 116.03,
+      "end": 122.28,
+      "text": "You really are very helpless, Freddy. Go again; and don’t come back until you have found a cab."
+    },
+    {
+      "role": 4,
+      "start": 122.28,
+      "end": 124.33,
+      "text": "I shall simply get soaked for nothing."
+    },
+    {
+      "role": 1,
+      "start": 124.33,
+      "end": 131.5,
+      "text": "And what about us? Are we to stay here all night in this draught, with next to nothing on. You selfish pig—"
+    },
+    {
+      "role": 4,
+      "start": 131.5,
+      "end": 134.27,
+      "text": "Oh, very well: I’ll go, I’ll go."
+    },
+    {
+      "role": 0,
+      "start": 134.27,
+      "end": 143.47,
+      "text": "He opens his umbrella and dashes off Strandwards, but comes into collision with a flower girl, who is hurrying in for shelter, knocking her basket out of her hands. A blinding flash of lightning, followed instantly by a rattling peal of thunder, orchestrates the incident."
+    },
+    {
+      "role": 5,
+      "start": 143.47,
+      "end": 146.14,
+      "text": "Nah then, Freddy: look wh’ y’ gowin, deah."
+    },
+    {
+      "role": 4,
+      "start": 146.14,
+      "end": 146.71,
+      "text": "Sorry."
+    },
+    {
+      "role": 0,
+      "start": 146.71,
+      "end": 146.71,
+      "text": "He rushes off."
+    },
+    {
+      "role": 0,
+      "start": 146.71,
+      "end": 146.71,
+      "text": "Picking up her scattered flowers and replacing them in the basket."
+    },
+    {
+      "role": 5,
+      "start": 146.71,
+      "end": 151.18,
+      "text": "There’s menners f’ yer! Te-oo banches o voylets trod into the mad."
+    },
+    {
+      "role": 0,
+      "start": 151.18,
+      "end": 162.23,
+      "text": "She sits down on the plinth of the column, sorting her flowers, on the lady’s right. She is not at all an attractive person. She is perhaps eighteen, perhaps twenty, hardly older."
+    },
+    {
+      "role": 0,
+      "start": 162.23,
+      "end": 175.55,
+      "text": "She wears a little sailor hat of black straw that has long been exposed to the dust and soot of London and has seldom if ever been brushed. Her hair needs washing rather badly: its mousy color can hardly be natural."
+    },
+    {
+      "role": 0,
+      "start": 175.55,
+      "end": 185.35,
+      "text": "She wears a shoddy black coat that reaches nearly to her knees and is shaped to her waist. She has a brown skirt with a coarse apron. Her boots are much the worse for wear."
+    },
+    {
+      "role": 0,
+      "start": 185.35,
+      "end": 198.47,
+      "text": "She is no doubt as clean as she can afford to be; but compared to the ladies she is very dirty. Her features are no worse than theirs; but their condition leaves something to be desired; and she needs the services of a dentist."
+    },
+    {
+      "role": 2,
+      "start": 198.47,
+      "end": 202.58,
+      "text": "How do you know that my son’s name is Freddy, pray?"
+    },
+    {
+      "role": 5,
+      "start": 202.58,
+      "end": 215.31,
+      "text": "Ow, eez ye-ooa san, is e? Wal, fewd dan y’ de-ooty bawmz a mather should, eed now bettern to spawl a pore gel’s flahrzn than ran awy atbaht pyin. Will ye-oo py me f’them?"
+    },
+    {
+      "role": 1,
+      "start": 215.31,
+      "end": 219.28,
+      "text": "Do nothing of the sort, mother. The idea!"
+    },
+    {
+      "role": 2,
+      "start": 219.28,
+      "end": 222.09,
+      "text": "Please allow me, Clara. Have you any pennies?"
+    },
+    {
+      "role": 1,
+      "start": 222.09,
+      "end": 226.22,
+      "text": "No. I’ve nothing smaller than sixpence."
+    },
+    {
+      "role": 0,
+      "start": 226.22,
+      "end": 226.22,
+      "text": "Hopefully."
+    },
+    {
+      "role": 5,
+      "start": 226.22,
+      "end": 229.64,
+      "text": "I can give you change for a tanner, kind lady."
+    },
+    {
+      "role": 0,
+      "start": 229.64,
+      "end": 229.64,
+      "text": "To Clara."
+    },
+    {
+      "role": 2,
+      "start": 229.64,
+      "end": 231.03,
+      "text": "Give it to me."
+    },
+    {
+      "role": 0,
+      "start": 231.03,
+      "end": 231.03,
+      "text": "Clara parts reluctantly."
+    },
+    {
+      "role": 2,
+      "start": 231.03,
+      "end": 232.22,
+      "text": "Now"
+    },
+    {
+      "role": 0,
+      "start": 232.22,
+      "end": 232.22,
+      "text": "To the girl."
+    },
+    {
+      "role": 2,
+      "start": 232.22,
+      "end": 233.87,
+      "text": "This is for your flowers."
+    },
+    {
+      "role": 5,
+      "start": 233.87,
+      "end": 236.09,
+      "text": "Thank you kindly, lady."
+    },
+    {
+      "role": 1,
+      "start": 236.09,
+      "end": 240.39,
+      "text": "Make her give you the change. These things are only a penny a bunch."
+    },
+    {
+      "role": 2,
+      "start": 240.39,
+      "end": 242.43,
+      "text": "Do hold your tongue, Clara."
+    },
+    {
+      "role": 0,
+      "start": 242.43,
+      "end": 242.43,
+      "text": "To the girl."
+    },
+    {
+      "role": 2,
+      "start": 242.43,
+      "end": 244.28,
+      "text": "You can keep the change."
+    },
+    {
+      "role": 5,
+      "start": 244.28,
+      "end": 246.47,
+      "text": "Oh, thank you, lady."
+    },
+    {
+      "role": 2,
+      "start": 246.47,
+      "end": 249.84,
+      "text": "Now tell me how you know that young gentleman’s name."
+    },
+    {
+      "role": 5,
+      "start": 249.84,
+      "end": 251.04,
+      "text": "I didn’t."
+    },
+    {
+      "role": 2,
+      "start": 251.04,
+      "end": 254.66,
+      "text": "I heard you call him by it. Don’t try to deceive me."
+    },
+    {
+      "role": 0,
+      "start": 254.66,
+      "end": 254.66,
+      "text": "Protesting."
+    },
+    {
+      "role": 5,
+      "start": 254.66,
+      "end": 262.17,
+      "text": "Who’s trying to deceive you? I called him Freddy or Charlie same as you might yourself if you was talking to a stranger and wished to be pleasant."
+    },
+    {
+      "role": 0,
+      "start": 262.17,
+      "end": 262.17,
+      "text": "She sits down beside her basket."
+    },
+    {
+      "role": 1,
+      "start": 262.17,
+      "end": 267.14,
+      "text": "Sixpence thrown away! Really, mamma, you might have spared Freddy that."
+    },
+    {
+      "role": 0,
+      "start": 267.14,
+      "end": 267.14,
+      "text": "She retreats in disgust behind the pillar."
+    },
+    {
+      "role": 0,
+      "start": 267.14,
+      "end": 283.96,
+      "text": "An elderly gentleman of the amiable military type rushes into shelter, and closes a dripping umbrella. He is in the same plight as Freddy, very wet about the ankles. He is in evening dress, with a light overcoat. He takes the place left vacant by the daughter’s retirement."
+    },
+    {
+      "role": 6,
+      "start": 283.96,
+      "end": 284.99,
+      "text": "Phew!"
+    },
+    {
+      "role": 0,
+      "start": 284.99,
+      "end": 284.99,
+      "text": "To the gentleman."
+    },
+    {
+      "role": 2,
+      "start": 284.99,
+      "end": 288.19,
+      "text": "Oh, sir, is there any sign of its stopping?"
+    },
+    {
+      "role": 6,
+      "start": 288.19,
+      "end": 292.49,
+      "text": "I’m afraid not. It started worse than ever about two minutes ago."
+    },
+    {
+      "role": 0,
+      "start": 292.49,
+      "end": 292.49,
+      "text": "He goes to the plinth beside the flower girl; puts up his foot on it; and stoops to turn down his trouser ends."
+    },
+    {
+      "role": 2,
+      "start": 292.49,
+      "end": 293.9,
+      "text": "Oh, dear!"
+    },
+    {
+      "role": 0,
+      "start": 293.9,
+      "end": 293.9,
+      "text": "She retires sadly and joins her daughter."
+    },
+    {
+      "role": 0,
+      "start": 293.9,
+      "end": 293.9,
+      "text": "Taking advantage of the military gentleman’s proximity to establish friendly relations with him."
+    },
+    {
+      "role": 5,
+      "start": 293.9,
+      "end": 300.19,
+      "text": "If it’s worse it’s a sign it’s nearly over. So cheer up, Captain; and buy a flower off a poor girl."
+    },
+    {
+      "role": 6,
+      "start": 300.19,
+      "end": 302.41,
+      "text": "I’m sorry, I haven’t any change."
+    },
+    {
+      "role": 5,
+      "start": 302.41,
+      "end": 304.38,
+      "text": "I can give you change, Captain,"
+    },
+    {
+      "role": 6,
+      "start": 304.38,
+      "end": 306.58,
+      "text": "For a sovereign? I’ve nothing less."
+    },
+    {
+      "role": 5,
+      "start": 306.58,
+      "end": 313.87,
+      "text": "Garn! Oh do buy a flower off me, Captain. I can change half-a-crown. Take this for tuppence."
+    },
+    {
+      "role": 6,
+      "start": 313.87,
+      "end": 316.24,
+      "text": "Now don’t be troublesome: there’s a good girl."
+    },
+    {
+      "role": 0,
+      "start": 316.24,
+      "end": 316.24,
+      "text": "Trying his pockets."
+    },
+    {
+      "role": 6,
+      "start": 316.24,
+      "end": 321.36,
+      "text": "I really haven’t any change—Stop: here’s three hapence, if that’s any use to you."
+    },
+    {
+      "role": 0,
+      "start": 321.36,
+      "end": 321.36,
+      "text": "He retreats to the other pillar."
+    },
+    {
+      "role": 0,
+      "start": 321.36,
+      "end": 321.36,
+      "text": "Disappointed, but thinking three halfpence better than nothing."
+    },
+    {
+      "role": 5,
+      "start": 321.36,
+      "end": 322.83,
+      "text": "Thank you, sir."
+    },
+    {
+      "role": 0,
+      "start": 322.83,
+      "end": 322.83,
+      "text": "To the girl."
+    },
+    {
+      "role": 3,
+      "start": 322.83,
+      "end": 329.55,
+      "text": "You be careful: give him a flower for it. There’s a bloke here behind taking down every blessed word you’re saying."
+    },
+    {
+      "role": 0,
+      "start": 329.55,
+      "end": 329.55,
+      "text": "All turn to the man who is taking notes."
+    },
+    {
+      "role": 0,
+      "start": 329.55,
+      "end": 329.55,
+      "text": "Springing up terrified."
+    },
+    {
+      "role": 5,
+      "start": 329.55,
+      "end": 334.85,
+      "text": "I ain’t done nothing wrong by speaking to the gentleman. I’ve a right to sell flowers if I keep off the kerb."
+    },
+    {
+      "role": 0,
+      "start": 334.85,
+      "end": 334.85,
+      "text": "Hysterically."
+    },
+    {
+      "role": 5,
+      "start": 334.85,
+      "end": 340.7,
+      "text": "I’m a respectable girl: so help me, I never spoke to him except to ask him to buy a flower off me."
+    },
+    {
+      "role": 0,
+      "start": 340.7,
+      "end": 340.7,
+      "text": "General hubbub, mostly sympathetic to the flower girl, but deprecating her excessive sensibility. Cries of Don’t start hollerin. Who’s hurting you? Nobody’s going to touch you. What’s the good of fussing? Steady on. Easy, easy, etc., come from the elderly staid spectators, who pat her comfortingly."
+    },
+    {
+      "role": 0,
+      "start": 340.7,
+      "end": 340.7,
+      "text": "Less patient ones bid her shut her head, or ask her roughly what is wrong with her. A remoter group, not knowing what the matter is, crowd in and increase the noise with question and answer: What’s the row?"
+    },
+    {
+      "role": 0,
+      "start": 340.7,
+      "end": 340.7,
+      "text": "What she do? Where is he? A tec taking her down. What! him? Yes: him over there: Took money off the gentleman, etc. The flower girl, distraught and mobbed, breaks through them to the gentleman, crying mildly."
+    },
+    {
+      "role": 5,
+      "start": 340.7,
+      "end": 349.76,
+      "text": "Oh, sir, don’t let him charge me. You dunno what it means to me. They’ll take away my character and drive me on the streets for speaking to gentlemen. They—"
+    },
+    {
+      "role": 0,
+      "start": 349.76,
+      "end": 349.76,
+      "text": "Coming forward on her right, the rest crowding after him."
+    },
+    {
+      "role": 7,
+      "start": 349.76,
+      "end": 355.25,
+      "text": "There, there, there, there! Who’s hurting you, you silly girl? What do you take me for?"
+    },
+    {
+      "role": 3,
+      "start": 355.25,
+      "end": 358.24,
+      "text": "It’s all right: he’s a gentleman: look at his boots."
+    },
+    {
+      "role": 0,
+      "start": 358.24,
+      "end": 358.24,
+      "text": "Explaining to the note taker."
+    },
+    {
+      "role": 3,
+      "start": 358.24,
+      "end": 360.64,
+      "text": "She thought you was a copper’s nark, sir."
+    },
+    {
+      "role": 0,
+      "start": 360.64,
+      "end": 360.64,
+      "text": "With quick interest."
+    },
+    {
+      "role": 7,
+      "start": 360.64,
+      "end": 362.66,
+      "text": "What’s a copper’s nark?"
+    },
+    {
+      "role": 0,
+      "start": 362.66,
+      "end": 362.66,
+      "text": "Inept at definition."
+    },
+    {
+      "role": 3,
+      "start": 362.66,
+      "end": 370.13,
+      "text": "It’s a—well, it’s a copper’s nark, as you might say. What else would you call it? A sort of informer."
+    },
+    {
+      "role": 0,
+      "start": 370.13,
+      "end": 370.13,
+      "text": "Still hysterical."
+    },
+    {
+      "role": 5,
+      "start": 370.13,
+      "end": 373.35,
+      "text": "I take my Bible oath I never said a word—"
+    },
+    {
+      "role": 0,
+      "start": 373.35,
+      "end": 373.35,
+      "text": "Overbearing but good-humored."
+    },
+    {
+      "role": 7,
+      "start": 373.35,
+      "end": 376.77,
+      "text": "Oh, shut up, shut up. Do I look like a policeman?"
+    },
+    {
+      "role": 0,
+      "start": 376.77,
+      "end": 376.77,
+      "text": "Far from reassured."
+    },
+    {
+      "role": 5,
+      "start": 376.77,
+      "end": 387.85,
+      "text": "Then what did you take down my words for? How do I know whether you took me down right? You just show me what you’ve wrote about me."
+    },
+    {
+      "role": 0,
+      "start": 387.85,
+      "end": 387.85,
+      "text": "The note taker opens his book and holds it steadily under her nose, though the pressure of the mob trying to read it over his shoulders would upset a weaker man."
+    },
+    {
+      "role": 5,
+      "start": 387.85,
+      "end": 393.41,
+      "text": "What’s that? That ain’t proper writing. I can’t read that."
+    },
+    {
+      "role": 7,
+      "start": 393.41,
+      "end": 394.9,
+      "text": "I can."
+    },
+    {
+      "role": 0,
+      "start": 394.9,
+      "end": 394.9,
+      "text": "Reads, reproducing her pronunciation exactly."
+    },
+    {
+      "role": 7,
+      "start": 394.9,
+      "end": 398.21,
+      "text": "“Cheer ap, Keptin; n’ haw ya flahr orf a pore gel.”"
+    },
+    {
+      "role": 0,
+      "start": 398.21,
+      "end": 398.21,
+      "text": "Much distressed."
+    },
+    {
+      "role": 5,
+      "start": 398.21,
+      "end": 403.17,
+      "text": "It’s because I called him Captain. I meant no harm."
+    },
+    {
+      "role": 0,
+      "start": 403.17,
+      "end": 403.17,
+      "text": "To the gentleman."
+    },
+    {
+      "role": 5,
+      "start": 403.17,
+      "end": 408.07,
+      "text": "Oh, sir, don’t let him lay a charge agen me for a word like that. You—"
+    },
+    {
+      "role": 6,
+      "start": 408.07,
+      "end": 410.15,
+      "text": "Charge! I make no charge."
+    },
+    {
+      "role": 0,
+      "start": 410.15,
+      "end": 410.15,
+      "text": "To the note taker."
+    },
+    {
+      "role": 6,
+      "start": 410.15,
+      "end": 419.57,
+      "text": "Really, sir, if you are a detective, you need not begin protecting me against molestation by young women until I ask you. Anybody could see that the girl meant no harm."
+    },
+    {
+      "role": 0,
+      "start": 419.57,
+      "end": 419.57,
+      "text": "Demonstrating against police espionage."
+    },
+    {
+      "role": 8,
+      "start": 419.57,
+      "end": 431.46,
+      "text": "Course they could. What business is it of yours? You mind your own affairs. He wants promotion, he does. Taking down people’s words! Girl never said a word to him. What harm if she did? Nice thing a girl can’t shelter from the rain without being insulted, etc., etc., etc."
+    },
+    {
+      "role": 0,
+      "start": 431.46,
+      "end": 431.46,
+      "text": "She is conducted by the more sympathetic demonstrators back to her plinth, where she resumes her seat and struggles with her emotion."
+    },
+    {
+      "role": 3,
+      "start": 431.46,
+      "end": 437.56,
+      "text": "He ain’t a tec. He’s a blooming busybody: that’s what he is. I tell you, look at his boots."
+    },
+    {
+      "role": 0,
+      "start": 437.56,
+      "end": 437.56,
+      "text": "Turning on him genially."
+    },
+    {
+      "role": 7,
+      "start": 437.56,
+      "end": 440.59,
+      "text": "And how are all your people down at Selsey?"
+    },
+    {
+      "role": 0,
+      "start": 440.59,
+      "end": 440.59,
+      "text": "Suspiciously."
+    },
+    {
+      "role": 3,
+      "start": 440.59,
+      "end": 443.26,
+      "text": "Who told you my people come from Selsey?"
+    },
+    {
+      "role": 7,
+      "start": 443.26,
+      "end": 445.44,
+      "text": "Never you mind. They did."
+    },
+    {
+      "role": 0,
+      "start": 445.44,
+      "end": 445.44,
+      "text": "To the girl."
+    },
+    {
+      "role": 7,
+      "start": 445.44,
+      "end": 450.35,
+      "text": "How do you come to be up so far east? You were born in Lisson Grove."
+    },
+    {
+      "role": 0,
+      "start": 450.35,
+      "end": 450.35,
+      "text": "Appalled."
+    },
+    {
+      "role": 5,
+      "start": 450.35,
+      "end": 460.14,
+      "text": "Oh, what harm is there in my leaving Lisson Grove? It wasn’t fit for a pig to live in; and I had to pay four-and-six a week."
+    },
+    {
+      "role": 0,
+      "start": 460.14,
+      "end": 460.14,
+      "text": "In tears."
+    },
+    {
+      "role": 5,
+      "start": 460.14,
+      "end": 462.12,
+      "text": "Oh, boo—hoo—oo—"
+    },
+    {
+      "role": 7,
+      "start": 462.12,
+      "end": 465.44,
+      "text": "Live where you like; but stop that noise."
+    },
+    {
+      "role": 0,
+      "start": 465.44,
+      "end": 465.44,
+      "text": "To the girl."
+    },
+    {
+      "role": 6,
+      "start": 465.44,
+      "end": 470.02,
+      "text": "Come, come! he can’t touch you: you have a right to live where you please."
+    },
+    {
+      "role": 0,
+      "start": 470.02,
+      "end": 470.02,
+      "text": "Thrusting himself between the note taker and the gentleman."
+    },
+    {
+      "role": 9,
+      "start": 470.02,
+      "end": 476.39,
+      "text": "Park Lane, for instance. I’d like to go into the Housing Question with you, I would."
+    },
+    {
+      "role": 0,
+      "start": 476.39,
+      "end": 476.39,
+      "text": "Subsiding into a brooding melancholy over her basket, and talking very low-spiritedly to herself."
+    },
+    {
+      "role": 5,
+      "start": 476.39,
+      "end": 478.99,
+      "text": "I’m a good girl, I am."
+    },
+    {
+      "role": 0,
+      "start": 478.99,
+      "end": 478.99,
+      "text": "Not attending to her."
+    },
+    {
+      "role": 9,
+      "start": 478.99,
+      "end": 481.08,
+      "text": "Do you know where I come from?"
+    },
+    {
+      "role": 0,
+      "start": 481.08,
+      "end": 481.08,
+      "text": "Promptly."
+    },
+    {
+      "role": 7,
+      "start": 481.08,
+      "end": 482.49,
+      "text": "Hoxton."
+    },
+    {
+      "role": 0,
+      "start": 482.49,
+      "end": 482.49,
+      "text": "Titterings. Popular interest in the note taker’s performance increases."
+    },
+    {
+      "role": 0,
+      "start": 482.49,
+      "end": 482.49,
+      "text": "Amazed."
+    },
+    {
+      "role": 9,
+      "start": 482.49,
+      "end": 487.16,
+      "text": "Well, who said I didn’t? Bly me! You know everything, you do."
+    },
+    {
+      "role": 0,
+      "start": 487.16,
+      "end": 487.16,
+      "text": "Still nursing her sense of injury."
+    },
+    {
+      "role": 5,
+      "start": 487.16,
+      "end": 489.92,
+      "text": "Ain’t no call to meddle with me, he ain’t."
+    },
+    {
+      "role": 0,
+      "start": 489.92,
+      "end": 489.92,
+      "text": "To her."
+    },
+    {
+      "role": 3,
+      "start": 489.92,
+      "end": 493.02,
+      "text": "Of course he ain’t. Don’t you stand it from him."
+    },
+    {
+      "role": 0,
+      "start": 493.02,
+      "end": 493.02,
+      "text": "To the note taker."
+    },
+    {
+      "role": 3,
+      "start": 493.02,
+      "end": 500.17,
+      "text": "See here: what call have you to know about people what never offered to meddle with you? Where’s your warrant?"
+    },
+    {
+      "role": 0,
+      "start": 500.17,
+      "end": 500.17,
+      "text": "Encouraged by this seeming point of law."
+    },
+    {
+      "role": 8,
+      "start": 500.17,
+      "end": 501.65,
+      "text": "Yes: where’s your warrant?"
+    },
+    {
+      "role": 5,
+      "start": 501.65,
+      "end": 506.33,
+      "text": "Let him say what he likes. I don’t want to have no truck with him."
+    },
+    {
+      "role": 3,
+      "start": 506.33,
+      "end": 512.41,
+      "text": "You take us for dirt under your feet, don’t you? Catch you taking liberties with a gentleman!"
+    },
+    {
+      "role": 9,
+      "start": 512.41,
+      "end": 516.08,
+      "text": "Yes: tell HIM where he come from if you want to go fortune-telling."
+    },
+    {
+      "role": 7,
+      "start": 516.08,
+      "end": 520.15,
+      "text": "Cheltenham, Harrow, Cambridge, and India."
+    },
+    {
+      "role": 6,
+      "start": 520.15,
+      "end": 521.76,
+      "text": "Quite right."
+    },
+    {
+      "role": 0,
+      "start": 521.76,
+      "end": 521.76,
+      "text": "Great laughter. Reaction in the note taker’s favor. Exclamations of He knows all about it. Told him proper. Hear him tell the toff where he come from? etc."
+    },
+    {
+      "role": 6,
+      "start": 521.76,
+      "end": 525.68,
+      "text": "May I ask, sir, do you do this for your living at a music hall?"
+    },
+    {
+      "role": 7,
+      "start": 525.68,
+      "end": 528.7,
+      "text": "I’ve thought of that. Perhaps I shall some day."
+    },
+    {
+      "role": 0,
+      "start": 528.7,
+      "end": 533.53,
+      "text": "The rain has stopped; and the persons on the outside of the crowd begin to drop off."
+    },
+    {
+      "role": 0,
+      "start": 533.53,
+      "end": 533.53,
+      "text": "Resenting the reaction."
+    },
+    {
+      "role": 5,
+      "start": 533.53,
+      "end": 537.94,
+      "text": "He’s no gentleman, he ain’t, to interfere with a poor girl."
+    },
+    {
+      "role": 0,
+      "start": 537.94,
+      "end": 537.94,
+      "text": "Out of patience, pushing her way rudely to the front and displacing the gentleman, who politely retires to the other side of the pillar."
+    },
+    {
+      "role": 1,
+      "start": 537.94,
+      "end": 544.11,
+      "text": "What on earth is Freddy doing? I shall get pneumonia if I stay in this draught any longer."
+    },
+    {
+      "role": 0,
+      "start": 544.11,
+      "end": 544.11,
+      "text": "To himself, hastily making a note of her pronunciation of “monia”"
+    },
+    {
+      "role": 7,
+      "start": 544.11,
+      "end": 545.39,
+      "text": "Earlscourt."
+    },
+    {
+      "role": 0,
+      "start": 545.39,
+      "end": 545.39,
+      "text": "Violently."
+    },
+    {
+      "role": 1,
+      "start": 545.39,
+      "end": 549.02,
+      "text": "Will you please keep your impertinent remarks to yourself?"
+    },
+    {
+      "role": 7,
+      "start": 549.02,
+      "end": 555.53,
+      "text": "Did I say that out loud? I didn’t mean to. I beg your pardon. Your mother’s Epsom, unmistakeably."
+    },
+    {
+      "role": 0,
+      "start": 555.53,
+      "end": 555.53,
+      "text": "Advancing between her daughter and the note taker."
+    },
+    {
+      "role": 2,
+      "start": 555.53,
+      "end": 561.88,
+      "text": "How very curious! I was brought up in Largelady Park, near Epsom."
+    },
+    {
+      "role": 0,
+      "start": 561.88,
+      "end": 561.88,
+      "text": "Uproariously amused."
+    },
+    {
+      "role": 7,
+      "start": 561.88,
+      "end": 566.19,
+      "text": "Ha! ha! What a devil of a name! Excuse me."
+    },
+    {
+      "role": 0,
+      "start": 566.19,
+      "end": 566.19,
+      "text": "To the daughter."
+    },
+    {
+      "role": 7,
+      "start": 566.19,
+      "end": 567.82,
+      "text": "You want a cab, do you?"
+    },
+    {
+      "role": 1,
+      "start": 567.82,
+      "end": 570.47,
+      "text": "Don’t dare speak to me."
+    },
+    {
+      "role": 2,
+      "start": 570.47,
+      "end": 572.9,
+      "text": "Oh, please, please Clara."
+    },
+    {
+      "role": 0,
+      "start": 572.9,
+      "end": 572.9,
+      "text": "Her daughter repudiates her with an angry shrug and retires haughtily."
+    },
+    {
+      "role": 2,
+      "start": 572.9,
+      "end": 576.87,
+      "text": "We should be so grateful to you, sir, if you found us a cab."
+    },
+    {
+      "role": 0,
+      "start": 576.87,
+      "end": 579.53,
+      "text": "The note taker produces a whistle."
+    },
+    {
+      "role": 2,
+      "start": 579.53,
+      "end": 580.88,
+      "text": "Oh, thank you."
+    },
+    {
+      "role": 0,
+      "start": 580.88,
+      "end": 580.88,
+      "text": "She joins her daughter."
+    },
+    {
+      "role": 2,
+      "start": 580.88,
+      "end": 583.95,
+      "text": "The note taker blows a piercing blast."
+    },
+    {
+      "role": 9,
+      "start": 583.95,
+      "end": 587.14,
+      "text": "There! I knowed he was a plain-clothes copper."
+    },
+    {
+      "role": 3,
+      "start": 587.14,
+      "end": 590.34,
+      "text": "That ain’t a police whistle: that’s a sporting whistle."
+    },
+    {
+      "role": 0,
+      "start": 590.34,
+      "end": 590.34,
+      "text": "Still preoccupied with her wounded feelings."
+    },
+    {
+      "role": 5,
+      "start": 590.34,
+      "end": 597.72,
+      "text": "He’s no right to take away my character. My character is the same to me as any lady’s."
+    },
+    {
+      "role": 7,
+      "start": 597.72,
+      "end": 601.87,
+      "text": "I don’t know whether you’ve noticed it; but the rain stopped about two minutes ago."
+    },
+    {
+      "role": 3,
+      "start": 601.87,
+      "end": 608.22,
+      "text": "So it has. Why didn’t you say so before? and us losing our time listening to your silliness."
+    },
+    {
+      "role": 0,
+      "start": 608.22,
+      "end": 608.22,
+      "text": "He walks off towards the Strand."
+    },
+    {
+      "role": 9,
+      "start": 608.22,
+      "end": 612.2,
+      "text": "I can tell where you come from. You come from Anwell. Go back there."
+    },
+    {
+      "role": 0,
+      "start": 612.2,
+      "end": 612.2,
+      "text": "Helpfully."
+    },
+    {
+      "role": 7,
+      "start": 612.2,
+      "end": 613.58,
+      "text": "Hanwell."
+    },
+    {
+      "role": 0,
+      "start": 613.58,
+      "end": 613.58,
+      "text": "Affecting great distinction of speech."
+    },
+    {
+      "role": 9,
+      "start": 613.58,
+      "end": 618.61,
+      "text": "Thenk you, teacher. Haw haw! So long."
+    },
+    {
+      "role": 0,
+      "start": 618.61,
+      "end": 618.61,
+      "text": "He touches his hat with mock respect and strolls off."
+    },
+    {
+      "role": 5,
+      "start": 618.61,
+      "end": 622.34,
+      "text": "Frightening people like that! How would he like it himself."
+    },
+    {
+      "role": 2,
+      "start": 622.34,
+      "end": 627.95,
+      "text": "It’s quite fine now, Clara. We can walk to a motor bus. Come."
+    },
+    {
+      "role": 0,
+      "start": 627.95,
+      "end": 632.28,
+      "text": "She gathers her skirts above her ankles and hurries off towards the Strand."
+    },
+    {
+      "role": 1,
+      "start": 632.28,
+      "end": 634.15,
+      "text": "But the cab—"
+    },
+    {
+      "role": 0,
+      "start": 634.15,
+      "end": 634.15,
+      "text": "Her mother is out of hearing."
+    },
+    {
+      "role": 1,
+      "start": 634.15,
+      "end": 636.41,
+      "text": "Oh, how tiresome!"
+    },
+    {
+      "role": 0,
+      "start": 636.41,
+      "end": 637.86,
+      "text": "She follows angrily."
+    },
+    {
+      "role": 0,
+      "start": 637.86,
+      "end": 646.2,
+      "text": "All the rest have gone except the note taker, the gentleman, and the flower girl, who sits arranging her basket, and still pitying herself in murmurs."
+    },
+    {
+      "role": 5,
+      "start": 646.2,
+      "end": 651.61,
+      "text": "Poor girl! Hard enough for her to live without being worrited and chivied."
+    },
+    {
+      "role": 0,
+      "start": 651.61,
+      "end": 651.61,
+      "text": "Returning to his former place on the note taker’s left."
+    },
+    {
+      "role": 6,
+      "start": 651.61,
+      "end": 654.32,
+      "text": "How do you do it, if I may ask?"
+    },
+    {
+      "role": 7,
+      "start": 654.32,
+      "end": 663.73,
+      "text": "Simply phonetics. The science of speech. That’s my profession; also my hobby. Happy is the man who can make a living by his hobby!"
+    },
+    {
+      "role": 7,
+      "start": 663.73,
+      "end": 674.03,
+      "text": "You can spot an Irishman or a Yorkshireman by his brogue. I can place any man within six miles. I can place him within two miles in London. Sometimes within two streets."
+    },
+    {
+      "role": 5,
+      "start": 674.03,
+      "end": 678.18,
+      "text": "Ought to be ashamed of himself, unmanly coward!"
+    },
+    {
+      "role": 6,
+      "start": 678.18,
+      "end": 680.64,
+      "text": "But is there a living in that?"
+    },
+    {
+      "role": 7,
+      "start": 680.64,
+      "end": 695.69,
+      "text": "Oh yes. Quite a fat one. This is an age of upstarts. Men begin in Kentish Town with 80 pounds a year, and end in Park Lane with a hundred thousand. They want to drop Kentish Town; but they give themselves away every time they open their mouths. Now I can teach them—"
+    },
+    {
+      "role": 5,
+      "start": 695.69,
+      "end": 698.21,
+      "text": "Let him mind his own business and leave a poor girl—"
+    },
+    {
+      "role": 0,
+      "start": 698.21,
+      "end": 698.21,
+      "text": "Explosively."
+    },
+    {
+      "role": 7,
+      "start": 698.21,
+      "end": 704.27,
+      "text": "Woman: cease this detestable boohooing instantly; or else seek the shelter of some other place of worship."
+    },
+    {
+      "role": 0,
+      "start": 704.27,
+      "end": 704.27,
+      "text": "With feeble defiance."
+    },
+    {
+      "role": 5,
+      "start": 704.27,
+      "end": 708.24,
+      "text": "I’ve a right to be here if I like, same as you."
+    },
+    {
+      "role": 7,
+      "start": 708.24,
+      "end": 714.81,
+      "text": "A woman who utters such depressing and disgusting sounds has no right to be anywhere—no right to live."
+    },
+    {
+      "role": 7,
+      "start": 714.81,
+      "end": 728.15,
+      "text": "Remember that you are a human being with a soul and the divine gift of articulate speech: that your native language is the language of Shakespear and Milton and The Bible; and don’t sit there crooning like a bilious pigeon."
+    },
+    {
+      "role": 0,
+      "start": 728.15,
+      "end": 728.15,
+      "text": "Quite overwhelmed, and looking up at him in mingled wonder and deprecation without daring to raise her head."
+    },
+    {
+      "role": 5,
+      "start": 728.15,
+      "end": 731.83,
+      "text": "Ah—ah—ah—ow—ow—oo!"
+    },
+    {
+      "role": 0,
+      "start": 731.83,
+      "end": 731.83,
+      "text": "Whipping out his book."
+    },
+    {
+      "role": 7,
+      "start": 731.83,
+      "end": 734.02,
+      "text": "Heavens! what a sound!"
+    },
+    {
+      "role": 0,
+      "start": 734.02,
+      "end": 734.02,
+      "text": "He writes; then holds out the book and reads, reproducing her vowels exactly."
+    },
+    {
+      "role": 7,
+      "start": 734.02,
+      "end": 738.15,
+      "text": "Ah—ah—ah—ow—ow—ow—oo!"
+    },
+    {
+      "role": 0,
+      "start": 738.15,
+      "end": 738.15,
+      "text": "Tickled by the performance, and laughing in spite of herself."
+    },
+    {
+      "role": 5,
+      "start": 738.15,
+      "end": 739.89,
+      "text": "Garn!"
+    },
+    {
+      "role": 7,
+      "start": 739.89,
+      "end": 751.45,
+      "text": "You see this creature with her kerbstone English: the English that will keep her in the gutter to the end of her days. Well, sir, in three months I could pass that girl off as a duchess at an ambassador’s garden party."
+    },
+    {
+      "role": 7,
+      "start": 751.45,
+      "end": 766.27,
+      "text": "I could even get her a place as lady’s maid or shop assistant, which requires better English. That’s the sort of thing I do for commercial millionaires. And on the profits of it I do genuine scientific work in phonetics, and a little as a poet on Miltonic lines."
+    },
+    {
+      "role": 6,
+      "start": 766.27,
+      "end": 769.4,
+      "text": "I am myself a student of Indian dialects; and—"
+    },
+    {
+      "role": 0,
+      "start": 769.4,
+      "end": 769.4,
+      "text": "Eagerly."
+    },
+    {
+      "role": 7,
+      "start": 769.4,
+      "end": 773.13,
+      "text": "Are you? Do you know Colonel Pickering, the author of Spoken Sanscrit?"
+    },
+    {
+      "role": 6,
+      "start": 773.13,
+      "end": 775.43,
+      "text": "I am Colonel Pickering. Who are you?"
+    },
+    {
+      "role": 7,
+      "start": 775.43,
+      "end": 778.46,
+      "text": "Henry Higgins, author of Higgins’s Universal Alphabet."
+    },
+    {
+      "role": 0,
+      "start": 778.46,
+      "end": 778.46,
+      "text": "With enthusiasm."
+    },
+    {
+      "role": 6,
+      "start": 778.46,
+      "end": 780.54,
+      "text": "I came from India to meet you."
+    },
+    {
+      "role": 7,
+      "start": 780.54,
+      "end": 782.89,
+      "text": "I was going to India to meet you."
+    },
+    {
+      "role": 6,
+      "start": 782.89,
+      "end": 784.98,
+      "text": "Where do you live?"
+    },
+    {
+      "role": 7,
+      "start": 784.98,
+      "end": 787.83,
+      "text": "27A Wimpole Street. Come and see me tomorrow."
+    },
+    {
+      "role": 6,
+      "start": 787.83,
+      "end": 791.78,
+      "text": "I’m at the Carlton. Come with me now and let’s have a jaw over some supper."
+    },
+    {
+      "role": 7,
+      "start": 791.78,
+      "end": 793.28,
+      "text": "Right you are."
+    },
+    {
+      "role": 0,
+      "start": 793.28,
+      "end": 793.28,
+      "text": "To Pickering, as he passes her."
+    },
+    {
+      "role": 5,
+      "start": 793.28,
+      "end": 796.97,
+      "text": "Buy a flower, kind gentleman. I’m short for my lodging."
+    },
+    {
+      "role": 6,
+      "start": 796.97,
+      "end": 799.5,
+      "text": "I really haven’t any change. I’m sorry."
+    },
+    {
+      "role": 0,
+      "start": 799.5,
+      "end": 799.5,
+      "text": "He goes away."
+    },
+    {
+      "role": 0,
+      "start": 799.5,
+      "end": 799.5,
+      "text": "Shocked at girl’s mendacity."
+    },
+    {
+      "role": 7,
+      "start": 799.5,
+      "end": 802.57,
+      "text": "Liar. You said you could change half-a-crown."
+    },
+    {
+      "role": 0,
+      "start": 802.57,
+      "end": 802.57,
+      "text": "Rising in desperation."
+    },
+    {
+      "role": 5,
+      "start": 802.57,
+      "end": 805.26,
+      "text": "You ought to be stuffed with nails, you ought."
+    },
+    {
+      "role": 0,
+      "start": 805.26,
+      "end": 805.26,
+      "text": "Flinging the basket at his feet."
+    },
+    {
+      "role": 5,
+      "start": 805.26,
+      "end": 809.17,
+      "text": "Take the whole blooming basket for sixpence."
+    },
+    {
+      "role": 0,
+      "start": 809.17,
+      "end": 811.53,
+      "text": "The church clock strikes the second quarter."
+    },
+    {
+      "role": 0,
+      "start": 811.53,
+      "end": 811.53,
+      "text": "Hearing in it the voice of God, rebuking him for his Pharisaic want of charity to the poor girl."
+    },
+    {
+      "role": 7,
+      "start": 811.53,
+      "end": 812.81,
+      "text": "A reminder."
+    },
+    {
+      "role": 0,
+      "start": 812.81,
+      "end": 818.84,
+      "text": "He raises his hat solemnly; then throws a handful of money into the basket and follows Pickering."
+    },
+    {
+      "role": 0,
+      "start": 818.84,
+      "end": 820.49,
+      "text": "Picking up a half-crown."
+    },
+    {
+      "role": 5,
+      "start": 820.49,
+      "end": 822.02,
+      "text": "Ah—ow—ooh!"
+    },
+    {
+      "role": 0,
+      "start": 822.02,
+      "end": 823.86,
+      "text": "Picking up a couple of florins."
+    },
+    {
+      "role": 5,
+      "start": 823.86,
+      "end": 825.15,
+      "text": "Aaah—ow—ooh!"
+    },
+    {
+      "role": 0,
+      "start": 825.15,
+      "end": 826.91,
+      "text": "Picking up several coins."
+    },
+    {
+      "role": 5,
+      "start": 826.91,
+      "end": 828.48,
+      "text": "Aaaaaah—ow—ooh!"
+    },
+    {
+      "role": 0,
+      "start": 828.48,
+      "end": 830.51,
+      "text": "Picking up a half-sovereign."
+    },
+    {
+      "role": 5,
+      "start": 830.51,
+      "end": 833.0,
+      "text": "Aasaaaaaaaaah—ow—ooh!!!"
+    },
+    {
+      "role": 0,
+      "start": 833.0,
+      "end": 835.16,
+      "text": "Springing out of a taxicab."
+    },
+    {
+      "role": 4,
+      "start": 835.16,
+      "end": 837.28,
+      "text": "Got one at last. Hallo!"
+    },
+    {
+      "role": 0,
+      "start": 837.28,
+      "end": 837.28,
+      "text": "To the girl."
+    },
+    {
+      "role": 4,
+      "start": 837.28,
+      "end": 839.9,
+      "text": "Where are the two ladies that were here?"
+    },
+    {
+      "role": 5,
+      "start": 839.9,
+      "end": 842.53,
+      "text": "They walked to the bus when the rain stopped."
+    },
+    {
+      "role": 4,
+      "start": 842.53,
+      "end": 845.86,
+      "text": "And left me with a cab on my hands. Damnation!"
+    },
+    {
+      "role": 0,
+      "start": 845.86,
+      "end": 845.86,
+      "text": "With grandeur."
+    },
+    {
+      "role": 5,
+      "start": 845.86,
+      "end": 850.0,
+      "text": "Never you mind, young man. I’m going home in a taxi."
+    },
+    {
+      "role": 0,
+      "start": 850.0,
+      "end": 860.97,
+      "text": "She sails off to the cab. The driver puts his hand behind him and holds the door firmly shut against her. Quite understanding his mistrust, she shows him her handful of money."
+    },
+    {
+      "role": 5,
+      "start": 860.97,
+      "end": 863.69,
+      "text": "Eightpence ain’t no object to me, Charlie."
+    },
+    {
+      "role": 0,
+      "start": 863.69,
+      "end": 863.69,
+      "text": "He grins and opens the door."
+    },
+    {
+      "role": 5,
+      "start": 863.69,
+      "end": 868.81,
+      "text": "Angel Court, Drury Lane, round the corner of Micklejohn’s oil shop. Let’s see how fast you can make her hop it."
+    },
+    {
+      "role": 0,
+      "start": 868.81,
+      "end": 868.81,
+      "text": "She gets in and pulls the door to with a slam as the taxicab starts."
+    },
+    {
+      "role": 4,
+      "start": 868.81,
+      "end": 871.14,
+      "text": "Well, I’m dashed!"
+    }
+  ]
+}

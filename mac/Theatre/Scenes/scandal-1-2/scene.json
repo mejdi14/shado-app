@@ -1,0 +1,251 @@
+{
+  "id": "scandal-1-2",
+  "title": "Sir Peter’s House",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Sir Peter Teazle",
+    "Rowley"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Algy Pug",
+    "Chuck Williamson"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_1_sheridan_64kb.mp3",
+  "sourceRange": "00:26:52.45–00:33:17.37",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 384.92,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.33,
+      "text": "Sir Peter’s House."
+    },
+    {
+      "role": 0,
+      "start": 3.33,
+      "end": 5.23,
+      "text": "Enter Sir Peter."
+    },
+    {
+      "role": 1,
+      "start": 5.23,
+      "end": 20.94,
+      "text": "When an old Bachelor takes a young Wife—what is He to expect—'Tis now six months since Lady Teazle made me the happiest of men—and I have been the most miserable Dog ever since that ever committed wedlock. We tift a little going to church—"
+    },
+    {
+      "role": 1,
+      "start": 20.94,
+      "end": 39.38,
+      "text": "and came to a Quarrel before the Bells had done ringing—I was more than once nearly chok'd with gall during the Honeymoon—and had lost all comfort in Life before my Friends had done wishing me Joy—yet I chose with caution—a girl bred wholly in the country—"
+    },
+    {
+      "role": 1,
+      "start": 39.38,
+      "end": 58.48,
+      "text": "who never knew luxury beyond one silk gown—nor dissipation above the annual Gala of a Race-Ball—Yet she now plays her Part in all the extravagant Fopperies of the Fashion and the Town, with as ready a Grace as if she had never seen a Bush nor a grass Plot out of Grosvenor-Square!"
+    },
+    {
+      "role": 1,
+      "start": 58.48,
+      "end": 79.89,
+      "text": "I am sneered at by my old acquaintance—paragraphed—in the news Papers—She dissipates my Fortune, and contradicts all my Humours—yet the worst of it is I doubt I love her or I should never bear all this. However I'll never be weak enough to own it."
+    },
+    {
+      "role": 0,
+      "start": 79.89,
+      "end": 81.31,
+      "text": "Enter Rowley."
+    },
+    {
+      "role": 2,
+      "start": 81.31,
+      "end": 86.53,
+      "text": "Sir Peter, your servant:—how is 't with you Sir—"
+    },
+    {
+      "role": 1,
+      "start": 86.53,
+      "end": 94.15,
+      "text": "Very bad—Master Rowley—very bad. I meet with nothing but crosses and vexations—"
+    },
+    {
+      "role": 2,
+      "start": 94.15,
+      "end": 98.02,
+      "text": "What can have happened to trouble you since yesterday?"
+    },
+    {
+      "role": 1,
+      "start": 98.02,
+      "end": 101.31,
+      "text": "A good—question to a married man—"
+    },
+    {
+      "role": 2,
+      "start": 101.31,
+      "end": 107.88,
+      "text": "Nay I'm sure your Lady Sir Peter can't be the cause of your uneasiness."
+    },
+    {
+      "role": 1,
+      "start": 107.88,
+      "end": 111.2,
+      "text": "Why has anybody told you she was dead?"
+    },
+    {
+      "role": 2,
+      "start": 111.2,
+      "end": 119.25,
+      "text": "Come, come, Sir Peter, you love her, notwithstanding your tempers do not exactly agree."
+    },
+    {
+      "role": 1,
+      "start": 119.25,
+      "end": 132.62,
+      "text": "But the Fault is entirely hers, Master Rowley—I am myself, the sweetest temper'd man alive, and hate a teasing temper; and so I tell her a hundred Times a day—"
+    },
+    {
+      "role": 2,
+      "start": 132.62,
+      "end": 134.04,
+      "text": "Indeed!"
+    },
+    {
+      "role": 1,
+      "start": 134.04,
+      "end": 153.93,
+      "text": "Aye and what is very extraordinary in all our disputes she is always in the wrong! But Lady Sneerwell, and the Set she meets at her House, encourage the perverseness of her Disposition—then to complete my vexations—Maria—my Ward—"
+    },
+    {
+      "role": 1,
+      "start": 153.93,
+      "end": 170.01,
+      "text": "whom I ought to have the Power of a Father over, is determined to turn Rebel too and absolutely refuses the man whom I have long resolved on for her husband—meaning I suppose, to bestow herself on his profligate Brother."
+    },
+    {
+      "role": 2,
+      "start": 170.01,
+      "end": 182.94,
+      "text": "You know Sir Peter I have always taken the Liberty to differ with you on the subject of these two young Gentlemen—I only wish you may not be deceived in your opinion of the elder."
+    },
+    {
+      "role": 2,
+      "start": 182.94,
+      "end": 205.96,
+      "text": "For Charles, my life on't! He will retrieve his errors yet—their worthy Father, once my honour'd master, was at his years nearly as wild a spark."
+    },
+    {
+      "role": 1,
+      "start": 205.96,
+      "end": 218.57,
+      "text": "You are wrong, Master Rowley—on their Father's Death you know I acted as a kind of Guardian to them both—till their uncle Sir Oliver's Eastern Bounty gave them an early independence."
+    },
+    {
+      "role": 1,
+      "start": 218.57,
+      "end": 235.64,
+      "text": "Of course no person could have more opportunities of judging of their Hearts—and I was never mistaken in my life. Joseph is indeed a model for the young men of the Age—He is a man of Sentiment—and acts up to the Sentiments he professes—"
+    },
+    {
+      "role": 1,
+      "start": 235.64,
+      "end": 254.39,
+      "text": "but for the other, take my word for't if he had any grain of Virtue by descent—he has dissipated it with the rest of his inheritance. Ah! my old Friend, Sir Oliver will be deeply mortified when he finds how Part of his Bounty has been misapplied."
+    },
+    {
+      "role": 2,
+      "start": 254.39,
+      "end": 270.08,
+      "text": "I am sorry to find you so violent against the young man because this may be the most critical Period of his Fortune. I came hither with news that will surprise you."
+    },
+    {
+      "role": 1,
+      "start": 270.08,
+      "end": 272.56,
+      "text": "What! let me hear—"
+    },
+    {
+      "role": 2,
+      "start": 272.56,
+      "end": 278.78,
+      "text": "Sir Oliver is arrived and at this moment in Town."
+    },
+    {
+      "role": 1,
+      "start": 278.78,
+      "end": 285.06,
+      "text": "How!—you astonish me—I thought you did not expect him this month!—"
+    },
+    {
+      "role": 2,
+      "start": 285.06,
+      "end": 290.29,
+      "text": "I did not—but his Passage has been remarkably quick."
+    },
+    {
+      "role": 1,
+      "start": 290.29,
+      "end": 303.94,
+      "text": "Egad I shall rejoice to see my old Friend—'Tis sixteen years since we met—We have had many a Day together—but does he still enjoin us not to inform his Nephews of his Arrival?"
+    },
+    {
+      "role": 2,
+      "start": 303.94,
+      "end": 312.19,
+      "text": "Most strictly—He means, before He makes it known to make some trial of their Dispositions and we have already planned something for the purpose."
+    },
+    {
+      "role": 1,
+      "start": 312.19,
+      "end": 321.85,
+      "text": "Ah there needs no art to discover their merits—however he shall have his way—but pray does he know I am married!"
+    },
+    {
+      "role": 2,
+      "start": 321.85,
+      "end": 325.52,
+      "text": "Yes and will soon wish you joy."
+    },
+    {
+      "role": 1,
+      "start": 325.52,
+      "end": 348.89,
+      "text": "You may tell him 'tis too late—ah Oliver will laugh at me—we used to rail at matrimony together—but He has been steady to his Text—well He must be at my house tho'—I'll instantly give orders for his Reception—but Master Rowley—don't drop a word that Lady Teazle and I ever disagree."
+    },
+    {
+      "role": 2,
+      "start": 348.89,
+      "end": 350.43,
+      "text": "By no means."
+    },
+    {
+      "role": 1,
+      "start": 350.43,
+      "end": 359.31,
+      "text": "For I should never be able to stand Noll's jokes; so I'd have him think that we are a very happy couple."
+    },
+    {
+      "role": 2,
+      "start": 359.31,
+      "end": 367.58,
+      "text": "I understand you—but then you must be very careful not to differ while He's in the House with you."
+    },
+    {
+      "role": 1,
+      "start": 367.58,
+      "end": 383.14,
+      "text": "Egad—and so we must—that's impossible. Ah! Master Rowley when an old Batchelor marries a young wife—He deserves—no the crime carries the Punishment along with it."
+    },
+    {
+      "role": 0,
+      "start": 383.14,
+      "end": 384.92,
+      "text": "Exeunt."
+    }
+  ]
+}

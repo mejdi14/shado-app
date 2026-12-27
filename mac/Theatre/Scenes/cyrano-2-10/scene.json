@@ -1,0 +1,485 @@
+{
+  "id": "cyrano-2-10",
+  "title": "A Pact Between Rivals",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene X",
+  "roles": [
+    "Narrator",
+    "Cyrano",
+    "Christian"
+  ],
+  "readers": [
+    "balaonspace",
+    "Adamski",
+    "catrose"
+  ],
+  "sourceURL": "https://archive.org/download/cyranodebergerac_1411_librivox/cyranodebergerac_03_rostand_128kb.mp3",
+  "sourceRange": "00:46:04.10–00:50:21.75",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 257.65,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Cyrano, Christian."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 2.79,
+      "text": "Embrace me now!"
+    },
+    {
+      "role": 2,
+      "start": 2.79,
+      "end": 3.51,
+      "text": "Sir…"
+    },
+    {
+      "role": 1,
+      "start": 3.51,
+      "end": 5.01,
+      "text": "You are brave."
+    },
+    {
+      "role": 2,
+      "start": 5.01,
+      "end": 5.99,
+      "text": "Oh! but…"
+    },
+    {
+      "role": 1,
+      "start": 5.99,
+      "end": 8.02,
+      "text": "Nay, I insist."
+    },
+    {
+      "role": 2,
+      "start": 8.02,
+      "end": 9.15,
+      "text": "Pray tell me…"
+    },
+    {
+      "role": 1,
+      "start": 9.15,
+      "end": 12.35,
+      "text": "Come, embrace! I am her brother."
+    },
+    {
+      "role": 2,
+      "start": 12.35,
+      "end": 13.25,
+      "text": "Whose brother?"
+    },
+    {
+      "role": 1,
+      "start": 13.25,
+      "end": 16.45,
+      "text": "Hers i' faith! Roxane's!"
+    },
+    {
+      "role": 0,
+      "start": 16.45,
+      "end": 17.79,
+      "text": "Rushing up to him."
+    },
+    {
+      "role": 2,
+      "start": 17.79,
+      "end": 19.17,
+      "text": "O heavens! Her brother…?"
+    },
+    {
+      "role": 1,
+      "start": 19.17,
+      "end": 21.18,
+      "text": "Cousin—brother!… the same thing!"
+    },
+    {
+      "role": 2,
+      "start": 21.18,
+      "end": 22.42,
+      "text": "And she has told you…?"
+    },
+    {
+      "role": 1,
+      "start": 22.42,
+      "end": 23.05,
+      "text": "All!"
+    },
+    {
+      "role": 2,
+      "start": 23.05,
+      "end": 24.89,
+      "text": "She loves me? say!"
+    },
+    {
+      "role": 1,
+      "start": 24.89,
+      "end": 25.58,
+      "text": "Maybe!"
+    },
+    {
+      "role": 0,
+      "start": 25.58,
+      "end": 26.96,
+      "text": "Taking his hands."
+    },
+    {
+      "role": 2,
+      "start": 26.96,
+      "end": 28.42,
+      "text": "How glad I am to meet you, Sir!"
+    },
+    {
+      "role": 1,
+      "start": 28.42,
+      "end": 30.7,
+      "text": "That may be called a sudden sentiment!"
+    },
+    {
+      "role": 2,
+      "start": 30.7,
+      "end": 32.35,
+      "text": "I ask your pardon…"
+    },
+    {
+      "role": 0,
+      "start": 32.35,
+      "end": 35.06,
+      "text": "Looking at him, with his hand on his shoulder."
+    },
+    {
+      "role": 1,
+      "start": 35.06,
+      "end": 37.12,
+      "text": "True, he's fair, the villain!"
+    },
+    {
+      "role": 2,
+      "start": 37.12,
+      "end": 40.89,
+      "text": "Ah, Sir! If you but knew my admiration!…"
+    },
+    {
+      "role": 1,
+      "start": 40.89,
+      "end": 42.92,
+      "text": "But all those noses?…"
+    },
+    {
+      "role": 2,
+      "start": 42.92,
+      "end": 44.62,
+      "text": "Oh! I take them back!"
+    },
+    {
+      "role": 1,
+      "start": 44.62,
+      "end": 46.45,
+      "text": "Roxane expects a letter."
+    },
+    {
+      "role": 2,
+      "start": 46.45,
+      "end": 47.86,
+      "text": "Woe the day!"
+    },
+    {
+      "role": 1,
+      "start": 47.86,
+      "end": 48.52,
+      "text": "How?"
+    },
+    {
+      "role": 2,
+      "start": 48.52,
+      "end": 50.87,
+      "text": "I am lost if I but ope my lips!"
+    },
+    {
+      "role": 1,
+      "start": 50.87,
+      "end": 51.83,
+      "text": "Why so?"
+    },
+    {
+      "role": 2,
+      "start": 51.83,
+      "end": 54.61,
+      "text": "I am a fool—could die for shame!"
+    },
+    {
+      "role": 1,
+      "start": 54.61,
+      "end": 59.81,
+      "text": "None is a fool who knows himself a fool. And you did not attack me like a fool."
+    },
+    {
+      "role": 2,
+      "start": 59.81,
+      "end": 72.89,
+      "text": "Bah! One finds battle-cry to lead th' assault! I have a certain military wit, But, before women, can but hold my tongue. Their eyes! True, when I pass, their eyes are kind…"
+    },
+    {
+      "role": 1,
+      "start": 72.89,
+      "end": 77.05,
+      "text": "And, when you stay, their hearts, methinks, are kinder?"
+    },
+    {
+      "role": 2,
+      "start": 77.05,
+      "end": 84.72,
+      "text": "No! for I am one of those men—tongue-tied, I know it—who can never tell their love."
+    },
+    {
+      "role": 1,
+      "start": 84.72,
+      "end": 95.43,
+      "text": "And I, meseems, had Nature been more kind, More careful, when she fashioned me,—had been One of those men who well could speak their love!"
+    },
+    {
+      "role": 2,
+      "start": 95.43,
+      "end": 98.42,
+      "text": "Oh, to express one's thoughts with facile grace!…"
+    },
+    {
+      "role": 1,
+      "start": 98.42,
+      "end": 101.59,
+      "text": "…To be a musketeer, with handsome face!"
+    },
+    {
+      "role": 2,
+      "start": 101.59,
+      "end": 105.95,
+      "text": "Roxane is precieuse. I'm sure to prove A disappointment to her!"
+    },
+    {
+      "role": 0,
+      "start": 105.95,
+      "end": 107.04,
+      "text": "Looking at him."
+    },
+    {
+      "role": 1,
+      "start": 107.04,
+      "end": 110.52,
+      "text": "Had I but Such an interpreter to speak my soul!"
+    },
+    {
+      "role": 0,
+      "start": 110.52,
+      "end": 110.52,
+      "text": "With despair."
+    },
+    {
+      "role": 2,
+      "start": 110.52,
+      "end": 113.08,
+      "text": "Eloquence! Where to find it?"
+    },
+    {
+      "role": 0,
+      "start": 113.08,
+      "end": 113.08,
+      "text": "Abruptly."
+    },
+    {
+      "role": 1,
+      "start": 113.08,
+      "end": 120.34,
+      "text": "That I lend, If you lend me your handsome victor-charms; Blended, we make a hero of romance!"
+    },
+    {
+      "role": 2,
+      "start": 120.34,
+      "end": 121.17,
+      "text": "How so?"
+    },
+    {
+      "role": 1,
+      "start": 121.17,
+      "end": 124.46,
+      "text": "Think you you can repeat what things I daily teach your tongue?"
+    },
+    {
+      "role": 2,
+      "start": 124.46,
+      "end": 125.59,
+      "text": "What do you mean?"
+    },
+    {
+      "role": 1,
+      "start": 125.59,
+      "end": 142.76,
+      "text": "Roxane shall never have a disillusion! Say, wilt thou that we woo her, double-handed? Wilt thou that we two woo her, both together? Feel'st thou, passing from my leather doublet, Through thy laced doublet, all my soul inspiring?"
+    },
+    {
+      "role": 2,
+      "start": 142.76,
+      "end": 143.93,
+      "text": "But, Cyrano!…"
+    },
+    {
+      "role": 1,
+      "start": 143.93,
+      "end": 145.35,
+      "text": "Will you, I say?"
+    },
+    {
+      "role": 2,
+      "start": 145.35,
+      "end": 146.49,
+      "text": "I fear!"
+    },
+    {
+      "role": 1,
+      "start": 146.49,
+      "end": 158.85,
+      "text": "Since, by yourself, you fear to chill her heart, Will you—to kindle all her heart to flame—Wed into one my phrases and your lips?"
+    },
+    {
+      "role": 2,
+      "start": 158.85,
+      "end": 160.24,
+      "text": "Your eyes flash!"
+    },
+    {
+      "role": 1,
+      "start": 160.24,
+      "end": 161.09,
+      "text": "Will you?"
+    },
+    {
+      "role": 2,
+      "start": 161.09,
+      "end": 163.94,
+      "text": "Will it please you so?—Give you such pleasure?"
+    },
+    {
+      "role": 0,
+      "start": 163.94,
+      "end": 164.85,
+      "text": "Madly."
+    },
+    {
+      "role": 1,
+      "start": 164.85,
+      "end": 165.42,
+      "text": "It!…"
+    },
+    {
+      "role": 0,
+      "start": 165.42,
+      "end": 167.56,
+      "text": "Then calmly, business-like."
+    },
+    {
+      "role": 1,
+      "start": 167.56,
+      "end": 184.34,
+      "text": "It would amuse me! It is an enterprise to tempt a poet. Will you complete me, and let me complete you? You march victorious,—I go in your shadow; Let me be wit for you, be you my beauty!"
+    },
+    {
+      "role": 2,
+      "start": 184.34,
+      "end": 187.51,
+      "text": "The letter, that she waits for even now! I never can…"
+    },
+    {
+      "role": 0,
+      "start": 187.51,
+      "end": 189.79,
+      "text": "Taking out the letter he had written."
+    },
+    {
+      "role": 1,
+      "start": 189.79,
+      "end": 192.54,
+      "text": "See! Here it is—your letter!"
+    },
+    {
+      "role": 2,
+      "start": 192.54,
+      "end": 193.29,
+      "text": "What?"
+    },
+    {
+      "role": 1,
+      "start": 193.29,
+      "end": 196.46,
+      "text": "Take it! Look, it wants but the address."
+    },
+    {
+      "role": 2,
+      "start": 196.46,
+      "end": 197.28,
+      "text": "But I…"
+    },
+    {
+      "role": 1,
+      "start": 197.28,
+      "end": 200.68,
+      "text": "Fear nothing. Send it. It will suit."
+    },
+    {
+      "role": 2,
+      "start": 200.68,
+      "end": 202.05,
+      "text": "But have you…?"
+    },
+    {
+      "role": 1,
+      "start": 202.05,
+      "end": 218.61,
+      "text": "Oh! We have our pockets full, We poets, of love-letters, writ to Chloes, Daphnes—creations of our noddle-heads. Our lady-loves,—phantasms of our brains,—Dream-fancies blown into soap-bubbles! Come!"
+    },
+    {
+      "role": 1,
+      "start": 218.61,
+      "end": 238.41,
+      "text": "Take it, and change feigned love-words into true; I breathed my sighs and moans haphazard-wise; Call all these wandering love-birds home to nest. You'll see that I was in these lettered lines,—Eloquent all the more, the less sincere!—Take it, and make an end!"
+    },
+    {
+      "role": 2,
+      "start": 238.41,
+      "end": 243.66,
+      "text": "Were it not well To change some words? Written haphazard-wise, Will it fit Roxane?"
+    },
+    {
+      "role": 1,
+      "start": 243.66,
+      "end": 245.13,
+      "text": "'Twill fit like a glove!"
+    },
+    {
+      "role": 2,
+      "start": 245.13,
+      "end": 245.92,
+      "text": "But…"
+    },
+    {
+      "role": 1,
+      "start": 245.92,
+      "end": 252.43,
+      "text": "Ah, credulity of love! Roxane Will think each word inspired by herself!"
+    },
+    {
+      "role": 2,
+      "start": 252.43,
+      "end": 253.49,
+      "text": "My friend!"
+    },
+    {
+      "role": 0,
+      "start": 253.49,
+      "end": 257.65,
+      "text": "He throws himself into Cyrano's arms. They remain thus."
+    }
+  ]
+}
