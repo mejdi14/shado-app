@@ -345,6 +345,10 @@ import Combine
             do {
                 try await MicrophoneProblem.checkInput()
                 guard !Task.isCancelled, self?.phase == .requesting else { return }
+                guard NSApp.isActive else {
+                    self?.interrupt()
+                    return
+                }
                 await TheatreSpeech.requestAccess()
                 guard !Task.isCancelled, let self, self.phase == .requesting else { return }
                 self.permission = nil
@@ -452,7 +456,8 @@ import Combine
         autoplay = false
         if phase == .requesting {
             stopAudio()
-            message = "Microphone check interrupted. Try again when you’re ready."
+            message = scene.recording == nil ? "Permission check interrupted. Press R to retry." :
+                "Permission check interrupted. Press Play to retry or R for a manual take."
         } else if phase == .recording {
             finishRecording(.review)
         } else if phase == .scene || phase == .model || phase == .take {

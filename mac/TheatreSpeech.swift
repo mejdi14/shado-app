@@ -7,8 +7,13 @@ import Speech
     private let request = SFSpeechAudioBufferRecognitionRequest()
     private var task: SFSpeechRecognitionTask?
 
+    private static var hasUsageDescription: Bool {
+        let purpose = Bundle.main.object(forInfoDictionaryKey: "NSSpeechRecognitionUsageDescription") as? String
+        return purpose?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty == false
+    }
+
     static func requestAccess() async {
-        guard SFSpeechRecognizer.authorizationStatus() == .notDetermined else { return }
+        guard hasUsageDescription, SFSpeechRecognizer.authorizationStatus() == .notDetermined else { return }
         await withCheckedContinuation { continuation in
             SFSpeechRecognizer.requestAuthorization { _ in continuation.resume() }
         }
@@ -27,7 +32,7 @@ import Speech
     }
 
     init?(update: @escaping (String?) -> Void) {
-        guard SFSpeechRecognizer.authorizationStatus() == .authorized,
+        guard Self.hasUsageDescription, SFSpeechRecognizer.authorizationStatus() == .authorized,
               let english = Self.localEnglish() else { return nil }
         recognizer = english
         request.requiresOnDeviceRecognition = true

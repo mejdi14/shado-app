@@ -65,6 +65,10 @@ On a play’s page, open **Choose roles**, search for one or more characters, th
 
 During playback, the cast stops before your line and the microphone opens automatically. Allow microphone access if macOS asks. When you see **Recording**, say your line. After the app detects speech and then about **1.1 seconds of quiet**, it closes the microphone and the cast continues. If you have consecutive lines, the microphone opens for a new take on each line. A shared line counts as one turn even if you play both speakers.
 
+Your line starts grey. As you speak, matching words turn white. Skipped words stay grey, and highlights can change as macOS revises what it heard. Each take starts fresh. This works for automatic and manual takes.
+
+For live highlighting, allow **Speech Recognition** if macOS asks. Shadow Studio uses on-device English recognition only and never saves the live transcript. If you decline or on-device English is unavailable, you’ll see **Live highlighting unavailable**. You can still record, listen back and rehearse hands-free. If a permission prompt pauses rehearsal, return to the scene and press **Play** to retry an automatic turn or **R** for a manual take.
+
 If the app detects no speech for **10 seconds**, it pauses on that line. Press **Play** to retry or **Skip line** to move on. Each take lasts at most **34 seconds**, including the wait for speech. The app uses sound levels, so background noise can keep a turn open and a long pause can end it early.
 
 - Press **Space** to play or pause, including during recording. Playing again on your line starts a fresh take. Choose **Continue** to move on if you already have a take.

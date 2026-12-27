@@ -202,20 +202,30 @@ private struct TheatreStage: View {
             }
         } else {
             let name = scene.roles[rehearsal.line.role]
-            let text = Text(rehearsal.line.text)
-                .font(.system(size: rehearsal.line.text.count > 150 ? 20 : compact ? 24 : 28, weight: .semibold))
+            let line = rehearsal.line.text
+            let myTurn = rehearsal.myTurn
+            let transcript = rehearsal.phase == .recording ? rehearsal.liveTranscript : nil
+            let cue = myTurn ? Text(TheatreWordProgress.caption(line, transcript: transcript)) : Text(line)
+            let text = cue
+                .font(.system(size: line.count > 150 ? 20 : compact ? 24 : 28, weight: .semibold))
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
+                .accessibilityLabel(Text(verbatim: line))
             VStack(spacing: 10) {
                 HStack(spacing: 8) {
                     Orb(seed: name, size: 22).accessibilityHidden(true)
-                    Text(rehearsal.myTurn ? "\(name) · You" : name)
+                    Text(myTurn ? "\(name) · You" : name)
                         .font(.system(size: 14, weight: .medium)).foregroundStyle(.secondary)
                         .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
                 }
                 ViewThatFits(in: .vertical) {
                     text
                     ScrollView { text.frame(maxWidth: .infinity) }.id("\(scene.id)-\(rehearsal.index)")
+                }
+                .padding(.horizontal, myTurn ? 14 : 0)
+                .padding(.vertical, myTurn ? 8 : 0)
+                .background {
+                    if myTurn { RoundedRectangle(cornerRadius: 12).fill(Color(white: 0.1)) }
                 }
             }
             .frame(maxWidth: 760)
@@ -242,7 +252,7 @@ private struct TheatreStage: View {
                     case .recording:
                         controlLabel("Stop recording", icon: "stop.circle", narrow: narrow)
                     case .requesting:
-                        controlLabel("Checking mic…", icon: "mic", narrow: narrow)
+                        controlLabel("Checking access…", icon: "mic", narrow: narrow)
                     default:
                         controlLabel(rehearsal.hasTake ? "Record again" : "Record", icon: "mic", narrow: narrow)
                     }
@@ -311,10 +321,11 @@ private struct TheatreStage: View {
                 if rehearsal.phase == .recording {
                     HStack(spacing: 6) {
                         Image(systemName: "mic.fill").foregroundStyle(Color.rec)
-                        Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause").monospacedDigit()
+                        let status = rehearsal.liveTranscript == nil ? " · Live highlighting unavailable" : ""
+                        Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause\(status)").monospacedDigit()
                     }
                 } else if rehearsal.phase == .requesting {
-                    Text("Checking microphone access…")
+                    Text("Checking microphone and speech recognition access…")
                 } else if scene.recording == nil {
                     Text(rehearsal.myTurn ? "Text only. Press R to record your line or Space to continue." :
                          "Text only. Use the arrow keys to read or choose roles to record your lines.")
