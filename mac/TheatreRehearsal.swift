@@ -3,7 +3,7 @@ import AVFoundation
 import Combine
 
 @MainActor final class TheatreRehearsal: ObservableObject {
-    enum Phase { case idle, scene, model, take, requesting, recording, finished }
+    enum Phase { case idle, scene, model, take, requesting, starting, recording, finished }
 
     @Published private(set) var scene: TheatreScene
     private(set) var cast: TheatreCast
@@ -19,6 +19,7 @@ import Combine
     @Published private(set) var seconds = 0
     @Published private(set) var liveTranscript: String?
     @Published private(set) var microphoneProblem: MicrophoneProblem?
+    @Published private(set) var pauseNote: String?
     @Published private(set) var message: String?
 
     private var position = 0.0
@@ -75,7 +76,7 @@ import Combine
         return members.count == 1 ? members.first : cue
     }
     var hasTake: Bool { takes[index] != nil }
-    var locked: Bool { phase == .requesting || phase == .recording }
+    var locked: Bool { phase == .requesting || phase == .starting || phase == .recording }
     var last: Bool { index == scene.lines.count - 1 }
 
     func open(enabled: Bool) {
@@ -147,7 +148,7 @@ import Combine
 
     func toggle() {
         switch phase {
-        case .scene, .model, .take, .requesting, .recording:
+        case .scene, .model, .take, .requesting, .starting, .recording:
             interrupt()
             return
         case .finished:
@@ -327,11 +328,12 @@ import Combine
         player = nil
         phase = .idle
         message = nil
+        pauseNote = nil
         microphoneProblem = nil
     }
 
     func record() {
-        if phase == .recording { finishRecording(.review); return }
+        if phase == .starting || phase == .recording { interrupt(); return }
         beginRecording(automatic: false)
     }
 
@@ -342,6 +344,7 @@ import Combine
         phase = .requesting
         permission = Task { [weak self] in
             guard !Task.isCancelled, self?.phase == .requesting else { return }
+            guard NSApp.isActive else { self?.interrupt(); return }
             do {
                 try await MicrophoneProblem.checkInput()
                 guard !Task.isCancelled, self?.phase == .requesting else { return }
@@ -351,7 +354,6 @@ import Combine
                 }
                 await TheatreSpeech.requestAccess()
                 guard !Task.isCancelled, let self, self.phase == .requesting else { return }
-                self.permission = nil
                 guard NSApp.isActive else {
                     self.interrupt()
                     return
@@ -368,23 +370,30 @@ import Combine
 
     private func startRecording(automatic: Bool) throws {
         let mic = try TheatreRecorder(limit: Self.limit)
+        guard !Task.isCancelled, phase == .requesting else { mic.stop(); return }
+        permission = nil
+        guard NSApp.isActive else {
+            mic.stop()
+            interrupt()
+            return
+        }
         recorder = mic
         meter = automatic ? SpeechMeter() : nil
         seconds = 0
-        phase = .recording
-        speech = TheatreSpeech { [weak self, weak mic] text in
-            guard let self, let mic, self.recorder === mic else { return }
-            self.liveTranscript = text
-        }
-        if speech != nil { liveTranscript = "" }
+        phase = .starting
         watch { session in
             guard session.recorder === mic else { return }
             guard !mic.deliveryFailed else {
+                let problem: MicrophoneProblem = session.phase == .starting ? .noAudio : .inputLost
                 session.finishRecording(.discard)
-                session.microphoneProblem = .unavailable
+                session.microphoneProblem = problem
                 return
             }
-            while let buffer = mic.nextBlock() {
+            while let buffer = mic.nextBlock(), buffer.frameLength > 0 {
+                if session.phase == .starting {
+                    session.phase = .recording
+                    session.startHighlighting(mic)
+                }
                 session.speech?.append(buffer)
                 let time = mic.currentTime
                 if Int(time) != session.seconds { session.seconds = Int(time) }
@@ -406,6 +415,14 @@ import Combine
         }
     }
 
+    private func startHighlighting(_ mic: TheatreRecorder) {
+        speech = TheatreSpeech { [weak self, weak mic] text in
+            guard let self, let mic, self.recorder === mic else { return }
+            self.liveTranscript = text
+        }
+        if speech != nil { liveTranscript = "" }
+    }
+
     private enum TakeAction { case discard, review, resume }
 
     private func finishRecording(_ action: TakeAction) {
@@ -418,7 +435,7 @@ import Combine
         stopAudio()
         guard action != .discard else { return }
         guard !interrupted else {
-            microphoneProblem = .unavailable
+            microphoneProblem = .inputLost
             return
         }
         guard usable else { return }
@@ -450,10 +467,12 @@ import Combine
 
     func interrupt() {
         autoplay = false
-        if phase == .requesting {
-            stopAudio()
-            message = scene.recording == nil ? "Permission check interrupted. Press R to retry." :
-                "Permission check interrupted. Press Play to retry or R for a manual take."
+        if phase == .requesting || phase == .starting {
+            let reason = phase == .requesting ? "Paused during the access check." : "Stopped before the mic was ready."
+            if phase == .starting { finishRecording(.discard) }
+            else { stopAudio() }
+            pauseNote = reason + (scene.recording == nil ? " Press R to retry." :
+                " Press Play to retry or R for a manual take.")
         } else if phase == .recording {
             finishRecording(.review)
         } else if phase == .scene || phase == .model || phase == .take {

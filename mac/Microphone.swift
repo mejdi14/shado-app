@@ -3,7 +3,7 @@ import AVFoundation
 import SwiftUI
 
 enum MicrophoneProblem: Error {
-    case denied, restricted, unavailable, failed
+    case denied, restricted, unavailable, failed, noAudio, inputLost
 
     static var status: String {
         switch AVCaptureDevice.authorizationStatus(for: .audio) {
@@ -36,6 +36,8 @@ enum MicrophoneProblem: Error {
         case .restricted: return "macOS restricts microphone access. Check Screen Time or device management restrictions, then retry recording."
         case .unavailable: return "Shadow Studio couldn’t get audio from the selected input. Check System Settings → Sound → Input, then try again."
         case .failed: return "Recording couldn’t start. Check System Settings → Sound → Input, then try again."
+        case .noAudio: return "No audio arrived from the selected microphone. Check the input level in Sound Settings, then try again."
+        case .inputLost: return "The microphone stopped sending audio during this take. Check its connection and record the line again."
         }
     }
 }
