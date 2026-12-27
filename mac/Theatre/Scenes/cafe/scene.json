@@ -1,0 +1,105 @@
+{
+  "id": "cafe",
+  "title": "The Regular",
+  "play": "Scenes of Café Life",
+  "author": "Original play",
+  "act": "One act",
+  "roles": [
+    "Sam",
+    "Jo"
+  ],
+  "readers": [
+    "Synthetic voice",
+    "Synthetic voice"
+  ],
+  "sourceURL": "",
+  "sourceRange": "Original dialogue recorded for this scene.",
+  "textURL": "",
+  "duration": 42.31,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.91,
+      "text": "Excuse me. Is that your dog by the door?"
+    },
+    {
+      "role": 1,
+      "start": 2.91,
+      "end": 5.5,
+      "text": "That depends. What's he done?"
+    },
+    {
+      "role": 0,
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Nothing. He's just a little late for breakfast."
+    },
+    {
+      "role": 1,
+      "start": 8.5,
+      "end": 10.84,
+      "text": "I'm sorry. For what?"
+    },
+    {
+      "role": 0,
+      "start": 10.84,
+      "end": 16.67,
+      "text": "Breakfast. He comes in at eight, sits by the window and has a slice of toast."
+    },
+    {
+      "role": 1,
+      "start": 16.67,
+      "end": 19.26,
+      "text": "But I walk him here at nine."
+    },
+    {
+      "role": 0,
+      "start": 19.26,
+      "end": 21.69,
+      "text": "Yes. That's his second visit."
+    },
+    {
+      "role": 1,
+      "start": 21.69,
+      "end": 23.62,
+      "text": "Who buys him the toast?"
+    },
+    {
+      "role": 0,
+      "start": 23.62,
+      "end": 27.25,
+      "text": "The gentleman behind the newspaper. They do the crossword together."
+    },
+    {
+      "role": 1,
+      "start": 27.25,
+      "end": 30.75,
+      "text": "Oh, come on. My dog can't do a crossword."
+    },
+    {
+      "role": 0,
+      "start": 30.75,
+      "end": 34.49,
+      "text": "Yesterday they needed four letters. The outside of a tree."
+    },
+    {
+      "role": 1,
+      "start": 34.49,
+      "end": 35.49,
+      "text": "Bark."
+    },
+    {
+      "role": 0,
+      "start": 35.49,
+      "end": 37.83,
+      "text": "Exactly. Would you like to join them?"
+    },
+    {
+      "role": 1,
+      "start": 37.83,
+      "end": 42.31,
+      "text": "I could do the ones across. He's very good at down."
+    }
+  ]
+}
