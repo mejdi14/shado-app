@@ -1,0 +1,2029 @@
+{
+  "id": "cherry-2-1",
+  "title": "A field at sunset",
+  "play": "The Cherry Orchard",
+  "author": "Anton Chekhov",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Charlotta",
+    "Epikhodov",
+    "Dunyasha",
+    "Yasha",
+    "Lopakhin",
+    "Ranevskaya",
+    "Gaev",
+    "Fiers",
+    "Anya",
+    "Trofimov",
+    "Varya",
+    "Tramp"
+  ],
+  "readers": [
+    "David Lawrence",
+    "Anna Simon",
+    "hefyd",
+    "Tricia G",
+    "Kim Stich",
+    "Andy Minter",
+    "Ruth Golding",
+    "Lars Rolander",
+    "om123",
+    "Arielle Lipshaw",
+    "mb",
+    "Elizabeth Klett",
+    "Musicalheart1"
+  ],
+  "sourceURL": "https://archive.org/download/cherry_orchard_1008_librivox/cherryorchard_2_chekhov.mp3",
+  "sourceRange": "00:00:20.70–00:27:11.17",
+  "textURL": "https://www.gutenberg.org/ebooks/7986",
+  "duration": 1610.47,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 21.11,
+      "text": "In a field. An old, crooked shrine, which has been long abandoned; near it a well and large stones, which apparently are old tombstones, and an old garden seat. The road is seen to Gaev’s estate. On one side rise dark poplars, behind them begins the cherry orchard."
+    },
+    {
+      "role": 0,
+      "start": 21.11,
+      "end": 36.8,
+      "text": "In the distance is a row of telegraph poles, and far, far away on the horizon are the indistinct signs of a large town, which can only be seen on the finest and clearest days. It is close on sunset."
+    },
+    {
+      "role": 0,
+      "start": 36.8,
+      "end": 56.68,
+      "text": "Charlotta, Yasha, and Dunyasha are sitting on the seat; Epikhodov stands by and plays on a guitar; all seem thoughtful. Charlotta wears a man’s old peaked cap; she has unslung a rifle from her shoulders and is putting to rights the buckle on the strap."
+    },
+    {
+      "role": 0,
+      "start": 56.68,
+      "end": 56.68,
+      "text": "Thoughtfully."
+    },
+    {
+      "role": 1,
+      "start": 56.68,
+      "end": 72.25,
+      "text": "I haven’t a real passport. I don’t know how old I am, and I think I’m young. When I was a little girl my father and mother used to go round fairs and give very good performances and I used to do the salto mortale and various little things."
+    },
+    {
+      "role": 1,
+      "start": 72.25,
+      "end": 91.07,
+      "text": "And when papa and mamma died a German lady took me to her and began to teach me. I liked it. I grew up and became a governess. And where I came from and who I am, I don’t know.... Who my parents were—perhaps they weren’t married—I don’t know."
+    },
+    {
+      "role": 0,
+      "start": 91.07,
+      "end": 94.11,
+      "text": "Takes a cucumber out of her pocket and eats."
+    },
+    {
+      "role": 1,
+      "start": 94.11,
+      "end": 95.99,
+      "text": "I don’t know anything."
+    },
+    {
+      "role": 0,
+      "start": 95.99,
+      "end": 95.99,
+      "text": "Pause."
+    },
+    {
+      "role": 1,
+      "start": 95.99,
+      "end": 102.6,
+      "text": "I do want to talk, but I haven’t anybody to talk to... I haven’t anybody at all."
+    },
+    {
+      "role": 0,
+      "start": 102.6,
+      "end": 106.28,
+      "text": "Plays on the guitar and sings."
+    },
+    {
+      "role": 2,
+      "start": 106.28,
+      "end": 115.06,
+      "text": "“What is this noisy earth to me, What matter friends and foes?” I do like playing on the mandoline!"
+    },
+    {
+      "role": 3,
+      "start": 115.06,
+      "end": 117.83,
+      "text": "That’s a guitar, not a mandoline."
+    },
+    {
+      "role": 0,
+      "start": 117.83,
+      "end": 121.24,
+      "text": "Looks at herself in a little mirror and powders herself."
+    },
+    {
+      "role": 2,
+      "start": 121.24,
+      "end": 125.46,
+      "text": "For the enamoured madman, this is a mandoline."
+    },
+    {
+      "role": 0,
+      "start": 125.46,
+      "end": 125.83,
+      "text": "Sings."
+    },
+    {
+      "role": 2,
+      "start": 125.83,
+      "end": 132.13,
+      "text": "“Oh that the heart was warmed, By all the flames of love returned!”"
+    },
+    {
+      "role": 0,
+      "start": 132.13,
+      "end": 132.13,
+      "text": "Yasha sings too."
+    },
+    {
+      "role": 1,
+      "start": 132.13,
+      "end": 137.1,
+      "text": "These people sing terribly.... Foo! Like jackals."
+    },
+    {
+      "role": 0,
+      "start": 137.1,
+      "end": 138.14,
+      "text": "To Yasha."
+    },
+    {
+      "role": 3,
+      "start": 138.14,
+      "end": 140.96,
+      "text": "Still, it must be nice to live abroad."
+    },
+    {
+      "role": 4,
+      "start": 140.96,
+      "end": 147.8,
+      "text": "Yes, certainly. I cannot differ from you there."
+    },
+    {
+      "role": 0,
+      "start": 147.8,
+      "end": 149.66,
+      "text": "Yawns and lights a cigar."
+    },
+    {
+      "role": 2,
+      "start": 149.66,
+      "end": 154.96,
+      "text": "That is perfectly natural. Abroad everything is in full complexity."
+    },
+    {
+      "role": 4,
+      "start": 154.96,
+      "end": 156.89,
+      "text": "That goes without saying."
+    },
+    {
+      "role": 2,
+      "start": 156.89,
+      "end": 173.04,
+      "text": "I’m an educated man, I read various remarkable books, but I cannot understand the direction I myself want to go—whether to live or to shoot myself, as it were. So, in case, I always carry a revolver about with me. Here it is."
+    },
+    {
+      "role": 0,
+      "start": 173.04,
+      "end": 174.58,
+      "text": "Shows a revolver."
+    },
+    {
+      "role": 1,
+      "start": 174.58,
+      "end": 176.64,
+      "text": "I’ve done. Now I’ll go."
+    },
+    {
+      "role": 0,
+      "start": 176.64,
+      "end": 178.12,
+      "text": "Slings the rifle."
+    },
+    {
+      "role": 1,
+      "start": 178.12,
+      "end": 186.04,
+      "text": "You, Epikhodov, are a very clever man and very terrible; women must be madly in love with you. Brrr!"
+    },
+    {
+      "role": 0,
+      "start": 186.04,
+      "end": 186.85,
+      "text": "Going."
+    },
+    {
+      "role": 1,
+      "start": 186.85,
+      "end": 198.9,
+      "text": "These wise ones are all so stupid. I’ve nobody to talk to. I’m always alone, alone; I’ve nobody at all... and I don’t know who I am or why I live."
+    },
+    {
+      "role": 0,
+      "start": 198.9,
+      "end": 200.28,
+      "text": "Exit slowly."
+    },
+    {
+      "role": 2,
+      "start": 200.28,
+      "end": 212.61,
+      "text": "As a matter of fact, independently of everything else, I must express my feeling, among other things, that fate has been as pitiless in her dealings with me as a storm is to a small ship."
+    },
+    {
+      "role": 2,
+      "start": 212.61,
+      "end": 222.54,
+      "text": "Suppose, let us grant, I am wrong; then why did I wake up this morning, to give an example, and behold an enormous spider on my chest, like that."
+    },
+    {
+      "role": 0,
+      "start": 222.54,
+      "end": 224.42,
+      "text": "Shows with both hands."
+    },
+    {
+      "role": 2,
+      "start": 224.42,
+      "end": 232.86,
+      "text": "And if I do drink some kvass, why is it that there is bound to be something of the most indelicate nature in it, such as a beetle?"
+    },
+    {
+      "role": 0,
+      "start": 232.86,
+      "end": 232.86,
+      "text": "Pause."
+    },
+    {
+      "role": 2,
+      "start": 232.86,
+      "end": 235.42,
+      "text": "Have you read Buckle?"
+    },
+    {
+      "role": 0,
+      "start": 235.42,
+      "end": 235.42,
+      "text": "Pause."
+    },
+    {
+      "role": 2,
+      "start": 235.42,
+      "end": 240.33,
+      "text": "I should like to trouble you, Avdotya Fedorovna, for two words."
+    },
+    {
+      "role": 3,
+      "start": 240.33,
+      "end": 241.7,
+      "text": "Say on."
+    },
+    {
+      "role": 2,
+      "start": 241.7,
+      "end": 244.24,
+      "text": "I should prefer to be alone with you."
+    },
+    {
+      "role": 0,
+      "start": 244.24,
+      "end": 244.24,
+      "text": "Sighs."
+    },
+    {
+      "role": 0,
+      "start": 244.24,
+      "end": 244.24,
+      "text": "Shy."
+    },
+    {
+      "role": 3,
+      "start": 244.24,
+      "end": 250.4,
+      "text": "Very well, only first bring me my little cloak.... It’s by the cupboard. It’s a little damp here."
+    },
+    {
+      "role": 2,
+      "start": 250.4,
+      "end": 255.0,
+      "text": "Very well... I’ll bring it.... Now I know what to do with my revolver."
+    },
+    {
+      "role": 0,
+      "start": 255.0,
+      "end": 257.41,
+      "text": "Takes guitar and exits, strumming."
+    },
+    {
+      "role": 4,
+      "start": 257.41,
+      "end": 265.31,
+      "text": "Two-and-twenty troubles! A silly man, between you and me and the gatepost."
+    },
+    {
+      "role": 0,
+      "start": 265.31,
+      "end": 265.31,
+      "text": "Yawns."
+    },
+    {
+      "role": 3,
+      "start": 265.31,
+      "end": 268.36,
+      "text": "I hope to goodness he won’t shoot himself."
+    },
+    {
+      "role": 0,
+      "start": 268.36,
+      "end": 268.36,
+      "text": "Pause."
+    },
+    {
+      "role": 3,
+      "start": 268.36,
+      "end": 279.36,
+      "text": "I’m so nervous, I’m worried. I went into service when I was quite a little girl, and now I’m not used to common life, and my hands are white, white as a lady’s."
+    },
+    {
+      "role": 3,
+      "start": 279.36,
+      "end": 290.55,
+      "text": "I’m so tender and so delicate now; respectable and afraid of everything.... I’m so frightened. And I don’t know what will happen to my nerves if you deceive me, Yasha."
+    },
+    {
+      "role": 0,
+      "start": 290.55,
+      "end": 291.51,
+      "text": "Kisses her."
+    },
+    {
+      "role": 4,
+      "start": 291.51,
+      "end": 300.36,
+      "text": "Little cucumber! Of course, every girl must respect herself; there’s nothing I dislike more than a badly behaved girl."
+    },
+    {
+      "role": 3,
+      "start": 300.36,
+      "end": 305.55,
+      "text": "I’m awfully in love with you; you’re educated, you can talk about everything."
+    },
+    {
+      "role": 0,
+      "start": 305.55,
+      "end": 305.55,
+      "text": "Pause."
+    },
+    {
+      "role": 0,
+      "start": 305.55,
+      "end": 305.55,
+      "text": "Yawns."
+    },
+    {
+      "role": 4,
+      "start": 305.55,
+      "end": 313.49,
+      "text": "Yes. I think this: if a girl loves anybody, then that means she’s immoral."
+    },
+    {
+      "role": 0,
+      "start": 313.49,
+      "end": 313.49,
+      "text": "Pause."
+    },
+    {
+      "role": 4,
+      "start": 313.49,
+      "end": 317.99,
+      "text": "It’s nice to smoke a cigar out in the open air...."
+    },
+    {
+      "role": 0,
+      "start": 317.99,
+      "end": 317.99,
+      "text": "Listens."
+    },
+    {
+      "role": 4,
+      "start": 317.99,
+      "end": 321.51,
+      "text": "Somebody’s coming. It’s the mistress, and people with her."
+    },
+    {
+      "role": 0,
+      "start": 321.51,
+      "end": 324.2,
+      "text": "Dunyasha embraces him suddenly."
+    },
+    {
+      "role": 4,
+      "start": 324.2,
+      "end": 335.85,
+      "text": "Go to the house, as if you’d been bathing in the river; go by this path, or they’ll meet you and will think I’ve been meeting you. I can’t stand that sort of thing."
+    },
+    {
+      "role": 0,
+      "start": 335.85,
+      "end": 335.85,
+      "text": "Coughs quietly."
+    },
+    {
+      "role": 3,
+      "start": 335.85,
+      "end": 339.13,
+      "text": "My head’s aching because of your cigar."
+    },
+    {
+      "role": 0,
+      "start": 339.13,
+      "end": 348.01,
+      "text": "Exit. Yasha remains, sitting by the shrine. Enter Lubov Andreyevna, Gaev, and Lopakhin."
+    },
+    {
+      "role": 5,
+      "start": 348.01,
+      "end": 362.09,
+      "text": "You must make up your mind definitely—there’s no time to waste. The question is perfectly plain. Are you willing to let the land for villas or no? Just one word, yes or no? Just one word!"
+    },
+    {
+      "role": 6,
+      "start": 362.09,
+      "end": 365.23,
+      "text": "Who’s smoking horrible cigars here?"
+    },
+    {
+      "role": 0,
+      "start": 365.23,
+      "end": 366.04,
+      "text": "Sits."
+    },
+    {
+      "role": 7,
+      "start": 366.04,
+      "end": 371.24,
+      "text": "They built that railway; that’s made this place very handy."
+    },
+    {
+      "role": 0,
+      "start": 371.24,
+      "end": 372.22,
+      "text": "Sits."
+    },
+    {
+      "role": 7,
+      "start": 372.22,
+      "end": 379.27,
+      "text": "Went to town and had lunch... red in the middle! I’d like to go in now and have just one game."
+    },
+    {
+      "role": 6,
+      "start": 379.27,
+      "end": 380.64,
+      "text": "You’ll have time."
+    },
+    {
+      "role": 5,
+      "start": 380.64,
+      "end": 382.14,
+      "text": "Just one word!"
+    },
+    {
+      "role": 0,
+      "start": 382.14,
+      "end": 382.14,
+      "text": "Imploringly."
+    },
+    {
+      "role": 5,
+      "start": 382.14,
+      "end": 383.9,
+      "text": "Give me an answer!"
+    },
+    {
+      "role": 0,
+      "start": 383.9,
+      "end": 383.9,
+      "text": "Yawns."
+    },
+    {
+      "role": 7,
+      "start": 383.9,
+      "end": 385.73,
+      "text": "Really!"
+    },
+    {
+      "role": 0,
+      "start": 385.73,
+      "end": 387.31,
+      "text": "Looks in her purse."
+    },
+    {
+      "role": 6,
+      "start": 387.31,
+      "end": 403.29,
+      "text": "I had a lot of money yesterday, but there’s very little to-day. My poor Varya feeds everybody on milk soup to save money, in the kitchen the old people only get peas, and I spend recklessly."
+    },
+    {
+      "role": 0,
+      "start": 403.29,
+      "end": 407.69,
+      "text": "Drops the purse, scattering gold coins."
+    },
+    {
+      "role": 6,
+      "start": 407.69,
+      "end": 410.01,
+      "text": "There, they are all over the place."
+    },
+    {
+      "role": 4,
+      "start": 410.01,
+      "end": 412.12,
+      "text": "Permit me to pick them up."
+    },
+    {
+      "role": 0,
+      "start": 412.12,
+      "end": 413.62,
+      "text": "Collects the coins."
+    },
+    {
+      "role": 6,
+      "start": 413.62,
+      "end": 430.82,
+      "text": "Please do, Yasha. And why did I go and have lunch there?... A horrid restaurant with band and tablecloths smelling of soap.... Why do you drink so much, Leon? Why do you eat so much?"
+    },
+    {
+      "role": 6,
+      "start": 430.82,
+      "end": 448.42,
+      "text": "Why do you talk so much? You talked again too much to-day in the restaurant, and it wasn’t at all to the point—about the seventies and about decadents. And to whom? Talking to the waiters about decadents!"
+    },
+    {
+      "role": 5,
+      "start": 448.42,
+      "end": 449.44,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 449.44,
+      "end": 451.96,
+      "text": "Waves his hand."
+    },
+    {
+      "role": 7,
+      "start": 451.96,
+      "end": 454.98,
+      "text": "I can’t be cured, that’s obvious...."
+    },
+    {
+      "role": 0,
+      "start": 454.98,
+      "end": 456.77,
+      "text": "Irritably to Yasha."
+    },
+    {
+      "role": 7,
+      "start": 456.77,
+      "end": 462.74,
+      "text": "What’s the matter? Why do you keep twisting about in front of me?"
+    },
+    {
+      "role": 0,
+      "start": 462.74,
+      "end": 462.74,
+      "text": "Laughs."
+    },
+    {
+      "role": 4,
+      "start": 462.74,
+      "end": 466.6,
+      "text": "I can’t listen to your voice without laughing."
+    },
+    {
+      "role": 0,
+      "start": 466.6,
+      "end": 467.78,
+      "text": "To his sister."
+    },
+    {
+      "role": 7,
+      "start": 467.78,
+      "end": 470.23,
+      "text": "Either he or I..."
+    },
+    {
+      "role": 6,
+      "start": 470.23,
+      "end": 473.85,
+      "text": "Go away, Yasha; get out of this...."
+    },
+    {
+      "role": 0,
+      "start": 473.85,
+      "end": 476.18,
+      "text": "Gives purse to Lubov Andreyevna."
+    },
+    {
+      "role": 4,
+      "start": 476.18,
+      "end": 477.67,
+      "text": "I’ll go at once."
+    },
+    {
+      "role": 0,
+      "start": 477.67,
+      "end": 479.82,
+      "text": "Hardly able to keep from laughing."
+    },
+    {
+      "role": 4,
+      "start": 479.82,
+      "end": 481.61,
+      "text": "This minute...."
+    },
+    {
+      "role": 0,
+      "start": 481.61,
+      "end": 482.37,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 482.37,
+      "end": 488.46,
+      "text": "That rich man Deriganov is preparing to buy your estate. They say he’ll come to the sale himself."
+    },
+    {
+      "role": 6,
+      "start": 488.46,
+      "end": 489.75,
+      "text": "Where did you hear that?"
+    },
+    {
+      "role": 5,
+      "start": 489.75,
+      "end": 491.68,
+      "text": "They say so in town."
+    },
+    {
+      "role": 7,
+      "start": 491.68,
+      "end": 497.97,
+      "text": "Our Yaroslav aunt has promised to send something, but I don’t know when or how much."
+    },
+    {
+      "role": 5,
+      "start": 497.97,
+      "end": 502.98,
+      "text": "How much will she send? A hundred thousand roubles? Or two, perhaps?"
+    },
+    {
+      "role": 6,
+      "start": 502.98,
+      "end": 506.2,
+      "text": "I’d be glad of ten or fifteen thousand."
+    },
+    {
+      "role": 5,
+      "start": 506.2,
+      "end": 521.72,
+      "text": "You must excuse my saying so, but I’ve never met such frivolous people as you before, or anybody so unbusinesslike and peculiar. Here I am telling you in plain language that your estate will be sold, and you don’t seem to understand."
+    },
+    {
+      "role": 6,
+      "start": 521.72,
+      "end": 524.62,
+      "text": "What are we to do? Tell us, what?"
+    },
+    {
+      "role": 5,
+      "start": 524.62,
+      "end": 539.97,
+      "text": "I tell you every day. I say the same thing every day. Both the cherry orchard and the land must be leased off for villas and at once, immediately—the auction is staring you in the face: Understand!"
+    },
+    {
+      "role": 5,
+      "start": 539.97,
+      "end": 547.26,
+      "text": "Once you do definitely make up your minds to the villas, then you’ll have as much money as you want and you’ll be saved."
+    },
+    {
+      "role": 6,
+      "start": 547.26,
+      "end": 553.72,
+      "text": "Villas and villa residents—it’s so vulgar, excuse me."
+    },
+    {
+      "role": 7,
+      "start": 553.72,
+      "end": 555.73,
+      "text": "I entirely agree with you."
+    },
+    {
+      "role": 5,
+      "start": 555.73,
+      "end": 560.84,
+      "text": "I must cry or yell or faint. I can’t stand it! You’re too much for me!"
+    },
+    {
+      "role": 0,
+      "start": 560.84,
+      "end": 561.68,
+      "text": "To Gaev."
+    },
+    {
+      "role": 5,
+      "start": 561.68,
+      "end": 563.62,
+      "text": "You old woman!"
+    },
+    {
+      "role": 7,
+      "start": 563.62,
+      "end": 564.72,
+      "text": "Really!"
+    },
+    {
+      "role": 5,
+      "start": 564.72,
+      "end": 565.93,
+      "text": "Old woman!"
+    },
+    {
+      "role": 0,
+      "start": 565.93,
+      "end": 566.78,
+      "text": "Going out."
+    },
+    {
+      "role": 0,
+      "start": 566.78,
+      "end": 566.78,
+      "text": "Frightened."
+    },
+    {
+      "role": 6,
+      "start": 566.78,
+      "end": 575.99,
+      "text": "No, don’t go away, do stop; be a dear. Please. Perhaps we’ll find some way out!"
+    },
+    {
+      "role": 5,
+      "start": 575.99,
+      "end": 578.53,
+      "text": "What’s the good of trying to think!"
+    },
+    {
+      "role": 6,
+      "start": 578.53,
+      "end": 583.62,
+      "text": "Please don’t go away. It’s nicer when you’re here...."
+    },
+    {
+      "role": 0,
+      "start": 583.62,
+      "end": 583.62,
+      "text": "Pause."
+    },
+    {
+      "role": 6,
+      "start": 583.62,
+      "end": 590.64,
+      "text": "I keep on waiting for something to happen, as if the house is going to collapse over our heads."
+    },
+    {
+      "role": 0,
+      "start": 590.64,
+      "end": 590.64,
+      "text": "Thinking deeply."
+    },
+    {
+      "role": 7,
+      "start": 590.64,
+      "end": 595.51,
+      "text": "Double in the corner... across the middle...."
+    },
+    {
+      "role": 6,
+      "start": 595.51,
+      "end": 598.29,
+      "text": "We have been too sinful...."
+    },
+    {
+      "role": 5,
+      "start": 598.29,
+      "end": 600.27,
+      "text": "What sins have you committed?"
+    },
+    {
+      "role": 0,
+      "start": 600.27,
+      "end": 602.73,
+      "text": "Puts candy into his mouth."
+    },
+    {
+      "role": 7,
+      "start": 602.73,
+      "end": 607.82,
+      "text": "They say that I’ve eaten all my substance in sugar-candies."
+    },
+    {
+      "role": 0,
+      "start": 607.82,
+      "end": 607.82,
+      "text": "Laughs."
+    },
+    {
+      "role": 6,
+      "start": 607.82,
+      "end": 619.83,
+      "text": "Oh, my sins.... I’ve always scattered money about without holding myself in, like a madwoman, and I married a man who made nothing but debts."
+    },
+    {
+      "role": 6,
+      "start": 619.83,
+      "end": 640.76,
+      "text": "My husband died of champagne—he drank terribly—and to my misfortune, I fell in love with another man and went off with him, and just at that time—it was my first punishment, a blow that hit me right on the head—here, in the river..."
+    },
+    {
+      "role": 6,
+      "start": 640.76,
+      "end": 660.28,
+      "text": "my boy was drowned, and I went away, quite away, never to return, never to see this river again...I shut my eyes and ran without thinking, but he ran after me... without pity, without respect."
+    },
+    {
+      "role": 6,
+      "start": 660.28,
+      "end": 676.15,
+      "text": "I bought a villa near Mentone because he fell ill there, and for three years I knew no rest either by day or night; the sick man wore me out, and my soul dried up."
+    },
+    {
+      "role": 6,
+      "start": 676.15,
+      "end": 691.7,
+      "text": "And last year, when they had sold the villa to pay my debts, I went away to Paris, and there he robbed me of all I had and threw me over and went off with another woman."
+    },
+    {
+      "role": 6,
+      "start": 691.7,
+      "end": 708.44,
+      "text": "I tried to poison myself.... It was so silly, so shameful.... And suddenly I longed to be back in Russia, my own land, with my little girl...."
+    },
+    {
+      "role": 0,
+      "start": 708.44,
+      "end": 708.44,
+      "text": "Wipes her tears."
+    },
+    {
+      "role": 6,
+      "start": 708.44,
+      "end": 719.5,
+      "text": "Lord, Lord be merciful to me, forgive me my sins! Punish me no more!"
+    },
+    {
+      "role": 0,
+      "start": 719.5,
+      "end": 719.5,
+      "text": "Takes a telegram out of her pocket."
+    },
+    {
+      "role": 6,
+      "start": 719.5,
+      "end": 733.8,
+      "text": "I had this to-day from Paris.... He begs my forgiveness, he implores me to return...."
+    },
+    {
+      "role": 0,
+      "start": 733.8,
+      "end": 733.8,
+      "text": "Tears it up."
+    },
+    {
+      "role": 6,
+      "start": 733.8,
+      "end": 736.45,
+      "text": "Don’t I hear music?"
+    },
+    {
+      "role": 0,
+      "start": 736.45,
+      "end": 736.45,
+      "text": "Listens."
+    },
+    {
+      "role": 7,
+      "start": 736.45,
+      "end": 743.86,
+      "text": "That is our celebrated Jewish band. You remember—four violins, a flute, and a double-bass."
+    },
+    {
+      "role": 6,
+      "start": 743.86,
+      "end": 750.16,
+      "text": "So it still exists? It would be nice if they came along some evening."
+    },
+    {
+      "role": 0,
+      "start": 750.16,
+      "end": 750.16,
+      "text": "Listens."
+    },
+    {
+      "role": 5,
+      "start": 750.16,
+      "end": 752.04,
+      "text": "I can’t hear...."
+    },
+    {
+      "role": 0,
+      "start": 752.04,
+      "end": 752.04,
+      "text": "Sings quietly."
+    },
+    {
+      "role": 5,
+      "start": 752.04,
+      "end": 757.27,
+      "text": "“For money will the Germans make a Frenchman of a Russian.”"
+    },
+    {
+      "role": 0,
+      "start": 757.27,
+      "end": 757.27,
+      "text": "Laughs."
+    },
+    {
+      "role": 5,
+      "start": 757.27,
+      "end": 760.97,
+      "text": "I saw such an awfully funny thing at the theatre last night."
+    },
+    {
+      "role": 6,
+      "start": 760.97,
+      "end": 775.69,
+      "text": "I’m quite sure there wasn’t anything at all funny. You oughtn’t to go and see plays, you ought to go and look at yourself. What a grey life you lead, what a lot you talk unnecessarily."
+    },
+    {
+      "role": 5,
+      "start": 775.69,
+      "end": 780.51,
+      "text": "It’s true. To speak the straight truth, we live a silly life."
+    },
+    {
+      "role": 0,
+      "start": 780.51,
+      "end": 780.51,
+      "text": "Pause."
+    },
+    {
+      "role": 5,
+      "start": 780.51,
+      "end": 790.19,
+      "text": "My father was a peasant, an idiot, he understood nothing, he didn’t teach me, he was always drunk, and always used a stick on me."
+    },
+    {
+      "role": 5,
+      "start": 790.19,
+      "end": 801.07,
+      "text": "In point of fact, I’m a fool and an idiot too. I’ve never learned anything, my handwriting is bad, I write so that I’m quite ashamed before people, like a pig!"
+    },
+    {
+      "role": 6,
+      "start": 801.07,
+      "end": 803.44,
+      "text": "You ought to get married, my friend."
+    },
+    {
+      "role": 5,
+      "start": 803.44,
+      "end": 806.03,
+      "text": "Yes... that’s true."
+    },
+    {
+      "role": 6,
+      "start": 806.03,
+      "end": 809.52,
+      "text": "Why not to our Varya? She’s a nice girl."
+    },
+    {
+      "role": 5,
+      "start": 809.52,
+      "end": 810.45,
+      "text": "Yes."
+    },
+    {
+      "role": 6,
+      "start": 810.45,
+      "end": 821.47,
+      "text": "She’s quite homely in her ways, works all day, and, what matters most, she’s in love with you. And you’ve liked her for a long time."
+    },
+    {
+      "role": 5,
+      "start": 821.47,
+      "end": 825.74,
+      "text": "Well? I don’t mind... she’s a nice girl."
+    },
+    {
+      "role": 0,
+      "start": 825.74,
+      "end": 825.74,
+      "text": "Pause."
+    },
+    {
+      "role": 7,
+      "start": 825.74,
+      "end": 831.09,
+      "text": "I’m offered a place in a bank. Six thousand roubles a year.... Did you hear?"
+    },
+    {
+      "role": 6,
+      "start": 831.09,
+      "end": 834.36,
+      "text": "What’s the matter with you! Stay where you are...."
+    },
+    {
+      "role": 0,
+      "start": 834.36,
+      "end": 836.71,
+      "text": "Enter Fiers with an overcoat."
+    },
+    {
+      "role": 0,
+      "start": 836.71,
+      "end": 837.59,
+      "text": "To Gaev."
+    },
+    {
+      "role": 8,
+      "start": 837.59,
+      "end": 841.63,
+      "text": "Please, sir, put this on, it’s damp."
+    },
+    {
+      "role": 0,
+      "start": 841.63,
+      "end": 842.69,
+      "text": "Putting it on."
+    },
+    {
+      "role": 7,
+      "start": 842.69,
+      "end": 844.84,
+      "text": "You’re a nuisance, old man."
+    },
+    {
+      "role": 8,
+      "start": 844.84,
+      "end": 850.09,
+      "text": "It’s all very well.... You went away this morning without telling me."
+    },
+    {
+      "role": 0,
+      "start": 850.09,
+      "end": 851.51,
+      "text": "Examining Gaev."
+    },
+    {
+      "role": 6,
+      "start": 851.51,
+      "end": 854.91,
+      "text": "How old you’ve grown, Fiers!"
+    },
+    {
+      "role": 8,
+      "start": 854.91,
+      "end": 856.41,
+      "text": "I beg your pardon?"
+    },
+    {
+      "role": 5,
+      "start": 856.41,
+      "end": 859.62,
+      "text": "She says you’ve grown very old!"
+    },
+    {
+      "role": 8,
+      "start": 859.62,
+      "end": 868.55,
+      "text": "I’ve been alive a long time. They were already getting ready to marry me before your father was born...."
+    },
+    {
+      "role": 0,
+      "start": 868.55,
+      "end": 868.55,
+      "text": "Laughs."
+    },
+    {
+      "role": 8,
+      "start": 868.55,
+      "end": 879.88,
+      "text": "And when the Emancipation came I was already first valet. Only I didn’t agree with the Emancipation and remained with my people...."
+    },
+    {
+      "role": 0,
+      "start": 879.88,
+      "end": 879.88,
+      "text": "Pause."
+    },
+    {
+      "role": 8,
+      "start": 879.88,
+      "end": 886.37,
+      "text": "I remember everybody was happy, but they didn’t know why."
+    },
+    {
+      "role": 5,
+      "start": 886.37,
+      "end": 891.77,
+      "text": "It was very good for them in the old days. At any rate, they used to beat them."
+    },
+    {
+      "role": 0,
+      "start": 891.77,
+      "end": 891.77,
+      "text": "Not hearing."
+    },
+    {
+      "role": 8,
+      "start": 891.77,
+      "end": 908.07,
+      "text": "Rather. The peasants kept their distance from the masters and the masters kept their distance from the peasants, but now everything’s all anyhow and you can’t understand anything."
+    },
+    {
+      "role": 7,
+      "start": 908.07,
+      "end": 917.41,
+      "text": "Be quiet, Fiers. I’ve got to go to town tomorrow. I’ve been promised an introduction to a General who may lend me money on a bill."
+    },
+    {
+      "role": 5,
+      "start": 917.41,
+      "end": 921.77,
+      "text": "Nothing will come of it. And you won’t pay your interest, don’t you worry."
+    },
+    {
+      "role": 6,
+      "start": 921.77,
+      "end": 925.95,
+      "text": "He’s talking rubbish. There’s no General at all."
+    },
+    {
+      "role": 0,
+      "start": 925.95,
+      "end": 929.18,
+      "text": "Enter Trofimov, Anya, and Varya."
+    },
+    {
+      "role": 7,
+      "start": 929.18,
+      "end": 930.64,
+      "text": "Here they are."
+    },
+    {
+      "role": 9,
+      "start": 930.64,
+      "end": 932.49,
+      "text": "Mother’s sitting down here."
+    },
+    {
+      "role": 0,
+      "start": 932.49,
+      "end": 932.49,
+      "text": "Tenderly."
+    },
+    {
+      "role": 6,
+      "start": 932.49,
+      "end": 935.11,
+      "text": "Come, come, my dears...."
+    },
+    {
+      "role": 0,
+      "start": 935.11,
+      "end": 937.55,
+      "text": "Embracing Anya and Varya."
+    },
+    {
+      "role": 6,
+      "start": 937.55,
+      "end": 943.21,
+      "text": "If you two only knew how much I love you. Sit down next to me, like that."
+    },
+    {
+      "role": 0,
+      "start": 943.21,
+      "end": 944.53,
+      "text": "All sit down."
+    },
+    {
+      "role": 5,
+      "start": 944.53,
+      "end": 948.1,
+      "text": "Our eternal student is always with the ladies."
+    },
+    {
+      "role": 10,
+      "start": 948.1,
+      "end": 949.57,
+      "text": "That’s not your business."
+    },
+    {
+      "role": 5,
+      "start": 949.57,
+      "end": 952.87,
+      "text": "He’ll soon be fifty, and he’s still a student."
+    },
+    {
+      "role": 10,
+      "start": 952.87,
+      "end": 955.46,
+      "text": "Leave off your silly jokes!"
+    },
+    {
+      "role": 5,
+      "start": 955.46,
+      "end": 957.85,
+      "text": "Getting angry, eh, silly?"
+    },
+    {
+      "role": 10,
+      "start": 957.85,
+      "end": 960.79,
+      "text": "Shut up, can’t you."
+    },
+    {
+      "role": 0,
+      "start": 960.79,
+      "end": 960.79,
+      "text": "Laughs."
+    },
+    {
+      "role": 5,
+      "start": 960.79,
+      "end": 962.85,
+      "text": "I wonder what you think of me?"
+    },
+    {
+      "role": 10,
+      "start": 962.85,
+      "end": 978.47,
+      "text": "I think, Ermolai Alexeyevitch, that you’re a rich man, and you’ll soon be a millionaire. Just as the wild beast which eats everything it finds is needed for changes to take place in matter, so you are needed too."
+    },
+    {
+      "role": 0,
+      "start": 978.47,
+      "end": 978.47,
+      "text": "All laugh."
+    },
+    {
+      "role": 11,
+      "start": 978.47,
+      "end": 982.11,
+      "text": "Better tell us something about the planets, Peter."
+    },
+    {
+      "role": 6,
+      "start": 982.11,
+      "end": 985.74,
+      "text": "No, let’s go on with yesterday’s talk!"
+    },
+    {
+      "role": 10,
+      "start": 985.74,
+      "end": 986.56,
+      "text": "About what?"
+    },
+    {
+      "role": 7,
+      "start": 986.56,
+      "end": 988.24,
+      "text": "About the proud man."
+    },
+    {
+      "role": 10,
+      "start": 988.24,
+      "end": 1001.15,
+      "text": "Yesterday we talked for a long time but we didn’t come to anything in the end. There’s something mystical about the proud man, in your sense. Perhaps you are right from your point of view, but if you take the matter simply, without complicating it,"
+    },
+    {
+      "role": 10,
+      "start": 1001.15,
+      "end": 1019.62,
+      "text": "then what pride can there be, what sense can there be in it, if a man is imperfectly made, physiologically speaking, if in the vast majority of cases he is coarse and stupid and deeply unhappy? We must stop admiring one another. We must work, nothing more."
+    },
+    {
+      "role": 7,
+      "start": 1019.62,
+      "end": 1022.01,
+      "text": "You’ll die, all the same."
+    },
+    {
+      "role": 10,
+      "start": 1022.01,
+      "end": 1033.68,
+      "text": "Who knows? And what does it mean—you’ll die? Perhaps a man has a hundred senses, and when he dies only the five known to us are destroyed and the remaining ninety-five are left alive."
+    },
+    {
+      "role": 6,
+      "start": 1033.68,
+      "end": 1036.21,
+      "text": "How clever of you, Peter!"
+    },
+    {
+      "role": 0,
+      "start": 1036.21,
+      "end": 1036.21,
+      "text": "Ironically."
+    },
+    {
+      "role": 5,
+      "start": 1036.21,
+      "end": 1037.99,
+      "text": "Oh, awfully!"
+    },
+    {
+      "role": 10,
+      "start": 1037.99,
+      "end": 1052.56,
+      "text": "The human race progresses, perfecting its powers. Everything that is unattainable now will some day be near at hand and comprehensible, but we must work, we must help with all our strength those who seek to know what fate will bring."
+    },
+    {
+      "role": 10,
+      "start": 1052.56,
+      "end": 1064.92,
+      "text": "Meanwhile in Russia only a very few of us work. The vast majority of those intellectuals whom I know seek for nothing, do nothing, and are at present incapable of hard work."
+    },
+    {
+      "role": 10,
+      "start": 1064.92,
+      "end": 1088.16,
+      "text": "They call themselves intellectuals, but they use “thou” and “thee” to their servants, they treat the peasants like animals, they learn badly, they read nothing seriously, they do absolutely nothing, about science they only talk, about art they understand little. They are all serious, they all have severe faces, they all talk about important things."
+    },
+    {
+      "role": 10,
+      "start": 1088.16,
+      "end": 1107.5,
+      "text": "They philosophize, and at the same time, the vast majority of us, ninety-nine out of a hundred, live like savages, fighting and cursing at the slightest opportunity, eating filthily, sleeping in the dirt, in stuffiness, with fleas, stinks, smells, moral filth, and so on..."
+    },
+    {
+      "role": 10,
+      "start": 1107.5,
+      "end": 1119.58,
+      "text": "And it’s obvious that all our nice talk is only carried on to distract ourselves and others. Tell me, where are those créches we hear so much of? and where are those reading-rooms?"
+    },
+    {
+      "role": 10,
+      "start": 1119.58,
+      "end": 1136.5,
+      "text": "People only write novels about them; they don’t really exist. Only dirt, vulgarity, and Asiatic plagues really exist.... I’m afraid, and I don’t at all like serious faces; I don’t like serious conversations. Let’s be quiet sooner."
+    },
+    {
+      "role": 5,
+      "start": 1136.5,
+      "end": 1146.75,
+      "text": "You know, I get up at five every morning, I work from morning till evening, I am always dealing with money—my own and other people’s—and I see what people are like."
+    },
+    {
+      "role": 5,
+      "start": 1146.75,
+      "end": 1165.15,
+      "text": "You’ve only got to begin to do anything to find out how few honest, honourable people there are. Sometimes, when I can’t sleep, I think: “Oh Lord, you’ve given us huge forests, infinite fields, and endless horizons, and we, living here, ought really to be giants.”"
+    },
+    {
+      "role": 6,
+      "start": 1165.15,
+      "end": 1172.04,
+      "text": "You want giants, do you?... They’re only good in stories, and even there they frighten one."
+    },
+    {
+      "role": 0,
+      "start": 1172.04,
+      "end": 1176.75,
+      "text": "Epikhodov enters at the back of the stage playing his guitar. Thoughtfully:"
+    },
+    {
+      "role": 6,
+      "start": 1176.75,
+      "end": 1178.27,
+      "text": "Epikhodov’s there."
+    },
+    {
+      "role": 0,
+      "start": 1178.27,
+      "end": 1178.27,
+      "text": "Thoughtfully."
+    },
+    {
+      "role": 9,
+      "start": 1178.27,
+      "end": 1179.83,
+      "text": "Epikhodov’s there."
+    },
+    {
+      "role": 7,
+      "start": 1179.83,
+      "end": 1183.12,
+      "text": "The sun’s set, ladies and gentlemen."
+    },
+    {
+      "role": 10,
+      "start": 1183.12,
+      "end": 1183.76,
+      "text": "Yes."
+    },
+    {
+      "role": 0,
+      "start": 1183.76,
+      "end": 1183.76,
+      "text": "Not loudly, as if declaiming."
+    },
+    {
+      "role": 7,
+      "start": 1183.76,
+      "end": 1203.58,
+      "text": "O Nature, thou art wonderful, thou shinest with eternal radiance! Oh, beautiful and indifferent one, thou whom we call mother, thou containest in thyself existence and death, thou livest and destroyest...."
+    },
+    {
+      "role": 0,
+      "start": 1203.58,
+      "end": 1203.58,
+      "text": "Entreatingly."
+    },
+    {
+      "role": 11,
+      "start": 1203.58,
+      "end": 1205.52,
+      "text": "Uncle, dear!"
+    },
+    {
+      "role": 9,
+      "start": 1205.52,
+      "end": 1207.42,
+      "text": "Uncle, you’re doing it again!"
+    },
+    {
+      "role": 10,
+      "start": 1207.42,
+      "end": 1209.39,
+      "text": "You’d better double the red into the middle."
+    },
+    {
+      "role": 7,
+      "start": 1209.39,
+      "end": 1212.21,
+      "text": "I’ll be quiet, I’ll be quiet."
+    },
+    {
+      "role": 0,
+      "start": 1212.21,
+      "end": 1226.42,
+      "text": "They all sit thoughtfully. It is quiet. Only the mumbling of Fiers is heard. Suddenly a distant sound is heard as if from the sky, the sound of a breaking string, which dies away sadly."
+    },
+    {
+      "role": 6,
+      "start": 1226.42,
+      "end": 1227.42,
+      "text": "What’s that?"
+    },
+    {
+      "role": 5,
+      "start": 1227.42,
+      "end": 1232.83,
+      "text": "I don’t know. It may be a bucket fallen down a well somewhere. But it’s some way off."
+    },
+    {
+      "role": 7,
+      "start": 1232.83,
+      "end": 1236.02,
+      "text": "Or perhaps it’s some bird... like a heron."
+    },
+    {
+      "role": 10,
+      "start": 1236.02,
+      "end": 1236.83,
+      "text": "Or an owl."
+    },
+    {
+      "role": 0,
+      "start": 1236.83,
+      "end": 1236.83,
+      "text": "Shudders."
+    },
+    {
+      "role": 6,
+      "start": 1236.83,
+      "end": 1238.99,
+      "text": "It’s unpleasant, somehow."
+    },
+    {
+      "role": 0,
+      "start": 1238.99,
+      "end": 1238.99,
+      "text": "A pause."
+    },
+    {
+      "role": 8,
+      "start": 1238.99,
+      "end": 1246.73,
+      "text": "Before the misfortune the same thing happened. An owl screamed and the samovar hummed without stopping."
+    },
+    {
+      "role": 7,
+      "start": 1246.73,
+      "end": 1248.56,
+      "text": "Before what misfortune?"
+    },
+    {
+      "role": 8,
+      "start": 1248.56,
+      "end": 1250.9,
+      "text": "Before the Emancipation."
+    },
+    {
+      "role": 0,
+      "start": 1250.9,
+      "end": 1250.9,
+      "text": "A pause."
+    },
+    {
+      "role": 6,
+      "start": 1250.9,
+      "end": 1254.94,
+      "text": "You know, my friends, let’s go in; it’s evening now."
+    },
+    {
+      "role": 0,
+      "start": 1254.94,
+      "end": 1255.94,
+      "text": "To Anya."
+    },
+    {
+      "role": 6,
+      "start": 1255.94,
+      "end": 1260.54,
+      "text": "You’ve tears in your eyes.... What is it, little girl?"
+    },
+    {
+      "role": 0,
+      "start": 1260.54,
+      "end": 1261.73,
+      "text": "Embraces her."
+    },
+    {
+      "role": 9,
+      "start": 1261.73,
+      "end": 1263.08,
+      "text": "It’s nothing, mother."
+    },
+    {
+      "role": 10,
+      "start": 1263.08,
+      "end": 1264.03,
+      "text": "Some one’s coming."
+    },
+    {
+      "role": 0,
+      "start": 1264.03,
+      "end": 1269.71,
+      "text": "Enter a Tramp in an old white peaked cap and overcoat. He is a little drunk."
+    },
+    {
+      "role": 12,
+      "start": 1269.71,
+      "end": 1275.35,
+      "text": "Excuse me, may I go this way straight through to the station?"
+    },
+    {
+      "role": 7,
+      "start": 1275.35,
+      "end": 1277.92,
+      "text": "You may. Go along this path."
+    },
+    {
+      "role": 12,
+      "start": 1277.92,
+      "end": 1282.23,
+      "text": "I thank you from the bottom of my heart."
+    },
+    {
+      "role": 0,
+      "start": 1282.23,
+      "end": 1282.23,
+      "text": "Hiccups."
+    },
+    {
+      "role": 12,
+      "start": 1282.23,
+      "end": 1284.22,
+      "text": "Lovely weather...."
+    },
+    {
+      "role": 0,
+      "start": 1284.22,
+      "end": 1284.22,
+      "text": "Declaims."
+    },
+    {
+      "role": 12,
+      "start": 1284.22,
+      "end": 1292.76,
+      "text": "My brother, my suffering brother.... Come out on the Volga, you whose groans..."
+    },
+    {
+      "role": 0,
+      "start": 1292.76,
+      "end": 1293.79,
+      "text": "To Varya."
+    },
+    {
+      "role": 12,
+      "start": 1293.79,
+      "end": 1297.73,
+      "text": "Mademoiselle, please give a hungry Russian thirty copecks...."
+    },
+    {
+      "role": 0,
+      "start": 1297.73,
+      "end": 1299.73,
+      "text": "Varya screams, frightened."
+    },
+    {
+      "role": 0,
+      "start": 1299.73,
+      "end": 1299.73,
+      "text": "Angrily."
+    },
+    {
+      "role": 5,
+      "start": 1299.73,
+      "end": 1302.4,
+      "text": "There’s manners everybody’s got to keep!"
+    },
+    {
+      "role": 0,
+      "start": 1302.4,
+      "end": 1302.4,
+      "text": "With a start."
+    },
+    {
+      "role": 6,
+      "start": 1302.4,
+      "end": 1304.44,
+      "text": "Take this... here you are...."
+    },
+    {
+      "role": 0,
+      "start": 1304.44,
+      "end": 1307.78,
+      "text": "Feels in her purse."
+    },
+    {
+      "role": 6,
+      "start": 1307.78,
+      "end": 1311.79,
+      "text": "There’s no silver.... It doesn’t matter, here’s gold."
+    },
+    {
+      "role": 12,
+      "start": 1311.79,
+      "end": 1319.78,
+      "text": "I am deeply grateful to you!"
+    },
+    {
+      "role": 0,
+      "start": 1319.78,
+      "end": 1320.63,
+      "text": "Exit. Laughter."
+    },
+    {
+      "role": 0,
+      "start": 1320.63,
+      "end": 1320.63,
+      "text": "Frightened."
+    },
+    {
+      "role": 11,
+      "start": 1320.63,
+      "end": 1328.24,
+      "text": "I’m going, I’m going.... Oh, little mother, at home there’s nothing for the servants to eat, and you gave him gold."
+    },
+    {
+      "role": 6,
+      "start": 1328.24,
+      "end": 1337.95,
+      "text": "What is to be done with such a fool as I am! At home I’ll give you everything I’ve got. Ermolai Alexeyevitch, lend me some more!..."
+    },
+    {
+      "role": 5,
+      "start": 1337.95,
+      "end": 1338.92,
+      "text": "Very well."
+    },
+    {
+      "role": 6,
+      "start": 1338.92,
+      "end": 1346.55,
+      "text": "Let’s go, it’s time. And Varya, we’ve settled your affair; I congratulate you."
+    },
+    {
+      "role": 0,
+      "start": 1346.55,
+      "end": 1346.55,
+      "text": "Crying."
+    },
+    {
+      "role": 11,
+      "start": 1346.55,
+      "end": 1349.13,
+      "text": "You shouldn’t joke about this, mother."
+    },
+    {
+      "role": 5,
+      "start": 1349.13,
+      "end": 1352.4,
+      "text": "Oh, feel me, get thee to a nunnery."
+    },
+    {
+      "role": 7,
+      "start": 1352.4,
+      "end": 1357.98,
+      "text": "My hands are all trembling; I haven’t played billiards for a long time."
+    },
+    {
+      "role": 5,
+      "start": 1357.98,
+      "end": 1361.93,
+      "text": "Oh, feel me, nymph, remember me in thine orisons."
+    },
+    {
+      "role": 6,
+      "start": 1361.93,
+      "end": 1364.99,
+      "text": "Come along; it’ll soon be supper-time."
+    },
+    {
+      "role": 11,
+      "start": 1364.99,
+      "end": 1368.37,
+      "text": "He did frighten me. My heart is beating hard."
+    },
+    {
+      "role": 5,
+      "start": 1368.37,
+      "end": 1378.94,
+      "text": "Let me remind you, ladies and gentlemen, on August 22 the cherry orchard will be sold. Think of that!... Think of that!..."
+    },
+    {
+      "role": 0,
+      "start": 1378.94,
+      "end": 1382.02,
+      "text": "All go out except Trofimov and Anya."
+    },
+    {
+      "role": 0,
+      "start": 1382.02,
+      "end": 1382.02,
+      "text": "Laughs."
+    },
+    {
+      "role": 9,
+      "start": 1382.02,
+      "end": 1385.43,
+      "text": "Thanks to the tramp who frightened Barbara, we’re alone now."
+    },
+    {
+      "role": 10,
+      "start": 1385.43,
+      "end": 1396.74,
+      "text": "Varya’s afraid we may fall in love with each other and won’t get away from us for days on end. Her narrow mind won’t allow her to understand that we are above love."
+    },
+    {
+      "role": 10,
+      "start": 1396.74,
+      "end": 1413.64,
+      "text": "To escape all the petty and deceptive things which prevent our being happy and free, that is the aim and meaning of our lives. Forward! We go irresistibly on to that bright star which burns there, in the distance! Don’t lag behind, friends!"
+    },
+    {
+      "role": 0,
+      "start": 1413.64,
+      "end": 1415.8,
+      "text": "Clapping her hands."
+    },
+    {
+      "role": 9,
+      "start": 1415.8,
+      "end": 1417.91,
+      "text": "How beautifully you talk!"
+    },
+    {
+      "role": 0,
+      "start": 1417.91,
+      "end": 1417.91,
+      "text": "Pause."
+    },
+    {
+      "role": 9,
+      "start": 1417.91,
+      "end": 1420.71,
+      "text": "It is glorious here to-day!"
+    },
+    {
+      "role": 10,
+      "start": 1420.71,
+      "end": 1422.62,
+      "text": "Yes, the weather is wonderful."
+    },
+    {
+      "role": 9,
+      "start": 1422.62,
+      "end": 1433.14,
+      "text": "What have you done to me, Peter? I don’t love the cherry orchard as I used to. I loved it so tenderly, I thought there was no better place in the world than our orchard."
+    },
+    {
+      "role": 10,
+      "start": 1433.14,
+      "end": 1440.96,
+      "text": "All Russia is our orchard. The land is great and beautiful, there are many marvellous places in it."
+    },
+    {
+      "role": 0,
+      "start": 1440.96,
+      "end": 1440.96,
+      "text": "Pause."
+    },
+    {
+      "role": 10,
+      "start": 1440.96,
+      "end": 1467.64,
+      "text": "Think, Anya, your grandfather, your great-grandfather, and all your ancestors were serf-owners, they owned living souls; and now, doesn’t something human look at you from every cherry in the orchard, every leaf and every stalk? Don’t you hear voices...? Oh, it’s awful, your orchard is terrible;"
+    },
+    {
+      "role": 10,
+      "start": 1467.64,
+      "end": 1484.54,
+      "text": "and when in the evening or at night you walk through the orchard, then the old bark on the trees sheds a dim light and the old cherry-trees seem to be dreaming of all that was a hundred, two hundred years ago, and are oppressed by their heavy visions."
+    },
+    {
+      "role": 10,
+      "start": 1484.54,
+      "end": 1500.16,
+      "text": "Still, at any rate, we’ve left those two hundred years behind us. So far we’ve gained nothing at all—we don’t yet know what the past is to be to us—we only philosophize, we complain that we are dull, or we drink vodka."
+    },
+    {
+      "role": 10,
+      "start": 1500.16,
+      "end": 1515.67,
+      "text": "For it’s so clear that in order to begin to live in the present we must first redeem the past, and that can only be done by suffering, by strenuous, uninterrupted labour. Understand that, Anya."
+    },
+    {
+      "role": 9,
+      "start": 1515.67,
+      "end": 1522.98,
+      "text": "The house in which we live has long ceased to be our house; I shall go away. I give you my word."
+    },
+    {
+      "role": 10,
+      "start": 1522.98,
+      "end": 1528.58,
+      "text": "If you have the housekeeping keys, throw them down the well and go away. Be as free as the wind."
+    },
+    {
+      "role": 0,
+      "start": 1528.58,
+      "end": 1528.58,
+      "text": "Enthusiastically."
+    },
+    {
+      "role": 9,
+      "start": 1528.58,
+      "end": 1530.73,
+      "text": "How nicely you said that!"
+    },
+    {
+      "role": 10,
+      "start": 1530.73,
+      "end": 1543.33,
+      "text": "Believe me, Anya, believe me! I’m not thirty yet, I’m young, I’m still a student, but I have undergone a great deal! I’m as hungry as the winter, I’m ill, I’m shaken."
+    },
+    {
+      "role": 10,
+      "start": 1543.33,
+      "end": 1562.91,
+      "text": "I’m as poor as a beggar, and where haven’t I been—fate has tossed me everywhere! But my soul is always my own; every minute of the day and the night it is filled with unspeakable presentiments. I know that happiness is coming, Anya, I see it already...."
+    },
+    {
+      "role": 0,
+      "start": 1562.91,
+      "end": 1562.91,
+      "text": "Thoughtful."
+    },
+    {
+      "role": 9,
+      "start": 1562.91,
+      "end": 1564.41,
+      "text": "The moon is rising."
+    },
+    {
+      "role": 0,
+      "start": 1564.41,
+      "end": 1575.73,
+      "text": "Epikhodov is heard playing the same sad song on his guitar. The moon rises. Somewhere by the poplars Varya is looking for Anya and calling."
+    },
+    {
+      "role": 11,
+      "start": 1575.73,
+      "end": 1577.77,
+      "text": "Anya, where are you?"
+    },
+    {
+      "role": 10,
+      "start": 1577.77,
+      "end": 1579.73,
+      "text": "Yes, the moon has risen."
+    },
+    {
+      "role": 0,
+      "start": 1579.73,
+      "end": 1579.73,
+      "text": "Pause."
+    },
+    {
+      "role": 10,
+      "start": 1579.73,
+      "end": 1592.85,
+      "text": "There is happiness, there it comes; it comes nearer and nearer; I hear its steps already. And if we do not see it we shall not know it, but what does that matter? Others will see it!"
+    },
+    {
+      "role": 11,
+      "start": 1592.85,
+      "end": 1595.52,
+      "text": "Anya! Where are you?"
+    },
+    {
+      "role": 10,
+      "start": 1595.52,
+      "end": 1598.27,
+      "text": "That’s Varya again!"
+    },
+    {
+      "role": 0,
+      "start": 1598.27,
+      "end": 1598.27,
+      "text": "Angry."
+    },
+    {
+      "role": 10,
+      "start": 1598.27,
+      "end": 1599.75,
+      "text": "Disgraceful!"
+    },
+    {
+      "role": 9,
+      "start": 1599.75,
+      "end": 1603.5,
+      "text": "Never mind. Let’s go to the river. It’s nice there."
+    },
+    {
+      "role": 10,
+      "start": 1603.5,
+      "end": 1604.53,
+      "text": "Let’s go."
+    },
+    {
+      "role": 0,
+      "start": 1604.53,
+      "end": 1605.87,
+      "text": "They go out."
+    },
+    {
+      "role": 11,
+      "start": 1605.87,
+      "end": 1609.35,
+      "text": "Anya! Anya!"
+    },
+    {
+      "role": 0,
+      "start": 1609.35,
+      "end": 1610.47,
+      "text": "Curtain."
+    }
+  ]
+}
