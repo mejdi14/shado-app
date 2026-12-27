@@ -1,0 +1,99 @@
+{
+  "id": "scandal",
+  "title": "Flowers in Winter",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Lady Teazle",
+    "Sir Peter Teazle"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://librivox.org/the-school-for-scandal-by-richard-brinsley-sheridan/",
+  "sourceRange": "00:16.95–02:11.00",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 114.05,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 4.51,
+      "text": "Lady Teazle, Lady Teazle, I’ll not bear it!"
+    },
+    {
+      "role": 0,
+      "start": 4.51,
+      "end": 15.25,
+      "text": "Sir Peter, Sir Peter, you may bear it or not, as you please. But I ought to have my own way in everything, and what’s more, I will too."
+    },
+    {
+      "role": 0,
+      "start": 15.25,
+      "end": 24.78,
+      "text": "What, though I was educated in the country, I know very well that women of fashion in London are accountable to nobody after they are married."
+    },
+    {
+      "role": 1,
+      "start": 24.78,
+      "end": 31.5,
+      "text": "Very well, ma’am, very well. So a husband is to have no influence, no authority?"
+    },
+    {
+      "role": 0,
+      "start": 31.5,
+      "end": 42.83,
+      "text": "Authority! No, to be sure. If you wanted authority over me, you should have adopted me, and not married me. I am sure you were old enough."
+    },
+    {
+      "role": 1,
+      "start": 42.83,
+      "end": 55.02,
+      "text": "Old enough! Ay, there it is. Well, well, Lady Teazle, though my life may be made unhappy by your temper, I’ll not be ruined by your extravagance."
+    },
+    {
+      "role": 0,
+      "start": 55.02,
+      "end": 61.63,
+      "text": "My extravagance! I’m sure I’m not more extravagant than a woman of fashion ought to be."
+    },
+    {
+      "role": 1,
+      "start": 61.63,
+      "end": 67.88,
+      "text": "No, no, madam, you shall throw away no more sums on such unmeaning luxury."
+    },
+    {
+      "role": 1,
+      "start": 67.88,
+      "end": 80.48,
+      "text": "’Slife, to spend as much to furnish your dressing room with flowers in winter as would suffice to turn the Pantheon into a greenhouse, and give a fête champêtre at Christmas!"
+    },
+    {
+      "role": 0,
+      "start": 80.48,
+      "end": 90.17,
+      "text": "And am I to blame, Sir Peter, because flowers are dear in cold weather? You should find fault with the climate, and not with me."
+    },
+    {
+      "role": 0,
+      "start": 90.17,
+      "end": 97.36,
+      "text": "For my part, I’m sure I wish it was spring all the year round, and that roses grew under our feet!"
+    },
+    {
+      "role": 1,
+      "start": 97.36,
+      "end": 107.86,
+      "text": "Oons, madam, if you had been born to this, I should not wonder at your talking thus. But you forget what your situation was when I married you."
+    },
+    {
+      "role": 0,
+      "start": 107.86,
+      "end": 114.05,
+      "text": "No, no, I don’t. ’Twas a very disagreeable one, or I should never have married you."
+    }
+  ]
+}
