@@ -8,15 +8,14 @@ enum MicrophoneProblem: Error {
     static var status: String {
         switch AVCaptureDevice.authorizationStatus(for: .audio) {
         case .notDetermined: return "Permission requested when you first record"
-        case .authorized: return hasInput ? "Allowed" : "Allowed · no microphone detected"
+        case .authorized: return "Allowed"
         case .denied: return "Denied"
         case .restricted: return "Restricted by macOS"
         @unknown default: return "Unknown"
         }
     }
 
-    private static var hasInput: Bool { AVCaptureDevice.default(for: .audio) != nil }
-
+    // Let each recorder open the system input even if AVFoundation can't discover a default capture device.
     @MainActor static func checkInput() async throws {
         if AVCaptureDevice.authorizationStatus(for: .audio) == .notDetermined {
             guard await AVCaptureDevice.requestAccess(for: .audio) else {
@@ -24,8 +23,7 @@ enum MicrophoneProblem: Error {
             }
         }
         switch AVCaptureDevice.authorizationStatus(for: .audio) {
-        case .authorized:
-            guard hasInput else { throw Self.unavailable }
+        case .authorized: return
         case .denied: throw Self.denied
         case .restricted: throw Self.restricted
         default: throw Self.failed
@@ -36,8 +34,8 @@ enum MicrophoneProblem: Error {
         switch self {
         case .denied: return "Allow Shadow Studio in System Settings → Privacy & Security → Microphone, then retry recording."
         case .restricted: return "macOS restricts microphone access. Check Screen Time or device management restrictions, then retry recording."
-        case .unavailable: return "No microphone input is available. Connect or select one in System Settings → Sound → Input, then retry recording."
-        case .failed: return "The microphone couldn’t start. Check System Settings → Sound → Input, then retry recording."
+        case .unavailable: return "Shadow Studio couldn’t get audio from the selected input. Check System Settings → Sound → Input, then try again."
+        case .failed: return "Recording couldn’t start. Check System Settings → Sound → Input, then try again."
         }
     }
 }
