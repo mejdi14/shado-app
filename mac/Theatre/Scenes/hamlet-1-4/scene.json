@@ -1,0 +1,313 @@
+{
+  "id": "hamlet-1-4",
+  "title": "A Spirit Beckons",
+  "play": "Hamlet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Hamlet",
+    "Horatio",
+    "Marcellus",
+    "Narrator"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "Robert Hoffman",
+    "Kristingj",
+    "Cynthia Moyer"
+  ],
+  "sourceURL": "https://archive.org/download/hamlet_1209_librivox/hamlet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:33:11.43–00:38:01.85",
+  "textURL": "https://shakespeare.mit.edu/hamlet/hamlet.1.4.html",
+  "duration": 290.42,
+  "lines": [
+    {
+      "role": 3,
+      "start": 0.0,
+      "end": 7.81,
+      "text": "Scene IV. The platform. Enter Hamlet, Horatio, and Marcellus."
+    },
+    {
+      "role": 0,
+      "start": 7.81,
+      "end": 10.74,
+      "text": "The air bites shrewdly; it is very cold."
+    },
+    {
+      "role": 1,
+      "start": 10.74,
+      "end": 13.33,
+      "text": "It is a nipping and an eager air."
+    },
+    {
+      "role": 0,
+      "start": 13.33,
+      "end": 14.54,
+      "text": "What hour now?"
+    },
+    {
+      "role": 1,
+      "start": 14.54,
+      "end": 16.48,
+      "text": "I think it lacks of twelve."
+    },
+    {
+      "role": 0,
+      "start": 16.48,
+      "end": 17.83,
+      "text": "No, it is struck."
+    },
+    {
+      "role": 1,
+      "start": 17.83,
+      "end": 24.07,
+      "text": "Indeed? I heard it not: then it draws near the season wherein the spirit held his wont to walk."
+    },
+    {
+      "role": 3,
+      "start": 24.07,
+      "end": 28.55,
+      "text": "A flourish of trumpets, and ordnance shot off, within."
+    },
+    {
+      "role": 1,
+      "start": 28.55,
+      "end": 30.35,
+      "text": "What does this mean, my lord?"
+    },
+    {
+      "role": 0,
+      "start": 30.35,
+      "end": 44.58,
+      "text": "The king doth wake to-night and takes his rouse, keeps wassail, and the swaggering up-spring reels; and, as he drains his draughts of Rhenish down, the kettle-drum and trumpet thus bray out the triumph of his pledge."
+    },
+    {
+      "role": 1,
+      "start": 44.58,
+      "end": 45.91,
+      "text": "Is it a custom?"
+    },
+    {
+      "role": 0,
+      "start": 45.91,
+      "end": 55.31,
+      "text": "Ay, marry, is't: but to my mind, though I am native here and to the manner born, it is a custom more honour'd in the breach than the observance."
+    },
+    {
+      "role": 0,
+      "start": 55.31,
+      "end": 67.38,
+      "text": "This heavy-headed revel east and west makes us traduced and tax'd of other nations: they clepe us drunkards, and with swinish phrase soil our addition;"
+    },
+    {
+      "role": 0,
+      "start": 67.38,
+      "end": 74.54,
+      "text": "and indeed it takes from our achievements, though perform'd at height, the pith and marrow of our attribute."
+    },
+    {
+      "role": 0,
+      "start": 74.54,
+      "end": 85.87,
+      "text": "So, oft it chances in particular men, that for some vicious mole of nature in them, as, in their birth—wherein they are not guilty, since nature cannot choose his origin—"
+    },
+    {
+      "role": 0,
+      "start": 85.87,
+      "end": 96.75,
+      "text": "by the o'ergrowth of some complexion, oft breaking down the pales and forts of reason, or by some habit that too much o'er-leavens the form of plausive manners,"
+    },
+    {
+      "role": 0,
+      "start": 96.75,
+      "end": 110.07,
+      "text": "that these men, carrying, I say, the stamp of one defect, being nature's livery, or fortune's star—their virtues else—be they as pure as grace, as infinite as man may undergo—"
+    },
+    {
+      "role": 0,
+      "start": 110.07,
+      "end": 119.98,
+      "text": "shall in the general censure take corruption from that particular fault: the dram of eale doth all the noble substance of a doubt to his own scandal."
+    },
+    {
+      "role": 1,
+      "start": 119.98,
+      "end": 122.05,
+      "text": "Look, my lord, it comes!"
+    },
+    {
+      "role": 3,
+      "start": 122.05,
+      "end": 123.6,
+      "text": "Enter Ghost."
+    },
+    {
+      "role": 0,
+      "start": 123.6,
+      "end": 135.48,
+      "text": "Angels and ministers of grace defend us! Be thou a spirit of health or goblin damn'd, bring with thee airs from heaven or blasts from hell, be thy intents wicked or charitable,"
+    },
+    {
+      "role": 0,
+      "start": 135.48,
+      "end": 148.07,
+      "text": "thou comest in such a questionable shape that I will speak to thee: I'll call thee Hamlet, King, father, royal Dane: O, answer me! Let me not burst in ignorance;"
+    },
+    {
+      "role": 0,
+      "start": 148.07,
+      "end": 161.88,
+      "text": "but tell why thy canonized bones, hearsed in death, have burst their cerements; why the sepulchre, wherein we saw thee quietly inurn'd, hath oped his ponderous and marble jaws, to cast thee up again."
+    },
+    {
+      "role": 0,
+      "start": 161.88,
+      "end": 172.77,
+      "text": "What may this mean, that thou, dead corse, again in complete steel revisit'st thus the glimpses of the moon, making night hideous;"
+    },
+    {
+      "role": 0,
+      "start": 172.77,
+      "end": 183.85,
+      "text": "and we fools of nature so horridly to shake our disposition with thoughts beyond the reaches of our souls? Say, why is this? Wherefore? What should we do?"
+    },
+    {
+      "role": 3,
+      "start": 183.85,
+      "end": 186.23,
+      "text": "Ghost beckons Hamlet."
+    },
+    {
+      "role": 1,
+      "start": 186.23,
+      "end": 192.06,
+      "text": "It beckons you to go away with it, as if it some impartment did desire to you alone."
+    },
+    {
+      "role": 2,
+      "start": 192.06,
+      "end": 199.05,
+      "text": "Look, with what courteous action it waves you to a more removed ground: but do not go with it."
+    },
+    {
+      "role": 1,
+      "start": 199.05,
+      "end": 201.01,
+      "text": "No, by no means."
+    },
+    {
+      "role": 0,
+      "start": 201.01,
+      "end": 204.36,
+      "text": "It will not speak; then I will follow it."
+    },
+    {
+      "role": 1,
+      "start": 204.36,
+      "end": 205.9,
+      "text": "Do not, my lord."
+    },
+    {
+      "role": 0,
+      "start": 205.9,
+      "end": 217.31,
+      "text": "Why, what should be the fear? I do not set my life in a pin's fee; and for my soul, what can it do to that, being a thing immortal as itself? It waves me forth again: I'll follow it."
+    },
+    {
+      "role": 1,
+      "start": 217.31,
+      "end": 230.65,
+      "text": "What if it tempt you toward the flood, my lord, or to the dreadful summit of the cliff that beetles o'er his base into the sea, and there assume some other horrible form, which might deprive your sovereignty of reason and draw you into madness?"
+    },
+    {
+      "role": 1,
+      "start": 230.65,
+      "end": 240.79,
+      "text": "think of it: the very place puts toys of desperation, without more motive, into every brain that looks so many fathoms to the sea and hears it roar beneath."
+    },
+    {
+      "role": 0,
+      "start": 240.79,
+      "end": 245.16,
+      "text": "It waves me still. Go on; I'll follow thee."
+    },
+    {
+      "role": 2,
+      "start": 245.16,
+      "end": 247.35,
+      "text": "You shall not go, my lord."
+    },
+    {
+      "role": 0,
+      "start": 247.35,
+      "end": 248.88,
+      "text": "Hold off your hands."
+    },
+    {
+      "role": 1,
+      "start": 248.88,
+      "end": 251.13,
+      "text": "Be ruled; you shall not go."
+    },
+    {
+      "role": 0,
+      "start": 251.13,
+      "end": 258.58,
+      "text": "My fate cries out, and makes each petty artery in this body as hardy as the Nemean lion's nerve."
+    },
+    {
+      "role": 0,
+      "start": 258.58,
+      "end": 268.6,
+      "text": "Still am I call'd. Unhand me, gentlemen. By heaven, I'll make a ghost of him that lets me! I say, away! Go on; I'll follow thee."
+    },
+    {
+      "role": 3,
+      "start": 268.6,
+      "end": 271.38,
+      "text": "Exeunt Ghost and Hamlet."
+    },
+    {
+      "role": 1,
+      "start": 271.38,
+      "end": 274.12,
+      "text": "He waxes desperate with imagination."
+    },
+    {
+      "role": 2,
+      "start": 274.12,
+      "end": 277.33,
+      "text": "Let's follow; 'tis not fit thus to obey him."
+    },
+    {
+      "role": 1,
+      "start": 277.33,
+      "end": 281.51,
+      "text": "Have after. To what issue will this come?"
+    },
+    {
+      "role": 2,
+      "start": 281.51,
+      "end": 284.46,
+      "text": "Something is rotten in the state of Denmark."
+    },
+    {
+      "role": 1,
+      "start": 284.46,
+      "end": 286.14,
+      "text": "Heaven will direct it."
+    },
+    {
+      "role": 2,
+      "start": 286.14,
+      "end": 288.81,
+      "text": "Nay, let's follow him."
+    },
+    {
+      "role": 3,
+      "start": 288.81,
+      "end": 290.42,
+      "text": "Exeunt."
+    }
+  ]
+}
