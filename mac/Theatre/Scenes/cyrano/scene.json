@@ -1,0 +1,243 @@
+{
+  "id": "cyrano",
+  "title": "Now I Dare",
+  "play": "Cyrano de Bergerac",
+  "author": "Edmond Rostand",
+  "act": "Act II, Scene VI",
+  "roles": [
+    "Roxane",
+    "Cyrano"
+  ],
+  "readers": [
+    "musicalheart1",
+    "Adamski"
+  ],
+  "sourceURL": "https://librivox.org/cyrano-de-bergerac-by-edmond-rostand/",
+  "sourceRange": "19:31.47–19:36.31, 19:41.68–19:42.49, 19:44.06–20:01.29, 20:02.81–20:43.35, 20:46.14–21:03.69, 21:06.02–21:10.01, 21:12.26–21:40.58",
+  "textURL": "https://www.gutenberg.org/ebooks/1254",
+  "duration": 113.28,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 1.92,
+      "text": "Where did you get that scratch?"
+    },
+    {
+      "role": 1,
+      "start": 1.92,
+      "end": 4.84,
+      "text": "I got it playing at the Porte de Nesle."
+    },
+    {
+      "role": 0,
+      "start": 4.84,
+      "end": 5.65,
+      "text": "Give here!"
+    },
+    {
+      "role": 1,
+      "start": 5.65,
+      "end": 9.17,
+      "text": "So soft! So gay, maternal-sweet!"
+    },
+    {
+      "role": 0,
+      "start": 9.17,
+      "end": 13.45,
+      "text": "And tell me, while I wipe away the blood, how many ’gainst you?"
+    },
+    {
+      "role": 1,
+      "start": 13.45,
+      "end": 16.11,
+      "text": "Oh! A hundred, near."
+    },
+    {
+      "role": 0,
+      "start": 16.11,
+      "end": 17.68,
+      "text": "Come, tell me!"
+    },
+    {
+      "role": 1,
+      "start": 17.68,
+      "end": 22.88,
+      "text": "No, let be. But you, come tell the thing just now you dared not."
+    },
+    {
+      "role": 0,
+      "start": 22.88,
+      "end": 35.62,
+      "text": "Now I dare. The scent of those old days emboldens me. Yes, now I dare. Listen. I am in love."
+    },
+    {
+      "role": 1,
+      "start": 35.62,
+      "end": 36.77,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 36.77,
+      "end": 38.89,
+      "text": "But with one who knows not."
+    },
+    {
+      "role": 1,
+      "start": 38.89,
+      "end": 40.01,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 40.01,
+      "end": 41.23,
+      "text": "Not yet."
+    },
+    {
+      "role": 1,
+      "start": 41.23,
+      "end": 42.88,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 42.88,
+      "end": 46.84,
+      "text": "But who, if he knows not, soon shall learn."
+    },
+    {
+      "role": 1,
+      "start": 46.84,
+      "end": 48.09,
+      "text": "Ah?"
+    },
+    {
+      "role": 0,
+      "start": 48.09,
+      "end": 54.22,
+      "text": "A poor youth who all this time has loved timidly from afar and dares not speak."
+    },
+    {
+      "role": 1,
+      "start": 54.22,
+      "end": 56.12,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 56.12,
+      "end": 62.32,
+      "text": "Leave your hand! Why, it is fever-hot. But I have seen love trembling on his lips."
+    },
+    {
+      "role": 1,
+      "start": 62.32,
+      "end": 63.42,
+      "text": "Ah!"
+    },
+    {
+      "role": 0,
+      "start": 63.42,
+      "end": 69.31,
+      "text": "And to think of it, that he by chance—yes, cousin, he is of your regiment!"
+    },
+    {
+      "role": 1,
+      "start": 69.31,
+      "end": 70.28,
+      "text": "Ah?"
+    },
+    {
+      "role": 0,
+      "start": 70.28,
+      "end": 72.67,
+      "text": "Is cadet in your own company!"
+    },
+    {
+      "role": 1,
+      "start": 72.67,
+      "end": 73.47,
+      "text": "Ah?"
+    },
+    {
+      "role": 0,
+      "start": 73.47,
+      "end": 80.97,
+      "text": "On his brow he bears the genius-stamp. He is proud, noble, young, intrepid, fair."
+    },
+    {
+      "role": 1,
+      "start": 80.97,
+      "end": 81.63,
+      "text": "Fair!"
+    },
+    {
+      "role": 0,
+      "start": 81.63,
+      "end": 83.06,
+      "text": "Why, what ails you?"
+    },
+    {
+      "role": 1,
+      "start": 83.06,
+      "end": 86.07,
+      "text": "Nothing. ’Tis this scratch!"
+    },
+    {
+      "role": 0,
+      "start": 86.07,
+      "end": 92.89,
+      "text": "I love him, all is said. But you must know I have only seen him at the Comedy."
+    },
+    {
+      "role": 1,
+      "start": 92.89,
+      "end": 95.65,
+      "text": "How? You have never spoken?"
+    },
+    {
+      "role": 0,
+      "start": 95.65,
+      "end": 97.13,
+      "text": "Eyes can speak."
+    },
+    {
+      "role": 1,
+      "start": 97.13,
+      "end": 99.48,
+      "text": "How know you then that he…?"
+    },
+    {
+      "role": 0,
+      "start": 99.48,
+      "end": 107.36,
+      "text": "Oh, people talk ’neath the limes in the Place Royale. Gossip’s chat has let me know."
+    },
+    {
+      "role": 1,
+      "start": 107.36,
+      "end": 108.6,
+      "text": "He is cadet?"
+    },
+    {
+      "role": 0,
+      "start": 108.6,
+      "end": 109.61,
+      "text": "In the Guards."
+    },
+    {
+      "role": 1,
+      "start": 109.61,
+      "end": 110.7,
+      "text": "His name?"
+    },
+    {
+      "role": 0,
+      "start": 110.7,
+      "end": 113.28,
+      "text": "Baron Christian de Neuvillette."
+    }
+  ]
+}
