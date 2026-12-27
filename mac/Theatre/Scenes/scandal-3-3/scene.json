@@ -1,0 +1,965 @@
+{
+  "id": "scandal-3-3",
+  "title": "A Toast to Maria",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Charles Surface",
+    "Careless",
+    "First Gentleman",
+    "Second Gentleman",
+    "Chorus",
+    "Trip",
+    "Moses",
+    "Sir Oliver Surface"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "DublinGothic",
+    "Elizabeth Klett & Alan Mapstone (Sir Harry Bumper)",
+    "Ernst Pattynama",
+    "Caprisha Page",
+    "LibriVox cast",
+    "No separate spoken cue",
+    "David Olson",
+    "Todd"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_3_sheridan_64kb.mp3",
+  "sourceRange": "00:19:56.73–00:27:00.57, 00:27:01.60–00:27:04.49, 00:27:00.57–00:27:01.60, 00:27:04.49–00:30:15.21, 00:30:16.41–00:30:19.81, 00:30:15.21–00:30:16.41, 00:30:19.81–00:34:38.47, 00:34:39.34–00:34:40.93, 00:34:38.47–00:34:39.34, 00:34:40.93–00:35:10.60",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 913.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.11,
+      "text": "Charles, Careless, etc., etc."
+    },
+    {
+      "role": 0,
+      "start": 7.11,
+      "end": 10.08,
+      "text": "At Table with Wine."
+    },
+    {
+      "role": 1,
+      "start": 10.08,
+      "end": 21.98,
+      "text": "'Fore Heaven, 'tis true!—there is the great Degeneracy of the age—many of our acquaintance have Taste—Spirit, and Politeness—but plague on't they won't drink—"
+    },
+    {
+      "role": 2,
+      "start": 21.98,
+      "end": 36.88,
+      "text": "It is so indeed—Charles—they give into all the substantial Luxuries of the Table—and abstain from nothing but wine and wit—Oh, certainly society suffers by it intolerably—"
+    },
+    {
+      "role": 2,
+      "start": 36.88,
+      "end": 55.32,
+      "text": "for now instead of the social spirit of Raillery that used to mantle over a glass of bright Burgundy their conversation is become just like the Spa water they drink which has all the Pertness and flatulence of champaine without its spirit or Flavour."
+    },
+    {
+      "role": 3,
+      "start": 55.32,
+      "end": 58.36,
+      "text": "But what are they to do who love Play better than wine—"
+    },
+    {
+      "role": 2,
+      "start": 58.36,
+      "end": 66.21,
+      "text": "True—there's Harry diets himself—for gaming and is now under a hazard Regimen."
+    },
+    {
+      "role": 1,
+      "start": 66.21,
+      "end": 78.28,
+      "text": "Then He'll have the worst of it—what you wouldn't train a horse for the course by keeping him from corn—For my Part egad I am never so successful as when I'm a little—"
+    },
+    {
+      "role": 1,
+      "start": 78.28,
+      "end": 87.72,
+      "text": "merry—let me throw on a Bottle of Champaine and I never lose—at least I never feel my losses which is exactly the same thing."
+    },
+    {
+      "role": 4,
+      "start": 87.72,
+      "end": 87.72,
+      "text": "Aye that may be—but it is as impossible to follow wine and play as to unite Love and Politics."
+    },
+    {
+      "role": 1,
+      "start": 87.72,
+      "end": 97.39,
+      "text": "Pshaw—you may do both—Caesar made Love and Laws in a Breath—and was liked by the Senate as well as the Ladies—but no man can pretend to be a Believer in Love, who is an abjurer of wine—"
+    },
+    {
+      "role": 1,
+      "start": 97.39,
+      "end": 109.4,
+      "text": "'tis the Test by which a Lover knows his own Heart—fill a dozen Bumpers to a dozen Beauties, and she that floats atop is the maid that has bewitched you."
+    },
+    {
+      "role": 2,
+      "start": 109.4,
+      "end": 115.02,
+      "text": "Now then Charles—be honest and give us yours—"
+    },
+    {
+      "role": 1,
+      "start": 115.02,
+      "end": 125.63,
+      "text": "Why I have withheld her only in compassion to you—if I toast her you should give a round of her Peers, which is impossible! on earth!"
+    },
+    {
+      "role": 2,
+      "start": 125.63,
+      "end": 134.29,
+      "text": "O, then we'll find some canonized Vestals or heathen Goddesses that will do I warrant—"
+    },
+    {
+      "role": 1,
+      "start": 134.29,
+      "end": 141.78,
+      "text": "Here then—Bumpers—you Rogues—Bumpers! Maria—Maria—"
+    },
+    {
+      "role": 3,
+      "start": 141.78,
+      "end": 143.82,
+      "text": "Maria who?"
+    },
+    {
+      "role": 1,
+      "start": 143.82,
+      "end": 154.11,
+      "text": "Oh, damn the Surname 'tis too formal to be register'd in Love's calendar—but now Careless beware—beware—we must have Beauty's superlative."
+    },
+    {
+      "role": 3,
+      "start": 154.11,
+      "end": 165.16,
+      "text": "Nay Never study, Careless—we'll stand to the Toast—tho' your mistress should want an eye—and you know you have a song will excuse you—"
+    },
+    {
+      "role": 2,
+      "start": 165.16,
+      "end": 171.27,
+      "text": "Egad so I have—and I'll give him the song instead of the Lady.—"
+    },
+    {
+      "role": 0,
+      "start": 171.27,
+      "end": 171.27,
+      "text": "Song and chorus."
+    },
+    {
+      "role": 2,
+      "start": 171.27,
+      "end": 189.28,
+      "text": "Here's to the maiden of bashful fifteen; Here's to the widow of fifty; Here's to the flaunting extravagant quean, And here's to the housewife that's thrifty."
+    },
+    {
+      "role": 5,
+      "start": 189.28,
+      "end": 198.72,
+      "text": "Let the toast pass,—Drink to the lass, I'll warrant she'll prove an excuse for a glass."
+    },
+    {
+      "role": 2,
+      "start": 198.72,
+      "end": 216.15,
+      "text": "Here's to the charmer whose dimples we prize; Now to the maid who has none, sir; Here's to the girl with a pair of blue eyes, And here's to the nymph with but one, sir."
+    },
+    {
+      "role": 5,
+      "start": 216.15,
+      "end": 225.31,
+      "text": "Let the toast pass,—Drink to the lass, I'll warrant she'll prove an excuse for a glass."
+    },
+    {
+      "role": 2,
+      "start": 225.31,
+      "end": 241.42,
+      "text": "Here's to the maid with a bosom of snow: Now to her that's as brown as a berry: Here's to the wife with a face full of woe, And now to the damsel that's merry."
+    },
+    {
+      "role": 5,
+      "start": 241.42,
+      "end": 251.95,
+      "text": "Let the toast pass,—Drink to the lass, I'll warrant she'll prove an excuse for a glass."
+    },
+    {
+      "role": 2,
+      "start": 251.95,
+      "end": 269.42,
+      "text": "For let 'em be clumsy, or let 'em be slim, Young or ancient, I care not a feather; So fill a pint bumper quite up to the brim, So fill up your glasses, nay, fill to the brim, And let us e'en toast them together."
+    },
+    {
+      "role": 5,
+      "start": 269.42,
+      "end": 283.96,
+      "text": "Let the toast pass,—Drink to the lass, I'll warrant she'll prove an excuse for a glass."
+    },
+    {
+      "role": 0,
+      "start": 283.96,
+      "end": 287.34,
+      "text": "Enter Trip whispers Charles."
+    },
+    {
+      "role": 4,
+      "start": 287.34,
+      "end": 287.34,
+      "text": "Bravo Careless—Ther's Toast and Sentiment too."
+    },
+    {
+      "role": 3,
+      "start": 287.34,
+      "end": 287.34,
+      "text": "E' faith there's infinite charity in that song.—"
+    },
+    {
+      "role": 1,
+      "start": 287.34,
+      "end": 291.97,
+      "text": "Gentlemen, you must excuse me a little.—Careless, take the Chair, will you?"
+    },
+    {
+      "role": 2,
+      "start": 291.97,
+      "end": 300.65,
+      "text": "Nay prithee, Charles—what now—this is one of your Peerless Beauties I suppose—has dropped in by chance?"
+    },
+    {
+      "role": 1,
+      "start": 300.65,
+      "end": 306.81,
+      "text": "No—Faith—to tell you the Truth 'tis a Jew and a Broker who are come by appointment."
+    },
+    {
+      "role": 2,
+      "start": 306.81,
+      "end": 310.68,
+      "text": "O dam it let's have the Jew in."
+    },
+    {
+      "role": 3,
+      "start": 310.68,
+      "end": 313.49,
+      "text": "Aye and the Broker too by all means—"
+    },
+    {
+      "role": 4,
+      "start": 313.49,
+      "end": 318.48,
+      "text": "Yes yes the Jew and the Broker."
+    },
+    {
+      "role": 1,
+      "start": 318.48,
+      "end": 327.07,
+      "text": "Egad with all my Heart—Trip—bid the Gentlemen walk in—tho' there's one of them a Stranger I can tell you—"
+    },
+    {
+      "role": 6,
+      "start": 327.07,
+      "end": 327.07,
+      "text": "What Sir—would you chuse Mr. Premium to come up with—"
+    },
+    {
+      "role": 3,
+      "start": 327.07,
+      "end": 327.07,
+      "text": "Yes—yes Mr. Premium certainly."
+    },
+    {
+      "role": 2,
+      "start": 327.07,
+      "end": 334.38,
+      "text": "To be sure—Mr. Premium—by all means Charles, let us give them some generous Burgundy, and perhaps they'll grow conscientious—"
+    },
+    {
+      "role": 1,
+      "start": 334.38,
+      "end": 344.18,
+      "text": "O, Hang 'em—no—wine does but draw forth a man's natural qualities; and to make them drink would only be to whet their Knavery."
+    },
+    {
+      "role": 0,
+      "start": 344.18,
+      "end": 347.95,
+      "text": "Enter Trip, Sir Oliver, and Moses."
+    },
+    {
+      "role": 1,
+      "start": 347.95,
+      "end": 356.7,
+      "text": "So—honest Moses—walk in—walk in pray Mr. Premium—that's the Gentleman's name isn't it Moses."
+    },
+    {
+      "role": 7,
+      "start": 356.7,
+      "end": 357.67,
+      "text": "Yes Sir."
+    },
+    {
+      "role": 1,
+      "start": 357.67,
+      "end": 373.99,
+      "text": "Set chairs—Trim.—Sit down, Mr Premium.—Glasses Trim.—sit down Moses.—Come, Mr. Premium I'll give you a sentiment—Here's Success to Usury—Moses fill the Gentleman a bumper."
+    },
+    {
+      "role": 7,
+      "start": 373.99,
+      "end": 376.01,
+      "text": "Success to Usury!"
+    },
+    {
+      "role": 2,
+      "start": 376.01,
+      "end": 383.83,
+      "text": "Right Moses—Usury is Prudence and industry and deserves to succeed—"
+    },
+    {
+      "role": 8,
+      "start": 383.83,
+      "end": 386.05,
+      "text": "Then Here is—all the success it deserves!"
+    },
+    {
+      "role": 0,
+      "start": 386.05,
+      "end": 386.05,
+      "text": "Drinks."
+    },
+    {
+      "role": 1,
+      "start": 386.05,
+      "end": 386.05,
+      "text": "Mr. Premium you and I are but strangers yet—but I hope we shall be better acquainted by and bye—"
+    },
+    {
+      "role": 8,
+      "start": 386.05,
+      "end": 386.05,
+      "text": "Yes Sir hope we shall—more intimately perhaps than you'll wish."
+    },
+    {
+      "role": 0,
+      "start": 386.05,
+      "end": 386.05,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 386.05,
+      "end": 395.02,
+      "text": "No, no, that won't do! Mr. Premium, you have demurred at the toast, and must drink it in a pint bumper."
+    },
+    {
+      "role": 3,
+      "start": 395.02,
+      "end": 396.99,
+      "text": "A pint bumper, at least."
+    },
+    {
+      "role": 7,
+      "start": 396.99,
+      "end": 401.37,
+      "text": "Oh, pray, sir, consider—Mr. Premium's a gentleman."
+    },
+    {
+      "role": 2,
+      "start": 401.37,
+      "end": 404.63,
+      "text": "And therefore loves good wine."
+    },
+    {
+      "role": 4,
+      "start": 404.63,
+      "end": 410.13,
+      "text": "Give Moses a quart glass—this is mutiny, and a high contempt for the chair."
+    },
+    {
+      "role": 2,
+      "start": 410.13,
+      "end": 416.5,
+      "text": "Here, now for't! I'll see justice done, to the last drop of my bottle."
+    },
+    {
+      "role": 8,
+      "start": 416.5,
+      "end": 419.93,
+      "text": "Nay, pray, gentlemen—I did not expect this usage."
+    },
+    {
+      "role": 1,
+      "start": 419.93,
+      "end": 423.84,
+      "text": "No, hang it, you shan't; Mr. Premium's a stranger."
+    },
+    {
+      "role": 8,
+      "start": 423.84,
+      "end": 426.73,
+      "text": "Odd! I wish I was well out of their company."
+    },
+    {
+      "role": 0,
+      "start": 426.73,
+      "end": 427.76,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 427.76,
+      "end": 441.11,
+      "text": "Plague on 'em then! if they won't drink, we'll not sit down with them. Come, Harry, the dice are in the next room.—Charles, you'll join us when you have finished your business with the gentlemen?"
+    },
+    {
+      "role": 1,
+      "start": 441.11,
+      "end": 442.8,
+      "text": "I will! I will!—"
+    },
+    {
+      "role": 0,
+      "start": 442.8,
+      "end": 443.84,
+      "text": "Exeunt Sir Harry Bumper and Gentlemen; Careless following."
+    },
+    {
+      "role": 1,
+      "start": 443.84,
+      "end": 444.84,
+      "text": "Careless."
+    },
+    {
+      "role": 0,
+      "start": 444.84,
+      "end": 445.92,
+      "text": "Returning."
+    },
+    {
+      "role": 2,
+      "start": 445.92,
+      "end": 447.32,
+      "text": "Well!"
+    },
+    {
+      "role": 1,
+      "start": 447.32,
+      "end": 449.01,
+      "text": "Perhaps I may want you."
+    },
+    {
+      "role": 2,
+      "start": 449.01,
+      "end": 455.74,
+      "text": "Oh, you know I am always ready: word, note, or bond, 'tis all the same to me."
+    },
+    {
+      "role": 0,
+      "start": 455.74,
+      "end": 456.72,
+      "text": "Exit."
+    },
+    {
+      "role": 7,
+      "start": 456.72,
+      "end": 468.67,
+      "text": "Sir, this is Mr. Premium, a gentleman of the strictest honour and secrecy; and always performs what he undertakes. Mr. Premium, this is—"
+    },
+    {
+      "role": 1,
+      "start": 468.67,
+      "end": 479.44,
+      "text": "Psha! have done. Sir, my friend Moses is a very honest fellow, but a little slow at expression: he'll be an hour giving us our titles."
+    },
+    {
+      "role": 1,
+      "start": 479.44,
+      "end": 496.95,
+      "text": "Mr. Premium, the plain state of the matter is this: I am an extravagant young fellow who wants to borrow money; you I take to be a prudent old fellow, who have got money to lend. I am blockhead enough to give fifty per cent."
+    },
+    {
+      "role": 1,
+      "start": 496.95,
+      "end": 511.22,
+      "text": "sooner than not have it! and you, I presume, are rogue enough to take a hundred if you can get it. Now, sir, you see we are acquainted at once, and may proceed to business without further ceremony."
+    },
+    {
+      "role": 8,
+      "start": 511.22,
+      "end": 517.02,
+      "text": "Exceeding frank, upon my word. I see, sir, you are not a man of many compliments."
+    },
+    {
+      "role": 1,
+      "start": 517.02,
+      "end": 521.66,
+      "text": "Oh, no, sir! plain dealing in business I always think best."
+    },
+    {
+      "role": 8,
+      "start": 521.66,
+      "end": 540.29,
+      "text": "Sir, I like you the better for it. However, You are mistaken in one thing; I have no money to lend, but I believe I could procure some of a friend; but then he's an unconscionable dog. Isn't he, Moses? And must sell stock to accommodate you. Mustn't he, Moses!"
+    },
+    {
+      "role": 7,
+      "start": 540.29,
+      "end": 545.49,
+      "text": "Yes, indeed! You know I always speak the truth, and scorn to tell a lie!"
+    },
+    {
+      "role": 1,
+      "start": 545.49,
+      "end": 555.9,
+      "text": "Right. People that speak truth generally do. But these are trifles, Mr. Premium. What! I know money isn't to be bought without paying for't!"
+    },
+    {
+      "role": 8,
+      "start": 555.9,
+      "end": 561.43,
+      "text": "Well, but what security could you give? You have no land, I suppose?"
+    },
+    {
+      "role": 1,
+      "start": 561.43,
+      "end": 566.73,
+      "text": "Not a mole-hill, nor a twig, but what's in the bough pots out of the window!"
+    },
+    {
+      "role": 8,
+      "start": 566.73,
+      "end": 568.8,
+      "text": "Nor any stock, I presume?"
+    },
+    {
+      "role": 1,
+      "start": 568.8,
+      "end": 578.49,
+      "text": "Nothing but live stock—and that's only a few pointers and ponies. But pray, Mr. Premium, are you acquainted at all with any of my connections?"
+    },
+    {
+      "role": 8,
+      "start": 578.49,
+      "end": 581.01,
+      "text": "Why, to say the truth, I am."
+    },
+    {
+      "role": 1,
+      "start": 581.01,
+      "end": 591.51,
+      "text": "Then you must know that I have a devilish rich uncle in the East Indies, Sir Oliver Surface, from whom I have the greatest expectations?"
+    },
+    {
+      "role": 8,
+      "start": 591.51,
+      "end": 599.37,
+      "text": "That you have a wealthy uncle, I have heard; but how your expectations will turn out is more, I believe, than you can tell."
+    },
+    {
+      "role": 1,
+      "start": 599.37,
+      "end": 607.72,
+      "text": "Oh, no!—there can be no doubt. They tell me I'm a prodigious favourite, and that he talks of leaving me everything."
+    },
+    {
+      "role": 8,
+      "start": 607.72,
+      "end": 610.97,
+      "text": "Indeed! this is the first I've heard of it."
+    },
+    {
+      "role": 1,
+      "start": 610.97,
+      "end": 616.1,
+      "text": "Yes, yes, 'tis just so. Moses knows 'tis true; don't you, Moses?"
+    },
+    {
+      "role": 7,
+      "start": 616.1,
+      "end": 618.48,
+      "text": "Oh, yes! I'll swear to't."
+    },
+    {
+      "role": 8,
+      "start": 618.48,
+      "end": 621.88,
+      "text": "Egad, they'll persuade me presently I'm at Bengal."
+    },
+    {
+      "role": 0,
+      "start": 621.88,
+      "end": 623.08,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 623.08,
+      "end": 641.4,
+      "text": "Now I propose, Mr. Premium, if it's agreeable to you, a post-obit on Sir Oliver's life: though at the same time the old fellow has been so liberal to me, that I give you my word, I should be very sorry to hear that anything had happened to him."
+    },
+    {
+      "role": 8,
+      "start": 641.4,
+      "end": 650.84,
+      "text": "Not more than I should, I assure you. But the bond you mention happens to be just the worst security you could offer me—for I might live to a hundred and never see the principal."
+    },
+    {
+      "role": 1,
+      "start": 650.84,
+      "end": 657.33,
+      "text": "Oh, yes, you would! the moment Sir Oliver dies, you know, you would come on me for the money."
+    },
+    {
+      "role": 8,
+      "start": 657.33,
+      "end": 661.59,
+      "text": "Then I believe I should be the most unwelcome dun you ever had in your life."
+    },
+    {
+      "role": 1,
+      "start": 661.59,
+      "end": 666.24,
+      "text": "What! I suppose you're afraid that Sir Oliver is too good a life?"
+    },
+    {
+      "role": 8,
+      "start": 666.24,
+      "end": 672.82,
+      "text": "No, indeed I am not; though I have heard he is as hale and healthy as any man of his years in Christendom."
+    },
+    {
+      "role": 1,
+      "start": 672.82,
+      "end": 688.6,
+      "text": "There again, now, you are misinformed. No, no, the climate has hurt him considerably, poor uncle Oliver. Yes, yes, he breaks apace, I'm told—and is so much altered lately that his nearest relations would not know him."
+    },
+    {
+      "role": 8,
+      "start": 688.6,
+      "end": 694.88,
+      "text": "No! Ha! ha! ha! so much altered lately that his nearest relations would not know him! Ha! ha! ha! egad—ha! ha! ha!"
+    },
+    {
+      "role": 1,
+      "start": 694.88,
+      "end": 699.7,
+      "text": "Ha! ha!—you're glad to hear that, little Premium?"
+    },
+    {
+      "role": 8,
+      "start": 699.7,
+      "end": 701.97,
+      "text": "No, no, I'm not."
+    },
+    {
+      "role": 1,
+      "start": 701.97,
+      "end": 707.55,
+      "text": "Yes, yes, you are—ha! ha! ha!—you know that mends your chance."
+    },
+    {
+      "role": 8,
+      "start": 707.55,
+      "end": 713.05,
+      "text": "But I'm told Sir Oliver is coming over; nay, some say he is actually arrived."
+    },
+    {
+      "role": 1,
+      "start": 713.05,
+      "end": 723.73,
+      "text": "Psha! sure I must know better than you whether he's come or not. No, no, rely on't he's at this moment at Calcutta. Isn't he, Moses?"
+    },
+    {
+      "role": 7,
+      "start": 723.73,
+      "end": 725.99,
+      "text": "Oh, yes, certainly."
+    },
+    {
+      "role": 8,
+      "start": 725.99,
+      "end": 732.97,
+      "text": "Very true, as you say, you must know better than I, though I have it from pretty good authority. Haven't I, Moses?"
+    },
+    {
+      "role": 7,
+      "start": 732.97,
+      "end": 735.35,
+      "text": "Yes, most undoubted!"
+    },
+    {
+      "role": 8,
+      "start": 735.35,
+      "end": 740.92,
+      "text": "But, Sir, as I understand you want a few hundreds immediately, is there nothing you could dispose of?"
+    },
+    {
+      "role": 1,
+      "start": 740.92,
+      "end": 741.86,
+      "text": "How do you mean?"
+    },
+    {
+      "role": 8,
+      "start": 741.86,
+      "end": 747.23,
+      "text": "For instance, now, I have heard that your father left behind him a great quantity of massy old plate."
+    },
+    {
+      "role": 1,
+      "start": 747.23,
+      "end": 752.59,
+      "text": "O Lud! that's gone long ago. Moses can tell you how better than I can."
+    },
+    {
+      "role": 0,
+      "start": 752.59,
+      "end": 753.45,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 753.45,
+      "end": 757.59,
+      "text": "Good lack! all the family race-cups and corporation-bowls!—"
+    },
+    {
+      "role": 0,
+      "start": 757.59,
+      "end": 757.59,
+      "text": "Aloud."
+    },
+    {
+      "role": 8,
+      "start": 757.59,
+      "end": 762.86,
+      "text": "Then it was also supposed that his library was one of the most valuable and compact."
+    },
+    {
+      "role": 1,
+      "start": 762.86,
+      "end": 776.04,
+      "text": "Yes, yes, so it was—vastly too much so for a private gentleman. For my part, I was always of a communicative disposition, so I thought it a shame to keep so much knowledge to myself."
+    },
+    {
+      "role": 0,
+      "start": 776.04,
+      "end": 777.03,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 777.03,
+      "end": 781.76,
+      "text": "Mercy upon me! learning that had run in the family like an heir-loom!—"
+    },
+    {
+      "role": 0,
+      "start": 781.76,
+      "end": 781.76,
+      "text": "Aloud."
+    },
+    {
+      "role": 8,
+      "start": 781.76,
+      "end": 784.73,
+      "text": "Pray, what has become of the books?"
+    },
+    {
+      "role": 1,
+      "start": 784.73,
+      "end": 790.82,
+      "text": "You must inquire of the auctioneer, Master Premium, for I don't believe even Moses can direct you."
+    },
+    {
+      "role": 7,
+      "start": 790.82,
+      "end": 792.78,
+      "text": "I know nothing of books."
+    },
+    {
+      "role": 8,
+      "start": 792.78,
+      "end": 797.1,
+      "text": "So, so, nothing of the family property left, I suppose?"
+    },
+    {
+      "role": 1,
+      "start": 797.1,
+      "end": 809.97,
+      "text": "Not much, indeed; unless you have a mind to the family pictures. I have got a room full of ancestors above: and if you have a taste for old paintings, egad, you shall have 'em a bargain!"
+    },
+    {
+      "role": 8,
+      "start": 809.97,
+      "end": 814.08,
+      "text": "Hey! what the devil! sure, you wouldn't sell your forefathers, would you?"
+    },
+    {
+      "role": 1,
+      "start": 814.08,
+      "end": 816.27,
+      "text": "Every man of them, to the best bidder."
+    },
+    {
+      "role": 8,
+      "start": 816.27,
+      "end": 819.0,
+      "text": "What! your great-uncles and aunts?"
+    },
+    {
+      "role": 1,
+      "start": 819.0,
+      "end": 822.97,
+      "text": "Ay, and my great-grandfathers and grandmothers too."
+    },
+    {
+      "role": 0,
+      "start": 822.97,
+      "end": 823.94,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 823.94,
+      "end": 825.51,
+      "text": "Now I give him up!—"
+    },
+    {
+      "role": 0,
+      "start": 825.51,
+      "end": 825.51,
+      "text": "Aloud."
+    },
+    {
+      "role": 8,
+      "start": 825.51,
+      "end": 835.7,
+      "text": "What the plague, have you no bowels for your own kindred? Odd's life! do you take me for Shylock in the play, that you would raise money of me on your own flesh and blood?"
+    },
+    {
+      "role": 1,
+      "start": 835.7,
+      "end": 841.49,
+      "text": "Nay, my little broker, don't be angry: what need you care, if you have your money's worth?"
+    },
+    {
+      "role": 8,
+      "start": 841.49,
+      "end": 846.39,
+      "text": "Well, I'll be the purchaser: I think I can dispose of the family canvas.—"
+    },
+    {
+      "role": 0,
+      "start": 846.39,
+      "end": 847.47,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 847.47,
+      "end": 850.12,
+      "text": "Oh, I'll never forgive him this! never!"
+    },
+    {
+      "role": 0,
+      "start": 850.12,
+      "end": 851.57,
+      "text": "Re-enter Careless."
+    },
+    {
+      "role": 2,
+      "start": 851.57,
+      "end": 854.16,
+      "text": "Come, Charles, what keeps you?"
+    },
+    {
+      "role": 1,
+      "start": 854.16,
+      "end": 863.19,
+      "text": "I can't come yet. I'faith, we are going to have a sale above stairs; here's little Premium will buy all my ancestors!"
+    },
+    {
+      "role": 2,
+      "start": 863.19,
+      "end": 866.07,
+      "text": "Oh, burn your ancestors!"
+    },
+    {
+      "role": 1,
+      "start": 866.07,
+      "end": 875.92,
+      "text": "No, he may do that afterwards, if he pleases. Stay, Careless, we want you: egad, you shall be auctioneer—so come along with us."
+    },
+    {
+      "role": 2,
+      "start": 875.92,
+      "end": 881.74,
+      "text": "Oh, have with you, if that's the case. I can handle a hammer as well as a dice box! Going! going!"
+    },
+    {
+      "role": 8,
+      "start": 881.74,
+      "end": 883.33,
+      "text": "Oh, the profligates!"
+    },
+    {
+      "role": 0,
+      "start": 883.33,
+      "end": 884.2,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 884.2,
+      "end": 891.38,
+      "text": "Come, Moses, you shall be appraiser, if we want one. Gad's life, little Premium, you don't seem to like the business?"
+    },
+    {
+      "role": 8,
+      "start": 891.38,
+      "end": 899.89,
+      "text": "Oh, yes, I do, vastly! Ha! ha! ha! yes, yes, I think it a rare joke to sell one's family by auction—ha! ha!—"
+    },
+    {
+      "role": 0,
+      "start": 899.89,
+      "end": 901.43,
+      "text": "Aside."
+    },
+    {
+      "role": 8,
+      "start": 901.43,
+      "end": 903.37,
+      "text": "Oh, the prodigal!"
+    },
+    {
+      "role": 1,
+      "start": 903.37,
+      "end": 912.47,
+      "text": "To be sure! when a man wants money, where the plague should he get assistance, if he can't make free with his own relations?"
+    },
+    {
+      "role": 0,
+      "start": 912.47,
+      "end": 913.87,
+      "text": "Exeunt."
+    },
+    {
+      "role": 8,
+      "start": 913.87,
+      "end": 913.87,
+      "text": "I'll never forgive him; never! never!"
+    }
+  ]
+}

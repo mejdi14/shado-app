@@ -1,0 +1,713 @@
+{
+  "id": "scandal-4-1",
+  "title": "The Family Portraits",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Charles Surface",
+    "Sir Oliver Surface",
+    "Careless",
+    "Moses",
+    "Rowley"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "DublinGothic",
+    "Todd",
+    "Elizabeth Klett",
+    "David Olson",
+    "Chuck Williamson"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_4_sheridan_64kb.mp3",
+  "sourceRange": "00:00:14.45–00:02:05.44, 00:02:06.42–00:02:10.57, 00:02:05.44–00:02:06.42, 00:02:10.57–00:11:48.82",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 694.37,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.3,
+      "text": "A Picture Room in Charles Surface’s House."
+    },
+    {
+      "role": 0,
+      "start": 2.3,
+      "end": 8.05,
+      "text": "Enter Charles, Sir Oliver, Moses, and Careless."
+    },
+    {
+      "role": 1,
+      "start": 8.05,
+      "end": 16.71,
+      "text": "Walk in, gentlemen, pray walk in;—here they are, the family of the Surfaces, up to the Conquest."
+    },
+    {
+      "role": 2,
+      "start": 16.71,
+      "end": 19.94,
+      "text": "And, in my opinion, a goodly collection."
+    },
+    {
+      "role": 1,
+      "start": 19.94,
+      "end": 45.31,
+      "text": "Ay, ay, these are done in the true spirit of portrait-painting; no volontiere grace or expression. Not like the works of your modern Raphaels, who give you the strongest resemblance, yet contrive to make your portrait independent of you; so that you may sink the original and not hurt the picture."
+    },
+    {
+      "role": 1,
+      "start": 45.31,
+      "end": 57.14,
+      "text": "No, no; the merit of these is the inveterate likeness—all stiff and awkward as the originals, and like nothing in human nature besides."
+    },
+    {
+      "role": 2,
+      "start": 57.14,
+      "end": 60.96,
+      "text": "Ah! we shall never see such figures of men again."
+    },
+    {
+      "role": 1,
+      "start": 60.96,
+      "end": 80.64,
+      "text": "I hope not. Well, you see, Master Premium, what a domestic character I am; here I sit of an evening surrounded by my family. But come, get to your pulpit, Mr. Auctioneer; here's an old gouty chair of my grandfather's will answer the purpose."
+    },
+    {
+      "role": 3,
+      "start": 80.64,
+      "end": 88.57,
+      "text": "Ay, ay, this will do. But, Charles, I haven't a hammer; and what's an auctioneer without his hammer?"
+    },
+    {
+      "role": 1,
+      "start": 88.57,
+      "end": 96.37,
+      "text": "Egad, that's true. What parchment have we here? Oh, our genealogy in full."
+    },
+    {
+      "role": 0,
+      "start": 96.37,
+      "end": 96.37,
+      "text": "Taking pedigree down."
+    },
+    {
+      "role": 1,
+      "start": 96.37,
+      "end": 110.99,
+      "text": "Here, Careless, you shall have no common bit of mahogany, here's the family tree for you, you rogue! This shall be your hammer, and now you may knock down my ancestors with their own pedigree."
+    },
+    {
+      "role": 2,
+      "start": 110.99,
+      "end": 115.14,
+      "text": "What an unnatural rogue!—an ex post facto parricide!"
+    },
+    {
+      "role": 0,
+      "start": 115.14,
+      "end": 116.12,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 116.12,
+      "end": 134.14,
+      "text": "Yes, yes, here's a list of your generation indeed;—faith, Charles, this is the most convenient thing you could have found for the business, for 'twill not only serve as a hammer, but a catalogue into the bargain. Come, begin—A-going, a-going, a-going!"
+    },
+    {
+      "role": 1,
+      "start": 134.14,
+      "end": 152.57,
+      "text": "Bravo, Careless! Well, here's my great uncle, Sir Richard Ravelin, a marvellous good general in his day, I assure you. He served in all the Duke of Marlborough's wars, and got that cut over his eye at the battle of Malplaquet."
+    },
+    {
+      "role": 1,
+      "start": 152.57,
+      "end": 168.41,
+      "text": "What say you, Mr. Premium? look at him—there's a hero! not cut out of his feathers, as your modern clipped captains are, but enveloped in wig and regimentals, as a general should be. What do you bid?"
+    },
+    {
+      "role": 0,
+      "start": 168.41,
+      "end": 168.41,
+      "text": "Aside to Moses."
+    },
+    {
+      "role": 2,
+      "start": 168.41,
+      "end": 168.41,
+      "text": "Bid him speak."
+    },
+    {
+      "role": 4,
+      "start": 168.41,
+      "end": 170.61,
+      "text": "Mr. Premium would have you speak."
+    },
+    {
+      "role": 1,
+      "start": 170.61,
+      "end": 177.17,
+      "text": "Why, then, he shall have him for ten pounds, and I'm sure that's not dear for a staff-officer."
+    },
+    {
+      "role": 0,
+      "start": 177.17,
+      "end": 178.26,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 178.26,
+      "end": 183.11,
+      "text": "Heaven deliver me! his famous uncle Richard for ten pounds!—"
+    },
+    {
+      "role": 0,
+      "start": 183.11,
+      "end": 183.11,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 183.11,
+      "end": 185.81,
+      "text": "Very well, sir, I take him at that."
+    },
+    {
+      "role": 1,
+      "start": 185.81,
+      "end": 209.71,
+      "text": "Careless, knock down my uncle Richard.—Here, now, is a maiden sister of his, my great-aunt Deborah, done by Kneller, in his best manner, and esteemed a very formidable likeness. There she is, you see, a shepherdess feeding her flock. You shall have her for five pounds ten—the sheep are worth the money."
+    },
+    {
+      "role": 0,
+      "start": 209.71,
+      "end": 210.99,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 210.99,
+      "end": 215.67,
+      "text": "Ah! poor Deborah! a woman who set such a value on herself!—"
+    },
+    {
+      "role": 0,
+      "start": 215.67,
+      "end": 215.67,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 215.67,
+      "end": 217.93,
+      "text": "Five pounds ten—she's mine."
+    },
+    {
+      "role": 1,
+      "start": 217.93,
+      "end": 232.99,
+      "text": "Knock down my aunt Deborah! Here, now, are two that were a sort of cousins of theirs.—You see, Moses, these pictures were done some time ago, when beaux wore wigs, and the ladies their own hair."
+    },
+    {
+      "role": 2,
+      "start": 232.99,
+      "end": 237.81,
+      "text": "Yes, truly, head-dresses appear to have been a little lower in those days."
+    },
+    {
+      "role": 1,
+      "start": 237.81,
+      "end": 240.43,
+      "text": "Well, take that couple for the same."
+    },
+    {
+      "role": 4,
+      "start": 240.43,
+      "end": 241.78,
+      "text": "'Tis a good bargain."
+    },
+    {
+      "role": 1,
+      "start": 241.78,
+      "end": 252.89,
+      "text": "Careless!—This, now, is a grandfather of my mother's, a learned judge, well known on the western circuit,—What do you rate him at, Moses?"
+    },
+    {
+      "role": 4,
+      "start": 252.89,
+      "end": 254.16,
+      "text": "Four guineas."
+    },
+    {
+      "role": 1,
+      "start": 254.16,
+      "end": 267.93,
+      "text": "Four guineas! Gad's life, you don't bid me the price of his wig.—Mr. Premium, you have more respect for the woolsack; do let us knock his lordship down at fifteen."
+    },
+    {
+      "role": 2,
+      "start": 267.93,
+      "end": 269.45,
+      "text": "By all means."
+    },
+    {
+      "role": 3,
+      "start": 269.45,
+      "end": 270.79,
+      "text": "Gone!"
+    },
+    {
+      "role": 1,
+      "start": 270.79,
+      "end": 287.17,
+      "text": "And there are two brothers of his, William and Walter Blunt, Esquires, both members of Parliament, and noted speakers; and, what's very extraordinary, I believe, this is the first time they were ever bought or sold."
+    },
+    {
+      "role": 2,
+      "start": 287.17,
+      "end": 293.05,
+      "text": "That is very extraordinary, indeed! I'll take them at your own price, for the honour of Parliament."
+    },
+    {
+      "role": 3,
+      "start": 293.05,
+      "end": 297.42,
+      "text": "Well said, little Premium! I'll knock them down at forty."
+    },
+    {
+      "role": 1,
+      "start": 297.42,
+      "end": 305.05,
+      "text": "Here's a jolly fellow—I don't know what relation, but he was mayor of Norwich: take him at eight pounds."
+    },
+    {
+      "role": 2,
+      "start": 305.05,
+      "end": 307.99,
+      "text": "No, no; six will do for the mayor."
+    },
+    {
+      "role": 1,
+      "start": 307.99,
+      "end": 313.27,
+      "text": "Come, make it guineas, and I'll throw you the two aldermen here into the bargain."
+    },
+    {
+      "role": 2,
+      "start": 313.27,
+      "end": 314.39,
+      "text": "They're mine."
+    },
+    {
+      "role": 1,
+      "start": 314.39,
+      "end": 333.7,
+      "text": "Careless, knock down the mayor and aldermen. But, plague on't! we shall be all day retailing in this manner; do let us deal wholesale: what say you, little Premium? Give me three hundred pounds for the rest of the family in the lump."
+    },
+    {
+      "role": 3,
+      "start": 333.7,
+      "end": 336.93,
+      "text": "Ay, ay, that will be the best way."
+    },
+    {
+      "role": 2,
+      "start": 336.93,
+      "end": 344.5,
+      "text": "Well, well, anything to accommodate you; they are mine. But there is one portrait which you have always passed over."
+    },
+    {
+      "role": 3,
+      "start": 344.5,
+      "end": 348.69,
+      "text": "What, that ill-looking little fellow over the settee?"
+    },
+    {
+      "role": 2,
+      "start": 348.69,
+      "end": 354.31,
+      "text": "Yes, sir, I mean that; though I don't think him so ill-looking a little fellow, by any means."
+    },
+    {
+      "role": 1,
+      "start": 354.31,
+      "end": 361.59,
+      "text": "What, that? Oh; that's my uncle Oliver! 'Twas done before he went to India."
+    },
+    {
+      "role": 3,
+      "start": 361.59,
+      "end": 383.55,
+      "text": "Your uncle Oliver! Gad, then you'll never be friends, Charles. That, now, to me, is as stern a looking rogue as ever I saw; an unforgiving eye, and a damned disinheriting countenance! an inveterate knave, depend on't. Don't you think so, little Premium?"
+    },
+    {
+      "role": 2,
+      "start": 383.55,
+      "end": 395.04,
+      "text": "Upon my soul, Sir, I do not; I think it is as honest a looking face as any in the room, dead or alive. But I suppose uncle Oliver goes with the rest of the lumber?"
+    },
+    {
+      "role": 1,
+      "start": 395.04,
+      "end": 406.49,
+      "text": "No, hang it! I'll not part with poor Noll. The old fellow has been very good to me, and, egad, I'll keep his picture while I've a room to put it in."
+    },
+    {
+      "role": 0,
+      "start": 406.49,
+      "end": 407.66,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 407.66,
+      "end": 410.43,
+      "text": "The rogue's my nephew after all!—"
+    },
+    {
+      "role": 0,
+      "start": 410.43,
+      "end": 410.43,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 410.43,
+      "end": 414.32,
+      "text": "But, sir, I have somehow taken a fancy to that picture."
+    },
+    {
+      "role": 1,
+      "start": 414.32,
+      "end": 421.67,
+      "text": "I'm sorry for't, for you certainly will not have it. Oons, haven't you got enough of them?"
+    },
+    {
+      "role": 0,
+      "start": 421.67,
+      "end": 422.76,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 422.76,
+      "end": 424.97,
+      "text": "I forgive him everything!—"
+    },
+    {
+      "role": 0,
+      "start": 424.97,
+      "end": 424.97,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 424.97,
+      "end": 432.05,
+      "text": "But, Sir, when I take a whim in my head, I don't value money. I'll give you as much for that as for all the rest."
+    },
+    {
+      "role": 1,
+      "start": 432.05,
+      "end": 438.03,
+      "text": "Don't tease me, master broker; I tell you I'll not part with it, and there's an end of it."
+    },
+    {
+      "role": 0,
+      "start": 438.03,
+      "end": 439.25,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 439.25,
+      "end": 441.71,
+      "text": "How like his father the dog is.—"
+    },
+    {
+      "role": 0,
+      "start": 441.71,
+      "end": 441.71,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 441.71,
+      "end": 443.75,
+      "text": "Well, well, I have done.—"
+    },
+    {
+      "role": 0,
+      "start": 443.75,
+      "end": 444.97,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 444.97,
+      "end": 451.12,
+      "text": "I did not perceive it before, but I think I never saw such a striking resemblance.—"
+    },
+    {
+      "role": 0,
+      "start": 451.12,
+      "end": 451.12,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 451.12,
+      "end": 452.93,
+      "text": "Here is a draught for your sum."
+    },
+    {
+      "role": 1,
+      "start": 452.93,
+      "end": 455.31,
+      "text": "Why, 'tis for eight hundred pounds!"
+    },
+    {
+      "role": 2,
+      "start": 455.31,
+      "end": 457.5,
+      "text": "You will not let Sir Oliver go?"
+    },
+    {
+      "role": 1,
+      "start": 457.5,
+      "end": 460.41,
+      "text": "Zounds! no! I tell you, once more."
+    },
+    {
+      "role": 2,
+      "start": 460.41,
+      "end": 472.49,
+      "text": "Then never mind the difference, we'll balance that another time. But give me your hand on the bargain; you are an honest fellow, Charles—I beg pardon, sir, for being so free.—Come, Moses."
+    },
+    {
+      "role": 1,
+      "start": 472.49,
+      "end": 480.07,
+      "text": "Egad, this is a whimsical old fellow!—But hark'ee, Premium, you'll prepare lodgings for these gentlemen."
+    },
+    {
+      "role": 2,
+      "start": 480.07,
+      "end": 482.93,
+      "text": "Yes, yes, I'll send for them in a day or two."
+    },
+    {
+      "role": 1,
+      "start": 482.93,
+      "end": 493.82,
+      "text": "But, hold; do now send a genteel conveyance for them, for, I assure you, they were most of them used to ride in their own carriages."
+    },
+    {
+      "role": 2,
+      "start": 493.82,
+      "end": 496.9,
+      "text": "I will, I will—for all but Oliver."
+    },
+    {
+      "role": 1,
+      "start": 496.9,
+      "end": 499.81,
+      "text": "Ay, all but the little nabob."
+    },
+    {
+      "role": 2,
+      "start": 499.81,
+      "end": 501.12,
+      "text": "You're fixed on that?"
+    },
+    {
+      "role": 1,
+      "start": 501.12,
+      "end": 502.32,
+      "text": "Peremptorily."
+    },
+    {
+      "role": 0,
+      "start": 502.32,
+      "end": 502.32,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 502.32,
+      "end": 504.69,
+      "text": "A dear extravagant rogue!—"
+    },
+    {
+      "role": 0,
+      "start": 504.69,
+      "end": 504.69,
+      "text": "Aloud."
+    },
+    {
+      "role": 2,
+      "start": 504.69,
+      "end": 506.83,
+      "text": "Good day! Come, Moses.—"
+    },
+    {
+      "role": 0,
+      "start": 506.83,
+      "end": 506.83,
+      "text": "Aside."
+    },
+    {
+      "role": 2,
+      "start": 506.83,
+      "end": 509.38,
+      "text": "Let me hear now who dares call him profligate!"
+    },
+    {
+      "role": 0,
+      "start": 509.38,
+      "end": 512.38,
+      "text": "Exit with Moses."
+    },
+    {
+      "role": 3,
+      "start": 512.38,
+      "end": 516.76,
+      "text": "Why, this is the oddest genius of the sort I ever met with!"
+    },
+    {
+      "role": 1,
+      "start": 516.76,
+      "end": 531.79,
+      "text": "Egad, he's the prince of brokers, I think. I wonder how the devil Moses got acquainted with so honest a fellow.—Ha! here's Rowley.—Do, Careless, say I'll join the company in a few moments."
+    },
+    {
+      "role": 3,
+      "start": 531.79,
+      "end": 546.25,
+      "text": "I will—but don't let that old blockhead persuade you to squander any of that money on old musty debts, or any such nonsense; for tradesmen, Charles, are the most exorbitant fellows."
+    },
+    {
+      "role": 1,
+      "start": 546.25,
+      "end": 550.91,
+      "text": "Very true, and paying them is only encouraging them."
+    },
+    {
+      "role": 3,
+      "start": 550.91,
+      "end": 552.96,
+      "text": "Nothing else."
+    },
+    {
+      "role": 1,
+      "start": 552.96,
+      "end": 554.8,
+      "text": "Ay, ay, never fear.—"
+    },
+    {
+      "role": 0,
+      "start": 554.8,
+      "end": 556.5,
+      "text": "Exit Careless."
+    },
+    {
+      "role": 1,
+      "start": 556.5,
+      "end": 580.75,
+      "text": "So! this was an odd old fellow, indeed. Let me see, two-thirds of these five hundred and thirty odd pounds are mine by right. Fore Heaven! I find one's ancestors are more valuable relations than I took them for!—Ladies and gentlemen, your most obedient and very grateful servant."
+    },
+    {
+      "role": 0,
+      "start": 580.75,
+      "end": 580.75,
+      "text": "Bows ceremoniously to the pictures."
+    },
+    {
+      "role": 0,
+      "start": 580.75,
+      "end": 582.12,
+      "text": "Enter Rowley."
+    },
+    {
+      "role": 1,
+      "start": 582.12,
+      "end": 589.29,
+      "text": "Ha! old Rowley! egad, you are just come in time to take leave of your old acquaintance."
+    },
+    {
+      "role": 5,
+      "start": 589.29,
+      "end": 598.77,
+      "text": "Yes, I heard they were a-going. But I wonder you can have such spirits under so many distresses."
+    },
+    {
+      "role": 1,
+      "start": 598.77,
+      "end": 610.17,
+      "text": "Why, there's the point! my distresses are so many, that I can't affort to part with my spirits; but I shall be rich and splenetic, all in good time."
+    },
+    {
+      "role": 1,
+      "start": 610.17,
+      "end": 625.36,
+      "text": "However, I suppose you are surprised that I am not more sorrowful at parting with so many near relations; to be sure, 'tis very affecting; but you see they never move a muscle, so why should I?"
+    },
+    {
+      "role": 5,
+      "start": 625.36,
+      "end": 628.4,
+      "text": "There's no making you serious a moment."
+    },
+    {
+      "role": 1,
+      "start": 628.4,
+      "end": 639.72,
+      "text": "Yes, faith, I am so now. Here, my honest Rowley, here, get me this changed directly, and take a hundred pounds of it immediately to old Stanley."
+    },
+    {
+      "role": 5,
+      "start": 639.72,
+      "end": 643.93,
+      "text": "A hundred pounds! Consider only—"
+    },
+    {
+      "role": 1,
+      "start": 643.93,
+      "end": 654.25,
+      "text": "Gad's life, don't talk about it! poor Stanley's wants are pressing, and, if you don't make haste, we shall have some one call that has a better right to the money."
+    },
+    {
+      "role": 5,
+      "start": 654.25,
+      "end": 660.53,
+      "text": "Ah! there's the point! I never will cease dunning you with the old proverb—"
+    },
+    {
+      "role": 1,
+      "start": 660.53,
+      "end": 676.18,
+      "text": "BE JUST BEFORE YOU'RE GENEROUS.—Why, so I would if I could; but Justice is an old hobbling beldame, and I can't get her to keep pace with Generosity, for the soul of me."
+    },
+    {
+      "role": 5,
+      "start": 676.18,
+      "end": 680.63,
+      "text": "Yet, Charles, believe me, one hour's reflection—"
+    },
+    {
+      "role": 1,
+      "start": 680.63,
+      "end": 692.59,
+      "text": "Ay, ay, it's very true; but, hark'ee, Rowley, while I have, by Heaven I'll give; so, damn your economy! and now for hazard."
+    },
+    {
+      "role": 0,
+      "start": 692.59,
+      "end": 694.37,
+      "text": "Exeunt."
+    }
+  ]
+}

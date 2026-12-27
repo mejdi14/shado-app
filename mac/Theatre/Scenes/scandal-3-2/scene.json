@@ -1,0 +1,301 @@
+{
+  "id": "scandal-3-2",
+  "title": "Charles Surface’s House",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Trip",
+    "Sir Oliver Surface",
+    "Moses"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Amanda Friday",
+    "Todd",
+    "David Olson"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_3_sheridan_64kb.mp3",
+  "sourceRange": "00:16:50.75–00:18:14.97, 00:18:15.96–00:18:19.94, 00:18:14.97–00:18:15.96, 00:18:19.94–00:18:24.62, 00:18:25.65–00:18:34.32, 00:18:24.62–00:18:25.65, 00:18:34.32–00:18:53.70, 00:18:54.67–00:19:03.49, 00:18:53.70–00:18:54.67, 00:19:03.49–00:19:56.73",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 185.98,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.85,
+      "text": "At Charles's House."
+    },
+    {
+      "role": 0,
+      "start": 3.85,
+      "end": 7.95,
+      "text": "Enter Trip, Moses, and Sir Oliver."
+    },
+    {
+      "role": 1,
+      "start": 7.95,
+      "end": 14.18,
+      "text": "Here Master Moses—if you'll stay a moment—I'll try whether Mr.—what's the Gentleman's Name?"
+    },
+    {
+      "role": 2,
+      "start": 14.18,
+      "end": 14.18,
+      "text": "Mr.—Moses—what IS my name—"
+    },
+    {
+      "role": 3,
+      "start": 14.18,
+      "end": 15.69,
+      "text": "Mr. Premium—"
+    },
+    {
+      "role": 1,
+      "start": 15.69,
+      "end": 17.61,
+      "text": "Premium—very well."
+    },
+    {
+      "role": 0,
+      "start": 17.61,
+      "end": 20.3,
+      "text": "Exit Trip—taking snuff."
+    },
+    {
+      "role": 2,
+      "start": 20.3,
+      "end": 26.37,
+      "text": "To judge by the Servants—one wouldn't believe the master was ruin'd—but what—sure this was my Brother's House—"
+    },
+    {
+      "role": 3,
+      "start": 26.37,
+      "end": 39.8,
+      "text": "Yes Sir Mr. Charles bought it of Mr. Joseph with the Furniture, Pictures, &c.—just as the old Gentleman left it—Sir Peter thought it a great piece of extravagance in him."
+    },
+    {
+      "role": 2,
+      "start": 39.8,
+      "end": 44.34,
+      "text": "In my mind the other's economy in selling it to him was more reprehensible by half.—"
+    },
+    {
+      "role": 0,
+      "start": 44.34,
+      "end": 45.51,
+      "text": "Enter Trip."
+    },
+    {
+      "role": 1,
+      "start": 45.51,
+      "end": 50.88,
+      "text": "My Master, Gentlemen, says you must wait, he has company, and can't speak with you yet."
+    },
+    {
+      "role": 2,
+      "start": 50.88,
+      "end": 55.1,
+      "text": "If he knew who it was wanted to see him, perhaps he wouldn't have sent such a Message."
+    },
+    {
+      "role": 1,
+      "start": 55.1,
+      "end": 60.52,
+      "text": "Yes—yes—Sir—He knows you are here—I didn't forget little Premium—no—no—"
+    },
+    {
+      "role": 2,
+      "start": 60.52,
+      "end": 64.03,
+      "text": "Very well—and pray Sir what may be your Name?"
+    },
+    {
+      "role": 1,
+      "start": 64.03,
+      "end": 67.73,
+      "text": "Trip Sir—my Name is Trip, at your Service."
+    },
+    {
+      "role": 2,
+      "start": 67.73,
+      "end": 69.16,
+      "text": "Well then Mr. Trip—I presume your master is seldom without company—"
+    },
+    {
+      "role": 1,
+      "start": 69.16,
+      "end": 69.16,
+      "text": "Very seldom Sir—the world says ill-natured things of him but 'tis all malice—no man was ever better beloved—Sir he seldom sits down to dinner without a dozen particular Friends—"
+    },
+    {
+      "role": 2,
+      "start": 69.16,
+      "end": 71.37,
+      "text": "He's very happy indeed—you have a pleasant sort of Place here I guess?"
+    },
+    {
+      "role": 1,
+      "start": 71.37,
+      "end": 84.22,
+      "text": "Why yes—here are three or four of us pass our time agreeably enough—but then our wages are sometimes a little in arrear—and not very great either—but fifty Pounds a year and find our own Bags and Bouquets—"
+    },
+    {
+      "role": 2,
+      "start": 84.22,
+      "end": 88.2,
+      "text": "Bags and Bouquets!—Halters and Bastinadoes!"
+    },
+    {
+      "role": 0,
+      "start": 88.2,
+      "end": 89.19,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 89.19,
+      "end": 93.87,
+      "text": "But a propos Moses—have you been able to get me that little Bill discounted?"
+    },
+    {
+      "role": 2,
+      "start": 93.87,
+      "end": 102.54,
+      "text": "Wants to raise money too!—mercy on me! has his distresses, I warrant, like a Lord—and affects Creditors and Duns!"
+    },
+    {
+      "role": 0,
+      "start": 102.54,
+      "end": 103.57,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 103.57,
+      "end": 106.7,
+      "text": "'Twas not be done, indeed—"
+    },
+    {
+      "role": 1,
+      "start": 106.7,
+      "end": 114.6,
+      "text": "Good lack—you surprise me—My Friend Brush has indorsed it and I thought when he put his name at the Back of a Bill 'twas as good as cash."
+    },
+    {
+      "role": 3,
+      "start": 114.6,
+      "end": 116.39,
+      "text": "No 'twouldn't do."
+    },
+    {
+      "role": 1,
+      "start": 116.39,
+      "end": 122.95,
+      "text": "A small sum—but twenty Pound—harkee, Moses do you think you could get it me by way of annuity?"
+    },
+    {
+      "role": 2,
+      "start": 122.95,
+      "end": 131.77,
+      "text": "An annuity! ha! ha! a Footman raise money by annuity—Well done Luxury egad!"
+    },
+    {
+      "role": 0,
+      "start": 131.77,
+      "end": 132.74,
+      "text": "Aside."
+    },
+    {
+      "role": 3,
+      "start": 132.74,
+      "end": 132.74,
+      "text": "Who would you get to join with you?"
+    },
+    {
+      "role": 1,
+      "start": 132.74,
+      "end": 132.74,
+      "text": "You know my Lord Applice—you have seen him however—"
+    },
+    {
+      "role": 3,
+      "start": 132.74,
+      "end": 132.74,
+      "text": "Yes—"
+    },
+    {
+      "role": 1,
+      "start": 132.74,
+      "end": 132.74,
+      "text": "You must have observed what an appearance he makes—nobody dresses better, nobody throws off faster—very well this Gentleman will stand my security."
+    },
+    {
+      "role": 3,
+      "start": 132.74,
+      "end": 135.85,
+      "text": "Well—but you must insure your Place."
+    },
+    {
+      "role": 1,
+      "start": 135.85,
+      "end": 141.53,
+      "text": "O with all my Heart—I'll insure my Place, and my Life too, if you please."
+    },
+    {
+      "role": 2,
+      "start": 141.53,
+      "end": 143.65,
+      "text": "It's more than I would your neck—"
+    },
+    {
+      "role": 3,
+      "start": 143.65,
+      "end": 145.99,
+      "text": "But is there nothing you could deposit?"
+    },
+    {
+      "role": 1,
+      "start": 145.99,
+      "end": 156.34,
+      "text": "Why nothing capital of my master's wardrobe has drop'd lately—but I could give you a mortgage on some of his winter Cloaths with equity of redemption before November or—you shall have the reversion—"
+    },
+    {
+      "role": 1,
+      "start": 156.34,
+      "end": 166.67,
+      "text": "of the French velvet, or a post obit on the Blue and Silver—these I should think Moses—with a few Pair of Point Ruffles as a collateral security—hey, my little Fellow?"
+    },
+    {
+      "role": 3,
+      "start": 166.67,
+      "end": 169.57,
+      "text": "Well well—we'll talk presently—we detain the Gentlemen—"
+    },
+    {
+      "role": 2,
+      "start": 169.57,
+      "end": 169.57,
+      "text": "O pray don't let me interrupt Mr. Trip's Negotiation."
+    },
+    {
+      "role": 1,
+      "start": 169.57,
+      "end": 179.79,
+      "text": "Harkee—I heard the Bell—I believe, Gentlemen I can now introduce you—don't forget the annuity little Moses."
+    },
+    {
+      "role": 2,
+      "start": 179.79,
+      "end": 184.39,
+      "text": "If the man be a shadow of his Master this is the Temple of Dissipation indeed!"
+    },
+    {
+      "role": 0,
+      "start": 184.39,
+      "end": 185.98,
+      "text": "Exeunt."
+    }
+  ]
+}

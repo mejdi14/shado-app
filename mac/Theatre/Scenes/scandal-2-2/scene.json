@@ -1,0 +1,827 @@
+{
+  "id": "scandal-2-2",
+  "title": "The Scandal Circle at Lady Sneerwell’s",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Lady Sneerwell",
+    "Joseph Surface",
+    "Sir Benjamin Backbite",
+    "Crabtree",
+    "Mrs. Candour",
+    "Lady Teazle",
+    "Maria",
+    "Sir Peter Teazle"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Arielle Lipshaw",
+    "mb",
+    "Robin King",
+    "Alan Mapstone",
+    "Libby Gohn",
+    "Elizabeth Klett",
+    "Charlotte Duckett",
+    "Algy Pug"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_2_sheridan_64kb.mp3",
+  "sourceRange": "00:07:03.63–00:08:42.99, 00:08:44.12–00:08:52.82, 00:08:42.99–00:08:44.12, 00:08:52.82–00:13:36.75, 00:13:37.92–00:13:44.92, 00:13:36.75–00:13:37.92, 00:13:44.92–00:15:08.07, 00:15:09.09–00:15:14.06, 00:15:08.07–00:15:09.09, 00:15:14.06–00:21:48.50",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 884.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.93,
+      "text": "At Lady Sneerwell’s."
+    },
+    {
+      "role": 0,
+      "start": 3.93,
+      "end": 11.15,
+      "text": "Lady Sneerwell, Mrs. Candour, Crabtree, Sir Benjamin Backbite, and Surface."
+    },
+    {
+      "role": 1,
+      "start": 11.15,
+      "end": 14.82,
+      "text": "Nay, positively, we will hear it."
+    },
+    {
+      "role": 2,
+      "start": 14.82,
+      "end": 17.77,
+      "text": "Yes—yes the Epigram by all means."
+    },
+    {
+      "role": 3,
+      "start": 17.77,
+      "end": 21.16,
+      "text": "O plague on't unkle—'tis mere nonsense—"
+    },
+    {
+      "role": 4,
+      "start": 21.16,
+      "end": 25.32,
+      "text": "No no; 'fore gad very clever for an extempore!"
+    },
+    {
+      "role": 3,
+      "start": 25.32,
+      "end": 49.81,
+      "text": "But ladies you should be acquainted with the circumstances. You must know that one day last week as Lady Betty Curricle was taking the Dust in High Park, in a sort of duodecimo Phaeton—she desired me to write some verses on her Ponies—upon which I took out my Pocket-Book—and in one moment produced—the following:—"
+    },
+    {
+      "role": 3,
+      "start": 49.81,
+      "end": 66.47,
+      "text": "'Sure never were seen two such beautiful Ponies; Other Horses are Clowns—and these macaronies, Nay to give 'em this Title, I'm sure isn't wrong, Their Legs are so slim—and their Tails are so long."
+    },
+    {
+      "role": 4,
+      "start": 66.47,
+      "end": 71.54,
+      "text": "There Ladies—done in the smack of a whip and on Horseback too."
+    },
+    {
+      "role": 2,
+      "start": 71.54,
+      "end": 75.21,
+      "text": "A very Phoebus, mounted—indeed Sir Benjamin."
+    },
+    {
+      "role": 3,
+      "start": 75.21,
+      "end": 78.99,
+      "text": "Oh dear Sir—Trifles—Trifles."
+    },
+    {
+      "role": 0,
+      "start": 78.99,
+      "end": 81.61,
+      "text": "Enter Lady Teazle and Maria."
+    },
+    {
+      "role": 5,
+      "start": 81.61,
+      "end": 83.49,
+      "text": "I must have a Copy—"
+    },
+    {
+      "role": 1,
+      "start": 83.49,
+      "end": 86.64,
+      "text": "Lady Teazle—I hope we shall see Sir Peter?"
+    },
+    {
+      "role": 6,
+      "start": 86.64,
+      "end": 89.11,
+      "text": "I believe He'll wait on your Ladyship presently."
+    },
+    {
+      "role": 1,
+      "start": 89.11,
+      "end": 95.34,
+      "text": "Maria my love you look grave. Come, you sit down to Piquet with Mr. Surface."
+    },
+    {
+      "role": 7,
+      "start": 95.34,
+      "end": 99.36,
+      "text": "I take very little Pleasure in cards—however, I'll do as you Please."
+    },
+    {
+      "role": 6,
+      "start": 99.36,
+      "end": 108.06,
+      "text": "I am surprised Mr. Surface should sit down her—I thought He would have embraced this opportunity of speaking to me before Sir Peter came—"
+    },
+    {
+      "role": 0,
+      "start": 108.06,
+      "end": 109.19,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 109.19,
+      "end": 113.53,
+      "text": "Now, I'll die but you are so scandalous I'll forswear your society."
+    },
+    {
+      "role": 6,
+      "start": 113.53,
+      "end": 115.37,
+      "text": "What's the matter, Mrs. Candour?"
+    },
+    {
+      "role": 5,
+      "start": 115.37,
+      "end": 119.07,
+      "text": "They'll not allow our friend Miss Vermillion to be handsome."
+    },
+    {
+      "role": 1,
+      "start": 119.07,
+      "end": 121.31,
+      "text": "Oh, surely she is a pretty woman…"
+    },
+    {
+      "role": 4,
+      "start": 121.31,
+      "end": 124.11,
+      "text": "I am very glad you think so ma'am."
+    },
+    {
+      "role": 5,
+      "start": 124.11,
+      "end": 126.27,
+      "text": "She has a charming fresh Colour."
+    },
+    {
+      "role": 4,
+      "start": 126.27,
+      "end": 129.25,
+      "text": "Yes when it is fresh put on—"
+    },
+    {
+      "role": 6,
+      "start": 129.25,
+      "end": 133.87,
+      "text": "O fie! I'll swear her colour is natural—I have seen it come and go—"
+    },
+    {
+      "role": 4,
+      "start": 133.87,
+      "end": 139.69,
+      "text": "I dare swear you have, ma'am: it goes of a Night, and comes again in the morning."
+    },
+    {
+      "role": 3,
+      "start": 139.69,
+      "end": 147.03,
+      "text": "True, uncle, it not only comes and goes but what's more egad her maid can fetch and carry it—"
+    },
+    {
+      "role": 5,
+      "start": 147.03,
+      "end": 155.31,
+      "text": "Ha! ha! ha! how I hate to hear you talk so! But surely, now, her Sister, is or was very handsome."
+    },
+    {
+      "role": 4,
+      "start": 155.31,
+      "end": 160.51,
+      "text": "Who? Mrs. Stucco? O lud! she's six-and-fifty if she's an hour!"
+    },
+    {
+      "role": 5,
+      "start": 160.51,
+      "end": 167.8,
+      "text": "Now positively you wrong her; fifty-two, or fifty-three is the utmost—and I don't think she looks more."
+    },
+    {
+      "role": 3,
+      "start": 167.8,
+      "end": 173.35,
+      "text": "Ah! there's no judging by her looks, unless one was to see her Face."
+    },
+    {
+      "role": 1,
+      "start": 173.35,
+      "end": 187.75,
+      "text": "Well—well—if she does take some pains to repair the ravages of Time—you must allow she effects it with great ingenuity—and surely that's better than the careless manner in which the widow Ocre chaulks her wrinkles."
+    },
+    {
+      "role": 3,
+      "start": 187.75,
+      "end": 206.53,
+      "text": "Nay now—you are severe upon the widow—come—come, it isn't that she paints so ill—but when she has finished her Face she joins it on so badly to her Neck, that she looks like a mended Statue, in which the Connoisseur sees at once that the Head's modern tho' the Trunk's antique—"
+    },
+    {
+      "role": 4,
+      "start": 206.53,
+      "end": 211.06,
+      "text": "Ha! ha! ha! well said, Nephew!"
+    },
+    {
+      "role": 5,
+      "start": 211.06,
+      "end": 217.52,
+      "text": "Ha! ha! ha! Well, you make me laugh but I vow I hate you for it—what do you think of Miss Simper?"
+    },
+    {
+      "role": 3,
+      "start": 217.52,
+      "end": 220.44,
+      "text": "Why, she has very pretty Teeth."
+    },
+    {
+      "role": 6,
+      "start": 220.44,
+      "end": 236.21,
+      "text": "Yes and on that account, when she is neither speaking nor laughing (which very seldom happens)—she never absolutely shuts her mouth, but leaves it always on a-Jar, as it were—"
+    },
+    {
+      "role": 5,
+      "start": 236.21,
+      "end": 238.14,
+      "text": "How can you be so ill-natured!"
+    },
+    {
+      "role": 6,
+      "start": 238.14,
+      "end": 257.4,
+      "text": "Nay, I allow even that's better than the Pains Mrs. Prim takes to conceal her losses in Front—she draws her mouth till it resembles the aperture of a Poor's-Box, and all her words appear to slide out edgewise."
+    },
+    {
+      "role": 1,
+      "start": 257.4,
+      "end": 261.47,
+      "text": "Very well Lady Teazle I see you can be a little severe."
+    },
+    {
+      "role": 6,
+      "start": 261.47,
+      "end": 268.7,
+      "text": "In defence of a Friend it is but justice, but here comes Sir Peter to spoil our Pleasantry."
+    },
+    {
+      "role": 0,
+      "start": 268.7,
+      "end": 270.71,
+      "text": "Enter Sir Peter."
+    },
+    {
+      "role": 8,
+      "start": 270.71,
+      "end": 281.32,
+      "text": "Ladies, your obedient—Mercy on me—here is the whole set! a character's dead at every word, I suppose."
+    },
+    {
+      "role": 5,
+      "start": 281.32,
+      "end": 287.92,
+      "text": "I am rejoiced you are come, Sir Peter—they have been so censorious and Lady Teazle as bad as any one."
+    },
+    {
+      "role": 8,
+      "start": 287.92,
+      "end": 292.49,
+      "text": "That must be very distressing to you, Mrs. Candour I dare swear."
+    },
+    {
+      "role": 5,
+      "start": 292.49,
+      "end": 298.35,
+      "text": "O they will allow good Qualities to nobody—not even good nature to our Friend Mrs. Pursy."
+    },
+    {
+      "role": 6,
+      "start": 298.35,
+      "end": 302.82,
+      "text": "What, the fat dowager who was at Mrs. Quadrille's last Night?"
+    },
+    {
+      "role": 1,
+      "start": 302.82,
+      "end": 309.72,
+      "text": "Nay—her bulk is her misfortune and when she takes such Pains to get rid of it you ought not to reflect on her."
+    },
+    {
+      "role": 5,
+      "start": 309.72,
+      "end": 311.75,
+      "text": "'Tis very true, indeed."
+    },
+    {
+      "role": 6,
+      "start": 311.75,
+      "end": 330.88,
+      "text": "Yes, I know she almost lives on acids and small whey—laces herself by pulleys and often in the hottest noon of summer you may see her on a little squat Pony, with her hair plaited up behind like a Drummer's and puffing round the Ring on a full trot."
+    },
+    {
+      "role": 5,
+      "start": 330.88,
+      "end": 333.32,
+      "text": "I thank you Lady Teazle for defending her."
+    },
+    {
+      "role": 8,
+      "start": 333.32,
+      "end": 336.43,
+      "text": "Yes, a good Defence, truly!"
+    },
+    {
+      "role": 5,
+      "start": 336.43,
+      "end": 339.97,
+      "text": "But for Sir Benjamin, He is as censorious as Miss Sallow."
+    },
+    {
+      "role": 4,
+      "start": 339.97,
+      "end": 349.98,
+      "text": "Yes and she is a curious Being to pretend to be censorious—an awkward Gawky, without any one good Point under Heaven!"
+    },
+    {
+      "role": 1,
+      "start": 349.98,
+      "end": 365.66,
+      "text": "Positively you shall not be so very severe. Miss Sallow is a Relation of mine by marriage, and, as for her Person great allowance is to be made—for, let me tell you a woman labours under many disadvantages who tries to pass for a girl at six-and-thirty."
+    },
+    {
+      "role": 5,
+      "start": 365.66,
+      "end": 374.92,
+      "text": "Tho', surely she is handsome still—and for the weakness in her eyes considering how much she reads by candle-light it is not to be wonder'd at."
+    },
+    {
+      "role": 1,
+      "start": 374.92,
+      "end": 389.05,
+      "text": "True and then as to her manner—upon my word I think it is particularly graceful considering she never had the least Education: for you know her Mother was a Welch milliner, and her Father a sugar-Baker at Bristow.—"
+    },
+    {
+      "role": 3,
+      "start": 389.05,
+      "end": 393.12,
+      "text": "Ah! you are both of you too good-natured!"
+    },
+    {
+      "role": 8,
+      "start": 393.12,
+      "end": 400.12,
+      "text": "Yes, damned good-natured! Her own relation! mercy on me!"
+    },
+    {
+      "role": 0,
+      "start": 400.12,
+      "end": 401.29,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 401.29,
+      "end": 405.63,
+      "text": "For my Part I own I cannot bear to hear a friend ill-spoken of?"
+    },
+    {
+      "role": 8,
+      "start": 405.63,
+      "end": 407.76,
+      "text": "No, to be sure!"
+    },
+    {
+      "role": 3,
+      "start": 407.76,
+      "end": 416.73,
+      "text": "Ah you are of a moral turn Mrs. Candour and can sit for an hour to hear Lady Stucco talk sentiments."
+    },
+    {
+      "role": 1,
+      "start": 416.73,
+      "end": 427.09,
+      "text": "Nay I vow Lady Stucco is very well with the Dessert after Dinner for she's just like the Spanish Fruit one cracks for mottoes—made up of Paint and Proverb."
+    },
+    {
+      "role": 5,
+      "start": 427.09,
+      "end": 436.92,
+      "text": "Well, I never will join in ridiculing a Friend—and so I constantly tell my cousin Ogle—and you all know what pretensions she has to be critical in Beauty."
+    },
+    {
+      "role": 6,
+      "start": 436.92,
+      "end": 446.99,
+      "text": "O to be sure she has herself the oddest countenance that ever was seen—'tis a collection of Features from all the different Countries of the globe."
+    },
+    {
+      "role": 3,
+      "start": 446.99,
+      "end": 451.31,
+      "text": "So she has indeed—an Irish Front—"
+    },
+    {
+      "role": 4,
+      "start": 451.31,
+      "end": 453.25,
+      "text": "Caledonian Locks—"
+    },
+    {
+      "role": 3,
+      "start": 453.25,
+      "end": 455.24,
+      "text": "Dutch Nose—"
+    },
+    {
+      "role": 4,
+      "start": 455.24,
+      "end": 457.06,
+      "text": "Austrian Lips—"
+    },
+    {
+      "role": 3,
+      "start": 457.06,
+      "end": 459.39,
+      "text": "Complexion of a Spaniard—"
+    },
+    {
+      "role": 4,
+      "start": 459.39,
+      "end": 462.17,
+      "text": "And Teeth a la Chinoise—"
+    },
+    {
+      "role": 3,
+      "start": 462.17,
+      "end": 470.37,
+      "text": "In short, her Face resembles a table d'hote at Spa—where no two guests are of a nation—"
+    },
+    {
+      "role": 4,
+      "start": 470.37,
+      "end": 483.48,
+      "text": "Or a Congress at the close of a general War—wherein all the members even to her eyes appear to have a different interest and her Nose and Chin are the only Parties likely to join issue."
+    },
+    {
+      "role": 5,
+      "start": 483.48,
+      "end": 484.44,
+      "text": "Ha! ha! ha!"
+    },
+    {
+      "role": 8,
+      "start": 484.44,
+      "end": 489.41,
+      "text": "Mercy on my Life! a Person they dine with twice a week!"
+    },
+    {
+      "role": 0,
+      "start": 489.41,
+      "end": 490.43,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 490.43,
+      "end": 494.45,
+      "text": "Go—go—you are a couple of provoking Toads."
+    },
+    {
+      "role": 5,
+      "start": 494.45,
+      "end": 500.4,
+      "text": "Nay but I vow you shall not carry the Laugh off so—for give me leave to say, that Mrs. Ogle—"
+    },
+    {
+      "role": 8,
+      "start": 500.4,
+      "end": 515.33,
+      "text": "Madam—madam—I beg your Pardon—there's no stopping these good Gentlemen's Tongues—but when I tell you Mrs. Candour that the Lady they are abusing is a particular Friend of mine, I hope you'll not take her Part."
+    },
+    {
+      "role": 1,
+      "start": 515.33,
+      "end": 526.5,
+      "text": "Ha! ha! ha! well said, Sir Peter—but you are a cruel creature—too Phlegmatic yourself for a jest and too peevish to allow wit in others."
+    },
+    {
+      "role": 8,
+      "start": 526.5,
+      "end": 533.55,
+      "text": "Ah Madam true wit is more nearly allied to good Nature than your Ladyship is aware of."
+    },
+    {
+      "role": 1,
+      "start": 533.55,
+      "end": 538.79,
+      "text": "True Sir Peter—I believe they are so near akin that they can never be united."
+    },
+    {
+      "role": 3,
+      "start": 538.79,
+      "end": 545.91,
+      "text": "O rather Madam suppose them man and wife because one seldom sees them together."
+    },
+    {
+      "role": 6,
+      "start": 545.91,
+      "end": 551.88,
+      "text": "But Sir Peter is such an Enemy to Scandal I believe He would have it put down by Parliament."
+    },
+    {
+      "role": 8,
+      "start": 551.88,
+      "end": 565.85,
+      "text": "'Fore heaven! Madam, if they were to consider the Sporting with Reputation of as much importance as poaching on manors—and pass an Act for the Preservation of Fame—there are many would thank them for the Bill."
+    },
+    {
+      "role": 1,
+      "start": 565.85,
+      "end": 570.1,
+      "text": "O Lud! Sir Peter would you deprive us of our Privileges—"
+    },
+    {
+      "role": 8,
+      "start": 570.1,
+      "end": 580.58,
+      "text": "Aye Madam—and then no person should be permitted to kill characters or run down reputations, but qualified old Maids and disappointed Widows.—"
+    },
+    {
+      "role": 1,
+      "start": 580.58,
+      "end": 582.69,
+      "text": "Go, you monster—"
+    },
+    {
+      "role": 5,
+      "start": 582.69,
+      "end": 587.63,
+      "text": "But sure you would not be quite so severe on those who only report what they hear?"
+    },
+    {
+      "role": 8,
+      "start": 587.63,
+      "end": 602.86,
+      "text": "Yes Madam, I would have Law Merchant for that too—and in all cases of slander currency, whenever the Drawer of the Lie was not to be found, the injured Party should have a right to come on any of the indorsers."
+    },
+    {
+      "role": 4,
+      "start": 602.86,
+      "end": 617.13,
+      "text": "Well for my Part I believe there never was a Scandalous Tale without some foundation."
+    },
+    {
+      "role": 1,
+      "start": 617.13,
+      "end": 620.79,
+      "text": "Come Ladies shall we sit down to Cards in the next Room?"
+    },
+    {
+      "role": 0,
+      "start": 620.79,
+      "end": 625.4,
+      "text": "Enter Servant, whispers Sir Peter."
+    },
+    {
+      "role": 8,
+      "start": 625.4,
+      "end": 627.4,
+      "text": "I'll be with them directly.—"
+    },
+    {
+      "role": 0,
+      "start": 627.4,
+      "end": 627.4,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 8,
+      "start": 627.4,
+      "end": 629.42,
+      "text": "I'll get away unperceived."
+    },
+    {
+      "role": 1,
+      "start": 629.42,
+      "end": 632.76,
+      "text": "Sir Peter you are not leaving us?"
+    },
+    {
+      "role": 8,
+      "start": 632.76,
+      "end": 640.73,
+      "text": "Your Ladyship must excuse me—I'm called away by particular Business—but I leave my Character behind me—"
+    },
+    {
+      "role": 0,
+      "start": 640.73,
+      "end": 642.24,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 642.24,
+      "end": 652.84,
+      "text": "Well certainly Lady Teazle that lord of yours is a strange being—I could tell you some stories of him would make you laugh heartily if He wern't your Husband."
+    },
+    {
+      "role": 6,
+      "start": 652.84,
+      "end": 656.64,
+      "text": "O pray don't mind that—come do let's hear 'em."
+    },
+    {
+      "role": 0,
+      "start": 656.64,
+      "end": 659.92,
+      "text": "Join the rest of the Company going into the Next Room."
+    },
+    {
+      "role": 2,
+      "start": 659.92,
+      "end": 663.71,
+      "text": "Maria I see you have no satisfaction in this society."
+    },
+    {
+      "role": 7,
+      "start": 663.71,
+      "end": 674.79,
+      "text": "How is it possible I should? If to raise malicious smiles at the infirmities or misfortunes of those who have never injured us be the province of wit or Humour, Heaven grant me a double Portion of Dullness—"
+    },
+    {
+      "role": 2,
+      "start": 674.79,
+      "end": 678.49,
+      "text": "Yet they appear more ill-natured than they are—they have no malice at heart—"
+    },
+    {
+      "role": 7,
+      "start": 678.49,
+      "end": 688.48,
+      "text": "Then is their conduct still more contemptible; for in my opinion—nothing could excuse the intemperance of their tongues but a natural and ungovernable bitterness of Mind."
+    },
+    {
+      "role": 2,
+      "start": 688.48,
+      "end": 706.51,
+      "text": "Undoubtedly Madam—and it has always been a sentiment of mine—that to propagate a malicious Truth wantonly—is more despicable than to falsify from Revenge, but can you Maria feel thus for others and be unkind to me alone—nay is hope to be denied the tenderest Passion.—"
+    },
+    {
+      "role": 7,
+      "start": 706.51,
+      "end": 709.23,
+      "text": "Why will you distress me by renewing this subject—"
+    },
+    {
+      "role": 2,
+      "start": 709.23,
+      "end": 718.39,
+      "text": "Ah! Maria! you would not treat me thus and oppose your guardian's Sir Peter's wishes—but that I see that my Profligate Brother is still a favour'd Rival."
+    },
+    {
+      "role": 7,
+      "start": 718.39,
+      "end": 729.84,
+      "text": "Ungenerously urged—but whatever my sentiments of that unfortunate young man are, be assured I shall not feel more bound to give him up because his Distresses have sunk him so low as to deprive him of the regard even of a Brother."
+    },
+    {
+      "role": 2,
+      "start": 729.84,
+      "end": 752.65,
+      "text": "Nay but Maria do not leave me with a Frown—by all that's honest, I swear—Gad's Life here's Lady Teazle—you must not—no you shall—for tho' I have the greatest Regard for Lady Teazle—"
+    },
+    {
+      "role": 7,
+      "start": 752.65,
+      "end": 754.04,
+      "text": "Lady Teazle!"
+    },
+    {
+      "role": 2,
+      "start": 754.04,
+      "end": 755.93,
+      "text": "Yet were Sir Peter to suspect—"
+    },
+    {
+      "role": 0,
+      "start": 755.93,
+      "end": 757.74,
+      "text": "Enter Lady Teazle, and comes forward."
+    },
+    {
+      "role": 6,
+      "start": 757.74,
+      "end": 767.7,
+      "text": "What's this, Pray—do you take her for me!—Child you are wanted in the next Room.—What's all this, pray—"
+    },
+    {
+      "role": 2,
+      "start": 767.7,
+      "end": 784.05,
+      "text": "O the most unlucky circumstance in Nature. Maria has somehow suspected the tender concern I have for your happiness, and threaten'd to acquaint Sir Peter with her suspicions—and I was just endeavouring to reason with her when you came."
+    },
+    {
+      "role": 6,
+      "start": 784.05,
+      "end": 793.28,
+      "text": "Indeed but you seem'd to adopt—a very tender mode of reasoning—do you usually argue on your knees?"
+    },
+    {
+      "role": 2,
+      "start": 793.28,
+      "end": 806.38,
+      "text": "O she's a Child—and I thought a little Bombast—but Lady Teazle when are you to give me your judgment on my Library as you promised—"
+    },
+    {
+      "role": 6,
+      "start": 806.38,
+      "end": 815.13,
+      "text": "No—no I begin to think it would be imprudent—and you know I admit you as a Lover no farther than Fashion requires."
+    },
+    {
+      "role": 2,
+      "start": 815.13,
+      "end": 820.99,
+      "text": "True—a mere Platonic Cicisbeo, what every London wife is entitled to."
+    },
+    {
+      "role": 6,
+      "start": 820.99,
+      "end": 833.09,
+      "text": "Certainly one must not be out of the Fashion—however, I have so much of my country Prejudices left—that—though Sir Peter's ill humour may vex me ever so, it never shall provoke me to—"
+    },
+    {
+      "role": 2,
+      "start": 833.09,
+      "end": 838.78,
+      "text": "The only revenge in your Power—well I applaud your moderation."
+    },
+    {
+      "role": 6,
+      "start": 838.78,
+      "end": 846.02,
+      "text": "Go—you are an insinuating Hypocrite—but we shall be miss'd—let us join the company."
+    },
+    {
+      "role": 2,
+      "start": 846.02,
+      "end": 848.21,
+      "text": "True, but we had best not return together."
+    },
+    {
+      "role": 6,
+      "start": 848.21,
+      "end": 853.88,
+      "text": "Well don't stay—for Maria shan't come to hear any more of your Reasoning, I promise you—"
+    },
+    {
+      "role": 0,
+      "start": 853.88,
+      "end": 855.92,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 855.92,
+      "end": 870.17,
+      "text": "A curious Dilemma truly my Politics have run me into. I wanted at first only to ingratiate myself with Lady Teazle that she might not be my enemy with Maria—and I have I don't know how—become her serious Lover, so that I stand a chance of Committing a Crime I never meditated—"
+    },
+    {
+      "role": 2,
+      "start": 870.17,
+      "end": 883.26,
+      "text": "and probably of losing Maria by the Pursuit!—Sincerely I begin to wish I had never made such a Point of gaining so very good a character, for it has led me into so many curst Rogueries that I doubt I shall be exposed at last."
+    },
+    {
+      "role": 0,
+      "start": 883.26,
+      "end": 884.87,
+      "text": "Exit."
+    }
+  ]
+}

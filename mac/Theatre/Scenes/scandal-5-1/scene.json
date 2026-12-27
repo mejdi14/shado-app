@@ -1,0 +1,483 @@
+{
+  "id": "scandal-5-1",
+  "title": "Joseph Surface’s Library",
+  "play": "The School for Scandal",
+  "author": "Richard Brinsley Sheridan",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Joseph Surface",
+    "Servant",
+    "Sir Oliver Surface",
+    "Rowley"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "mb",
+    "Caprisha Page",
+    "Todd",
+    "Chuck Williamson"
+  ],
+  "sourceURL": "https://archive.org/download/schoolforscandal_1301_librivox/schoolforscandal_5_sheridan_64kb.mp3",
+  "sourceRange": "00:00:13.87–00:08:26.17",
+  "textURL": "https://www.gutenberg.org/ebooks/1929",
+  "duration": 492.3,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.11,
+      "text": "The Library."
+    },
+    {
+      "role": 0,
+      "start": 3.11,
+      "end": 6.15,
+      "text": "Enter Surface and Servant."
+    },
+    {
+      "role": 1,
+      "start": 6.15,
+      "end": 12.76,
+      "text": "Mr. Stanley! and why should you think I would see him?—you must know he came to ask something!"
+    },
+    {
+      "role": 2,
+      "start": 12.76,
+      "end": 19.46,
+      "text": "Sir—I shouldn't have let him in but that Mr. Rowley came to the Door with him."
+    },
+    {
+      "role": 1,
+      "start": 19.46,
+      "end": 29.41,
+      "text": "Pshaw!—Blockhead to suppose that I should now be in a Temper to receive visits from poor Relations!—well why don't you show the Fellow up?"
+    },
+    {
+      "role": 2,
+      "start": 29.41,
+      "end": 34.97,
+      "text": "I will—Sir—Why, Sir—it was not my Fault that Sir Peter discover'd my Lady—"
+    },
+    {
+      "role": 1,
+      "start": 34.97,
+      "end": 36.4,
+      "text": "Go, fool!—"
+    },
+    {
+      "role": 0,
+      "start": 36.4,
+      "end": 37.8,
+      "text": "Exit Servant."
+    },
+    {
+      "role": 1,
+      "start": 37.8,
+      "end": 56.44,
+      "text": "Sure Fortune never play'd a man of my policy such a Trick before—my character with Sir Peter!—my Hopes with Maria!—destroy'd in a moment!—I'm in a rare Humour to listen to other People's Distresses!—I shan't be able to bestow even a benevolent sentiment on Stanley—So!"
+    },
+    {
+      "role": 1,
+      "start": 56.44,
+      "end": 64.54,
+      "text": "here—He comes and Rowley with him—I MUST try to recover myself, and put a little Charity into my Face however.—"
+    },
+    {
+      "role": 0,
+      "start": 64.54,
+      "end": 66.11,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 66.11,
+      "end": 69.25,
+      "text": "Enter Sir Oliver and Rowley."
+    },
+    {
+      "role": 3,
+      "start": 69.25,
+      "end": 73.43,
+      "text": "What! does He avoid us? that was He—was it not?"
+    },
+    {
+      "role": 4,
+      "start": 73.43,
+      "end": 91.22,
+      "text": "It was Sir—but I doubt you are come a little too abruptly—his Nerves are so weak that the sight of a poor Relation may be too much for him—I should have gone first to break you to him."
+    },
+    {
+      "role": 3,
+      "start": 91.22,
+      "end": 98.1,
+      "text": "A Plague of his Nerves—yet this is He whom Sir Peter extolls as a Man of the most Benevolent way of thinking!—"
+    },
+    {
+      "role": 4,
+      "start": 98.1,
+      "end": 120.07,
+      "text": "As to his way of thinking—I can't pretend to decide, for, to do him justice He appears to have as much speculative Benevolence as any private Gentleman in the Kingdom—though he is seldom so sensual as to indulge himself in the exercise of it—"
+    },
+    {
+      "role": 3,
+      "start": 120.07,
+      "end": 123.61,
+      "text": "Yet he has a string of charitable Sentiments I suppose at his Fingers' ends!—"
+    },
+    {
+      "role": 4,
+      "start": 123.61,
+      "end": 137.02,
+      "text": "Or, rather at his Tongue's end Sir Oliver; for I believe there is no sentiment he has more faith in than that 'Charity begins at Home.'"
+    },
+    {
+      "role": 3,
+      "start": 137.02,
+      "end": 142.36,
+      "text": "And his I presume is of that domestic sort which never stirs abroad at all."
+    },
+    {
+      "role": 4,
+      "start": 142.36,
+      "end": 158.66,
+      "text": "I doubt you'll find it so—but He's coming—I mustn't seem to interrupt you—and you know immediately—as you leave him—I come in to announce—your arrival in your real Character."
+    },
+    {
+      "role": 3,
+      "start": 158.66,
+      "end": 162.23,
+      "text": "True—and afterwards you'll meet me at Sir Peter's—"
+    },
+    {
+      "role": 4,
+      "start": 162.23,
+      "end": 164.68,
+      "text": "Without losing a moment."
+    },
+    {
+      "role": 0,
+      "start": 164.68,
+      "end": 164.68,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 164.68,
+      "end": 168.38,
+      "text": "So—I see he has premeditated a Denial by the Complaisance of his Features."
+    },
+    {
+      "role": 0,
+      "start": 168.38,
+      "end": 170.39,
+      "text": "Enter Surface."
+    },
+    {
+      "role": 1,
+      "start": 170.39,
+      "end": 176.25,
+      "text": "Sir—I beg you ten thousand Pardons for keeping—you a moment waiting—Mr. Stanley—I presume—"
+    },
+    {
+      "role": 3,
+      "start": 176.25,
+      "end": 177.68,
+      "text": "At your Service."
+    },
+    {
+      "role": 1,
+      "start": 177.68,
+      "end": 182.45,
+      "text": "Sir—I beg you will do me the honour to sit down—I entreat you Sir."
+    },
+    {
+      "role": 3,
+      "start": 182.45,
+      "end": 188.14,
+      "text": "Dear Sir there's no occasion—too civil by half!"
+    },
+    {
+      "role": 1,
+      "start": 188.14,
+      "end": 197.51,
+      "text": "I have not the Pleasure of knowing you, Mr. Stanley—but I am extremely happy to see you look so well—you were nearly related to my mother—I think Mr. Stanley—"
+    },
+    {
+      "role": 3,
+      "start": 197.51,
+      "end": 205.91,
+      "text": "I was Sir—so nearly that my present Poverty I fear may do discredit to her Wealthy Children—else I should not have presumed to trouble you.—"
+    },
+    {
+      "role": 1,
+      "start": 205.91,
+      "end": 218.75,
+      "text": "Dear Sir—there needs no apology—He that is in Distress tho' a stranger has a right to claim kindred with the wealthy—I am sure I wish I was of that class, and had it in my power to offer you even a small relief."
+    },
+    {
+      "role": 3,
+      "start": 218.75,
+      "end": 222.38,
+      "text": "If your Unkle, Sir Oliver were here—I should have a Friend—"
+    },
+    {
+      "role": 1,
+      "start": 222.38,
+      "end": 228.54,
+      "text": "I wish He was Sir, with all my Heart—you should not want an advocate with him—believe me Sir."
+    },
+    {
+      "role": 3,
+      "start": 228.54,
+      "end": 236.32,
+      "text": "I should not need one—my Distresses would recommend me.—but I imagined—his Bounty had enabled you to become the agent of his Charity."
+    },
+    {
+      "role": 1,
+      "start": 236.32,
+      "end": 247.55,
+      "text": "My dear Sir—you are strangely misinformed—Sir Oliver is a worthy Man, a worthy man—a very worthy sort of Man—but avarice Mr. Stanley is the vice of age—"
+    },
+    {
+      "role": 1,
+      "start": 247.55,
+      "end": 260.54,
+      "text": "I will tell you my good Sir in confidence:—what he has done for me has been a mere—nothing; tho' People I know have thought otherwise and for my Part I never chose to contradict the Report."
+    },
+    {
+      "role": 3,
+      "start": 260.54,
+      "end": 265.29,
+      "text": "What!—has he never transmitted—you—Bullion—Rupees—Pagodas!"
+    },
+    {
+      "role": 1,
+      "start": 265.29,
+      "end": 280.23,
+      "text": "O Dear Sir—Nothing of the kind—no—no—a few Presents now and then—china, shawls, congo Tea, Avadavats—and indian Crackers—little more, believe me."
+    },
+    {
+      "role": 3,
+      "start": 280.23,
+      "end": 286.2,
+      "text": "Here's Gratitude for twelve thousand pounds!—Avadavats and indian Crackers."
+    },
+    {
+      "role": 1,
+      "start": 286.2,
+      "end": 296.24,
+      "text": "Then my dear—Sir—you have heard, I doubt not, of the extravagance of my Brother—Sir—there are very few would credit what I have done for that unfortunate young man."
+    },
+    {
+      "role": 3,
+      "start": 296.24,
+      "end": 298.14,
+      "text": "Not I for one!"
+    },
+    {
+      "role": 1,
+      "start": 298.14,
+      "end": 315.29,
+      "text": "The sums I have lent him! indeed—I have been exceedingly to blame—it was an amiable weakness! however I don't pretend to defend it—and now I feel it doubly culpable—since it has deprived me of the power of serving YOU Mr. Stanley as my Heart directs—"
+    },
+    {
+      "role": 3,
+      "start": 315.29,
+      "end": 320.73,
+      "text": "Dissembler! Then Sir—you cannot assist me?"
+    },
+    {
+      "role": 1,
+      "start": 320.73,
+      "end": 327.97,
+      "text": "At Present it grieves me to say I cannot—but whenever I have the ability, you may depend upon hearing from me."
+    },
+    {
+      "role": 3,
+      "start": 327.97,
+      "end": 329.56,
+      "text": "I am extremely sorry—"
+    },
+    {
+      "role": 1,
+      "start": 329.56,
+      "end": 336.71,
+      "text": "Not more than I am believe me—to pity without the Power to relieve is still more painful than to ask and be denied—"
+    },
+    {
+      "role": 3,
+      "start": 336.71,
+      "end": 339.62,
+      "text": "Kind Sir—your most obedient humble servant."
+    },
+    {
+      "role": 1,
+      "start": 339.62,
+      "end": 345.1,
+      "text": "You leave me deeply affected Mr. Stanley—William—be ready to open the door—"
+    },
+    {
+      "role": 3,
+      "start": 345.1,
+      "end": 347.59,
+      "text": "O, Dear Sir, no ceremony—"
+    },
+    {
+      "role": 1,
+      "start": 347.59,
+      "end": 349.55,
+      "text": "Your very obedient—"
+    },
+    {
+      "role": 3,
+      "start": 349.55,
+      "end": 351.95,
+      "text": "Your most obsequious—"
+    },
+    {
+      "role": 1,
+      "start": 351.95,
+      "end": 355.68,
+      "text": "You may depend on hearing from me whenever I can be of service—"
+    },
+    {
+      "role": 3,
+      "start": 355.68,
+      "end": 358.0,
+      "text": "Sweet Sir—you are too good—"
+    },
+    {
+      "role": 1,
+      "start": 358.0,
+      "end": 361.12,
+      "text": "In the mean time I wish you Health and Spirits—"
+    },
+    {
+      "role": 3,
+      "start": 361.12,
+      "end": 364.32,
+      "text": "Your ever grateful and perpetual humble Servant—"
+    },
+    {
+      "role": 1,
+      "start": 364.32,
+      "end": 367.56,
+      "text": "Sir—yours as sincerely—"
+    },
+    {
+      "role": 3,
+      "start": 367.56,
+      "end": 370.93,
+      "text": "Charles!—you are my Heir."
+    },
+    {
+      "role": 0,
+      "start": 370.93,
+      "end": 371.98,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 371.98,
+      "end": 371.98,
+      "text": "Solus."
+    },
+    {
+      "role": 1,
+      "start": 371.98,
+      "end": 384.74,
+      "text": "Soh!—This is one bad effect of a good Character—it invites applications from the unfortunate and there needs no small degree of address to gain the reputation of Benevolence without incurring the expence.—"
+    },
+    {
+      "role": 1,
+      "start": 384.74,
+      "end": 398.6,
+      "text": "The silver ore of pure Charity is an expensive article in the catalogue of a man's good Qualities—whereas the sentimental French Plate I use instead of it makes just as good a shew—and pays no tax."
+    },
+    {
+      "role": 0,
+      "start": 398.6,
+      "end": 399.96,
+      "text": "Enter Rowley."
+    },
+    {
+      "role": 4,
+      "start": 399.96,
+      "end": 412.24,
+      "text": "Mr. Surface—your Servant: I was apprehensive of interrupting you, tho' my Business demands immediate attention—as this Note will inform you—"
+    },
+    {
+      "role": 1,
+      "start": 412.24,
+      "end": 419.67,
+      "text": "Always Happy to see Mr. Rowley—how—Oliver—Surface!—My Unkle arrived!"
+    },
+    {
+      "role": 4,
+      "start": 419.67,
+      "end": 430.39,
+      "text": "He is indeed—we have just parted—quite well—after a speedy voyage—and impatient to embrace his worthy Nephew."
+    },
+    {
+      "role": 1,
+      "start": 430.39,
+      "end": 436.28,
+      "text": "I am astonished!—William! stop Mr. Stanley, if He's not gone—"
+    },
+    {
+      "role": 4,
+      "start": 436.28,
+      "end": 439.46,
+      "text": "O—He's out of reach—I believe."
+    },
+    {
+      "role": 1,
+      "start": 439.46,
+      "end": 442.44,
+      "text": "Why didn't you let me know this when you came in together.—"
+    },
+    {
+      "role": 4,
+      "start": 442.44,
+      "end": 453.76,
+      "text": "I thought you had particular—Business—but must be gone to inform your Brother, and appoint him here to meet his Uncle. He will be with you in a quarter of an hour—"
+    },
+    {
+      "role": 1,
+      "start": 453.76,
+      "end": 463.44,
+      "text": "So he says. Well—I am strangely overjoy'd at his coming—never to be sure was anything so damn'd unlucky!"
+    },
+    {
+      "role": 4,
+      "start": 463.44,
+      "end": 467.19,
+      "text": "You will be delighted to see how well He looks."
+    },
+    {
+      "role": 1,
+      "start": 467.19,
+      "end": 472.54,
+      "text": "O—I'm rejoiced to hear it—just at this time—"
+    },
+    {
+      "role": 4,
+      "start": 472.54,
+      "end": 475.13,
+      "text": "I'll tell him how impatiently you expect him—"
+    },
+    {
+      "role": 1,
+      "start": 475.13,
+      "end": 490.71,
+      "text": "Do—do—pray—give my best duty and affection—indeed, I cannot express the sensations I feel at the thought of seeing him!—certainly his coming just at this Time is the cruellest piece of ill Fortune—"
+    },
+    {
+      "role": 0,
+      "start": 490.71,
+      "end": 492.3,
+      "text": "Exeunt."
+    }
+  ]
+}
