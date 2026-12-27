@@ -1,0 +1,445 @@
+{
+  "id": "tempest-2-2",
+  "title": "Caliban’s New Master",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Caliban",
+    "Trinculo",
+    "Stephano"
+  ],
+  "readers": [
+    "Great Plains",
+    "Jason Mills",
+    "Ryan Dressler",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:30.46–00:25:41.26",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 610.8,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.54,
+      "text": "Another part of the island. Enter Caliban with a burden of wood. A noise of thunder heard."
+    },
+    {
+      "role": 1,
+      "start": 7.54,
+      "end": 22.5,
+      "text": "All the infections that the sun sucks up From bogs, fens, flats, on Prosper fall and make him By inch-meal a disease! His spirits hear me And yet I needs must curse."
+    },
+    {
+      "role": 1,
+      "start": 22.5,
+      "end": 38.28,
+      "text": "But they'll nor pinch, Fright me with urchin--shows, pitch me i' the mire, Nor lead me, like a firebrand, in the dark Out of my way, unless he bid 'em; but For every trifle are they set upon me;"
+    },
+    {
+      "role": 1,
+      "start": 38.28,
+      "end": 57.18,
+      "text": "Sometime like apes that mow and chatter at me And after bite me, then like hedgehogs which Lie tumbling in my barefoot way and mount Their pricks at my footfall; sometime am I All wound with adders who with cloven tongues Do hiss me into madness."
+    },
+    {
+      "role": 0,
+      "start": 57.18,
+      "end": 58.72,
+      "text": "Enter Trinculo."
+    },
+    {
+      "role": 1,
+      "start": 58.72,
+      "end": 69.6,
+      "text": "Lo, now, lo! Here comes a spirit of his, and to torment me For bringing wood in slowly. I'll fall flat; Perchance he will not mind me."
+    },
+    {
+      "role": 2,
+      "start": 69.6,
+      "end": 83.54,
+      "text": "Here's neither bush nor shrub, to bear off any weather at all, and another storm brewing; I hear it sing i' the wind: yond same black cloud, yond huge one, looks like a foul bombard that would shed his liquor."
+    },
+    {
+      "role": 2,
+      "start": 83.54,
+      "end": 98.68,
+      "text": "If it should thunder as it did before, I know not where to hide my head: yond same cloud cannot choose but fall by pailfuls. What have we here? a man or a fish? dead or alive?"
+    },
+    {
+      "role": 2,
+      "start": 98.68,
+      "end": 116.98,
+      "text": "A fish: he smells like a fish; a very ancient and fish-like smell; a kind of not of the newest Poor-John. A strange fish! Were I in England now, as once I was, and had but this fish painted, not a holiday fool there but would give a piece of silver:"
+    },
+    {
+      "role": 2,
+      "start": 116.98,
+      "end": 127.73,
+      "text": "there would this monster make a man; any strange beast there makes a man: when they will not give a doit to relieve a lame beggar, they will lazy out ten to see a dead Indian."
+    },
+    {
+      "role": 2,
+      "start": 127.73,
+      "end": 141.18,
+      "text": "Legged like a man and his fins like arms! Warm o' my troth! I do now let loose my opinion; hold it no longer: this is no fish, but an islander, that hath lately suffered by a thunderbolt."
+    },
+    {
+      "role": 0,
+      "start": 141.18,
+      "end": 142.26,
+      "text": "Thunder."
+    },
+    {
+      "role": 2,
+      "start": 142.26,
+      "end": 157.23,
+      "text": "Alas, the storm is come again! my best way is to creep under his gaberdine; there is no other shelter hereabouts: misery acquaints a man with strange bed-fellows. I will here shroud till the dregs of the storm be past."
+    },
+    {
+      "role": 0,
+      "start": 157.23,
+      "end": 161.17,
+      "text": "Enter Stephano, singing: a bottle in his hand."
+    },
+    {
+      "role": 3,
+      "start": 161.17,
+      "end": 173.51,
+      "text": "I shall no more to sea, to sea, Here shall I die ashore-- This is a very scurvy tune to sing at a man's funeral: well, here's my comfort."
+    },
+    {
+      "role": 0,
+      "start": 173.51,
+      "end": 176.18,
+      "text": "Drinks. Sings."
+    },
+    {
+      "role": 3,
+      "start": 176.18,
+      "end": 191.44,
+      "text": "The master, the swabber, the boatswain and I, The gunner and his mate Loved Mall, Meg and Marian and Margery, But none of us cared for Kate; For she had a tongue with a tang, Would cry to a sailor, Go hang!"
+    },
+    {
+      "role": 3,
+      "start": 191.44,
+      "end": 205.52,
+      "text": "She loved not the savour of tar nor of pitch, Yet a tailor might scratch her where'er she did itch: Then to sea, boys, and let her go hang! This is a scurvy tune too: but here's my comfort."
+    },
+    {
+      "role": 0,
+      "start": 205.52,
+      "end": 206.66,
+      "text": "Drinks."
+    },
+    {
+      "role": 1,
+      "start": 206.66,
+      "end": 209.34,
+      "text": "Do not torment me: Oh!"
+    },
+    {
+      "role": 3,
+      "start": 209.34,
+      "end": 215.82,
+      "text": "What's the matter? Have we devils here? Do you put tricks upon's with savages and men of Ind, ha?"
+    },
+    {
+      "role": 3,
+      "start": 215.82,
+      "end": 231.24,
+      "text": "I have not scaped drowning to be afeard now of your four legs; for it hath been said, As proper a man as ever went on four legs cannot make him give ground; and it shall be said so again while Stephano breathes at's nostrils."
+    },
+    {
+      "role": 1,
+      "start": 231.24,
+      "end": 233.8,
+      "text": "The spirit torments me; Oh!"
+    },
+    {
+      "role": 3,
+      "start": 233.8,
+      "end": 243.8,
+      "text": "This is some monster of the isle with four legs, who hath got, as I take it, an ague. Where the devil should he learn our language?"
+    },
+    {
+      "role": 3,
+      "start": 243.8,
+      "end": 254.35,
+      "text": "I will give him some relief, if it be but for that. if I can recover him and keep him tame and get to Naples with him, he's a present for any emperor that ever trod on neat's leather."
+    },
+    {
+      "role": 1,
+      "start": 254.35,
+      "end": 258.43,
+      "text": "Do not torment me, prithee; I'll bring my wood home faster."
+    },
+    {
+      "role": 3,
+      "start": 258.43,
+      "end": 268.07,
+      "text": "He's in his fit now and does not talk after the wisest. He shall taste of my bottle: if he have never drunk wine afore will go near to remove his fit."
+    },
+    {
+      "role": 3,
+      "start": 268.07,
+      "end": 275.89,
+      "text": "If I can recover him and keep him tame, I will not take too much for him; he shall pay for him that hath him, and that soundly."
+    },
+    {
+      "role": 1,
+      "start": 275.89,
+      "end": 283.08,
+      "text": "Thou dost me yet but little hurt; thou wilt anon, I know it by thy trembling: now Prosper works upon thee."
+    },
+    {
+      "role": 3,
+      "start": 283.08,
+      "end": 295.48,
+      "text": "Come on your ways; open your mouth; here is that which will give language to you, cat: open your mouth; this will shake your shaking, I can tell you, and that soundly: you cannot tell who's your friend: open your chaps again."
+    },
+    {
+      "role": 2,
+      "start": 295.48,
+      "end": 303.21,
+      "text": "I should know that voice: it should be--but he is drowned; and these are devils: O defend me!"
+    },
+    {
+      "role": 3,
+      "start": 303.21,
+      "end": 316.42,
+      "text": "Four legs and two voices: a most delicate monster! His forward voice now is to speak well of his friend; his backward voice is to utter foul speeches and to detract."
+    },
+    {
+      "role": 3,
+      "start": 316.42,
+      "end": 323.99,
+      "text": "If all the wine in my bottle will recover him, I will help his ague. Come. Amen! I will pour some in thy other mouth."
+    },
+    {
+      "role": 2,
+      "start": 323.99,
+      "end": 325.66,
+      "text": "Stephano!"
+    },
+    {
+      "role": 3,
+      "start": 325.66,
+      "end": 334.47,
+      "text": "Doth thy other mouth call me? Mercy, mercy! This is a devil, and no monster: I will leave him; I have no long spoon."
+    },
+    {
+      "role": 2,
+      "start": 334.47,
+      "end": 343.97,
+      "text": "Stephano! If thou beest Stephano, touch me and speak to me: for I am Trinculo--be not afeard--thy good friend Trinculo."
+    },
+    {
+      "role": 3,
+      "start": 343.97,
+      "end": 360.22,
+      "text": "If thou beest Trinculo, come forth: I'll pull thee by the lesser legs: if any be Trinculo's legs, these are they. Thou art very Trinculo indeed! How camest thou to be the siege of this moon-calf? can he vent Trinculos?"
+    },
+    {
+      "role": 2,
+      "start": 360.22,
+      "end": 381.25,
+      "text": "I took him to be killed with a thunder-stroke. But art thou not drowned, Stephano? I hope now thou art not drowned. Is the storm overblown? I hid me under the dead moon-calf's gaberdine for fear of the storm. And art thou living, Stephano? O Stephano, two Neapolitans 'scaped!"
+    },
+    {
+      "role": 3,
+      "start": 381.25,
+      "end": 385.85,
+      "text": "Prithee, do not turn me about; my stomach is not constant."
+    },
+    {
+      "role": 0,
+      "start": 385.85,
+      "end": 387.13,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 387.13,
+      "end": 397.88,
+      "text": "These be fine things, an if they be not sprites. That's a brave god and bears celestial liquor. I will kneel to him."
+    },
+    {
+      "role": 3,
+      "start": 397.88,
+      "end": 412.21,
+      "text": "How didst thou 'scape? How camest thou hither? swear by this bottle how thou camest hither. I escaped upon a butt of sack which the sailors heaved o'erboard, by this bottle; which I made of the bark of a tree with mine own hands since I was cast ashore."
+    },
+    {
+      "role": 1,
+      "start": 412.21,
+      "end": 418.94,
+      "text": "I'll swear upon that bottle to be thy true subject; for the liquor is not earthly."
+    },
+    {
+      "role": 3,
+      "start": 418.94,
+      "end": 421.72,
+      "text": "Here; swear then how thou escapedst."
+    },
+    {
+      "role": 2,
+      "start": 421.72,
+      "end": 426.8,
+      "text": "Swum ashore. man, like a duck: I can swim like a duck, I'll be sworn."
+    },
+    {
+      "role": 3,
+      "start": 426.8,
+      "end": 431.44,
+      "text": "Here, kiss the book. Though thou canst swim like a duck, thou art made like a goose."
+    },
+    {
+      "role": 2,
+      "start": 431.44,
+      "end": 434.64,
+      "text": "O Stephano. hast any more of this?"
+    },
+    {
+      "role": 3,
+      "start": 434.64,
+      "end": 443.26,
+      "text": "The whole butt, man: my cellar is in a rock by the sea-side where my wine is hid. How now, moon-calf! how does thine ague?"
+    },
+    {
+      "role": 1,
+      "start": 443.26,
+      "end": 445.67,
+      "text": "Hast thou not dropp'd from heaven?"
+    },
+    {
+      "role": 3,
+      "start": 445.67,
+      "end": 451.16,
+      "text": "Out o' the moon, I do assure thee: I was the man i' the moon when time was."
+    },
+    {
+      "role": 1,
+      "start": 451.16,
+      "end": 459.58,
+      "text": "I have seen thee in her and I do adore thee: My mistress show'd me thee and thy dog and thy bush."
+    },
+    {
+      "role": 3,
+      "start": 459.58,
+      "end": 465.16,
+      "text": "Come, swear to that; kiss the book: I will furnish it anon with new contents swear."
+    },
+    {
+      "role": 2,
+      "start": 465.16,
+      "end": 480.78,
+      "text": "By this good light, this is a very shallow monster! I afeard of him! A very weak monster! The man i' the moon! A most poor credulous monster! Well drawn, monster, in good sooth!"
+    },
+    {
+      "role": 1,
+      "start": 480.78,
+      "end": 488.19,
+      "text": "I'll show thee every fertile inch o' th' island; And I will kiss thy foot: I prithee, be my god."
+    },
+    {
+      "role": 2,
+      "start": 488.19,
+      "end": 494.78,
+      "text": "By this light, a most perfidious and drunken monster! when 's god's asleep, he'll rob his bottle."
+    },
+    {
+      "role": 1,
+      "start": 494.78,
+      "end": 498.39,
+      "text": "I'll kiss thy foot; I'll swear myself thy subject."
+    },
+    {
+      "role": 3,
+      "start": 498.39,
+      "end": 500.48,
+      "text": "Come on then; down, and swear."
+    },
+    {
+      "role": 2,
+      "start": 500.48,
+      "end": 508.62,
+      "text": "I shall laugh myself to death at this puppy-headed monster. A most scurvy monster! I could find in my heart to beat him,--"
+    },
+    {
+      "role": 3,
+      "start": 508.62,
+      "end": 510.07,
+      "text": "Come, kiss."
+    },
+    {
+      "role": 2,
+      "start": 510.07,
+      "end": 514.66,
+      "text": "But that the poor monster's in drink: an abominable monster!"
+    },
+    {
+      "role": 1,
+      "start": 514.66,
+      "end": 530.66,
+      "text": "I'll show thee the best springs; I'll pluck thee berries; I'll fish for thee and get thee wood enough. A plague upon the tyrant that I serve! I'll bear him no more sticks, but follow thee, Thou wondrous man."
+    },
+    {
+      "role": 2,
+      "start": 530.66,
+      "end": 535.7,
+      "text": "A most ridiculous monster, to make a wonder of a Poor drunkard!"
+    },
+    {
+      "role": 1,
+      "start": 535.7,
+      "end": 556.26,
+      "text": "I prithee, let me bring thee where crabs grow; And I with my long nails will dig thee pignuts; Show thee a jay's nest and instruct thee how To snare the nimble marmoset; I'll bring thee To clustering filberts and sometimes I'll get thee Young scamels from the rock. Wilt thou go with me?"
+    },
+    {
+      "role": 3,
+      "start": 556.26,
+      "end": 570.05,
+      "text": "I prithee now, lead the way without any more talking. Trinculo, the king and all our company else being drowned, we will inherit here: here; bear my bottle: fellow Trinculo, we'll fill him by and by again."
+    },
+    {
+      "role": 0,
+      "start": 570.05,
+      "end": 573.59,
+      "text": "Sings drunkenly."
+    },
+    {
+      "role": 1,
+      "start": 573.59,
+      "end": 577.45,
+      "text": "Farewell master; farewell, farewell!"
+    },
+    {
+      "role": 2,
+      "start": 577.45,
+      "end": 580.51,
+      "text": "A howling monster: a drunken monster!"
+    },
+    {
+      "role": 1,
+      "start": 580.51,
+      "end": 605.73,
+      "text": "No more dams I'll make for fish Nor fetch in firing At requiring; Nor scrape trencher, nor wash dish 'Ban, 'Ban, Cacaliban Has a new master: get a new man. Freedom, hey-day! hey-day, freedom! freedom, hey-day, freedom!"
+    },
+    {
+      "role": 3,
+      "start": 605.73,
+      "end": 609.14,
+      "text": "O brave monster! Lead the way."
+    },
+    {
+      "role": 0,
+      "start": 609.14,
+      "end": 610.8,
+      "text": "Exeunt."
+    }
+  ]
+}

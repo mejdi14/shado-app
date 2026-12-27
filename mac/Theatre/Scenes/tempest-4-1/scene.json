@@ -1,0 +1,701 @@
+{
+  "id": "tempest-4-1",
+  "title": "The Wedding Masque",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Prospero",
+    "Ferdinand",
+    "Ariel",
+    "Iris",
+    "Ceres",
+    "Juno",
+    "Miranda",
+    "Ferdinand & Miranda",
+    "Caliban",
+    "Stephano",
+    "Trinculo"
+  ],
+  "readers": [
+    "Great Plains",
+    "Bruce Pirie",
+    "mb",
+    "Karen Savage",
+    "Abigail Bartels",
+    "Jessamie",
+    "Lucy Perry",
+    "Elizabeth Klett",
+    "mb & Elizabeth Klett",
+    "Jason Mills",
+    "Arielle Lipshaw",
+    "Ryan Dressler"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:19.25–00:14:58.42",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 879.17,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.29,
+      "text": "Before Prospero's cell. Enter Prospero, Ferdinand, and Miranda."
+    },
+    {
+      "role": 1,
+      "start": 7.29,
+      "end": 21.47,
+      "text": "If I have too austerely punish'd you, Your compensation makes amends, for I Have given you here a third of mine own life, Or that for which I live; who once again I tender to thy hand:"
+    },
+    {
+      "role": 1,
+      "start": 21.47,
+      "end": 42.41,
+      "text": "all thy vexations Were but my trials of thy love and thou Hast strangely stood the test here, afore Heaven, I ratify this my rich gift. O Ferdinand, Do not smile at me that I boast her off, For thou shalt find she will outstrip all praise And make it halt behind her."
+    },
+    {
+      "role": 2,
+      "start": 42.41,
+      "end": 45.21,
+      "text": "I do believe it Against an oracle."
+    },
+    {
+      "role": 1,
+      "start": 45.21,
+      "end": 64.62,
+      "text": "Then, as my gift and thine own acquisition Worthily purchased take my daughter: but If thou dost break her virgin-knot before All sanctimonious ceremonies may With full and holy rite be minister'd, No sweet aspersion shall the heavens let fall To make this contract grow:"
+    },
+    {
+      "role": 1,
+      "start": 64.62,
+      "end": 78.49,
+      "text": "but barren hate, Sour-eyed disdain and discord shall bestrew The union of your bed with weeds so loathly That you shall hate it both: therefore take heed, As Hymen's lamps shall light you."
+    },
+    {
+      "role": 2,
+      "start": 78.49,
+      "end": 90.0,
+      "text": "As I hope For quiet days, fair issue and long life, With such love as 'tis now, the murkiest den, The most opportune place, the strong'st suggestion."
+    },
+    {
+      "role": 2,
+      "start": 90.0,
+      "end": 103.11,
+      "text": "Our worser genius can, shall never melt Mine honour into lust, to take away The edge of that day's celebration When I shall think: or Phoebus' steeds are founder'd, Or Night kept chain'd below."
+    },
+    {
+      "role": 1,
+      "start": 103.11,
+      "end": 111.87,
+      "text": "Fairly spoke. Sit then and talk with her; she is thine own. What, Ariel! my industrious servant, Ariel!"
+    },
+    {
+      "role": 0,
+      "start": 111.87,
+      "end": 113.18,
+      "text": "Enter Ariel."
+    },
+    {
+      "role": 3,
+      "start": 113.18,
+      "end": 115.53,
+      "text": "What would my potent master? here I am."
+    },
+    {
+      "role": 1,
+      "start": 115.53,
+      "end": 127.41,
+      "text": "Thou and thy meaner fellows your last service Did worthily perform; and I must use you In such another trick. Go bring the rabble, O'er whom I give thee power, here to this place:"
+    },
+    {
+      "role": 1,
+      "start": 127.41,
+      "end": 136.89,
+      "text": "Incite them to quick motion; for I must Bestow upon the eyes of this young couple Some vanity of mine art: it is my promise, And they expect it from me."
+    },
+    {
+      "role": 3,
+      "start": 136.89,
+      "end": 137.86,
+      "text": "Presently?"
+    },
+    {
+      "role": 1,
+      "start": 137.86,
+      "end": 139.35,
+      "text": "Ay, with a twink."
+    },
+    {
+      "role": 3,
+      "start": 139.35,
+      "end": 149.3,
+      "text": "Before you can say 'come' and 'go,' And breathe twice and cry 'so, so,' Each one, tripping on his toe, Will be here with mop and mow. Do you love me, master? no?"
+    },
+    {
+      "role": 1,
+      "start": 149.3,
+      "end": 154.13,
+      "text": "Dearly my delicate Ariel. Do not approach Till thou dost hear me call."
+    },
+    {
+      "role": 3,
+      "start": 154.13,
+      "end": 155.58,
+      "text": "Well, I conceive."
+    },
+    {
+      "role": 0,
+      "start": 155.58,
+      "end": 156.94,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 156.94,
+      "end": 167.82,
+      "text": "Look thou be true; do not give dalliance Too much the rein: the strongest oaths are straw To the fire i' the blood: be more abstemious, Or else, good night your vow!"
+    },
+    {
+      "role": 2,
+      "start": 167.82,
+      "end": 174.81,
+      "text": "I warrant you sir; The white cold virgin snow upon my heart Abates the ardour of my liver."
+    },
+    {
+      "role": 1,
+      "start": 174.81,
+      "end": 184.89,
+      "text": "Well. Now come, my Ariel! bring a corollary, Rather than want a spirit: appear and pertly! No tongue! all eyes! be silent."
+    },
+    {
+      "role": 0,
+      "start": 184.89,
+      "end": 188.43,
+      "text": "Soft music. Enter Iris."
+    },
+    {
+      "role": 4,
+      "start": 188.43,
+      "end": 203.05,
+      "text": "Ceres, most bounteous lady, thy rich leas Of wheat, rye, barley, vetches, oats and pease; Thy turfy mountains, where live nibbling sheep, And flat meads thatch'd with stover, them to keep;"
+    },
+    {
+      "role": 4,
+      "start": 203.05,
+      "end": 219.19,
+      "text": "Thy banks with pioned and twilled brims, Which spongy April at thy hest betrims, To make cold nymphs chaste crowns; and thy broom -groves, Whose shadow the dismissed bachelor loves, Being lass-lorn: thy pole-clipt vineyard;"
+    },
+    {
+      "role": 4,
+      "start": 219.19,
+      "end": 240.88,
+      "text": "And thy sea-marge, sterile and rocky-hard, Where thou thyself dost air;--the queen o' the sky, Whose watery arch and messenger am I, Bids thee leave these, and with her sovereign grace, Here on this grass-plot, in this very place, To come and sport: her peacocks fly amain: Approach, rich Ceres, her to entertain."
+    },
+    {
+      "role": 0,
+      "start": 240.88,
+      "end": 242.31,
+      "text": "Enter Ceres."
+    },
+    {
+      "role": 5,
+      "start": 242.31,
+      "end": 247.03,
+      "text": "Hail, many-colour'd messenger, that ne'er Dost disobey the wife of Jupiter;"
+    },
+    {
+      "role": 5,
+      "start": 247.03,
+      "end": 265.08,
+      "text": "Who with thy saffron wings upon my flowers Diffusest honey-drops, refreshing showers, And with each end of thy blue bow dost crown My bosky acres and my unshrubb'd down, Rich scarf to my proud earth; why hath thy queen Summon'd me hither, to this short-grass'd green?"
+    },
+    {
+      "role": 4,
+      "start": 265.08,
+      "end": 271.83,
+      "text": "A contract of true love to celebrate; And some donation freely to estate On the blest lovers."
+    },
+    {
+      "role": 5,
+      "start": 271.83,
+      "end": 287.32,
+      "text": "Tell me, heavenly bow, If Venus or her son, as thou dost know, Do now attend the queen? Since they did plot The means that dusky Dis my daughter got, Her and her blind boy's scandal'd company I have forsworn."
+    },
+    {
+      "role": 4,
+      "start": 287.32,
+      "end": 305.67,
+      "text": "Of her society Be not afraid: I met her deity Cutting the clouds towards Paphos and her son Dove-drawn with her. Here thought they to have done Some wanton charm upon this man and maid, Whose vows are, that no bed-right shall be paid Till Hymen's torch be lighted: but vain;"
+    },
+    {
+      "role": 4,
+      "start": 305.67,
+      "end": 316.14,
+      "text": "Mars's hot minion is returned again; Her waspish-headed son has broke his arrows, Swears he will shoot no more but play with sparrows And be a boy right out."
+    },
+    {
+      "role": 5,
+      "start": 316.14,
+      "end": 319.36,
+      "text": "High'st queen of state, Great Juno, comes; I know her by her gait."
+    },
+    {
+      "role": 0,
+      "start": 319.36,
+      "end": 321.05,
+      "text": "Enter Juno."
+    },
+    {
+      "role": 6,
+      "start": 321.05,
+      "end": 327.88,
+      "text": "How does my bounteous sister? Go with me To bless this twain, that they may prosperous be And honour'd in their issue."
+    },
+    {
+      "role": 0,
+      "start": 327.88,
+      "end": 329.37,
+      "text": "They sing:"
+    },
+    {
+      "role": 6,
+      "start": 329.37,
+      "end": 338.08,
+      "text": "Honour, riches, marriage-blessing, Long continuance, and increasing, Hourly joys be still upon you! Juno sings her blessings upon you."
+    },
+    {
+      "role": 5,
+      "start": 338.08,
+      "end": 356.39,
+      "text": "Earth's increase, foison plenty, Barns and garners never empty, Vines and clustering bunches growing, Plants with goodly burthen bowing; Spring come to you at the farthest In the very end of harvest! Scarcity and want shall shun you; Ceres' blessing so is on you."
+    },
+    {
+      "role": 2,
+      "start": 356.39,
+      "end": 364.54,
+      "text": "This is a most majestic vision, and Harmoniously charmingly. May I be bold To think these spirits?"
+    },
+    {
+      "role": 1,
+      "start": 364.54,
+      "end": 371.61,
+      "text": "Spirits, which by mine art I have from their confines call'd to enact My present fancies."
+    },
+    {
+      "role": 2,
+      "start": 371.61,
+      "end": 378.84,
+      "text": "Let me live here ever; So rare a wonder'd father and a wife Makes this place Paradise."
+    },
+    {
+      "role": 0,
+      "start": 378.84,
+      "end": 383.09,
+      "text": "Juno and Ceres whisper, and send Iris on employment."
+    },
+    {
+      "role": 1,
+      "start": 383.09,
+      "end": 391.51,
+      "text": "Sweet, now, silence! Juno and Ceres whisper seriously; There's something else to do: hush, and be mute, Or else our spell is marr'd."
+    },
+    {
+      "role": 4,
+      "start": 391.51,
+      "end": 409.35,
+      "text": "You nymphs, call'd Naiads, of the windring brooks, With your sedged crowns and ever-harmless looks, Leave your crisp channels and on this green land Answer your summons; Juno does command: Come, temperate nymphs, and help to celebrate A contract of true love; be not too late."
+    },
+    {
+      "role": 0,
+      "start": 409.35,
+      "end": 411.2,
+      "text": "Enter certain Nymphs."
+    },
+    {
+      "role": 4,
+      "start": 411.2,
+      "end": 423.74,
+      "text": "You sunburnt sicklemen, of August weary, Come hither from the furrow and be merry: Make holiday; your rye-straw hats put on And these fresh nymphs encounter every one In country footing."
+    },
+    {
+      "role": 0,
+      "start": 423.74,
+      "end": 441.27,
+      "text": "Enter certain Reapers, properly habited: they join with the Nymphs in a graceful dance; towards the end whereof Prospero starts suddenly, and speaks; after which, to a strange, hollow, and confused noise, they heavily vanish."
+    },
+    {
+      "role": 0,
+      "start": 441.27,
+      "end": 441.27,
+      "text": "Aside."
+    },
+    {
+      "role": 1,
+      "start": 441.27,
+      "end": 451.08,
+      "text": "I had forgot that foul conspiracy Of the beast Caliban and his confederates Against my life: the minute of their plot Is almost come."
+    },
+    {
+      "role": 0,
+      "start": 451.08,
+      "end": 452.73,
+      "text": "To the Spirits."
+    },
+    {
+      "role": 1,
+      "start": 452.73,
+      "end": 455.91,
+      "text": "Well done! avoid; no more!"
+    },
+    {
+      "role": 2,
+      "start": 455.91,
+      "end": 461.77,
+      "text": "This is strange: your father's in some passion That works him strongly."
+    },
+    {
+      "role": 7,
+      "start": 461.77,
+      "end": 467.01,
+      "text": "Never till this day Saw I him touch'd with anger so distemper'd."
+    },
+    {
+      "role": 1,
+      "start": 467.01,
+      "end": 488.31,
+      "text": "You do look, my son, in a moved sort, As if you were dismay'd: be cheerful, sir. Our revels now are ended. These our actors, As I foretold you, were all spirits and Are melted into air, into thin air: And, like the baseless fabric of this vision,"
+    },
+    {
+      "role": 1,
+      "start": 488.31,
+      "end": 515.47,
+      "text": "The cloud-capp'd towers, the gorgeous palaces, The solemn temples, the great globe itself, Ye all which it inherit, shall dissolve And, like this insubstantial pageant faded, Leave not a rack behind. We are such stuff As dreams are made on, and our little life Is rounded with a sleep."
+    },
+    {
+      "role": 1,
+      "start": 515.47,
+      "end": 531.03,
+      "text": "Sir, I am vex'd; Bear with my weakness; my, brain is troubled: Be not disturb'd with my infirmity: If you be pleased, retire into my cell And there repose: a turn or two I'll walk, To still my beating mind."
+    },
+    {
+      "role": 8,
+      "start": 531.03,
+      "end": 533.03,
+      "text": "We wish your peace."
+    },
+    {
+      "role": 0,
+      "start": 533.03,
+      "end": 534.21,
+      "text": "Exeunt."
+    },
+    {
+      "role": 1,
+      "start": 534.21,
+      "end": 538.23,
+      "text": "Come with a thought I thank thee, Ariel: come."
+    },
+    {
+      "role": 0,
+      "start": 538.23,
+      "end": 539.63,
+      "text": "Enter Ariel."
+    },
+    {
+      "role": 3,
+      "start": 539.63,
+      "end": 542.13,
+      "text": "Thy thoughts I cleave to. What's thy pleasure?"
+    },
+    {
+      "role": 1,
+      "start": 542.13,
+      "end": 545.67,
+      "text": "Spirit, We must prepare to meet with Caliban."
+    },
+    {
+      "role": 3,
+      "start": 545.67,
+      "end": 551.97,
+      "text": "Ay, my commander: when I presented Ceres, I thought to have told thee of it, but I fear'd Lest I might anger thee."
+    },
+    {
+      "role": 1,
+      "start": 551.97,
+      "end": 555.01,
+      "text": "Say again, where didst thou leave these varlets?"
+    },
+    {
+      "role": 3,
+      "start": 555.01,
+      "end": 566.32,
+      "text": "I told you, sir, they were red-hot with drinking; So fun of valour that they smote the air For breathing in their faces; beat the ground For kissing of their feet; yet always bending Towards their project."
+    },
+    {
+      "role": 3,
+      "start": 566.32,
+      "end": 574.78,
+      "text": "Then I beat my tabour; At which, like unback'd colts, they prick'd their ears, Advanced their eyelids, lifted up their noses As they smelt music:"
+    },
+    {
+      "role": 3,
+      "start": 574.78,
+      "end": 594.2,
+      "text": "so I charm'd their ears That calf-like they my lowing follow'd through Tooth'd briers, sharp furzes, pricking goss and thorns, Which entered their frail shins: at last I left them I' the filthy-mantled pool beyond your cell, There dancing up to the chins, that the foul lake O'erstunk their feet."
+    },
+    {
+      "role": 1,
+      "start": 594.2,
+      "end": 604.72,
+      "text": "This was well done, my bird. Thy shape invisible retain thou still: The trumpery in my house, go bring it hither, For stale to catch these thieves."
+    },
+    {
+      "role": 3,
+      "start": 604.72,
+      "end": 605.81,
+      "text": "I go, I go."
+    },
+    {
+      "role": 0,
+      "start": 605.81,
+      "end": 607.16,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 607.16,
+      "end": 626.56,
+      "text": "A devil, a born devil, on whose nature Nurture can never stick; on whom my pains, Humanely taken, all, all lost, quite lost; And as with age his body uglier grows, So his mind cankers. I will plague them all, Even to roaring."
+    },
+    {
+      "role": 0,
+      "start": 626.56,
+      "end": 631.01,
+      "text": "Re-enter Ariel, loaden with glistering apparel, &c."
+    },
+    {
+      "role": 1,
+      "start": 631.01,
+      "end": 633.46,
+      "text": "Come, hang them on this line."
+    },
+    {
+      "role": 0,
+      "start": 633.46,
+      "end": 642.11,
+      "text": "Prospero and Ariel remain invisible. Enter Caliban, Stephano, and Trinculo, all wet."
+    },
+    {
+      "role": 9,
+      "start": 642.11,
+      "end": 649.91,
+      "text": "Pray you, tread softly, that the blind mole may not Hear a foot fall: we now are near his cell."
+    },
+    {
+      "role": 10,
+      "start": 649.91,
+      "end": 657.11,
+      "text": "Monster, your fairy, which you say is a harmless fairy, has done little better than played the Jack with us."
+    },
+    {
+      "role": 11,
+      "start": 657.11,
+      "end": 664.37,
+      "text": "Monster, I do smell all horse-piss; at which my nose is in great indignation."
+    },
+    {
+      "role": 10,
+      "start": 664.37,
+      "end": 669.57,
+      "text": "So is mine. Do you hear, monster? If I should take a displeasure against you, look you,--"
+    },
+    {
+      "role": 11,
+      "start": 669.57,
+      "end": 672.2,
+      "text": "Thou wert but a lost monster."
+    },
+    {
+      "role": 9,
+      "start": 672.2,
+      "end": 685.93,
+      "text": "Good my lord, give me thy favour still. Be patient, for the prize I'll bring thee to Shall hoodwink this mischance: therefore speak softly. All's hush'd as midnight yet."
+    },
+    {
+      "role": 11,
+      "start": 685.93,
+      "end": 689.35,
+      "text": "Ay, but to lose our bottles in the pool,--"
+    },
+    {
+      "role": 10,
+      "start": 689.35,
+      "end": 695.39,
+      "text": "There is not only disgrace and dishonour in that, monster, but an infinite loss."
+    },
+    {
+      "role": 11,
+      "start": 695.39,
+      "end": 701.53,
+      "text": "That's more to me than my wetting: yet this is your harmless fairy, monster."
+    },
+    {
+      "role": 10,
+      "start": 701.53,
+      "end": 705.38,
+      "text": "I will fetch off my bottle, though I be o'er ears for my labour."
+    },
+    {
+      "role": 9,
+      "start": 705.38,
+      "end": 723.38,
+      "text": "Prithee, my king, be quiet. Seest thou here, This is the mouth o' the cell: no noise, and enter. Do that good mischief which may make this island Thine own for ever, and I, thy Caliban, For aye thy foot-licker."
+    },
+    {
+      "role": 10,
+      "start": 723.38,
+      "end": 728.22,
+      "text": "Give me thy hand. I do begin to have bloody thoughts."
+    },
+    {
+      "role": 11,
+      "start": 728.22,
+      "end": 735.95,
+      "text": "O king Stephano! O peer! O worthy Stephano! look what a wardrobe here is for thee!"
+    },
+    {
+      "role": 9,
+      "start": 735.95,
+      "end": 739.89,
+      "text": "Let it alone, thou fool; it is but trash."
+    },
+    {
+      "role": 11,
+      "start": 739.89,
+      "end": 745.63,
+      "text": "O, ho, monster! we know what belongs to a frippery. O king Stephano!"
+    },
+    {
+      "role": 10,
+      "start": 745.63,
+      "end": 749.17,
+      "text": "Put off that gown, Trinculo; by this hand, I'll have that gown."
+    },
+    {
+      "role": 11,
+      "start": 749.17,
+      "end": 750.83,
+      "text": "Thy grace shall have it."
+    },
+    {
+      "role": 9,
+      "start": 750.83,
+      "end": 766.8,
+      "text": "The dropsy drown this fool I what do you mean To dote thus on such luggage? Let's alone And do the murder first: if he awake, From toe to crown he'll fill our skins with pinches, Make us strange stuff."
+    },
+    {
+      "role": 10,
+      "start": 766.8,
+      "end": 777.83,
+      "text": "Be you quiet, monster. Mistress line, is not this my jerkin? Now is the jerkin under the line: now, jerkin, you are like to lose your hair and prove a bald jerkin."
+    },
+    {
+      "role": 11,
+      "start": 777.83,
+      "end": 783.85,
+      "text": "Do, do: we steal by line and level, an't like your grace."
+    },
+    {
+      "role": 10,
+      "start": 783.85,
+      "end": 797.73,
+      "text": "I thank thee for that jest; here's a garment for't: wit shall not go unrewarded while I am king of this country. 'Steal by line and level' is an excellent pass of pate; there's another garment for't."
+    },
+    {
+      "role": 11,
+      "start": 797.73,
+      "end": 803.1,
+      "text": "Monster, come, put some lime upon your fingers, and away with the rest."
+    },
+    {
+      "role": 9,
+      "start": 803.1,
+      "end": 812.45,
+      "text": "I will have none on't: we shall lose our time, And all be turn'd to barnacles, or to apes With foreheads villanous low."
+    },
+    {
+      "role": 10,
+      "start": 812.45,
+      "end": 821.37,
+      "text": "Monster, lay-to your fingers: help to bear this away where my hogshead of wine is, or I'll turn you out of my kingdom: go to, carry this."
+    },
+    {
+      "role": 11,
+      "start": 821.37,
+      "end": 822.46,
+      "text": "And this."
+    },
+    {
+      "role": 10,
+      "start": 822.46,
+      "end": 823.54,
+      "text": "Ay, and this."
+    },
+    {
+      "role": 0,
+      "start": 823.54,
+      "end": 833.91,
+      "text": "A noise of hunters heard. Enter divers Spirits, in shape of dogs and hounds, and hunt them about, Prospero and Ariel setting them on."
+    },
+    {
+      "role": 1,
+      "start": 833.91,
+      "end": 835.93,
+      "text": "Hey, Mountain, hey!"
+    },
+    {
+      "role": 3,
+      "start": 835.93,
+      "end": 838.01,
+      "text": "Silver I there it goes, Silver!"
+    },
+    {
+      "role": 1,
+      "start": 838.01,
+      "end": 844.57,
+      "text": "Fury, Fury! there, Tyrant, there! hark! hark!"
+    },
+    {
+      "role": 0,
+      "start": 844.57,
+      "end": 848.67,
+      "text": "Caliban, Stephano, and Trinculo, are driven out."
+    },
+    {
+      "role": 1,
+      "start": 848.67,
+      "end": 860.59,
+      "text": "Go charge my goblins that they grind their joints With dry convulsions, shorten up their sinews With aged cramps, and more pinch-spotted make them Than pard or cat o' mountain."
+    },
+    {
+      "role": 3,
+      "start": 860.59,
+      "end": 862.24,
+      "text": "Hark, they roar!"
+    },
+    {
+      "role": 1,
+      "start": 862.24,
+      "end": 879.17,
+      "text": "Let them be hunted soundly. At this hour Lie at my mercy all mine enemies: Shortly shall all my labours end, and thou Shalt have the air at freedom: for a little Follow, and do me service."
+    },
+    {
+      "role": 0,
+      "start": 879.17,
+      "end": 879.17,
+      "text": "Exeunt."
+    }
+  ]
+}

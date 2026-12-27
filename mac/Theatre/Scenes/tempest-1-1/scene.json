@@ -1,0 +1,285 @@
+{
+  "id": "tempest-1-1",
+  "title": "The Shipwreck",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Master",
+    "Boatswain",
+    "Alonso",
+    "Antonio",
+    "Gonzalo",
+    "Sebastian",
+    "Mariners"
+  ],
+  "readers": [
+    "Great Plains",
+    "Annoying Twit",
+    "Jennifer Stearns",
+    "hefyd",
+    "Jason Mills",
+    "Lorelle Anderson",
+    "Nathan Markham",
+    "Miriam Esther Goldman"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:19.63–00:03:55.73",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 216.1,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 8.41,
+      "text": "On a ship at sea: a tempestuous noise of thunder and lightning heard. Enter a Master and a Boatswain."
+    },
+    {
+      "role": 1,
+      "start": 8.41,
+      "end": 9.43,
+      "text": "Boatswain!"
+    },
+    {
+      "role": 2,
+      "start": 9.43,
+      "end": 11.19,
+      "text": "Here, master: what cheer?"
+    },
+    {
+      "role": 1,
+      "start": 11.19,
+      "end": 18.29,
+      "text": "Good, speak to the mariners: fall to't, yarely, or we run ourselves aground: bestir, bestir."
+    },
+    {
+      "role": 0,
+      "start": 18.29,
+      "end": 21.04,
+      "text": "Exit. Enter Mariners."
+    },
+    {
+      "role": 2,
+      "start": 21.04,
+      "end": 31.56,
+      "text": "Heigh, my hearts! cheerly, cheerly, my hearts! yare, yare! Take in the topsail. Tend to the master's whistle. Blow, till thou burst thy wind, if room enough!"
+    },
+    {
+      "role": 0,
+      "start": 31.56,
+      "end": 38.39,
+      "text": "Enter Alonso, Sebastian, Antonio, Ferdinand, Gonzalo, and others."
+    },
+    {
+      "role": 3,
+      "start": 38.39,
+      "end": 42.79,
+      "text": "Good boatswain, have care. Where's the master? Play the men."
+    },
+    {
+      "role": 2,
+      "start": 42.79,
+      "end": 44.37,
+      "text": "I pray now, keep below."
+    },
+    {
+      "role": 4,
+      "start": 44.37,
+      "end": 46.01,
+      "text": "Where is the master, boatswain?"
+    },
+    {
+      "role": 2,
+      "start": 46.01,
+      "end": 51.53,
+      "text": "Do you not hear him? You mar our labour: keep your cabins: you do assist the storm."
+    },
+    {
+      "role": 5,
+      "start": 51.53,
+      "end": 54.09,
+      "text": "Nay, good, be patient."
+    },
+    {
+      "role": 2,
+      "start": 54.09,
+      "end": 61.78,
+      "text": "When the sea is. Hence! What cares these roarers for the name of king? To cabin: silence! trouble us not."
+    },
+    {
+      "role": 5,
+      "start": 61.78,
+      "end": 64.71,
+      "text": "Good, yet remember whom thou hast aboard."
+    },
+    {
+      "role": 2,
+      "start": 64.71,
+      "end": 76.35,
+      "text": "None that I more love than myself. You are a counsellor; if you can command these elements to silence, and work the peace of the present, we will not hand a rope more; use your authority:"
+    },
+    {
+      "role": 2,
+      "start": 76.35,
+      "end": 89.32,
+      "text": "if you cannot, give thanks you have lived so long, and make yourself ready in your cabin for the mischance of the hour, if it so hap. Cheerly, good hearts! Out of our way, I say."
+    },
+    {
+      "role": 0,
+      "start": 89.32,
+      "end": 91.09,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 91.09,
+      "end": 108.33,
+      "text": "I have great comfort from this fellow: methinks he hath no drowning mark upon him; his complexion is perfect gallows. Stand fast, good Fate, to his hanging: make the rope of his destiny our cable, for our own doth little advantage. If he be not born to be hanged, our case is miserable."
+    },
+    {
+      "role": 0,
+      "start": 108.33,
+      "end": 111.32,
+      "text": "Exeunt. Re-enter Boatswain."
+    },
+    {
+      "role": 2,
+      "start": 111.32,
+      "end": 117.23,
+      "text": "Down with the topmast! yare! lower, lower! Bring her to try with main-course."
+    },
+    {
+      "role": 0,
+      "start": 117.23,
+      "end": 117.23,
+      "text": "A cry within."
+    },
+    {
+      "role": 2,
+      "start": 117.23,
+      "end": 121.66,
+      "text": "A plague upon this howling! they are louder than the weather or our office."
+    },
+    {
+      "role": 0,
+      "start": 121.66,
+      "end": 125.57,
+      "text": "Re-enter Sebastian, Antonio, and Gonzalo."
+    },
+    {
+      "role": 2,
+      "start": 125.57,
+      "end": 130.95,
+      "text": "Yet again! what do you here? Shall we give o'er and drown? Have you a mind to sink?"
+    },
+    {
+      "role": 6,
+      "start": 130.95,
+      "end": 135.43,
+      "text": "A pox o' your throat, you bawling, blasphemous, incharitable dog!"
+    },
+    {
+      "role": 2,
+      "start": 135.43,
+      "end": 136.57,
+      "text": "Work you then."
+    },
+    {
+      "role": 4,
+      "start": 136.57,
+      "end": 143.31,
+      "text": "Hang, cur! hang, you whoreson, insolent noisemaker! We are less afraid to be drowned than thou art."
+    },
+    {
+      "role": 5,
+      "start": 143.31,
+      "end": 149.77,
+      "text": "I'll warrant him for drowning; though the ship were no stronger than a nutshell and as leaky as an unstanched wench."
+    },
+    {
+      "role": 2,
+      "start": 149.77,
+      "end": 154.58,
+      "text": "Lay her a-hold, a-hold! set her two courses off to sea again; lay her off."
+    },
+    {
+      "role": 0,
+      "start": 154.58,
+      "end": 156.48,
+      "text": "Enter Mariners wet."
+    },
+    {
+      "role": 7,
+      "start": 156.48,
+      "end": 162.35,
+      "text": "All lost! to prayers, to prayers! all lost!"
+    },
+    {
+      "role": 2,
+      "start": 162.35,
+      "end": 164.43,
+      "text": "What, must our mouths be cold?"
+    },
+    {
+      "role": 5,
+      "start": 164.43,
+      "end": 169.19,
+      "text": "The king and prince at prayers! let's assist them, For our case is as theirs."
+    },
+    {
+      "role": 6,
+      "start": 169.19,
+      "end": 170.94,
+      "text": "I'm out of patience."
+    },
+    {
+      "role": 4,
+      "start": 170.94,
+      "end": 178.65,
+      "text": "We are merely cheated of our lives by drunkards: This wide-chapp'd rascal--would thou mightst lie drowning The washing of ten tides!"
+    },
+    {
+      "role": 5,
+      "start": 178.65,
+      "end": 183.77,
+      "text": "He'll be hang'd yet, Though every drop of water swear against it And gape at widest to glut him."
+    },
+    {
+      "role": 0,
+      "start": 183.77,
+      "end": 196.23,
+      "text": "A confused noise within: 'Mercy on us!'-- 'We split, we split!'--'Farewell, my wife and children!'-- 'Farewell, brother!'--'We split, we split, we split!'"
+    },
+    {
+      "role": 4,
+      "start": 196.23,
+      "end": 198.21,
+      "text": "Let's all sink with the king."
+    },
+    {
+      "role": 6,
+      "start": 198.21,
+      "end": 200.18,
+      "text": "Let's take leave of him."
+    },
+    {
+      "role": 0,
+      "start": 200.18,
+      "end": 203.1,
+      "text": "Exeunt Antonio and Sebastian."
+    },
+    {
+      "role": 5,
+      "start": 203.1,
+      "end": 214.64,
+      "text": "Now would I give a thousand furlongs of sea for an acre of barren ground, long heath, brown furze, any thing. The wills above be done! but I would fain die a dry death."
+    },
+    {
+      "role": 0,
+      "start": 214.64,
+      "end": 216.1,
+      "text": "Exeunt."
+    }
+  ]
+}

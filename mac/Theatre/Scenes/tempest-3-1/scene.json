@@ -1,0 +1,235 @@
+{
+  "id": "tempest-3-1",
+  "title": "A Promise of Marriage",
+  "play": "The Tempest",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene I",
+  "roles": [
+    "Narrator",
+    "Ferdinand",
+    "Miranda",
+    "Prospero"
+  ],
+  "readers": [
+    "Great Plains",
+    "mb",
+    "Elizabeth Klett",
+    "Bruce Pirie"
+  ],
+  "sourceURL": "https://archive.org/download/tempest_1002_librivox/tempest_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:19.38–00:05:54.96",
+  "textURL": "https://shakespeare.mit.edu/tempest/full.html",
+  "duration": 335.58,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.32,
+      "text": "Before Prospero's Cell. Enter Ferdinand, bearing a log."
+    },
+    {
+      "role": 1,
+      "start": 5.32,
+      "end": 17.82,
+      "text": "There be some sports are painful, and their labour Delight in them sets off: some kinds of baseness Are nobly undergone and most poor matters Point to rich ends."
+    },
+    {
+      "role": 1,
+      "start": 17.82,
+      "end": 34.74,
+      "text": "This my mean task Would be as heavy to me as odious, but The mistress which I serve quickens what's dead And makes my labours pleasures: O, she is Ten times more gentle than her father's crabbed, And he's composed of harshness."
+    },
+    {
+      "role": 1,
+      "start": 34.74,
+      "end": 56.6,
+      "text": "I must remove Some thousands of these logs and pile them up, Upon a sore injunction: my sweet mistress Weeps when she sees me work, and says, such baseness Had never like executor. I forget: But these sweet thoughts do even refresh my labours, Most busy lest, when I do it."
+    },
+    {
+      "role": 0,
+      "start": 56.6,
+      "end": 61.4,
+      "text": "Enter Miranda; and Prospero at a distance, unseen."
+    },
+    {
+      "role": 2,
+      "start": 61.4,
+      "end": 83.18,
+      "text": "Alas, now, pray you, Work not so hard: I would the lightning had Burnt up those logs that you are enjoin'd to pile! Pray, set it down and rest you: when this burns, 'Twill weep for having wearied you. My father Is hard at study; pray now, rest yourself; He's safe for these three hours."
+    },
+    {
+      "role": 1,
+      "start": 83.18,
+      "end": 89.26,
+      "text": "O most dear mistress, The sun will set before I shall discharge What I must strive to do."
+    },
+    {
+      "role": 2,
+      "start": 89.26,
+      "end": 95.74,
+      "text": "If you'll sit down, I'll bear your logs the while: pray, give me that; I'll carry it to the pile."
+    },
+    {
+      "role": 1,
+      "start": 95.74,
+      "end": 104.8,
+      "text": "No, precious creature; I had rather crack my sinews, break my back, Than you should such dishonour undergo, While I sit lazy by."
+    },
+    {
+      "role": 2,
+      "start": 104.8,
+      "end": 113.16,
+      "text": "It would become me As well as it does you: and I should do it With much more ease; for my good will is to it, And yours it is against."
+    },
+    {
+      "role": 3,
+      "start": 113.16,
+      "end": 117.17,
+      "text": "Poor worm, thou art infected! This visitation shows it."
+    },
+    {
+      "role": 2,
+      "start": 117.17,
+      "end": 118.61,
+      "text": "You look wearily."
+    },
+    {
+      "role": 1,
+      "start": 118.61,
+      "end": 129.52,
+      "text": "No, noble mistress;'tis fresh morning with me When you are by at night. I do beseech you-- Chiefly that I might set it in my prayers-- What is your name?"
+    },
+    {
+      "role": 2,
+      "start": 129.52,
+      "end": 135.58,
+      "text": "Miranda.--O my father, I have broke your hest to say so!"
+    },
+    {
+      "role": 1,
+      "start": 135.58,
+      "end": 151.82,
+      "text": "Admired Miranda! Indeed the top of admiration! worth What's dearest to the world! Full many a lady I have eyed with best regard and many a time The harmony of their tongues hath into bondage Brought my too diligent ear:"
+    },
+    {
+      "role": 1,
+      "start": 151.82,
+      "end": 170.29,
+      "text": "for several virtues Have I liked several women; never any With so fun soul, but some defect in her Did quarrel with the noblest grace she owed And put it to the foil: but you, O you, So perfect and so peerless, are created Of every creature's best!"
+    },
+    {
+      "role": 2,
+      "start": 170.29,
+      "end": 186.35,
+      "text": "I do not know One of my sex; no woman's face remember, Save, from my glass, mine own; nor have I seen More that I may call men than you, good friend, And my dear father: how features are abroad, I am skilless of;"
+    },
+    {
+      "role": 2,
+      "start": 186.35,
+      "end": 203.39,
+      "text": "but, by my modesty, The jewel in my dower, I would not wish Any companion in the world but you, Nor can imagination form a shape, Besides yourself, to like of. But I prattle Something too wildly and my father's precepts I therein do forget."
+    },
+    {
+      "role": 1,
+      "start": 203.39,
+      "end": 216.87,
+      "text": "I am in my condition A prince, Miranda; I do think, a king; I would, not so!--and would no more endure This wooden slavery than to suffer The flesh-fly blow my mouth."
+    },
+    {
+      "role": 1,
+      "start": 216.87,
+      "end": 231.47,
+      "text": "Hear my soul speak: The very instant that I saw you, did My heart fly to your service; there resides, To make me slave to it; and for your sake Am I this patient log--man."
+    },
+    {
+      "role": 2,
+      "start": 231.47,
+      "end": 232.87,
+      "text": "Do you love me?"
+    },
+    {
+      "role": 1,
+      "start": 232.87,
+      "end": 252.27,
+      "text": "O heaven, O earth, bear witness to this sound And crown what I profess with kind event If I speak true! if hollowly, invert What best is boded me to mischief! I Beyond all limit of what else i' the world Do love, prize, honour you."
+    },
+    {
+      "role": 2,
+      "start": 252.27,
+      "end": 255.28,
+      "text": "I am a fool To weep at what I am glad of."
+    },
+    {
+      "role": 3,
+      "start": 255.28,
+      "end": 261.86,
+      "text": "Fair encounter Of two most rare affections! Heavens rain grace On that which breeds between 'em!"
+    },
+    {
+      "role": 1,
+      "start": 261.86,
+      "end": 263.42,
+      "text": "Wherefore weep you?"
+    },
+    {
+      "role": 2,
+      "start": 263.42,
+      "end": 281.43,
+      "text": "At mine unworthiness that dare not offer What I desire to give, and much less take What I shall die to want. But this is trifling; And all the more it seeks to hide itself, The bigger bulk it shows. Hence, bashful cunning!"
+    },
+    {
+      "role": 2,
+      "start": 281.43,
+      "end": 295.76,
+      "text": "And prompt me, plain and holy innocence! I am your wife, if you will marry me; If not, I'll die your maid: to be your fellow You may deny me; but I'll be your servant, Whether you will or no."
+    },
+    {
+      "role": 1,
+      "start": 295.76,
+      "end": 300.28,
+      "text": "My mistress, dearest; And I thus humble ever."
+    },
+    {
+      "role": 2,
+      "start": 300.28,
+      "end": 302.38,
+      "text": "My husband, then?"
+    },
+    {
+      "role": 1,
+      "start": 302.38,
+      "end": 307.6,
+      "text": "Ay, with a heart as willing As bondage e'er of freedom: here's my hand."
+    },
+    {
+      "role": 2,
+      "start": 307.6,
+      "end": 314.44,
+      "text": "And mine, with my heart in't; and now farewell Till half an hour hence."
+    },
+    {
+      "role": 1,
+      "start": 314.44,
+      "end": 316.82,
+      "text": "A thousand thousand!"
+    },
+    {
+      "role": 0,
+      "start": 316.82,
+      "end": 320.39,
+      "text": "Exeunt Ferdinand and Miranda severally."
+    },
+    {
+      "role": 3,
+      "start": 320.39,
+      "end": 334.11,
+      "text": "So glad of this as they I cannot be, Who are surprised withal; but my rejoicing At nothing can be more. I'll to my book, For yet ere supper-time must I perform Much business appertaining."
+    },
+    {
+      "role": 0,
+      "start": 334.11,
+      "end": 335.58,
+      "text": "Exit."
+    }
+  ]
+}
