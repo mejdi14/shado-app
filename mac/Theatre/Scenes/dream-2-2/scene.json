@@ -1,0 +1,325 @@
+{
+  "id": "dream-2-2",
+  "title": "The Enchanted Flower",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene II",
+  "roles": [
+    "Narrator",
+    "Titania",
+    "Fairies",
+    "Fairy",
+    "Oberon",
+    "Lysander",
+    "Hermia",
+    "Puck",
+    "Helena",
+    "Demetrius"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Elizabeth Klett",
+    "LibriVox cast",
+    "Tiffany Halla Colonna",
+    "Algy Pug",
+    "Dan Raynham",
+    "Elizabeth Barr",
+    "Amy Gramour",
+    "Kristingj",
+    "Bear Schacht"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:15:39.43–00:25:53.69",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 614.26,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.83,
+      "text": "Another part of the wood. Enter Titania, with her train."
+    },
+    {
+      "role": 1,
+      "start": 4.83,
+      "end": 10.94,
+      "text": "Come, now a roundel and a fairy song; Then, for the third part of a minute, hence;"
+    },
+    {
+      "role": 1,
+      "start": 10.94,
+      "end": 36.03,
+      "text": "Some to kill cankers in the musk-rose buds, Some war with rere-mice for their leathern wings, To make my small elves coats, and some keep back The clamorous owl that nightly hoots and wonders At our quaint spirits. Sing me now asleep; Then to your offices and let me rest."
+    },
+    {
+      "role": 0,
+      "start": 36.03,
+      "end": 36.03,
+      "text": "The Fairies sing."
+    },
+    {
+      "role": 2,
+      "start": 36.03,
+      "end": 71.85,
+      "text": "You spotted snakes with double tongue, Thorny hedgehogs, be not seen; Newts and blind-worms, do no wrong, Come not near our fairy queen. Philomel, with melody Sing in our sweet lullaby; Lulla, lulla, lullaby, lulla, lulla, lullaby: Never harm, Nor spell nor charm, Come our lovely lady nigh; So, good night, with lullaby."
+    },
+    {
+      "role": 2,
+      "start": 71.85,
+      "end": 110.41,
+      "text": "Weaving spiders, come not here; Hence, you long-legg'd spinners, hence! Beetles black, approach not near; Worm nor snail, do no offence. Philomel, with melody, &c."
+    },
+    {
+      "role": 3,
+      "start": 110.41,
+      "end": 116.11,
+      "text": "Hence, away! now all is well: One aloof stand sentinel."
+    },
+    {
+      "role": 0,
+      "start": 116.11,
+      "end": 126.75,
+      "text": "Exeunt Fairies. Titania sleeps. Enter Oberon and squeezes the flower on Titania's eyelids."
+    },
+    {
+      "role": 4,
+      "start": 126.75,
+      "end": 147.64,
+      "text": "What thou seest when thou dost wake, Do it for thy true-love take, Love and languish for his sake: Be it ounce, or cat, or bear, Pard, or boar with bristled hair, In thy eye that shall appear When thou wakest, it is thy dear: Wake when some vile thing is near."
+    },
+    {
+      "role": 0,
+      "start": 147.64,
+      "end": 151.72,
+      "text": "Exit. Enter Lysander and Hermia."
+    },
+    {
+      "role": 5,
+      "start": 151.72,
+      "end": 164.38,
+      "text": "Fair love, you faint with wandering in the wood; And to speak troth, I have forgot our way: We'll rest us, Hermia, if you think it good, And tarry for the comfort of the day."
+    },
+    {
+      "role": 6,
+      "start": 164.38,
+      "end": 169.89,
+      "text": "Be it so, Lysander: find you out a bed; For I upon this bank will rest my head."
+    },
+    {
+      "role": 5,
+      "start": 169.89,
+      "end": 177.95,
+      "text": "One turf shall serve as pillow for us both; One heart, one bed, two bosoms and one troth."
+    },
+    {
+      "role": 6,
+      "start": 177.95,
+      "end": 185.87,
+      "text": "Nay, good Lysander; for my sake, my dear, Lie further off yet, do not lie so near."
+    },
+    {
+      "role": 5,
+      "start": 185.87,
+      "end": 198.59,
+      "text": "O, take the sense, sweet, of my innocence! Love takes the meaning in love's conference. I mean, that my heart unto yours is knit So that but one heart we can make of it;"
+    },
+    {
+      "role": 5,
+      "start": 198.59,
+      "end": 211.92,
+      "text": "Two bosoms interchained with an oath; So then two bosoms and a single troth. Then by your side no bed-room me deny; For lying so, Hermia, I do not lie."
+    },
+    {
+      "role": 6,
+      "start": 211.92,
+      "end": 221.3,
+      "text": "Lysander riddles very prettily: Now much beshrew my manners and my pride, If Hermia meant to say Lysander lied."
+    },
+    {
+      "role": 6,
+      "start": 221.3,
+      "end": 244.09,
+      "text": "But, gentle friend, for love and courtesy Lie further off; in human modesty, Such separation as may well be said Becomes a virtuous bachelor and a maid, So far be distant; and, good night, sweet friend: Thy love ne'er alter till thy sweet life end!"
+    },
+    {
+      "role": 5,
+      "start": 244.09,
+      "end": 256.08,
+      "text": "Amen, amen, to that fair prayer, say I; And then end life when I end loyalty! Here is my bed: sleep give thee all his rest!"
+    },
+    {
+      "role": 6,
+      "start": 256.08,
+      "end": 259.73,
+      "text": "With half that wish the wisher's eyes be press'd!"
+    },
+    {
+      "role": 0,
+      "start": 259.73,
+      "end": 262.66,
+      "text": "They sleep. Enter Puck."
+    },
+    {
+      "role": 7,
+      "start": 262.66,
+      "end": 275.84,
+      "text": "Through the forest have I gone. But Athenian found I none, On whose eyes I might approve This flower's force in stirring love. Night and silence.--Who is here?"
+    },
+    {
+      "role": 7,
+      "start": 275.84,
+      "end": 295.76,
+      "text": "Weeds of Athens he doth wear: This is he, my master said, Despised the Athenian maid; And here the maiden, sleeping sound, On the dank and dirty ground. Pretty soul! she durst not lie Near this lack-love, this kill-courtesy."
+    },
+    {
+      "role": 7,
+      "start": 295.76,
+      "end": 311.39,
+      "text": "Churl, upon thy eyes I throw All the power this charm doth owe. When thou wakest, let love forbid Sleep his seat on thy eyelid: So awake when I am gone; For I must now to Oberon."
+    },
+    {
+      "role": 0,
+      "start": 311.39,
+      "end": 316.53,
+      "text": "Exit. Enter Demetrius and Helena, running."
+    },
+    {
+      "role": 8,
+      "start": 316.53,
+      "end": 320.15,
+      "text": "Stay, though thou kill me, sweet Demetrius."
+    },
+    {
+      "role": 9,
+      "start": 320.15,
+      "end": 323.79,
+      "text": "I charge thee, hence, and do not haunt me thus."
+    },
+    {
+      "role": 8,
+      "start": 323.79,
+      "end": 327.93,
+      "text": "O, wilt thou darkling leave me? do not so."
+    },
+    {
+      "role": 9,
+      "start": 327.93,
+      "end": 331.87,
+      "text": "Stay, on thy peril: I alone will go."
+    },
+    {
+      "role": 0,
+      "start": 331.87,
+      "end": 333.93,
+      "text": "Exit."
+    },
+    {
+      "role": 8,
+      "start": 333.93,
+      "end": 350.37,
+      "text": "O, I am out of breath in this fond chase! The more my prayer, the lesser is my grace. Happy is Hermia, wheresoe'er she lies; For she hath blessed and attractive eyes. How came her eyes so bright?"
+    },
+    {
+      "role": 8,
+      "start": 350.37,
+      "end": 370.76,
+      "text": "Not with salt tears: If so, my eyes are oftener wash'd than hers. No, no, I am as ugly as a bear; For beasts that meet me run away for fear: Therefore no marvel though Demetrius Do, as a monster fly my presence thus."
+    },
+    {
+      "role": 8,
+      "start": 370.76,
+      "end": 388.94,
+      "text": "What wicked and dissembling glass of mine Made me compare with Hermia's sphery eyne? But who is here? Lysander! on the ground! Dead? or asleep? I see no blood, no wound. Lysander if you live, good sir, awake."
+    },
+    {
+      "role": 0,
+      "start": 388.94,
+      "end": 390.76,
+      "text": "Awaking."
+    },
+    {
+      "role": 5,
+      "start": 390.76,
+      "end": 412.27,
+      "text": "And run through fire I will for thy sweet sake. Transparent Helena! Nature shows art, That through thy bosom makes me see thy heart. Where is Demetrius? O, how fit a word Is that vile name to perish on my sword!"
+    },
+    {
+      "role": 8,
+      "start": 412.27,
+      "end": 423.61,
+      "text": "Do not say so, Lysander; say not so What though he love your Hermia? Lord, what though? Yet Hermia still loves you: then be content."
+    },
+    {
+      "role": 5,
+      "start": 423.61,
+      "end": 442.45,
+      "text": "Content with Hermia! No; I do repent The tedious minutes I with her have spent. Not Hermia but Helena I love: Who will not change a raven for a dove? The will of man is by his reason sway'd; And reason says you are the worthier maid."
+    },
+    {
+      "role": 5,
+      "start": 442.45,
+      "end": 464.11,
+      "text": "Things growing are not ripe until their season So I, being young, till now ripe not to reason; And touching now the point of human skill, Reason becomes the marshal to my will And leads me to your eyes, where I o'erlook Love's stories written in love's richest book."
+    },
+    {
+      "role": 8,
+      "start": 464.11,
+      "end": 482.82,
+      "text": "Wherefore was I to this keen mockery born? When at your hands did I deserve this scorn? Is't not enough, is't not enough, young man, That I did never, no, nor never can, Deserve a sweet look from Demetrius' eye, But you must flout my insufficiency?"
+    },
+    {
+      "role": 8,
+      "start": 482.82,
+      "end": 503.83,
+      "text": "Good troth, you do me wrong, good sooth, you do, In such disdainful manner me to woo. But fare you well: perforce I must confess I thought you lord of more true gentleness. O, that a lady, of one man refused. Should of another therefore be abused!"
+    },
+    {
+      "role": 0,
+      "start": 503.83,
+      "end": 504.97,
+      "text": "Exit."
+    },
+    {
+      "role": 5,
+      "start": 504.97,
+      "end": 525.28,
+      "text": "She sees not Hermia. Hermia, sleep thou there: And never mayst thou come Lysander near! For as a surfeit of the sweetest things The deepest loathing to the stomach brings, Or as tie heresies that men do leave Are hated most of those they did deceive,"
+    },
+    {
+      "role": 5,
+      "start": 525.28,
+      "end": 540.19,
+      "text": "So thou, my surfeit and my heresy, Of all be hated, but the most of me! And, all my powers, address your love and might To honour Helen and to be her knight!"
+    },
+    {
+      "role": 0,
+      "start": 540.19,
+      "end": 541.37,
+      "text": "Exit."
+    },
+    {
+      "role": 0,
+      "start": 541.37,
+      "end": 543.21,
+      "text": "Awaking."
+    },
+    {
+      "role": 6,
+      "start": 543.21,
+      "end": 570.19,
+      "text": "Help me, Lysander, help me! do thy best To pluck this crawling serpent from my breast! Ay me, for pity! what a dream was here! Lysander, look how I do quake with fear: Methought a serpent eat my heart away, And you sat smiling at his cruel pray."
+    },
+    {
+      "role": 6,
+      "start": 570.19,
+      "end": 612.27,
+      "text": "Lysander! what, removed? Lysander! lord! What, out of hearing? gone? no sound, no word? Alack, where are you speak, an if you hear; Speak, of all loves! I swoon almost with fear. No? then I well perceive you all not nigh Either death or you I'll find immediately."
+    },
+    {
+      "role": 0,
+      "start": 612.27,
+      "end": 614.26,
+      "text": "Exit."
+    }
+  ]
+}

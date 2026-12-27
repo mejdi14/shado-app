@@ -1,0 +1,469 @@
+{
+  "id": "dream-2-1",
+  "title": "Oberon and Titania",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Puck",
+    "Fairy",
+    "Oberon",
+    "Titania",
+    "Demetrius",
+    "Helena"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Amy Gramour",
+    "Tiffany Halla Colonna",
+    "Algy Pug",
+    "Elizabeth Klett",
+    "Bear Schacht",
+    "Kristingj"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_2_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:21.12–00:15:37.40",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 916.28,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": "A wood near Athens. Enter, from opposite sides, a Fairy, and Puck."
+    },
+    {
+      "role": 1,
+      "start": 7.0,
+      "end": 10.3,
+      "text": "How now, spirit! whither wander you?"
+    },
+    {
+      "role": 2,
+      "start": 10.3,
+      "end": 33.92,
+      "text": "Over hill, over dale, Thorough bush, thorough brier, Over park, over pale, Thorough flood, thorough fire, I do wander everywhere, Swifter than the moon's sphere; And I serve the fairy queen, To dew her orbs upon the green. The cowslips tall her pensioners be:"
+    },
+    {
+      "role": 2,
+      "start": 33.92,
+      "end": 58.32,
+      "text": "In their gold coats spots you see; Those be rubies, fairy favours, In those freckles live their savours: I must go seek some dewdrops here And hang a pearl in every cowslip's ear. Farewell, thou lob of spirits; I'll be gone: Our queen and all our elves come here anon."
+    },
+    {
+      "role": 1,
+      "start": 58.32,
+      "end": 73.99,
+      "text": "The king doth keep his revels here to-night: Take heed the queen come not within his sight; For Oberon is passing fell and wrath, Because that she as her attendant hath A lovely boy, stolen from an Indian king;"
+    },
+    {
+      "role": 1,
+      "start": 73.99,
+      "end": 90.1,
+      "text": "She never had so sweet a changeling; And jealous Oberon would have the child Knight of his train, to trace the forests wild; But she perforce withholds the loved boy, Crowns him with flowers and makes him all her joy:"
+    },
+    {
+      "role": 1,
+      "start": 90.1,
+      "end": 103.65,
+      "text": "And now they never meet in grove or green, By fountain clear, or spangled starlight sheen, But, they do square, that all their elves for fear Creep into acorn-cups and hide them there."
+    },
+    {
+      "role": 2,
+      "start": 103.65,
+      "end": 124.07,
+      "text": "Either I mistake your shape and making quite, Or else you are that shrewd and knavish sprite Call'd Robin Goodfellow: are not you he That frights the maidens of the villagery; Skim milk, and sometimes labour in the quern And bootless make the breathless housewife churn;"
+    },
+    {
+      "role": 2,
+      "start": 124.07,
+      "end": 142.71,
+      "text": "And sometime make the drink to bear no barm; Mislead night-wanderers, laughing at their harm? Those that Hobgoblin call you and sweet Puck, You do their work, and they shall have good luck: Are not you he?"
+    },
+    {
+      "role": 1,
+      "start": 142.71,
+      "end": 156.38,
+      "text": "Thou speak'st aright; I am that merry wanderer of the night. I jest to Oberon and make him smile When I a fat and bean-fed horse beguile, Neighing in likeness of a filly foal:"
+    },
+    {
+      "role": 1,
+      "start": 156.38,
+      "end": 175.54,
+      "text": "And sometime lurk I in a gossip's bowl, In very likeness of a roasted crab, And when she drinks, against her lips I bob And on her wither'd dewlap pour the ale. The wisest aunt, telling the saddest tale, Sometime for three-foot stool mistaketh me;"
+    },
+    {
+      "role": 1,
+      "start": 175.54,
+      "end": 195.65,
+      "text": "Then slip I from her bum, down topples she, And 'tailor' cries, and falls into a cough; And then the whole quire hold their hips and laugh, And waxen in their mirth and neeze and swear A merrier hour was never wasted there. But, room, fairy! here comes Oberon."
+    },
+    {
+      "role": 2,
+      "start": 195.65,
+      "end": 199.14,
+      "text": "And here my mistress. Would that he were gone!"
+    },
+    {
+      "role": 0,
+      "start": 199.14,
+      "end": 206.31,
+      "text": "Enter, from one side, Oberon, with his train; from the other, Titania, with hers."
+    },
+    {
+      "role": 3,
+      "start": 206.31,
+      "end": 209.3,
+      "text": "Ill met by moonlight, proud Titania."
+    },
+    {
+      "role": 4,
+      "start": 209.3,
+      "end": 218.05,
+      "text": "What, jealous Oberon! Fairies, skip hence: I have forsworn his bed and company."
+    },
+    {
+      "role": 3,
+      "start": 218.05,
+      "end": 221.54,
+      "text": "Tarry, rash wanton: am not I thy lord?"
+    },
+    {
+      "role": 4,
+      "start": 221.54,
+      "end": 238.43,
+      "text": "Then I must be thy lady: but I know When thou hast stolen away from fairy land, And in the shape of Corin sat all day, Playing on pipes of corn and versing love To amorous Phillida."
+    },
+    {
+      "role": 4,
+      "start": 238.43,
+      "end": 258.0,
+      "text": "Why art thou here, Come from the farthest Steppe of India? But that, forsooth, the bouncing Amazon, Your buskin'd mistress and your warrior love, To Theseus must be wedded, and you come To give their bed joy and prosperity."
+    },
+    {
+      "role": 3,
+      "start": 258.0,
+      "end": 275.43,
+      "text": "How canst thou thus for shame, Titania, Glance at my credit with Hippolyta, Knowing I know thy love to Theseus? Didst thou not lead him through the glimmering night From Perigenia, whom he ravished? And make him with fair AEgle break his faith, With Ariadne and Antiopa?"
+    },
+    {
+      "role": 4,
+      "start": 275.43,
+      "end": 298.72,
+      "text": "These are the forgeries of jealousy: And never, since the middle summer's spring, Met we on hill, in dale, forest or mead, By paved fountain or by rushy brook, Or in the beached margent of the sea, To dance our ringlets to the whistling wind, But with thy brawls thou hast disturb'd our sport."
+    },
+    {
+      "role": 4,
+      "start": 298.72,
+      "end": 315.64,
+      "text": "Therefore the winds, piping to us in vain, As in revenge, have suck'd up from the sea Contagious fogs; which falling in the land Have every pelting river made so proud That they have overborne their continents:"
+    },
+    {
+      "role": 4,
+      "start": 315.64,
+      "end": 333.8,
+      "text": "The ox hath therefore stretch'd his yoke in vain, The ploughman lost his sweat, and the green corn Hath rotted ere his youth attain'd a beard; The fold stands empty in the drowned field, And crows are fatted with the murrion flock;"
+    },
+    {
+      "role": 4,
+      "start": 333.8,
+      "end": 356.14,
+      "text": "The nine men's morris is fill'd up with mud, And the quaint mazes in the wanton green For lack of tread are undistinguishable: The human mortals want their winter here; No night is now with hymn or carol blest: Therefore the moon, the governess of floods,"
+    },
+    {
+      "role": 4,
+      "start": 356.14,
+      "end": 380.6,
+      "text": "Pale in her anger, washes all the air, That rheumatic diseases do abound: And thorough this distemperature we see The seasons alter: hoary-headed frosts Far in the fresh lap of the crimson rose, And on old Hiems' thin and icy crown An odorous chaplet of sweet summer buds Is, as in mockery, set:"
+    },
+    {
+      "role": 4,
+      "start": 380.6,
+      "end": 405.87,
+      "text": "the spring, the summer, The childing autumn, angry winter, change Their wonted liveries, and the mazed world, By their increase, now knows not which is which: And this same progeny of evils comes From our debate, from our dissension; We are their parents and original."
+    },
+    {
+      "role": 3,
+      "start": 405.87,
+      "end": 416.09,
+      "text": "Do you amend it then; it lies in you: Why should Titania cross her Oberon? I do but beg a little changeling boy, To be my henchman."
+    },
+    {
+      "role": 4,
+      "start": 416.09,
+      "end": 440.76,
+      "text": "Set your heart at rest: The fairy land buys not the child of me. His mother was a votaress of my order: And, in the spiced Indian air, by night, Full often hath she gossip'd by my side, And sat with me on Neptune's yellow sands, Marking the embarked traders on the flood,"
+    },
+    {
+      "role": 4,
+      "start": 440.76,
+      "end": 468.92,
+      "text": "When we have laugh'd to see the sails conceive And grow big-bellied with the wanton wind; Which she, with pretty and with swimming gait Following,--her womb then rich with my young squire,-- Would imitate, and sail upon the land, To fetch me trifles, and return again, As from a voyage, rich with merchandise."
+    },
+    {
+      "role": 4,
+      "start": 468.92,
+      "end": 485.83,
+      "text": "But she, being mortal, of that boy did die; And for her sake do I rear up her boy, And for her sake I will not part with him."
+    },
+    {
+      "role": 3,
+      "start": 485.83,
+      "end": 489.09,
+      "text": "How long within this wood intend you stay?"
+    },
+    {
+      "role": 4,
+      "start": 489.09,
+      "end": 507.08,
+      "text": "Perchance till after Theseus' wedding-day. If you will patiently dance in our round And see our moonlight revels, go with us; If not, shun me, and I will spare your haunts."
+    },
+    {
+      "role": 3,
+      "start": 507.08,
+      "end": 509.85,
+      "text": "Give me that boy, and I will go with thee."
+    },
+    {
+      "role": 4,
+      "start": 509.85,
+      "end": 520.04,
+      "text": "Not for thy fairy kingdom. Fairies, away! We shall chide downright, if I longer stay."
+    },
+    {
+      "role": 0,
+      "start": 520.04,
+      "end": 522.9,
+      "text": "Exit Titania with her train."
+    },
+    {
+      "role": 3,
+      "start": 522.9,
+      "end": 532.38,
+      "text": "Well, go thy way: thou shalt not from this grove Till I torment thee for this injury. My gentle Puck, come hither."
+    },
+    {
+      "role": 3,
+      "start": 532.38,
+      "end": 549.08,
+      "text": "Thou rememberest Since once I sat upon a promontory, And heard a mermaid on a dolphin's back Uttering such dulcet and harmonious breath That the rude sea grew civil at her song And certain stars shot madly from their spheres, To hear the sea-maid's music."
+    },
+    {
+      "role": 1,
+      "start": 549.08,
+      "end": 550.4,
+      "text": "I remember."
+    },
+    {
+      "role": 3,
+      "start": 550.4,
+      "end": 570.18,
+      "text": "That very time I saw, but thou couldst not, Flying between the cold moon and the earth, Cupid all arm'd: a certain aim he took At a fair vestal throned by the west, And loosed his love-shaft smartly from his bow, As it should pierce a hundred thousand hearts;"
+    },
+    {
+      "role": 3,
+      "start": 570.18,
+      "end": 595.68,
+      "text": "But I might see young Cupid's fiery shaft Quench'd in the chaste beams of the watery moon, And the imperial votaress passed on, In maiden meditation, fancy-free. Yet mark'd I where the bolt of Cupid fell: It fell upon a little western flower, Before milk-white, now purple with love's wound, And maidens call it love-in-idleness."
+    },
+    {
+      "role": 3,
+      "start": 595.68,
+      "end": 612.21,
+      "text": "Fetch me that flower; the herb I shew'd thee once: The juice of it on sleeping eye-lids laid Will make or man or woman madly dote Upon the next live creature that it sees. Fetch me this herb; and be thou here again Ere the leviathan can swim a league."
+    },
+    {
+      "role": 1,
+      "start": 612.21,
+      "end": 616.38,
+      "text": "I'll put a girdle round about the earth In forty minutes."
+    },
+    {
+      "role": 0,
+      "start": 616.38,
+      "end": 618.0,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 618.0,
+      "end": 637.24,
+      "text": "Having once this juice, I'll watch Titania when she is asleep, And drop the liquor of it in her eyes. The next thing then she waking looks upon, Be it on lion, bear, or wolf, or bull, On meddling monkey, or on busy ape, She shall pursue it with the soul of love:"
+    },
+    {
+      "role": 3,
+      "start": 637.24,
+      "end": 650.51,
+      "text": "And ere I take this charm from off her sight, As I can take it with another herb, I'll make her render up her page to me. But who comes here? I am invisible; And I will overhear their conference."
+    },
+    {
+      "role": 0,
+      "start": 650.51,
+      "end": 654.6,
+      "text": "Enter Demetrius, Helena, following him."
+    },
+    {
+      "role": 5,
+      "start": 654.6,
+      "end": 676.73,
+      "text": "I love thee not, therefore pursue me not. Where is Lysander and fair Hermia? The one I'll slay, the other slayeth me. Thou told'st me they were stolen unto this wood; And here am I, and wode within this wood, Because I cannot meet my Hermia. Hence, get thee gone, and follow me no more."
+    },
+    {
+      "role": 6,
+      "start": 676.73,
+      "end": 690.24,
+      "text": "You draw me, you hard-hearted adamant; But yet you draw not iron, for my heart Is true as steel: leave you your power to draw, And I shall have no power to follow you."
+    },
+    {
+      "role": 5,
+      "start": 690.24,
+      "end": 700.54,
+      "text": "Do I entice you? do I speak you fair? Or, rather, do I not in plainest truth Tell you, I do not, nor I cannot love you?"
+    },
+    {
+      "role": 6,
+      "start": 700.54,
+      "end": 719.99,
+      "text": "And even for that do I love you the more. I am your spaniel; and, Demetrius, The more you beat me, I will fawn on you: Use me but as your spaniel, spurn me, strike me, Neglect me, lose me; only give me leave, Unworthy as I am, to follow you."
+    },
+    {
+      "role": 6,
+      "start": 719.99,
+      "end": 729.69,
+      "text": "What worser place can I beg in your love,-- And yet a place of high respect with me,-- Than to be used as you use your dog?"
+    },
+    {
+      "role": 5,
+      "start": 729.69,
+      "end": 736.15,
+      "text": "Tempt not too much the hatred of my spirit; For I am sick when I do look on thee."
+    },
+    {
+      "role": 6,
+      "start": 736.15,
+      "end": 738.7,
+      "text": "And I am sick when I look not on you."
+    },
+    {
+      "role": 5,
+      "start": 738.7,
+      "end": 754.56,
+      "text": "You do impeach your modesty too much, To leave the city and commit yourself Into the hands of one that loves you not; To trust the opportunity of night And the ill counsel of a desert place With the rich worth of your virginity."
+    },
+    {
+      "role": 6,
+      "start": 754.56,
+      "end": 763.38,
+      "text": "Your virtue is my privilege: for that It is not night when I do see your face, Therefore I think I am not in the night;"
+    },
+    {
+      "role": 6,
+      "start": 763.38,
+      "end": 776.32,
+      "text": "Nor doth this wood lack worlds of company, For you in my respect are all the world: Then how can it be said I am alone, When all the world is here to look on me?"
+    },
+    {
+      "role": 5,
+      "start": 776.32,
+      "end": 783.06,
+      "text": "I'll run from thee and hide me in the brakes, And leave thee to the mercy of wild beasts."
+    },
+    {
+      "role": 6,
+      "start": 783.06,
+      "end": 804.22,
+      "text": "The wildest hath not such a heart as you. Run when you will, the story shall be changed: Apollo flies, and Daphne holds the chase; The dove pursues the griffin; the mild hind Makes speed to catch the tiger; bootless speed, When cowardice pursues and valour flies."
+    },
+    {
+      "role": 5,
+      "start": 804.22,
+      "end": 813.06,
+      "text": "I will not stay thy questions; let me go: Or, if thou follow me, do not believe But I shall do thee mischief in the wood."
+    },
+    {
+      "role": 6,
+      "start": 813.06,
+      "end": 829.37,
+      "text": "Ay, in the temple, in the town, the field, You do me mischief. Fie, Demetrius! Your wrongs do set a scandal on my sex: We cannot fight for love, as men may do; We should be wood and were not made to woo."
+    },
+    {
+      "role": 0,
+      "start": 829.37,
+      "end": 829.37,
+      "text": "Exit Demetrius."
+    },
+    {
+      "role": 6,
+      "start": 829.37,
+      "end": 836.4,
+      "text": "I'll follow thee and make a heaven of hell, To die upon the hand I love so well."
+    },
+    {
+      "role": 0,
+      "start": 836.4,
+      "end": 837.42,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 837.42,
+      "end": 846.24,
+      "text": "Fare thee well, nymph: ere he do leave this grove, Thou shalt fly him and he shall seek thy love."
+    },
+    {
+      "role": 0,
+      "start": 846.24,
+      "end": 848.14,
+      "text": "Re-enter Puck."
+    },
+    {
+      "role": 3,
+      "start": 848.14,
+      "end": 851.91,
+      "text": "Hast thou the flower there? Welcome, wanderer."
+    },
+    {
+      "role": 1,
+      "start": 851.91,
+      "end": 853.98,
+      "text": "Ay, there it is."
+    },
+    {
+      "role": 3,
+      "start": 853.98,
+      "end": 868.45,
+      "text": "I pray thee, give it me. I know a bank where the wild thyme blows, Where oxlips and the nodding violet grows, Quite over-canopied with luscious woodbine, With sweet musk-roses and with eglantine:"
+    },
+    {
+      "role": 3,
+      "start": 868.45,
+      "end": 886.52,
+      "text": "There sleeps Titania sometime of the night, Lull'd in these flowers with dances and delight; And there the snake throws her enamell'd skin, Weed wide enough to wrap a fairy in: And with the juice of this I'll streak her eyes, And make her full of hateful fantasies."
+    },
+    {
+      "role": 3,
+      "start": 886.52,
+      "end": 902.57,
+      "text": "Take thou some of it, and seek through this grove: A sweet Athenian lady is in love With a disdainful youth: anoint his eyes; But do it when the next thing he espies May be the lady: thou shalt know the man By the Athenian garments he hath on."
+    },
+    {
+      "role": 3,
+      "start": 902.57,
+      "end": 911.18,
+      "text": "Effect it with some care, that he may prove More fond on her than she upon her love: And look thou meet me ere the first cock crow."
+    },
+    {
+      "role": 1,
+      "start": 911.18,
+      "end": 914.64,
+      "text": "Fear not, my lord, your servant shall do so."
+    },
+    {
+      "role": 0,
+      "start": 914.64,
+      "end": 916.28,
+      "text": "Exeunt."
+    }
+  ]
+}

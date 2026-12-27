@@ -1,0 +1,1015 @@
+{
+  "id": "dream-3-2",
+  "title": "The Lovers’ Quarrel",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene II",
+  "roles": [
+    "Narrator",
+    "Oberon",
+    "Puck",
+    "Demetrius",
+    "Hermia",
+    "Lysander",
+    "Helena"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Algy Pug",
+    "Amy Gramour",
+    "Bear Schacht",
+    "Elizabeth Barr",
+    "Dan Raynham",
+    "Kristingj"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_3_shakespeare_64kb.mp3",
+  "sourceRange": "00:12:27.22–00:39:52.38",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 1645.16,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.62,
+      "text": "Another part of the wood. Enter Oberon."
+    },
+    {
+      "role": 1,
+      "start": 4.62,
+      "end": 13.01,
+      "text": "I wonder if Titania be awaked; Then, what it was that next came in her eye, Which she must dote on in extremity."
+    },
+    {
+      "role": 0,
+      "start": 13.01,
+      "end": 14.28,
+      "text": "Enter Puck."
+    },
+    {
+      "role": 1,
+      "start": 14.28,
+      "end": 20.55,
+      "text": "Here comes my messenger. How now, mad spirit! What night-rule now about this haunted grove?"
+    },
+    {
+      "role": 2,
+      "start": 20.55,
+      "end": 40.44,
+      "text": "My mistress with a monster is in love. Near to her close and consecrated bower, While she was in her dull and sleeping hour, A crew of patches, rude mechanicals, That work for bread upon Athenian stalls, Were met together to rehearse a play Intended for great Theseus' nuptial-day."
+    },
+    {
+      "role": 2,
+      "start": 40.44,
+      "end": 61.94,
+      "text": "The shallowest thick-skin of that barren sort, Who Pyramus presented, in their sport Forsook his scene and enter'd in a brake When I did him at this advantage take, An ass's nole I fixed on his head: Anon his Thisbe must be answered, And forth my mimic comes."
+    },
+    {
+      "role": 2,
+      "start": 61.94,
+      "end": 84.01,
+      "text": "When they him spy, As wild geese that the creeping fowler eye, Or russet-pated choughs, many in sort, Rising and cawing at the gun's report, Sever themselves and madly sweep the sky, So, at his sight, away his fellows fly; And, at our stamp, here o'er and o'er one falls;"
+    },
+    {
+      "role": 2,
+      "start": 84.01,
+      "end": 101.73,
+      "text": "He murder cries and help from Athens calls. Their sense thus weak, lost with their fears thus strong, Made senseless things begin to do them wrong; For briers and thorns at their apparel snatch; Some sleeves, some hats, from yielders all things catch."
+    },
+    {
+      "role": 2,
+      "start": 101.73,
+      "end": 115.58,
+      "text": "I led them on in this distracted fear, And left sweet Pyramus translated there: When in that moment, so it came to pass, Titania waked and straightway loved an ass."
+    },
+    {
+      "role": 1,
+      "start": 115.58,
+      "end": 123.83,
+      "text": "This falls out better than I could devise. But hast thou yet latch'd the Athenian's eyes With the love-juice, as I did bid thee do?"
+    },
+    {
+      "role": 2,
+      "start": 123.83,
+      "end": 133.32,
+      "text": "I took him sleeping,--that is finish'd too,-- And the Athenian woman by his side: That, when he waked, of force she must be eyed."
+    },
+    {
+      "role": 0,
+      "start": 133.32,
+      "end": 136.24,
+      "text": "Enter Hermia and Demetrius."
+    },
+    {
+      "role": 1,
+      "start": 136.24,
+      "end": 139.17,
+      "text": "Stand close: this is the same Athenian."
+    },
+    {
+      "role": 2,
+      "start": 139.17,
+      "end": 141.83,
+      "text": "This is the woman, but not this the man."
+    },
+    {
+      "role": 3,
+      "start": 141.83,
+      "end": 149.36,
+      "text": "O, why rebuke you him that loves you so? Lay breath so bitter on your bitter foe."
+    },
+    {
+      "role": 4,
+      "start": 149.36,
+      "end": 167.8,
+      "text": "Now I but chide; but I should use thee worse, For thou, I fear, hast given me cause to curse, If thou hast slain Lysander in his sleep, Being o'er shoes in blood, plunge in the deep, And kill me too. The sun was not so true unto the day As he to me:"
+    },
+    {
+      "role": 4,
+      "start": 167.8,
+      "end": 188.36,
+      "text": "would he have stolen away From sleeping Hermia? I'll believe as soon This whole earth may be bored and that the moon May through the centre creep and so displease Her brother's noontide with Antipodes. It cannot be but thou hast murder'd him; So should a murderer look, so dead, so grim."
+    },
+    {
+      "role": 3,
+      "start": 188.36,
+      "end": 202.3,
+      "text": "So should the murder'd look, and so should I, Pierced through the heart with your stern cruelty: Yet you, the murderer, look as bright, as clear, As yonder Venus in her glimmering sphere."
+    },
+    {
+      "role": 4,
+      "start": 202.3,
+      "end": 210.07,
+      "text": "What's this to my Lysander? where is he? Ah, good Demetrius, wilt thou give him me?"
+    },
+    {
+      "role": 3,
+      "start": 210.07,
+      "end": 213.22,
+      "text": "I had rather give his carcass to my hounds."
+    },
+    {
+      "role": 4,
+      "start": 213.22,
+      "end": 230.58,
+      "text": "Out, dog! out, cur! thou drivest me past the bounds Of maiden's patience. Hast thou slain him, then? Henceforth be never number'd among men! O, once tell true, tell true, even for my sake!"
+    },
+    {
+      "role": 4,
+      "start": 230.58,
+      "end": 246.58,
+      "text": "Durst thou have look'd upon him being awake, And hast thou kill'd him sleeping? O brave touch! Could not a worm, an adder, do so much? An adder did it; for with doubler tongue Than thine, thou serpent, never adder stung."
+    },
+    {
+      "role": 3,
+      "start": 246.58,
+      "end": 255.92,
+      "text": "You spend your passion on a misprised mood: I am not guilty of Lysander's blood; Nor is he dead, for aught that I can tell."
+    },
+    {
+      "role": 4,
+      "start": 255.92,
+      "end": 259.45,
+      "text": "I pray thee, tell me then that he is well."
+    },
+    {
+      "role": 3,
+      "start": 259.45,
+      "end": 263.14,
+      "text": "An if I could, what should I get therefore?"
+    },
+    {
+      "role": 4,
+      "start": 263.14,
+      "end": 272.25,
+      "text": "A privilege never to see me more. And from thy hated presence part I so: See me no more, whether he be dead or no."
+    },
+    {
+      "role": 0,
+      "start": 272.25,
+      "end": 273.24,
+      "text": "Exit."
+    },
+    {
+      "role": 3,
+      "start": 273.24,
+      "end": 295.58,
+      "text": "There is no following her in this fierce vein: Here therefore for a while I will remain. So sorrow's heaviness doth heavier grow For debt that bankrupt sleep doth sorrow owe: Which now in some slight measure it will pay, If for his tender here I make some stay."
+    },
+    {
+      "role": 0,
+      "start": 295.58,
+      "end": 297.16,
+      "text": "Lies down and sleeps."
+    },
+    {
+      "role": 1,
+      "start": 297.16,
+      "end": 309.58,
+      "text": "What hast thou done? thou hast mistaken quite And laid the love-juice on some true-love's sight: Of thy misprision must perforce ensue Some true love turn'd and not a false turn'd true."
+    },
+    {
+      "role": 2,
+      "start": 309.58,
+      "end": 317.49,
+      "text": "Then fate o'er-rules, that, one man holding troth, A million fail, confounding oath on oath."
+    },
+    {
+      "role": 1,
+      "start": 317.49,
+      "end": 335.15,
+      "text": "About the wood go swifter than the wind, And Helena of Athens look thou find: All fancy-sick she is and pale of cheer, With sighs of love, that costs the fresh blood dear: By some illusion see thou bring her here: I'll charm his eyes against she do appear."
+    },
+    {
+      "role": 2,
+      "start": 335.15,
+      "end": 340.92,
+      "text": "I go, I go; look how I go, Swifter than arrow from the Tartar's bow."
+    },
+    {
+      "role": 0,
+      "start": 340.92,
+      "end": 342.13,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 342.13,
+      "end": 358.7,
+      "text": "Flower of this purple dye, Hit with Cupid's archery, Sink in apple of his eye. When his love he doth espy, Let her shine as gloriously As the Venus of the sky. When thou wakest, if she be by, Beg of her for remedy."
+    },
+    {
+      "role": 0,
+      "start": 358.7,
+      "end": 360.64,
+      "text": "Re-enter Puck."
+    },
+    {
+      "role": 2,
+      "start": 360.64,
+      "end": 373.44,
+      "text": "Captain of our fairy band, Helena is here at hand; And the youth, mistook by me, Pleading for a lover's fee. Shall we their fond pageant see? Lord, what fools these mortals be!"
+    },
+    {
+      "role": 1,
+      "start": 373.44,
+      "end": 377.96,
+      "text": "Stand aside: the noise they make Will cause Demetrius to awake."
+    },
+    {
+      "role": 2,
+      "start": 377.96,
+      "end": 388.07,
+      "text": "Then will two at once woo one; That must needs be sport alone; And those things do best please me That befal preposterously."
+    },
+    {
+      "role": 0,
+      "start": 388.07,
+      "end": 390.94,
+      "text": "Enter Lysander and Helena."
+    },
+    {
+      "role": 5,
+      "start": 390.94,
+      "end": 413.62,
+      "text": "Why should you think that I should woo in scorn? Scorn and derision never come in tears: Look, when I vow, I weep; and vows so born, In their nativity all truth appears. How can these things in me seem scorn to you, Bearing the badge of faith, to prove them true?"
+    },
+    {
+      "role": 6,
+      "start": 413.62,
+      "end": 435.48,
+      "text": "You do advance your cunning more and more. When truth kills truth, O devilish-holy fray! These vows are Hermia's: will you give her o'er? Weigh oath with oath, and you will nothing weigh: Your vows to her and me, put in two scales, Will even weigh, and both as light as tales."
+    },
+    {
+      "role": 5,
+      "start": 435.48,
+      "end": 439.02,
+      "text": "I had no judgment when to her I swore."
+    },
+    {
+      "role": 6,
+      "start": 439.02,
+      "end": 442.84,
+      "text": "Nor none, in my mind, now you give her o'er."
+    },
+    {
+      "role": 5,
+      "start": 442.84,
+      "end": 447.57,
+      "text": "Demetrius loves her, and he loves not you."
+    },
+    {
+      "role": 0,
+      "start": 447.57,
+      "end": 449.69,
+      "text": "Awaking."
+    },
+    {
+      "role": 3,
+      "start": 449.69,
+      "end": 467.46,
+      "text": "O Helena, goddess, nymph, perfect, divine! To what, my love, shall I compare thine eyne? Crystal is muddy. O, how ripe in show Thy lips, those kissing cherries, tempting grow!"
+    },
+    {
+      "role": 3,
+      "start": 467.46,
+      "end": 485.29,
+      "text": "That pure congealed white, high Taurus snow, Fann'd with the eastern wind, turns to a crow When thou hold'st up thy hand: O, let me kiss This princess of pure white, this seal of bliss!"
+    },
+    {
+      "role": 6,
+      "start": 485.29,
+      "end": 503.72,
+      "text": "O spite! O hell! I see you all are bent To set against me for your merriment: If you we re civil and knew courtesy, You would not do me thus much injury. Can you not hate me, as I know you do, But you must join in souls to mock me too?"
+    },
+    {
+      "role": 6,
+      "start": 503.72,
+      "end": 515.91,
+      "text": "If you were men, as men you are in show, You would not use a gentle lady so; To vow, and swear, and superpraise my parts, When I am sure you hate me with your hearts."
+    },
+    {
+      "role": 6,
+      "start": 515.91,
+      "end": 538.4,
+      "text": "You both are rivals, and love Hermia; And now both rivals, to mock Helena: A trim exploit, a manly enterprise, To conjure tears up in a poor maid's eyes With your derision! none of noble sort Would so offend a virgin, and extort A poor soul's patience, all to make you sport."
+    },
+    {
+      "role": 5,
+      "start": 538.4,
+      "end": 561.72,
+      "text": "You are unkind, Demetrius; be not so; For you love Hermia; this you know I know: And here, with all good will, with all my heart, In Hermia's love I yield you up my part; And yours of Helena to me bequeath, Whom I do love and will do till my death."
+    },
+    {
+      "role": 6,
+      "start": 561.72,
+      "end": 564.92,
+      "text": "Never did mockers waste more idle breath."
+    },
+    {
+      "role": 3,
+      "start": 564.92,
+      "end": 580.94,
+      "text": "Lysander, keep thy Hermia; I will none: If e'er I loved her, all that love is gone. My heart to her but as guest-wise sojourn'd, And now to Helen is it home return'd, There to remain."
+    },
+    {
+      "role": 5,
+      "start": 580.94,
+      "end": 583.56,
+      "text": "Helen, it is not so."
+    },
+    {
+      "role": 3,
+      "start": 583.56,
+      "end": 595.25,
+      "text": "Disparage not the faith thou dost not know, Lest, to thy peril, thou aby it dear. Look, where thy love comes; yonder is thy dear."
+    },
+    {
+      "role": 0,
+      "start": 595.25,
+      "end": 596.76,
+      "text": "Re-enter Hermia."
+    },
+    {
+      "role": 4,
+      "start": 596.76,
+      "end": 618.39,
+      "text": "Dark night, that from the eye his function takes, The ear more quick of apprehension makes; Wherein it doth impair the seeing sense, It pays the hearing double recompense. Thou art not by mine eye, Lysander, found; Mine ear, I thank it, brought me to thy sound But why unkindly didst thou leave me so?"
+    },
+    {
+      "role": 5,
+      "start": 618.39,
+      "end": 622.63,
+      "text": "Why should he stay, whom love doth press to go?"
+    },
+    {
+      "role": 4,
+      "start": 622.63,
+      "end": 625.85,
+      "text": "What love could press Lysander from my side?"
+    },
+    {
+      "role": 5,
+      "start": 625.85,
+      "end": 646.65,
+      "text": "Lysander's love, that would not let him bide, Fair Helena, who more engilds the night Than all you fiery oes and eyes of light. Why seek'st thou me? could not this make thee know, The hate I bear thee made me leave thee so?"
+    },
+    {
+      "role": 4,
+      "start": 646.65,
+      "end": 650.37,
+      "text": "You speak not as you think: it cannot be."
+    },
+    {
+      "role": 6,
+      "start": 650.37,
+      "end": 669.96,
+      "text": "Lo, she is one of this confederacy! Now I perceive they have conjoin'd all three To fashion this false sport, in spite of me. Injurious Hermia! most ungrateful maid! Have you conspired, have you with these contrived To bait me with this foul derision?"
+    },
+    {
+      "role": 6,
+      "start": 669.96,
+      "end": 686.4,
+      "text": "Is all the counsel that we two have shared, The sisters' vows, the hours that we have spent, When we have chid the hasty-footed time For parting us,--O, is it all forgot? All school-days' friendship, childhood innocence?"
+    },
+    {
+      "role": 6,
+      "start": 686.4,
+      "end": 705.97,
+      "text": "We, Hermia, like two artificial gods, Have with our needles created both one flower, Both on one sampler, sitting on one cushion, Both warbling of one song, both in one key, As if our hands, our sides, voices and minds, Had been incorporate."
+    },
+    {
+      "role": 6,
+      "start": 705.97,
+      "end": 728.16,
+      "text": "So we grow together, Like to a double cherry, seeming parted, But yet an union in partition; Two lovely berries moulded on one stem; So, with two seeming bodies, but one heart; Two of the first, like coats in heraldry, Due but to one and crowned with one crest."
+    },
+    {
+      "role": 6,
+      "start": 728.16,
+      "end": 743.81,
+      "text": "And will you rent our ancient love asunder, To join with men in scorning your poor friend? It is not friendly, 'tis not maidenly: Our sex, as well as I, may chide you for it, Though I alone do feel the injury."
+    },
+    {
+      "role": 4,
+      "start": 743.81,
+      "end": 751.44,
+      "text": "I am amazed at your passionate words. I scorn you not: it seems that you scorn me."
+    },
+    {
+      "role": 6,
+      "start": 751.44,
+      "end": 771.51,
+      "text": "Have you not set Lysander, as in scorn, To follow me and praise my eyes and face? And made your other love, Demetrius, Who even but now did spurn me with his foot, To call me goddess, nymph, divine and rare, Precious, celestial? Wherefore speaks he this To her he hates?"
+    },
+    {
+      "role": 6,
+      "start": 771.51,
+      "end": 795.0,
+      "text": "and wherefore doth Lysander Deny your love, so rich within his soul, And tender me, forsooth, affection, But by your setting on, by your consent? What thought I be not so in grace as you, So hung upon with love, so fortunate, But miserable most, to love unloved? This you should pity rather than despise."
+    },
+    {
+      "role": 4,
+      "start": 795.0,
+      "end": 797.96,
+      "text": "I understand not what you mean by this."
+    },
+    {
+      "role": 6,
+      "start": 797.96,
+      "end": 811.44,
+      "text": "Ay, do, persever, counterfeit sad looks, Make mouths upon me when I turn my back; Wink each at other; hold the sweet jest up: This sport, well carried, shall be chronicled."
+    },
+    {
+      "role": 6,
+      "start": 811.44,
+      "end": 823.25,
+      "text": "If you have any pity, grace, or manners, You would not make me such an argument. But fare ye well: 'tis partly my own fault; Which death or absence soon shall remedy."
+    },
+    {
+      "role": 5,
+      "start": 823.25,
+      "end": 832.87,
+      "text": "Stay, gentle Helena; hear my excuse: My love, my life my soul, fair Helena!"
+    },
+    {
+      "role": 6,
+      "start": 832.87,
+      "end": 834.32,
+      "text": "O excellent!"
+    },
+    {
+      "role": 4,
+      "start": 834.32,
+      "end": 836.52,
+      "text": "Sweet, do not scorn her so."
+    },
+    {
+      "role": 3,
+      "start": 836.52,
+      "end": 839.98,
+      "text": "If she cannot entreat, I can compel."
+    },
+    {
+      "role": 5,
+      "start": 839.98,
+      "end": 857.94,
+      "text": "Thou canst compel no more than she entreat: Thy threats have no more strength than her weak prayers. Helen, I love thee; by my life, I do: I swear by that which I will lose for thee, To prove him false that says I love thee not."
+    },
+    {
+      "role": 3,
+      "start": 857.94,
+      "end": 861.37,
+      "text": "I say I love thee more than he can do."
+    },
+    {
+      "role": 5,
+      "start": 861.37,
+      "end": 866.38,
+      "text": "If thou say so, withdraw, and prove it too."
+    },
+    {
+      "role": 3,
+      "start": 866.38,
+      "end": 868.08,
+      "text": "Quick, come!"
+    },
+    {
+      "role": 4,
+      "start": 868.08,
+      "end": 870.99,
+      "text": "Lysander, whereto tends all this?"
+    },
+    {
+      "role": 5,
+      "start": 870.99,
+      "end": 873.52,
+      "text": "Away, you Ethiope!"
+    },
+    {
+      "role": 3,
+      "start": 873.52,
+      "end": 884.02,
+      "text": "No, no; he'll … Seem to break loose; take on as you would follow, But yet come not: you are a tame man, go!"
+    },
+    {
+      "role": 5,
+      "start": 884.02,
+      "end": 894.03,
+      "text": "Hang off, thou cat, thou burr! vile thing, let loose, Or I will shake thee from me like a serpent!"
+    },
+    {
+      "role": 4,
+      "start": 894.03,
+      "end": 898.76,
+      "text": "Why are you grown so rude? what change is this? Sweet love,--"
+    },
+    {
+      "role": 5,
+      "start": 898.76,
+      "end": 908.23,
+      "text": "Thy love! out, tawny Tartar, out! Out, loathed medicine! hated potion, hence!"
+    },
+    {
+      "role": 4,
+      "start": 908.23,
+      "end": 909.67,
+      "text": "Do you not jest?"
+    },
+    {
+      "role": 6,
+      "start": 909.67,
+      "end": 912.74,
+      "text": "Yes, sooth; and so do you."
+    },
+    {
+      "role": 5,
+      "start": 912.74,
+      "end": 916.72,
+      "text": "Demetrius, I will keep my word with thee."
+    },
+    {
+      "role": 3,
+      "start": 916.72,
+      "end": 924.59,
+      "text": "I would I had your bond, for I perceive A weak bond holds you: I'll not trust your word."
+    },
+    {
+      "role": 5,
+      "start": 924.59,
+      "end": 932.75,
+      "text": "What, should I hurt her, strike her, kill her dead? Although I hate her, I'll not harm her so."
+    },
+    {
+      "role": 4,
+      "start": 932.75,
+      "end": 951.04,
+      "text": "What, can you do me greater harm than hate? Hate me! wherefore? O me! what news, my love! Am not I Hermia? are not you Lysander?"
+    },
+    {
+      "role": 4,
+      "start": 951.04,
+      "end": 970.4,
+      "text": "I am as fair now as I was erewhile. Since night you loved me; yet since night you left me: Why, then you left me--O, the gods forbid!-- In earnest, shall I say?"
+    },
+    {
+      "role": 5,
+      "start": 970.4,
+      "end": 987.38,
+      "text": "Ay, by my life; And never did desire to see thee more. Therefore be out of hope, of question, of doubt; Be certain, nothing truer; 'tis no jest That I do hate thee and love Helena."
+    },
+    {
+      "role": 4,
+      "start": 987.38,
+      "end": 1000.5,
+      "text": "O me! you juggler! you canker-blossom! You thief of love! what, have you come by night And stolen my love's heart from him?"
+    },
+    {
+      "role": 6,
+      "start": 1000.5,
+      "end": 1013.79,
+      "text": "Fine, i'faith! Have you no modesty, no maiden shame, No touch of bashfulness? What, will you tear Impatient answers from my gentle tongue? Fie, fie! you counterfeit, you puppet, you!"
+    },
+    {
+      "role": 4,
+      "start": 1013.79,
+      "end": 1036.2,
+      "text": "Puppet? why so? ay, that way goes the game. Now I perceive that she hath made compare Between our statures; she hath urged her height; And with her personage, her tall personage, Her height, forsooth, she hath prevail'd with him."
+    },
+    {
+      "role": 4,
+      "start": 1036.2,
+      "end": 1056.1,
+      "text": "And are you grown so high in his esteem; Because I am so dwarfish and so low? How low am I, thou painted maypole? speak; How low am I? I am not yet so low But that my nails can reach unto thine eyes."
+    },
+    {
+      "role": 6,
+      "start": 1056.1,
+      "end": 1076.34,
+      "text": "I pray you, though you mock me, gentlemen, Let her not hurt me: I was never curst; I have no gift at all in shrewishness; I am a right maid for my cowardice: Let her not strike me. You perhaps may think, Because she is something lower than myself, That I can match her."
+    },
+    {
+      "role": 4,
+      "start": 1076.34,
+      "end": 1078.88,
+      "text": "Lower! hark, again."
+    },
+    {
+      "role": 6,
+      "start": 1078.88,
+      "end": 1096.89,
+      "text": "Good Hermia, do not be so bitter with me. I evermore did love you, Hermia, Did ever keep your counsels, never wrong'd you; Save that, in love unto Demetrius, I told him of your stealth unto this wood. He follow'd you; for love I follow'd him;"
+    },
+    {
+      "role": 6,
+      "start": 1096.89,
+      "end": 1116.28,
+      "text": "But he hath chid me hence and threaten'd me To strike me, spurn me, nay, to kill me too: And now, so you will let me quiet go, To Athens will I bear my folly back And follow you no further: let me go: You see how simple and how fond I am."
+    },
+    {
+      "role": 4,
+      "start": 1116.28,
+      "end": 1119.12,
+      "text": "Why, get you gone: who is't that hinders you?"
+    },
+    {
+      "role": 6,
+      "start": 1119.12,
+      "end": 1121.86,
+      "text": "A foolish heart, that I leave here behind."
+    },
+    {
+      "role": 4,
+      "start": 1121.86,
+      "end": 1123.86,
+      "text": "What, with Lysander?"
+    },
+    {
+      "role": 6,
+      "start": 1123.86,
+      "end": 1125.21,
+      "text": "With Demetrius."
+    },
+    {
+      "role": 5,
+      "start": 1125.21,
+      "end": 1129.3,
+      "text": "Be not afraid; she shall not harm thee, Helena."
+    },
+    {
+      "role": 3,
+      "start": 1129.3,
+      "end": 1133.39,
+      "text": "No, sir, she shall not, though you take her part."
+    },
+    {
+      "role": 6,
+      "start": 1133.39,
+      "end": 1142.26,
+      "text": "O, when she's angry, she is keen and shrewd! She was a vixen when she went to school; And though she be but little, she is fierce."
+    },
+    {
+      "role": 4,
+      "start": 1142.26,
+      "end": 1149.51,
+      "text": "'Little' again! nothing but 'low' and 'little'! Why will you suffer her to flout me thus? Let me come to her."
+    },
+    {
+      "role": 5,
+      "start": 1149.51,
+      "end": 1158.86,
+      "text": "Get you gone, you dwarf; You minimus, of hindering knot-grass made; You bead, you acorn."
+    },
+    {
+      "role": 3,
+      "start": 1158.86,
+      "end": 1175.4,
+      "text": "You are too officious In her behalf that scorns your services. Let her alone: speak not of Helena; Take not her part; for, if thou dost intend Never so little show of love to her, Thou shalt aby it."
+    },
+    {
+      "role": 5,
+      "start": 1175.4,
+      "end": 1185.94,
+      "text": "Now she holds me not; Now follow, if thou darest, to try whose right, Of thine or mine, is most in Helena."
+    },
+    {
+      "role": 3,
+      "start": 1185.94,
+      "end": 1189.73,
+      "text": "Follow! nay, I'll go with thee, cheek by jole."
+    },
+    {
+      "role": 0,
+      "start": 1189.73,
+      "end": 1192.91,
+      "text": "Exeunt Lysander and Demetrius."
+    },
+    {
+      "role": 4,
+      "start": 1192.91,
+      "end": 1201.58,
+      "text": "You, mistress, all this coil is 'long of you: Nay, go not back."
+    },
+    {
+      "role": 6,
+      "start": 1201.58,
+      "end": 1211.68,
+      "text": "I will not trust you, I, Nor longer stay in your curst company. Your hands than mine are quicker for a fray, My legs are longer though, to run away."
+    },
+    {
+      "role": 0,
+      "start": 1211.68,
+      "end": 1212.83,
+      "text": "Exit."
+    },
+    {
+      "role": 4,
+      "start": 1212.83,
+      "end": 1215.61,
+      "text": "I am amazed, and know not what to say."
+    },
+    {
+      "role": 0,
+      "start": 1215.61,
+      "end": 1218.06,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 1218.06,
+      "end": 1224.26,
+      "text": "This is thy negligence: still thou mistakest, Or else committ'st thy knaveries wilfully."
+    },
+    {
+      "role": 2,
+      "start": 1224.26,
+      "end": 1232.62,
+      "text": "Believe me, king of shadows, I mistook. Did not you tell me I should know the man By the Athenian garment be had on?"
+    },
+    {
+      "role": 2,
+      "start": 1232.62,
+      "end": 1246.03,
+      "text": "And so far blameless proves my enterprise, That I have 'nointed an Athenian's eyes; And so far am I glad it so did sort As this their jangling I esteem a sport."
+    },
+    {
+      "role": 1,
+      "start": 1246.03,
+      "end": 1261.58,
+      "text": "Thou see'st these lovers seek a place to fight: Hie therefore, Robin, overcast the night; The starry welkin cover thou anon With drooping fog as black as Acheron, And lead these testy rivals so astray As one come not within another's way."
+    },
+    {
+      "role": 1,
+      "start": 1261.58,
+      "end": 1281.79,
+      "text": "Like to Lysander sometime frame thy tongue, Then stir Demetrius up with bitter wrong; And sometime rail thou like Demetrius; And from each other look thou lead them thus, Till o'er their brows death-counterfeiting sleep With leaden legs and batty wings doth creep: Then crush this herb into Lysander's eye;"
+    },
+    {
+      "role": 1,
+      "start": 1281.79,
+      "end": 1301.22,
+      "text": "Whose liquor hath this virtuous property, To take from thence all error with his might, And make his eyeballs roll with wonted sight. When they next wake, all this derision Shall seem a dream and fruitless vision, And back to Athens shall the lovers wend, With league whose date till death shall never end."
+    },
+    {
+      "role": 1,
+      "start": 1301.22,
+      "end": 1313.66,
+      "text": "Whiles I in this affair do thee employ, I'll to my queen and beg her Indian boy; And then I will her charmed eye release From monster's view, and all things shall be peace."
+    },
+    {
+      "role": 2,
+      "start": 1313.66,
+      "end": 1328.66,
+      "text": "My fairy lord, this must be done with haste, For night's swift dragons cut the clouds full fast, And yonder shines Aurora's harbinger; At whose approach, ghosts, wandering here and there, Troop home to churchyards:"
+    },
+    {
+      "role": 2,
+      "start": 1328.66,
+      "end": 1348.14,
+      "text": "damned spirits all, That in crossways and floods have burial, Already to their wormy beds are gone; For fear lest day should look their shames upon, They willfully themselves exile from light And must for aye consort with black-brow'd night."
+    },
+    {
+      "role": 1,
+      "start": 1348.14,
+      "end": 1367.15,
+      "text": "But we are spirits of another sort: I with the morning's love have oft made sport, And, like a forester, the groves may tread, Even till the eastern gate, all fiery-red, Opening on Neptune with fair blessed beams, Turns into yellow gold his salt green streams."
+    },
+    {
+      "role": 1,
+      "start": 1367.15,
+      "end": 1373.51,
+      "text": "But, notwithstanding, haste; make no delay: We may effect this business yet ere day."
+    },
+    {
+      "role": 0,
+      "start": 1373.51,
+      "end": 1375.52,
+      "text": "Exit."
+    },
+    {
+      "role": 2,
+      "start": 1375.52,
+      "end": 1391.96,
+      "text": "Up and down, up and down, I will lead them up and down: I am fear'd in field and town: Goblin, lead them up and down. Here comes one."
+    },
+    {
+      "role": 0,
+      "start": 1391.96,
+      "end": 1393.84,
+      "text": "Re-enter Lysander."
+    },
+    {
+      "role": 5,
+      "start": 1393.84,
+      "end": 1400.18,
+      "text": "Where art thou, proud Demetrius? speak thou now."
+    },
+    {
+      "role": 2,
+      "start": 1400.18,
+      "end": 1405.96,
+      "text": "Here, villain; drawn and ready. Where art thou?"
+    },
+    {
+      "role": 5,
+      "start": 1405.96,
+      "end": 1408.65,
+      "text": "I will be with thee straight."
+    },
+    {
+      "role": 2,
+      "start": 1408.65,
+      "end": 1412.72,
+      "text": "Follow me, then, To plainer ground."
+    },
+    {
+      "role": 0,
+      "start": 1412.72,
+      "end": 1418.71,
+      "text": "Exit Lysander, as following the voice. Re-enter Demetrius."
+    },
+    {
+      "role": 3,
+      "start": 1418.71,
+      "end": 1431.3,
+      "text": "Lysander! speak again: Thou runaway, thou coward, art thou fled? Speak! In some bush? Where dost thou hide thy head?"
+    },
+    {
+      "role": 2,
+      "start": 1431.3,
+      "end": 1446.68,
+      "text": "Thou coward, art thou bragging to the stars, Telling the bushes that thou look'st for wars, And wilt not come? Come, recreant; come, thou child; I'll whip thee with a rod: he is defiled That draws a sword on thee."
+    },
+    {
+      "role": 3,
+      "start": 1446.68,
+      "end": 1448.96,
+      "text": "Yea, art thou there?"
+    },
+    {
+      "role": 2,
+      "start": 1448.96,
+      "end": 1452.94,
+      "text": "Follow my voice: we'll try no manhood here."
+    },
+    {
+      "role": 0,
+      "start": 1452.94,
+      "end": 1457.3,
+      "text": "Exeunt. Re-enter Lysander."
+    },
+    {
+      "role": 5,
+      "start": 1457.3,
+      "end": 1474.92,
+      "text": "He goes before me and still dares me on: When I come where he calls, then he is gone. The villain is much lighter-heel'd than I: I follow'd fast, but faster he did fly; That fallen am I in dark uneven way, And here will rest me."
+    },
+    {
+      "role": 0,
+      "start": 1474.92,
+      "end": 1476.08,
+      "text": "Lies down."
+    },
+    {
+      "role": 5,
+      "start": 1476.08,
+      "end": 1488.85,
+      "text": "Come, thou gentle day! For if but once thou show me thy grey light, I'll find Demetrius and revenge this spite."
+    },
+    {
+      "role": 0,
+      "start": 1488.85,
+      "end": 1494.18,
+      "text": "Sleeps. Re-enter Puck and Demetrius."
+    },
+    {
+      "role": 2,
+      "start": 1494.18,
+      "end": 1499.2,
+      "text": "Ho, ho, ho! Coward, why comest thou not?"
+    },
+    {
+      "role": 3,
+      "start": 1499.2,
+      "end": 1511.9,
+      "text": "Abide me, if thou darest; for well I wot Thou runn'st before me, shifting every place, And darest not stand, nor look me in the face. Where art thou now?"
+    },
+    {
+      "role": 2,
+      "start": 1511.9,
+      "end": 1514.66,
+      "text": "Come hither: I am here."
+    },
+    {
+      "role": 3,
+      "start": 1514.66,
+      "end": 1534.91,
+      "text": "Nay, then, thou mock'st me. Thou shalt buy this dear, If ever I thy face by daylight see: Now, go thy way. Faintness constraineth me To measure out my length on this cold bed. By day's approach look to be visited."
+    },
+    {
+      "role": 0,
+      "start": 1534.91,
+      "end": 1538.96,
+      "text": "Lies down and sleeps. Re-enter Helena."
+    },
+    {
+      "role": 6,
+      "start": 1538.96,
+      "end": 1560.56,
+      "text": "O weary night, O long and tedious night, Abate thy hour! Shine comforts from the east, That I may back to Athens by daylight, From these that my poor company detest: And sleep, that sometimes shuts up sorrow's eye, Steal me awhile from mine own company."
+    },
+    {
+      "role": 0,
+      "start": 1560.56,
+      "end": 1561.84,
+      "text": "Lies down and sleeps."
+    },
+    {
+      "role": 2,
+      "start": 1561.84,
+      "end": 1576.72,
+      "text": "Yet but three? Come one more; Two of both kinds make up four. Here she comes, curst and sad: Cupid is a knavish lad, Thus to make poor females mad."
+    },
+    {
+      "role": 0,
+      "start": 1576.72,
+      "end": 1578.28,
+      "text": "Re-enter Hermia."
+    },
+    {
+      "role": 4,
+      "start": 1578.28,
+      "end": 1603.73,
+      "text": "Never so weary, never so in woe, Bedabbled with the dew and torn with briers, I can no further crawl, no further go; My legs can keep no pace with my desires. Here will I rest me till the break of day. Heavens shield Lysander, if they mean a fray!"
+    },
+    {
+      "role": 0,
+      "start": 1603.73,
+      "end": 1605.13,
+      "text": "Lies down and sleeps."
+    },
+    {
+      "role": 2,
+      "start": 1605.13,
+      "end": 1612.89,
+      "text": "On the ground Sleep sound: I'll apply To your eye, Gentle lover, remedy."
+    },
+    {
+      "role": 0,
+      "start": 1612.89,
+      "end": 1616.08,
+      "text": "Squeezing the juice on Lysander's eyes."
+    },
+    {
+      "role": 2,
+      "start": 1616.08,
+      "end": 1642.8,
+      "text": "When thou wakest, Thou takest True delight In the sight Of thy former lady's eye: And the country proverb known, That every man should take his own, In your waking shall be shown: Jack shall have Jill; Nought shall go ill; The man shall have his mare again, and all shall be well."
+    },
+    {
+      "role": 0,
+      "start": 1642.8,
+      "end": 1645.16,
+      "text": "Exit."
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "dream-4-1",
+  "title": "Waking in the Wood",
+  "play": "A Midsummer Night’s Dream",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene I",
+  "roles": [
+    "Narrator",
+    "Titania",
+    "Bottom",
+    "Peaseblossom",
+    "Cobweb",
+    "Mustardseed",
+    "Oberon",
+    "Puck",
+    "Theseus",
+    "Hippolyta",
+    "Egeus",
+    "Lysander",
+    "Demetrius",
+    "Hermia",
+    "Helena"
+  ],
+  "readers": [
+    "Ernst Pattynama",
+    "Elizabeth Klett",
+    "Bob Gonzalez",
+    "Lucy Perry",
+    "Nolan Fount",
+    "Laurie Anne Walden",
+    "Algy Pug",
+    "Amy Gramour",
+    "Algy Pug",
+    "Elizabeth Klett",
+    "Bruce Pirie",
+    "Dan Raynham",
+    "Bear Schacht",
+    "Elizabeth Barr",
+    "Kristingj"
+  ],
+  "sourceURL": "https://archive.org/download/midsummernightsdream_1201_librivox/midsummernightsdream_4_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:21.70–00:03:28.71, 00:03:30.94–00:03:32.72, 00:03:28.71–00:03:30.94, 00:03:32.72–00:04:45.03, 00:04:47.40–00:09:07.85, 00:09:11.02–00:14:08.36",
+  "textURL": "https://shakespeare.mit.edu/midsummer/full.html",
+  "duration": 821.12,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 13.97,
+      "text": "The same. Lysander, Demetrius, Helena, and Hermia lying asleep. Enter Titania and Bottom; Peaseblossom, Cobweb, Moth, Mustardseed, and other Fairies attending; Oberon behind unseen."
+    },
+    {
+      "role": 1,
+      "start": 13.97,
+      "end": 32.82,
+      "text": "Come, sit thee down upon this flowery bed, While I thy amiable cheeks do coy, And stick musk-roses in thy sleek smooth head, And kiss thy fair large ears, my gentle joy."
+    },
+    {
+      "role": 2,
+      "start": 32.82,
+      "end": 35.26,
+      "text": "Where's Peaseblossom?"
+    },
+    {
+      "role": 3,
+      "start": 35.26,
+      "end": 36.53,
+      "text": "Ready."
+    },
+    {
+      "role": 2,
+      "start": 36.53,
+      "end": 42.77,
+      "text": "Scratch my head Peaseblossom. Where's Mounsieur Cobweb?"
+    },
+    {
+      "role": 4,
+      "start": 42.77,
+      "end": 43.86,
+      "text": "Ready."
+    },
+    {
+      "role": 2,
+      "start": 43.86,
+      "end": 60.72,
+      "text": "Mounsieur Cobweb, good mounsieur, get you your weapons in your hand, and kill me a red-hipped humble-bee on the top of a thistle; and, good mounsieur, bring me the honey-bag."
+    },
+    {
+      "role": 2,
+      "start": 60.72,
+      "end": 76.72,
+      "text": "Do not fret yourself too much in the action, mounsieur; and, good mounsieur, have a care the honey-bag break not; I would be loath to have you overflown with a honey-bag, signior. Where's Mounsieur Mustardseed?"
+    },
+    {
+      "role": 5,
+      "start": 76.72,
+      "end": 77.8,
+      "text": "Ready."
+    },
+    {
+      "role": 2,
+      "start": 77.8,
+      "end": 84.92,
+      "text": "Give me your neaf, Mounsieur Mustardseed. Pray you, leave your courtesy, good mounsieur."
+    },
+    {
+      "role": 5,
+      "start": 84.92,
+      "end": 86.5,
+      "text": "What's your Will?"
+    },
+    {
+      "role": 2,
+      "start": 86.5,
+      "end": 106.48,
+      "text": "Nothing, good mounsieur, but to help Cavalery Cobweb to scratch. I must to the barber's, monsieur; for methinks I am marvellous hairy about the face; and I am such a tender ass, if my hair do but tickle me, I must scratch."
+    },
+    {
+      "role": 1,
+      "start": 106.48,
+      "end": 110.06,
+      "text": "What, wilt thou hear some music, my sweet love?"
+    },
+    {
+      "role": 2,
+      "start": 110.06,
+      "end": 115.82,
+      "text": "I have a reasonable good ear in music. Let's have the tongs and the bones."
+    },
+    {
+      "role": 1,
+      "start": 115.82,
+      "end": 119.95,
+      "text": "Or say, sweet love, what thou desirest to eat."
+    },
+    {
+      "role": 2,
+      "start": 119.95,
+      "end": 134.04,
+      "text": "Truly, a peck of provender: I could munch your good dry oats. Methinks I have a great desire to a bottle of hay: good hay, sweet hay, hath no fellow."
+    },
+    {
+      "role": 1,
+      "start": 134.04,
+      "end": 140.37,
+      "text": "I have a venturous fairy that shall seek The squirrel's hoard, and fetch thee new nuts."
+    },
+    {
+      "role": 2,
+      "start": 140.37,
+      "end": 154.53,
+      "text": "I had rather have a handful or two of dried peas. But, I pray you, let none of your people stir me: I have an exposition of sleep come upon me."
+    },
+    {
+      "role": 1,
+      "start": 154.53,
+      "end": 164.43,
+      "text": "Sleep thou, and I will wind thee in my arms. Fairies, begone, and be all ways away."
+    },
+    {
+      "role": 0,
+      "start": 164.43,
+      "end": 164.43,
+      "text": "Exeunt fairies."
+    },
+    {
+      "role": 1,
+      "start": 164.43,
+      "end": 185.57,
+      "text": "So doth the woodbine the sweet honeysuckle Gently entwist; the female ivy so Enrings the barky fingers of the elm. O, how I love thee! how I dote on thee!"
+    },
+    {
+      "role": 0,
+      "start": 185.57,
+      "end": 188.79,
+      "text": "They sleep. Enter Puck."
+    },
+    {
+      "role": 0,
+      "start": 188.79,
+      "end": 191.02,
+      "text": "Advancing."
+    },
+    {
+      "role": 6,
+      "start": 191.02,
+      "end": 206.56,
+      "text": "Welcome, good Robin. See'st thou this sweet sight? Her dotage now I do begin to pity: For, meeting her of late behind the wood, Seeking sweet favours from this hateful fool, I did upbraid her and fall out with her;"
+    },
+    {
+      "role": 6,
+      "start": 206.56,
+      "end": 223.54,
+      "text": "For she his hairy temples then had rounded With a coronet of fresh and fragrant flowers; And that same dew, which sometime on the buds Was wont to swell like round and orient pearls, Stood now within the pretty flowerets' eyes Like tears that did their own disgrace bewail."
+    },
+    {
+      "role": 6,
+      "start": 223.54,
+      "end": 238.68,
+      "text": "When I had at my pleasure taunted her And she in mild terms begg'd my patience, I then did ask of her her changeling child; Which straight she gave me, and her fairy sent To bear him to my bower in fairy land."
+    },
+    {
+      "role": 6,
+      "start": 238.68,
+      "end": 249.86,
+      "text": "And now I have the boy, I will undo This hateful imperfection of her eyes: And, gentle Puck, take this transformed scalp From off the head of this Athenian swain;"
+    },
+    {
+      "role": 6,
+      "start": 249.86,
+      "end": 263.33,
+      "text": "That, he awaking when the other do, May all to Athens back again repair And think no more of this night's accidents But as the fierce vexation of a dream. But first I will release the fairy queen."
+    },
+    {
+      "role": 6,
+      "start": 263.33,
+      "end": 279.03,
+      "text": "Be as thou wast wont to be; See as thou wast wont to see: Dian's bud o'er Cupid's flower Hath such force and blessed power. Now, my Titania; wake you, my sweet queen."
+    },
+    {
+      "role": 1,
+      "start": 279.03,
+      "end": 290.46,
+      "text": "My Oberon! what visions have I seen! Methought I was enamour'd of an ass."
+    },
+    {
+      "role": 6,
+      "start": 290.46,
+      "end": 292.73,
+      "text": "There lies your love."
+    },
+    {
+      "role": 1,
+      "start": 292.73,
+      "end": 300.37,
+      "text": "How came these things to pass? O, how mine eyes do loathe his visage now!"
+    },
+    {
+      "role": 6,
+      "start": 300.37,
+      "end": 312.1,
+      "text": "Silence awhile. Robin, take off this head. Titania, music call; and strike more dead Than common sleep of all these five the sense."
+    },
+    {
+      "role": 1,
+      "start": 312.1,
+      "end": 316.65,
+      "text": "Music, ho! music, such as charmeth sleep!"
+    },
+    {
+      "role": 0,
+      "start": 316.65,
+      "end": 316.65,
+      "text": "Music, still."
+    },
+    {
+      "role": 7,
+      "start": 316.65,
+      "end": 321.05,
+      "text": "Now, when thou wakest, with thine own fool's eyes peep."
+    },
+    {
+      "role": 6,
+      "start": 321.05,
+      "end": 330.85,
+      "text": "Sound, music! Come, my queen, take hands with me, And rock the ground whereon these sleepers be."
+    },
+    {
+      "role": 6,
+      "start": 330.85,
+      "end": 346.76,
+      "text": "Now thou and I are new in amity, And will to-morrow midnight solemnly Dance in Duke Theseus' house triumphantly, And bless it to all fair prosperity: There shall the pairs of faithful lovers be Wedded, with Theseus, all in jollity."
+    },
+    {
+      "role": 7,
+      "start": 346.76,
+      "end": 351.55,
+      "text": "Fairy king, attend, and mark: I do hear the morning lark."
+    },
+    {
+      "role": 6,
+      "start": 351.55,
+      "end": 361.33,
+      "text": "Then, my queen, in silence sad, Trip we after the night's shade: We the globe can compass soon, Swifter than the wandering moon."
+    },
+    {
+      "role": 1,
+      "start": 361.33,
+      "end": 375.1,
+      "text": "Come, my lord, and in our flight Tell me how it came this night That I sleeping here was found With these mortals on the ground."
+    },
+    {
+      "role": 0,
+      "start": 375.1,
+      "end": 383.77,
+      "text": "Exeunt. Horns winded within. Enter Theseus, Hippolyta, Egeus, and train."
+    },
+    {
+      "role": 8,
+      "start": 383.77,
+      "end": 403.17,
+      "text": "Go, one of you, find out the forester; For now our observation is perform'd; And since we have the vaward of the day, My love shall hear the music of my hounds. Uncouple in the western valley; let them go: Dispatch, I say, and find the forester."
+    },
+    {
+      "role": 0,
+      "start": 403.17,
+      "end": 405.59,
+      "text": "Exit an Attendant."
+    },
+    {
+      "role": 8,
+      "start": 405.59,
+      "end": 413.95,
+      "text": "We will, fair queen, up to the mountain's top, And mark the musical confusion Of hounds and echo in conjunction."
+    },
+    {
+      "role": 9,
+      "start": 413.95,
+      "end": 440.27,
+      "text": "I was with Hercules and Cadmus once, When in a wood of Crete they bay'd the bear With hounds of Sparta: never did I hear Such gallant chiding: for, besides the groves, The skies, the fountains, every region near Seem'd all one mutual cry: I never heard So musical a discord, such sweet thunder."
+    },
+    {
+      "role": 8,
+      "start": 440.27,
+      "end": 460.07,
+      "text": "My hounds are bred out of the Spartan kind, So flew'd, so sanded, and their heads are hung With ears that sweep away the morning dew; Crook-knee'd, and dew-lapp'd like Thessalian bulls; Slow in pursuit, but match'd in mouth like bells, Each under each."
+    },
+    {
+      "role": 8,
+      "start": 460.07,
+      "end": 473.12,
+      "text": "A cry more tuneable Was never holla'd to, nor cheer'd with horn, In Crete, in Sparta, nor in Thessaly: Judge when you hear. But, soft! what nymphs are these?"
+    },
+    {
+      "role": 10,
+      "start": 473.12,
+      "end": 486.59,
+      "text": "My lord, this is my daughter here asleep; And this, Lysander; this Demetrius is; This Helena, old Nedar's Helena: I wonder of their being here together."
+    },
+    {
+      "role": 8,
+      "start": 486.59,
+      "end": 500.18,
+      "text": "No doubt they rose up early to observe The rite of May, and hearing our intent, Came here in grace our solemnity. But speak, Egeus; is not this the day That Hermia should give answer of her choice?"
+    },
+    {
+      "role": 10,
+      "start": 500.18,
+      "end": 501.87,
+      "text": "It is, my lord."
+    },
+    {
+      "role": 8,
+      "start": 501.87,
+      "end": 505.13,
+      "text": "Go, bid the huntsmen wake them with their horns."
+    },
+    {
+      "role": 0,
+      "start": 505.13,
+      "end": 513.73,
+      "text": "Horns and shout within. Lysander, Demetrius, Helena, and Hermia wake and start up."
+    },
+    {
+      "role": 8,
+      "start": 513.73,
+      "end": 521.14,
+      "text": "Good morrow, friends. Saint Valentine is past: Begin these wood-birds but to couple now?"
+    },
+    {
+      "role": 11,
+      "start": 521.14,
+      "end": 523.78,
+      "text": "Pardon, my lord."
+    },
+    {
+      "role": 8,
+      "start": 523.78,
+      "end": 537.64,
+      "text": "I pray you all, stand up. I know you two are rival enemies: How comes this gentle concord in the world, That hatred is so far from jealousy, To sleep by hate, and fear no enmity?"
+    },
+    {
+      "role": 11,
+      "start": 537.64,
+      "end": 549.72,
+      "text": "My lord, I shall reply amazedly, Half sleep, half waking: but as yet, I swear, I cannot truly say how I came here;"
+    },
+    {
+      "role": 11,
+      "start": 549.72,
+      "end": 567.76,
+      "text": "But, as I think,--for truly would I speak, And now do I bethink me, so it is,-- I came with Hermia hither: our intent Was to be gone from Athens, where we might, Without the peril of the Athenian law."
+    },
+    {
+      "role": 10,
+      "start": 567.76,
+      "end": 586.22,
+      "text": "Enough, enough, my lord; you have enough: I beg the law, the law, upon his head. They would have stolen away; they would, Demetrius, Thereby to have defeated you and me, You of your wife and me of my consent, Of my consent that she should be your wife."
+    },
+    {
+      "role": 12,
+      "start": 586.22,
+      "end": 606.18,
+      "text": "My lord, fair Helen told me of their stealth, Of this their purpose hither to this wood; And I in fury hither follow'd them, Fair Helena in fancy following me. But, my good lord, I wot not by what power,--"
+    },
+    {
+      "role": 12,
+      "start": 606.18,
+      "end": 628.23,
+      "text": "But by some power it is,--my love to Hermia, Melted as the snow, seems to me now As the remembrance of an idle gaud Which in my childhood I did dote upon; And all the faith, the virtue of my heart, The object and the pleasure of mine eye, Is only Helena."
+    },
+    {
+      "role": 12,
+      "start": 628.23,
+      "end": 647.16,
+      "text": "To her, my lord, Was I betroth'd ere I saw Hermia: But, like in sickness, did I loathe this food; But, as in health, come to my natural taste, Now I do wish it, love it, long for it, And will for evermore be true to it."
+    },
+    {
+      "role": 8,
+      "start": 647.16,
+      "end": 661.82,
+      "text": "Fair lovers, you are fortunately met: Of this discourse we more will hear anon. Egeus, I will overbear your will; For in the temple by and by with us These couples shall eternally be knit:"
+    },
+    {
+      "role": 8,
+      "start": 661.82,
+      "end": 676.03,
+      "text": "And, for the morning now is something worn, Our purposed hunting shall be set aside. Away with us to Athens; three and three, We'll hold a feast in great solemnity. Come, Hippolyta."
+    },
+    {
+      "role": 0,
+      "start": 676.03,
+      "end": 680.86,
+      "text": "Exeunt Theseus, Hippolyta, Egeus, and train."
+    },
+    {
+      "role": 12,
+      "start": 680.86,
+      "end": 688.56,
+      "text": "These things seem small and undistinguishable,"
+    },
+    {
+      "role": 13,
+      "start": 688.56,
+      "end": 694.8,
+      "text": "Methinks I see these things with parted eye, When every thing seems double."
+    },
+    {
+      "role": 14,
+      "start": 694.8,
+      "end": 701.16,
+      "text": "So methinks: And I have found Demetrius like a jewel, Mine own, and not mine own."
+    },
+    {
+      "role": 12,
+      "start": 701.16,
+      "end": 709.14,
+      "text": "Are you sure That we are awake? It seems to me That yet we sleep, we dream. Do not you think The duke was here, and bid us follow him?"
+    },
+    {
+      "role": 13,
+      "start": 709.14,
+      "end": 712.44,
+      "text": "Yea; and my father."
+    },
+    {
+      "role": 14,
+      "start": 712.44,
+      "end": 713.84,
+      "text": "And Hippolyta."
+    },
+    {
+      "role": 11,
+      "start": 713.84,
+      "end": 716.73,
+      "text": "And he did bid us follow to the temple."
+    },
+    {
+      "role": 12,
+      "start": 716.73,
+      "end": 724.19,
+      "text": "Why, then, we are awake: let's follow him And by the way let us recount our dreams."
+    },
+    {
+      "role": 0,
+      "start": 724.19,
+      "end": 725.54,
+      "text": "Exeunt."
+    },
+    {
+      "role": 0,
+      "start": 725.54,
+      "end": 731.2,
+      "text": "Awaking."
+    },
+    {
+      "role": 2,
+      "start": 731.2,
+      "end": 756.38,
+      "text": "When my cue comes, call me, and I will answer: my next is, 'Most fair Pyramus.' Heigh-ho! Peter Quince! Flute, the bellows-mender! Snout, the tinker! Starveling! God's my life, stolen hence, and left me asleep!"
+    },
+    {
+      "role": 2,
+      "start": 756.38,
+      "end": 771.68,
+      "text": "I have had a most rare vision. I have had a dream, past the wit of man to say what dream it was: man is but an ass, if he go about to expound this dream."
+    },
+    {
+      "role": 2,
+      "start": 771.68,
+      "end": 785.54,
+      "text": "Methought I was--there is no man can tell what. Methought I was,--and methought I had,--but man is but a patched fool, if he will offer to say what methought I had."
+    },
+    {
+      "role": 2,
+      "start": 785.54,
+      "end": 798.39,
+      "text": "The eye of man hath not heard, the ear of man hath not seen, man's hand is not able to taste, his tongue to conceive, nor his heart to report, what my dream was."
+    },
+    {
+      "role": 2,
+      "start": 798.39,
+      "end": 819.36,
+      "text": "I will get Peter Quince to write a ballad of this dream: it shall be called Bottom's Dream, because it hath no bottom; and I will sing it in the latter end of a play, before the duke: peradventure, to make it the more gracious, I shall sing it at her death."
+    },
+    {
+      "role": 0,
+      "start": 819.36,
+      "end": 821.12,
+      "text": "Exit."
+    }
+  ]
+}
