@@ -82,13 +82,9 @@ private struct TheatreStage: View {
         }
     }
 
-    @ViewBuilder private var artwork: some View {
-        if !finished, let blocking = MerchantBlocking(scene: scene, index: rehearsal.index),
-           let stage = MerchantStage(blocking: blocking, phase: rehearsal.phase, myTurn: rehearsal.myTurn) {
-            stage
-        } else {
-            TheatreArtwork(scene: scene, image: rehearsal.artwork)
-        }
+    private var artwork: some View {
+        TheatreStageCompany(blocking: TheatreStageBlocking(scene: scene, index: rehearsal.index),
+                            phase: rehearsal.phase, learner: rehearsal.myTurn ? rehearsal.part : nil)
     }
 
     private func header(size: CGSize) -> some View {
