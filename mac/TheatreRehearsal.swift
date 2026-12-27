@@ -17,6 +17,7 @@ import Combine
     @Published private(set) var phase: Phase = .idle
     @Published private(set) var betweenCues = false
     @Published private(set) var seconds = 0
+    @Published private(set) var liveTranscript: String?
     @Published private(set) var microphoneProblem: MicrophoneProblem?
     @Published private(set) var message: String?
 
@@ -24,7 +25,8 @@ import Combine
     private var engine: AVAudioEngine?
     private var playbackID: UUID?
     private var player: AVAudioPlayer?
-    private var recorder: AVAudioRecorder?
+    private var recorder: TheatreRecorder?
+    private var speech: TheatreSpeech?
     private var meter: SpeechMeter?
     private var takes: [Int: Data] = [:]
     private var timer: Task<Void, Never>?
@@ -314,6 +316,9 @@ import Combine
         permission = nil
         timer?.cancel()
         timer = nil
+        speech?.cancel()
+        speech = nil
+        if liveTranscript != nil { liveTranscript = nil }
         playbackID = nil
         if betweenCues { betweenCues = false }
         engine?.stop()
@@ -339,6 +344,8 @@ import Combine
             guard !Task.isCancelled, self?.phase == .requesting else { return }
             do {
                 try await MicrophoneProblem.checkInput()
+                guard !Task.isCancelled, self?.phase == .requesting else { return }
+                await TheatreSpeech.requestAccess()
                 guard !Task.isCancelled, let self, self.phase == .requesting else { return }
                 self.permission = nil
                 guard NSApp.isActive else {
@@ -356,50 +363,42 @@ import Combine
     }
 
     private func startRecording(automatic: Bool) throws {
-        let url = FileManager.default.temporaryDirectory.appendingPathComponent("theatre-\(UUID().uuidString).wav")
-        let settings: [String: Any] = [
-            AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: 16000,
-            AVNumberOfChannelsKey: 1, AVLinearPCMBitDepthKey: 16,
-            AVLinearPCMIsFloatKey: false, AVLinearPCMIsBigEndianKey: false
-        ]
-        do {
-            let mic = try AVAudioRecorder(url: url, settings: settings)
-            mic.isMeteringEnabled = automatic
-            guard mic.record(forDuration: Double(Self.limit)) else { throw MicrophoneProblem.failed }
-            recorder = mic
-            meter = automatic ? SpeechMeter() : nil
-            seconds = 0
-            phase = .recording
-            let started = ProcessInfo.processInfo.systemUptime
-            watch { session in
-                guard session.recorder === mic else { return }
-                guard mic.isRecording else {
-                    session.finishRecording(automatic ? .resume : .review)
-                    return
-                }
+        let mic = try TheatreRecorder(limit: Self.limit)
+        recorder = mic
+        meter = automatic ? SpeechMeter() : nil
+        seconds = 0
+        phase = .recording
+        let started = ProcessInfo.processInfo.systemUptime
+        speech = TheatreSpeech { [weak self, weak mic] text in
+            guard let self, let mic, self.recorder === mic else { return }
+            self.liveTranscript = text
+        }
+        if speech != nil { liveTranscript = "" }
+        watch { session in
+            guard session.recorder === mic else { return }
+            while let buffer = mic.nextBlock() {
+                session.speech?.append(buffer)
                 let time = mic.currentTime
-                // A disconnected input can stop delivering frames before the recorder's duration limit.
-                if ProcessInfo.processInfo.systemUptime - started > time + 2 {
-                    session.finishRecording(.discard)
-                    session.microphoneProblem = .unavailable
-                    return
-                }
                 if Int(time) != session.seconds { session.seconds = Int(time) }
-                guard automatic else { return }
-                mic.updateMeters()
-                switch session.meter?.update(mic.averagePower(forChannel: 0), at: time) {
+                switch session.meter?.update(buffer, at: time) {
                 case .finished:
                     session.finishRecording(.resume)
+                    return
                 case .silent:
                     session.finishRecording(.discard)
                     session.message = "No speech detected in \(Self.speechTimeout) seconds. Press Play to retry or choose \(session.hasTake ? "Continue" : "Skip line")."
+                    return
                 case .waiting, nil:
                     break
                 }
             }
-        } catch {
-            try? FileManager.default.removeItem(at: url)
-            throw error
+            if !mic.isRecording {
+                session.finishRecording(automatic ? .resume : .review)
+            } else if ProcessInfo.processInfo.systemUptime - started > mic.currentTime + 2 {
+                // A disconnected input can stop delivering frames while the queue is running.
+                session.finishRecording(.discard)
+                session.microphoneProblem = .unavailable
+            }
         }
     }
 
@@ -413,14 +412,13 @@ import Combine
         recorder = nil
         meter = nil
         stopAudio()
-        defer { try? FileManager.default.removeItem(at: mic.url) }
         guard action != .discard else { return }
         guard usable else {
             if stopped { microphoneProblem = .unavailable }
             return
         }
         // Keep only the most recent usable take for each line, in this scene’s memory.
-        guard let data = try? Data(contentsOf: mic.url), let audio = try? AVAudioPlayer(data: data),
+        guard let data = try? mic.savedTake(), let audio = try? AVAudioPlayer(data: data),
               audio.duration > 0.1 else {
             message = "The microphone didn’t capture a line. Try recording again."
             return
@@ -477,11 +475,16 @@ import Combine
     private var lastVoice: TimeInterval?
     var heardSpeech: Bool { lastVoice != nil }
 
-    mutating func update(_ power: Float, at time: TimeInterval) -> Result {
+    mutating func update(_ buffer: AVAudioPCMBuffer, at time: TimeInterval) -> Result {
         // Ignore the recorder starting up. Use the first few samples to estimate
         // room noise, leaving headroom for someone who starts speaking immediately.
-        guard time >= 0.06 else { return .waiting }
-        let level = max(-70, power)
+        guard time >= 0.06, let samples = buffer.int16ChannelData?[0] else { return .waiting }
+        let count = Int(buffer.frameLength)
+        let energy = UnsafeBufferPointer(start: samples, count: count).reduce(Float.zero) {
+            let sample = Float($1) / 32768
+            return $0 + sample * sample
+        }
+        let level = 10 * log10(max(1e-7, energy / Float(count)))
         if time < 0.2 { noiseFloor = max(noiseFloor, min(-42, level)) }
         let threshold = max(-48, noiseFloor + 9)
 

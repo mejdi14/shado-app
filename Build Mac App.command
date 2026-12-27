@@ -36,6 +36,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <key>NSPrincipalClass</key><string>NSApplication</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>NSMicrophoneUsageDescription</key><string>Shadow Studio records your voice so you can practise phrases. Recordings stay on this Mac.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Shadow Studio recognizes your words on this Mac to highlight your Theatre lines as you speak. You can still record without speech recognition.</string>
 <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
 </dict></plist>
 PLIST
