@@ -35,12 +35,10 @@ struct TheatrePlayPage: View {
                     }
                 }
 
-                HStack(spacing: 18) {
-                    if !narrow {
-                        TheatreArtwork(scene: play.excerpt.scene, image: play.excerpt.cover)
-                            .frame(width: 144, height: 81)
-                            .clipShape(RoundedRectangle(cornerRadius: 8))
-                    }
+                let header = narrow ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+                                    : AnyLayout(HStackLayout(spacing: 18))
+                header {
+                    TheatreCover(play: play.excerpt).frame(width: 192)
                     VStack(alignment: .leading, spacing: 5) {
                         Text(play.title).font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
                         if let author = play.excerpt.scene?.author { Text(author).foregroundStyle(.secondary) }
@@ -74,8 +72,7 @@ struct TheatrePlayPage: View {
 
                 VStack(alignment: .leading, spacing: 10) {
                     heading(play.excerpt.scene?.recording == nil ? "Excerpt" : "Recorded excerpt")
-                    row(play.excerpt.scene, label: play.excerpt.scene?.act ?? "Excerpt",
-                        image: play.excerpt.art, narrow: narrow)
+                    row(play.excerpt.scene, label: play.excerpt.scene?.act ?? "Excerpt", narrow: narrow)
                         .padding(6).panel()
                 }
 
@@ -103,9 +100,8 @@ struct TheatrePlayPage: View {
                         VStack(spacing: 0) {
                             ForEach(act.scenes) { item in
                                 if item.id != act.scenes.first?.id { Divider().padding(.horizontal, 10) }
-                                row(item.content, label: item.label,
-                                    image: item.content?.artworkID == item.id ? TheatreScene.artwork(item.id) : nil,
-                                    narrow: narrow, bookmarked: item.id == resume?.scene.id)
+                                row(item.content, label: item.label, narrow: narrow,
+                                    bookmarked: item.id == resume?.scene.id)
                             }
                         }
                         .padding(6).panel()
@@ -144,33 +140,35 @@ struct TheatrePlayPage: View {
         Text(title).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
     }
 
-    private func row(_ scene: TheatreScene?, label: String, image: NSImage?,
+    private func row(_ scene: TheatreScene?, label: String,
                      narrow: Bool, bookmarked: Bool = false) -> some View {
         Button {
             if let scene {
                 open(TheatreSelection(scene: scene, play: scene.id == play.id ? nil : play))
             }
         } label: {
-            HStack(spacing: 12) {
-                if !narrow, image != nil || scene?.id == play.id {
-                    TheatreArtwork(scene: scene, image: image)
-                        .frame(width: 112, height: 63)
-                        .clipShape(RoundedRectangle(cornerRadius: 6))
-                }
+            HStack(spacing: narrow ? 8 : 12) {
+                TheatreCover(scene: scene).frame(width: narrow ? 80 : 112)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(label).font(.system(size: 12)).foregroundStyle(.secondary)
                     Text(scene?.title ?? "Scene unavailable").font(.system(size: 15, weight: .semibold))
                         .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
+                    if narrow, let scene {
+                        Text("\(scene.cueCount) · \(scene.recording.map { TheatreScene.time($0.duration) } ?? "Text only")")
+                            .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary)
+                    }
                 }
                 Spacer(minLength: 0)
                 if let scene {
                     if bookmarked { Image(systemName: "bookmark.fill").accessibilityLabel("Last position") }
-                    VStack(alignment: .trailing, spacing: 3) {
-                        Text(scene.cueCount)
-                        if let recording = scene.recording { Text(TheatreScene.time(recording.duration)) }
-                        else { Text("Text only") }
+                    if !narrow {
+                        VStack(alignment: .trailing, spacing: 3) {
+                            Text(scene.cueCount)
+                            if let recording = scene.recording { Text(TheatreScene.time(recording.duration)) }
+                            else { Text("Text only") }
+                        }
+                        .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary).fixedSize()
                     }
-                    .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary).fixedSize()
                     Image(systemName: "chevron.right").font(.system(size: 12)).foregroundStyle(.secondary)
                 }
             }

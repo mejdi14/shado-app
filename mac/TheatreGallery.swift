@@ -38,48 +38,15 @@ struct TheatreCast {
     }
 }
 
-struct TheatreArtwork: View {
-    let scene: TheatreScene?
-    let image: NSImage?
-
-    var body: some View {
-        Group {
-            if let image, scene?.isCafe == true {
-                // The middle 341 rows of the 736 × 1097 poster sit between the title and caption.
-                Color.clear.aspectRatio(736.0 / 341, contentMode: .fit)
-                    .overlay {
-                        Image(nsImage: image).resizable().interpolation(.high).scaledToFill()
-                    }
-                    .clipped()
-                    .accessibilityHidden(true)
-            } else if let image {
-                Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
-                    .accessibilityHidden(true)
-            } else if let scene, scene.roles.count == 2 || scene.recording == nil {
-                TheatrePlaybill(scene: scene)
-            } else {
-                Image(systemName: "theatermasks").font(.system(size: 48, weight: .light))
-                    .foregroundStyle(.secondary)
-                    .accessibilityHidden(true)
-            }
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-    }
-}
-
 struct TheatreGallery: View {
     struct Entry: Identifiable {
         let id, fallback: String
         let scene: TheatreScene?
-        let art: NSImage?
-        let cover: NSImage?
 
         init(_ id: String, _ fallback: String) {
             self.id = id
             self.fallback = fallback
             scene = TheatreScene.load(id)
-            art = TheatreScene.artwork(id)
-            cover = id == "hamlet" ? TheatreScene.artwork("hamlet-1-1") ?? art : art
         }
     }
 
@@ -144,8 +111,7 @@ struct TheatreGallery: View {
             }
         } label: {
             VStack(alignment: .leading, spacing: 7) {
-                TheatreArtwork(scene: scene, image: entry.cover)
-                    .aspectRatio(16.0 / 9, contentMode: .fit).padding(.bottom, 6)
+                TheatreCover(play: entry).padding(.bottom, 6)
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(scene?.play ?? entry.fallback).font(.system(size: 16, weight: .semibold))
