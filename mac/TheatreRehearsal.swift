@@ -416,9 +416,12 @@ import Combine
     }
 
     private func startHighlighting(_ mic: TheatreRecorder) {
-        speech = TheatreSpeech { [weak self, weak mic] text in
-            guard let self, let mic, self.recorder === mic else { return }
+        speech = TheatreSpeech { [weak self, weak mic] text, wordEnd in
+            guard let self, let mic, self.recorder === mic, self.phase == .recording else { return }
             self.liveTranscript = text
+            if text?.rangeOfCharacter(from: .alphanumerics) != nil {
+                self.meter?.confirmSpeech(wordEnd: wordEnd)
+            }
         }
         if speech != nil { liveTranscript = "" }
     }
@@ -428,8 +431,14 @@ import Combine
     private func finishRecording(_ action: TakeAction) {
         guard let mic = recorder else { return }
         let interrupted = action != .discard && !mic.canFinish
-        let usable = meter?.heardSpeech ?? true
         mic.stop()
+        // A stop between polls can leave the end of a short reply unread.
+        if action == .review, meter?.heardSpeech == false {
+            while let buffer = mic.nextBlock() {
+                _ = meter?.update(buffer, at: mic.currentTime)
+            }
+        }
+        let usable = meter?.heardSpeech ?? true
         recorder = nil
         meter = nil
         stopAudio()
@@ -438,11 +447,14 @@ import Combine
             microphoneProblem = .inputLost
             return
         }
-        guard usable else { return }
+        guard usable else {
+            message = "No speech detected. Press Play to retry or R to record manually."
+            return
+        }
         // Keep only the most recent usable take for each line, in this scene’s memory.
         guard let data = try? mic.savedTake(), let audio = try? AVAudioPlayer(data: data),
               audio.duration > 0.1 else {
-            message = "The microphone didn’t capture a line. Try recording again."
+            message = "No usable audio captured. Check the microphone input level and press R to retry."
             return
         }
         takes[index] = data
@@ -490,39 +502,68 @@ import Combine
 @MainActor private struct SpeechMeter {
     enum Result { case waiting, finished, silent }
 
-    private var noiseFloor: Float = -60
-    private var onsetSamples = 0
+    private var recentLevels: [Float] = []
+    private var previous: Float = -100
+    private var earlier: Float = -100
+    private var sustainedPeak: Float = -100
+    private var lastSignal: TimeInterval?
     private var lastVoice: TimeInterval?
     var heardSpeech: Bool { lastVoice != nil }
 
-    mutating func update(_ buffer: AVAudioPCMBuffer, at time: TimeInterval) -> Result {
-        // Ignore the recorder starting up. Use the first few samples to estimate
-        // room noise, leaving headroom for someone who starts speaking immediately.
-        guard time >= 0.06, let samples = buffer.int16ChannelData?[0] else { return .waiting }
-        let count = Int(buffer.frameLength)
-        let energy = UnsafeBufferPointer(start: samples, count: count).reduce(Float.zero) {
-            let sample = Float($1) / 32768
-            return $0 + sample * sample
+    // Partials without timing can establish onset once. For ongoing quiet speech
+    // use the end of the spoken word, never the arrival time of a revision.
+    mutating func confirmSpeech(wordEnd: TimeInterval?) {
+        guard let lastSignal else { return }
+        if let wordEnd, wordEnd.isFinite, wordEnd > 0 {
+            lastVoice = max(lastVoice ?? 0, min(wordEnd, lastSignal))
+        } else if !heardSpeech {
+            lastVoice = lastSignal
         }
-        let level = 10 * log10(max(1e-7, energy / Float(count)))
-        if time < 0.2 { noiseFloor = max(noiseFloor, min(-42, level)) }
-        let threshold = max(-48, noiseFloor + 9)
+    }
 
-        if let lastVoice {
-            // A lower release threshold keeps quiet syllables and brief pauses in the take.
-            if level > threshold - 4 { self.lastVoice = time }
-            else if time - lastVoice >= TheatreRehearsal.trailingSilence { return .finished }
-        } else {
-            // Require sustained energy across several 40 ms polls, not a single click.
-            if level > threshold {
-                onsetSamples += 1
-                if onsetSamples >= 4 { lastVoice = time }
-            } else {
-                onsetSamples = max(0, onsetSamples - 2)
-                noiseFloor += (level - noiseFloor) * (level < noiseFloor ? 0.2 : 0.04)
+    mutating func update(_ buffer: AVAudioPCMBuffer, at time: TimeInterval) -> Result {
+        // Split each 40 ms block so a short word can span three windows, but
+        // an isolated click straddling a window boundary cannot.
+        let count = Int(buffer.frameLength) / 2
+        guard count > 0, let samples = buffer.int16ChannelData?[0] else { return .waiting }
+        for half in 0...1 {
+            let window = UnsafeBufferPointer(start: samples + half * count, count: count)
+            let energy = window.reduce(Float.zero) {
+                let sample = Float($1) / 32768
+                return $0 + sample * sample
             }
-            if !heardSpeech && time >= Double(TheatreRehearsal.speechTimeout) { return .silent }
+            let level = 10 * log10(max(1e-10, energy / Float(count)))
+            observe(level, at: half == 0 ? time - 0.02 : time)
         }
+        if let lastVoice, time - lastVoice >= TheatreRehearsal.trailingSilence { return .finished }
+        if !heardSpeech && time >= Double(TheatreRehearsal.speechTimeout) { return .silent }
         return .waiting
+    }
+
+    private mutating func observe(_ level: Float, at time: TimeInterval) {
+        defer { earlier = previous; previous = level }
+        let pair = min(previous, level)
+        if pair > -100 { lastSignal = time }
+        let quietPair = max(previous, level)
+        // Compare with the quietest pair in the last 300 ms. Exclude headset
+        // startup and digital padding from the baseline, but still listen for
+        // a word falling into quiet from the very first window.
+        recentLevels.append(time > 0.2 && pair > -80 ? quietPair : 0)
+        if recentLevels.count > 15 { recentLevels.removeFirst() }
+        let noiseFloor = recentLevels.min() ?? 0
+        if heardSpeech {
+            if pair > max(-66, noiseFloor + 4) { lastVoice = time }
+            return
+        }
+
+        // Contrast can arrive in either order. If the first sound is a word,
+        // its fall into room tone confirms it without a calibration delay.
+        let sustained = min(earlier, previous, level)
+        sustainedPeak = max(sustainedPeak, sustained)
+        if sustained >= -56, sustained >= noiseFloor + 7 {
+            lastVoice = time
+        } else if sustainedPeak >= -56, quietPair <= sustainedPeak - 7 {
+            lastVoice = time - 0.04
+        }
     }
 }

@@ -69,10 +69,10 @@ Your line starts grey. As you speak, matching words turn white. Skipped words st
 
 For live highlighting, allow **Speech Recognition** if macOS asks. Shadow Studio uses on-device English recognition only and never saves the live transcript. If you decline or on-device English is unavailable, you’ll see **Live highlighting unavailable**. You can still record, listen back and rehearse hands-free. If a permission prompt pauses rehearsal, return to the scene and press **Play** to retry an automatic turn or **R** for a manual take.
 
-If the app detects no speech for **10 seconds**, it pauses on that line. Press **Play** to retry or **Skip line** to move on. Each take lasts at most **34 seconds**, including the wait for speech. The app uses sound levels, so background noise can keep a turn open and a long pause can end it early.
+If the app detects no speech for **10 seconds**, it pauses on that line. Press **Play** to retry or **Skip line** to move on. Each take lasts at most **34 seconds**, including the wait for speech. The app listens for changes in sound level from the start of the take. When available, on-device recognition can also confirm a quiet reply. Background noise can keep a turn open and a long pause can end it early.
 
 - Press **Space** to play or pause, including during recording. Playing again on your line starts a fresh take. Choose **Continue** to move on if you already have a take.
-- Use **←** and **→** to move between cues while paused. Press **M** to hear a recorded line, **R** to start or stop a manual take on your line and **L** to listen back. A new usable take replaces the previous one for that line.
+- Use **←** and **→** to move between cues while paused. Press **M** to hear a recorded line, **R** to start or stop a manual take on your line and **L** to listen back. A new usable take replaces the previous one for that line. If the microphone sends only silence or you stop an automatic take before speech is detected, your previous take stays available.
 - Use **⌥←** and **⌥→** to change scenes in a full play. Your roles carry over. If none have spoken lines in a recorded scene, you hear the full cast. Act and whole-play rehearsals advance between scenes automatically.
 - To hear the full cast without recording, open the role picker, choose **Clear · Listen only**, then start playback.
 - Press **Esc** to go back one screen. Leaving or switching scenes clears your takes. They stay on this Mac and are excluded from practice history, scores and backups.

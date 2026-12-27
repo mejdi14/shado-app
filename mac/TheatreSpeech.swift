@@ -7,6 +7,7 @@ import Speech
     private let recognizer: SFSpeechRecognizer
     private let request = SFSpeechAudioBufferRecognitionRequest()
     private var task: SFSpeechRecognitionTask?
+    private var wordCount = 0
 
     private static var hasUsageDescription: Bool {
         let purpose = Bundle.main.object(forInfoDictionaryKey: "NSSpeechRecognitionUsageDescription") as? String
@@ -32,7 +33,7 @@ import Speech
         return nil
     }
 
-    init?(update: @escaping (String?) -> Void) {
+    init?(update: @escaping (String?, TimeInterval?) -> Void) {
         guard Self.hasUsageDescription, SFSpeechRecognizer.authorizationStatus() == .authorized,
               let english = Self.localEnglish() else { return nil }
         recognizer = english
@@ -44,10 +45,18 @@ import Speech
                 guard let self, self.task != nil else { return }
                 guard error == nil, let result else {
                     self.cancel()
-                    update(nil)
+                    update(nil, nil)
                     return
                 }
-                update(result.bestTranscription.formattedString)
+                let transcript = result.bestTranscription
+                let words = transcript.segments.filter { $0.substring.rangeOfCharacter(from: .alphanumerics) != nil }
+                // Revisions still update highlighting. Only a new word can extend a take.
+                var wordEnd: TimeInterval?
+                if words.count > self.wordCount, let last = words.last {
+                    self.wordCount = words.count
+                    wordEnd = last.timestamp + last.duration
+                }
+                update(transcript.formattedString, wordEnd)
                 if result.isFinal { self.cancel() }
             }
         }
@@ -295,7 +304,9 @@ final class TheatreRecorder {
 
     func savedTake() throws -> Data {
         let take = delivery.take
-        guard stopped, !delivery.failed, take.frameLength > 0 else { throw MicrophoneProblem.failed }
+        guard stopped, !delivery.failed, take.frameLength > 0, let samples = take.int16ChannelData?[0],
+              UnsafeBufferPointer(start: samples, count: Int(take.frameLength)).contains(where: { $0 != 0 })
+        else { throw MicrophoneProblem.failed }
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("theatre-\(UUID().uuidString).wav")
         defer { try? FileManager.default.removeItem(at: url) }
         try autoreleasepool {
