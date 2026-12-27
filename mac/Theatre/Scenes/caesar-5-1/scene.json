@@ -1,0 +1,375 @@
+{
+  "id": "caesar-5-1",
+  "title": "Before the Battle",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act V, Scene I",
+  "roles": [
+    "Narrator",
+    "Octavius",
+    "Antony",
+    "Messenger",
+    "Brutus",
+    "Cassius",
+    "Lucilius",
+    "Messala"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Glenn Simonsen",
+    "Barry Eads",
+    "Sonja",
+    "Denny Sayers",
+    "Christopher Sanner",
+    "Christian Al-Kadi",
+    "Arielle Lipshaw"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_05_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:22.40–00:07:34.84",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 432.44,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.99,
+      "text": "The plains of Philippi. Enter Octavius, Antony, and their army."
+    },
+    {
+      "role": 1,
+      "start": 5.99,
+      "end": 23.66,
+      "text": "Now, Antony, our hopes are answered: You said the enemy would not come down, But keep the hills and upper regions; It proves not so: their battles are at hand; They mean to warn us at Philippi here, Answering before we do demand of them."
+    },
+    {
+      "role": 2,
+      "start": 23.66,
+      "end": 38.9,
+      "text": "Tut, I am in their bosoms, and I know Wherefore they do it: they could be content To visit other places; and come down With fearful bravery, thinking by this face To fasten in our thoughts that they have courage; But 'tis not so."
+    },
+    {
+      "role": 0,
+      "start": 38.9,
+      "end": 40.71,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 3,
+      "start": 40.71,
+      "end": 49.53,
+      "text": "Prepare you, generals: The enemy comes on in gallant show; Their bloody sign of battle is hung out, And something to be done immediately."
+    },
+    {
+      "role": 2,
+      "start": 49.53,
+      "end": 54.66,
+      "text": "Octavius, lead your battle softly on, Upon the left hand of the even field."
+    },
+    {
+      "role": 1,
+      "start": 54.66,
+      "end": 58.18,
+      "text": "Upon the right hand I; keep thou the left."
+    },
+    {
+      "role": 2,
+      "start": 58.18,
+      "end": 60.5,
+      "text": "Why do you cross me in this exigent?"
+    },
+    {
+      "role": 1,
+      "start": 60.5,
+      "end": 63.74,
+      "text": "I do not cross you; but I will do so."
+    },
+    {
+      "role": 0,
+      "start": 63.74,
+      "end": 72.34,
+      "text": "March. Drum. Enter Brutus, Cassius, and their Army; Lucilius, Titinius, Messala, and others."
+    },
+    {
+      "role": 4,
+      "start": 72.34,
+      "end": 75.15,
+      "text": "They stand, and would have parley."
+    },
+    {
+      "role": 5,
+      "start": 75.15,
+      "end": 78.84,
+      "text": "Stand fast, Titinius: we must out and talk."
+    },
+    {
+      "role": 1,
+      "start": 78.84,
+      "end": 82.03,
+      "text": "Mark Antony, shall we give sign of battle?"
+    },
+    {
+      "role": 2,
+      "start": 82.03,
+      "end": 88.26,
+      "text": "No, Caesar, we will answer on their charge. Make forth; the generals would have some words."
+    },
+    {
+      "role": 1,
+      "start": 88.26,
+      "end": 90.13,
+      "text": "Stir not until the signal."
+    },
+    {
+      "role": 4,
+      "start": 90.13,
+      "end": 93.94,
+      "text": "Words before blows: is it so, countrymen?"
+    },
+    {
+      "role": 1,
+      "start": 93.94,
+      "end": 97.32,
+      "text": "Not that we love words better, as you do."
+    },
+    {
+      "role": 4,
+      "start": 97.32,
+      "end": 101.2,
+      "text": "Good words are better than bad strokes, Octavius."
+    },
+    {
+      "role": 2,
+      "start": 101.2,
+      "end": 110.36,
+      "text": "In your bad strokes, Brutus, you give good words: Witness the hole you made in Caesar's heart, Crying 'Long live! hail, Caesar!'"
+    },
+    {
+      "role": 5,
+      "start": 110.36,
+      "end": 117.21,
+      "text": "Antony, The posture of your blows are yet unknown; But for your words, they rob the Hybla bees, And leave them honeyless."
+    },
+    {
+      "role": 2,
+      "start": 117.21,
+      "end": 118.78,
+      "text": "Not stingless too."
+    },
+    {
+      "role": 4,
+      "start": 118.78,
+      "end": 128.49,
+      "text": "O, yes, and soundless too; For you have stol'n their buzzing, Antony, And very wisely threat before you sting."
+    },
+    {
+      "role": 2,
+      "start": 128.49,
+      "end": 147.78,
+      "text": "Villains, you did not so, when your vile daggers Hack'd one another in the sides of Caesar: You show'd your teeth like apes, and fawn'd like hounds, And bow'd like bondmen, kissing Caesar's feet; Whilst damned Casca, like a cur, behind Struck Caesar on the neck. O you flatterers!"
+    },
+    {
+      "role": 5,
+      "start": 147.78,
+      "end": 155.58,
+      "text": "Flatterers! Now, Brutus, thank yourself: This tongue had not offended so to-day, If Cassius might have ruled."
+    },
+    {
+      "role": 1,
+      "start": 155.58,
+      "end": 171.08,
+      "text": "Come, come, the cause: if arguing make us sweat, The proof of it will turn to redder drops. Look; I draw a sword against conspirators; When think you that the sword goes up again?"
+    },
+    {
+      "role": 1,
+      "start": 171.08,
+      "end": 180.0,
+      "text": "Never, till Caesar's three and thirty wounds Be well avenged; or till another Caesar Have added slaughter to the sword of traitors."
+    },
+    {
+      "role": 4,
+      "start": 180.0,
+      "end": 187.24,
+      "text": "Caesar, thou canst not die by traitors' hands, Unless thou bring'st them with thee."
+    },
+    {
+      "role": 1,
+      "start": 187.24,
+      "end": 192.36,
+      "text": "So I hope; I was not born to die on Brutus' sword."
+    },
+    {
+      "role": 4,
+      "start": 192.36,
+      "end": 200.78,
+      "text": "O, if thou wert the noblest of thy strain, Young man, thou couldst not die more honourable."
+    },
+    {
+      "role": 5,
+      "start": 200.78,
+      "end": 206.1,
+      "text": "A peevish schoolboy, worthless of such honour, Join'd with a masker and a reveller!"
+    },
+    {
+      "role": 2,
+      "start": 206.1,
+      "end": 207.67,
+      "text": "Old Cassius still!"
+    },
+    {
+      "role": 1,
+      "start": 207.67,
+      "end": 219.99,
+      "text": "Come, Antony, away! Defiance, traitors, hurl we in your teeth: If you dare fight to-day, come to the field; If not, when you have stomachs."
+    },
+    {
+      "role": 0,
+      "start": 219.99,
+      "end": 223.62,
+      "text": "Exeunt Octavius, Antony, and their army."
+    },
+    {
+      "role": 5,
+      "start": 223.62,
+      "end": 231.12,
+      "text": "Why, now, blow wind, swell billow and swim bark! The storm is up, and all is on the hazard."
+    },
+    {
+      "role": 4,
+      "start": 231.12,
+      "end": 234.44,
+      "text": "Ho, Lucilius! hark, a word with you."
+    },
+    {
+      "role": 0,
+      "start": 234.44,
+      "end": 235.8,
+      "text": "Standing forth."
+    },
+    {
+      "role": 6,
+      "start": 235.8,
+      "end": 236.81,
+      "text": "My lord?"
+    },
+    {
+      "role": 0,
+      "start": 236.81,
+      "end": 239.72,
+      "text": "Brutus and Lucilius converse apart."
+    },
+    {
+      "role": 5,
+      "start": 239.72,
+      "end": 240.6,
+      "text": "Messala!"
+    },
+    {
+      "role": 0,
+      "start": 240.6,
+      "end": 242.0,
+      "text": "Standing forth."
+    },
+    {
+      "role": 7,
+      "start": 242.0,
+      "end": 243.22,
+      "text": "What says my general?"
+    },
+    {
+      "role": 5,
+      "start": 243.22,
+      "end": 259.31,
+      "text": "Messala, This is my birth-day; as this very day Was Cassius born. Give me thy hand, Messala: Be thou my witness that against my will, As Pompey was, am I compell'd to set Upon one battle all our liberties."
+    },
+    {
+      "role": 5,
+      "start": 259.31,
+      "end": 277.89,
+      "text": "You know that I held Epicurus strong And his opinion: now I change my mind, And partly credit things that do presage. Coming from Sardis, on our former ensign Two mighty eagles fell, and there they perch'd, Gorging and feeding from our soldiers' hands; Who to Philippi here consorted us:"
+    },
+    {
+      "role": 5,
+      "start": 277.89,
+      "end": 294.75,
+      "text": "This morning are they fled away and gone; And in their steads do ravens, crows and kites, Fly o'er our heads and downward look on us, As we were sickly prey: their shadows seem A canopy most fatal, under which Our army lies, ready to give up the ghost."
+    },
+    {
+      "role": 7,
+      "start": 294.75,
+      "end": 296.28,
+      "text": "Believe not so."
+    },
+    {
+      "role": 5,
+      "start": 296.28,
+      "end": 302.12,
+      "text": "I but believe it partly; For I am fresh of spirit and resolved To meet all perils very constantly."
+    },
+    {
+      "role": 4,
+      "start": 302.12,
+      "end": 304.6,
+      "text": "Even so, Lucilius."
+    },
+    {
+      "role": 5,
+      "start": 304.6,
+      "end": 320.34,
+      "text": "Now, most noble Brutus, The gods to-day stand friendly, that we may, Lovers in peace, lead on our days to age! But since the affairs of men rest still incertain, Let's reason with the worst that may befall."
+    },
+    {
+      "role": 5,
+      "start": 320.34,
+      "end": 327.86,
+      "text": "If we do lose this battle, then is this The very last time we shall speak together: What are you then determined to do?"
+    },
+    {
+      "role": 4,
+      "start": 327.86,
+      "end": 345.97,
+      "text": "Even by the rule of that philosophy By which I did blame Cato for the death Which he did give himself, I know not how, But I do find it cowardly and vile, For fear of what might fall, so to prevent The time of life:"
+    },
+    {
+      "role": 4,
+      "start": 345.97,
+      "end": 353.77,
+      "text": "arming myself with patience To stay the providence of some high powers That govern us below."
+    },
+    {
+      "role": 5,
+      "start": 353.77,
+      "end": 357.96,
+      "text": "Then, if we lose this battle, You are contented to be led in triumph Thorough the streets of Rome?"
+    },
+    {
+      "role": 4,
+      "start": 357.96,
+      "end": 379.24,
+      "text": "No, Cassius, no: think not, thou noble Roman, That ever Brutus will go bound to Rome; He bears too great a mind. But this same day Must end that work the ides of March begun; And whether we shall meet again I know not."
+    },
+    {
+      "role": 4,
+      "start": 379.24,
+      "end": 399.1,
+      "text": "Therefore our everlasting farewell take: For ever, and for ever, farewell, Cassius! If we do meet again, why, we shall smile; If not, why then, this parting was well made."
+    },
+    {
+      "role": 5,
+      "start": 399.1,
+      "end": 409.46,
+      "text": "For ever, and for ever, farewell, Brutus! If we do meet again, we'll smile indeed; If not, 'tis true this parting was well made."
+    },
+    {
+      "role": 4,
+      "start": 409.46,
+      "end": 430.26,
+      "text": "Why, then, lead on. O, that a man might know The end of this day's business ere it come! But it sufficeth that the day will end, And then the end is known. Come, ho! away!"
+    },
+    {
+      "role": 0,
+      "start": 430.26,
+      "end": 432.44,
+      "text": "Exeunt."
+    }
+  ]
+}

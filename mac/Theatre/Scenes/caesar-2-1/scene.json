@@ -1,0 +1,843 @@
+{
+  "id": "caesar-2-1",
+  "title": "The Conspirators in the Orchard",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene I",
+  "roles": [
+    "Narrator",
+    "Brutus",
+    "Lucius",
+    "Cassius",
+    "Decius Brutus",
+    "Casca",
+    "Cinna",
+    "Metellus Cimber",
+    "Trebonius",
+    "Portia",
+    "Ligarius"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Denny Sayers",
+    "MGVestal",
+    "Christopher Sanner",
+    "Kalynda",
+    "mb",
+    "Sonja",
+    "Chris Caron",
+    "Mark I. Smith",
+    "Abigail Bartels",
+    "om123"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:00:23.14–00:21:21.55",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 1258.41,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.14,
+      "text": "Rome. Brutus's orchard. Enter Brutus."
+    },
+    {
+      "role": 1,
+      "start": 5.14,
+      "end": 28.7,
+      "text": "What, Lucius, ho! I cannot, by the progress of the stars, Give guess how near to day. Lucius, I say! I would it were my fault to sleep so soundly. When, Lucius, when? awake, I say! what, Lucius!"
+    },
+    {
+      "role": 0,
+      "start": 28.7,
+      "end": 30.51,
+      "text": "Enter Lucius."
+    },
+    {
+      "role": 2,
+      "start": 30.51,
+      "end": 31.96,
+      "text": "Call'd you, my lord?"
+    },
+    {
+      "role": 1,
+      "start": 31.96,
+      "end": 38.52,
+      "text": "Get me a taper in my study, Lucius: When it is lighted, come and call me here."
+    },
+    {
+      "role": 2,
+      "start": 38.52,
+      "end": 39.66,
+      "text": "I will, my lord."
+    },
+    {
+      "role": 0,
+      "start": 39.66,
+      "end": 40.75,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 40.75,
+      "end": 65.04,
+      "text": "It must be by his death: and for my part, I know no personal cause to spurn at him, But for the general. He would be crown'd: How that might change his nature, there's the question. It is the bright day that brings forth the adder; And that craves wary walking."
+    },
+    {
+      "role": 1,
+      "start": 65.04,
+      "end": 90.38,
+      "text": "Crown him?--that;-- And then, I grant, we put a sting in him, That at his will he may do danger with. The abuse of greatness is, when it disjoins Remorse from power: and, to speak truth of Caesar, I have not known when his affections sway'd More than his reason."
+    },
+    {
+      "role": 1,
+      "start": 90.38,
+      "end": 118.03,
+      "text": "But 'tis a common proof, That lowliness is young ambition's ladder, Whereto the climber-upward turns his face; But when he once attains the upmost round. He then unto the ladder turns his back, Looks in the clouds, scorning the base degrees By which he did ascend. So Caesar may."
+    },
+    {
+      "role": 1,
+      "start": 118.03,
+      "end": 150.25,
+      "text": "Then, lest he may, prevent. And, since the quarrel Will bear no colour for the thing he is, Fashion it thus; that what he is, augmented, Would run to these and these extremities: And therefore think him as a serpent's egg Which, hatch'd, would, as his kind, grow mischievous, And kill him in the shell."
+    },
+    {
+      "role": 0,
+      "start": 150.25,
+      "end": 152.26,
+      "text": "Re-enter Lucius."
+    },
+    {
+      "role": 2,
+      "start": 152.26,
+      "end": 161.06,
+      "text": "The taper burneth in your closet, sir. Searching the window for a flint, I found This paper, thus seal'd up; and, I am sure, It did not lie there when I went to bed."
+    },
+    {
+      "role": 0,
+      "start": 161.06,
+      "end": 162.74,
+      "text": "Gives him the letter."
+    },
+    {
+      "role": 1,
+      "start": 162.74,
+      "end": 169.46,
+      "text": "Get you to bed again; it is not day. Is not to-morrow, boy, the ides of March?"
+    },
+    {
+      "role": 2,
+      "start": 169.46,
+      "end": 170.72,
+      "text": "I know not, sir."
+    },
+    {
+      "role": 1,
+      "start": 170.72,
+      "end": 174.08,
+      "text": "Look in the calendar, and bring me word."
+    },
+    {
+      "role": 2,
+      "start": 174.08,
+      "end": 175.48,
+      "text": "I will, sir."
+    },
+    {
+      "role": 0,
+      "start": 175.48,
+      "end": 176.95,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 176.95,
+      "end": 183.3,
+      "text": "The exhalations whizzing in the air Give so much light that I may read by them."
+    },
+    {
+      "role": 0,
+      "start": 183.3,
+      "end": 185.67,
+      "text": "Opens the letter and reads."
+    },
+    {
+      "role": 1,
+      "start": 185.67,
+      "end": 221.1,
+      "text": "'Brutus, thou sleep'st: awake, and see thyself. Shall Rome, &c. Speak, strike, redress! Brutus, thou sleep'st: awake!' Such instigations have been often dropp'd Where I have took them up. 'Shall Rome, &c.' Thus must I piece it out: Shall Rome stand under one man's awe? What, Rome?"
+    },
+    {
+      "role": 1,
+      "start": 221.1,
+      "end": 249.39,
+      "text": "My ancestors did from the streets of Rome The Tarquin drive, when he was call'd a king. 'Speak, strike, redress!' Am I entreated To speak and strike? O Rome, I make thee promise: If the redress will follow, thou receivest Thy full petition at the hand of Brutus!"
+    },
+    {
+      "role": 0,
+      "start": 249.39,
+      "end": 251.38,
+      "text": "Re-enter Lucius."
+    },
+    {
+      "role": 2,
+      "start": 251.38,
+      "end": 254.2,
+      "text": "Sir, March is wasted fourteen days."
+    },
+    {
+      "role": 0,
+      "start": 254.2,
+      "end": 255.78,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 255.78,
+      "end": 260.42,
+      "text": "'Tis good. Go to the gate; somebody knocks."
+    },
+    {
+      "role": 0,
+      "start": 260.42,
+      "end": 262.98,
+      "text": "Exit Lucius."
+    },
+    {
+      "role": 1,
+      "start": 262.98,
+      "end": 279.92,
+      "text": "Since Cassius first did whet me against Caesar, I have not slept. Between the acting of a dreadful thing And the first motion, all the interim is Like a phantasma, or a hideous dream:"
+    },
+    {
+      "role": 1,
+      "start": 279.92,
+      "end": 293.32,
+      "text": "The Genius and the mortal instruments Are then in council; and the state of man, Like to a little kingdom, suffers then The nature of an insurrection."
+    },
+    {
+      "role": 0,
+      "start": 293.32,
+      "end": 295.34,
+      "text": "Re-enter Lucius."
+    },
+    {
+      "role": 2,
+      "start": 295.34,
+      "end": 299.34,
+      "text": "Sir, 'tis your brother Cassius at the door, Who doth desire to see you."
+    },
+    {
+      "role": 1,
+      "start": 299.34,
+      "end": 301.3,
+      "text": "Is he alone?"
+    },
+    {
+      "role": 2,
+      "start": 301.3,
+      "end": 303.19,
+      "text": "No, sir, there are moe with him."
+    },
+    {
+      "role": 1,
+      "start": 303.19,
+      "end": 304.51,
+      "text": "Do you know them?"
+    },
+    {
+      "role": 2,
+      "start": 304.51,
+      "end": 312.04,
+      "text": "No, sir; their hats are pluck'd about their ears, And half their faces buried in their cloaks, That by no means I may discover them By any mark of favour."
+    },
+    {
+      "role": 1,
+      "start": 312.04,
+      "end": 313.63,
+      "text": "Let 'em enter."
+    },
+    {
+      "role": 0,
+      "start": 313.63,
+      "end": 315.48,
+      "text": "Exit Lucius."
+    },
+    {
+      "role": 1,
+      "start": 315.48,
+      "end": 336.88,
+      "text": "They are the faction. O conspiracy, Shamest thou to show thy dangerous brow by night, When evils are most free? O, then by day Where wilt thou find a cavern dark enough To mask thy monstrous visage?"
+    },
+    {
+      "role": 1,
+      "start": 336.88,
+      "end": 355.08,
+      "text": "Seek none, conspiracy; Hide it in smiles and affability: For if thou path, thy native semblance on, Not Erebus itself were dim enough To hide thee from prevention."
+    },
+    {
+      "role": 0,
+      "start": 355.08,
+      "end": 363.85,
+      "text": "Enter the conspirators, Cassius, Casca, Decius Brutus, Cinna, Metellus Cimber, and Trebonius."
+    },
+    {
+      "role": 3,
+      "start": 363.85,
+      "end": 369.38,
+      "text": "I think we are too bold upon your rest: Good morrow, Brutus; do we trouble you?"
+    },
+    {
+      "role": 1,
+      "start": 369.38,
+      "end": 376.42,
+      "text": "I have been up this hour, awake all night. Know I these men that come along with you?"
+    },
+    {
+      "role": 3,
+      "start": 376.42,
+      "end": 387.88,
+      "text": "Yes, every man of them, and no man here But honours you; and every one doth wish You had but that opinion of yourself Which every noble Roman bears of you. This is Trebonius."
+    },
+    {
+      "role": 1,
+      "start": 387.88,
+      "end": 389.69,
+      "text": "He is welcome hither."
+    },
+    {
+      "role": 3,
+      "start": 389.69,
+      "end": 391.82,
+      "text": "This, Decius Brutus."
+    },
+    {
+      "role": 1,
+      "start": 391.82,
+      "end": 393.73,
+      "text": "He is welcome too."
+    },
+    {
+      "role": 3,
+      "start": 393.73,
+      "end": 397.84,
+      "text": "This, Casca; this, Cinna; and this, Metellus Cimber."
+    },
+    {
+      "role": 1,
+      "start": 397.84,
+      "end": 407.22,
+      "text": "They are all welcome. What watchful cares do interpose themselves Betwixt your eyes and night?"
+    },
+    {
+      "role": 3,
+      "start": 407.22,
+      "end": 408.94,
+      "text": "Shall I entreat a word?"
+    },
+    {
+      "role": 0,
+      "start": 408.94,
+      "end": 411.28,
+      "text": "Brutus and Cassius whisper."
+    },
+    {
+      "role": 4,
+      "start": 411.28,
+      "end": 414.43,
+      "text": "Here lies the east: doth not the day break here?"
+    },
+    {
+      "role": 5,
+      "start": 414.43,
+      "end": 415.21,
+      "text": "No."
+    },
+    {
+      "role": 6,
+      "start": 415.21,
+      "end": 421.79,
+      "text": "O, pardon, sir, it doth; and yon gray lines That fret the clouds are messengers of day."
+    },
+    {
+      "role": 5,
+      "start": 421.79,
+      "end": 434.64,
+      "text": "You shall confess that you are both deceived. Here, as I point my sword, the sun arises, Which is a great way growing on the south, Weighing the youthful season of the year."
+    },
+    {
+      "role": 5,
+      "start": 434.64,
+      "end": 445.74,
+      "text": "Some two months hence up higher toward the north He first presents his fire; and the high east Stands, as the Capitol, directly here."
+    },
+    {
+      "role": 1,
+      "start": 445.74,
+      "end": 450.63,
+      "text": "Give me your hands all over, one by one."
+    },
+    {
+      "role": 3,
+      "start": 450.63,
+      "end": 453.62,
+      "text": "And let us swear our resolution."
+    },
+    {
+      "role": 1,
+      "start": 453.62,
+      "end": 477.98,
+      "text": "No, not an oath: if not the face of men, The sufferance of our souls, the time's abuse,-- If these be motives weak, break off betimes, And every man hence to his idle bed; So let high-sighted tyranny range on, Till each man drop by lottery."
+    },
+    {
+      "role": 1,
+      "start": 477.98,
+      "end": 499.17,
+      "text": "But if these, As I am sure they do, bear fire enough To kindle cowards and to steel with valour The melting spirits of women, then, countrymen, What need we any spur but our own cause, To prick us to redress?"
+    },
+    {
+      "role": 1,
+      "start": 499.17,
+      "end": 529.06,
+      "text": "what other bond Than secret Romans, that have spoke the word, And will not palter? and what other oath Than honesty to honesty engaged, That this shall be, or we will fall for it? Swear priests and cowards and men cautelous, Old feeble carrions and such suffering souls That welcome wrongs;"
+    },
+    {
+      "role": 1,
+      "start": 529.06,
+      "end": 553.31,
+      "text": "unto bad causes swear Such creatures as men doubt; but do not stain The even virtue of our enterprise, Nor the insuppressive mettle of our spirits, To think that or our cause or our performance Did need an oath;"
+    },
+    {
+      "role": 1,
+      "start": 553.31,
+      "end": 572.11,
+      "text": "when every drop of blood That every Roman bears, and nobly bears, Is guilty of a several bastardy, If he do break the smallest particle Of any promise that hath pass'd from him."
+    },
+    {
+      "role": 3,
+      "start": 572.11,
+      "end": 576.88,
+      "text": "But what of Cicero? shall we sound him? I think he will stand very strong with us."
+    },
+    {
+      "role": 5,
+      "start": 576.88,
+      "end": 578.79,
+      "text": "Let us not leave him out."
+    },
+    {
+      "role": 6,
+      "start": 578.79,
+      "end": 580.72,
+      "text": "No, by no means."
+    },
+    {
+      "role": 7,
+      "start": 580.72,
+      "end": 597.96,
+      "text": "O, let us have him, for his silver hairs Will purchase us a good opinion And buy men's voices to commend our deeds: It shall be said, his judgment ruled our hands; Our youths and wildness shall no whit appear, But all be buried in his gravity."
+    },
+    {
+      "role": 1,
+      "start": 597.96,
+      "end": 606.79,
+      "text": "O, name him not: let us not break with him; For he will never follow any thing That other men begin."
+    },
+    {
+      "role": 3,
+      "start": 606.79,
+      "end": 608.34,
+      "text": "Then leave him out."
+    },
+    {
+      "role": 5,
+      "start": 608.34,
+      "end": 610.58,
+      "text": "Indeed he is not fit."
+    },
+    {
+      "role": 4,
+      "start": 610.58,
+      "end": 613.88,
+      "text": "Shall no man else be touch'd but only Caesar?"
+    },
+    {
+      "role": 3,
+      "start": 613.88,
+      "end": 634.35,
+      "text": "Decius, well urged: I think it is not meet, Mark Antony, so well beloved of Caesar, Should outlive Caesar: we shall find of him A shrewd contriver; and, you know, his means, If he improve them, may well stretch so far As to annoy us all: which to prevent, Let Antony and Caesar fall together."
+    },
+    {
+      "role": 1,
+      "start": 634.35,
+      "end": 654.02,
+      "text": "Our course will seem too bloody, Caius Cassius, To cut the head off and then hack the limbs, Like wrath in death and envy afterwards; For Antony is but a limb of Caesar: Let us be sacrificers, but not butchers, Caius."
+    },
+    {
+      "role": 1,
+      "start": 654.02,
+      "end": 672.96,
+      "text": "We all stand up against the spirit of Caesar; And in the spirit of men there is no blood: O, that we then could come by Caesar's spirit, And not dismember Caesar! But, alas, Caesar must bleed for it!"
+    },
+    {
+      "role": 1,
+      "start": 672.96,
+      "end": 697.72,
+      "text": "And, gentle friends, Let's kill him boldly, but not wrathfully; Let's carve him as a dish fit for the gods, Not hew him as a carcass fit for hounds: And let our hearts, as subtle masters do, Stir up their servants to an act of rage, And after seem to chide 'em."
+    },
+    {
+      "role": 1,
+      "start": 697.72,
+      "end": 721.22,
+      "text": "This shall make Our purpose necessary and not envious: Which so appearing to the common eyes, We shall be call'd purgers, not murderers. And for Mark Antony, think not of him; For he can do no more than Caesar's arm When Caesar's head is off."
+    },
+    {
+      "role": 3,
+      "start": 721.22,
+      "end": 725.31,
+      "text": "Yet I fear him; For in the ingrafted love he bears to Caesar--"
+    },
+    {
+      "role": 1,
+      "start": 725.31,
+      "end": 745.09,
+      "text": "Alas, good Cassius, do not think of him: If he love Caesar, all that he can do Is to himself, take thought and die for Caesar: And that were much he should; for he is given To sports, to wildness and much company."
+    },
+    {
+      "role": 8,
+      "start": 745.09,
+      "end": 753.98,
+      "text": "There is no fear in him; let him not die; For he will live, and laugh at this hereafter."
+    },
+    {
+      "role": 0,
+      "start": 753.98,
+      "end": 755.75,
+      "text": "Clock strikes."
+    },
+    {
+      "role": 1,
+      "start": 755.75,
+      "end": 758.21,
+      "text": "Peace! count the clock."
+    },
+    {
+      "role": 3,
+      "start": 758.21,
+      "end": 760.31,
+      "text": "The clock hath stricken three."
+    },
+    {
+      "role": 8,
+      "start": 760.31,
+      "end": 762.64,
+      "text": "'Tis time to part."
+    },
+    {
+      "role": 3,
+      "start": 762.64,
+      "end": 775.09,
+      "text": "But it is doubtful yet, Whether Caesar will come forth to-day, or no; For he is superstitious grown of late, Quite from the main opinion he held once Of fantasy, of dreams and ceremonies:"
+    },
+    {
+      "role": 3,
+      "start": 775.09,
+      "end": 784.98,
+      "text": "It may be, these apparent prodigies, The unaccustom'd terror of this night, And the persuasion of his augurers, May hold him from the Capitol to-day."
+    },
+    {
+      "role": 4,
+      "start": 784.98,
+      "end": 797.7,
+      "text": "Never fear that: if he be so resolved, I can o'ersway him; for he loves to hear That unicorns may be betray'd with trees, And bears with glasses, elephants with holes, Lions with toils and men with flatterers;"
+    },
+    {
+      "role": 4,
+      "start": 797.7,
+      "end": 808.29,
+      "text": "But when I tell him he hates flatterers, He says he does, being then most flattered. Let me work; For I can give his humour the true bent, And I will bring him to the Capitol."
+    },
+    {
+      "role": 3,
+      "start": 808.29,
+      "end": 811.48,
+      "text": "Nay, we will all of us be there to fetch him."
+    },
+    {
+      "role": 1,
+      "start": 811.48,
+      "end": 815.08,
+      "text": "By the eighth hour: is that the uttermost?"
+    },
+    {
+      "role": 6,
+      "start": 815.08,
+      "end": 818.4,
+      "text": "Be that the uttermost, and fail not then."
+    },
+    {
+      "role": 7,
+      "start": 818.4,
+      "end": 827.56,
+      "text": "Caius Ligarius doth bear Caesar hard, Who rated him for speaking well of Pompey: I wonder none of you have thought of him."
+    },
+    {
+      "role": 1,
+      "start": 827.56,
+      "end": 839.58,
+      "text": "Now, good Metellus, go along by him: He loves me well, and I have given him reasons; Send him but hither, and I'll fashion him."
+    },
+    {
+      "role": 3,
+      "start": 839.58,
+      "end": 849.5,
+      "text": "The morning comes upon 's: we'll leave you, Brutus. And, friends, disperse yourselves; but all remember What you have said, and show yourselves true Romans."
+    },
+    {
+      "role": 1,
+      "start": 849.5,
+      "end": 868.74,
+      "text": "Good gentlemen, look fresh and merrily; Let not our looks put on our purposes, But bear it as our Roman actors do, With untired spirits and formal constancy: And so good morrow to you every one."
+    },
+    {
+      "role": 0,
+      "start": 868.74,
+      "end": 871.22,
+      "text": "Exeunt all but Brutus."
+    },
+    {
+      "role": 1,
+      "start": 871.22,
+      "end": 896.14,
+      "text": "Boy! Lucius! Fast asleep? It is no matter; Enjoy the honey-heavy dew of slumber: Thou hast no figures nor no fantasies, Which busy care draws in the brains of men; Therefore thou sleep'st so sound."
+    },
+    {
+      "role": 0,
+      "start": 896.14,
+      "end": 898.0,
+      "text": "Enter Portia."
+    },
+    {
+      "role": 9,
+      "start": 898.0,
+      "end": 899.98,
+      "text": "Brutus, my lord!"
+    },
+    {
+      "role": 1,
+      "start": 899.98,
+      "end": 912.0,
+      "text": "Portia, what mean you? wherefore rise you now? It is not for your health thus to commit Your weak condition to the raw cold morning."
+    },
+    {
+      "role": 9,
+      "start": 912.0,
+      "end": 932.58,
+      "text": "Nor for yours neither. You've ungently, Brutus, Stole from my bed: and yesternight, at supper, You suddenly arose, and walk'd about, Musing and sighing, with your arms across, And when I ask'd you what the matter was, You stared upon me with ungentle looks;"
+    },
+    {
+      "role": 9,
+      "start": 932.58,
+      "end": 948.94,
+      "text": "I urged you further; then you scratch'd your head, And too impatiently stamp'd with your foot; Yet I insisted, yet you answer'd not, But, with an angry wafture of your hand, Gave sign for me to leave you: so I did;"
+    },
+    {
+      "role": 9,
+      "start": 948.94,
+      "end": 961.68,
+      "text": "Fearing to strengthen that impatience Which seem'd too much enkindled, and withal Hoping it was but an effect of humour, Which sometime hath his hour with every man."
+    },
+    {
+      "role": 9,
+      "start": 961.68,
+      "end": 978.67,
+      "text": "It will not let you eat, nor talk, nor sleep, And could it work so much upon your shape As it hath much prevail'd on your condition, I should not know you, Brutus. Dear my lord, Make me acquainted with your cause of grief."
+    },
+    {
+      "role": 1,
+      "start": 978.67,
+      "end": 983.92,
+      "text": "I am not well in health, and that is all."
+    },
+    {
+      "role": 9,
+      "start": 983.92,
+      "end": 991.44,
+      "text": "Brutus is wise, and, were he not in health, He would embrace the means to come by it."
+    },
+    {
+      "role": 1,
+      "start": 991.44,
+      "end": 996.96,
+      "text": "Why, so I do. Good Portia, go to bed."
+    },
+    {
+      "role": 9,
+      "start": 996.96,
+      "end": 1017.83,
+      "text": "Is Brutus sick? and is it physical To walk unbraced and suck up the humours Of the dank morning? What, is Brutus sick, And will he steal out of his wholesome bed, To dare the vile contagion of the night And tempt the rheumy and unpurged air To add unto his sickness?"
+    },
+    {
+      "role": 9,
+      "start": 1017.83,
+      "end": 1038.38,
+      "text": "No, my Brutus; You have some sick offence within your mind, Which, by the right and virtue of my place, I ought to know of: and, upon my knees, I charm you, by my once-commended beauty, By all your vows of love and that great vow Which did incorporate and make us one,"
+    },
+    {
+      "role": 9,
+      "start": 1038.38,
+      "end": 1054.24,
+      "text": "That you unfold to me, yourself, your half, Why you are heavy, and what men to-night Have had to resort to you: for here have been Some six or seven, who did hide their faces Even from darkness."
+    },
+    {
+      "role": 1,
+      "start": 1054.24,
+      "end": 1057.96,
+      "text": "Kneel not, gentle Portia."
+    },
+    {
+      "role": 9,
+      "start": 1057.96,
+      "end": 1068.81,
+      "text": "I should not need, if you were gentle Brutus. Within the bond of marriage, tell me, Brutus, Is it excepted I should know no secrets That appertain to you?"
+    },
+    {
+      "role": 9,
+      "start": 1068.81,
+      "end": 1087.01,
+      "text": "Am I yourself But, as it were, in sort or limitation, To keep with you at meals, comfort your bed, And talk to you sometimes? Dwell I but in the suburbs Of your good pleasure? If it be no more, Portia is Brutus' harlot, not his wife."
+    },
+    {
+      "role": 1,
+      "start": 1087.01,
+      "end": 1098.21,
+      "text": "You are my true and honourable wife, As dear to me as are the ruddy drops That visit my sad heart"
+    },
+    {
+      "role": 9,
+      "start": 1098.21,
+      "end": 1113.42,
+      "text": "If this were true, then should I know this secret. I grant I am a woman; but withal A woman that Lord Brutus took to wife: I grant I am a woman; but withal A woman well-reputed, Cato's daughter."
+    },
+    {
+      "role": 9,
+      "start": 1113.42,
+      "end": 1132.62,
+      "text": "Think you I am no stronger than my sex, Being so father'd and so husbanded? Tell me your counsels, I will not disclose 'em: I have made strong proof of my constancy, Giving myself a voluntary wound Here, in the thigh: can I bear that with patience. And not my husband's secrets?"
+    },
+    {
+      "role": 1,
+      "start": 1132.62,
+      "end": 1138.84,
+      "text": "O ye gods, Render me worthy of this noble wife!"
+    },
+    {
+      "role": 0,
+      "start": 1138.84,
+      "end": 1140.72,
+      "text": "Knocking within."
+    },
+    {
+      "role": 1,
+      "start": 1140.72,
+      "end": 1162.91,
+      "text": "Hark, hark! one knocks: Portia, go in awhile; And by and by thy bosom shall partake The secrets of my heart. All my engagements I will construe to thee, All the charactery of my sad brows: Leave me with haste."
+    },
+    {
+      "role": 0,
+      "start": 1162.91,
+      "end": 1164.48,
+      "text": "Exit Portia."
+    },
+    {
+      "role": 1,
+      "start": 1164.48,
+      "end": 1168.08,
+      "text": "Lucius, who's that knocks?"
+    },
+    {
+      "role": 0,
+      "start": 1168.08,
+      "end": 1171.23,
+      "text": "Re-enter Lucius with Ligarius."
+    },
+    {
+      "role": 2,
+      "start": 1171.23,
+      "end": 1174.02,
+      "text": "He is a sick man that would speak with you."
+    },
+    {
+      "role": 1,
+      "start": 1174.02,
+      "end": 1182.41,
+      "text": "Caius Ligarius, that Metellus spake of. Boy, stand aside. Caius Ligarius! how?"
+    },
+    {
+      "role": 10,
+      "start": 1182.41,
+      "end": 1185.52,
+      "text": "Vouchsafe good morrow from a feeble tongue."
+    },
+    {
+      "role": 1,
+      "start": 1185.52,
+      "end": 1193.47,
+      "text": "O, what a time have you chose out, brave Caius, To wear a kerchief! Would you were not sick!"
+    },
+    {
+      "role": 10,
+      "start": 1193.47,
+      "end": 1199.06,
+      "text": "I am not sick, if Brutus have in hand Any exploit worthy the name of honour."
+    },
+    {
+      "role": 1,
+      "start": 1199.06,
+      "end": 1206.33,
+      "text": "Such an exploit have I in hand, Ligarius, Had you a healthful ear to hear of it."
+    },
+    {
+      "role": 10,
+      "start": 1206.33,
+      "end": 1225.94,
+      "text": "By all the gods that Romans bow before, I here discard my sickness! Soul of Rome! Brave son, derived from honourable loins! Thou, like an exorcist, hast conjured up My mortified spirit. Now bid me run, And I will strive with things impossible; Yea, get the better of them. What's to do?"
+    },
+    {
+      "role": 1,
+      "start": 1225.94,
+      "end": 1229.54,
+      "text": "A piece of work that will make sick men whole."
+    },
+    {
+      "role": 10,
+      "start": 1229.54,
+      "end": 1232.68,
+      "text": "But are not some whole that we must make sick?"
+    },
+    {
+      "role": 1,
+      "start": 1232.68,
+      "end": 1245.16,
+      "text": "That must we also. What it is, my Caius, I shall unfold to thee, as we are going To whom it must be done."
+    },
+    {
+      "role": 10,
+      "start": 1245.16,
+      "end": 1254.24,
+      "text": "Set on your foot, And with a heart new-fired I follow you, To do I know not what: but it sufficeth That Brutus leads me on."
+    },
+    {
+      "role": 1,
+      "start": 1254.24,
+      "end": 1255.91,
+      "text": "Follow me, then."
+    },
+    {
+      "role": 0,
+      "start": 1255.91,
+      "end": 1258.41,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "caesar-4-2",
+  "title": "The Meeting at Sardis",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Brutus",
+    "Lucilius",
+    "Pindarus",
+    "Cassius",
+    "First Soldier",
+    "Second Soldier",
+    "Third Soldier"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Denny Sayers",
+    "Christian Al-Kadi",
+    "Nathan Miller",
+    "Christopher Sanner",
+    "Mark I. Smith",
+    "om123",
+    "Lucy Perry"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_04_shakespeare_64kb.mp3",
+  "sourceRange": "00:03:06.20–00:06:25.37",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 199.17,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 12.28,
+      "text": "Camp near Sardis. Before Brutus's tent. Drum. Enter Brutus, Lucilius, Lucius, and Soldiers; Titinius and Pindarus meeting them."
+    },
+    {
+      "role": 1,
+      "start": 12.28,
+      "end": 14.52,
+      "text": "Stand, ho!"
+    },
+    {
+      "role": 2,
+      "start": 14.52,
+      "end": 17.1,
+      "text": "Give the word, ho! and stand."
+    },
+    {
+      "role": 1,
+      "start": 17.1,
+      "end": 20.78,
+      "text": "What now, Lucilius! is Cassius near?"
+    },
+    {
+      "role": 2,
+      "start": 20.78,
+      "end": 26.83,
+      "text": "He is at hand; and Pindarus is come To do you salutation from his master."
+    },
+    {
+      "role": 1,
+      "start": 26.83,
+      "end": 43.95,
+      "text": "He greets me well. Your master, Pindarus, In his own change, or by ill officers, Hath given me some worthy cause to wish Things done, undone: but, if he be at hand, I shall be satisfied."
+    },
+    {
+      "role": 3,
+      "start": 43.95,
+      "end": 48.94,
+      "text": "I do not doubt But that my noble master will appear Such as he is, full of regard and honour."
+    },
+    {
+      "role": 1,
+      "start": 48.94,
+      "end": 57.9,
+      "text": "He is not doubted. A word, Lucilius; How he received you, let me be resolved."
+    },
+    {
+      "role": 2,
+      "start": 57.9,
+      "end": 69.08,
+      "text": "With courtesy and with respect enough; But not with such familiar instances, Nor with such free and friendly conference, As he hath used of old."
+    },
+    {
+      "role": 1,
+      "start": 69.08,
+      "end": 83.73,
+      "text": "Thou hast described A hot friend cooling: ever note, Lucilius, When love begins to sicken and decay, It useth an enforced ceremony."
+    },
+    {
+      "role": 1,
+      "start": 83.73,
+      "end": 107.27,
+      "text": "There are no tricks in plain and simple faith; But hollow men, like horses hot at hand, Make gallant show and promise of their mettle; But when they should endure the bloody spur, They fall their crests, and, like deceitful jades, Sink in the trial. Comes his army on?"
+    },
+    {
+      "role": 2,
+      "start": 107.27,
+      "end": 115.37,
+      "text": "They mean this night in Sardis to be quarter'd; The greater part, the horse in general, Are come with Cassius."
+    },
+    {
+      "role": 1,
+      "start": 115.37,
+      "end": 118.16,
+      "text": "Hark! he is arrived."
+    },
+    {
+      "role": 0,
+      "start": 118.16,
+      "end": 119.8,
+      "text": "Low march within."
+    },
+    {
+      "role": 1,
+      "start": 119.8,
+      "end": 122.76,
+      "text": "March gently on to meet him."
+    },
+    {
+      "role": 0,
+      "start": 122.76,
+      "end": 125.67,
+      "text": "Enter Cassius and his powers."
+    },
+    {
+      "role": 4,
+      "start": 125.67,
+      "end": 126.92,
+      "text": "Stand, ho!"
+    },
+    {
+      "role": 1,
+      "start": 126.92,
+      "end": 130.15,
+      "text": "Stand, ho! Speak the word along."
+    },
+    {
+      "role": 5,
+      "start": 130.15,
+      "end": 131.59,
+      "text": "Stand!"
+    },
+    {
+      "role": 6,
+      "start": 131.59,
+      "end": 132.88,
+      "text": "Stand!"
+    },
+    {
+      "role": 7,
+      "start": 132.88,
+      "end": 134.48,
+      "text": "Stand!"
+    },
+    {
+      "role": 4,
+      "start": 134.48,
+      "end": 137.46,
+      "text": "Most noble brother, you have done me wrong."
+    },
+    {
+      "role": 1,
+      "start": 137.46,
+      "end": 147.93,
+      "text": "Judge me, you gods! wrong I mine enemies? And, if not so, how should I wrong a brother?"
+    },
+    {
+      "role": 4,
+      "start": 147.93,
+      "end": 152.2,
+      "text": "Brutus, this sober form of yours hides wrongs; And when you do them--"
+    },
+    {
+      "role": 1,
+      "start": 152.2,
+      "end": 178.38,
+      "text": "Cassius, be content. Speak your griefs softly: I do know you well. Before the eyes of both our armies here, Which should perceive nothing but love from us, Let us not wrangle: bid them move away; Then in my tent, Cassius, enlarge your griefs, And I will give you audience."
+    },
+    {
+      "role": 4,
+      "start": 178.38,
+      "end": 182.88,
+      "text": "Pindarus, Bid our commanders lead their charges off A little from this ground."
+    },
+    {
+      "role": 1,
+      "start": 182.88,
+      "end": 196.75,
+      "text": "Lucilius, do you the like; and let no man Come to our tent till we have done our conference. Let Lucius and Titinius guard our door."
+    },
+    {
+      "role": 0,
+      "start": 196.75,
+      "end": 199.17,
+      "text": "Exeunt."
+    }
+  ]
+}

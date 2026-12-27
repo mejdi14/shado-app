@@ -1,0 +1,1163 @@
+{
+  "id": "caesar-4-3",
+  "title": "The Quarrel in the Tent",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene III",
+  "roles": [
+    "Narrator",
+    "Cassius",
+    "Brutus",
+    "Poet",
+    "Lucilius",
+    "Messala",
+    "Titinius & Messala",
+    "Lucius",
+    "Varro",
+    "Ghost",
+    "Claudius",
+    "Varro & Claudius"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "Christopher Sanner",
+    "Denny Sayers",
+    "Nathan Miller",
+    "Christian Al-Kadi",
+    "Arielle Lipshaw",
+    "Chris Sellers & Arielle Lipshaw",
+    "MGVestal",
+    "Lucy Perry",
+    "LibriVox cast",
+    "Sonja",
+    "Lucy Perry & Sonja"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_04_shakespeare_64kb.mp3",
+  "sourceRange": "00:06:28.12–00:26:22.91",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 1194.79,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.08,
+      "text": "Brutus's tent. Enter Brutus and Cassius."
+    },
+    {
+      "role": 1,
+      "start": 5.08,
+      "end": 16.72,
+      "text": "That you have wrong'd me doth appear in this: You have condemn'd and noted Lucius Pella For taking bribes here of the Sardians; Wherein my letters, praying on his side, Because I knew the man, were slighted off."
+    },
+    {
+      "role": 2,
+      "start": 16.72,
+      "end": 20.48,
+      "text": "You wronged yourself to write in such a case."
+    },
+    {
+      "role": 1,
+      "start": 20.48,
+      "end": 25.0,
+      "text": "In such a time as this it is not meet That every nice offence should bear his comment."
+    },
+    {
+      "role": 2,
+      "start": 25.0,
+      "end": 38.06,
+      "text": "Let me tell you, Cassius, you yourself Are much condemn'd to have an itching palm; To sell and mart your offices for gold To undeservers."
+    },
+    {
+      "role": 1,
+      "start": 38.06,
+      "end": 45.38,
+      "text": "I an itching palm! You know that you are Brutus that speak this, Or, by the gods, this speech were else your last."
+    },
+    {
+      "role": 2,
+      "start": 45.38,
+      "end": 54.59,
+      "text": "The name of Cassius honours this corruption, And chastisement doth therefore hide his head."
+    },
+    {
+      "role": 1,
+      "start": 54.59,
+      "end": 56.3,
+      "text": "Chastisement!"
+    },
+    {
+      "role": 2,
+      "start": 56.3,
+      "end": 81.88,
+      "text": "Remember March, the ides of March remember: Did not great Julius bleed for justice' sake? What villain touch'd his body, that did stab, And not for justice? What, shall one of us That struck the foremost man of all this world But for supporting robbers,"
+    },
+    {
+      "role": 2,
+      "start": 81.88,
+      "end": 101.41,
+      "text": "shall we now Contaminate our fingers with base bribes, And sell the mighty space of our large honours For so much trash as may be grasped thus? I had rather be a dog, and bay the moon, Than such a Roman."
+    },
+    {
+      "role": 1,
+      "start": 101.41,
+      "end": 110.42,
+      "text": "Brutus, bay not me; I'll not endure it: you forget yourself, To hedge me in; I am a soldier, I, Older in practise, abler than yourself To make conditions."
+    },
+    {
+      "role": 2,
+      "start": 110.42,
+      "end": 113.47,
+      "text": "Go to; you are not, Cassius."
+    },
+    {
+      "role": 1,
+      "start": 113.47,
+      "end": 114.63,
+      "text": "I am."
+    },
+    {
+      "role": 2,
+      "start": 114.63,
+      "end": 117.54,
+      "text": "I say you are not."
+    },
+    {
+      "role": 1,
+      "start": 117.54,
+      "end": 122.88,
+      "text": "Urge me no more, I shall forget myself; Have mind upon your health, tempt me no further."
+    },
+    {
+      "role": 2,
+      "start": 122.88,
+      "end": 125.69,
+      "text": "Away, slight man!"
+    },
+    {
+      "role": 1,
+      "start": 125.69,
+      "end": 126.99,
+      "text": "Is't possible?"
+    },
+    {
+      "role": 2,
+      "start": 126.99,
+      "end": 139.12,
+      "text": "Hear me, for I will speak. Must I give way and room to your rash choler? Shall I be frighted when a madman stares?"
+    },
+    {
+      "role": 1,
+      "start": 139.12,
+      "end": 141.96,
+      "text": "O ye gods, ye gods! must I endure all this?"
+    },
+    {
+      "role": 2,
+      "start": 141.96,
+      "end": 163.76,
+      "text": "All this! ay, more: fret till your proud heart break; Go show your slaves how choleric you are, And make your bondmen tremble. Must I budge? Must I observe you? must I stand and crouch Under your testy humour?"
+    },
+    {
+      "role": 2,
+      "start": 163.76,
+      "end": 181.2,
+      "text": "By the gods You shall digest the venom of your spleen, Though it do split you; for, from this day forth, I'll use you for my mirth, yea, for my laughter, When you are waspish."
+    },
+    {
+      "role": 1,
+      "start": 181.2,
+      "end": 182.59,
+      "text": "Is it come to this?"
+    },
+    {
+      "role": 2,
+      "start": 182.59,
+      "end": 201.46,
+      "text": "You say you are a better soldier: Let it appear so; make your vaunting true, And it shall please me well: for mine own part, I shall be glad to learn of noble men."
+    },
+    {
+      "role": 1,
+      "start": 201.46,
+      "end": 207.78,
+      "text": "You wrong me every way; you wrong me, Brutus; I said, an elder soldier, not a better: Did I say 'better'?"
+    },
+    {
+      "role": 2,
+      "start": 207.78,
+      "end": 210.85,
+      "text": "If you did, I care not."
+    },
+    {
+      "role": 1,
+      "start": 210.85,
+      "end": 213.61,
+      "text": "When Caesar lived, he durst not thus have moved me."
+    },
+    {
+      "role": 2,
+      "start": 213.61,
+      "end": 219.15,
+      "text": "Peace, peace! you durst not so have tempted him."
+    },
+    {
+      "role": 1,
+      "start": 219.15,
+      "end": 220.78,
+      "text": "I durst not!"
+    },
+    {
+      "role": 2,
+      "start": 220.78,
+      "end": 221.71,
+      "text": "No."
+    },
+    {
+      "role": 1,
+      "start": 221.71,
+      "end": 223.62,
+      "text": "What, durst not tempt him!"
+    },
+    {
+      "role": 2,
+      "start": 223.62,
+      "end": 226.61,
+      "text": "For your life you durst not!"
+    },
+    {
+      "role": 1,
+      "start": 226.61,
+      "end": 231.52,
+      "text": "Do not presume too much upon my love; I may do that I shall be sorry for."
+    },
+    {
+      "role": 2,
+      "start": 231.52,
+      "end": 249.83,
+      "text": "You have done that you should be sorry for. There is no terror, Cassius, in your threats, For I am arm'd so strong in honesty That they pass by me as the idle wind, Which I respect not."
+    },
+    {
+      "role": 2,
+      "start": 249.83,
+      "end": 275.8,
+      "text": "I did send to you For certain sums of gold, which you denied me: For I can raise no money by vile means: By heaven, I had rather coin my heart, And drop my blood for drachmas, than to wring From the hard hands of peasants their vile trash By any indirection:"
+    },
+    {
+      "role": 2,
+      "start": 275.8,
+      "end": 308.02,
+      "text": "I did send To you for gold to pay my legions, Which you denied me: was that done like Cassius? Should I have answer'd Caius Cassius so? When Marcus Brutus grows so covetous, To lock such rascal counters from his friends, Be ready, gods, with all your thunderbolts; Dash him to pieces!"
+    },
+    {
+      "role": 1,
+      "start": 308.02,
+      "end": 309.88,
+      "text": "I denied you not."
+    },
+    {
+      "role": 2,
+      "start": 309.88,
+      "end": 311.68,
+      "text": "You did."
+    },
+    {
+      "role": 1,
+      "start": 311.68,
+      "end": 322.08,
+      "text": "I did not: he was but a fool that brought My answer back. Brutus hath rived my heart: A friend should bear his friend's infirmities, But Brutus makes mine greater than they are."
+    },
+    {
+      "role": 2,
+      "start": 322.08,
+      "end": 326.32,
+      "text": "I do not, till you practise them on me."
+    },
+    {
+      "role": 1,
+      "start": 326.32,
+      "end": 327.96,
+      "text": "You love me not."
+    },
+    {
+      "role": 2,
+      "start": 327.96,
+      "end": 330.68,
+      "text": "I do not like your faults."
+    },
+    {
+      "role": 1,
+      "start": 330.68,
+      "end": 333.52,
+      "text": "A friendly eye could never see such faults."
+    },
+    {
+      "role": 2,
+      "start": 333.52,
+      "end": 340.53,
+      "text": "A flatterer's would not, though they do appear As huge as high Olympus."
+    },
+    {
+      "role": 1,
+      "start": 340.53,
+      "end": 358.18,
+      "text": "Come, Antony, and young Octavius, come, Revenge yourselves alone on Cassius, For Cassius is aweary of the world; Hated by one he loves; braved by his brother; Cheque'd like a bondman; all his faults observed, Set in a note-book, learn'd, and conn'd by rote, To cast into my teeth."
+    },
+    {
+      "role": 1,
+      "start": 358.18,
+      "end": 371.28,
+      "text": "O, I could weep My spirit from mine eyes! There is my dagger, And here my naked breast; within, a heart Dearer than Plutus' mine, richer than gold: If that thou be'st a Roman, take it forth;"
+    },
+    {
+      "role": 1,
+      "start": 371.28,
+      "end": 381.86,
+      "text": "I, that denied thee gold, will give my heart: Strike, as thou didst at Caesar; for, I know, When thou didst hate him worst, thou lovedst him better Than ever thou lovedst Cassius."
+    },
+    {
+      "role": 2,
+      "start": 381.86,
+      "end": 409.96,
+      "text": "Sheathe your dagger: Be angry when you will, it shall have scope; Do what you will, dishonour shall be humour. O Cassius, you are yoked with a lamb That carries anger as the flint bears fire; Who, much enforced, shows a hasty spark, And straight is cold again."
+    },
+    {
+      "role": 1,
+      "start": 409.96,
+      "end": 415.82,
+      "text": "Hath Cassius lived To be but mirth and laughter to his Brutus, When grief, and blood ill-temper'd, vexeth him?"
+    },
+    {
+      "role": 2,
+      "start": 415.82,
+      "end": 420.26,
+      "text": "When I spoke that, I was ill-temper'd too."
+    },
+    {
+      "role": 1,
+      "start": 420.26,
+      "end": 423.54,
+      "text": "Do you confess so much? Give me your hand."
+    },
+    {
+      "role": 2,
+      "start": 423.54,
+      "end": 425.53,
+      "text": "And my heart too."
+    },
+    {
+      "role": 1,
+      "start": 425.53,
+      "end": 427.14,
+      "text": "O Brutus!"
+    },
+    {
+      "role": 2,
+      "start": 427.14,
+      "end": 428.58,
+      "text": "What's the matter?"
+    },
+    {
+      "role": 1,
+      "start": 428.58,
+      "end": 434.12,
+      "text": "Have not you love enough to bear with me, When that rash humour which my mother gave me Makes me forgetful?"
+    },
+    {
+      "role": 2,
+      "start": 434.12,
+      "end": 447.37,
+      "text": "Yes, Cassius; and, from henceforth, When you are over-earnest with your Brutus, He'll think your mother chides, and leave you so."
+    },
+    {
+      "role": 0,
+      "start": 447.37,
+      "end": 448.94,
+      "text": "Within."
+    },
+    {
+      "role": 3,
+      "start": 448.94,
+      "end": 455.42,
+      "text": "Let me go in to see the generals; There is some grudge between 'em, 'tis not meet They be alone."
+    },
+    {
+      "role": 0,
+      "start": 455.42,
+      "end": 456.54,
+      "text": "Within."
+    },
+    {
+      "role": 4,
+      "start": 456.54,
+      "end": 458.69,
+      "text": "You shall not come to them."
+    },
+    {
+      "role": 0,
+      "start": 458.69,
+      "end": 460.01,
+      "text": "Within."
+    },
+    {
+      "role": 3,
+      "start": 460.01,
+      "end": 462.28,
+      "text": "Nothing but death shall stay me."
+    },
+    {
+      "role": 0,
+      "start": 462.28,
+      "end": 467.2,
+      "text": "Enter Poet, followed by Lucilius, Titinius, and Lucius."
+    },
+    {
+      "role": 1,
+      "start": 467.2,
+      "end": 468.94,
+      "text": "How now! what's the matter?"
+    },
+    {
+      "role": 3,
+      "start": 468.94,
+      "end": 478.25,
+      "text": "For shame, you generals! what do you mean? Love, and be friends, as two such men should be; For I have seen more years, I'm sure, than ye."
+    },
+    {
+      "role": 1,
+      "start": 478.25,
+      "end": 482.18,
+      "text": "Ha, ha! how vilely doth this cynic rhyme!"
+    },
+    {
+      "role": 2,
+      "start": 482.18,
+      "end": 486.6,
+      "text": "Get you hence, sirrah; saucy fellow, hence!"
+    },
+    {
+      "role": 1,
+      "start": 486.6,
+      "end": 489.24,
+      "text": "Bear with him, Brutus; 'tis his fashion."
+    },
+    {
+      "role": 2,
+      "start": 489.24,
+      "end": 498.7,
+      "text": "I'll know his humour, when he knows his time: What should the wars do with these jigging fools? Companion, hence!"
+    },
+    {
+      "role": 1,
+      "start": 498.7,
+      "end": 500.4,
+      "text": "Away, away, be gone."
+    },
+    {
+      "role": 0,
+      "start": 500.4,
+      "end": 501.96,
+      "text": "Exit Poet."
+    },
+    {
+      "role": 2,
+      "start": 501.96,
+      "end": 508.74,
+      "text": "Lucilius and Titinius, bid the commanders Prepare to lodge their companies to-night."
+    },
+    {
+      "role": 1,
+      "start": 508.74,
+      "end": 511.94,
+      "text": "And come yourselves, and bring Messala with you Immediately to us."
+    },
+    {
+      "role": 0,
+      "start": 511.94,
+      "end": 515.0,
+      "text": "Exeunt Lucilius and Titinius."
+    },
+    {
+      "role": 2,
+      "start": 515.0,
+      "end": 518.23,
+      "text": "Lucius, a bowl of wine!"
+    },
+    {
+      "role": 0,
+      "start": 518.23,
+      "end": 520.08,
+      "text": "Exit Lucius."
+    },
+    {
+      "role": 1,
+      "start": 520.08,
+      "end": 522.26,
+      "text": "I did not think you could have been so angry."
+    },
+    {
+      "role": 2,
+      "start": 522.26,
+      "end": 527.32,
+      "text": "O Cassius, I am sick of many griefs."
+    },
+    {
+      "role": 1,
+      "start": 527.32,
+      "end": 531.44,
+      "text": "Of your philosophy you make no use, If you give place to accidental evils."
+    },
+    {
+      "role": 2,
+      "start": 531.44,
+      "end": 538.81,
+      "text": "No man bears sorrow better. Portia is dead."
+    },
+    {
+      "role": 1,
+      "start": 538.81,
+      "end": 541.08,
+      "text": "Ha! Portia!"
+    },
+    {
+      "role": 2,
+      "start": 541.08,
+      "end": 542.44,
+      "text": "She is dead."
+    },
+    {
+      "role": 1,
+      "start": 542.44,
+      "end": 548.9,
+      "text": "How 'scaped I killing when I cross'd you so? O insupportable and touching loss! Upon what sickness?"
+    },
+    {
+      "role": 2,
+      "start": 548.9,
+      "end": 573.19,
+      "text": "Impatient of my absence, And grief that young Octavius with Mark Antony Have made themselves so strong:--for with her death That tidings came;--with this she fell distract, And, her attendants absent, swallow'd fire."
+    },
+    {
+      "role": 1,
+      "start": 573.19,
+      "end": 574.8,
+      "text": "And died so?"
+    },
+    {
+      "role": 2,
+      "start": 574.8,
+      "end": 576.72,
+      "text": "Even so."
+    },
+    {
+      "role": 1,
+      "start": 576.72,
+      "end": 579.54,
+      "text": "O ye immortal gods!"
+    },
+    {
+      "role": 0,
+      "start": 579.54,
+      "end": 583.02,
+      "text": "Re-enter Lucius, with wine and taper."
+    },
+    {
+      "role": 2,
+      "start": 583.02,
+      "end": 594.29,
+      "text": "Speak no more of her. Give me a bowl of wine. In this I bury all unkindness, Cassius."
+    },
+    {
+      "role": 1,
+      "start": 594.29,
+      "end": 602.04,
+      "text": "My heart is thirsty for that noble pledge. Fill, Lucius, till the wine o'erswell the cup; I cannot drink too much of Brutus' love."
+    },
+    {
+      "role": 2,
+      "start": 602.04,
+      "end": 604.1,
+      "text": "Come in, Titinius!"
+    },
+    {
+      "role": 0,
+      "start": 604.1,
+      "end": 608.85,
+      "text": "Exit Lucius. Re-enter Titinius, with Messala."
+    },
+    {
+      "role": 2,
+      "start": 608.85,
+      "end": 618.32,
+      "text": "Welcome, good Messala. Now sit we close about this taper here, And call in question our necessities."
+    },
+    {
+      "role": 1,
+      "start": 618.32,
+      "end": 620.54,
+      "text": "Portia, art thou gone?"
+    },
+    {
+      "role": 2,
+      "start": 620.54,
+      "end": 635.24,
+      "text": "No more, I pray you. Messala, I have here received letters, That young Octavius and Mark Antony Come down upon us with a mighty power, Bending their expedition toward Philippi."
+    },
+    {
+      "role": 5,
+      "start": 635.24,
+      "end": 638.16,
+      "text": "Myself have letters of the selfsame tenor."
+    },
+    {
+      "role": 2,
+      "start": 638.16,
+      "end": 639.81,
+      "text": "With what addition?"
+    },
+    {
+      "role": 5,
+      "start": 639.81,
+      "end": 647.23,
+      "text": "That by proscription and bills of outlawry, Octavius, Antony, and Lepidus, Have put to death an hundred senators."
+    },
+    {
+      "role": 2,
+      "start": 647.23,
+      "end": 658.93,
+      "text": "Therein our letters do not well agree; Mine speak of seventy senators that died By their proscriptions, Cicero being one."
+    },
+    {
+      "role": 1,
+      "start": 658.93,
+      "end": 660.44,
+      "text": "Cicero one!"
+    },
+    {
+      "role": 5,
+      "start": 660.44,
+      "end": 666.5,
+      "text": "Cicero is dead, And by that order of proscription. Had you your letters from your wife, my lord?"
+    },
+    {
+      "role": 2,
+      "start": 666.5,
+      "end": 668.61,
+      "text": "No, Messala."
+    },
+    {
+      "role": 5,
+      "start": 668.61,
+      "end": 670.9,
+      "text": "Nor nothing in your letters writ of her?"
+    },
+    {
+      "role": 2,
+      "start": 670.9,
+      "end": 672.91,
+      "text": "Nothing, Messala."
+    },
+    {
+      "role": 5,
+      "start": 672.91,
+      "end": 675.03,
+      "text": "That, methinks, is strange."
+    },
+    {
+      "role": 2,
+      "start": 675.03,
+      "end": 680.06,
+      "text": "Why ask you? hear you aught of her in yours?"
+    },
+    {
+      "role": 5,
+      "start": 680.06,
+      "end": 681.22,
+      "text": "No, my lord."
+    },
+    {
+      "role": 2,
+      "start": 681.22,
+      "end": 685.98,
+      "text": "Now, as you are a Roman, tell me true."
+    },
+    {
+      "role": 5,
+      "start": 685.98,
+      "end": 691.66,
+      "text": "Then like a Roman bear the truth I tell: For certain she is dead, and by strange manner."
+    },
+    {
+      "role": 2,
+      "start": 691.66,
+      "end": 706.87,
+      "text": "Why, farewell, Portia. We must die, Messala: With meditating that she must die once, I have the patience to endure it now."
+    },
+    {
+      "role": 5,
+      "start": 706.87,
+      "end": 709.98,
+      "text": "Even so great men great losses should endure."
+    },
+    {
+      "role": 1,
+      "start": 709.98,
+      "end": 714.75,
+      "text": "I have as much of this in art as you, But yet my nature could not bear it so."
+    },
+    {
+      "role": 2,
+      "start": 714.75,
+      "end": 721.96,
+      "text": "Well, to our work alive. What do you think Of marching to Philippi presently?"
+    },
+    {
+      "role": 1,
+      "start": 721.96,
+      "end": 723.77,
+      "text": "I do not think it good."
+    },
+    {
+      "role": 2,
+      "start": 723.77,
+      "end": 725.38,
+      "text": "Your reason?"
+    },
+    {
+      "role": 1,
+      "start": 725.38,
+      "end": 738.83,
+      "text": "This it is: 'Tis better that the enemy seek us: So shall he waste his means, weary his soldiers, Doing himself offence; whilst we, lying still, Are full of rest, defense, and nimbleness."
+    },
+    {
+      "role": 2,
+      "start": 738.83,
+      "end": 754.66,
+      "text": "Good reasons must, of force, give place to better. The people 'twixt Philippi and this ground Do stand but in a forced affection; For they have grudged us contribution:"
+    },
+    {
+      "role": 2,
+      "start": 754.66,
+      "end": 775.67,
+      "text": "The enemy, marching along by them, By them shall make a fuller number up, Come on refresh'd, new-added, and encouraged; From which advantage shall we cut him off, If at Philippi we do face him there, These people at our back."
+    },
+    {
+      "role": 1,
+      "start": 775.67,
+      "end": 777.3,
+      "text": "Hear me, good brother."
+    },
+    {
+      "role": 2,
+      "start": 777.3,
+      "end": 796.14,
+      "text": "Under your pardon. You must note beside, That we have tried the utmost of our friends, Our legions are brim-full, our cause is ripe: The enemy increaseth every day; We, at the height, are ready to decline."
+    },
+    {
+      "role": 2,
+      "start": 796.14,
+      "end": 823.7,
+      "text": "There is a tide in the affairs of men, Which, taken at the flood, leads on to fortune; Omitted, all the voyage of their life Is bound in shallows and in miseries. On such a full sea are we now afloat; And we must take the current when it serves, Or lose our ventures."
+    },
+    {
+      "role": 1,
+      "start": 823.7,
+      "end": 828.35,
+      "text": "Then, with your will, go on; We'll along ourselves, and meet them at Philippi."
+    },
+    {
+      "role": 2,
+      "start": 828.35,
+      "end": 841.83,
+      "text": "The deep of night is crept upon our talk, And nature must obey necessity; Which we will niggard with a little rest. There is no more to say?"
+    },
+    {
+      "role": 1,
+      "start": 841.83,
+      "end": 847.04,
+      "text": "No more. Good night: Early to-morrow will we rise, and hence."
+    },
+    {
+      "role": 2,
+      "start": 847.04,
+      "end": 848.3,
+      "text": "Lucius!"
+    },
+    {
+      "role": 0,
+      "start": 848.3,
+      "end": 850.31,
+      "text": "Enter Lucius."
+    },
+    {
+      "role": 2,
+      "start": 850.31,
+      "end": 851.66,
+      "text": "My gown."
+    },
+    {
+      "role": 0,
+      "start": 851.66,
+      "end": 853.52,
+      "text": "Exit Lucius."
+    },
+    {
+      "role": 2,
+      "start": 853.52,
+      "end": 864.0,
+      "text": "Farewell, good Messala: Good night, Titinius. Noble, noble Cassius, Good night, and good repose."
+    },
+    {
+      "role": 1,
+      "start": 864.0,
+      "end": 873.22,
+      "text": "O my dear brother! This was an ill beginning of the night: Never come such division 'tween our souls! Let it not, Brutus."
+    },
+    {
+      "role": 2,
+      "start": 873.22,
+      "end": 875.05,
+      "text": "Every thing is well."
+    },
+    {
+      "role": 1,
+      "start": 875.05,
+      "end": 876.58,
+      "text": "Good night, my lord."
+    },
+    {
+      "role": 2,
+      "start": 876.58,
+      "end": 878.9,
+      "text": "Good night, good brother."
+    },
+    {
+      "role": 6,
+      "start": 878.9,
+      "end": 880.79,
+      "text": "Good night, Lord Brutus."
+    },
+    {
+      "role": 2,
+      "start": 880.79,
+      "end": 882.75,
+      "text": "Farewell, every one."
+    },
+    {
+      "role": 0,
+      "start": 882.75,
+      "end": 887.81,
+      "text": "Exeunt all but Brutus. Re-enter Lucius, with the gown."
+    },
+    {
+      "role": 2,
+      "start": 887.81,
+      "end": 891.61,
+      "text": "Give me the gown. Where is thy instrument?"
+    },
+    {
+      "role": 7,
+      "start": 891.61,
+      "end": 893.02,
+      "text": "Here in the tent."
+    },
+    {
+      "role": 2,
+      "start": 893.02,
+      "end": 907.41,
+      "text": "What, thou speak'st drowsily? Poor knave, I blame thee not; thou art o'er-watch'd. Call Claudius and some other of my men: I'll have them sleep on cushions in my tent."
+    },
+    {
+      "role": 7,
+      "start": 907.41,
+      "end": 909.34,
+      "text": "Varro and Claudius!"
+    },
+    {
+      "role": 0,
+      "start": 909.34,
+      "end": 912.12,
+      "text": "Enter Varro and Claudius."
+    },
+    {
+      "role": 8,
+      "start": 912.12,
+      "end": 913.78,
+      "text": "Calls my lord?"
+    },
+    {
+      "role": 2,
+      "start": 913.78,
+      "end": 924.38,
+      "text": "I pray you, sirs, lie in my tent and sleep; It may be I shall raise you by and by On business to my brother Cassius."
+    },
+    {
+      "role": 8,
+      "start": 924.38,
+      "end": 927.33,
+      "text": "So please you, we will stand and watch your pleasure."
+    },
+    {
+      "role": 2,
+      "start": 927.33,
+      "end": 942.71,
+      "text": "I will not have it so: lie down, good sirs; It may be I shall otherwise bethink me. Look, Lucius, here's the book I sought for so; I put it in the pocket of my gown."
+    },
+    {
+      "role": 0,
+      "start": 942.71,
+      "end": 945.38,
+      "text": "Varro and Claudius lie down."
+    },
+    {
+      "role": 7,
+      "start": 945.38,
+      "end": 948.75,
+      "text": "I was sure your lordship did not give it me."
+    },
+    {
+      "role": 2,
+      "start": 948.75,
+      "end": 961.6,
+      "text": "Bear with me, good boy, I am much forgetful. Canst thou hold up thy heavy eyes awhile, And touch thy instrument a strain or two?"
+    },
+    {
+      "role": 7,
+      "start": 961.6,
+      "end": 965.62,
+      "text": "Ay, my lord, an't please you."
+    },
+    {
+      "role": 2,
+      "start": 965.62,
+      "end": 972.78,
+      "text": "It does, my boy: I trouble thee too much, but thou art willing."
+    },
+    {
+      "role": 7,
+      "start": 972.78,
+      "end": 974.58,
+      "text": "It is my duty, sir."
+    },
+    {
+      "role": 2,
+      "start": 974.58,
+      "end": 982.9,
+      "text": "I should not urge thy duty past thy might; I know young bloods look for a time of rest."
+    },
+    {
+      "role": 7,
+      "start": 982.9,
+      "end": 984.96,
+      "text": "I have slept, my lord, already."
+    },
+    {
+      "role": 2,
+      "start": 984.96,
+      "end": 997.7,
+      "text": "It was well done; and thou shalt sleep again; I will not hold thee long: if I do live, I will be good to thee."
+    },
+    {
+      "role": 0,
+      "start": 997.7,
+      "end": 999.86,
+      "text": "Music, and a song."
+    },
+    {
+      "role": 2,
+      "start": 999.86,
+      "end": 1021.02,
+      "text": "This is a sleepy tune. O murderous slumber, Lay'st thou thy leaden mace upon my boy, That plays thee music? Gentle knave, good night; I will not do thee so much wrong to wake thee:"
+    },
+    {
+      "role": 2,
+      "start": 1021.02,
+      "end": 1044.74,
+      "text": "If thou dost nod, thou break'st thy instrument; I'll take it from thee; and, good boy, good night. Let me see, let me see; is not the leaf turn'd down Where I left reading? Here it is, I think."
+    },
+    {
+      "role": 0,
+      "start": 1044.74,
+      "end": 1047.33,
+      "text": "Enter the Ghost of Caesar."
+    },
+    {
+      "role": 2,
+      "start": 1047.33,
+      "end": 1066.32,
+      "text": "How ill this taper burns! Ha! who comes here? I think it is the weakness of mine eyes That shapes this monstrous apparition. It comes upon me. Art thou any thing?"
+    },
+    {
+      "role": 2,
+      "start": 1066.32,
+      "end": 1081.17,
+      "text": "Art thou some god, some angel, or some devil, That makest my blood cold and my hair to stare? Speak to me what thou art."
+    },
+    {
+      "role": 9,
+      "start": 1081.17,
+      "end": 1085.03,
+      "text": "Thy evil spirit, Brutus."
+    },
+    {
+      "role": 2,
+      "start": 1085.03,
+      "end": 1088.16,
+      "text": "Why comest thou?"
+    },
+    {
+      "role": 9,
+      "start": 1088.16,
+      "end": 1093.06,
+      "text": "To tell thee thou shalt see me at Philippi."
+    },
+    {
+      "role": 2,
+      "start": 1093.06,
+      "end": 1098.21,
+      "text": "Well; then I shall see thee again?"
+    },
+    {
+      "role": 9,
+      "start": 1098.21,
+      "end": 1101.06,
+      "text": "Ay, at Philippi."
+    },
+    {
+      "role": 2,
+      "start": 1101.06,
+      "end": 1107.36,
+      "text": "Why, I will see thee at Philippi, then."
+    },
+    {
+      "role": 0,
+      "start": 1107.36,
+      "end": 1109.1,
+      "text": "Exit Ghost."
+    },
+    {
+      "role": 2,
+      "start": 1109.1,
+      "end": 1128.68,
+      "text": "Now I have taken heart thou vanishest: Ill spirit, I would hold more talk with thee. Boy, Lucius! Varro! Claudius! Sirs, awake! Claudius!"
+    },
+    {
+      "role": 7,
+      "start": 1128.68,
+      "end": 1131.18,
+      "text": "The strings, my lord, are false."
+    },
+    {
+      "role": 2,
+      "start": 1131.18,
+      "end": 1136.94,
+      "text": "He thinks he still is at his instrument. Lucius, awake!"
+    },
+    {
+      "role": 7,
+      "start": 1136.94,
+      "end": 1138.96,
+      "text": "My lord?"
+    },
+    {
+      "role": 2,
+      "start": 1138.96,
+      "end": 1144.4,
+      "text": "Didst thou dream, Lucius, that thou so criedst out?"
+    },
+    {
+      "role": 7,
+      "start": 1144.4,
+      "end": 1146.76,
+      "text": "My lord, I do not know that I did cry."
+    },
+    {
+      "role": 2,
+      "start": 1146.76,
+      "end": 1152.93,
+      "text": "Yes, that thou didst: didst thou see any thing?"
+    },
+    {
+      "role": 7,
+      "start": 1152.93,
+      "end": 1154.35,
+      "text": "Nothing, my lord."
+    },
+    {
+      "role": 2,
+      "start": 1154.35,
+      "end": 1158.89,
+      "text": "Sleep again, Lucius. Sirrah Claudius!"
+    },
+    {
+      "role": 0,
+      "start": 1158.89,
+      "end": 1160.05,
+      "text": "To Varro."
+    },
+    {
+      "role": 2,
+      "start": 1160.05,
+      "end": 1162.08,
+      "text": "Fellow thou, awake!"
+    },
+    {
+      "role": 8,
+      "start": 1162.08,
+      "end": 1162.9,
+      "text": "My lord?"
+    },
+    {
+      "role": 10,
+      "start": 1162.9,
+      "end": 1163.76,
+      "text": "My lord?"
+    },
+    {
+      "role": 2,
+      "start": 1163.76,
+      "end": 1169.06,
+      "text": "Why did you so cry out, sirs, in your sleep?"
+    },
+    {
+      "role": 11,
+      "start": 1169.06,
+      "end": 1170.62,
+      "text": "Did we, my lord?"
+    },
+    {
+      "role": 2,
+      "start": 1170.62,
+      "end": 1175.35,
+      "text": "Ay: saw you any thing?"
+    },
+    {
+      "role": 8,
+      "start": 1175.35,
+      "end": 1177.28,
+      "text": "No, my lord, I saw nothing."
+    },
+    {
+      "role": 10,
+      "start": 1177.28,
+      "end": 1178.62,
+      "text": "Nor I, my lord."
+    },
+    {
+      "role": 2,
+      "start": 1178.62,
+      "end": 1191.7,
+      "text": "Go and commend me to my brother Cassius; Bid him set on his powers betimes before, And we will follow."
+    },
+    {
+      "role": 11,
+      "start": 1191.7,
+      "end": 1193.4,
+      "text": "It shall be done, my lord."
+    },
+    {
+      "role": 0,
+      "start": 1193.4,
+      "end": 1194.79,
+      "text": "Exeunt."
+    }
+  ]
+}

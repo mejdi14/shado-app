@@ -1,0 +1,369 @@
+{
+  "id": "caesar-1-3",
+  "title": "The Storm over Rome",
+  "play": "Julius Caesar",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "Cicero",
+    "Casca",
+    "Cassius",
+    "Cinna"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "David Lawrence",
+    "mb",
+    "Christopher Sanner",
+    "Sonja"
+  ],
+  "sourceURL": "https://archive.org/download/juliuscaesar_1002_librivox/juliuscaesar_01_shakespeare_64kb.mp3",
+  "sourceRange": "00:21:44.71–00:30:27.13",
+  "textURL": "https://shakespeare.mit.edu/julius_caesar/full.html",
+  "duration": 522.42,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.28,
+      "text": "The same. A street. Thunder and lightning. Enter from opposite sides, Casca, with his sword drawn, and Cicero."
+    },
+    {
+      "role": 1,
+      "start": 9.28,
+      "end": 15.43,
+      "text": "Good even, Casca: brought you Caesar home? Why are you breathless? and why stare you so?"
+    },
+    {
+      "role": 2,
+      "start": 15.43,
+      "end": 35.89,
+      "text": "Are not you moved, when all the sway of earth Shakes like a thing unfirm? O Cicero, I have seen tempests, when the scolding winds Have rived the knotty oaks, and I have seen The ambitious ocean swell and rage and foam, To be exalted with the threatening clouds:"
+    },
+    {
+      "role": 2,
+      "start": 35.89,
+      "end": 51.03,
+      "text": "But never till to-night, never till now, Did I go through a tempest dropping fire. Either there is a civil strife in heaven, Or else the world, too saucy with the gods, Incenses them to send destruction."
+    },
+    {
+      "role": 1,
+      "start": 51.03,
+      "end": 53.69,
+      "text": "Why, saw you any thing more wonderful?"
+    },
+    {
+      "role": 2,
+      "start": 53.69,
+      "end": 70.07,
+      "text": "A common slave--you know him well by sight-- Held up his left hand, which did flame and burn Like twenty torches join'd, and yet his hand, Not sensible of fire, remain'd unscorch'd."
+    },
+    {
+      "role": 2,
+      "start": 70.07,
+      "end": 95.21,
+      "text": "Besides--I ha' not since put up my sword-- Against the Capitol I met a lion, Who glared upon me, and went surly by, Without annoying me: and there were drawn Upon a heap a hundred ghastly women, Transformed with their fear; who swore they saw Men all in fire walk up and down the streets."
+    },
+    {
+      "role": 2,
+      "start": 95.21,
+      "end": 118.95,
+      "text": "And yesterday the bird of night did sit Even at noon-day upon the market-place, Hooting and shrieking. When these prodigies Do so conjointly meet, let not men say 'These are their reasons; they are natural;' For, I believe, they are portentous things Unto the climate that they point upon."
+    },
+    {
+      "role": 1,
+      "start": 118.95,
+      "end": 131.25,
+      "text": "Indeed, it is a strange-disposed time: But men may construe things after their fashion, Clean from the purpose of the things themselves. Come Caesar to the Capitol to-morrow?"
+    },
+    {
+      "role": 2,
+      "start": 131.25,
+      "end": 136.34,
+      "text": "He doth; for he did bid Antonius Send word to you he would be there to-morrow."
+    },
+    {
+      "role": 1,
+      "start": 136.34,
+      "end": 140.1,
+      "text": "Good night then, Casca: this disturbed sky Is not to walk in."
+    },
+    {
+      "role": 2,
+      "start": 140.1,
+      "end": 141.63,
+      "text": "Farewell, Cicero."
+    },
+    {
+      "role": 0,
+      "start": 141.63,
+      "end": 144.96,
+      "text": "Exit Cicero. Enter Cassius."
+    },
+    {
+      "role": 3,
+      "start": 144.96,
+      "end": 146.23,
+      "text": "Who's there?"
+    },
+    {
+      "role": 2,
+      "start": 146.23,
+      "end": 147.1,
+      "text": "A Roman."
+    },
+    {
+      "role": 3,
+      "start": 147.1,
+      "end": 148.71,
+      "text": "Casca, by your voice."
+    },
+    {
+      "role": 2,
+      "start": 148.71,
+      "end": 153.13,
+      "text": "Your ear is good. Cassius, what night is this!"
+    },
+    {
+      "role": 3,
+      "start": 153.13,
+      "end": 156.19,
+      "text": "A very pleasing night to honest men."
+    },
+    {
+      "role": 2,
+      "start": 156.19,
+      "end": 159.38,
+      "text": "Who ever knew the heavens menace so?"
+    },
+    {
+      "role": 3,
+      "start": 159.38,
+      "end": 175.03,
+      "text": "Those that have known the earth so full of faults. For my part, I have walk'd about the streets, Submitting me unto the perilous night, And, thus unbraced, Casca, as you see, Have bared my bosom to the thunder-stone;"
+    },
+    {
+      "role": 3,
+      "start": 175.03,
+      "end": 182.53,
+      "text": "And when the cross blue lightning seem'd to open The breast of heaven, I did present myself Even in the aim and very flash of it."
+    },
+    {
+      "role": 2,
+      "start": 182.53,
+      "end": 194.91,
+      "text": "But wherefore did you so much tempt the heavens? It is the part of men to fear and tremble, When the most mighty gods by tokens send Such dreadful heralds to astonish us."
+    },
+    {
+      "role": 3,
+      "start": 194.91,
+      "end": 203.33,
+      "text": "You are dull, Casca, and those sparks of life That should be in a Roman you do want, Or else you use not."
+    },
+    {
+      "role": 3,
+      "start": 203.33,
+      "end": 219.09,
+      "text": "You look pale and gaze And put on fear and cast yourself in wonder, To see the strange impatience of the heavens: But if you would consider the true cause Why all these fires, why all these gliding ghosts, Why birds and beasts from quality and kind,"
+    },
+    {
+      "role": 3,
+      "start": 219.09,
+      "end": 236.96,
+      "text": "Why old men fool and children calculate, Why all these things change from their ordinance Their natures and preformed faculties To monstrous quality,--why, you shall find That heaven hath infused them with these spirits, To make them instruments of fear and warning Unto some monstrous state."
+    },
+    {
+      "role": 3,
+      "start": 236.96,
+      "end": 256.8,
+      "text": "Now could I, Casca, name to thee a man Most like this dreadful night, That thunders, lightens, opens graves, and roars As doth the lion in the Capitol, A man no mightier than thyself or me In personal action, yet prodigious grown And fearful, as these strange eruptions are."
+    },
+    {
+      "role": 2,
+      "start": 256.8,
+      "end": 259.27,
+      "text": "'Tis Caesar that you mean; is it not, Cassius?"
+    },
+    {
+      "role": 3,
+      "start": 259.27,
+      "end": 275.73,
+      "text": "Let it be who it is: for Romans now Have thews and limbs like to their ancestors; But, woe the while! our fathers' minds are dead, And we are govern'd with our mothers' spirits; Our yoke and sufferance show us womanish."
+    },
+    {
+      "role": 2,
+      "start": 275.73,
+      "end": 288.39,
+      "text": "Indeed, they say the senators tomorrow Mean to establish Caesar as a king; And he shall wear his crown by sea and land, In every place, save here in Italy."
+    },
+    {
+      "role": 3,
+      "start": 288.39,
+      "end": 309.87,
+      "text": "I know where I will wear this dagger then; Cassius from bondage will deliver Cassius: Therein, ye gods, you make the weak most strong; Therein, ye gods, you tyrants do defeat: Nor stony tower, nor walls of beaten brass, Nor airless dungeon, nor strong links of iron, Can be retentive to the strength of spirit;"
+    },
+    {
+      "role": 3,
+      "start": 309.87,
+      "end": 324.32,
+      "text": "But life, being weary of these worldly bars, Never lacks power to dismiss itself. If I know this, know all the world besides, That part of tyranny that I do bear I can shake off at pleasure."
+    },
+    {
+      "role": 0,
+      "start": 324.32,
+      "end": 326.2,
+      "text": "Thunder still."
+    },
+    {
+      "role": 2,
+      "start": 326.2,
+      "end": 333.43,
+      "text": "So can I: So every bondman in his own hand bears The power to cancel his captivity."
+    },
+    {
+      "role": 3,
+      "start": 333.43,
+      "end": 345.91,
+      "text": "And why should Caesar be a tyrant then? Poor man! I know he would not be a wolf, But that he sees the Romans are but sheep: He were no lion, were not Romans hinds."
+    },
+    {
+      "role": 3,
+      "start": 345.91,
+      "end": 360.07,
+      "text": "Those that with haste will make a mighty fire Begin it with weak straws: what trash is Rome, What rubbish and what offal, when it serves For the base matter to illuminate So vile a thing as Caesar!"
+    },
+    {
+      "role": 3,
+      "start": 360.07,
+      "end": 373.31,
+      "text": "But, O grief, Where hast thou led me? I perhaps speak this Before a willing bondman; then I know My answer must be made. But I am arm'd, And dangers are to me indifferent."
+    },
+    {
+      "role": 2,
+      "start": 373.31,
+      "end": 391.37,
+      "text": "You speak to Casca, and to such a man That is no fleering tell-tale. Hold, my hand: Be factious for redress of all these griefs, And I will set this foot of mine as far As who goes farthest."
+    },
+    {
+      "role": 3,
+      "start": 391.37,
+      "end": 406.99,
+      "text": "There's a bargain made. Now know you, Casca, I have moved already Some certain of the noblest-minded Romans To undergo with me an enterprise Of honourable-dangerous consequence; And I do know, by this, they stay for me In Pompey's porch:"
+    },
+    {
+      "role": 3,
+      "start": 406.99,
+      "end": 418.99,
+      "text": "for now, this fearful night, There is no stir or walking in the streets; And the complexion of the element In favour's like the work we have in hand, Most bloody, fiery, and most terrible."
+    },
+    {
+      "role": 2,
+      "start": 418.99,
+      "end": 421.69,
+      "text": "Stand close awhile, for here comes one in haste."
+    },
+    {
+      "role": 3,
+      "start": 421.69,
+      "end": 425.69,
+      "text": "'Tis Cinna; I do know him by his gait; He is a friend."
+    },
+    {
+      "role": 0,
+      "start": 425.69,
+      "end": 427.07,
+      "text": "Enter Cinna."
+    },
+    {
+      "role": 3,
+      "start": 427.07,
+      "end": 429.2,
+      "text": "Cinna, where haste you so?"
+    },
+    {
+      "role": 4,
+      "start": 429.2,
+      "end": 432.87,
+      "text": "To find out you. Who's that? Metellus Cimber?"
+    },
+    {
+      "role": 3,
+      "start": 432.87,
+      "end": 439.05,
+      "text": "No, it is Casca; one incorporate To our attempts. Am I not stay'd for, Cinna?"
+    },
+    {
+      "role": 4,
+      "start": 439.05,
+      "end": 445.63,
+      "text": "I am glad on 't. What a fearful night is this! There's two or three of us have seen strange sights."
+    },
+    {
+      "role": 3,
+      "start": 445.63,
+      "end": 448.41,
+      "text": "Am I not stay'd for? tell me."
+    },
+    {
+      "role": 4,
+      "start": 448.41,
+      "end": 454.65,
+      "text": "Yes, you are. O Cassius, if you could But win the noble Brutus to our party--"
+    },
+    {
+      "role": 3,
+      "start": 454.65,
+      "end": 463.97,
+      "text": "Be you content: good Cinna, take this paper, And look you lay it in the praetor's chair, Where Brutus may but find it; and throw this In at his window;"
+    },
+    {
+      "role": 3,
+      "start": 463.97,
+      "end": 474.43,
+      "text": "set this up with wax Upon old Brutus' statue: all this done, Repair to Pompey's porch, where you shall find us. Is Decius Brutus and Trebonius there?"
+    },
+    {
+      "role": 4,
+      "start": 474.43,
+      "end": 483.95,
+      "text": "All but Metellus Cimber; and he's gone To seek you at your house. Well, I will hie, And so bestow these papers as you bade me."
+    },
+    {
+      "role": 3,
+      "start": 483.95,
+      "end": 486.82,
+      "text": "That done, repair to Pompey's theatre."
+    },
+    {
+      "role": 0,
+      "start": 486.82,
+      "end": 488.09,
+      "text": "Exit Cinna."
+    },
+    {
+      "role": 3,
+      "start": 488.09,
+      "end": 498.29,
+      "text": "Come, Casca, you and I will yet ere day See Brutus at his house: three parts of him Is ours already, and the man entire Upon the next encounter yields him ours."
+    },
+    {
+      "role": 2,
+      "start": 498.29,
+      "end": 511.06,
+      "text": "O, he sits high in all the people's hearts: And that which would appear offence in us, His countenance, like richest alchemy, Will change to virtue and to worthiness."
+    },
+    {
+      "role": 3,
+      "start": 511.06,
+      "end": 520.85,
+      "text": "Him and his worth and our great need of him You have right well conceited. Let us go, For it is after midnight; and ere day We will awake him and be sure of him."
+    },
+    {
+      "role": 0,
+      "start": 520.85,
+      "end": 522.42,
+      "text": "Exeunt."
+    }
+  ]
+}
