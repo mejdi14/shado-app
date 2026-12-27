@@ -1,0 +1,129 @@
+{
+  "id": "doll",
+  "title": "No Borrowing",
+  "play": "A Doll’s House",
+  "author": "Henrik Ibsen",
+  "act": "Act I",
+  "roles": [
+    "Nora",
+    "Torvald"
+  ],
+  "readers": [
+    "Elizabeth Klett",
+    "David Muncaster"
+  ],
+  "sourceURL": "https://librivox.org/a-dolls-house-by-henrik-ibsen/",
+  "sourceRange": "03:27.03–03:31.41, 03:35.87–04:13.35, 04:16.75–04:28.46, 04:30.13–05:09.98, 05:12.33–05:14.31",
+  "textURL": "https://www.gutenberg.org/ebooks/2542",
+  "duration": 95.4,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.04,
+      "text": "Come in here, Torvald, and see what I have bought."
+    },
+    {
+      "role": 1,
+      "start": 3.04,
+      "end": 4.38,
+      "text": "Don’t disturb me."
+    },
+    {
+      "role": 1,
+      "start": 4.38,
+      "end": 10.1,
+      "text": "Bought, did you say? All these things? Has my little spendthrift been wasting money again?"
+    },
+    {
+      "role": 0,
+      "start": 10.1,
+      "end": 18.18,
+      "text": "Yes, but Torvald, this year we really can let ourselves go a little. This is the first Christmas that we have not needed to economise."
+    },
+    {
+      "role": 1,
+      "start": 18.18,
+      "end": 21.06,
+      "text": "Still, you know, we can’t spend money recklessly."
+    },
+    {
+      "role": 0,
+      "start": 21.06,
+      "end": 32.1,
+      "text": "Yes, Torvald, we may be a wee bit more reckless now, mayn’t we? Just a tiny wee bit! You are going to have a big salary and earn lots and lots of money."
+    },
+    {
+      "role": 1,
+      "start": 32.1,
+      "end": 37.52,
+      "text": "Yes, after the New Year, but then it will be a whole quarter before salary is due."
+    },
+    {
+      "role": 0,
+      "start": 37.52,
+      "end": 40.56,
+      "text": "Pooh! We can borrow until then."
+    },
+    {
+      "role": 1,
+      "start": 40.56,
+      "end": 41.86,
+      "text": "Nora!"
+    },
+    {
+      "role": 1,
+      "start": 41.86,
+      "end": 53.57,
+      "text": "The same little featherhead! Suppose now that I borrowed fifty pounds today, and you spent it all in the Christmas week, and then on New Year’s Eve a slate fell on my head and killed me, and—"
+    },
+    {
+      "role": 0,
+      "start": 53.57,
+      "end": 56.17,
+      "text": "Oh, don’t say such horrid things."
+    },
+    {
+      "role": 1,
+      "start": 56.17,
+      "end": 58.81,
+      "text": "Still, suppose that happened. What then?"
+    },
+    {
+      "role": 0,
+      "start": 58.81,
+      "end": 63.41,
+      "text": "If that were to happen, I don’t suppose I should care whether I owed money or not."
+    },
+    {
+      "role": 1,
+      "start": 63.41,
+      "end": 66.5,
+      "text": "Yes, but what about the people who had lent it?"
+    },
+    {
+      "role": 0,
+      "start": 66.5,
+      "end": 70.96,
+      "text": "They? Who would bother about them? I should not know who they were."
+    },
+    {
+      "role": 1,
+      "start": 70.96,
+      "end": 78.8,
+      "text": "That is like a woman! But seriously, Nora, you know what I think about that. No debt, no borrowing."
+    },
+    {
+      "role": 1,
+      "start": 78.8,
+      "end": 93.42,
+      "text": "There can be no freedom or beauty about a home life that depends on borrowing and debt. We two have kept bravely on the straight road so far, and we will go on the same way for the short time longer that there needs to be any struggle."
+    },
+    {
+      "role": 0,
+      "start": 93.42,
+      "end": 95.4,
+      "text": "As you please, Torvald."
+    }
+  ]
+}
