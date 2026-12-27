@@ -152,7 +152,7 @@ private struct TheatreStage: View {
             .help("\(role) · Changing roles restarts the scene")
             .accessibilityLabel(role)
             .popover(isPresented: $choosingRole, arrowEdge: .bottom) {
-                TheatreRolePicker(cast: rehearsal.cast, selected: rehearsal.part) { role in
+                TheatreRolePicker(cast: rehearsal.cast, selected: rehearsal.part, recorded: scene.recording != nil) { role in
                     choosingRole = false
                     rehearsal.choose(role)
                 }
@@ -168,7 +168,7 @@ private struct TheatreStage: View {
             .accessibilityLabel("Scene credits")
             .help("Scene credits")
             .popover(isPresented: $credits, arrowEdge: .bottom) {
-                TheatreCredits(scene: scene, play: rehearsal.play, speech: scene.recording == nil ? rehearsal.speech : nil)
+                TheatreCredits(scene: scene, play: rehearsal.play)
             }
         }
     }
@@ -212,9 +212,9 @@ private struct TheatreStage: View {
                 }
                 .buttonStyle(PillStyle())
                 .keyboardShortcut("m", modifiers: [])
-                .disabled(rehearsal.locked)
+                .disabled(rehearsal.locked || !rehearsal.canReplay)
                 .accessibilityLabel(rehearsal.phase == .model ? "Stop model" : "Replay model")
-                .help("Replay the original line (M)")
+                .help(rehearsal.canReplay ? "Replay the original line (M)" : "No recording for this cue")
             }
             if rehearsal.myTurn {
                 Button(action: rehearsal.record) {
@@ -272,7 +272,7 @@ private struct TheatreStage: View {
             case .finished:
                 Label(restartTitle, systemImage: "arrow.counterclockwise")
             default:
-                if rehearsal.myTurn {
+                if rehearsal.myTurn || !rehearsal.canReplay {
                     Label(rehearsal.last ? "Finish" : "Continue", systemImage: rehearsal.last ? "checkmark" : "arrow.right")
                 } else {
                     Label(rehearsal.selectedRoles.isEmpty ? "Listen" : "Play", systemImage: "play.fill")
@@ -282,7 +282,7 @@ private struct TheatreStage: View {
         .buttonStyle(PillStyle(primary: !rehearsal.myTurn))
         .keyboardShortcut(.space, modifiers: [])
         .disabled(rehearsal.locked)
-        .help("Play, pause or continue (Space)")
+        .help(scene.recording == nil ? "Continue reading (Space)" : "Play, pause or continue (Space)")
     }
 
     @ViewBuilder private var feedback: some View {
@@ -291,11 +291,16 @@ private struct TheatreStage: View {
         } else if let message = rehearsal.message {
             Label(message, systemImage: "exclamationmark.circle").fixedSize(horizontal: false, vertical: true)
         } else if rehearsal.myTurn {
-            Text("Takes stay on this Mac. Leaving the scene clears them. Up to \(rehearsal.limit) seconds per take.")
+            let hint = rehearsal.canReplay ? "" : "No recording for this cue. "
+            Text("\(hint)Takes stay on this Mac. Leaving the scene clears them. Up to \(rehearsal.limit) seconds per take.")
                 .font(.system(size: 12)).foregroundStyle(.secondary).multilineTextAlignment(.center)
         } else if !finished {
             Group {
-                if let part = rehearsal.part, rehearsal.selectedRoles.isEmpty {
+                if scene.recording == nil {
+                    Text("Text only. Use the arrow keys to read or choose a role to record your lines.")
+                } else if !rehearsal.canReplay {
+                    Text("This cue is unspoken. Playback skips it.")
+                } else if let part = rehearsal.part, rehearsal.selectedRoles.isEmpty {
                     Text("\(part) has no lines in this scene. You’ll hear the full cast.")
                 } else if rehearsal.scope == .play {
                     Text("Listening to the whole play. Choose a role to rehearse this scene from the start.")
@@ -376,6 +381,7 @@ private struct TheatreStage: View {
 private struct TheatreRolePicker: View {
     let cast: TheatreCast
     let selected: String?
+    let recorded: Bool
     let choose: (String?) -> Void
     @State private var search = ""
 
@@ -409,7 +415,7 @@ private struct TheatreRolePicker: View {
             choose(part)
         } label: {
             HStack(spacing: 8) {
-                Text(part ?? "Listen to full cast")
+                Text(part ?? (recorded ? "Listen to full cast" : "Read all parts"))
                     .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
                 if let part, let count = cast.counts[part] {
@@ -427,7 +433,13 @@ private struct TheatreRolePicker: View {
 private struct TheatreCredits: View {
     let scene: TheatreScene
     let play: TheatrePlay?
-    let speech: TheatreSpeech?
+
+    private func credit(for role: Int) -> String {
+        guard let recording = scene.recording,
+              recording.lines.contains(where: { $0.role == role && $0.spoken }) else { return "Text only" }
+        let reader = recording.readers[role].trimmingCharacters(in: .whitespacesAndNewlines)
+        return reader.isEmpty ? "Reader unknown" : reader
+    }
 
     var body: some View {
         ScrollView {
@@ -436,15 +448,9 @@ private struct TheatreCredits: View {
                 Text([scene.author, scene.act, scene.cueCount].filter { !$0.isEmpty }.joined(separator: " · "))
                     .foregroundStyle(.secondary)
                 Divider()
-                if scene.recording == nil {
-                    Text("English voices on this Mac").fontWeight(.semibold)
-                    if let source = play?.source { Text(verbatim: source) }
-                    if let textURL = play?.textURL { Text(verbatim: textURL).foregroundStyle(.secondary) }
-                    Divider()
-                }
                 ForEach(scene.roles.indices, id: \.self) { part in
                     let name = scene.roles[part]
-                    let credit = scene.recording?.readers[part] ?? speech?.voiceName(for: name) ?? "Voice unavailable"
+                    let credit = credit(for: part)
                     ViewThatFits(in: .horizontal) {
                         HStack {
                             Text(name).fixedSize()
@@ -466,9 +472,22 @@ private struct TheatreCredits: View {
                         Text("LibriVox recording · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
                         Text(verbatim: recording.sourceRange)
                         Text(verbatim: recording.sourceURL).foregroundStyle(.secondary)
-                        Text("Play text").fontWeight(.semibold)
-                        Text(verbatim: recording.textURL).foregroundStyle(.secondary)
+                        let skipped = recording.lines.filter { !$0.spoken }.count
+                        if skipped > 0 {
+                            Text(skipped == 1 ? "One cue is unspoken." : "\(skipped) cues are unspoken.")
+                        }
                     }
+                } else {
+                    Text("Recording unavailable. You can still read and rehearse this scene.")
+                }
+                if scene.id != scene.artworkID, let source = play?.source {
+                    Divider()
+                    Text("Play text").fontWeight(.semibold)
+                    Text(verbatim: source)
+                    if let textURL = play?.textURL { Text(verbatim: textURL).foregroundStyle(.secondary) }
+                } else if let textURL = scene.recording?.textURL, !textURL.isEmpty {
+                    Text("Play text").fontWeight(.semibold)
+                    Text(verbatim: textURL).foregroundStyle(.secondary)
                 }
             }
             .font(.system(size: 13))

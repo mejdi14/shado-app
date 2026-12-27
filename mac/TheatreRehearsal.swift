@@ -11,7 +11,6 @@ import Combine
     let limit = 34
     @Published private(set) var part: String?
     let play: TheatrePlay?
-    private(set) lazy var speech = play.map(TheatreSpeech.init)
     @Published private(set) var scope: TheatreScope
     @Published private(set) var index = 0
     @Published private(set) var phase: Phase = .idle
@@ -56,6 +55,7 @@ import Combine
     }
     var selectedRoles: Set<Int> { part.flatMap { cast.roles[$0] } ?? [] }
     var line: TheatreScene.Line { scene.lines[index] }
+    var canReplay: Bool { scene.recording?.lines[index].spoken == true }
     var myTurn: Bool { selectedRoles.contains(line.role) && phase != .finished }
     var hasTake: Bool { takes[index] != nil }
     var locked: Bool { phase == .requesting || phase == .recording }
@@ -135,11 +135,7 @@ import Combine
     func toggle() {
         guard !locked else { return }
         switch phase {
-        case .scene:
-            if scene.recording == nil, speech?.pause() == true { phase = .idle }
-            else { stopAudio() }
-            return
-        case .model, .take:
+        case .scene, .model, .take:
             stopAudio()
             return
         case .finished:
@@ -153,67 +149,49 @@ import Combine
             case .scene:
                 move(to: 0)
             }
-            if myTurn { return }
+            if myTurn || scene.recording == nil { return }
         case .idle:
-            if myTurn {
+            if myTurn || scene.recording == nil {
                 guard !last else { complete(); return }
                 move(to: index + 1)
-                if myTurn { return }
-            } else if scene.recording == nil, speech?.resume() == true {
-                phase = .scene
-                return
+                if myTurn { announceTurn(); return }
             }
         default: return
         }
-        guard let recording = scene.recording else { speak(model: false); return }
+        guard let recording = scene.recording else { return }
         let roles = selectedRoles
-        let cue = roles.isEmpty ? nil : scene.lines.indices.dropFirst(index).first {
+        let cue = roles.isEmpty ? nil : scene.lines.indices[index...].first {
             roles.contains(scene.lines[$0].role)
         }
-        play(from: position, until: cue.map { recording.lines[$0].start }, nextCue: cue, model: false)
+        // A run of unspoken directions can share a timestamp with the next reader
+        // or with the learner. Never schedule an empty segment to reach that turn.
+        let boundary = cue ?? scene.lines.count
+        guard let first = (index..<boundary).first(where: { recording.lines[$0].spoken }) else {
+            if let cue {
+                move(to: cue)
+                announceTurn()
+            } else {
+                complete()
+            }
+            return
+        }
+        if first != index { move(to: first) }
+        let end = cue.map { recording.lines[$0].start } ?? recording.lines[boundary - 1].end
+        play(from: position, until: end, nextCue: cue, model: false)
     }
 
     func replay() {
         guard !locked, phase != .finished else { return }
         if phase == .model { stopAudio(); return }
-        guard let line = scene.recording?.lines[index] else { speak(model: true); return }
+        guard let line = scene.recording?.lines[index], line.spoken else { return }
         play(from: line.start, until: line.end, nextCue: nil, model: true)
-    }
-
-    private func speak(model: Bool) {
-        stopAudio()
-        guard model || !myTurn else { return }
-        phase = model ? .model : .scene
-        savePosition()
-        // Queue one cue only. A learner's line never enters the synthesizer unless they request a model.
-        let started = speech?.speak(line.text, as: scene.roles[line.role]) { [weak self] completed in
-            guard let self, self.phase == (model ? .model : .scene) else { return }
-            self.phase = .idle
-            guard completed else {
-                self.message = "Speech stopped. Check your sound output and try again."
-                return
-            }
-            guard !model, NSApp.isActive else { return }
-            guard !self.last else { self.complete(); return }
-            self.index += 1
-            if self.myTurn {
-                self.savePosition()
-                self.announceTurn()
-            } else {
-                self.speak(model: false)
-            }
-        }
-        if started != true {
-            phase = .idle
-            message = "No English voice is available. Install an English system voice in System Settings, then reopen the scene."
-        }
     }
 
     private func announceTurn() {
         announcePracticeStatus("Your line as \(scene.roles[line.role]). \(line.text)")
     }
 
-    private func play(from start: Double, until end: Double?, nextCue: Int?, model: Bool) {
+    private func play(from start: Double, until end: Double, nextCue: Int?, model: Bool) {
         stopAudio()
         guard let recording = scene.recording, let url = scene.audioURL else {
             message = "This scene’s audio is missing. Rebuild the app with its Theatre files."
@@ -230,7 +208,7 @@ import Combine
             }
             // Bound the scheduled audio itself so a busy UI can never play through a learner cue.
             let first = AVAudioFramePosition((start * rate).rounded())
-            let last = min(file.length, end.map { AVAudioFramePosition(($0 * rate).rounded()) } ?? file.length)
+            let last = min(file.length, AVAudioFramePosition((end * rate).rounded()))
             guard last > first, let count = AVAudioFrameCount(exactly: last - first) else {
                 message = "This line couldn’t play. Select a line and try again."
                 return
@@ -269,6 +247,7 @@ import Combine
             }
             node.play()
             let boundary = nextCue ?? scene.lines.count
+            var next = index + 1
             watch { session in
                 guard output.isRunning, node.isPlaying else {
                     session.stopAudio()
@@ -279,9 +258,13 @@ import Combine
                       let time = node.playerTime(forNodeTime: render), time.sampleRate > 0 else { return }
                 let elapsed = Double(time.sampleTime) / time.sampleRate
                 session.position = start + min(max(0, elapsed), Double(count - 1) / rate)
-                while session.index + 1 < boundary,
-                      recording.lines[session.index + 1].start <= session.position {
-                    session.index += 1
+                var current = session.index
+                while next < boundary, recording.lines[next].start <= session.position {
+                    if recording.lines[next].spoken { current = next }
+                    next += 1
+                }
+                if session.index != current {
+                    session.index = current
                     session.savePosition()
                 }
             }
@@ -306,7 +289,6 @@ import Combine
         timer?.cancel()
         timer = nil
         playbackID = nil
-        if scene.recording == nil { speech?.cancel() }
         engine?.stop()
         engine = nil
         player?.stop()
@@ -397,7 +379,6 @@ import Combine
     }
 
     func interrupt() {
-        if phase == .idle, scene.recording == nil { speech?.cancel() }
         if phase == .requesting {
             permission?.cancel()
             permission = nil

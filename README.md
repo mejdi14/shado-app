@@ -49,9 +49,9 @@ Choose **Theatre** in the sidebar for 20 full plays, each with a separate record
 
 Choose **Listen to whole play** to start at the beginning. Use **Go to act** to find an act, then listen through it or open one scene. An act without scene divisions appears as one scene. **Recorded excerpt** opens a shorter rehearsal.
 
-The full plays use English voices installed on your Mac. Larger casts may share voices at different pitches. If no English voice is available, install one in System Settings and reopen the scene. The recordings work without system voices.
+The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Listening skips unspoken cues, such as stage directions. Use the arrow keys to read them or take the role to rehearse them.
 
-*Hamlet* begins with five illustrated, recorded scenes (47:23, 410 cues including narration). Whole-play listening continues into Act II with Mac voices for the rest of the play. **Listen through Act I** stops after Scene V. **Rich Gifts** is the separate Hamlet and Ophelia excerpt from Act III.
+*Hamlet* begins with five illustrated, recorded scenes (47:23, 410 cues including narration). **Listen through Act I** stops after Scene V. **Rich Gifts** is the separate Hamlet and Ophelia excerpt from Act III.
 
 Each full play keeps its own bookmark. **Resume** returns to the start of the saved cue with your role or listening mode. Finishing a scene moves the bookmark to the next scene. Finishing the final scene clears it. Excerpts and the café scene leave bookmarks alone.
 
@@ -60,14 +60,16 @@ Each full play keeps its own bookmark. **Resume** returns to the start of the sa
 Open a scene and select **Listen** to hear the full cast. **Choose a role** lets you take a character, the narrator or a group. You can search longer cast lists. Choosing a part ends continuous listening and restarts the scene. Playback waits for your lines, including shared cues that name your character. If you speak first, you can rehearse immediately.
 
 - Press **Space** to play, pause or continue after your line. You can speak without recording.
-- Use **←** and **→** to move between cues and **M** to hear the current cue.
+- Use **←** and **→** to move between cues and **M** to hear the current cue when it has a recording.
 - Use **⌥←** and **⌥→** to change scenes in a full play. During rehearsal, advance manually when ready. Your role carries over. If it has no lines in the new scene, you hear the full cast.
 - Press **R** to start or stop recording your line, then **L** to listen back. Each take stops after 34 seconds. Recording again replaces that line’s previous take.
 - Press **Esc** to go back one screen. Leaving or switching scenes clears your takes. They stay on this Mac and are excluded from practice history, scores and backups.
 
 ### Sources and availability
 
-Scripts, artwork and recordings are bundled for offline rehearsal. Open **Scene credits** with the information button for the cast, voice names or readers, and sources. The scripts use the credited editions and translations, including their editorial ellipses. If a script or recording is missing, rebuild the app with its Theatre files. Available excerpts and scenes can still be opened separately.
+Scripts, artwork and recordings are bundled for offline rehearsal. Open **Scene credits** with the information button for the cast, readers and sources. The scripts use the credited editions and translations, including their editorial ellipses.
+
+If a recording is missing, incomplete or doesn’t match the script, the scene is marked **Text only**. Press **Space** to advance one cue at a time, or choose a role to record and replay your own takes. Continuous listening is available for acts and plays with recordings for every scene. Other recorded scenes and excerpts can still be opened separately. Rebuild the app with the complete Theatre files to restore missing content.
 
 *Scenes of Café Life* uses synthetic voices and a supplied poster. The other recordings come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 

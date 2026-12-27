@@ -62,7 +62,6 @@ struct TheatreGallery: View {
         let scene: TheatreScene?
         let art: NSImage?
         let cover: NSImage?
-        var available: TheatreScene? { scene?.audioURL == nil ? nil : scene }
 
         init(_ id: String, _ fallback: String) {
             self.id = id
@@ -124,10 +123,11 @@ struct TheatreGallery: View {
         let scene = entry.scene
         let cafe = entry.id == "cafe"
         let scripted = !cafe && TheatrePlay.scriptURL(entry.id) != nil
-        let ready = entry.available != nil || scripted || entry.id == "hamlet"
+        let ready = scene != nil || scripted || entry.id == "hamlet"
+        let excerpt = scene?.recording == nil ? "Text excerpt" : "Recorded excerpt"
         return Button {
             if cafe {
-                if let scene = entry.available { open(scene) }
+                if let scene { open(scene) }
             } else {
                 openPlay(TheatrePlay(entry))
             }
@@ -141,11 +141,11 @@ struct TheatreGallery: View {
                         if cafe, let scene {
                             Text(scene.title)
                         } else if scripted {
-                            Text(entry.available == nil ? "Full play" : "Full play · Recorded excerpt")
+                            Text(scene == nil ? "Full play" : "Full play · \(excerpt)")
                         } else if entry.id == "hamlet" {
-                            Text("Act I · Recorded excerpt")
+                            Text(scene == nil ? "Act I" : "Act I · \(excerpt)")
                         } else if ready {
-                            Text("Recorded excerpt")
+                            Text(excerpt)
                         }
                     }
                     .fixedSize(horizontal: false, vertical: true)
@@ -157,8 +157,12 @@ struct TheatreGallery: View {
                     HStack {
                         Text(scene?.author ?? "Theatre")
                         Spacer(minLength: 4)
-                        if cafe, let duration = scene?.recording?.duration {
-                            Label(TheatreScene.time(duration), systemImage: "clock").monospacedDigit()
+                        if cafe {
+                            if let duration = scene?.recording?.duration {
+                                Label(TheatreScene.time(duration), systemImage: "clock").monospacedDigit()
+                            } else {
+                                Text("Text only")
+                            }
                         }
                     }.font(.system(size: 12)).foregroundStyle(.secondary)
                 } else {

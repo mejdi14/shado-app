@@ -34,20 +34,23 @@ extension TheatrePlay {
               let item = scenes.first(where: { $0.id == saved.id }), let scene = item.content,
               scene.lines.indices.contains(saved.line) else { return nil }
         let cue = scene.lines[saved.line]
-        if let recording = scene.recording {
-            guard recording.lines[saved.line].start == saved.start else { return nil }
-        } else {
+        // A script bookmark survives adding, replacing or losing the recording.
+        // Only early Hamlet bookmarks need to identify the cue by timestamp.
+        if saved.text != nil || saved.role != nil {
             guard saved.text == cue.text, saved.role == scene.roles[cue.role] else { return nil }
+        } else {
+            guard let start = saved.start, scene.recording?.lines[saved.line].start == start else { return nil }
         }
         let part = saved.part.flatMap { name in
             scenes.compactMap(\.content).contains { TheatreCast($0).roles[name] != nil } ? name : nil
         }
         var scope = saved.scope ?? (saved.continuous == true ? .act : .scene)
-        if part != nil || (scope == .play && !available) ||
-            (scope == .act && !acts.contains { $0.id == item.act && $0.available }) {
+        if part != nil || (scope == .play && !canListen) ||
+            (scope == .act && !acts.contains { $0.id == item.act && $0.canListen }) {
             scope = .scene
         }
-        return TheatreSelection(scene: scene, play: self, line: saved.line, part: part, scope: scope, autoplay: true)
+        let autoplay = scope != .scene || scene.recording?.lines[saved.line].spoken == true
+        return TheatreSelection(scene: scene, play: self, line: saved.line, part: part, scope: scope, autoplay: autoplay)
     }
 
     func remember(_ scene: TheatreScene, line: Int, part: String?, scope: TheatreScope) {

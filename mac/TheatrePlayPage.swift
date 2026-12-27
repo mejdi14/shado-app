@@ -61,18 +61,20 @@ struct TheatrePlayPage: View {
                         Label("The full play is unavailable. Rebuild with all its Theatre files to restore missing scenes.",
                               systemImage: "exclamationmark.circle")
                     }
+                    if play.scenes.contains(where: { $0.content != nil && $0.content?.recording == nil }) {
+                        Label("Some scenes have no usable recording. You can still read them and record your lines.",
+                              systemImage: "text.book.closed")
+                    }
                     if let source = play.source {
-                        Text("Open a scene to take a role. Playback pauses for your lines.")
-                        Text(play.id == "hamlet" ? "Act I is recorded. Acts II–V use English voices on this Mac."
-                             : "The full play uses English voices on this Mac.")
+                        Text("Open a scene to take a role. Recorded performances pause for your lines.")
                         Text(verbatim: source).font(.system(size: 12)).foregroundStyle(.secondary).textSelection(.enabled)
                     }
                 }
                 .fixedSize(horizontal: false, vertical: true)
 
                 VStack(alignment: .leading, spacing: 10) {
-                    heading("Recorded excerpt")
-                    row(play.excerpt.available, label: play.excerpt.scene?.act ?? "Excerpt",
+                    heading(play.excerpt.scene?.recording == nil ? "Excerpt" : "Recorded excerpt")
+                    row(play.excerpt.scene, label: play.excerpt.scene?.act ?? "Excerpt",
                         image: play.excerpt.art, narrow: narrow)
                         .padding(6).panel()
                 }
@@ -96,13 +98,13 @@ struct TheatrePlayPage: View {
                                 Label("Listen through \(act.title)", systemImage: "play.fill")
                             }
                             .buttonStyle(PillStyle(compact: true))
-                            .disabled(!act.available)
+                            .disabled(!act.canListen)
                         }
                         VStack(spacing: 0) {
                             ForEach(act.scenes) { item in
                                 if item.id != act.scenes.first?.id { Divider().padding(.horizontal, 10) }
                                 row(item.content, label: item.label,
-                                    image: item.content?.recording == nil ? nil : TheatreScene.artwork(item.id),
+                                    image: item.content?.artworkID == item.id ? TheatreScene.artwork(item.id) : nil,
                                     narrow: narrow, bookmarked: item.id == resume?.scene.id)
                             }
                         }
@@ -126,7 +128,7 @@ struct TheatrePlayPage: View {
             Label("Listen to whole play", systemImage: "play.fill")
         }
         .buttonStyle(PillStyle(primary: true))
-        .disabled(!play.available)
+        .disabled(!play.canListen)
         if let resume {
             Button {
                 open(resume)
@@ -134,7 +136,7 @@ struct TheatrePlayPage: View {
                 Label("Resume · \(resume.scene.act) · Cue \(resume.line + 1)", systemImage: "bookmark")
             }
             .buttonStyle(PillStyle())
-            .help(resume.part.map { "Continue as \($0)" } ?? "Continue listening from this cue")
+            .help(resume.part.map { "Continue as \($0)" } ?? "Return to this cue")
         }
     }
 
@@ -166,6 +168,7 @@ struct TheatrePlayPage: View {
                     VStack(alignment: .trailing, spacing: 3) {
                         Text(scene.cueCount)
                         if let recording = scene.recording { Text(TheatreScene.time(recording.duration)) }
+                        else { Text("Text only") }
                     }
                     .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary).fixedSize()
                     Image(systemName: "chevron.right").font(.system(size: 12)).foregroundStyle(.secondary)

@@ -1,4 +1,5 @@
 import AppKit
+import AVFoundation
 
 struct TheatreScene: Identifiable {
     struct Line {
@@ -6,12 +7,12 @@ struct TheatreScene: Identifiable {
         let text: String
     }
 
-    // Only the original recordings have reader credits, time ranges and audio files.
     struct Recording: Decodable {
         struct Cue: Decodable {
             let role: Int
             let start, end: Double
             let text: String
+            var spoken: Bool { end > start }
         }
 
         let id, title, play, author, act: String
@@ -19,6 +20,34 @@ struct TheatreScene: Identifiable {
         let sourceURL, sourceRange, textURL: String
         let duration: Double
         let lines: [Cue]
+
+        func matches(roles: [String], lines: [Line]) -> Bool {
+            self.roles == roles && self.lines.count == lines.count &&
+                zip(self.lines, lines).allSatisfy { $0.role == $1.role && $0.text == $1.text }
+        }
+
+        // Check the file header before offering continuous playback. The script remains
+        // usable when the recording is absent, incomplete or has no spoken cues.
+        var playable: Bool {
+            guard readers.count == roles.count, duration > 0, duration < 86400,
+                  let url = resource("audio", "mp3", in: id),
+                  let file = try? AVAudioFile(forReading: url) else { return false }
+            let rate = file.processingFormat.sampleRate
+            let frames = Double(file.length)
+            guard rate > 0, rate <= 384000, frames > 0,
+                  frames / rate >= duration - 0.15 else { return false }
+            var previousEnd = 0.0
+            var hasSpeech = false
+            for cue in lines {
+                guard cue.start >= previousEnd, cue.end >= cue.start, cue.end <= duration + 0.1 else { return false }
+                previousEnd = cue.end
+                if cue.spoken {
+                    guard (cue.start * rate).rounded() < min((cue.end * rate).rounded(), frames) else { return false }
+                    hasSpeech = true
+                }
+            }
+            return hasSpeech && frames / rate >= previousEnd - 0.15
+        }
     }
 
     let id, title, play, author, act: String
@@ -35,23 +64,22 @@ struct TheatreScene: Identifiable {
     var isCafe: Bool { id == "cafe" }
     var cueCount: String { lines.count == 1 ? "1 cue" : "\(lines.count) cues" }
 
-    static func load(_ id: String) -> TheatreScene? {
+    static func transcript(_ id: String) -> Recording? {
         guard let url = resource("scene", "json", in: id),
               let data = try? Data(contentsOf: url),
               let scene = try? JSONDecoder().decode(Recording.self, from: data),
-              scene.id == id, !scene.roles.isEmpty, scene.readers.count == scene.roles.count,
+              scene.id == id, !scene.roles.isEmpty, !scene.lines.isEmpty,
               scene.roles.allSatisfy({ !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }),
-              scene.duration > 0, scene.duration < 86400, !scene.lines.isEmpty else { return nil }
-        var previousEnd = 0.0
-        for line in scene.lines {
-            guard scene.roles.indices.contains(line.role), line.start >= previousEnd,
-                  line.end > line.start, line.end <= scene.duration + 0.1,
-                  !line.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return nil }
-            previousEnd = line.end
-        }
+              scene.lines.allSatisfy({ scene.roles.indices.contains($0.role) &&
+                  !$0.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }) else { return nil }
+        return scene
+    }
+
+    static func load(_ id: String) -> TheatreScene? {
+        guard let scene = transcript(id) else { return nil }
         return TheatreScene(id: id, title: scene.title, play: scene.play, author: scene.author, act: scene.act,
                             roles: scene.roles, lines: scene.lines.map { Line(role: $0.role, text: $0.text) },
-                            recording: scene, artworkID: id)
+                            recording: scene.playable ? scene : nil, artworkID: id)
     }
 
     static func artwork(_ id: String) -> NSImage? {
@@ -81,6 +109,7 @@ struct TheatrePlay {
         let scenes: [Scene]
         var title: String { "Act \(numeral(id))" }
         var available: Bool { scenes.allSatisfy { $0.content != nil } }
+        var canListen: Bool { scenes.allSatisfy { $0.content?.recording != nil } }
         var cueCount: Int { scenes.reduce(0) { $0 + ($1.content?.lines.count ?? 0) } }
         var duration: Double? {
             let durations = scenes.compactMap { $0.content?.recording?.duration }
@@ -95,6 +124,7 @@ struct TheatrePlay {
     var id: String { excerpt.id }
     var title: String { excerpt.scene?.play ?? excerpt.fallback }
     var available: Bool { source != nil && acts.allSatisfy(\.available) }
+    var canListen: Bool { available && acts.allSatisfy(\.canListen) }
 
     init(_ entry: TheatreGallery.Entry) {
         excerpt = entry
@@ -106,8 +136,7 @@ struct TheatrePlay {
             // Preserve each slot, even if a recording is missing. Never skip a gap during playback.
             for number in 1...5 {
                 let id = "hamlet-1-\(number)"
-                let scene = TheatreScene.load(id)
-                items.append(Scene(id: id, act: 1, number: number, content: scene?.audioURL == nil ? nil : scene))
+                items.append(Scene(id: id, act: 1, number: number, content: TheatreScene.load(id)))
             }
         }
         items += script?.scenes ?? []
@@ -168,9 +197,12 @@ struct TheatrePlay {
                     lines.append(.init(role: role, text: text))
                 }
                 let id = "\(entry.id)-\(section.act)-\(section.scene)"
+                let recording = TheatreScene.transcript(id).flatMap {
+                    $0.matches(roles: roles, lines: lines) && $0.playable ? $0 : nil
+                }
                 let content = TheatreScene(id: id, title: title, play: entry.scene?.play ?? entry.fallback,
                                            author: entry.scene?.author ?? "", act: Scene.label(section.act, section.scene),
-                                           roles: roles, lines: lines, recording: nil, artworkID: entry.id)
+                                           roles: roles, lines: lines, recording: recording, artworkID: entry.id)
                 scenes.append(Scene(id: id, act: section.act, number: section.scene, content: content))
             }
             if hamlet && Set(scenes.map(\.act)) != Set(2...5) { return nil }
