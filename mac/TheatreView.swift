@@ -340,29 +340,31 @@ private struct TheatreCredits: View {
                 Text(scene.play).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
                 Text("\(scene.author) · \(scene.act)").foregroundStyle(.secondary)
                 Divider()
-                ForEach(scene.roles.indices, id: \.self) { part in
-                    ViewThatFits(in: .horizontal) {
-                        HStack {
-                            Text(scene.roles[part]).fixedSize()
-                            Spacer(minLength: 12)
-                            Text(scene.readers[part]).foregroundStyle(.secondary).fixedSize()
-                        }
-                        VStack(alignment: .leading, spacing: 3) {
-                            Text(scene.roles[part])
-                            Text(scene.readers[part]).foregroundStyle(.secondary)
+                if let recording = scene.recording {
+                    ForEach(scene.roles.indices, id: \.self) { part in
+                        ViewThatFits(in: .horizontal) {
+                            HStack {
+                                Text(scene.roles[part]).fixedSize()
+                                Spacer(minLength: 12)
+                                Text(recording.readers[part]).foregroundStyle(.secondary).fixedSize()
+                            }
+                            VStack(alignment: .leading, spacing: 3) {
+                                Text(scene.roles[part])
+                                Text(recording.readers[part]).foregroundStyle(.secondary)
+                            }
                         }
                     }
-                }
-                Divider()
-                if scene.isCafe {
-                    Text("Synthetic voices · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
-                    Text("Artwork supplied with the play.")
-                } else {
-                    Text("LibriVox recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
-                    Text(verbatim: scene.sourceRange)
-                    Text(verbatim: scene.sourceURL).foregroundStyle(.secondary)
-                    Text("Play text").fontWeight(.semibold)
-                    Text(verbatim: scene.textURL).foregroundStyle(.secondary)
+                    Divider()
+                    if scene.isCafe {
+                        Text("Synthetic voices · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
+                        Text("Artwork supplied with the play.")
+                    } else {
+                        Text("LibriVox recording · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
+                        Text(verbatim: recording.sourceRange)
+                        Text(verbatim: recording.sourceURL).foregroundStyle(.secondary)
+                        Text("Play text").fontWeight(.semibold)
+                        Text(verbatim: recording.textURL).foregroundStyle(.secondary)
+                    }
                 }
             }
             .font(.system(size: 13))

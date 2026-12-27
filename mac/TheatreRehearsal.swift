@@ -36,7 +36,7 @@ import Combine
         part = selection.part
         continuous = selection.continuous
         autoplay = selection.autoplay
-        position = index == 0 ? 0 : line.start
+        position = index == 0 ? 0 : scene.recording?.lines[index].start ?? 0
     }
 
     var sceneIndex: Int? { Hamlet.index(of: scene) }
@@ -115,7 +115,7 @@ import Combine
         guard !locked, scene.lines.indices.contains(target) else { return }
         stopAudio()
         index = target
-        position = target == 0 ? 0 : line.start
+        position = target == 0 ? 0 : scene.recording?.lines[target].start ?? 0
         savePosition()
     }
 
@@ -141,18 +141,19 @@ import Combine
         let cue = roles.isEmpty ? nil : scene.lines.indices.dropFirst(index).first {
             roles.contains(scene.lines[$0].role)
         }
-        play(from: position, until: cue.map { scene.lines[$0].start }, nextCue: cue, model: false)
+        play(from: position, until: cue.flatMap { scene.recording?.lines[$0].start }, nextCue: cue, model: false)
     }
 
     func replay() {
         guard !locked, phase != .finished else { return }
         if phase == .model { stopAudio(); return }
+        guard let line = scene.recording?.lines[index] else { return }
         play(from: line.start, until: line.end, nextCue: nil, model: true)
     }
 
     private func play(from start: Double, until end: Double?, nextCue: Int?, model: Bool) {
         stopAudio()
-        guard let url = scene.audioURL else {
+        guard let recording = scene.recording, let url = scene.audioURL else {
             message = "This scene’s audio is missing. Rebuild the app with its Theatre files."
             return
         }
@@ -160,7 +161,7 @@ import Combine
             let file = try AVAudioFile(forReading: url)
             let format = file.processingFormat
             let rate = format.sampleRate
-            guard let finalLine = scene.lines.last, rate > 0, rate <= 384000, file.length > 0,
+            guard let finalLine = recording.lines.last, rate > 0, rate <= 384000, file.length > 0,
                   Double(file.length) / rate >= finalLine.end - 0.15 else {
                 message = "The audio is incomplete. Rebuild the app with the full scene."
                 return
@@ -217,7 +218,7 @@ import Combine
                 let elapsed = Double(time.sampleTime) / time.sampleRate
                 session.position = start + min(max(0, elapsed), Double(count - 1) / rate)
                 while session.index + 1 < boundary,
-                      session.scene.lines[session.index + 1].start <= session.position {
+                      recording.lines[session.index + 1].start <= session.position {
                     session.index += 1
                     session.savePosition()
                 }

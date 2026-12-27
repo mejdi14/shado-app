@@ -9,7 +9,7 @@ enum Hamlet {
     static let duration: Double? = {
         let playable = scenes.compactMap(\.available)
         guard playable.count == scenes.count else { return nil }
-        return playable.reduce(0) { $0 + $1.duration }
+        return playable.compactMap { $0.recording?.duration }.reduce(0, +)
     }()
 
     static func index(of scene: TheatreScene) -> Int? {
@@ -30,7 +30,7 @@ enum Hamlet {
         guard let data = UserDefaults.standard.data(forKey: key),
               let saved = try? JSONDecoder().decode(Bookmark.self, from: data),
               let scene = scenes.first(where: { $0.id == saved.id })?.available,
-              scene.lines.indices.contains(saved.line), scene.lines[saved.line].start == saved.start else { return nil }
+              scene.lines.indices.contains(saved.line), scene.recording?.lines[saved.line].start == saved.start else { return nil }
         let part = saved.part.flatMap { name in
             scenes.compactMap(\.scene).contains { TheatreCast($0).roles[name] != nil } ? name : nil
         }
@@ -39,7 +39,8 @@ enum Hamlet {
     }
 
     static func remember(_ scene: TheatreScene, line: Int, part: String?, continuous: Bool) {
-        let bookmark = Bookmark(id: scene.id, line: line, start: scene.lines[line].start,
+        guard let start = scene.recording?.lines[line].start else { return }
+        let bookmark = Bookmark(id: scene.id, line: line, start: start,
                                 part: part, continuous: continuous)
         if let data = try? JSONEncoder().encode(bookmark) {
             UserDefaults.standard.set(data, forKey: key)
@@ -149,7 +150,7 @@ struct HamletPage: View {
                     if isResume {
                         Image(systemName: "bookmark.fill").accessibilityLabel("Last position")
                     }
-                    Text(TheatreScene.time(scene.duration)).monospacedDigit()
+                    if let recording = scene.recording { Text(TheatreScene.time(recording.duration)).monospacedDigit() }
                     Image(systemName: "chevron.right").font(.system(size: 12)).foregroundStyle(.secondary)
                 }
             }

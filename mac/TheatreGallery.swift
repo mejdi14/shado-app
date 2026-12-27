@@ -1,52 +1,5 @@
 import SwiftUI
 
-struct TheatreScene: Decodable, Identifiable {
-    struct Line: Decodable {
-        let role: Int
-        let start, end: Double
-        let text: String
-    }
-
-    let id, title, play, author, act: String
-    let roles, readers: [String]
-    let sourceURL, sourceRange, textURL: String
-    let duration: Double
-    let lines: [Line]
-
-    private static func resource(_ name: String, _ ext: String, in id: String) -> URL? {
-        Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Theatre/Scenes/\(id)")
-    }
-
-    var audioURL: URL? { Self.resource("audio", "mp3", in: id) }
-    var isCafe: Bool { id == "cafe" }
-
-    static func load(_ id: String) -> TheatreScene? {
-        guard let url = resource("scene", "json", in: id),
-              let data = try? Data(contentsOf: url),
-              let scene = try? JSONDecoder().decode(Self.self, from: data),
-              scene.id == id, !scene.roles.isEmpty, scene.readers.count == scene.roles.count,
-              scene.roles.allSatisfy({ !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }),
-              scene.duration > 0, scene.duration < 86400, !scene.lines.isEmpty else { return nil }
-        var previousEnd = 0.0
-        for line in scene.lines {
-            guard scene.roles.indices.contains(line.role), line.start >= previousEnd,
-                  line.end > line.start, line.end <= scene.duration + 0.1,
-                  !line.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return nil }
-            previousEnd = line.end
-        }
-        return scene
-    }
-
-    static func artwork(_ id: String) -> NSImage? {
-        resource("scene", "png", in: id).flatMap(NSImage.init(contentsOf:))
-    }
-
-    static func time(_ seconds: Double) -> String {
-        let whole = Int(seconds.rounded(.down))
-        return String(format: "%d:%02d", whole / 60, whole % 60)
-    }
-}
-
 // A shared cue has one recording, but belongs to each performer as well as the group.
 struct TheatreCast {
     private(set) var parts: [String] = []
@@ -188,7 +141,7 @@ struct TheatreGallery: View {
                     HStack {
                         Text(scene?.author ?? "William Shakespeare")
                         Spacer(minLength: 4)
-                        if let duration = isHamlet ? Hamlet.duration : scene?.duration {
+                        if let duration = isHamlet ? Hamlet.duration : scene?.recording?.duration {
                             Label(TheatreScene.time(duration), systemImage: "clock").monospacedDigit()
                         }
                     }.font(.system(size: 12)).foregroundStyle(.secondary)
