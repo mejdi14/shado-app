@@ -7,7 +7,7 @@ struct TheatreStageCompany: View {
     private let cast: [TheatreStagePlayer]
     private let wing: [TheatreStagePlayer]
     private let learner: String?
-    private let playing: Bool
+    private let phase: TheatreRehearsal.Phase
     private let finished: Bool
 
     init(blocking: TheatreStageBlocking, phase: TheatreRehearsal.Phase, learner: String?) {
@@ -15,7 +15,7 @@ struct TheatreStageCompany: View {
         self.learner = learner
         cast = blocking.company.map { TheatreStagePlayer($0, blocking: blocking) }
         wing = blocking.wing.map { TheatreStagePlayer($0, blocking: blocking) }
-        playing = phase == .scene || phase == .model || phase == .take
+        self.phase = phase
         finished = phase == .finished
     }
 
@@ -68,6 +68,7 @@ struct TheatreStageCompany: View {
     private func figure(_ player: TheatreStagePlayer, width: CGFloat, height: CGFloat) -> some View {
         let active = !finished && blocking.speakers.contains(player.id)
         let mine = learner == player.id || learner == blocking.cue
+        let playing = phase == .scene || phase == .model || (phase == .take && mine)
         let showName = width >= 68 && height >= 120
         let labelHeight: CGFloat = showName ? 23 : 15
         let lift = blocking.merchant?.balcony == true && player.id == "Jessica" ? height * 0.23 : 0

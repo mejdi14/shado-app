@@ -11,18 +11,29 @@ struct TheatreCast {
         for cue in scene.lines { countsByRole[cue.role] += 1 }
         for index in scene.roles.indices where countsByRole[index] > 0 {
             let name = scene.roles[index]
-            // “Cyrano and Roxane” names two speakers. “Laughter and Cries” is one crowd cue.
-            let pair = name.components(separatedBy: " and ")
-            let members = pair.count == 2 && pair.allSatisfy(scene.roles.contains)
-                ? pair
-                : name.components(separatedBy: CharacterSet(charactersIn: ",&"))
-                .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            let members = Self.namedSpeakers(for: name)
             for part in [name] + members where !part.isEmpty {
                 if roles[part] == nil { parts.append(part) }
                 if roles[part, default: []].insert(index).inserted {
                     counts[part, default: 0] += countsByRole[index]
                 }
             }
+        }
+    }
+
+    // Rehearsal and staging must agree even if a speaker only has a shared line.
+    static func namedSpeakers(for cue: String) -> [String] {
+        switch cue {
+        case "All the Marquises":
+            return ["First Marquis", "Second Marquis"]
+        case "Both Murderers":
+            return ["First Murderer", "Second Murderer"]
+        case "Cyrano and Roxane", "Gwendolen and Cecily", "Jack and Algernon":
+            return cue.components(separatedBy: " and ")
+        default:
+            // Collective labels such as “Laughter and Cries” stay intact.
+            return cue.split(whereSeparator: { $0 == "," || $0 == "&" })
+                .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
         }
     }
 }

@@ -14,6 +14,7 @@ import Combine
     @Published private(set) var scope: TheatreScope
     @Published private(set) var index = 0
     @Published private(set) var phase: Phase = .idle
+    @Published private(set) var betweenCues = false
     @Published private(set) var seconds = 0
     @Published private(set) var microphoneProblem: MicrophoneProblem?
     @Published private(set) var message: String?
@@ -263,6 +264,8 @@ import Combine
                     if recording.lines[next].spoken { current = next }
                     next += 1
                 }
+                let inGap = session.position >= recording.lines[current].end
+                if session.betweenCues != inGap { session.betweenCues = inGap }
                 if session.index != current {
                     session.index = current
                     session.savePosition()
@@ -289,6 +292,7 @@ import Combine
         timer?.cancel()
         timer = nil
         playbackID = nil
+        if betweenCues { betweenCues = false }
         engine?.stop()
         engine = nil
         player?.stop()

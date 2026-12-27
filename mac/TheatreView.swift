@@ -84,7 +84,8 @@ private struct TheatreStage: View {
 
     private var artwork: some View {
         TheatreStageCompany(blocking: TheatreStageBlocking(scene: scene, index: rehearsal.index),
-                            phase: rehearsal.phase, learner: rehearsal.myTurn ? rehearsal.part : nil)
+                            phase: rehearsal.betweenCues ? .idle : rehearsal.phase,
+                            learner: rehearsal.myTurn ? rehearsal.part : nil)
     }
 
     private func header(size: CGSize) -> some View {

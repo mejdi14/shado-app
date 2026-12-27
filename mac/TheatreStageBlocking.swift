@@ -63,15 +63,8 @@ struct TheatreStageBlocking {
             group = cast.filter { $0.hasSuffix(" Poet") }
         case (_, "Sisters"):
             group = cast.filter { $0.hasPrefix("Sister ") }
-        case (_, "Both Murderers"):
-            group = ["First Murderer", "Second Murderer"]
-        case (_, "Cyrano and Roxane"), (_, "Gwendolen and Cecily"), (_, "Jack and Algernon"):
-            group = cue.components(separatedBy: " and ")
         default:
-            // Some names occur only in a joint cue, including Cornelius in Hamlet I.
-            // Keep collective labels such as “Laughter and Cries” intact.
-            group = cue.split(whereSeparator: { $0 == "," || $0 == "&" })
-                .map { $0.trimmingCharacters(in: .whitespaces) }
+            group = TheatreCast.namedSpeakers(for: cue)
         }
         return group.isEmpty ? [cue] : group
     }
