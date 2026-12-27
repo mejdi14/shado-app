@@ -1,0 +1,81 @@
+{
+  "id": "romeo",
+  "title": "Palm to Palm",
+  "play": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Romeo",
+    "Juliet"
+  ],
+  "readers": [
+    "mb",
+    "Beth Thomas"
+  ],
+  "sourceURL": "https://archive.org/download/romeojuliet_v4_1502_librivox/romeoandjuliet_1_shakespeare_64kb.mp3",
+  "sourceRange": "00:39:22.90–00:40:24.05",
+  "textURL": "https://shakespeare.mit.edu/romeo_juliet/romeo_juliet.1.5.html",
+  "duration": 61.15,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 14.21,
+      "text": "If I profane with my unworthiest hand this holy shrine, the gentle fine is this. My lips, two blushing pilgrims, ready stand to smooth that rough touch with a tender kiss."
+    },
+    {
+      "role": 1,
+      "start": 14.21,
+      "end": 25.71,
+      "text": "Good pilgrim, you do wrong your hand too much, which mannerly devotion shows in this. For saints have hands that pilgrims’ hands do touch, and palm to palm is holy palmers’ kiss."
+    },
+    {
+      "role": 0,
+      "start": 25.71,
+      "end": 30.16,
+      "text": "Have not saints lips, and holy palmers too?"
+    },
+    {
+      "role": 1,
+      "start": 30.16,
+      "end": 33.54,
+      "text": "Ay, pilgrim, lips that they must use in a prayer."
+    },
+    {
+      "role": 0,
+      "start": 33.54,
+      "end": 40.71,
+      "text": "O, then, dear saint, let lips do what hands do. They pray, grant thou, lest faith turn to despair!"
+    },
+    {
+      "role": 1,
+      "start": 40.71,
+      "end": 44.44,
+      "text": "Saints do not move, though grant for prayers’ sake."
+    },
+    {
+      "role": 0,
+      "start": 44.44,
+      "end": 51.52,
+      "text": "Then move not, while my prayer’s effect I take. Thus from my lips, by yours, my sin is purged."
+    },
+    {
+      "role": 1,
+      "start": 51.52,
+      "end": 54.47,
+      "text": "Then have my lips the sin that they have took."
+    },
+    {
+      "role": 0,
+      "start": 54.47,
+      "end": 59.36,
+      "text": "Sin from thy lips? O trespass sweetly urged! Give me my sin again."
+    },
+    {
+      "role": 1,
+      "start": 59.36,
+      "end": 61.15,
+      "text": "You kiss by the book."
+    }
+  ]
+}
