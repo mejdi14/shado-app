@@ -8,7 +8,7 @@ struct TheatreSelection {
     let scene: TheatreScene
     var play: TheatrePlay?
     var line = 0
-    var part: String?
+    var parts: Set<String> = []
     var scope: TheatreScope = .scene
     var autoplay = false
 }
@@ -22,7 +22,9 @@ extension TheatrePlay {
         let id: String
         let line: Int
         let start: Double?
-        let role, text, part: String?
+        let role, text: String?
+        let parts: Set<String>?
+        var part: String? // Single-role bookmarks
         let scope: TheatreScope?
         // The original Hamlet Act I bookmark predates whole-play listening.
         var continuous: Bool?
@@ -41,22 +43,23 @@ extension TheatrePlay {
         } else {
             guard let start = saved.start, scene.recording?.lines[saved.line].start == start else { return nil }
         }
-        let part = saved.part.flatMap { name in
-            scenes.compactMap(\.content).contains { TheatreCast($0).roles[name] != nil } ? name : nil
+        var parts = saved.parts ?? Set([saved.part].compactMap { $0 })
+        if !parts.isEmpty {
+            parts.formIntersection(TheatreCast.cueCounts(in: scenes.compactMap(\.content)).keys)
         }
         var scope = saved.scope ?? (saved.continuous == true ? .act : .scene)
-        if part != nil || (scope == .play && !canListen) ||
+        if (scope == .play && !canListen) ||
             (scope == .act && !acts.contains { $0.id == item.act && $0.canListen }) {
             scope = .scene
         }
         let autoplay = scope != .scene || scene.recording?.lines[saved.line].spoken == true
-        return TheatreSelection(scene: scene, play: self, line: saved.line, part: part, scope: scope, autoplay: autoplay)
+        return TheatreSelection(scene: scene, play: self, line: saved.line, parts: parts, scope: scope, autoplay: autoplay)
     }
 
-    func remember(_ scene: TheatreScene, line: Int, part: String?, scope: TheatreScope) {
+    func remember(_ scene: TheatreScene, line: Int, parts: Set<String>, scope: TheatreScope) {
         let cue = scene.lines[line]
         let bookmark = Bookmark(id: scene.id, line: line, start: scene.recording?.lines[line].start,
-                                role: scene.roles[cue.role], text: cue.text, part: part, scope: scope)
+                                role: scene.roles[cue.role], text: cue.text, parts: parts, scope: scope)
         if let data = try? JSONEncoder().encode(bookmark) {
             UserDefaults.standard.set(data, forKey: bookmarkKey)
         }

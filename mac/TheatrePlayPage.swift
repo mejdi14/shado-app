@@ -5,6 +5,19 @@ struct TheatrePlayPage: View {
     let back: () -> Void
     let open: (TheatreSelection) -> Void
 
+    private let resume: TheatreSelection?
+    @State private var parts: Set<String>
+    @State private var choosingRoles = false
+
+    init(play: TheatrePlay, back: @escaping () -> Void, open: @escaping (TheatreSelection) -> Void) {
+        self.play = play
+        self.back = back
+        self.open = open
+        let saved = play.resume
+        resume = saved
+        _parts = State(initialValue: saved?.parts ?? [])
+    }
+
     var body: some View {
         GeometryReader { space in
             ScrollViewReader { reader in
@@ -14,8 +27,7 @@ struct TheatrePlayPage: View {
     }
 
     private func contents(_ reader: ScrollViewProxy, narrow: Bool) -> some View {
-        let resume = play.resume
-        return ScrollView {
+        ScrollView {
             VStack(alignment: .leading, spacing: 22) {
                 HStack {
                     Button(action: back) {
@@ -49,9 +61,12 @@ struct TheatrePlayPage: View {
                     }
                 }
                 if !play.acts.isEmpty {
-                    ViewThatFits(in: .horizontal) {
-                        HStack(spacing: 12) { actions(resume) }.fixedSize()
-                        VStack(alignment: .leading, spacing: 10) { actions(resume) }
+                    VStack(alignment: .leading, spacing: 10) {
+                        roleSelection
+                        ViewThatFits(in: .horizontal) {
+                            HStack(spacing: 12) { actions }.fixedSize()
+                            VStack(alignment: .leading, spacing: 10) { actions }
+                        }
                     }
                 }
                 VStack(alignment: .leading, spacing: 5) {
@@ -64,7 +79,6 @@ struct TheatrePlayPage: View {
                               systemImage: "text.book.closed")
                     }
                     if let source = play.source {
-                        Text("Open a scene to take a role. Recorded performances pause for your lines.")
                         Text(verbatim: source).font(.system(size: 12)).foregroundStyle(.secondary).textSelection(.enabled)
                     }
                 }
@@ -89,10 +103,10 @@ struct TheatrePlayPage: View {
                             Spacer(minLength: 0)
                             Button {
                                 if let first = act.scenes.first?.content {
-                                    open(TheatreSelection(scene: first, play: play, scope: .act, autoplay: true))
+                                    open(TheatreSelection(scene: first, play: play, parts: parts, scope: .act, autoplay: true))
                                 }
                             } label: {
-                                Label("Listen through \(act.title)", systemImage: "play.fill")
+                                Label(parts.isEmpty ? "Listen through \(act.title)" : "Rehearse \(act.title)", systemImage: "play.fill")
                             }
                             .buttonStyle(PillStyle(compact: true))
                             .disabled(!act.canListen)
@@ -115,24 +129,55 @@ struct TheatrePlayPage: View {
         }
     }
 
-    @ViewBuilder private func actions(_ resume: TheatreSelection?) -> some View {
+    @ViewBuilder private var roleSelection: some View {
+        let names = parts.sorted().joined(separator: ", ")
+        HStack(spacing: 10) {
+            Button {
+                choosingRoles = true
+            } label: {
+                Label(parts.isEmpty ? "Choose roles" : "Your roles · \(parts.count)", systemImage: "person.2")
+            }
+            .buttonStyle(PillStyle(compact: true))
+            .fixedSize()
+            .popover(isPresented: $choosingRoles) {
+                let scenes = play.scenes.compactMap(\.content)
+                TheatreRolePicker(counts: TheatreCast.cueCounts(in: scenes), selected: parts,
+                                  recorded: scenes.contains { $0.recording != nil }) {
+                    parts = $0
+                    choosingRoles = false
+                }
+            }
+            if !parts.isEmpty {
+                Text(names).fontWeight(.medium).lineLimit(2).help(names)
+            }
+        }
+        Text(parts.isEmpty
+             ? "Listen to the full cast or choose roles for the play, an act or a scene."
+             : "Starting or resuming playback automatically records your lines. Clear roles to listen only.")
+            .font(.system(size: 12)).foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    @ViewBuilder private var actions: some View {
         Button {
             if let first = play.scenes.first?.content {
-                open(TheatreSelection(scene: first, play: play, scope: .play, autoplay: true))
+                open(TheatreSelection(scene: first, play: play, parts: parts, scope: .play, autoplay: true))
             }
         } label: {
-            Label("Listen to whole play", systemImage: "play.fill")
+            Label(parts.isEmpty ? "Listen to whole play" : "Rehearse whole play", systemImage: "play.fill")
         }
         .buttonStyle(PillStyle(primary: true))
         .disabled(!play.canListen)
         if let resume {
             Button {
-                open(resume)
+                var selection = resume
+                selection.parts = parts
+                open(selection)
             } label: {
                 Label("Resume · \(resume.scene.act) · Cue \(resume.line + 1)", systemImage: "bookmark")
             }
             .buttonStyle(PillStyle())
-            .help(resume.part.map { "Continue as \($0)" } ?? "Return to this cue")
+            .help(parts.isEmpty ? "Return to this cue" : "Resume with automatic recording for your roles")
         }
     }
 
@@ -144,7 +189,9 @@ struct TheatrePlayPage: View {
                      narrow: Bool, bookmarked: Bool = false) -> some View {
         Button {
             if let scene {
-                open(TheatreSelection(scene: scene, play: scene.id == play.id ? nil : play))
+                let excerpt = scene.id == play.id
+                let selected = excerpt ? parts.intersection(TheatreCast(scene).parts) : parts
+                open(TheatreSelection(scene: scene, play: excerpt ? nil : play, parts: selected))
             }
         } label: {
             HStack(spacing: narrow ? 8 : 12) {

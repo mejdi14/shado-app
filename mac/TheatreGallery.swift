@@ -21,6 +21,13 @@ struct TheatreCast {
         }
     }
 
+    // Role indices belong to a single scene. Only names carry across scenes.
+    static func cueCounts(in scenes: [TheatreScene]) -> [String: Int] {
+        scenes.reduce(into: [:]) { counts, scene in
+            counts.merge(TheatreCast(scene).counts, uniquingKeysWith: +)
+        }
+    }
+
     // Rehearsal and staging must agree even if a speaker only has a shared line.
     static func namedSpeakers(for cue: String) -> [String] {
         switch cue {
@@ -82,7 +89,7 @@ struct TheatreGallery: View {
             VStack(alignment: .leading, spacing: 24) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Theatre").font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
-                    Text("Listen to a play, open a scene or take a role. The cast will wait for your lines.")
+                    Text("Listen to the full cast or choose one or more roles to rehearse. Your mic records your lines during playback.")
                         .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 232), spacing: 16)], spacing: 16) {
