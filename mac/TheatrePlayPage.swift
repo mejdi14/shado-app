@@ -6,19 +6,41 @@ struct TheatrePlayPage: View {
     let open: (TheatreSelection) -> Void
 
     var body: some View {
+        GeometryReader { space in
+            ScrollViewReader { reader in
+                contents(reader, narrow: space.size.width < 510)
+            }
+        }
+    }
+
+    private func contents(_ reader: ScrollViewProxy, narrow: Bool) -> some View {
         let resume = play.resume
-        ScrollView {
+        return ScrollView {
             VStack(alignment: .leading, spacing: 22) {
-                Button(action: back) {
-                    Label("Theatre", systemImage: "chevron.left")
+                HStack {
+                    Button(action: back) {
+                        Label("Theatre", systemImage: "chevron.left")
+                    }
+                    .buttonStyle(PillStyle(compact: true))
+                    .keyboardShortcut(.cancelAction)
+                    Spacer()
+                    if play.acts.count > 1 {
+                        Menu("Go to act") {
+                            ForEach(play.acts) { act in
+                                Button(act.title) { reader.scrollTo(act.id, anchor: .top) }
+                            }
+                        }
+                        .menuStyle(.borderlessButton)
+                        .fixedSize()
+                    }
                 }
-                .buttonStyle(PillStyle(compact: true))
-                .keyboardShortcut(.cancelAction)
 
                 HStack(spacing: 18) {
-                    TheatreArtwork(scene: play.excerpt.scene, image: play.excerpt.cover)
-                        .frame(width: 144, height: 81)
-                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                    if !narrow {
+                        TheatreArtwork(scene: play.excerpt.scene, image: play.excerpt.cover)
+                            .frame(width: 144, height: 81)
+                            .clipShape(RoundedRectangle(cornerRadius: 8))
+                    }
                     VStack(alignment: .leading, spacing: 5) {
                         Text(play.title).font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
                         if let author = play.excerpt.scene?.author { Text(author).foregroundStyle(.secondary) }
@@ -48,8 +70,11 @@ struct TheatrePlayPage: View {
                 }
                 .fixedSize(horizontal: false, vertical: true)
 
-                section("Recorded excerpt") {
-                    row(play.excerpt.available, label: play.excerpt.scene?.act ?? "Excerpt", image: play.excerpt.art)
+                VStack(alignment: .leading, spacing: 10) {
+                    heading("Recorded excerpt")
+                    row(play.excerpt.available, label: play.excerpt.scene?.act ?? "Excerpt",
+                        image: play.excerpt.art, narrow: narrow)
+                        .padding(6).panel()
                 }
 
                 ForEach(play.acts) { act in
@@ -78,14 +103,15 @@ struct TheatrePlayPage: View {
                                 if item.id != act.scenes.first?.id { Divider().padding(.horizontal, 10) }
                                 row(item.content, label: item.label,
                                     image: item.content?.recording == nil ? nil : TheatreScene.artwork(item.id),
-                                    bookmarked: item.id == resume?.scene.id)
+                                    narrow: narrow, bookmarked: item.id == resume?.scene.id)
                             }
                         }
                         .padding(6).panel()
                     }
+                    .id(act.id)
                 }
             }
-            .padding(28)
+            .padding(narrow ? 16 : 28)
             .frame(maxWidth: 960, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
@@ -116,21 +142,15 @@ struct TheatrePlayPage: View {
         Text(title).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
     }
 
-    private func section(_ title: String, @ViewBuilder content: () -> some View) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            heading(title)
-            content().padding(6).panel()
-        }
-    }
-
-    private func row(_ scene: TheatreScene?, label: String, image: NSImage?, bookmarked: Bool = false) -> some View {
+    private func row(_ scene: TheatreScene?, label: String, image: NSImage?,
+                     narrow: Bool, bookmarked: Bool = false) -> some View {
         Button {
             if let scene {
                 open(TheatreSelection(scene: scene, play: scene.id == play.id ? nil : play))
             }
         } label: {
             HStack(spacing: 12) {
-                if image != nil || scene?.id == play.id {
+                if !narrow, image != nil || scene?.id == play.id {
                     TheatreArtwork(scene: scene, image: image)
                         .frame(width: 112, height: 63)
                         .clipShape(RoundedRectangle(cornerRadius: 6))

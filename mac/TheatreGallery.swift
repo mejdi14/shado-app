@@ -4,17 +4,21 @@ import SwiftUI
 struct TheatreCast {
     private(set) var parts: [String] = []
     private(set) var roles: [String: Set<Int>] = [:]
+    private(set) var counts: [String: Int] = [:]
 
     init(_ scene: TheatreScene) {
-        let speakers = Set(scene.lines.map(\.role))
-        for index in scene.roles.indices where speakers.contains(index) {
+        var countsByRole = Array(repeating: 0, count: scene.roles.count)
+        for cue in scene.lines { countsByRole[cue.role] += 1 }
+        for index in scene.roles.indices where countsByRole[index] > 0 {
             let name = scene.roles[index]
             let members = name.replacingOccurrences(of: " and ", with: " & ")
                 .components(separatedBy: CharacterSet(charactersIn: ",&"))
                 .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
             for part in [name] + members where !part.isEmpty {
                 if roles[part] == nil { parts.append(part) }
-                roles[part, default: []].insert(index)
+                if roles[part, default: []].insert(index).inserted {
+                    counts[part, default: 0] += countsByRole[index]
+                }
             }
         }
     }
