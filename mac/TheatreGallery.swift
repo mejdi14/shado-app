@@ -1,67 +1,27 @@
 import SwiftUI
 
-struct TheatreScene: Decodable, Identifiable {
-    struct Line: Decodable {
-        let role: Int
-        let start, end: Double
-        let text: String
-    }
-
-    let id, title, play, author, act: String
-    let roles, readers: [String]
-    let sourceURL, sourceRange, textURL: String
-    let duration: Double
-    let lines: [Line]
-
-    private static func resource(_ name: String, _ ext: String, in id: String) -> URL? {
-        Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Theatre/Scenes/\(id)")
-    }
-
-    var audioURL: URL? { Self.resource("audio", "mp3", in: id) }
-    var isCafe: Bool { id == "cafe" }
-
-    static func load(_ id: String) -> TheatreScene? {
-        guard let url = resource("scene", "json", in: id),
-              let data = try? Data(contentsOf: url),
-              let scene = try? JSONDecoder().decode(Self.self, from: data),
-              scene.id == id, !scene.roles.isEmpty, scene.readers.count == scene.roles.count,
-              scene.roles.allSatisfy({ !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }),
-              scene.duration > 0, scene.duration < 86400, !scene.lines.isEmpty else { return nil }
-        var previousEnd = 0.0
-        for line in scene.lines {
-            guard scene.roles.indices.contains(line.role), line.start >= previousEnd,
-                  line.end > line.start, line.end <= scene.duration + 0.1,
-                  !line.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return nil }
-            previousEnd = line.end
-        }
-        return scene
-    }
-
-    static func artwork(_ id: String) -> NSImage? {
-        resource("scene", "png", in: id).flatMap(NSImage.init(contentsOf:))
-    }
-
-    static func time(_ seconds: Double) -> String {
-        let whole = Int(seconds.rounded(.down))
-        return String(format: "%d:%02d", whole / 60, whole % 60)
-    }
-}
-
-// A shared cue has one recording, but belongs to each performer as well as the group.
+// A shared cue belongs to each performer as well as the group.
 struct TheatreCast {
     private(set) var parts: [String] = []
     private(set) var roles: [String: Set<Int>] = [:]
+    private(set) var counts: [String: Int] = [:]
 
     init(_ scene: TheatreScene) {
-        let speakers = Set(scene.lines.map(\.role))
-        for index in scene.roles.indices where speakers.contains(index) {
+        var countsByRole = Array(repeating: 0, count: scene.roles.count)
+        for cue in scene.lines { countsByRole[cue.role] += 1 }
+        for index in scene.roles.indices where countsByRole[index] > 0 {
             let name = scene.roles[index]
-            let members = name.replacingOccurrences(of: " and ", with: " & ")
-                .components(separatedBy: CharacterSet(charactersIn: ",&"))
+            // “Cyrano and Roxane” names two speakers. “Laughter and Cries” is one crowd cue.
+            let pair = name.components(separatedBy: " and ")
+            let members = pair.count == 2 && pair.allSatisfy(scene.roles.contains)
+                ? pair
+                : name.components(separatedBy: CharacterSet(charactersIn: ",&"))
                 .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
             for part in [name] + members where !part.isEmpty {
                 if roles[part] == nil { parts.append(part) }
-                roles[part, default: []].insert(index)
+                if roles[part, default: []].insert(index).inserted {
+                    counts[part, default: 0] += countsByRole[index]
+                }
             }
         }
     }
@@ -84,7 +44,7 @@ struct TheatreArtwork: View {
             } else if let image {
                 Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
                     .accessibilityHidden(true)
-            } else if let scene, scene.roles.count == 2 {
+            } else if let scene, scene.roles.count == 2 || scene.recording == nil {
                 TheatrePlaybill(scene: scene)
             } else {
                 Image(systemName: "theatermasks").font(.system(size: 48, weight: .light))
@@ -101,6 +61,7 @@ struct TheatreGallery: View {
         let id, fallback: String
         let scene: TheatreScene?
         let art: NSImage?
+        let cover: NSImage?
         var available: TheatreScene? { scene?.audioURL == nil ? nil : scene }
 
         init(_ id: String, _ fallback: String) {
@@ -108,6 +69,7 @@ struct TheatreGallery: View {
             self.fallback = fallback
             scene = TheatreScene.load(id)
             art = TheatreScene.artwork(id)
+            cover = id == "hamlet" ? TheatreScene.artwork("hamlet-1-1") ?? art : art
         }
     }
 
@@ -116,7 +78,7 @@ struct TheatreGallery: View {
         Entry("cherry", "The Cherry Orchard"),
         Entry("cyrano", "Cyrano de Bergerac"),
         Entry("doll", "A Doll’s House"),
-        Hamlet.excerpt,
+        Entry("hamlet", "Hamlet"),
         Entry("ideal", "An Ideal Husband"),
         Entry("earnest", "The Importance of Being Earnest"),
         Entry("caesar", "Julius Caesar"),
@@ -135,7 +97,7 @@ struct TheatreGallery: View {
         Entry("twelfth", "Twelfth Night")
     ]
 
-    let openHamlet: () -> Void
+    let openPlay: (TheatrePlay) -> Void
     let open: (TheatreScene) -> Void
 
     var body: some View {
@@ -143,7 +105,7 @@ struct TheatreGallery: View {
             VStack(alignment: .leading, spacing: 24) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Theatre").font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
-                    Text("Listen to a scene or take a role. The other actors will wait for your lines.")
+                    Text("Listen to a play, open a scene or take a role. The cast will wait for your lines.")
                         .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 232), spacing: 16)], spacing: 16) {
@@ -160,23 +122,30 @@ struct TheatreGallery: View {
 
     private func card(_ entry: Entry) -> some View {
         let scene = entry.scene
-        let isHamlet = entry.id == Hamlet.excerpt.id
-        let art = isHamlet ? Hamlet.scenes.first?.art ?? entry.art : entry.art
-        let ready = isHamlet || entry.available != nil
+        let cafe = entry.id == "cafe"
+        let scripted = !cafe && TheatrePlay.scriptURL(entry.id) != nil
+        let ready = entry.available != nil || scripted || entry.id == "hamlet"
         return Button {
-            if isHamlet { openHamlet() }
-            else if let scene, ready { open(scene) }
+            if cafe {
+                if let scene = entry.available { open(scene) }
+            } else {
+                openPlay(TheatrePlay(entry))
+            }
         } label: {
             VStack(alignment: .leading, spacing: 7) {
-                TheatreArtwork(scene: scene, image: art)
+                TheatreArtwork(scene: scene, image: entry.cover)
                     .aspectRatio(16.0 / 9, contentMode: .fit).padding(.bottom, 6)
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(scene?.play ?? entry.fallback).font(.system(size: 16, weight: .semibold))
-                        if isHamlet {
-                            Text("Act I · Five scenes")
-                        } else if let scene, ready {
+                        if cafe, let scene {
                             Text(scene.title)
+                        } else if scripted {
+                            Text(entry.available == nil ? "Full play" : "Full play · Recorded excerpt")
+                        } else if entry.id == "hamlet" {
+                            Text("Act I · Recorded excerpt")
+                        } else if ready {
+                            Text("Recorded excerpt")
                         }
                     }
                     .fixedSize(horizontal: false, vertical: true)
@@ -186,9 +155,9 @@ struct TheatreGallery: View {
                 }
                 if ready {
                     HStack {
-                        Text(scene?.author ?? "William Shakespeare")
+                        Text(scene?.author ?? "Theatre")
                         Spacer(minLength: 4)
-                        if let duration = isHamlet ? Hamlet.duration : scene?.duration {
+                        if cafe, let duration = scene?.recording?.duration {
                             Label(TheatreScene.time(duration), systemImage: "clock").monospacedDigit()
                         }
                     }.font(.system(size: 12)).foregroundStyle(.secondary)

@@ -4,7 +4,7 @@ struct TheatrePlaybill: View {
     let scene: TheatreScene
 
     private var accent: Color {
-        switch scene.id {
+        switch scene.artworkID {
         case "scandal", "cherry", "asyoulike": return .rec
         case "stoops", "caesar", "merchant": return .warn
         default: return .pitch
@@ -18,7 +18,9 @@ struct TheatrePlaybill: View {
             let typeSize = min(22, max(11, min(size.width / 18, size.height / 8)))
             let names = scene.roles.map { Text(verbatim: $0) }
             Group {
-                if wide, let first = names.first, let last = names.last {
+                if scene.recording == nil {
+                    illustration
+                } else if wide, let first = names.first, let last = names.last {
                     HStack(spacing: 0) {
                         first.frame(maxWidth: .infinity)
                         illustration.frame(width: min(size.width * 0.4, size.height * 1.8))
@@ -58,7 +60,7 @@ struct TheatrePlaybill: View {
         }
         .background(Color.surface)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(scene.roles.joined(separator: " and "))
+        .accessibilityLabel(scene.recording == nil ? scene.play : scene.roles.joined(separator: " and "))
     }
 
     private var illustration: some View {
@@ -68,7 +70,7 @@ struct TheatrePlaybill: View {
             context.scaleBy(x: scale, y: scale)
             context.translateBy(x: -80, y: -45)
             let plate = PlaybillPrint(context: context, accent: accent)
-            switch scene.id {
+            switch scene.artworkID {
             case "scandal": plate.winterFlowers()
             case "stoops": plate.innKey()
             case "cherry": plate.cherries()

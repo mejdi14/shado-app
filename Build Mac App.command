@@ -17,6 +17,10 @@ for scene in mac/Theatre/Scenes/*(/); do
     cp "$scene/scene.png" "$dest/" || exit 1
   fi
 done
+mkdir -p "$APP/Contents/Resources/Theatre/Plays" || exit 1
+for play in mac/Theatre/Plays/*.json(N.); do
+  cp "$play" "$APP/Contents/Resources/Theatre/Plays/" || exit 1
+done
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

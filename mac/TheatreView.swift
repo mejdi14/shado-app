@@ -2,18 +2,18 @@ import SwiftUI
 
 struct TheatreView: View {
     @State private var selection: TheatreSelection?
-    @State private var showingHamlet = false
+    @State private var play: TheatrePlay?
 
     var body: some View {
         Group {
             if let selection {
-                TheatreStage(selection: selection, backLabel: showingHamlet ? "Hamlet" : "Theatre") {
+                TheatreStage(selection: selection, backLabel: play?.title ?? "Theatre") {
                     self.selection = nil
                 }
-            } else if showingHamlet {
-                HamletPage(back: { showingHamlet = false }) { selection = $0 }
+            } else if let play {
+                TheatrePlayPage(play: play, back: { self.play = nil }) { selection = $0 }
             } else {
-                TheatreGallery(openHamlet: { showingHamlet = true }) { selection = TheatreSelection(scene: $0) }
+                TheatreGallery(openPlay: { play = $0 }) { selection = TheatreSelection(scene: $0) }
             }
         }
         .font(.system(size: 13))
@@ -25,6 +25,7 @@ private struct TheatreStage: View {
     @Environment(\.isEnabled) private var isEnabled
     @StateObject private var rehearsal: TheatreRehearsal
     @State private var credits = false
+    @State private var choosingRole = false
     @State private var showingPoster = false
     private let backLabel: String
     private let back: () -> Void
@@ -41,15 +42,15 @@ private struct TheatreStage: View {
         GeometryReader { space in
             let compact = space.size.height < 720
             VStack(spacing: compact ? 14 : 22) {
-                header(stageHeight: space.size.height).fixedSize(horizontal: false, vertical: true)
+                header(size: space.size).fixedSize(horizontal: false, vertical: true)
                 TheatreArtwork(scene: scene, image: rehearsal.artwork)
                     .frame(minHeight: 108, maxHeight: space.size.height * 0.51)
                     .layoutPriority(-1)
                 caption(compact: compact)
                     .frame(minHeight: compact ? 84 : 100, maxHeight: compact ? 174 : 220)
-                controls.fixedSize()
+                controls(narrow: space.size.width < 510).fixedSize()
                 feedback.fixedSize(horizontal: false, vertical: true)
-                navigation.fixedSize(horizontal: false, vertical: true)
+                navigation(width: space.size.width).fixedSize(horizontal: false, vertical: true)
             }
             .padding(.horizontal, space.size.width < 740 ? 16 : 28)
             .padding(.vertical, compact ? 18 : 26)
@@ -81,7 +82,7 @@ private struct TheatreStage: View {
         }
     }
 
-    private func header(stageHeight: CGFloat) -> some View {
+    private func header(size: CGSize) -> some View {
         HStack(spacing: 12) {
             Button {
                 rehearsal.leave()
@@ -94,10 +95,12 @@ private struct TheatreStage: View {
             .help("Back to \(backLabel) (Esc)")
             .accessibilityLabel("Back to \(backLabel)")
             VStack(alignment: .leading, spacing: 3) {
-                if rehearsal.sceneIndex != nil {
-                    Text("Hamlet · \(scene.act)").font(.system(size: 12)).foregroundStyle(.secondary)
+                if rehearsal.play != nil {
+                    Text("\(scene.play) · \(scene.act)").font(.system(size: 12)).foregroundStyle(.secondary)
+                        .lineLimit(1).truncationMode(.middle)
                 }
                 Text(scene.title).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
+                    .lineLimit(2).help(scene.title)
             }
             Spacer(minLength: 4)
             if scene.isCafe, let artwork = rehearsal.artwork {
@@ -110,7 +113,7 @@ private struct TheatreStage: View {
                 .buttonStyle(PillStyle())
                 .disabled(rehearsal.locked)
                 .sheet(isPresented: $showingPoster) {
-                    let height = min(stageHeight - 144, artwork.size.height)
+                    let height = min(size.height - 144, artwork.size.height)
                     VStack(spacing: 16) {
                         Image(nsImage: artwork).resizable().interpolation(.high).scaledToFit()
                             .frame(width: height * artwork.size.width / artwork.size.height, height: height)
@@ -123,22 +126,28 @@ private struct TheatreStage: View {
                     .background(Color.surface)
                 }
             }
-            Menu {
-                Button("Listen to full cast") { rehearsal.choose(nil) }
-                Divider()
-                ForEach(rehearsal.cast.parts, id: \.self) { name in
-                    Button("Play \(name)") { rehearsal.choose(name) }
-                }
+            let role = rehearsal.part.map { "You · \($0)" } ?? "Choose a role"
+            Button {
+                rehearsal.interrupt()
+                choosingRole = true
             } label: {
-                Label(rehearsal.part.map { "You · \($0)" } ?? "Choose a role", systemImage: "person.2")
-                    .font(.system(size: 13, weight: .medium))
-                    .fixedSize(horizontal: false, vertical: true)
+                HStack(spacing: 6) {
+                    Image(systemName: "person.2")
+                    if size.width >= 560 { Text(role).lineLimit(1).truncationMode(.tail) }
+                    Image(systemName: "chevron.down").font(.system(size: 10, weight: .medium))
+                }
             }
-            .id(scene.id)
-            .menuStyle(.borderlessButton)
-            .fixedSize()
+            .buttonStyle(PillStyle())
+            .frame(maxWidth: size.width >= 560 ? 230 : 74, alignment: .trailing)
             .disabled(rehearsal.locked)
-            .help("Changing roles restarts the scene")
+            .help("\(role) · Changing roles restarts the scene")
+            .accessibilityLabel(role)
+            .popover(isPresented: $choosingRole, arrowEdge: .bottom) {
+                TheatreRolePicker(cast: rehearsal.cast, selected: rehearsal.part) { role in
+                    choosingRole = false
+                    rehearsal.choose(role)
+                }
+            }
             Button {
                 rehearsal.interrupt()
                 credits = true
@@ -150,7 +159,7 @@ private struct TheatreStage: View {
             .accessibilityLabel("Scene credits")
             .help("Scene credits")
             .popover(isPresented: $credits, arrowEdge: .bottom) {
-                TheatreCredits(scene: scene)
+                TheatreCredits(scene: scene, play: rehearsal.play, speech: scene.recording == nil ? rehearsal.speech : nil)
             }
         }
     }
@@ -158,7 +167,7 @@ private struct TheatreStage: View {
     @ViewBuilder private func caption(compact: Bool) -> some View {
         if finished {
             VStack(spacing: 8) {
-                Text(rehearsal.continuous ? "Act I complete" : "Scene complete")
+                Text("\(rehearsal.scopeTitle) complete")
                     .font(.system(size: 26, weight: .semibold))
                 Text(rehearsal.adjacent(1) != nil ? "Continue to the next scene or start again." :
                         "Start again or choose a different role.").foregroundStyle(.secondary)
@@ -185,12 +194,12 @@ private struct TheatreStage: View {
         }
     }
 
-    private var controls: some View {
+    private func controls(narrow: Bool) -> some View {
         HStack(spacing: 12) {
             if !finished {
                 Button(action: rehearsal.replay) {
-                    Label(rehearsal.phase == .model ? "Stop model" : "Replay line",
-                          systemImage: rehearsal.phase == .model ? "stop.fill" : "arrow.counterclockwise")
+                    controlLabel(rehearsal.phase == .model ? "Stop model" : "Replay line",
+                                 icon: rehearsal.phase == .model ? "stop.fill" : "arrow.counterclockwise", narrow: narrow)
                 }
                 .buttonStyle(PillStyle())
                 .keyboardShortcut("m", modifiers: [])
@@ -221,8 +230,8 @@ private struct TheatreStage: View {
             }
             if !finished && (rehearsal.myTurn || rehearsal.hasTake) {
                 Button(action: rehearsal.listenBack) {
-                    Label(rehearsal.phase == .take ? "Stop take" : "Listen back",
-                          systemImage: rehearsal.phase == .take ? "stop.fill" : "waveform")
+                    controlLabel(rehearsal.phase == .take ? "Stop take" : "Listen back",
+                                 icon: rehearsal.phase == .take ? "stop.fill" : "waveform", narrow: narrow)
                 }
                 .buttonStyle(PillStyle())
                 .keyboardShortcut("l", modifiers: [])
@@ -233,13 +242,26 @@ private struct TheatreStage: View {
         }
     }
 
+    @ViewBuilder private func controlLabel(_ title: String, icon: String, narrow: Bool) -> some View {
+        if narrow { Label(title, systemImage: icon).labelStyle(.iconOnly) }
+        else { Label(title, systemImage: icon) }
+    }
+
+    private var restartTitle: String {
+        switch rehearsal.scope {
+        case .scene: return "Start again"
+        case .act: return "Restart \(rehearsal.scopeTitle)"
+        case .play: return "Restart play"
+        }
+    }
+
     private var transport: some View {
         Button(action: rehearsal.toggle) {
             switch rehearsal.phase {
             case .scene: Label("Pause", systemImage: "pause.fill")
             case .model, .take: Label("Stop", systemImage: "stop.fill")
             case .finished:
-                Label(rehearsal.continuous ? "Restart Act I" : "Start again", systemImage: "arrow.counterclockwise")
+                Label(restartTitle, systemImage: "arrow.counterclockwise")
             default:
                 if rehearsal.myTurn {
                     Label(rehearsal.last ? "Finish" : "Continue", systemImage: rehearsal.last ? "checkmark" : "arrow.right")
@@ -266,8 +288,10 @@ private struct TheatreStage: View {
             Group {
                 if let part = rehearsal.part, rehearsal.selectedRoles.isEmpty {
                     Text("\(part) has no lines in this scene. You’ll hear the full cast.")
-                } else if rehearsal.continuous {
-                    Text("Listening through Act I. Choose a role to rehearse this scene from the start.")
+                } else if rehearsal.scope == .play {
+                    Text("Listening to the whole play. Choose a role to rehearse this scene from the start.")
+                } else if rehearsal.scope == .act {
+                    Text("Listening through \(rehearsal.scopeTitle). Choose a role to rehearse this scene from the start.")
                 } else {
                     Text(rehearsal.selectedRoles.isEmpty ? "Choose a role to rehearse your lines." : "Playback pauses for your lines.")
                 }
@@ -276,31 +300,41 @@ private struct TheatreStage: View {
         }
     }
 
-    private var navigation: some View {
+    private func navigation(width: CGFloat) -> some View {
         HStack {
-            if rehearsal.sceneIndex != nil {
-                sceneButton(-1, title: "Previous scene", icon: "backward.end.fill")
+            if rehearsal.play != nil {
+                sceneButton(-1, title: "Previous scene", icon: "backward.end.fill", narrow: width < 670)
                 Spacer()
             }
-            lineControls
-            if rehearsal.sceneIndex != nil {
+            if width < 470 && rehearsal.myTurn {
+                VStack(spacing: 8) { lineControls; transport }
+            } else {
+                HStack(spacing: 12) {
+                    lineControls
+                    if rehearsal.myTurn { transport }
+                }
+            }
+            if rehearsal.play != nil {
                 Spacer()
-                sceneButton(1, title: "Next scene", icon: "forward.end.fill")
+                sceneButton(1, title: "Next scene", icon: "forward.end.fill", narrow: width < 670)
             }
         }
         .disabled(rehearsal.locked)
     }
 
-    private func sceneButton(_ offset: Int, title: String, icon: String) -> some View {
+    private func sceneButton(_ offset: Int, title: String, icon: String, narrow: Bool) -> some View {
         let target = rehearsal.adjacent(offset)
         return Button {
             rehearsal.changeScene(offset)
         } label: {
-            Label(title, systemImage: icon)
+            controlLabel(title, icon: icon, narrow: narrow)
         }
         .buttonStyle(PillStyle(compact: true))
+        .keyboardShortcut(offset < 0 ? .leftArrow : .rightArrow, modifiers: .option)
+        .accessibilityLabel(title)
         .disabled(target == nil)
-        .help(target.map { "\($0.title) · Changing scenes clears your takes" } ?? "No available scene")
+        .help(target.map { "\(title) (⌥\(offset < 0 ? "←" : "→")) · \($0.title) · Changing scenes clears your takes" }
+              ?? "No available scene")
     }
 
     private var lineControls: some View {
@@ -314,7 +348,7 @@ private struct TheatreStage: View {
             .disabled(!finished && rehearsal.index == 0)
             .help("Previous line (←)")
             .accessibilityLabel("Previous line")
-            Text("Line \(rehearsal.index + 1) of \(scene.lines.count)")
+            Text("Cue \(rehearsal.index + 1) of \(scene.lines.count)")
                 .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary)
             Button {
                 rehearsal.move(to: rehearsal.index + 1)
@@ -325,44 +359,107 @@ private struct TheatreStage: View {
             .disabled(rehearsal.last)
             .help("Next line (→)")
             .accessibilityLabel("Next line")
-            if rehearsal.myTurn { transport }
         }
         .buttonStyle(RoundStyle(size: 30))
     }
 }
 
+private struct TheatreRolePicker: View {
+    let cast: TheatreCast
+    let selected: String?
+    let choose: (String?) -> Void
+    @State private var search = ""
+
+    var body: some View {
+        let matches = cast.parts.filter { search.isEmpty || $0.localizedCaseInsensitiveContains(search) }
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Choose a role").font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
+            Text("Changing roles restarts this scene.").foregroundStyle(.secondary)
+            if cast.parts.count > 10 {
+                TextField("Find a role", text: $search)
+                    .textFieldStyle(.roundedBorder)
+            }
+            option(nil)
+            Divider()
+            ScrollView {
+                VStack(spacing: 2) {
+                    if matches.isEmpty { Text("No matching roles").foregroundStyle(.secondary).padding(.top, 6) }
+                    ForEach(matches, id: \.self) { part in option(part) }
+                }
+            }
+            .frame(height: min(280, CGFloat(cast.parts.count) * 38))
+        }
+        .font(.system(size: 13))
+        .padding(16)
+        .frame(width: 320)
+        .background(Color.surface)
+    }
+
+    private func option(_ part: String?) -> some View {
+        Button {
+            choose(part)
+        } label: {
+            HStack(spacing: 8) {
+                Text(part ?? "Listen to full cast")
+                    .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+                if let part, let count = cast.counts[part] {
+                    Text(count == 1 ? "1 cue" : "\(count) cues")
+                        .font(.system(size: 12)).monospacedDigit().foregroundStyle(.secondary).fixedSize()
+                }
+                if selected == part { Image(systemName: "checkmark").accessibilityLabel("Selected") }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(RowStyle(active: selected == part, pad: 8))
+    }
+}
+
 private struct TheatreCredits: View {
     let scene: TheatreScene
+    let play: TheatrePlay?
+    let speech: TheatreSpeech?
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 Text(scene.play).font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
-                Text("\(scene.author) · \(scene.act)").foregroundStyle(.secondary)
+                Text([scene.author, scene.act, scene.cueCount].filter { !$0.isEmpty }.joined(separator: " · "))
+                    .foregroundStyle(.secondary)
                 Divider()
+                if scene.recording == nil {
+                    Text("English voices on this Mac").fontWeight(.semibold)
+                    if let source = play?.source { Text(verbatim: source) }
+                    if let textURL = play?.textURL { Text(verbatim: textURL).foregroundStyle(.secondary) }
+                    Divider()
+                }
                 ForEach(scene.roles.indices, id: \.self) { part in
+                    let name = scene.roles[part]
+                    let credit = scene.recording?.readers[part] ?? speech?.voiceName(for: name) ?? "Voice unavailable"
                     ViewThatFits(in: .horizontal) {
                         HStack {
-                            Text(scene.roles[part]).fixedSize()
+                            Text(name).fixedSize()
                             Spacer(minLength: 12)
-                            Text(scene.readers[part]).foregroundStyle(.secondary).fixedSize()
+                            Text(credit).foregroundStyle(.secondary).fixedSize()
                         }
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(scene.roles[part])
-                            Text(scene.readers[part]).foregroundStyle(.secondary)
+                            Text(name)
+                            Text(credit).foregroundStyle(.secondary)
                         }
                     }
                 }
-                Divider()
-                if scene.isCafe {
-                    Text("Synthetic voices · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
-                    Text("Artwork supplied with the play.")
-                } else {
-                    Text("LibriVox recording · \(TheatreScene.time(scene.duration))").fontWeight(.semibold)
-                    Text(verbatim: scene.sourceRange)
-                    Text(verbatim: scene.sourceURL).foregroundStyle(.secondary)
-                    Text("Play text").fontWeight(.semibold)
-                    Text(verbatim: scene.textURL).foregroundStyle(.secondary)
+                if let recording = scene.recording {
+                    Divider()
+                    if scene.isCafe {
+                        Text("Synthetic voices · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
+                        Text("Artwork supplied with the play.")
+                    } else {
+                        Text("LibriVox recording · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
+                        Text(verbatim: recording.sourceRange)
+                        Text(verbatim: recording.sourceURL).foregroundStyle(.secondary)
+                        Text("Play text").fontWeight(.semibold)
+                        Text(verbatim: recording.textURL).foregroundStyle(.secondary)
+                    }
                 }
             }
             .font(.system(size: 13))
