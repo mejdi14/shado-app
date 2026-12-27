@@ -1,0 +1,821 @@
+{
+  "id": "ado-1-1",
+  "title": "The Soldiers Return",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Leonato",
+    "Messenger",
+    "Beatrice",
+    "Hero",
+    "Don Pedro",
+    "Benedick",
+    "Don John",
+    "Claudio"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Bob Neufeld",
+    "Ernst Pattynama",
+    "Elizabeth Klett",
+    "Amanda Friday",
+    "Bruce Pirie",
+    "mb",
+    "Eden Rea-Hedrick",
+    "Beth Thomas"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_01_shakespeare_64kb.mp3",
+  "sourceRange": "00:01:32.12–00:17:39.72",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 967.6,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.04,
+      "text": "Before Leonato's house. Enter Leonato, Hero, and Beatrice, with a Messenger."
+    },
+    {
+      "role": 1,
+      "start": 6.04,
+      "end": 12.2,
+      "text": "I learn in this letter that Don Peter of Arragon comes this night to Messina."
+    },
+    {
+      "role": 2,
+      "start": 12.2,
+      "end": 16.48,
+      "text": "He is very near by this: he was not three leagues off when I left him."
+    },
+    {
+      "role": 1,
+      "start": 16.48,
+      "end": 19.72,
+      "text": "How many gentlemen have you lost in this action?"
+    },
+    {
+      "role": 2,
+      "start": 19.72,
+      "end": 23.08,
+      "text": "But few of any sort, and none of name."
+    },
+    {
+      "role": 1,
+      "start": 23.08,
+      "end": 34.92,
+      "text": "A victory is twice itself when the achiever brings home full numbers. I find here that Don Peter hath bestowed much honour on a young Florentine called Claudio."
+    },
+    {
+      "role": 2,
+      "start": 34.92,
+      "end": 51.68,
+      "text": "Much deserved on his part and equally remembered by Don Pedro: he hath borne himself beyond the promise of his age, doing, in the figure of a lamb, the feats of a lion: he hath indeed better bettered expectation than you must expect of me to tell you how."
+    },
+    {
+      "role": 1,
+      "start": 51.68,
+      "end": 56.24,
+      "text": "He hath an uncle here in Messina will be very much glad of it."
+    },
+    {
+      "role": 2,
+      "start": 56.24,
+      "end": 66.28,
+      "text": "I have already delivered him letters, and there appears much joy in him; even so much that joy could not show itself modest enough without a badge of bitterness."
+    },
+    {
+      "role": 1,
+      "start": 66.28,
+      "end": 68.75,
+      "text": "Did he break out into tears?"
+    },
+    {
+      "role": 2,
+      "start": 68.75,
+      "end": 70.68,
+      "text": "In great measure."
+    },
+    {
+      "role": 1,
+      "start": 70.68,
+      "end": 82.96,
+      "text": "A kind overflow of kindness: there are no faces truer than those that are so washed. How much better is it to weep at joy than to joy at weeping!"
+    },
+    {
+      "role": 3,
+      "start": 82.96,
+      "end": 88.41,
+      "text": "I pray you, is Signior Mountanto returned from the wars or no?"
+    },
+    {
+      "role": 2,
+      "start": 88.41,
+      "end": 93.42,
+      "text": "I know none of that name, lady: there was none such in the army of any sort."
+    },
+    {
+      "role": 1,
+      "start": 93.42,
+      "end": 95.8,
+      "text": "What is he that you ask for, niece?"
+    },
+    {
+      "role": 4,
+      "start": 95.8,
+      "end": 99.06,
+      "text": "My cousin means Signior Benedick of Padua."
+    },
+    {
+      "role": 2,
+      "start": 99.06,
+      "end": 102.88,
+      "text": "O, he's returned; and as pleasant as ever he was."
+    },
+    {
+      "role": 3,
+      "start": 102.88,
+      "end": 115.68,
+      "text": "He set up his bills here in Messina and challenged Cupid at the flight; and my uncle's fool, reading the challenge, subscribed for Cupid, and challenged him at the bird-bolt."
+    },
+    {
+      "role": 3,
+      "start": 115.68,
+      "end": 127.6,
+      "text": "I pray you, how many hath he killed and eaten in these wars? But how many hath he killed? for indeed I promised to eat all of his killing."
+    },
+    {
+      "role": 1,
+      "start": 127.6,
+      "end": 135.94,
+      "text": "Faith, niece, you tax Signior Benedick too much; but he'll be meet with you, I doubt it not."
+    },
+    {
+      "role": 2,
+      "start": 135.94,
+      "end": 139.84,
+      "text": "He hath done good service, lady, in these wars."
+    },
+    {
+      "role": 3,
+      "start": 139.84,
+      "end": 148.8,
+      "text": "You had musty victual, and he hath holp to eat it: he is a very valiant trencherman; he hath an excellent stomach."
+    },
+    {
+      "role": 2,
+      "start": 148.8,
+      "end": 150.84,
+      "text": "And a good soldier too, lady."
+    },
+    {
+      "role": 3,
+      "start": 150.84,
+      "end": 155.97,
+      "text": "And a good soldier to a lady: but what is he to a lord?"
+    },
+    {
+      "role": 2,
+      "start": 155.97,
+      "end": 161.82,
+      "text": "A lord to a lord, a man to a man; stuffed with all honourable virtues."
+    },
+    {
+      "role": 3,
+      "start": 161.82,
+      "end": 171.62,
+      "text": "It is so, indeed; he is no less than a stuffed man: but for the stuffing,--well, we are all mortal."
+    },
+    {
+      "role": 1,
+      "start": 171.62,
+      "end": 184.27,
+      "text": "You must not, sir, mistake my niece. There is a kind of merry war betwixt Signior Benedick and her: they never meet but there's a skirmish of wit between them."
+    },
+    {
+      "role": 3,
+      "start": 184.27,
+      "end": 200.74,
+      "text": "Alas! he gets nothing by that. In our last conflict four of his five wits went halting off, and now is the whole man governed with one: so that if he have wit enough to keep himself warm, let him bear it for a difference between himself and his horse;"
+    },
+    {
+      "role": 3,
+      "start": 200.74,
+      "end": 211.0,
+      "text": "for it is all the wealth that he hath left, to be known a reasonable creature. Who is his companion now? He hath every month a new sworn brother."
+    },
+    {
+      "role": 2,
+      "start": 211.0,
+      "end": 212.65,
+      "text": "Is't possible?"
+    },
+    {
+      "role": 3,
+      "start": 212.65,
+      "end": 221.05,
+      "text": "Very easily possible: he wears his faith but as the fashion of his hat; it ever changes with the next block."
+    },
+    {
+      "role": 2,
+      "start": 221.05,
+      "end": 224.92,
+      "text": "I see, lady, the gentleman is not in your books."
+    },
+    {
+      "role": 3,
+      "start": 224.92,
+      "end": 235.82,
+      "text": "No; an he were, I would burn my study. But, I pray you, who is his companion? Is there no young squarer now that will make a voyage with him to the devil?"
+    },
+    {
+      "role": 2,
+      "start": 235.82,
+      "end": 239.14,
+      "text": "He is most in the company of the right noble Claudio."
+    },
+    {
+      "role": 3,
+      "start": 239.14,
+      "end": 257.07,
+      "text": "O Lord, he will hang upon him like a disease: he is sooner caught than the pestilence, and the taker runs presently mad. God help the noble Claudio! if he have caught the Benedick, it will cost him a thousand pound ere a' be cured."
+    },
+    {
+      "role": 2,
+      "start": 257.07,
+      "end": 259.66,
+      "text": "I will hold friends with you, lady."
+    },
+    {
+      "role": 3,
+      "start": 259.66,
+      "end": 261.94,
+      "text": "Do, good friend."
+    },
+    {
+      "role": 1,
+      "start": 261.94,
+      "end": 265.31,
+      "text": "You will never run mad, niece."
+    },
+    {
+      "role": 3,
+      "start": 265.31,
+      "end": 268.6,
+      "text": "No, not till a hot January."
+    },
+    {
+      "role": 2,
+      "start": 268.6,
+      "end": 271.02,
+      "text": "Don Pedro is approached."
+    },
+    {
+      "role": 0,
+      "start": 271.02,
+      "end": 276.42,
+      "text": "Enter Don Pedro, Don John, Claudio, Benedick, and Balthasar."
+    },
+    {
+      "role": 5,
+      "start": 276.42,
+      "end": 285.2,
+      "text": "Good Signior Leonato, you are come to meet your trouble: the fashion of the world is to avoid cost, and you encounter it."
+    },
+    {
+      "role": 1,
+      "start": 285.2,
+      "end": 299.16,
+      "text": "Never came trouble to my house in the likeness of your grace: for trouble being gone, comfort should remain; but when you depart from me, sorrow abides and happiness takes his leave."
+    },
+    {
+      "role": 5,
+      "start": 299.16,
+      "end": 304.11,
+      "text": "You embrace your charge too willingly. I think this is your daughter."
+    },
+    {
+      "role": 1,
+      "start": 304.11,
+      "end": 307.56,
+      "text": "Her mother hath many times told me so."
+    },
+    {
+      "role": 6,
+      "start": 307.56,
+      "end": 311.6,
+      "text": "Were you in doubt, sir, that you asked her?"
+    },
+    {
+      "role": 1,
+      "start": 311.6,
+      "end": 316.44,
+      "text": "Signior Benedick, no; for then were you a child."
+    },
+    {
+      "role": 5,
+      "start": 316.44,
+      "end": 328.42,
+      "text": "You have it full, Benedick: we may guess by this what you are, being a man. Truly, the lady fathers herself. Be happy, lady; for you are like an honourable father."
+    },
+    {
+      "role": 6,
+      "start": 328.42,
+      "end": 335.15,
+      "text": "If Signior Leonato be her father, she would not have his head on her shoulders for all Messina, as like him as she is."
+    },
+    {
+      "role": 3,
+      "start": 335.15,
+      "end": 340.7,
+      "text": "I wonder that you will still be talking, Signior Benedick: nobody marks you."
+    },
+    {
+      "role": 6,
+      "start": 340.7,
+      "end": 344.91,
+      "text": "What, my dear Lady Disdain! are you yet living?"
+    },
+    {
+      "role": 3,
+      "start": 344.91,
+      "end": 356.02,
+      "text": "Is it possible disdain should die while she hath such meet food to feed it as Signior Benedick? Courtesy itself must convert to disdain, if you come in her presence."
+    },
+    {
+      "role": 6,
+      "start": 356.02,
+      "end": 372.8,
+      "text": "Then is courtesy a turncoat. But it is certain I am loved of all ladies, only you excepted: and I would I could find in my heart that I had not a hard heart; for, truly, I love none."
+    },
+    {
+      "role": 3,
+      "start": 372.8,
+      "end": 388.91,
+      "text": "A dear happiness to women: they would else have been troubled with a pernicious suitor. I thank God and my cold blood, I am of your humour for that: I had rather hear my dog bark at a crow than a man swear he loves me."
+    },
+    {
+      "role": 6,
+      "start": 388.91,
+      "end": 396.18,
+      "text": "God keep your ladyship still in that mind! so some gentleman or other shall 'scape a predestinate scratched face."
+    },
+    {
+      "role": 3,
+      "start": 396.18,
+      "end": 399.9,
+      "text": "Scratching could not make it worse, an 'twere such a face as yours were."
+    },
+    {
+      "role": 6,
+      "start": 399.9,
+      "end": 403.1,
+      "text": "Well, you are a rare parrot-teacher."
+    },
+    {
+      "role": 3,
+      "start": 403.1,
+      "end": 405.89,
+      "text": "A bird of my tongue is better than a beast of yours."
+    },
+    {
+      "role": 6,
+      "start": 405.89,
+      "end": 414.86,
+      "text": "I would my horse had the speed of your tongue, and so good a continuer. But keep your way, i' God's name; I have done."
+    },
+    {
+      "role": 3,
+      "start": 414.86,
+      "end": 420.95,
+      "text": "You always end with a jade's trick: I know you of old."
+    },
+    {
+      "role": 5,
+      "start": 420.95,
+      "end": 440.19,
+      "text": "That is the sum of all, Leonato. Signior Claudio and Signior Benedick, my dear friend Leonato hath invited you all. I tell him we shall stay here at the least a month; and he heartily prays some occasion may detain us longer. I dare swear he is no hypocrite, but prays from his heart."
+    },
+    {
+      "role": 1,
+      "start": 440.19,
+      "end": 444.36,
+      "text": "If you swear, my lord, you shall not be forsworn."
+    },
+    {
+      "role": 0,
+      "start": 444.36,
+      "end": 445.89,
+      "text": "To Don John."
+    },
+    {
+      "role": 1,
+      "start": 445.89,
+      "end": 453.95,
+      "text": "Let me bid you welcome, my lord: being reconciled to the prince your brother, I owe you all duty."
+    },
+    {
+      "role": 7,
+      "start": 453.95,
+      "end": 461.1,
+      "text": "I thank you: I am not of many words, but I thank you."
+    },
+    {
+      "role": 1,
+      "start": 461.1,
+      "end": 464.12,
+      "text": "Please it your grace lead on?"
+    },
+    {
+      "role": 5,
+      "start": 464.12,
+      "end": 467.15,
+      "text": "Your hand, Leonato; we will go together."
+    },
+    {
+      "role": 0,
+      "start": 467.15,
+      "end": 470.88,
+      "text": "Exeunt all except Benedick and Claudio."
+    },
+    {
+      "role": 8,
+      "start": 470.88,
+      "end": 474.98,
+      "text": "Benedick, didst thou note the daughter of Signior Leonato?"
+    },
+    {
+      "role": 6,
+      "start": 474.98,
+      "end": 478.59,
+      "text": "I noted her not; but I looked on her."
+    },
+    {
+      "role": 8,
+      "start": 478.59,
+      "end": 481.68,
+      "text": "Is she not a modest young lady?"
+    },
+    {
+      "role": 6,
+      "start": 481.68,
+      "end": 493.86,
+      "text": "Do you question me, as an honest man should do, for my simple true judgment; or would you have me speak after my custom, as being a professed tyrant to their sex?"
+    },
+    {
+      "role": 8,
+      "start": 493.86,
+      "end": 497.18,
+      "text": "No; I pray thee speak in sober judgment."
+    },
+    {
+      "role": 6,
+      "start": 497.18,
+      "end": 518.12,
+      "text": "Why, i' faith, methinks she's too low for a high praise, too brown for a fair praise and too little for a great praise: only this commendation I can afford her, that were she other than she is, she were unhandsome; and being no other but as she is, I do not like her."
+    },
+    {
+      "role": 8,
+      "start": 518.12,
+      "end": 523.25,
+      "text": "Thou thinkest I am in sport: I pray thee tell me truly how thou likest her."
+    },
+    {
+      "role": 6,
+      "start": 523.25,
+      "end": 526.12,
+      "text": "Would you buy her, that you inquire after her?"
+    },
+    {
+      "role": 8,
+      "start": 526.12,
+      "end": 528.74,
+      "text": "Can the world buy such a jewel?"
+    },
+    {
+      "role": 6,
+      "start": 528.74,
+      "end": 546.83,
+      "text": "Yea, and a case to put it into. But speak you this with a sad brow? or do you play the flouting Jack, to tell us Cupid is a good hare-finder and Vulcan a rare carpenter? Come, in what key shall a man take you, to go in the song?"
+    },
+    {
+      "role": 8,
+      "start": 546.83,
+      "end": 550.42,
+      "text": "In mine eye she is the sweetest lady that ever I looked on."
+    },
+    {
+      "role": 6,
+      "start": 550.42,
+      "end": 574.42,
+      "text": "I can see yet without spectacles and I see no such matter: there's her cousin, an she were not possessed with a fury, exceeds her as much in beauty as the first of May doth the last of December. But I hope you have no intent to turn husband, have you?"
+    },
+    {
+      "role": 8,
+      "start": 574.42,
+      "end": 581.29,
+      "text": "I would scarce trust myself, though I had sworn the contrary, if Hero would be my wife."
+    },
+    {
+      "role": 6,
+      "start": 581.29,
+      "end": 593.02,
+      "text": "Is't come to this? In faith, hath not the world one man but he will wear his cap with suspicion? Shall I never see a bachelor of three-score again?"
+    },
+    {
+      "role": 6,
+      "start": 593.02,
+      "end": 604.82,
+      "text": "Go to, i' faith; an thou wilt needs thrust thy neck into a yoke, wear the print of it and sigh away Sundays. Look Don Pedro is returned to seek you."
+    },
+    {
+      "role": 0,
+      "start": 604.82,
+      "end": 607.26,
+      "text": "Re-enter Don Pedro."
+    },
+    {
+      "role": 5,
+      "start": 607.26,
+      "end": 611.9,
+      "text": "What secret hath held you here, that you followed not to Leonato's?"
+    },
+    {
+      "role": 6,
+      "start": 611.9,
+      "end": 615.78,
+      "text": "I would your grace would constrain me to tell."
+    },
+    {
+      "role": 5,
+      "start": 615.78,
+      "end": 619.22,
+      "text": "I charge thee on thy allegiance."
+    },
+    {
+      "role": 6,
+      "start": 619.22,
+      "end": 644.05,
+      "text": "You hear, Count Claudio: I can be secret as a dumb man; I would have you think so; but, on my allegiance, mark you this, on my allegiance. He is in love. With who? now that is your grace's part. Mark how short his answer is;--With Hero, Leonato's short daughter."
+    },
+    {
+      "role": 8,
+      "start": 644.05,
+      "end": 646.58,
+      "text": "If this were so, so were it uttered."
+    },
+    {
+      "role": 6,
+      "start": 646.58,
+      "end": 654.42,
+      "text": "Like the old tale, my lord: 'it is not so, nor 'twas not so, but, indeed, God forbid it should be so.'"
+    },
+    {
+      "role": 8,
+      "start": 654.42,
+      "end": 658.3,
+      "text": "If my passion change not shortly, God forbid it should be otherwise."
+    },
+    {
+      "role": 5,
+      "start": 658.3,
+      "end": 662.64,
+      "text": "Amen, if you love her; for the lady is very well worthy."
+    },
+    {
+      "role": 8,
+      "start": 662.64,
+      "end": 665.0,
+      "text": "You speak this to fetch me in, my lord."
+    },
+    {
+      "role": 5,
+      "start": 665.0,
+      "end": 667.48,
+      "text": "By my troth, I speak my thought."
+    },
+    {
+      "role": 8,
+      "start": 667.48,
+      "end": 669.67,
+      "text": "And, in faith, my lord, I spoke mine."
+    },
+    {
+      "role": 6,
+      "start": 669.67,
+      "end": 675.22,
+      "text": "And, by my two faiths and troths, my lord, I spoke mine."
+    },
+    {
+      "role": 8,
+      "start": 675.22,
+      "end": 677.22,
+      "text": "That I love her, I feel."
+    },
+    {
+      "role": 5,
+      "start": 677.22,
+      "end": 679.62,
+      "text": "That she is worthy, I know."
+    },
+    {
+      "role": 6,
+      "start": 679.62,
+      "end": 689.5,
+      "text": "That I neither feel how she should be loved nor know how she should be worthy, is the opinion that fire cannot melt out of me: I will die in it at the stake."
+    },
+    {
+      "role": 5,
+      "start": 689.5,
+      "end": 694.28,
+      "text": "Thou wast ever an obstinate heretic in the despite of beauty."
+    },
+    {
+      "role": 8,
+      "start": 694.28,
+      "end": 697.54,
+      "text": "And never could maintain his part but in the force of his will."
+    },
+    {
+      "role": 6,
+      "start": 697.54,
+      "end": 715.94,
+      "text": "That a woman conceived me, I thank her; that she brought me up, I likewise give her most humble thanks: but that I will have a recheat winded in my forehead, or hang my bugle in an invisible baldrick, all women shall pardon me."
+    },
+    {
+      "role": 6,
+      "start": 715.94,
+      "end": 728.5,
+      "text": "Because I will not do them the wrong to mistrust any, I will do myself the right to trust none; and the fine is, for the which I may go the finer, I will live a bachelor."
+    },
+    {
+      "role": 5,
+      "start": 728.5,
+      "end": 732.94,
+      "text": "I shall see thee, ere I die, look pale with love."
+    },
+    {
+      "role": 6,
+      "start": 732.94,
+      "end": 751.18,
+      "text": "With anger, with sickness, or with hunger, my lord, not with love: prove that ever I lose more blood with love than I will get again with drinking, pick out mine eyes with a ballad-maker's pen and hang me up at the door of a brothel-house for the sign of blind Cupid."
+    },
+    {
+      "role": 5,
+      "start": 751.18,
+      "end": 756.47,
+      "text": "Well, if ever thou dost fall from this faith, thou wilt prove a notable argument."
+    },
+    {
+      "role": 6,
+      "start": 756.47,
+      "end": 766.94,
+      "text": "If I do, hang me in a bottle like a cat and shoot at me; and he that hits me, let him be clapped on the shoulder, and called Adam."
+    },
+    {
+      "role": 5,
+      "start": 766.94,
+      "end": 773.62,
+      "text": "Well, as time shall try: 'In time the savage bull doth bear the yoke.'"
+    },
+    {
+      "role": 6,
+      "start": 773.62,
+      "end": 782.24,
+      "text": "The savage bull may; but if ever the sensible Benedick bear it, pluck off the bull's horns and set them in my forehead:"
+    },
+    {
+      "role": 6,
+      "start": 782.24,
+      "end": 796.96,
+      "text": "and let me be vilely painted, and in such great letters as they write 'Here is good horse to hire,' let them signify under my sign 'Here you may see Benedick the married man.'"
+    },
+    {
+      "role": 8,
+      "start": 796.96,
+      "end": 800.32,
+      "text": "If this should ever happen, thou wouldst be horn-mad."
+    },
+    {
+      "role": 5,
+      "start": 800.32,
+      "end": 807.16,
+      "text": "Nay, if Cupid have not spent all his quiver in Venice, thou wilt quake for this shortly."
+    },
+    {
+      "role": 6,
+      "start": 807.16,
+      "end": 809.08,
+      "text": "I look for an earthquake too, then."
+    },
+    {
+      "role": 5,
+      "start": 809.08,
+      "end": 821.54,
+      "text": "Well, you temporize with the hours. In the meantime, good Signior Benedick, repair to Leonato's: commend me to him and tell him I will not fail him at supper; for indeed he hath made great preparation."
+    },
+    {
+      "role": 6,
+      "start": 821.54,
+      "end": 828.99,
+      "text": "I have almost matter enough in me for such an embassage; and so I commit you--"
+    },
+    {
+      "role": 8,
+      "start": 828.99,
+      "end": 831.87,
+      "text": "To the tuition of God: From my house, if I had it,--"
+    },
+    {
+      "role": 5,
+      "start": 831.87,
+      "end": 835.93,
+      "text": "The sixth of July: Your loving friend, Benedick."
+    },
+    {
+      "role": 6,
+      "start": 835.93,
+      "end": 854.4,
+      "text": "Nay, mock not, mock not. The body of your discourse is sometime guarded with fragments, and the guards are but slightly basted on neither: ere you flout old ends any further, examine your conscience: and so I leave you."
+    },
+    {
+      "role": 0,
+      "start": 854.4,
+      "end": 855.78,
+      "text": "Exit."
+    },
+    {
+      "role": 8,
+      "start": 855.78,
+      "end": 858.76,
+      "text": "My liege, your highness now may do me good."
+    },
+    {
+      "role": 5,
+      "start": 858.76,
+      "end": 867.19,
+      "text": "My love is thine to teach: teach it but how, And thou shalt see how apt it is to learn Any hard lesson that may do thee good."
+    },
+    {
+      "role": 8,
+      "start": 867.19,
+      "end": 869.52,
+      "text": "Hath Leonato any son, my lord?"
+    },
+    {
+      "role": 5,
+      "start": 869.52,
+      "end": 875.09,
+      "text": "No child but Hero; she's his only heir. Dost thou affect her, Claudio?"
+    },
+    {
+      "role": 8,
+      "start": 875.09,
+      "end": 884.5,
+      "text": "O, my lord, When you went onward on this ended action, I look'd upon her with a soldier's eye, That liked, but had a rougher task in hand Than to drive liking to the name of love:"
+    },
+    {
+      "role": 8,
+      "start": 884.5,
+      "end": 897.32,
+      "text": "But now I am return'd and that war-thoughts Have left their places vacant, in their rooms Come thronging soft and delicate desires, All prompting me how fair young Hero is, Saying, I liked her ere I went to wars."
+    },
+    {
+      "role": 5,
+      "start": 897.32,
+      "end": 915.1,
+      "text": "Thou wilt be like a lover presently And tire the hearer with a book of words. If thou dost love fair Hero, cherish it, And I will break with her and with her father, And thou shalt have her. Was't not to this end That thou began'st to twist so fine a story?"
+    },
+    {
+      "role": 8,
+      "start": 915.1,
+      "end": 924.54,
+      "text": "How sweetly you do minister to love, That know love's grief by his complexion! But lest my liking might too sudden seem, I would have salved it with a longer treatise."
+    },
+    {
+      "role": 5,
+      "start": 924.54,
+      "end": 938.08,
+      "text": "What need the bridge much broader than the flood? The fairest grant is the necessity. Look, what will serve is fit: 'tis once, thou lovest, And I will fit thee with the remedy."
+    },
+    {
+      "role": 5,
+      "start": 938.08,
+      "end": 956.24,
+      "text": "I know we shall have revelling to-night: I will assume thy part in some disguise And tell fair Hero I am Claudio, And in her bosom I'll unclasp my heart And take her hearing prisoner with the force And strong encounter of my amorous tale:"
+    },
+    {
+      "role": 5,
+      "start": 956.24,
+      "end": 965.58,
+      "text": "Then after to her father will I break; And the conclusion is, she shall be thine. In practise let us put it presently."
+    },
+    {
+      "role": 0,
+      "start": 965.58,
+      "end": 967.6,
+      "text": "Exeunt."
+    }
+  ]
+}

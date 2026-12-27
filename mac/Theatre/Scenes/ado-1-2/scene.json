@@ -1,0 +1,95 @@
+{
+  "id": "ado-1-2",
+  "title": "Antonio’s News",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "Leonato",
+    "Antonio"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Bob Neufeld",
+    "Larry Wilson"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_01_shakespeare_64kb.mp3",
+  "sourceRange": "00:17:41.53–00:19:21.93",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 100.4,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.46,
+      "text": "A room in Leonato's house. Enter Leonato and Antonio, meeting."
+    },
+    {
+      "role": 1,
+      "start": 5.46,
+      "end": 11.91,
+      "text": "How now, brother! Where is my cousin, your son? hath he provided this music?"
+    },
+    {
+      "role": 2,
+      "start": 11.91,
+      "end": 21.5,
+      "text": "He is very busy about it. But, brother, I can tell you strange news that you yet dreamt not of."
+    },
+    {
+      "role": 1,
+      "start": 21.5,
+      "end": 23.85,
+      "text": "Are they good?"
+    },
+    {
+      "role": 2,
+      "start": 23.85,
+      "end": 40.0,
+      "text": "As the event stamps them: but they have a good cover; they show well outward. The prince and Count Claudio, walking in a thick-pleached alley in mine orchard, were thus much overheard by a man of mine:"
+    },
+    {
+      "role": 2,
+      "start": 40.0,
+      "end": 57.7,
+      "text": "the prince discovered to Claudio that he loved my niece your daughter and meant to acknowledge it this night in a dance: and if he found her accordant, he meant to take the present time by the top and instantly break with you of it."
+    },
+    {
+      "role": 1,
+      "start": 57.7,
+      "end": 61.29,
+      "text": "Hath the fellow any wit that told you this?"
+    },
+    {
+      "role": 2,
+      "start": 61.29,
+      "end": 66.98,
+      "text": "A good sharp fellow: I will send for him; and question him yourself."
+    },
+    {
+      "role": 1,
+      "start": 66.98,
+      "end": 83.39,
+      "text": "No, no; we will hold it as a dream till it appear itself: but I will acquaint my daughter withal, that she may be the better prepared for an answer, if peradventure this be true. Go you and tell her of it."
+    },
+    {
+      "role": 0,
+      "start": 83.39,
+      "end": 85.43,
+      "text": "Enter Attendants."
+    },
+    {
+      "role": 1,
+      "start": 85.43,
+      "end": 98.85,
+      "text": "Cousins, you know what you have to do. O, I cry you mercy, friend; go you with me, and I will use your skill. Good cousin, have a care this busy time."
+    },
+    {
+      "role": 0,
+      "start": 98.85,
+      "end": 100.4,
+      "text": "Exeunt."
+    }
+  ]
+}

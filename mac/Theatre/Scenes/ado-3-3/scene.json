@@ -1,0 +1,501 @@
+{
+  "id": "ado-3-3",
+  "title": "The Watch Makes an Arrest",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene III",
+  "roles": [
+    "Narrator",
+    "Dogberry",
+    "Verges",
+    "First Watchman",
+    "Second Watchman",
+    "Watchman",
+    "Borachio",
+    "Conrade"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Alan Mapstone",
+    "Charlotte Duckett",
+    "rookieblue",
+    "Elizabeth Klett",
+    "LibriVox cast",
+    "Chris Cartwright",
+    "Brett Downey"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_03_shakespeare_64kb.mp3",
+  "sourceRange": "00:12:53.60–00:21:42.27",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 528.67,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.3,
+      "text": "A street. Enter Dogberry and Verges with the Watch."
+    },
+    {
+      "role": 1,
+      "start": 4.3,
+      "end": 8.43,
+      "text": "Are you good men and true?"
+    },
+    {
+      "role": 2,
+      "start": 8.43,
+      "end": 12.44,
+      "text": "Yea, or else it were pity but they should suffer salvation, body and soul."
+    },
+    {
+      "role": 1,
+      "start": 12.44,
+      "end": 23.2,
+      "text": "Nay, that were a punishment too good for them, if they should have any allegiance in them, being chosen for the prince's watch."
+    },
+    {
+      "role": 2,
+      "start": 23.2,
+      "end": 25.77,
+      "text": "Well, give them their charge, neighbour Dogberry."
+    },
+    {
+      "role": 1,
+      "start": 25.77,
+      "end": 31.41,
+      "text": "First, who think you the most desertless man to be constable?"
+    },
+    {
+      "role": 3,
+      "start": 31.41,
+      "end": 37.19,
+      "text": "Hugh Otecake, sir, or George Seacole; for they can write and read."
+    },
+    {
+      "role": 1,
+      "start": 37.19,
+      "end": 50.0,
+      "text": "Come hither, neighbour Seacole. God hath blessed you with a good name: to be a well-favoured man is the gift of fortune; but to write and read comes by nature."
+    },
+    {
+      "role": 4,
+      "start": 50.0,
+      "end": 52.52,
+      "text": "Both which, master constable,--"
+    },
+    {
+      "role": 1,
+      "start": 52.52,
+      "end": 71.83,
+      "text": "You have: I knew it would be your answer. Well, for your favour, sir, why, give God thanks, and make no boast of it; and for your writing and reading, let that appear when there is no need of such vanity."
+    },
+    {
+      "role": 1,
+      "start": 71.83,
+      "end": 91.48,
+      "text": "You are thought here to be the most senseless and fit man for the constable of the watch; therefore bear you the lantern. This is your charge: you shall comprehend all vagrom men; you are to bid any man stand, in the prince's name."
+    },
+    {
+      "role": 4,
+      "start": 91.48,
+      "end": 93.55,
+      "text": "How if a' will not stand?"
+    },
+    {
+      "role": 1,
+      "start": 93.55,
+      "end": 104.04,
+      "text": "Why, then, take no note of him, but let him go; and presently call the rest of the watch together and thank God you are rid of a knave."
+    },
+    {
+      "role": 2,
+      "start": 104.04,
+      "end": 108.56,
+      "text": "If he will not stand when he is bidden, he is none of the prince's subjects."
+    },
+    {
+      "role": 1,
+      "start": 108.56,
+      "end": 125.42,
+      "text": "True, and they are to meddle with none but the prince's subjects. You shall also make no noise in the streets; for, for the watch to babble and to talk is most tolerable and not to be endured."
+    },
+    {
+      "role": 5,
+      "start": 125.42,
+      "end": 129.94,
+      "text": "We will rather sleep than talk: we know what belongs to a watch."
+    },
+    {
+      "role": 1,
+      "start": 129.94,
+      "end": 149.61,
+      "text": "Why, you speak like an ancient and most quiet watchman; for I cannot see how sleeping should offend: only, have a care that your bills be not stolen. Well, you are to call at all the ale-houses, and bid those that are drunk get them to bed."
+    },
+    {
+      "role": 5,
+      "start": 149.61,
+      "end": 151.36,
+      "text": "How if they will not?"
+    },
+    {
+      "role": 1,
+      "start": 151.36,
+      "end": 161.86,
+      "text": "Why, then, let them alone till they are sober: if they make you not then the better answer, you may say they are not the men you took them for."
+    },
+    {
+      "role": 5,
+      "start": 161.86,
+      "end": 163.32,
+      "text": "Well, sir."
+    },
+    {
+      "role": 1,
+      "start": 163.32,
+      "end": 180.62,
+      "text": "If you meet a thief, you may suspect him, by virtue of your office, to be no true man; and, for such kind of men, the less you meddle or make with them, why the more is for your honesty."
+    },
+    {
+      "role": 5,
+      "start": 180.62,
+      "end": 184.19,
+      "text": "If we know him to be a thief, shall we not lay hands on him?"
+    },
+    {
+      "role": 1,
+      "start": 184.19,
+      "end": 202.1,
+      "text": "Truly, by your office, you may; but I think they that touch pitch will be defiled: the most peaceable way for you, if you do take a thief, is to let him show himself what he is and steal out of your company."
+    },
+    {
+      "role": 2,
+      "start": 202.1,
+      "end": 205.03,
+      "text": "You have been always called a merciful man, partner."
+    },
+    {
+      "role": 1,
+      "start": 205.03,
+      "end": 211.82,
+      "text": "Truly, I would not hang a dog by my will, much more a man who hath any honesty in him."
+    },
+    {
+      "role": 2,
+      "start": 211.82,
+      "end": 216.75,
+      "text": "If you hear a child cry in the night, you must call to the nurse and bid her still it."
+    },
+    {
+      "role": 5,
+      "start": 216.75,
+      "end": 219.79,
+      "text": "How if the nurse be asleep and will not hear us?"
+    },
+    {
+      "role": 1,
+      "start": 219.79,
+      "end": 232.42,
+      "text": "Why, then, depart in peace, and let the child wake her with crying; for the ewe that will not hear her lamb when it baes will never answer a calf when he bleats."
+    },
+    {
+      "role": 2,
+      "start": 232.42,
+      "end": 233.9,
+      "text": "'Tis very true."
+    },
+    {
+      "role": 1,
+      "start": 233.9,
+      "end": 246.8,
+      "text": "This is the end of the charge:--you, constable, are to present the prince's own person: if you meet the prince in the night, you may stay him."
+    },
+    {
+      "role": 2,
+      "start": 246.8,
+      "end": 250.3,
+      "text": "Nay, by'r our lady, that I think a' cannot."
+    },
+    {
+      "role": 1,
+      "start": 250.3,
+      "end": 269.03,
+      "text": "Five shillings to one on't, with any man that knows the statutes, he may stay him: marry, not without the prince be willing; for, indeed, the watch ought to offend no man; and it is an offence to stay a man against his will."
+    },
+    {
+      "role": 2,
+      "start": 269.03,
+      "end": 271.09,
+      "text": "By'r lady, I think it be so."
+    },
+    {
+      "role": 1,
+      "start": 271.09,
+      "end": 286.12,
+      "text": "Ha, ha, ha! Well, masters, good night: an there be any matter of weight chances, call up me: keep your fellows' counsels and your own; and good night. Come, neighbour."
+    },
+    {
+      "role": 5,
+      "start": 286.12,
+      "end": 293.91,
+      "text": "Well, masters, we hear our charge: let us go sit here upon the church-bench till two, and then all to bed."
+    },
+    {
+      "role": 1,
+      "start": 293.91,
+      "end": 310.82,
+      "text": "One word more, honest neighbours. I pray you watch about Signior Leonato's door; for the wedding being there to-morrow, there is a great coil to-night. Adieu: be vigitant, I beseech you."
+    },
+    {
+      "role": 0,
+      "start": 310.82,
+      "end": 316.01,
+      "text": "Exeunt Dogberry and Verges. Enter Borachio and Conrade."
+    },
+    {
+      "role": 6,
+      "start": 316.01,
+      "end": 317.74,
+      "text": "What Conrade!"
+    },
+    {
+      "role": 0,
+      "start": 317.74,
+      "end": 318.64,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 318.64,
+      "end": 320.59,
+      "text": "Peace! stir not."
+    },
+    {
+      "role": 6,
+      "start": 320.59,
+      "end": 321.85,
+      "text": "Conrade, I say!"
+    },
+    {
+      "role": 7,
+      "start": 321.85,
+      "end": 323.95,
+      "text": "Here, man; I am at thy elbow."
+    },
+    {
+      "role": 6,
+      "start": 323.95,
+      "end": 327.5,
+      "text": "Mass, and my elbow itched; I thought there would a scab follow."
+    },
+    {
+      "role": 7,
+      "start": 327.5,
+      "end": 331.16,
+      "text": "I will owe thee an answer for that: and now forward with thy tale."
+    },
+    {
+      "role": 6,
+      "start": 331.16,
+      "end": 339.23,
+      "text": "Stand thee close, then, under this pent-house, for it drizzles rain; and I will, like a true drunkard, utter all to thee."
+    },
+    {
+      "role": 0,
+      "start": 339.23,
+      "end": 340.35,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 340.35,
+      "end": 344.41,
+      "text": "Some treason, masters: yet stand close."
+    },
+    {
+      "role": 6,
+      "start": 344.41,
+      "end": 348.87,
+      "text": "Therefore know I have earned of Don John a thousand ducats."
+    },
+    {
+      "role": 7,
+      "start": 348.87,
+      "end": 351.84,
+      "text": "Is it possible that any villany should be so dear?"
+    },
+    {
+      "role": 6,
+      "start": 351.84,
+      "end": 361.21,
+      "text": "Thou shouldst rather ask if it were possible any villany should be so rich; for when rich villains have need of poor ones, poor ones may make what price they will."
+    },
+    {
+      "role": 7,
+      "start": 361.21,
+      "end": 362.88,
+      "text": "I wonder at it."
+    },
+    {
+      "role": 6,
+      "start": 362.88,
+      "end": 370.82,
+      "text": "That shows thou art unconfirmed. Thou knowest that the fashion of a doublet, or a hat, or a cloak, is nothing to a man."
+    },
+    {
+      "role": 7,
+      "start": 370.82,
+      "end": 372.51,
+      "text": "Yes, it is apparel."
+    },
+    {
+      "role": 6,
+      "start": 372.51,
+      "end": 374.17,
+      "text": "I mean, the fashion."
+    },
+    {
+      "role": 7,
+      "start": 374.17,
+      "end": 376.47,
+      "text": "Yes, the fashion is the fashion."
+    },
+    {
+      "role": 6,
+      "start": 376.47,
+      "end": 383.18,
+      "text": "Tush! I may as well say the fool's the fool. But seest thou not what a deformed thief this fashion is?"
+    },
+    {
+      "role": 0,
+      "start": 383.18,
+      "end": 384.14,
+      "text": "Aside."
+    },
+    {
+      "role": 5,
+      "start": 384.14,
+      "end": 392.49,
+      "text": "I know that Deformed; a' has been a vile thief this seven year; a' goes up and down like a gentleman: I remember his name."
+    },
+    {
+      "role": 6,
+      "start": 392.49,
+      "end": 394.33,
+      "text": "Didst thou not hear somebody?"
+    },
+    {
+      "role": 7,
+      "start": 394.33,
+      "end": 396.43,
+      "text": "No; 'twas the vane on the house."
+    },
+    {
+      "role": 6,
+      "start": 396.43,
+      "end": 406.06,
+      "text": "Seest thou not, I say, what a deformed thief this fashion is? how giddily a' turns about all the hot bloods between fourteen and five-and-thirty?"
+    },
+    {
+      "role": 6,
+      "start": 406.06,
+      "end": 421.48,
+      "text": "sometimes fashioning them like Pharaoh's soldiers in the reeky painting, sometime like god Bel's priests in the old church-window, sometime like the shaven Hercules in the smirched worm-eaten tapestry, where his codpiece seems as massy as his club?"
+    },
+    {
+      "role": 7,
+      "start": 421.48,
+      "end": 433.22,
+      "text": "All this I see; and I see that the fashion wears out more apparel than the man. But art not thou thyself giddy with the fashion too, that thou hast shifted out of thy tale into telling me of the fashion?"
+    },
+    {
+      "role": 6,
+      "start": 433.22,
+      "end": 440.56,
+      "text": "Not so, neither: but know that I have to-night wooed Margaret, the Lady Hero's gentlewoman, by the name of Hero:"
+    },
+    {
+      "role": 6,
+      "start": 440.56,
+      "end": 458.08,
+      "text": "she leans me out at her mistress' chamber-window, bids me a thousand times good night,--I tell this tale vilely:--I should first tell thee how the prince, Claudio and my master, planted and placed and possessed by my master Don John, saw afar off in the orchard this amiable encounter."
+    },
+    {
+      "role": 7,
+      "start": 458.08,
+      "end": 460.52,
+      "text": "And thought they Margaret was Hero?"
+    },
+    {
+      "role": 6,
+      "start": 460.52,
+      "end": 479.8,
+      "text": "Two of them did, the prince and Claudio; but the devil my master knew she was Margaret; and partly by his oaths, which first possessed them, partly by the dark night, which did deceive them, but chiefly by my villany, which did confirm any slander that Don John had made, away went Claudio enraged;"
+    },
+    {
+      "role": 6,
+      "start": 479.8,
+      "end": 492.54,
+      "text": "swore he would meet her, as he was appointed, next morning at the temple, and there, before the whole congregation, shame her with what he saw o'er night and send her home again without a husband."
+    },
+    {
+      "role": 3,
+      "start": 492.54,
+      "end": 496.34,
+      "text": "We charge you, in the prince's name, stand!"
+    },
+    {
+      "role": 4,
+      "start": 496.34,
+      "end": 501.74,
+      "text": "Call up the right master constable. We have here recovered the most dangerous piece of lechery that ever was known in the commonwealth."
+    },
+    {
+      "role": 3,
+      "start": 501.74,
+      "end": 506.98,
+      "text": "And one Deformed is one of them: I know him; a' wears a lock."
+    },
+    {
+      "role": 7,
+      "start": 506.98,
+      "end": 508.56,
+      "text": "Masters, masters,--"
+    },
+    {
+      "role": 4,
+      "start": 508.56,
+      "end": 512.05,
+      "text": "You'll be made bring Deformed forth, I warrant you."
+    },
+    {
+      "role": 7,
+      "start": 512.05,
+      "end": 512.97,
+      "text": "Masters,--"
+    },
+    {
+      "role": 3,
+      "start": 512.97,
+      "end": 518.28,
+      "text": "Never speak: we charge you let us obey you to go with us."
+    },
+    {
+      "role": 6,
+      "start": 518.28,
+      "end": 522.98,
+      "text": "We are like to prove a goodly commodity, being taken up of these men's bills."
+    },
+    {
+      "role": 7,
+      "start": 522.98,
+      "end": 527.28,
+      "text": "A commodity in question, I warrant you. Come, we'll obey you."
+    },
+    {
+      "role": 0,
+      "start": 527.28,
+      "end": 528.67,
+      "text": "Exeunt."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "ado-4-2",
+  "title": "The Examination",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act IV, Scene II",
+  "roles": [
+    "Narrator",
+    "Dogberry",
+    "Verges",
+    "Sexton",
+    "Borachio",
+    "Conrade",
+    "Conrade & Borachio",
+    "First Watchman",
+    "Second Watchman",
+    "Watchman"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Alan Mapstone",
+    "Charlotte Duckett",
+    "Todd",
+    "Chris Cartwright",
+    "Brett Downey",
+    "Brett Downey & Chris Cartwright",
+    "rookieblue",
+    "Elizabeth Klett",
+    "LibriVox cast"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_04_shakespeare_64kb.mp3",
+  "sourceRange": "00:19:10.18–00:24:09.61",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 299.43,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.91,
+      "text": "A prison. Enter Dogberry, Verges, and Sexton, in gowns; and the Watch, with Conrade and Borachio."
+    },
+    {
+      "role": 1,
+      "start": 7.91,
+      "end": 11.67,
+      "text": "Is our whole dissembly appeared?"
+    },
+    {
+      "role": 2,
+      "start": 11.67,
+      "end": 14.45,
+      "text": "O, a stool and a cushion for the sexton."
+    },
+    {
+      "role": 3,
+      "start": 14.45,
+      "end": 17.11,
+      "text": "Which be the malefactors?"
+    },
+    {
+      "role": 1,
+      "start": 17.11,
+      "end": 20.64,
+      "text": "Marry, that am I and my partner."
+    },
+    {
+      "role": 2,
+      "start": 20.64,
+      "end": 24.22,
+      "text": "Nay, that's certain; we have the exhibition to examine."
+    },
+    {
+      "role": 3,
+      "start": 24.22,
+      "end": 30.48,
+      "text": "But which are the offenders that are to be examined? let them come before master constable."
+    },
+    {
+      "role": 1,
+      "start": 30.48,
+      "end": 36.22,
+      "text": "Yea, marry, let them come before me. What is your name, friend?"
+    },
+    {
+      "role": 4,
+      "start": 36.22,
+      "end": 37.56,
+      "text": "Borachio."
+    },
+    {
+      "role": 1,
+      "start": 37.56,
+      "end": 42.42,
+      "text": "Pray, write down, Borachio. Yours, sirrah?"
+    },
+    {
+      "role": 5,
+      "start": 42.42,
+      "end": 45.79,
+      "text": "I am a gentleman, sir, and my name is Conrade."
+    },
+    {
+      "role": 1,
+      "start": 45.79,
+      "end": 53.97,
+      "text": "Write down, master gentleman Conrade. Masters, do you serve God?"
+    },
+    {
+      "role": 6,
+      "start": 53.97,
+      "end": 55.96,
+      "text": "Yea, sir, we hope."
+    },
+    {
+      "role": 1,
+      "start": 55.96,
+      "end": 78.68,
+      "text": "Write down, that they hope they serve God: and write God first; for God defend but God should go before such villains! Masters, it is proved already that you are little better than false knaves; and it will go near to be thought so shortly. How answer you for yourselves?"
+    },
+    {
+      "role": 5,
+      "start": 78.68,
+      "end": 81.27,
+      "text": "Marry, sir, we say we are none."
+    },
+    {
+      "role": 1,
+      "start": 81.27,
+      "end": 97.82,
+      "text": "A marvellous witty fellow, I assure you: but I will go about with him. Come you hither, sirrah; a word in your ear: sir, I say to you, it is thought you are false knaves."
+    },
+    {
+      "role": 4,
+      "start": 97.82,
+      "end": 99.78,
+      "text": "Sir, I say to you we are none."
+    },
+    {
+      "role": 1,
+      "start": 99.78,
+      "end": 108.04,
+      "text": "Well, stand aside. 'Fore God, they are both in a tale. Have you writ down, that they are none?"
+    },
+    {
+      "role": 3,
+      "start": 108.04,
+      "end": 115.46,
+      "text": "Master constable, you go not the way to examine: you must call forth the watch that are their accusers."
+    },
+    {
+      "role": 1,
+      "start": 115.46,
+      "end": 126.47,
+      "text": "Yea, marry, that's the eftest way. Let the watch come forth. Masters, I charge you, in the prince's name, accuse these men."
+    },
+    {
+      "role": 7,
+      "start": 126.47,
+      "end": 130.64,
+      "text": "This man said, sir, that Don John, the prince's brother, was a villain."
+    },
+    {
+      "role": 1,
+      "start": 130.64,
+      "end": 139.48,
+      "text": "Write down Prince John a villain. Why, this is flat perjury, to call a prince's brother villain."
+    },
+    {
+      "role": 4,
+      "start": 139.48,
+      "end": 140.77,
+      "text": "Master constable,--"
+    },
+    {
+      "role": 1,
+      "start": 140.77,
+      "end": 145.92,
+      "text": "Pray thee, fellow, peace: I do not like thy look, I promise thee."
+    },
+    {
+      "role": 3,
+      "start": 145.92,
+      "end": 147.97,
+      "text": "What heard you him say else?"
+    },
+    {
+      "role": 8,
+      "start": 147.97,
+      "end": 154.38,
+      "text": "Marry, that he had received a thousand ducats of Don John for accusing the Lady Hero wrongfully."
+    },
+    {
+      "role": 1,
+      "start": 154.38,
+      "end": 157.96,
+      "text": "Flat burglary as ever was committed."
+    },
+    {
+      "role": 2,
+      "start": 157.96,
+      "end": 159.79,
+      "text": "Yea, by mass, that it is."
+    },
+    {
+      "role": 3,
+      "start": 159.79,
+      "end": 161.61,
+      "text": "What else, fellow?"
+    },
+    {
+      "role": 7,
+      "start": 161.61,
+      "end": 169.54,
+      "text": "And that Count Claudio did mean, upon his words, to disgrace Hero before the whole assembly. and not marry her."
+    },
+    {
+      "role": 1,
+      "start": 169.54,
+      "end": 175.9,
+      "text": "O villain! thou wilt be condemned into everlasting redemption for this."
+    },
+    {
+      "role": 3,
+      "start": 175.9,
+      "end": 177.15,
+      "text": "What else?"
+    },
+    {
+      "role": 9,
+      "start": 177.15,
+      "end": 178.5,
+      "text": "This is all."
+    },
+    {
+      "role": 3,
+      "start": 178.5,
+      "end": 193.67,
+      "text": "And this is more, masters, than you can deny. Prince John is this morning secretly stolen away; Hero was in this manner accused, in this very manner refused, and upon the grief of this suddenly died."
+    },
+    {
+      "role": 3,
+      "start": 193.67,
+      "end": 201.56,
+      "text": "Master constable, let these men be bound, and brought to Leonato's: I will go before and show him their examination."
+    },
+    {
+      "role": 0,
+      "start": 201.56,
+      "end": 202.96,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 202.96,
+      "end": 206.1,
+      "text": "Come, let them be opinioned."
+    },
+    {
+      "role": 2,
+      "start": 206.1,
+      "end": 207.58,
+      "text": "Let them be in the hands--"
+    },
+    {
+      "role": 5,
+      "start": 207.58,
+      "end": 209.22,
+      "text": "Off, coxcomb!"
+    },
+    {
+      "role": 1,
+      "start": 209.22,
+      "end": 221.02,
+      "text": "God's my life, where's the sexton? let him write down the prince's officer coxcomb. Come, bind them. Thou naughty varlet!"
+    },
+    {
+      "role": 5,
+      "start": 221.02,
+      "end": 224.82,
+      "text": "Away! you are an ass, you are an ass."
+    },
+    {
+      "role": 1,
+      "start": 224.82,
+      "end": 248.96,
+      "text": "Dost thou not suspect my place? dost thou not suspect my years? O that he were here to write me down an ass! But, masters, remember that I am an ass; though it be not written down, yet forget not that I am an ass."
+    },
+    {
+      "role": 1,
+      "start": 248.96,
+      "end": 275.24,
+      "text": "No, thou villain, thou art full of piety, as shall be proved upon thee by good witness. I am a wise fellow, and, which is more, an officer, and, which is more, a householder, and, which is more, as pretty a piece of flesh as any is in Messina,"
+    },
+    {
+      "role": 1,
+      "start": 275.24,
+      "end": 297.0,
+      "text": "and one that knows the law, go to; and a rich fellow enough, go to; and a fellow that hath had losses, and one that hath two gowns and every thing handsome about him. Bring him away. O that I had been writ down an ass!"
+    },
+    {
+      "role": 0,
+      "start": 297.0,
+      "end": 299.43,
+      "text": "Exeunt."
+    }
+  ]
+}

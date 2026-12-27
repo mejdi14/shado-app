@@ -1,0 +1,687 @@
+{
+  "id": "ado-2-3",
+  "title": "Benedick in the Orchard",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act II, Scene III",
+  "roles": [
+    "Narrator",
+    "Benedick",
+    "Boy",
+    "Don Pedro",
+    "Claudio",
+    "Balthasar",
+    "Leonato",
+    "Beatrice"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "mb",
+    "Elizabeth Klett",
+    "Bruce Pirie",
+    "Beth Thomas",
+    "James Silverstein",
+    "Bob Neufeld",
+    "Elizabeth Klett"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_02_shakespeare_64kb.mp3",
+  "sourceRange": "00:24:10.66–00:40:40.65",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 989.99,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.52,
+      "text": "Leonato's orchard. Enter Benedick."
+    },
+    {
+      "role": 1,
+      "start": 3.52,
+      "end": 5.03,
+      "text": "Boy!"
+    },
+    {
+      "role": 0,
+      "start": 5.03,
+      "end": 6.79,
+      "text": "Enter Boy."
+    },
+    {
+      "role": 2,
+      "start": 6.79,
+      "end": 8.12,
+      "text": "Signior?"
+    },
+    {
+      "role": 1,
+      "start": 8.12,
+      "end": 12.7,
+      "text": "In my chamber-window lies a book: bring it hither to me in the orchard."
+    },
+    {
+      "role": 2,
+      "start": 12.7,
+      "end": 14.82,
+      "text": "I am here already, sir."
+    },
+    {
+      "role": 1,
+      "start": 14.82,
+      "end": 21.63,
+      "text": "I know that; but I would have thee hence, and here again."
+    },
+    {
+      "role": 0,
+      "start": 21.63,
+      "end": 23.98,
+      "text": "Exit Boy."
+    },
+    {
+      "role": 1,
+      "start": 23.98,
+      "end": 47.37,
+      "text": "I do much wonder that one man, seeing how much another man is a fool when he dedicates his behaviors to love, will, after he hath laughed at such shallow follies in others, become the argument of his own scorn by failing in love: and such a man is Claudio."
+    },
+    {
+      "role": 1,
+      "start": 47.37,
+      "end": 62.76,
+      "text": "I have known when there was no music with him but the drum and the fife; and now had he rather hear the tabour and the pipe: I have known when he would have walked ten mile a-foot to see a good armour;"
+    },
+    {
+      "role": 1,
+      "start": 62.76,
+      "end": 85.4,
+      "text": "and now will he lie ten nights awake, carving the fashion of a new doublet. He was wont to speak plain and to the purpose, like an honest man and a soldier; and now is he turned orthography; his words are a very fantastical banquet, just so many strange dishes."
+    },
+    {
+      "role": 1,
+      "start": 85.4,
+      "end": 107.06,
+      "text": "May I be so converted and see with these eyes? I cannot tell; I think not: I will not be sworn, but love may transform me to an oyster; but I'll take my oath on it, till he have made an oyster of me, he shall never make me such a fool."
+    },
+    {
+      "role": 1,
+      "start": 107.06,
+      "end": 135.08,
+      "text": "One woman is fair, yet I am well; another is wise, yet I am well; another virtuous, yet I am well; but till all graces be in one woman, one woman shall not come in my grace. Rich she shall be, that's certain; wise, or I'll none; virtuous, or I'll never cheapen her;"
+    },
+    {
+      "role": 1,
+      "start": 135.08,
+      "end": 159.78,
+      "text": "fair, or I'll never look on her; mild, or come not near me; noble, or not I for an angel; of good discourse, an excellent musician, and her hair shall be of what colour it please God. Ha! the prince and Monsieur Love! I will hide me in the arbour."
+    },
+    {
+      "role": 0,
+      "start": 159.78,
+      "end": 165.2,
+      "text": "Withdraws. Enter Don Pedro, Claudio, and Leonato."
+    },
+    {
+      "role": 3,
+      "start": 165.2,
+      "end": 168.04,
+      "text": "Come, shall we hear this music?"
+    },
+    {
+      "role": 4,
+      "start": 168.04,
+      "end": 173.86,
+      "text": "Yea, my good lord. How still the evening is, As hush'd on purpose to grace harmony!"
+    },
+    {
+      "role": 3,
+      "start": 173.86,
+      "end": 176.98,
+      "text": "See you where Benedick hath hid himself?"
+    },
+    {
+      "role": 4,
+      "start": 176.98,
+      "end": 182.69,
+      "text": "O, very well, my lord: the music ended, We'll fit the kid-fox with a pennyworth."
+    },
+    {
+      "role": 0,
+      "start": 182.69,
+      "end": 184.84,
+      "text": "Enter Balthasar with Music."
+    },
+    {
+      "role": 3,
+      "start": 184.84,
+      "end": 188.01,
+      "text": "Come, Balthasar, we'll hear that song again."
+    },
+    {
+      "role": 5,
+      "start": 188.01,
+      "end": 194.14,
+      "text": "O, good my lord, tax not so bad a voice To slander music any more than once."
+    },
+    {
+      "role": 3,
+      "start": 194.14,
+      "end": 203.27,
+      "text": "It is the witness still of excellency To put a strange face on his own perfection. I pray thee, sing, and let me woo no more."
+    },
+    {
+      "role": 5,
+      "start": 203.27,
+      "end": 214.92,
+      "text": "Because you talk of wooing, I will sing; Since many a wooer doth commence his suit To her he thinks not worthy, yet he wooes, Yet will he swear he loves."
+    },
+    {
+      "role": 3,
+      "start": 214.92,
+      "end": 220.85,
+      "text": "Now, pray thee, come; Or, if thou wilt hold longer argument, Do it in notes."
+    },
+    {
+      "role": 5,
+      "start": 220.85,
+      "end": 226.49,
+      "text": "Note this before my notes; There's not a note of mine that's worth the noting."
+    },
+    {
+      "role": 3,
+      "start": 226.49,
+      "end": 233.34,
+      "text": "Why, these are very crotchets that he speaks; Note, notes, forsooth, and nothing."
+    },
+    {
+      "role": 0,
+      "start": 233.34,
+      "end": 235.04,
+      "text": "Air."
+    },
+    {
+      "role": 1,
+      "start": 235.04,
+      "end": 249.08,
+      "text": "Now, divine air! now is his soul ravished! Is it not strange that sheeps' guts should hale souls out of men's bodies? Well, a horn for my money, when all's done."
+    },
+    {
+      "role": 0,
+      "start": 249.08,
+      "end": 249.08,
+      "text": "The Song."
+    },
+    {
+      "role": 5,
+      "start": 249.08,
+      "end": 305.22,
+      "text": "Sigh no more, ladies, sigh no more, Men were deceivers ever, One foot in sea and one on shore, To one thing constant never: Then sigh not so, but let them go, And be you blithe and bonny, Converting all your sounds of woe Into Hey nonny, nonny."
+    },
+    {
+      "role": 5,
+      "start": 305.22,
+      "end": 369.88,
+      "text": "Sing no more ditties, sing no moe, Of dumps so dull and heavy; The fraud of men was ever so, Since summer first was leafy: Then sigh not so, &c."
+    },
+    {
+      "role": 3,
+      "start": 369.88,
+      "end": 373.44,
+      "text": "By my troth, a good song."
+    },
+    {
+      "role": 5,
+      "start": 373.44,
+      "end": 375.82,
+      "text": "And an ill singer, my lord."
+    },
+    {
+      "role": 3,
+      "start": 375.82,
+      "end": 380.4,
+      "text": "Ha, no, no, faith; thou singest well enough for a shift."
+    },
+    {
+      "role": 1,
+      "start": 380.4,
+      "end": 393.11,
+      "text": "An he had been a dog that should have howled thus, they would have hanged him: and I pray God his bad voice bode no mischief. I had as lief have heard the night-raven, come what plague could have come after it."
+    },
+    {
+      "role": 3,
+      "start": 393.11,
+      "end": 403.24,
+      "text": "Yea, marry, dost thou hear, Balthasar? I pray thee, get us some excellent music; for to-morrow night we would have it at the Lady Hero's chamber-window."
+    },
+    {
+      "role": 5,
+      "start": 403.24,
+      "end": 405.48,
+      "text": "The best I can, my lord."
+    },
+    {
+      "role": 3,
+      "start": 405.48,
+      "end": 407.76,
+      "text": "Do so: farewell."
+    },
+    {
+      "role": 0,
+      "start": 407.76,
+      "end": 409.75,
+      "text": "Exit Balthasar."
+    },
+    {
+      "role": 3,
+      "start": 409.75,
+      "end": 418.96,
+      "text": "Come hither, Leonato. What was it you told me of to-day, that your niece Beatrice was in love with Signior Benedick?"
+    },
+    {
+      "role": 4,
+      "start": 418.96,
+      "end": 425.68,
+      "text": "O, ay: stalk on. stalk on; the fowl sits. I did never think that lady would have loved any man."
+    },
+    {
+      "role": 6,
+      "start": 425.68,
+      "end": 436.81,
+      "text": "No, nor I neither; but most wonderful that she should so dote on Signior Benedick, whom she hath in all outward behaviors seemed ever to abhor."
+    },
+    {
+      "role": 1,
+      "start": 436.81,
+      "end": 441.54,
+      "text": "Is't possible? Sits the wind in that corner?"
+    },
+    {
+      "role": 6,
+      "start": 441.54,
+      "end": 452.87,
+      "text": "By my troth, my lord, I cannot tell what to think of it but that she loves him with an enraged affection: it is past the infinite of thought."
+    },
+    {
+      "role": 3,
+      "start": 452.87,
+      "end": 456.3,
+      "text": "May be she doth but counterfeit."
+    },
+    {
+      "role": 4,
+      "start": 456.3,
+      "end": 457.94,
+      "text": "Faith, like enough."
+    },
+    {
+      "role": 6,
+      "start": 457.94,
+      "end": 466.88,
+      "text": "O God, counterfeit! There was never counterfeit of passion came so near the life of passion as she discovers it."
+    },
+    {
+      "role": 3,
+      "start": 466.88,
+      "end": 470.47,
+      "text": "Why, what effects of passion shows she?"
+    },
+    {
+      "role": 4,
+      "start": 470.47,
+      "end": 473.22,
+      "text": "Bait the hook well; this fish will bite."
+    },
+    {
+      "role": 6,
+      "start": 473.22,
+      "end": 480.62,
+      "text": "What effects, my lord? She will sit you, you heard my daughter tell you how."
+    },
+    {
+      "role": 4,
+      "start": 480.62,
+      "end": 482.14,
+      "text": "She did, indeed."
+    },
+    {
+      "role": 3,
+      "start": 482.14,
+      "end": 490.87,
+      "text": "How, how, pray you? You amaze me: I would have I thought her spirit had been invincible against all assaults of affection."
+    },
+    {
+      "role": 6,
+      "start": 490.87,
+      "end": 496.31,
+      "text": "I would have sworn it had, my lord; especially against Benedick."
+    },
+    {
+      "role": 1,
+      "start": 496.31,
+      "end": 506.54,
+      "text": "I should think this a gull, but that the white-bearded fellow speaks it: knavery cannot, sure, hide himself in such reverence."
+    },
+    {
+      "role": 4,
+      "start": 506.54,
+      "end": 509.32,
+      "text": "He hath ta'en the infection: hold it up."
+    },
+    {
+      "role": 3,
+      "start": 509.32,
+      "end": 513.13,
+      "text": "Hath she made her affection known to Benedick?"
+    },
+    {
+      "role": 6,
+      "start": 513.13,
+      "end": 518.1,
+      "text": "No; and swears she never will: that's her torment."
+    },
+    {
+      "role": 4,
+      "start": 518.1,
+      "end": 525.8,
+      "text": "'Tis true, indeed; so your daughter says: 'Shall I,' says she, 'that have so oft encountered him with scorn, write to him that I love him?'"
+    },
+    {
+      "role": 6,
+      "start": 525.8,
+      "end": 539.78,
+      "text": "This says she now when she is beginning to write to him; for she'll be up twenty times a night, and there will she sit in her smock till she have writ a sheet of paper: my daughter tells us all."
+    },
+    {
+      "role": 4,
+      "start": 539.78,
+      "end": 544.96,
+      "text": "Now you talk of a sheet of paper, I remember a pretty jest your daughter told us of."
+    },
+    {
+      "role": 6,
+      "start": 544.96,
+      "end": 551.06,
+      "text": "O, when she had writ it and was reading it over, she found Benedick and Beatrice between the sheet?"
+    },
+    {
+      "role": 4,
+      "start": 551.06,
+      "end": 552.03,
+      "text": "That."
+    },
+    {
+      "role": 6,
+      "start": 552.03,
+      "end": 573.25,
+      "text": "O, she tore the letter into a thousand halfpence; railed at herself, that she should be so immodest to write to one that she knew would flout her; 'I measure him,' says she, 'by my own spirit; for I should flout him, if he writ to me; yea, though I love him, I should.'"
+    },
+    {
+      "role": 4,
+      "start": 573.25,
+      "end": 584.2,
+      "text": "Then down upon her knees she falls, weeps, sobs, beats her heart, tears her hair, prays, curses; 'O sweet Benedick! God give me patience!'"
+    },
+    {
+      "role": 6,
+      "start": 584.2,
+      "end": 598.54,
+      "text": "She doth indeed; my daughter says so: and the ecstasy hath so much overborne her that my daughter is sometime afeared she will do a desperate outrage to herself: it is very true."
+    },
+    {
+      "role": 3,
+      "start": 598.54,
+      "end": 603.27,
+      "text": "It were good that Benedick knew of it by some other, if she will not discover it."
+    },
+    {
+      "role": 4,
+      "start": 603.27,
+      "end": 607.96,
+      "text": "To what end? He would make but a sport of it and torment the poor lady worse."
+    },
+    {
+      "role": 3,
+      "start": 607.96,
+      "end": 616.48,
+      "text": "An he should, it were an alms to hang him. She's an excellent sweet lady; and, out of all suspicion, she is virtuous."
+    },
+    {
+      "role": 4,
+      "start": 616.48,
+      "end": 618.2,
+      "text": "And she is exceeding wise."
+    },
+    {
+      "role": 3,
+      "start": 618.2,
+      "end": 621.12,
+      "text": "In every thing but in loving Benedick."
+    },
+    {
+      "role": 6,
+      "start": 621.12,
+      "end": 636.98,
+      "text": "O, my lord, wisdom and blood combating in so tender a body, we have ten proofs to one that blood hath the victory. I am sorry for her, as I have just cause, being her uncle and her guardian."
+    },
+    {
+      "role": 3,
+      "start": 636.98,
+      "end": 649.24,
+      "text": "I would she had bestowed this dotage on me: I would have daffed all other respects and made her half myself. I pray you, tell Benedick of it, and hear what a' will say."
+    },
+    {
+      "role": 6,
+      "start": 649.24,
+      "end": 651.59,
+      "text": "Were it good, think you?"
+    },
+    {
+      "role": 4,
+      "start": 651.59,
+      "end": 663.68,
+      "text": "Hero thinks surely she will die; for she says she will die, if he love her not, and she will die, ere she make her love known, and she will die, if he woo her, rather than she will bate one breath of her accustomed crossness."
+    },
+    {
+      "role": 3,
+      "start": 663.68,
+      "end": 673.15,
+      "text": "She doth well: if she should make tender of her love, 'tis very possible he'll scorn it; for the man, as you know all, hath a contemptible spirit."
+    },
+    {
+      "role": 4,
+      "start": 673.15,
+      "end": 675.34,
+      "text": "He is a very proper man."
+    },
+    {
+      "role": 3,
+      "start": 675.34,
+      "end": 678.42,
+      "text": "He hath indeed a good outward happiness."
+    },
+    {
+      "role": 4,
+      "start": 678.42,
+      "end": 681.86,
+      "text": "Before God! and, in my mind, very wise."
+    },
+    {
+      "role": 3,
+      "start": 681.86,
+      "end": 686.18,
+      "text": "He doth indeed show some sparks that are like wit."
+    },
+    {
+      "role": 4,
+      "start": 686.18,
+      "end": 687.99,
+      "text": "And I take him to be valiant."
+    },
+    {
+      "role": 3,
+      "start": 687.99,
+      "end": 700.92,
+      "text": "As Hector, I assure you: and in the managing of quarrels you may say he is wise; for either he avoids them with great discretion, or undertakes them with a most Christian-like fear."
+    },
+    {
+      "role": 6,
+      "start": 700.92,
+      "end": 710.37,
+      "text": "If he do fear God, a' must necessarily keep peace: if he break the peace, he ought to enter into a quarrel with fear and trembling."
+    },
+    {
+      "role": 3,
+      "start": 710.37,
+      "end": 725.16,
+      "text": "And so will he do; for the man doth fear God, howsoever it seems not in him by some large jests he will make. Well I am sorry for your niece. Shall we go seek Benedick, and tell him of her love?"
+    },
+    {
+      "role": 4,
+      "start": 725.16,
+      "end": 728.86,
+      "text": "Never tell him, my lord: let her wear it out with good counsel."
+    },
+    {
+      "role": 6,
+      "start": 728.86,
+      "end": 733.27,
+      "text": "Nay, that's impossible: she may wear her heart out first."
+    },
+    {
+      "role": 3,
+      "start": 733.27,
+      "end": 748.03,
+      "text": "Well, we will hear further of it by your daughter: let it cool the while. I love Benedick well; and I could wish he would modestly examine himself, to see how much he is unworthy so good a lady."
+    },
+    {
+      "role": 6,
+      "start": 748.03,
+      "end": 752.69,
+      "text": "My lord, will you walk? dinner is ready."
+    },
+    {
+      "role": 4,
+      "start": 752.69,
+      "end": 757.8,
+      "text": "If he do not dote on her upon this, I will never trust my expectation."
+    },
+    {
+      "role": 3,
+      "start": 757.8,
+      "end": 764.83,
+      "text": "Let there be the same net spread for her; and that must your daughter and her gentlewomen carry."
+    },
+    {
+      "role": 3,
+      "start": 764.83,
+      "end": 778.74,
+      "text": "The sport will be, when they hold one an opinion of another's dotage, and no such matter: that's the scene that I would see, which will be merely a dumb-show. Let us send her to call him in to dinner."
+    },
+    {
+      "role": 0,
+      "start": 778.74,
+      "end": 782.97,
+      "text": "Exeunt Don Pedro, Claudio, and Leonato."
+    },
+    {
+      "role": 0,
+      "start": 782.97,
+      "end": 785.12,
+      "text": "Coming forward."
+    },
+    {
+      "role": 1,
+      "start": 785.12,
+      "end": 805.57,
+      "text": "This can be no trick: the conference was sadly borne. They have the truth of this from Hero. They seem to pity the lady: it seems her affections have their full bent. Love me!"
+    },
+    {
+      "role": 1,
+      "start": 805.57,
+      "end": 822.88,
+      "text": "why, it must be requited. I hear how I am censured: they say I will bear myself proudly, if I perceive the love come from her; they say too that she will rather die than give any sign of affection."
+    },
+    {
+      "role": 1,
+      "start": 822.88,
+      "end": 851.39,
+      "text": "I did never think to marry: I must not seem proud: happy are they that hear their detractions and can put them to mending. They say the lady is fair; 'tis a truth, I can bear them witness; and virtuous; 'tis so, I cannot reprove it; and wise, but for loving me;"
+    },
+    {
+      "role": 1,
+      "start": 851.39,
+      "end": 876.34,
+      "text": "by my troth, it is no addition to her wit, nor no great argument of her folly, for I will be horribly in love with her. I may chance have some odd quirks and remnants of wit broken on me, because I have railed so long against marriage: but doth not the appetite alter?"
+    },
+    {
+      "role": 1,
+      "start": 876.34,
+      "end": 890.02,
+      "text": "a man loves the meat in his youth that he cannot endure in his age. Shall quips and sentences and these paper bullets of the brain awe a man from the career of his humour?"
+    },
+    {
+      "role": 1,
+      "start": 890.02,
+      "end": 910.7,
+      "text": "No, the world must be peopled. When I said I would die a bachelor, I did not think I should live till I were married. Here comes Beatrice. By this day! she's a fair lady: I do spy some marks of love in her."
+    },
+    {
+      "role": 0,
+      "start": 910.7,
+      "end": 912.86,
+      "text": "Enter Beatrice."
+    },
+    {
+      "role": 7,
+      "start": 912.86,
+      "end": 917.74,
+      "text": "Against my will I am sent to bid you come in to dinner."
+    },
+    {
+      "role": 1,
+      "start": 917.74,
+      "end": 924.07,
+      "text": "Fair Beatrice, I thank you for your pains."
+    },
+    {
+      "role": 7,
+      "start": 924.07,
+      "end": 933.32,
+      "text": "I took no more pains for those thanks than you take pains to thank me: if it had been painful, I would not have come."
+    },
+    {
+      "role": 1,
+      "start": 933.32,
+      "end": 937.02,
+      "text": "You take pleasure then in the message?"
+    },
+    {
+      "role": 7,
+      "start": 937.02,
+      "end": 948.94,
+      "text": "Yea, just so much as you may take upon a knife's point and choke a daw withal. You have no stomach, signior: fare you well."
+    },
+    {
+      "role": 0,
+      "start": 948.94,
+      "end": 950.62,
+      "text": "Exit."
+    },
+    {
+      "role": 1,
+      "start": 950.62,
+      "end": 970.14,
+      "text": "Ha! 'Against my will I am sent to bid you come in to dinner;' there's a double meaning in that 'I took no more pains for those thanks than you took pains to thank me.'"
+    },
+    {
+      "role": 1,
+      "start": 970.14,
+      "end": 988.19,
+      "text": "that's as much as to say, Any pains that I take for you is as easy as thanks. If I do not take pity of her, I am a villain; if I do not love her, I am a Jew. I will go get her picture."
+    },
+    {
+      "role": 0,
+      "start": 988.19,
+      "end": 989.99,
+      "text": "Exit."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "ado-3-5",
+  "title": "Dogberry Calls on Leonato",
+  "play": "Much Ado About Nothing",
+  "author": "William Shakespeare",
+  "act": "Act III, Scene V",
+  "roles": [
+    "Narrator",
+    "Leonato",
+    "Dogberry",
+    "Verges",
+    "Messenger"
+  ],
+  "readers": [
+    "Libby Gohn",
+    "Bob Neufeld",
+    "Alan Mapstone",
+    "Charlotte Duckett",
+    "Ernst Pattynama"
+  ],
+  "sourceURL": "https://archive.org/download/much_ado_about_nothing_1312_librivox/muchadoaboutnothing_03_shakespeare_64kb.mp3",
+  "sourceRange": "00:26:11.77–00:29:47.12",
+  "textURL": "https://shakespeare.mit.edu/much_ado/full.html",
+  "duration": 215.35,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.95,
+      "text": "Another room in Leonato's house. Enter Leonato, with Dogberry and Verges."
+    },
+    {
+      "role": 1,
+      "start": 5.95,
+      "end": 9.13,
+      "text": "What would you with me, honest neighbour?"
+    },
+    {
+      "role": 2,
+      "start": 9.13,
+      "end": 15.52,
+      "text": "Marry, sir, I would have some confidence with you that decerns you nearly."
+    },
+    {
+      "role": 1,
+      "start": 15.52,
+      "end": 20.37,
+      "text": "Brief, I pray you; for you see it is a busy time with me."
+    },
+    {
+      "role": 2,
+      "start": 20.37,
+      "end": 22.81,
+      "text": "Marry, this it is, sir."
+    },
+    {
+      "role": 3,
+      "start": 22.81,
+      "end": 24.47,
+      "text": "Yes, in truth it is, sir."
+    },
+    {
+      "role": 1,
+      "start": 24.47,
+      "end": 24.47,
+      "text": "What is it, my good friends?"
+    },
+    {
+      "role": 2,
+      "start": 24.47,
+      "end": 42.37,
+      "text": "Goodman Verges, sir, speaks a little off the matter: an old man, sir, and his wits are not so blunt as, God help, I would desire they were; but, in faith, honest as the skin between his brows."
+    },
+    {
+      "role": 3,
+      "start": 42.37,
+      "end": 47.75,
+      "text": "Yes, I thank God I am as honest as any man living that is an old man and no honester than I."
+    },
+    {
+      "role": 2,
+      "start": 47.75,
+      "end": 52.93,
+      "text": "Comparisons are odorous: palabras, neighbour Verges."
+    },
+    {
+      "role": 1,
+      "start": 52.93,
+      "end": 56.02,
+      "text": "Neighbours, you are tedious."
+    },
+    {
+      "role": 2,
+      "start": 56.02,
+      "end": 72.6,
+      "text": "It pleases your worship to say so, but we are the poor duke's officers; but truly, for mine own part, if I were as tedious as a king, I could find it in my heart to bestow it all of your worship."
+    },
+    {
+      "role": 1,
+      "start": 72.6,
+      "end": 76.02,
+      "text": "All thy tediousness on me, ah?"
+    },
+    {
+      "role": 2,
+      "start": 76.02,
+      "end": 90.95,
+      "text": "Yea, an 'twere a thousand pound more than 'tis; for I hear as good exclamation on your worship as of any man in the city; and though I be but a poor man, I am glad to hear it."
+    },
+    {
+      "role": 3,
+      "start": 90.95,
+      "end": 92.15,
+      "text": "And so am I."
+    },
+    {
+      "role": 1,
+      "start": 92.15,
+      "end": 95.57,
+      "text": "I would fain know what you have to say."
+    },
+    {
+      "role": 3,
+      "start": 95.57,
+      "end": 103.13,
+      "text": "Marry, sir, our watch to-night, excepting your worship's presence, ha' ta'en a couple of as arrant knaves as any in Messina."
+    },
+    {
+      "role": 2,
+      "start": 103.13,
+      "end": 115.23,
+      "text": "A good old man, sir; he will be talking: as they say, when the age is in, the wit is out: God help us! it is a world to see."
+    },
+    {
+      "role": 2,
+      "start": 115.23,
+      "end": 137.87,
+      "text": "Well said, i' faith, neighbour Verges: well, God's a good man; an two men ride of a horse, one must ride behind. An honest soul, i' faith, sir; by my troth he is, as ever broke bread; but God is to be worshipped; all men are not alike; alas, good neighbour!"
+    },
+    {
+      "role": 1,
+      "start": 137.87,
+      "end": 141.39,
+      "text": "Indeed, neighbour, he comes too short of you."
+    },
+    {
+      "role": 2,
+      "start": 141.39,
+      "end": 143.45,
+      "text": "Gifts that God gives."
+    },
+    {
+      "role": 1,
+      "start": 143.45,
+      "end": 145.4,
+      "text": "I must leave you."
+    },
+    {
+      "role": 2,
+      "start": 145.4,
+      "end": 158.19,
+      "text": "One word, sir: our watch, sir, have indeed comprehended two aspicious persons, and we would have them this morning examined before your worship."
+    },
+    {
+      "role": 1,
+      "start": 158.19,
+      "end": 165.23,
+      "text": "Take their examination yourself and bring it me: I am now in great haste, as it may appear unto you."
+    },
+    {
+      "role": 2,
+      "start": 165.23,
+      "end": 167.49,
+      "text": "It shall be suffigance."
+    },
+    {
+      "role": 1,
+      "start": 167.49,
+      "end": 171.73,
+      "text": "Drink some wine ere you go: fare you well."
+    },
+    {
+      "role": 0,
+      "start": 171.73,
+      "end": 173.37,
+      "text": "Enter a Messenger."
+    },
+    {
+      "role": 4,
+      "start": 173.37,
+      "end": 177.73,
+      "text": "My lord, they stay for you to give your daughter to her husband."
+    },
+    {
+      "role": 1,
+      "start": 177.73,
+      "end": 180.76,
+      "text": "I'll wait upon them: I am ready."
+    },
+    {
+      "role": 0,
+      "start": 180.76,
+      "end": 183.54,
+      "text": "Exeunt Leonato and Messenger."
+    },
+    {
+      "role": 2,
+      "start": 183.54,
+      "end": 196.97,
+      "text": "Go, good partner, go, get you to Francis Seacole; bid him bring his pen and inkhorn to the gaol: we are now to examination these men."
+    },
+    {
+      "role": 3,
+      "start": 196.97,
+      "end": 198.68,
+      "text": "And we must do it wisely."
+    },
+    {
+      "role": 2,
+      "start": 198.68,
+      "end": 213.84,
+      "text": "We will spare for no wit, I warrant you; here's that shall drive some of them to a non-come: only get the learned writer to set down our excommunication and meet me at the gaol."
+    },
+    {
+      "role": 0,
+      "start": 213.84,
+      "end": 215.35,
+      "text": "Exeunt."
+    }
+  ]
+}
