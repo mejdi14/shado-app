@@ -1,0 +1,105 @@
+{
+  "id": "stoops",
+  "title": "An Inn!",
+  "play": "She Stoops to Conquer",
+  "author": "Oliver Goldsmith",
+  "act": "Act IV",
+  "roles": [
+    "Kate Hardcastle",
+    "Marlow"
+  ],
+  "readers": [
+    "Arielle Lipshaw",
+    "bala"
+  ],
+  "sourceURL": "https://librivox.org/she-stoops-to-conquer-by-oliver-goldsmith/",
+  "sourceRange": "10:45.36–12:21.54",
+  "textURL": "https://www.gutenberg.org/ebooks/383",
+  "duration": 96.18,
+  "lines": [
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 6.16,
+      "text": "Pray, child, answer me one question. What are you, and what may your business in this house be?"
+    },
+    {
+      "role": 0,
+      "start": 6.16,
+      "end": 8.29,
+      "text": "A relation of the family, sir."
+    },
+    {
+      "role": 1,
+      "start": 8.29,
+      "end": 10.2,
+      "text": "What, a poor relation?"
+    },
+    {
+      "role": 0,
+      "start": 10.2,
+      "end": 17.54,
+      "text": "Yes, sir. A poor relation, appointed to keep the keys and to see that the guests want nothing in my power to give them."
+    },
+    {
+      "role": 1,
+      "start": 17.54,
+      "end": 20.45,
+      "text": "That is, you act as the barmaid of this inn."
+    },
+    {
+      "role": 0,
+      "start": 20.45,
+      "end": 30.19,
+      "text": "Inn! Oh, law! What brought that in your head? One of the best families in the country keep an inn! Ha, ha! Old Mr. Hardcastle’s house an inn!"
+    },
+    {
+      "role": 1,
+      "start": 30.19,
+      "end": 35.32,
+      "text": "Mr. Hardcastle’s house! Is this Mr. Hardcastle’s house, child?"
+    },
+    {
+      "role": 0,
+      "start": 35.32,
+      "end": 38.64,
+      "text": "Ay, sure! Whose else should it be?"
+    },
+    {
+      "role": 1,
+      "start": 38.64,
+      "end": 54.64,
+      "text": "So then, all’s out, and I have been damnably imposed on. Oh, confound my stupid head! I shall be laughed at over the whole town. I shall be stuck up in the caricature in all the print shops. The Dullissimo Macaroni!"
+    },
+    {
+      "role": 1,
+      "start": 54.64,
+      "end": 65.55,
+      "text": "To mistake this house of all others for an inn, and my father’s old friend for an innkeeper! What a swaggering puppy must he take me for! What a silly puppy do I find myself!"
+    },
+    {
+      "role": 1,
+      "start": 65.55,
+      "end": 71.26,
+      "text": "There again, may I be hanged, my dear, but I mistook you for the barmaid."
+    },
+    {
+      "role": 0,
+      "start": 71.26,
+      "end": 77.48,
+      "text": "Dear me, dear me! I’m sure there’s nothing in my behaviour to put me on a level with one of that stamp."
+    },
+    {
+      "role": 1,
+      "start": 77.48,
+      "end": 84.82,
+      "text": "Nothing, my dear, nothing. But I was in for a list of blunders, and could not help making you a subscriber."
+    },
+    {
+      "role": 1,
+      "start": 84.82,
+      "end": 96.18,
+      "text": "My stupidity saw everything the wrong way. I mistook your assiduity for assurance, and your simplicity for allurement. But it’s over. This house I no more show my face in."
+    }
+  ]
+}
