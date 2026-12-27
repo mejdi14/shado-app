@@ -23,7 +23,8 @@ struct TheatreScene: Decodable, Identifiable {
         guard let url = resource("scene", "json", in: id),
               let data = try? Data(contentsOf: url),
               let scene = try? JSONDecoder().decode(Self.self, from: data),
-              scene.id == id, scene.roles.count == 2, scene.readers.count == 2,
+              scene.id == id, !scene.roles.isEmpty, scene.readers.count == scene.roles.count,
+              scene.roles.allSatisfy({ !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }),
               scene.duration > 0, scene.duration < 86400, !scene.lines.isEmpty else { return nil }
         var previousEnd = 0.0
         for line in scene.lines {
@@ -45,6 +46,26 @@ struct TheatreScene: Decodable, Identifiable {
     }
 }
 
+// A shared cue has one recording, but belongs to each performer as well as the group.
+struct TheatreCast {
+    private(set) var parts: [String] = []
+    private(set) var roles: [String: Set<Int>] = [:]
+
+    init(_ scene: TheatreScene) {
+        let speakers = Set(scene.lines.map(\.role))
+        for index in scene.roles.indices where speakers.contains(index) {
+            let name = scene.roles[index]
+            let members = name.replacingOccurrences(of: " and ", with: " & ")
+                .components(separatedBy: CharacterSet(charactersIn: ",&"))
+                .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            for part in [name] + members where !part.isEmpty {
+                if roles[part] == nil { parts.append(part) }
+                roles[part, default: []].insert(index)
+            }
+        }
+    }
+}
+
 struct TheatreArtwork: View {
     let scene: TheatreScene?
     let image: NSImage?
@@ -54,7 +75,7 @@ struct TheatreArtwork: View {
             if let image {
                 Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
                     .accessibilityHidden(true)
-            } else if let scene {
+            } else if let scene, scene.roles.count == 2 {
                 TheatrePlaybill(scene: scene)
             } else {
                 Image(systemName: "theatermasks").font(.system(size: 48, weight: .light))
@@ -67,10 +88,11 @@ struct TheatreArtwork: View {
 }
 
 struct TheatreGallery: View {
-    private struct Entry: Identifiable {
+    struct Entry: Identifiable {
         let id, fallback: String
         let scene: TheatreScene?
         let art: NSImage?
+        var available: TheatreScene? { scene?.audioURL == nil ? nil : scene }
 
         init(_ id: String, _ fallback: String) {
             self.id = id
@@ -85,7 +107,7 @@ struct TheatreGallery: View {
         Entry("cherry", "The Cherry Orchard"),
         Entry("cyrano", "Cyrano de Bergerac"),
         Entry("doll", "A Doll’s House"),
-        Entry("hamlet", "Hamlet"),
+        Hamlet.excerpt,
         Entry("ideal", "An Ideal Husband"),
         Entry("earnest", "The Importance of Being Earnest"),
         Entry("caesar", "Julius Caesar"),
@@ -103,6 +125,7 @@ struct TheatreGallery: View {
         Entry("twelfth", "Twelfth Night")
     ]
 
+    let openHamlet: () -> Void
     let open: (TheatreScene) -> Void
 
     var body: some View {
@@ -110,7 +133,7 @@ struct TheatreGallery: View {
             VStack(alignment: .leading, spacing: 24) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Theatre").font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
-                    Text("Listen to a scene, then take either part. The other actor will wait for your lines.")
+                    Text("Listen to a scene or take a role. The other actors will wait for your lines.")
                         .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 232), spacing: 16)], spacing: 16) {
@@ -127,28 +150,37 @@ struct TheatreGallery: View {
 
     private func card(_ entry: Entry) -> some View {
         let scene = entry.scene
-        let ready = scene?.audioURL != nil
+        let isHamlet = entry.id == Hamlet.excerpt.id
+        let art = isHamlet ? Hamlet.scenes.first?.art ?? entry.art : entry.art
+        let ready = isHamlet || entry.available != nil
         return Button {
-            if let scene, ready { open(scene) }
+            if isHamlet { openHamlet() }
+            else if let scene, ready { open(scene) }
         } label: {
             VStack(alignment: .leading, spacing: 7) {
-                TheatreArtwork(scene: scene, image: entry.art)
+                TheatreArtwork(scene: scene, image: art)
                     .aspectRatio(16.0 / 9, contentMode: .fit).padding(.bottom, 6)
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
                         Text(scene?.play ?? entry.fallback).font(.system(size: 16, weight: .semibold))
-                        if let scene, ready { Text(scene.title).font(.system(size: 13)) }
+                        if isHamlet {
+                            Text("Act I · Five scenes")
+                        } else if let scene, ready {
+                            Text(scene.title)
+                        }
                     }
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(minHeight: 58, alignment: .topLeading)
                     Spacer(minLength: 0)
                     Image(systemName: "arrow.up.right").font(.system(size: 12)).foregroundStyle(.secondary)
                 }
-                if let scene, ready {
+                if ready {
                     HStack {
-                        Text(scene.author)
+                        Text(scene?.author ?? "William Shakespeare")
                         Spacer(minLength: 4)
-                        Label(TheatreScene.time(scene.duration), systemImage: "clock").monospacedDigit()
+                        if let duration = isHamlet ? Hamlet.duration : scene?.duration {
+                            Label(TheatreScene.time(duration), systemImage: "clock").monospacedDigit()
+                        }
                     }.font(.system(size: 12)).foregroundStyle(.secondary)
                 } else {
                     Text("Scene unavailable. Rebuild the app with its Theatre files.")
