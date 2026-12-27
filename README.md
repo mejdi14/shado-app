@@ -39,10 +39,11 @@ On Mac Home and in the browser library, **Practice progress** shows how many cur
 
 ## Theatre (Mac app)
 
-Choose **Theatre** in the sidebar to browse 20 plays. Every play has a two-person scene, and *Hamlet* also includes all five illustrated scenes of Act I. The gallery lists plays alphabetically, ignoring “A”, “An” and “The”.
+Choose **Theatre** in the sidebar to browse 21 plays. Every play has a two-person scene, and *Hamlet* also includes all five illustrated scenes of Act I. The gallery lists plays alphabetically, ignoring “A”, “An” and “The”.
 
 - **Shakespeare** — *As You Like It*, *Hamlet*, *Julius Caesar*, *Macbeth*, *The Merchant of Venice*, *A Midsummer Night’s Dream*, *Much Ado About Nothing*, *Romeo and Juliet*, *The Tempest* and *Twelfth Night*.
 - **Other playwrights** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
+- **Original comedy** — *Scenes of Café Life*. In **The Regular**, Sam and Jo talk about Jo’s dog and a café regular who does the crossword. Choose **View poster** in the scene to see the full illustration and lettering.
 
 ### Hamlet
 
@@ -61,7 +62,7 @@ Open a scene and select **Listen** to hear the full cast, or use **Choose a role
 - Press **R** to start or stop recording your line, then **L** to listen back. Each take stops after 34 seconds. Recording again replaces that line’s previous take.
 - Press **Esc** to go back one screen. Leaving or switching scenes clears your takes. They stay on this Mac and are excluded from practice history, scores and backups.
 
-The app bundles the dialogue, illustrations and audio for offline rehearsal. Open **Scene credits** with the information button for the play, readers, recording source, excerpt times and text source. The audio excerpts come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
+The app bundles the dialogue, illustrations and audio for offline rehearsal. Open **Scene credits** with the information button for the cast and sources. *Scenes of Café Life* uses synthetic voices and a supplied poster. For the other 20 plays, credits include excerpt times and links to the recordings and play texts. These recordings come from [LibriVox](https://librivox.org/), which releases its recordings into the public domain in the United States. Copyright rules may differ elsewhere. Check local rights before reusing or distributing the recordings outside the US.
 
 ## Voice Training (Mac app)
 
