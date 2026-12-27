@@ -173,12 +173,14 @@ struct MerchantStage: View {
 }
 
 private struct MerchantCutout: View {
+    @Environment(\.colorScheme) private var colorScheme
     let image: NSImage
     let moving: Bool
     let tempo: Double
 
     var body: some View {
         let figure = Image(nsImage: image).resizable().interpolation(.high).scaledToFit()
+            .shadow(color: colorScheme == .dark ? Color.ink.opacity(0.55) : .clear, radius: 0.9)
         if moving {
             MerchantGesture(cutout: figure, tempo: tempo)
         } else {
