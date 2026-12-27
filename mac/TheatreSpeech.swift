@@ -1,6 +1,6 @@
 import AVFoundation
-import AudioToolbox
 import CoreAudio
+import os
 import Speech
 
 @MainActor final class TheatreSpeech {
@@ -65,28 +65,110 @@ import Speech
     }
 }
 
-// One input queue supplies both the saved take and live recognition. Only the
-// callback writes samples, and it never waits on Speech, file I/O or the UI.
+// The rehearsal owns engine lifetime and reads. Tap callbacks only share
+// Delivery with the rehearsal, never the recorder itself.
 final class TheatreRecorder {
     private static let rate = 16000
     private static let block = AVAudioFrameCount(rate / 25) // 40 ms per meter reading
 
-    // Confined to the callback queue, which retains this state instead of the recorder.
     private final class Delivery {
+        let lock = NSLock()
+        let take: AVAudioPCMBuffer
+        private let scratch: AVAudioPCMBuffer
+        private let pending = OSAllocatedUnfairLock<AVAudioPCMBuffer?>(uncheckedState: nil)
+        var generation = 0
         var lastFrame: DispatchTime?
         var failed = false
+        private var converter: AVAudioConverter?
+
+        init(limit: Int) throws {
+            guard limit > 0,
+                  let format = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: Double(rate),
+                                             channels: 1, interleaved: true),
+                  let take = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(min(limit, 34) * rate)),
+                  let scratch = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: 4096) else {
+                throw MicrophoneProblem.failed
+            }
+            self.take = take
+            self.scratch = scratch
+        }
+
+        func receive(_ buffer: AVAudioPCMBuffer, generation: Int, onDevice: Bool) {
+            lock.withLock {
+                guard self.generation == generation, !failed, take.frameLength < take.frameCapacity else { return }
+                guard onDevice else {
+                    // The unit may still be binding at startup. Never mix devices.
+                    if lastFrame != nil { failed = true }
+                    return
+                }
+                let format = buffer.format
+                guard buffer.frameLength > 0, format.sampleRate > 0, format.channelCount > 0 else { return }
+                // A Bluetooth profile change can alter the actual tap format.
+                // Keep one resampler across buffers of the same format.
+                if converter?.inputFormat != format {
+                    finishConversion()
+                    guard let next = AVAudioConverter(from: format, to: take.format) else {
+                        failed = true
+                        return
+                    }
+                    next.downmix = format.channelCount > 1
+                    converter = next
+                }
+                convert(buffer)
+            }
+        }
+
+        // Consume each borrowed tap buffer once, synchronously. A full scratch
+        // buffer can leave more output in the converter, even after input runs dry.
+        private func convert(_ buffer: AVAudioPCMBuffer?) {
+            guard let converter, let source = scratch.int16ChannelData?[0],
+                  let destination = take.int16ChannelData?[0] else { failed = true; return }
+            let exhausted: AVAudioConverterInputStatus = buffer == nil ? .endOfStream : .noDataNow
+            pending.withLockUnchecked { $0 = buffer }
+            defer { pending.withLockUnchecked { $0 = nil } }
+            while !failed && take.frameLength < take.frameCapacity {
+                scratch.frameLength = 0
+                let status = converter.convert(to: scratch, error: nil) { [pending] _, status in
+                    pending.withLockUnchecked { input in
+                        status.pointee = input == nil ? exhausted : .haveData
+                        defer { input = nil }
+                        return input
+                    }
+                }
+                guard status != .error else { failed = true; return }
+                let count = min(scratch.frameLength, take.frameCapacity - take.frameLength)
+                if count > 0 {
+                    (destination + Int(take.frameLength)).update(from: source, count: Int(count))
+                    take.frameLength += count
+                    lastFrame = .now()
+                }
+                guard status == .haveData && count > 0 else { return }
+            }
+        }
+
+        private func finishConversion() {
+            if converter != nil { convert(nil) }
+            converter = nil
+        }
+
+        func closeTap() {
+            lock.withLock {
+                generation += 1
+                finishConversion()
+            }
+        }
     }
 
-    private let delivery = Delivery()
+    private let delivery: Delivery
+    private let device: AudioDeviceID
     private let startupDeadline: DispatchTime
-    private let callbacks = DispatchQueue(label: "theatre.microphone", qos: .userInitiated)
-    private let take: AVAudioPCMBuffer
-    private var input: AudioQueueRef?
+    private var engine: AVAudioEngine?
+    private var retryAfter = DispatchTime.now()
+    private var stopped = false
     private var read: AVAudioFrameCount = 0
 
-    // Pin each take to the selected macOS input. Following the default would let
-    // a headset disconnect silently move an in-progress take to another mic.
-    private static func selectInput(for queue: AudioQueueRef) throws {
+    // Resolve the selection once, including across Bluetooth startup retries.
+    private static func selectedInput() throws -> AudioDeviceID {
         var address = AudioObjectPropertyAddress(mSelector: kAudioHardwarePropertyDefaultInputDevice,
                                                  mScope: kAudioObjectPropertyScopeGlobal,
                                                  mElement: kAudioObjectPropertyElementMain)
@@ -94,84 +176,94 @@ final class TheatreRecorder {
         var size = UInt32(MemoryLayout.size(ofValue: device))
         guard AudioObjectGetPropertyData(AudioObjectID(kAudioObjectSystemObject), &address, 0, nil,
                                          &size, &device) == noErr, device != kAudioObjectUnknown else {
-            throw MicrophoneProblem.failed
+            throw MicrophoneProblem.unavailable
         }
-        address.mSelector = kAudioDevicePropertyDeviceUID
-        var uid: Unmanaged<CFString>?
-        size = UInt32(MemoryLayout.size(ofValue: uid))
-        guard AudioObjectGetPropertyData(device, &address, 0, nil, &size, &uid) == noErr,
-              uid != nil else { throw MicrophoneProblem.failed }
-        defer { uid?.release() }
-        guard AudioQueueSetProperty(queue, kAudioQueueProperty_CurrentDevice, &uid, size) == noErr else {
-            throw MicrophoneProblem.failed
-        }
+        return device
     }
 
     init(limit: Int) throws {
-        guard let format = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: Double(Self.rate),
-                                         channels: 1, interleaved: true),
-              let audio = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(limit * Self.rate)),
-              let samples = audio.int16ChannelData?[0] else { throw MicrophoneProblem.failed }
-        take = audio
-        let bytesPerFrame = format.streamDescription.pointee.mBytesPerFrame
-        var queue: AudioQueueRef?
-        let status = AudioQueueNewInputWithDispatchQueue(&queue, format.streamDescription, 0, callbacks) {
-            [delivery] queue, buffer, _, _, _ in
-            guard !delivery.failed else { return }
-            let frames = min(buffer.pointee.mAudioDataByteSize / bytesPerFrame, audio.frameCapacity - audio.frameLength)
-            if frames > 0 {
-                memcpy(samples + Int(audio.frameLength), buffer.pointee.mAudioData, Int(frames * bytesPerFrame))
-                audio.frameLength += frames
-                delivery.lastFrame = .now()
-            }
-            if audio.frameLength < audio.frameCapacity, AudioQueueEnqueueBuffer(queue, buffer, 0, nil) != noErr {
-                delivery.failed = true
-            }
-        }
-        guard status == noErr, let input = queue else { throw MicrophoneProblem.failed }
-        defer { if let queue { AudioQueueDispose(queue, true) } }
-        try Self.selectInput(for: input)
-        for _ in 0..<4 {
-            var buffer: AudioQueueBufferRef?
-            guard AudioQueueAllocateBuffer(input, Self.block * bytesPerFrame, &buffer) == noErr, let buffer,
-                  AudioQueueEnqueueBuffer(input, buffer, 0, nil) == noErr else { throw MicrophoneProblem.failed }
-        }
-        guard AudioQueueStart(input, nil) == noErr else { throw MicrophoneProblem.failed }
-        self.input = input
-        queue = nil
+        delivery = try Delivery(limit: limit)
+        device = try Self.selectedInput()
         startupDeadline = .now() + .seconds(8)
+        startInput()
+    }
+
+    private func startInput() {
+        defer { retryAfter = .now() + .milliseconds(400) }
+        let engine = AVAudioEngine()
+        let input = engine.inputNode
+        let unit = input.auAudioUnit
+        do { try unit.setDeviceID(device) } catch { return }
+        let hardware = input.inputFormat(forBus: 0)
+        let format = input.outputFormat(forBus: 0)
+        guard unit.deviceID == device, hardware.sampleRate > 0, hardware.sampleRate <= 384000,
+              hardware.channelCount > 0, format.sampleRate == hardware.sampleRate,
+              format.channelCount == hardware.channelCount else { return }
+
+        // nil leaves the hardware format in place, even if it changes between
+        // the format check and tap installation. The tap delivers ~100 ms at a time.
+        let generation = delivery.lock.withLock { delivery.generation }
+        input.installTap(onBus: 0, bufferSize: AVAudioFrameCount(format.sampleRate / 10), format: nil) {
+            [delivery, device, unit] buffer, _ in
+            delivery.receive(buffer, generation: generation, onDevice: unit.deviceID == device)
+        }
+        self.engine = engine
+        do {
+            try engine.start()
+            if unit.deviceID != device { closeInput() }
+        } catch {
+            closeInput()
+        }
+    }
+
+    private func closeInput() {
+        guard let engine else { return }
+        delivery.closeTap()
+        engine.inputNode.removeTap(onBus: 0)
+        engine.stop()
+        self.engine = nil
     }
 
     deinit { stop() }
 
     var currentTime: TimeInterval { Double(read) / Double(Self.rate) }
-    var reachedLimit: Bool { read == take.frameCapacity }
+    var reachedLimit: Bool { read == delivery.take.frameCapacity }
 
     var deliveryFailed: Bool {
-        // Bluetooth can take several seconds to enter input mode. Once frames
-        // arrive, detect stalls even if the device still reports running.
-        callbacks.sync {
-            if delivery.failed { return true }
-            if take.frameLength == take.frameCapacity { return false }
-            let deadline = delivery.lastFrame.map { $0 + .seconds(2) } ?? startupDeadline
-            return DispatchTime.now() >= deadline
+        let (failed, frames, lastFrame) = delivery.lock.withLock {
+            (delivery.failed, delivery.take.frameLength, delivery.lastFrame)
+        }
+        if failed || stopped { return true }
+        if frames == delivery.take.frameCapacity { return false }
+        let now = DispatchTime.now()
+        if frames >= Self.block, let lastFrame {
+            if now >= lastFrame + .seconds(2) { return true }
+        } else if now >= startupDeadline { return true }
+
+        // A hardware rate change can stop the engine as a headset opens.
+        // Retry on the existing rehearsal poll without sleeping or queuing work.
+        let stalled = lastFrame.map { now >= $0 + .milliseconds(400) } ?? true
+        if stalled, now >= retryAfter, now < startupDeadline, frames < Self.rate, engine?.isRunning != true {
+            closeInput()
+            startInput()
+        }
+        return false
+    }
+
+    var canFinish: Bool {
+        // Judge a take by delivered audio, even if the engine is between states.
+        guard !stopped else { return false }
+        return delivery.lock.withLock {
+            guard !delivery.failed, let lastFrame = delivery.lastFrame else { return false }
+            return delivery.take.frameLength == delivery.take.frameCapacity || .now() < lastFrame + .seconds(2)
         }
     }
 
-    // Check once before saving, in case the device stopped before the stall
-    // timeout. A completed take can drain its queue normally at the limit.
-    var canFinish: Bool {
-        guard let input, !deliveryFailed else { return false }
-        if callbacks.sync(execute: { take.frameLength == take.frameCapacity }) { return true }
-        var running: UInt32 = 0
-        var size = UInt32(MemoryLayout.size(ofValue: running))
-        return AudioQueueGetProperty(input, kAudioQueueProperty_IsRunning, &size, &running) == noErr && running != 0
-    }
-
     func nextBlock() -> AVAudioPCMBuffer? {
-        // The published prefix is immutable. Copy only complete meter windows,
-        // even if the UI wakes up late or a device returns a short buffer.
-        let (available, source) = callbacks.sync { (take.frameLength, take.int16ChannelData?[0]) }
+        // Only the immutable prefix escapes the lock. Speech and metering use
+        // exactly the samples that will be written to the WAV.
+        let take = delivery.take
+        let (available, source) = delivery.lock.withLock { (take.frameLength, take.int16ChannelData?[0]) }
         guard available - read >= Self.block, let source,
               let buffer = AVAudioPCMBuffer(pcmFormat: take.format, frameCapacity: Self.block),
               let destination = buffer.int16ChannelData?[0] else { return nil }
@@ -182,13 +274,14 @@ final class TheatreRecorder {
     }
 
     func stop() {
-        guard let input else { return }
-        AudioQueueDispose(input, true)
-        self.input = nil
+        guard !stopped else { return }
+        stopped = true
+        closeInput()
     }
 
     func savedTake() throws -> Data {
-        guard input == nil, take.frameLength > 0 else { throw MicrophoneProblem.failed }
+        let take = delivery.take
+        guard stopped, !delivery.failed, take.frameLength > 0 else { throw MicrophoneProblem.failed }
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("theatre-\(UUID().uuidString).wav")
         defer { try? FileManager.default.removeItem(at: url) }
         try autoreleasepool {
