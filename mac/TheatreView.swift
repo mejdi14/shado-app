@@ -49,7 +49,13 @@ private struct TheatreStage: View {
                 caption(compact: compact)
                     .frame(minHeight: compact ? 84 : 100, maxHeight: compact ? 174 : 220)
                 controls(narrow: space.size.width < 610).fixedSize()
-                feedback.fixedSize(horizontal: false, vertical: true)
+                VStack(spacing: 6) {
+                    feedback
+                    if rehearsal.myTurn {
+                        TheatreHighlightSetup(speech: rehearsal.speech)
+                    }
+                }
+                .fixedSize(horizontal: false, vertical: true)
                 navigation(width: space.size.width).fixedSize(horizontal: false, vertical: true)
             }
             .padding(.horizontal, space.size.width < 740 ? 16 : 28)
@@ -323,13 +329,12 @@ private struct TheatreStage: View {
                 if rehearsal.phase == .recording {
                     HStack(spacing: 6) {
                         Image(systemName: "mic.fill").foregroundStyle(Color.rec)
-                        let status = rehearsal.liveTranscript == nil ? " · Live highlighting unavailable" : ""
-                        Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause\(status)").monospacedDigit()
+                        Text("Recording · \(rehearsal.seconds) of \(TheatreRehearsal.limit)s · Space to pause").monospacedDigit()
                     }
                 } else if rehearsal.phase == .starting {
                     Label("Starting microphone… Wait for “Recording” before speaking.", systemImage: "mic")
                 } else if rehearsal.phase == .requesting {
-                    Text("Checking microphone and speech recognition access…")
+                    Text("Checking microphone access…")
                 } else if let note = rehearsal.pauseNote {
                     Text(note)
                 } else if scene.recording == nil {
@@ -425,6 +430,59 @@ private struct TheatreStage: View {
             .accessibilityLabel("Next line")
         }
         .buttonStyle(RoundStyle(size: 30))
+    }
+}
+
+private struct TheatreHighlightSetup: View {
+    @ObservedObject var speech: TheatreSpeech
+
+    var body: some View {
+        VStack(spacing: 0) {
+            switch speech.status {
+            case .ready: EmptyView()
+            case .checking: Text("Checking English highlighting…")
+            case .needsAccess:
+                action("Allow speech recognition for highlights on your next take.", "Allow speech")
+            case .requesting:
+                Text("Waiting for speech recognition permission…")
+            case .denied:
+                Text("For highlights, allow Shadow Studio in System Settings → Privacy & Security → Speech Recognition.")
+            case .restricted:
+                Text("macOS restricts speech recognition. Check Screen Time or device management.")
+            case .missingPurpose:
+                Text("Speech permission is missing from this build. Rebuild Shadow Studio to enable highlights.")
+            case .needsDownload:
+                action("Download on-device English for live highlighting.", "Install English")
+            case .installing:
+                Text("Installing English for live highlighting… You can keep rehearsing.")
+            case .installed:
+                Text("English is ready. Highlights start on your next take.")
+            case .installFailed:
+                action("English installation failed. Check your connection and free space.", "Retry install")
+            case .unsupported:
+                Text("No on-device English found. Check English under System Settings → Keyboard → Dictation, then retry.")
+            case .unavailable:
+                Text("English recognition is temporarily unavailable. Try recording again later.")
+            case .failed:
+                Text("English recognition stopped. Record again to retry highlighting.")
+            case .failedWithDownload:
+                action("English recognition stopped. Retry the take or download on-device English.", "Install English")
+            }
+        }
+        .font(.system(size: 12))
+        .foregroundStyle(.secondary)
+        .multilineTextAlignment(.center)
+        .onAppear { speech.prepare() }
+        .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
+            speech.prepare()
+        }
+    }
+
+    private func action(_ message: String, _ title: String) -> some View {
+        HStack(spacing: 8) {
+            Text(message).fixedSize(horizontal: false, vertical: true)
+            Button(title, action: speech.resolve).buttonStyle(PillStyle(compact: true)).fixedSize()
+        }
     }
 }
 

@@ -1,76 +1,211 @@
 import AVFoundation
+import Combine
 import CoreAudio
 import os
 import Speech
 
-@MainActor final class TheatreSpeech {
-    private let recognizer: SFSpeechRecognizer
-    private let request = SFSpeechAudioBufferRecognitionRequest()
-    private var task: SFSpeechRecognitionTask?
-    private var wordCount = 0
-
-    private static var hasUsageDescription: Bool {
-        let purpose = Bundle.main.object(forInfoDictionaryKey: "NSSpeechRecognitionUsageDescription") as? String
-        return purpose?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty == false
+@MainActor final class TheatreSpeech: ObservableObject {
+    enum Status {
+        case checking, ready, needsAccess, requesting, denied, restricted, missingPurpose
+        case needsDownload, installing, installed, installFailed, unsupported, unavailable, failed, failedWithDownload
     }
 
-    static func requestAccess() async {
-        guard hasUsageDescription, SFSpeechRecognizer.authorizationStatus() == .notDetermined else { return }
-        await withCheckedContinuation { continuation in
-            SFSpeechRecognizer.requestAuthorization { _ in continuation.resume() }
+    @Published private(set) var status: Status = .checking
+    private var setup: Task<Void, Never>?
+    private var take: Take?
+
+    // Keep the original time base across startup and a switch to the legacy
+    // recognizer. These are the recorder's immutable blocks, at most 34 seconds.
+    @MainActor private final class Take {
+        let update: (String, TimeInterval?) -> Void
+        var blocks: [AVAudioPCMBuffer] = []
+        var analyzer: TheatreEnglish?
+        var recognizer: SFSpeechRecognizer?
+        var request: SFSpeechAudioBufferRecognitionRequest?
+        var task: SFSpeechRecognitionTask?
+        var wordCount = 0
+
+        init(update: @escaping (String, TimeInterval?) -> Void) {
+            self.update = update
         }
     }
 
-    private static func localEnglish() -> SFSpeechRecognizer? {
+    private static var accessIssue: Status? {
+        let purpose = Bundle.main.object(forInfoDictionaryKey: "NSSpeechRecognitionUsageDescription") as? String
+        guard purpose?.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty == false else { return .missingPurpose }
+        switch SFSpeechRecognizer.authorizationStatus() {
+        case .authorized: return nil
+        case .notDetermined: return .needsAccess
+        case .denied: return .denied
+        case .restricted: return .restricted
+        @unknown default: return .unavailable
+        }
+    }
+
+    // Only the setup button may prompt for access or request an asset download.
+    func resolve() {
+        guard setup == nil else { return }
+        if status == .needsAccess, Self.accessIssue == .needsAccess {
+            status = .requesting
+            setup = Task { [weak self] in
+                await withCheckedContinuation { continuation in
+                    SFSpeechRecognizer.requestAuthorization { _ in continuation.resume() }
+                }
+                self?.setup = nil
+                self?.prepare()
+            }
+        } else if status == .needsDownload || status == .failedWithDownload || status == .installFailed {
+            if let issue = Self.accessIssue { status = issue; return }
+            status = .installing
+            setup = Task { [weak self] in
+                do {
+                    if await TheatreEnglish.availability() == .needsDownload {
+                        try await TheatreEnglish.install()
+                    }
+                    guard await TheatreEnglish.availability() == .ready else {
+                        self?.finishSetup(.installFailed)
+                        return
+                    }
+                    self?.finishSetup(.installed)
+                } catch {
+                    self?.finishSetup(.installFailed)
+                }
+            }
+        } else {
+            prepare()
+        }
+    }
+
+    // Availability belongs to the rehearsal. It can finish after a timeout,
+    // but only the current take can receive audio or recognition callbacks.
+    func prepare(forRecording: Bool = false) {
+        guard setup == nil, take == nil else { return }
+        if let issue = Self.accessIssue { status = issue; return }
+        if !forRecording {
+            switch status {
+            case .installed, .installFailed, .failed, .failedWithDownload: return
+            default: break
+            }
+        }
+        status = .checking
+        setup = Task { [weak self] in
+            let availability = await TheatreEnglish.availability()
+            guard let self else { return }
+            if availability == .ready {
+                self.finishSetup(.ready)
+            } else {
+                self.useLegacy(availability)
+            }
+        }
+    }
+
+    private func finishSetup(_ result: Status) {
+        setup = nil
+        status = Self.accessIssue ?? result
+        guard let take else { return }
+        guard status == .ready || status == .installed else { cancel(); return }
+        status = .ready
+        let analyzer = TheatreEnglish { [weak self, weak take] text, wordEnd in
+            guard let take, self?.take === take, take.analyzer != nil else { return }
+            take.update(text, wordEnd)
+        } failed: { [weak self, weak take] in
+            guard let self, let take, self.take === take, let analyzer = take.analyzer else { return }
+            take.analyzer = nil
+            analyzer.cancel()
+            self.useLegacy(.ready)
+        }
+        take.analyzer = analyzer
+        for block in take.blocks { analyzer.append(block) }
+    }
+
+    private func useLegacy(_ availability: TheatreEnglish.Availability) {
+        setup = nil
+        if let issue = Self.accessIssue { status = issue; cancel(); return }
         let preferred = Locale.preferredLanguages.map { Locale(identifier: $0) }
-        for locale in preferred + [Locale(identifier: "en-US"), Locale(identifier: "en-GB")] {
+        let regions = SFSpeechRecognizer.supportedLocales().sorted { $0.identifier < $1.identifier }
+        var seen = Set<String>()
+        var unavailable = false
+        for locale in preferred + [Locale(identifier: "en-US"), Locale(identifier: "en-GB")] + regions {
             guard locale.language.languageCode == .english,
+                  seen.insert(locale.identifier.replacingOccurrences(of: "_", with: "-")).inserted,
                   let recognizer = SFSpeechRecognizer(locale: locale),
                   recognizer.locale.language.languageCode == .english,
-                  recognizer.supportsOnDeviceRecognition, recognizer.isAvailable else { continue }
-            return recognizer
+                  recognizer.supportsOnDeviceRecognition else { continue }
+            guard recognizer.isAvailable else { unavailable = true; continue }
+            status = .ready
+            if let take { recognize(take, with: recognizer, canInstall: availability == .needsDownload) }
+            return
         }
-        return nil
+        switch availability {
+        case .ready: status = .failed // The installed analyzer stopped.
+        case .needsDownload: status = .needsDownload
+        case .unsupported: status = unavailable ? .unavailable : .unsupported
+        }
+        cancel()
     }
 
-    init?(update: @escaping (String?, TimeInterval?) -> Void) {
-        guard Self.hasUsageDescription, SFSpeechRecognizer.authorizationStatus() == .authorized,
-              let english = Self.localEnglish() else { return nil }
-        recognizer = english
+    private func recognize(_ take: Take, with recognizer: SFSpeechRecognizer, canInstall: Bool) {
+        let request = SFSpeechAudioBufferRecognitionRequest()
         request.requiresOnDeviceRecognition = true
         request.shouldReportPartialResults = true
         request.taskHint = .dictation
-        task = recognizer.recognitionTask(with: request) { [weak self] result, error in
+        take.recognizer = recognizer
+        take.request = request
+        take.task = recognizer.recognitionTask(with: request) { [weak self, weak take] result, error in
             DispatchQueue.main.async {
-                guard let self, self.task != nil else { return }
+                guard let self, let take, self.take === take else { return }
                 guard error == nil, let result else {
+                    self.status = Self.accessIssue ?? (canInstall ? .failedWithDownload : .failed)
                     self.cancel()
-                    update(nil, nil)
                     return
                 }
                 let transcript = result.bestTranscription
                 let words = transcript.segments.filter { $0.substring.rangeOfCharacter(from: .alphanumerics) != nil }
                 // Revisions still update highlighting. Only a new word can extend a take.
                 var wordEnd: TimeInterval?
-                if words.count > self.wordCount, let last = words.last {
-                    self.wordCount = words.count
+                if words.count > take.wordCount, let last = words.last {
+                    take.wordCount = words.count
                     wordEnd = last.timestamp + last.duration
                 }
-                update(transcript.formattedString, wordEnd)
-                if result.isFinal { self.cancel() }
+                take.update(transcript.formattedString, wordEnd)
+                if result.isFinal {
+                    // A final result ends the stream even if the mic is still open.
+                    if take.wordCount == 0 {
+                        self.status = Self.accessIssue ?? (canInstall ? .failedWithDownload : .failed)
+                    }
+                    self.cancel()
+                }
             }
         }
+        for block in take.blocks { request.append(block) }
+        take.blocks.removeAll()
+    }
+
+    func start(update: @escaping (String, TimeInterval?) -> Void) {
+        cancel()
+        // Never buffer speech for a permission decision. The next take can
+        // use newly granted access even if the prompt interrupts rehearsal.
+        guard status != .requesting else { return }
+        prepare(forRecording: true)
+        if setup != nil, Self.accessIssue == nil { take = Take(update: update) }
     }
 
     func append(_ buffer: AVAudioPCMBuffer) {
-        if task != nil { request.append(buffer) }
+        guard let take else { return }
+        if let request = take.request {
+            request.append(buffer)
+        } else {
+            take.blocks.append(buffer)
+            take.analyzer?.append(buffer)
+        }
     }
 
     func cancel() {
-        guard let task else { return }
-        self.task = nil
-        request.endAudio()
-        task.cancel()
+        let previous = take
+        take = nil
+        previous?.analyzer?.cancel()
+        previous?.request?.endAudio()
+        previous?.task?.cancel()
     }
 }
 
