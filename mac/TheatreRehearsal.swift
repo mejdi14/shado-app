@@ -27,7 +27,7 @@ import Combine
     private var playbackID: UUID?
     private var player: AVAudioPlayer?
     private var recorder: TheatreRecorder?
-    private var speech: TheatreSpeech?
+    let speech = TheatreSpeech()
     private var meter: SpeechMeter?
     private var takes: [Int: Data] = [:]
     private var timer: Task<Void, Never>?
@@ -317,8 +317,7 @@ import Combine
         permission = nil
         timer?.cancel()
         timer = nil
-        speech?.cancel()
-        speech = nil
+        speech.cancel()
         if liveTranscript != nil { liveTranscript = nil }
         playbackID = nil
         if betweenCues { betweenCues = false }
@@ -347,12 +346,6 @@ import Combine
             guard NSApp.isActive else { self?.interrupt(); return }
             do {
                 try await MicrophoneProblem.checkInput()
-                guard !Task.isCancelled, self?.phase == .requesting else { return }
-                guard NSApp.isActive else {
-                    self?.interrupt()
-                    return
-                }
-                await TheatreSpeech.requestAccess()
                 guard !Task.isCancelled, let self, self.phase == .requesting else { return }
                 guard NSApp.isActive else {
                     self.interrupt()
@@ -394,7 +387,7 @@ import Combine
                     session.phase = .recording
                     session.startHighlighting(mic)
                 }
-                session.speech?.append(buffer)
+                session.speech.append(buffer)
                 let time = mic.currentTime
                 if Int(time) != session.seconds { session.seconds = Int(time) }
                 switch session.meter?.update(buffer, at: time) {
@@ -416,14 +409,13 @@ import Combine
     }
 
     private func startHighlighting(_ mic: TheatreRecorder) {
-        speech = TheatreSpeech { [weak self, weak mic] text, wordEnd in
+        speech.start { [weak self, weak mic] text, wordEnd in
             guard let self, let mic, self.recorder === mic, self.phase == .recording else { return }
             self.liveTranscript = text
-            if text?.rangeOfCharacter(from: .alphanumerics) != nil {
+            if text.rangeOfCharacter(from: .alphanumerics) != nil {
                 self.meter?.confirmSpeech(wordEnd: wordEnd)
             }
         }
-        if speech != nil { liveTranscript = "" }
     }
 
     private enum TakeAction { case discard, review, resume }

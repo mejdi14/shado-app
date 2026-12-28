@@ -67,7 +67,11 @@ During playback, the cast stops before your line and the microphone opens automa
 
 Your line starts grey. As you speak, matching words turn white. Skipped words stay grey, and highlights can change as macOS revises what it heard. Each take starts fresh. This works for automatic and manual takes.
 
-For live highlighting, allow **Speech Recognition** if macOS asks. Shadow Studio uses on-device English recognition only and never saves the live transcript. If you decline or on-device English is unavailable, you’ll see **Live highlighting unavailable**. You can still record, listen back and rehearse hands-free. If a permission prompt pauses rehearsal, return to the scene and press **Play** to retry an automatic turn or **R** for a manual take.
+For live highlighting, choose **Allow speech** on your line if shown, then allow **Speech Recognition** when macOS asks. If access was denied, enable Shadow Studio in **System Settings → Privacy & Security → Speech Recognition**. If the prompt pauses rehearsal, return to your line and press **Play** for an automatic turn or **R** for a manual take.
+
+Theatre looks for on-device English even if your Mac uses French or another language. On supported Macs with macOS 26 or later, **Install English** lets you download Apple’s English speech model when needed. The download starts only when you choose it. If it fails, check your connection and free space, then choose **Retry install**. On older Macs, check for English in **System Settings → Keyboard → Dictation**. Try a new take after setup.
+
+Your voice stays on this Mac and Theatre never saves the live transcript. You can still record, listen back and rehearse hands-free using sound levels alone. Highlighting guidance stays on your line even if the microphone times out.
 
 If the app detects no speech for **10 seconds**, it pauses on that line. Press **Play** to retry or **Skip line** to move on. Each take lasts at most **34 seconds**, including the wait for speech. The app listens for changes in sound level from the start of the take. When available, on-device recognition can also confirm a quiet reply. Background noise can keep a turn open and a long pause can end it early.
 
