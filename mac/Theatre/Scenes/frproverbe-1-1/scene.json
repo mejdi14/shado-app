@@ -1,0 +1,719 @@
+{
+  "id": "frproverbe-1-1",
+  "title": "Un théâtre de fortune",
+  "play": "Le Proverbe manqué",
+  "author": "Gustave Nadaud",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Monsieur",
+    "Madame"
+  ],
+  "readers": [
+    "Sonia",
+    "Rémi",
+    "Margot"
+  ],
+  "sourceURL": "https://archive.org/download/contes_recits_et_scenes_en_vers_2010_librivox/contesrecits_49_nadaud_128kb.mp3",
+  "sourceRange": "00:00:32.80–00:08:12.43",
+  "textURL": "https://archive.org/details/contesrcitsetsc00nadagoog/page/n277/mode/2up",
+  "duration": 459.63,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.68,
+      "text": "Monsieur. Madame."
+    },
+    {
+      "role": 0,
+      "start": 2.68,
+      "end": 6.16,
+      "text": "Monsieur. Il regarde sa montre."
+    },
+    {
+      "role": 1,
+      "start": 6.16,
+      "end": 13.08,
+      "text": "Il est tard, n’est-ce pas ? Oui, ce n’est pas ma faute ; c’est ma femme. Chez nous la femme a la main haute."
+    },
+    {
+      "role": 2,
+      "start": 13.08,
+      "end": 18.93,
+      "text": "Quand cela serait vrai, serait-ce bien le cas d’initier le monde à nos petits débats ?"
+    },
+    {
+      "role": 1,
+      "start": 18.93,
+      "end": 20.09,
+      "text": "Non."
+    },
+    {
+      "role": 2,
+      "start": 20.09,
+      "end": 22.99,
+      "text": "Nous sommes ici pour jouer un proverbe."
+    },
+    {
+      "role": 1,
+      "start": 22.99,
+      "end": 28.4,
+      "text": "Alors, dépêchons-nous. Ce salon est superbe ; mais le théâtre, où donc est-il ?"
+    },
+    {
+      "role": 2,
+      "start": 28.4,
+      "end": 30.06,
+      "text": "Je n’en sais rien."
+    },
+    {
+      "role": 0,
+      "start": 30.06,
+      "end": 32.29,
+      "text": "Monsieur, au public."
+    },
+    {
+      "role": 1,
+      "start": 32.29,
+      "end": 35.46,
+      "text": "Ni vous. À la rigueur, on s’en passerait bien."
+    },
+    {
+      "role": 2,
+      "start": 35.46,
+      "end": 42.0,
+      "text": "Si nous nous en passions ? Il suffit qu’on nous fasse, pour un petit proverbe, une petite place."
+    },
+    {
+      "role": 1,
+      "start": 42.0,
+      "end": 49.88,
+      "text": "Que de monde, grands dieux ! on en a mis partout. Et ces messieurs qui sont là-bas au bout, debout, ils ne pourront rien voir."
+    },
+    {
+      "role": 2,
+      "start": 49.88,
+      "end": 51.9,
+      "text": "Mais ils pourront entendre."
+    },
+    {
+      "role": 1,
+      "start": 51.9,
+      "end": 55.02,
+      "text": "Ils m’inspirent dès lors l’intérêt le plus tendre."
+    },
+    {
+      "role": 0,
+      "start": 55.02,
+      "end": 56.7,
+      "text": "Criant au fond."
+    },
+    {
+      "role": 1,
+      "start": 56.7,
+      "end": 59.86,
+      "text": "Monsieur, m’entendez-vous ? Oui ?"
+    },
+    {
+      "role": 2,
+      "start": 59.86,
+      "end": 61.64,
+      "text": "C’est donc pour le mieux."
+    },
+    {
+      "role": 1,
+      "start": 61.64,
+      "end": 64.66,
+      "text": "Savent-ils quel danger en résulte pour eux ?"
+    },
+    {
+      "role": 2,
+      "start": 64.66,
+      "end": 67.22,
+      "text": "Ainsi, point de théâtre ?"
+    },
+    {
+      "role": 1,
+      "start": 67.22,
+      "end": 69.52,
+      "text": "Un fauteuil, une chaise."
+    },
+    {
+      "role": 2,
+      "start": 69.52,
+      "end": 72.99,
+      "text": "Et deux mètres carrés, nous serons fort à l’aise."
+    },
+    {
+      "role": 1,
+      "start": 72.99,
+      "end": 75.7,
+      "text": "Deux mètres, cela fait deux ou trois de mes pas."
+    },
+    {
+      "role": 2,
+      "start": 75.7,
+      "end": 78.08,
+      "text": "Trois ou quatre des miens."
+    },
+    {
+      "role": 0,
+      "start": 78.08,
+      "end": 80.48,
+      "text": "Ils arpentent la scène."
+    },
+    {
+      "role": 0,
+      "start": 80.48,
+      "end": 83.18,
+      "text": "Monsieur, aux dames voisines."
+    },
+    {
+      "role": 1,
+      "start": 83.18,
+      "end": 92.72,
+      "text": "Ne vous dérangez pas. Supposons qu’un beau jour les plantes d’un parterre, sans façon franchissant leur bordure de lierre, envahissent l’allée et coupent le chemin :"
+    },
+    {
+      "role": 1,
+      "start": 92.72,
+      "end": 106.24,
+      "text": "Au lieu de les pousser du pied et de la main, le jardinier leur dit : « Verveines et lavandes, vous qui savez ainsi sortir des plates-bandes, fleurs de notre jardin, poussez à votre gré : ne vous dérangez pas, je me dérangerai. »"
+    },
+    {
+      "role": 1,
+      "start": 106.24,
+      "end": 108.84,
+      "text": "Puis cela nous fera gagner quelques minutes."
+    },
+    {
+      "role": 2,
+      "start": 108.84,
+      "end": 110.2,
+      "text": "Commençons."
+    },
+    {
+      "role": 1,
+      "start": 110.2,
+      "end": 114.42,
+      "text": "Commençons, mais accordons nos flûtes. Où sera la coulisse ?"
+    },
+    {
+      "role": 2,
+      "start": 114.42,
+      "end": 116.58,
+      "text": "Et puis nous oublions…"
+    },
+    {
+      "role": 1,
+      "start": 116.58,
+      "end": 118.4,
+      "text": "Quoi donc encore ?"
+    },
+    {
+      "role": 2,
+      "start": 118.4,
+      "end": 120.54,
+      "text": "Il faut que nous nous habillions."
+    },
+    {
+      "role": 1,
+      "start": 120.54,
+      "end": 128.14,
+      "text": "C’est juste : des acteurs jouant sans leurs costumes, c’est le renversement de toutes les coutumes. C’est encore un quart d’heure."
+    },
+    {
+      "role": 2,
+      "start": 128.14,
+      "end": 130.64,
+      "text": "Un quart d’heure, tu crois ?"
+    },
+    {
+      "role": 1,
+      "start": 130.64,
+      "end": 131.81,
+      "text": "Oui."
+    },
+    {
+      "role": 2,
+      "start": 131.81,
+      "end": 136.55,
+      "text": "Mais, s’il t’en faut un, il m’en faut deux ou trois."
+    },
+    {
+      "role": 1,
+      "start": 136.55,
+      "end": 142.17,
+      "text": "Trois quarts d’heure de femme ! et de ma femme encore ! Nous pourrions commencer au lever de l’aurore."
+    },
+    {
+      "role": 1,
+      "start": 142.17,
+      "end": 149.34,
+      "text": "Et quand nous reviendrons en habits Pompadour, l’aiguille de ma montre aura fait demi-tour. Si nous nous en passions ?"
+    },
+    {
+      "role": 2,
+      "start": 149.34,
+      "end": 150.5,
+      "text": "De quoi ?"
+    },
+    {
+      "role": 1,
+      "start": 150.5,
+      "end": 152.0,
+      "text": "De nos costumes ?"
+    },
+    {
+      "role": 2,
+      "start": 152.0,
+      "end": 154.75,
+      "text": "C’est le renversement de toutes les coutumes."
+    },
+    {
+      "role": 1,
+      "start": 154.75,
+      "end": 158.05,
+      "text": "Oui, c’est moi qui l’ai dit. Mais, mais il se fait tard."
+    },
+    {
+      "role": 2,
+      "start": 158.05,
+      "end": 161.28,
+      "text": "Il est vrai qu’on pourrait gagner une heure et quart."
+    },
+    {
+      "role": 0,
+      "start": 161.28,
+      "end": 163.24,
+      "text": "Monsieur, au public."
+    },
+    {
+      "role": 1,
+      "start": 163.24,
+      "end": 170.34,
+      "text": "Soyez-nous indulgents, Messieurs ; qu’il vous suffise de savoir que Madame est jolie et marquise."
+    },
+    {
+      "role": 0,
+      "start": 170.34,
+      "end": 172.56,
+      "text": "Madame, même jeu."
+    },
+    {
+      "role": 2,
+      "start": 172.56,
+      "end": 176.24,
+      "text": "Que Monsieur est bien fait, galant et chevalier."
+    },
+    {
+      "role": 1,
+      "start": 176.24,
+      "end": 179.94,
+      "text": "Du rouge, de la poudre, une queue, un panier…"
+    },
+    {
+      "role": 2,
+      "start": 179.94,
+      "end": 185.02,
+      "text": "Un habit à paillons, un jabot de dentelle… Vous le voyez d’ici."
+    },
+    {
+      "role": 1,
+      "start": 185.02,
+      "end": 191.66,
+      "text": "Vous la connaissez telle. Ah ! j’oubliais… La scène, on ne sait pas pourquoi, se passe à Trianon."
+    },
+    {
+      "role": 2,
+      "start": 191.66,
+      "end": 193.82,
+      "text": "Et Louis seize est roi."
+    },
+    {
+      "role": 1,
+      "start": 193.82,
+      "end": 196.72,
+      "text": "Nous avons quatre acteurs : nous d’abord."
+    },
+    {
+      "role": 2,
+      "start": 196.72,
+      "end": 198.4,
+      "text": "Puis Lisette."
+    },
+    {
+      "role": 1,
+      "start": 198.4,
+      "end": 200.78,
+      "text": "Et puis maître Frontin, mon valet…"
+    },
+    {
+      "role": 2,
+      "start": 200.78,
+      "end": 202.19,
+      "text": "Ma soubrette."
+    },
+    {
+      "role": 1,
+      "start": 202.19,
+      "end": 203.84,
+      "text": "Mais ils ne sont pas là."
+    },
+    {
+      "role": 2,
+      "start": 203.84,
+      "end": 205.84,
+      "text": "Si nous nous passions d’eux ?"
+    },
+    {
+      "role": 1,
+      "start": 205.84,
+      "end": 208.95,
+      "text": "Soit ; ils ne font qu’entrer et sortir."
+    },
+    {
+      "role": 2,
+      "start": 208.95,
+      "end": 210.62,
+      "text": "Reste deux."
+    },
+    {
+      "role": 0,
+      "start": 210.62,
+      "end": 214.1,
+      "text": "Monsieur, tendant la main à Madame."
+    },
+    {
+      "role": 1,
+      "start": 214.1,
+      "end": 216.38,
+      "text": "Reste un, si tu veux bien."
+    },
+    {
+      "role": 2,
+      "start": 216.38,
+      "end": 218.18,
+      "text": "Je n’ai pas de rancune."
+    },
+    {
+      "role": 1,
+      "start": 218.18,
+      "end": 220.14,
+      "text": "Puisque ma femme et moi…"
+    },
+    {
+      "role": 2,
+      "start": 220.14,
+      "end": 221.49,
+      "text": "C’est tout un…"
+    },
+    {
+      "role": 1,
+      "start": 221.49,
+      "end": 231.08,
+      "text": "C’est toute une. Théâtre, habits, valets, supprimés, commençons. Au lever du rideau… Mais nous nous en passons, pour cause."
+    },
+    {
+      "role": 2,
+      "start": 231.08,
+      "end": 233.95,
+      "text": "Je suis seule et je sonne Lisette."
+    },
+    {
+      "role": 1,
+      "start": 233.95,
+      "end": 237.25,
+      "text": "Supprimant les valets, supprimons la sonnette."
+    },
+    {
+      "role": 2,
+      "start": 237.25,
+      "end": 239.93,
+      "text": "C’est juste. Alors j’explique…"
+    },
+    {
+      "role": 1,
+      "start": 239.93,
+      "end": 241.7,
+      "text": "Un peu trop longuement…"
+    },
+    {
+      "role": 2,
+      "start": 241.7,
+      "end": 243.88,
+      "text": "Que mon mari défunt était…"
+    },
+    {
+      "role": 1,
+      "start": 243.88,
+      "end": 245.24,
+      "text": "Un garnement."
+    },
+    {
+      "role": 2,
+      "start": 245.24,
+      "end": 251.1,
+      "text": "Et que, ne voulant pas renouveler l’épreuve, je suis bien décidée à toujours rester veuve."
+    },
+    {
+      "role": 1,
+      "start": 251.1,
+      "end": 255.86,
+      "text": "Eh bien, voilà la scène expliquée en deux mots, nette, claire, précise."
+    },
+    {
+      "role": 1,
+      "start": 255.86,
+      "end": 262.41,
+      "text": "Alors à quel propos la jouer ? Tout le monde ici la sait de reste. Puis elle dure au moins…"
+    },
+    {
+      "role": 2,
+      "start": 262.41,
+      "end": 263.68,
+      "text": "Douze minutes."
+    },
+    {
+      "role": 1,
+      "start": 263.68,
+      "end": 266.45,
+      "text": "Peste ! Si nous la supprimions ?"
+    },
+    {
+      "role": 2,
+      "start": 266.45,
+      "end": 269.2,
+      "text": "Oh ! oui, supprimons-la."
+    },
+    {
+      "role": 1,
+      "start": 269.2,
+      "end": 272.11,
+      "text": "Ici la veuve chante une romance en la."
+    },
+    {
+      "role": 2,
+      "start": 272.11,
+      "end": 273.52,
+      "text": "Passons-la."
+    },
+    {
+      "role": 1,
+      "start": 273.52,
+      "end": 276.14,
+      "text": "J’entre alors, j’interromps la romance."
+    },
+    {
+      "role": 2,
+      "start": 276.14,
+      "end": 280.46,
+      "text": "C’est, à vrai dire, ici que la pièce commence."
+    },
+    {
+      "role": 1,
+      "start": 280.46,
+      "end": 290.46,
+      "text": "J’entre donc par la gauche, et je m’exprime ainsi (Voyons, la porte est là, la fenêtre est ici) : « Madame, je passais, lorsqu’une ritournelle… »"
+    },
+    {
+      "role": 1,
+      "start": 290.46,
+      "end": 295.49,
+      "text": "Ah ! diable, nous voici dans la grande querelle, vous savez, le combat de Gluck et Piccini ?"
+    },
+    {
+      "role": 2,
+      "start": 295.49,
+      "end": 298.94,
+      "text": "À moins d’un gros quart d’heure on n’en a pas fini."
+    },
+    {
+      "role": 1,
+      "start": 298.94,
+      "end": 307.38,
+      "text": "Supprimer ces débats, ces brouilles, ces disputes, ce serait donc gagner au moins quinze minutes. Si nous les supprimions ?"
+    },
+    {
+      "role": 2,
+      "start": 307.38,
+      "end": 309.06,
+      "text": "Ce serait mon avis."
+    },
+    {
+      "role": 1,
+      "start": 309.06,
+      "end": 315.52,
+      "text": "Ma femme, vos conseils doivent être suivis. Il me vient une idée assez extravagante."
+    },
+    {
+      "role": 2,
+      "start": 315.52,
+      "end": 319.3,
+      "text": "Mon mari, votre idée est peut-être excellente."
+    },
+    {
+      "role": 1,
+      "start": 319.3,
+      "end": 321.43,
+      "text": "Si nous ne jouions pas ?"
+    },
+    {
+      "role": 2,
+      "start": 321.43,
+      "end": 322.8,
+      "text": "Pas du tout ?"
+    },
+    {
+      "role": 1,
+      "start": 322.8,
+      "end": 326.58,
+      "text": "Pas du tout : à quoi bon les laisser s’ennuyer jusqu’au bout ?"
+    },
+    {
+      "role": 2,
+      "start": 326.58,
+      "end": 328.71,
+      "text": "S’ennuyer est bien dur."
+    },
+    {
+      "role": 1,
+      "start": 328.71,
+      "end": 340.36,
+      "text": "Ce proverbe, à vrai dire, n’est ni bon ni mauvais. Or, du meilleur au pire, la différence est mince, et, sans être bien fin, dès le commencement on devine la fin."
+    },
+    {
+      "role": 1,
+      "start": 340.36,
+      "end": 346.82,
+      "text": "On sait bien, en amour, que, plus on se malmène, plus on doit s’épouser à la dernière scène."
+    },
+    {
+      "role": 1,
+      "start": 346.82,
+      "end": 359.9,
+      "text": "Si nous ne jouons pas, compte combien d’heureux nous faisons : nous d’abord ; ici cela fait deux, puis la bonne moitié de ceux qui nous entendent, et tous ceux qui, de loin, sans rien entendre, attendent."
+    },
+    {
+      "role": 2,
+      "start": 359.9,
+      "end": 366.22,
+      "text": "J’ai compris tout à l’heure une dame, là-bas, qui disait doucement : « Ils n’en finiront pas ! »"
+    },
+    {
+      "role": 1,
+      "start": 366.22,
+      "end": 371.57,
+      "text": "Je viens d’apercevoir un monsieur, ici contre, qui d’un regard furtif interrogeait sa montre."
+    },
+    {
+      "role": 2,
+      "start": 371.57,
+      "end": 374.0,
+      "text": "Oui, Madame, c’est long."
+    },
+    {
+      "role": 1,
+      "start": 374.0,
+      "end": 378.8,
+      "text": "Oui, Monsieur, il est tard. Mais ce n’est pas vous seuls qui pensez au départ :"
+    },
+    {
+      "role": 1,
+      "start": 378.8,
+      "end": 385.11,
+      "text": "Songez à vos cochers qui sont là sur un siège, bravant le froid, la pluie, et peut-être la neige ;"
+    },
+    {
+      "role": 1,
+      "start": 385.11,
+      "end": 390.67,
+      "text": "Songez à vos portiers dont le sommeil complet datera de ces mots : « La porte, s’il vous plaît ! »"
+    },
+    {
+      "role": 2,
+      "start": 390.67,
+      "end": 404.66,
+      "text": "Songez à vos valets de l’un et l’autre sexe qui sont là, s’étirant dans un repos perplexe : ils savent (les valets aiment à tout savoir) qu’on devait vous jouer un proverbe ce soir."
+    },
+    {
+      "role": 1,
+      "start": 404.66,
+      "end": 415.06,
+      "text": "Or on sait à Paris ce que jouer veut dire. Les païens n’avaient pas inventé ce martyre : renverser l’existence et se donner l’ennui de commencer demain pour finir aujourd’hui."
+    },
+    {
+      "role": 1,
+      "start": 415.06,
+      "end": 421.12,
+      "text": "Songez à vos santés : une formule ancienne place dans le sommeil la meilleure hygiène."
+    },
+    {
+      "role": 2,
+      "start": 421.12,
+      "end": 428.04,
+      "text": "Songez à vos enfants, à ces petits amis qui sont depuis longtemps dans l’alcôve endormis."
+    },
+    {
+      "role": 1,
+      "start": 428.04,
+      "end": 433.36,
+      "text": "Assez, femme ; voilà la raison la meilleure : on ne peut pas parler d’enfants sans que je pleure."
+    },
+    {
+      "role": 2,
+      "start": 433.36,
+      "end": 435.1,
+      "text": "Ils ont peut-être soif ?"
+    },
+    {
+      "role": 1,
+      "start": 435.1,
+      "end": 436.72,
+      "text": "Ils ont peut-être faim ?"
+    },
+    {
+      "role": 2,
+      "start": 436.72,
+      "end": 438.6,
+      "text": "Portons-leur un baiser."
+    },
+    {
+      "role": 1,
+      "start": 438.6,
+      "end": 440.51,
+      "text": "C’est le mot de la fin."
+    },
+    {
+      "role": 0,
+      "start": 440.51,
+      "end": 442.46,
+      "text": "Fausse sortie."
+    },
+    {
+      "role": 0,
+      "start": 442.46,
+      "end": 445.2,
+      "text": "Monsieur, à la cantonade."
+    },
+    {
+      "role": 1,
+      "start": 445.2,
+      "end": 449.02,
+      "text": "Le rideau ! baissez donc le rideau !… Je suis bête !"
+    },
+    {
+      "role": 2,
+      "start": 449.02,
+      "end": 455.91,
+      "text": "Mon mari, vous avez ce soir perdu la tête, et de votre public vous vous êtes moqué."
+    },
+    {
+      "role": 1,
+      "start": 455.91,
+      "end": 459.63,
+      "text": "Cela s’appellera le Proverbe manqué."
+    }
+  ]
+}

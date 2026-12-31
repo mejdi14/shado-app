@@ -14,6 +14,7 @@
     "Kirsten Ferreri & Mary Anderson": "merchant/Narrator",
     "Laurie Anne Walden": "merchant/Narrator",
     "Libby Gohn": "merchant/Narrator",
+    "Sonia": "merchant/Narrator",
     "Tiffany Halla Colonna": "merchant/Narrator"
   },
   "ado": {
@@ -328,6 +329,10 @@
     "Lane": "company/Steward",
     "Merriman": "company/Butler",
     "Miss Prism": "company/Prism"
+  },
+  "frproverbe": {
+    "Madame": "company/Windermere",
+    "Monsieur": "company/LordWindermere"
   },
   "hamlet": {
     "All": "merchant/Antonio",
