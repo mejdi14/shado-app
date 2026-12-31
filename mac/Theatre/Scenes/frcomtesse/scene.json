@@ -1,0 +1,93 @@
+{
+  "id": "frcomtesse",
+  "title": "Une fausse modestie",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Julie",
+    "Le Vicomte"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Jean Lambert"
+  ],
+  "sourceURL": "https://librivox.org/la-comtesse-descarbagnas/",
+  "sourceRange": "08:06.40–08:29.68, 08:34.78–09:33.36",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 81.86,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.65,
+      "text": "Je vois que vous vous faites là bien plus maltraité que vous n’êtes ; mais c’est une licence que prennent messieurs les poëtes de mentir de gaieté de cœur,"
+    },
+    {
+      "role": 0,
+      "start": 9.65,
+      "end": 17.12,
+      "text": "et de donner à leurs maîtresses des cruautés qu’elles n’ont pas, pour s’accommoder aux pensées qui leur peuvent venir."
+    },
+    {
+      "role": 0,
+      "start": 17.12,
+      "end": 23.28,
+      "text": "Cependant je serai bien aise que vous me donniez ces vers par écrit."
+    },
+    {
+      "role": 1,
+      "start": 23.28,
+      "end": 30.18,
+      "text": "Il est permis d’être parfois assez fou pour faire des vers, mais non pour vouloir qu’ils soient vus."
+    },
+    {
+      "role": 0,
+      "start": 30.18,
+      "end": 34.05,
+      "text": "C’est en vain que vous vous retranchez sur une fausse modestie ;"
+    },
+    {
+      "role": 0,
+      "start": 34.05,
+      "end": 41.64,
+      "text": "on sait dans le monde que vous avez de l’esprit ; et je ne vois pas la raison qui vous oblige à cacher les vôtres."
+    },
+    {
+      "role": 1,
+      "start": 41.64,
+      "end": 47.8,
+      "text": "Mon Dieu ! madame, marchons là-dessus, s’il vous plaît, avec beaucoup de retenue ;"
+    },
+    {
+      "role": 1,
+      "start": 47.8,
+      "end": 52.17,
+      "text": "il est dangereux dans le monde de se mêler d’avoir de l’esprit."
+    },
+    {
+      "role": 1,
+      "start": 52.17,
+      "end": 61.06,
+      "text": "Il y a là dedans un certain ridicule qu’il est facile d’attraper, et nous avons de nos amis qui me font craindre leur exemple."
+    },
+    {
+      "role": 0,
+      "start": 61.06,
+      "end": 68.7,
+      "text": "Mon Dieu ! Cléante, vous avez beau dire, je vois avec tout cela que vous mourez d’envie de me les donner ;"
+    },
+    {
+      "role": 0,
+      "start": 68.7,
+      "end": 73.66,
+      "text": "et je vous embarrasserois si je faisois semblant de ne m’en pas soucier."
+    },
+    {
+      "role": 1,
+      "start": 73.66,
+      "end": 81.86,
+      "text": "Moi, Madame ? vous vous moquez, et je ne suis pas si poëte que vous pourriez bien croire, pour…"
+    }
+  ]
+}
