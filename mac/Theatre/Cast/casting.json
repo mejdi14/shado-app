@@ -330,6 +330,10 @@
     "Merriman": "company/Butler",
     "Miss Prism": "company/Prism"
   },
+  "fraveu": {
+    "Jeanne": "company/Cecily",
+    "Marie": "company/Gwendolen"
+  },
   "frproverbe": {
     "Madame": "company/Windermere",
     "Monsieur": "company/LordWindermere"

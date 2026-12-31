@@ -1,0 +1,147 @@
+{
+  "id": "fraveu",
+  "title": "De quel droit l’aimes-tu ?",
+  "play": "Un double aveu",
+  "author": "Gustave Nadaud",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Jeanne",
+    "Marie"
+  ],
+  "readers": [
+    "Stéphanie",
+    "Christiane Jehanne"
+  ],
+  "sourceURL": "https://archive.org/download/contes_recits_et_scenes_en_vers_2010_librivox/contesrecits_50_nadaud_128kb.mp3",
+  "sourceRange": "00:04:11.90–00:05:14.23",
+  "textURL": "https://archive.org/details/contesrcitsetsc00nadagoog/page/n289/mode/2up",
+  "duration": 62.33,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 3.35,
+      "text": "Et je sais que tu l’aimes. De quel droit l’aimes-tu ?"
+    },
+    {
+      "role": 1,
+      "start": 3.35,
+      "end": 8.18,
+      "text": "Quoi ! tu parles de droits ? Tu ne peux alléguer qu’un mois, et j’en ai trois."
+    },
+    {
+      "role": 0,
+      "start": 8.18,
+      "end": 13.62,
+      "text": "C’est la première fois qu’une femme se flatte d’être l’aînée en âge et la première en date."
+    },
+    {
+      "role": 1,
+      "start": 13.62,
+      "end": 19.12,
+      "text": "En revanche, je vois que les jeunes souvent ont plus d’instruction qu’on n’en puise au couvent."
+    },
+    {
+      "role": 0,
+      "start": 19.12,
+      "end": 20.34,
+      "text": "Peut-être."
+    },
+    {
+      "role": 1,
+      "start": 20.34,
+      "end": 25.77,
+      "text": "Aux qualités que ton esprit lui donne, je cherche ce qui peut te plaire en sa personne."
+    },
+    {
+      "role": 0,
+      "start": 25.77,
+      "end": 28.82,
+      "text": "Ta seule expérience est mon unique loi."
+    },
+    {
+      "role": 1,
+      "start": 28.82,
+      "end": 33.72,
+      "text": "Je n’ai fait que parler après toi, d’après toi. Il n’est pas beau."
+    },
+    {
+      "role": 0,
+      "start": 33.72,
+      "end": 34.86,
+      "text": "Mais non."
+    },
+    {
+      "role": 1,
+      "start": 34.86,
+      "end": 36.16,
+      "text": "Pas jeune."
+    },
+    {
+      "role": 0,
+      "start": 36.16,
+      "end": 37.62,
+      "text": "Il faut t’en croire."
+    },
+    {
+      "role": 1,
+      "start": 37.62,
+      "end": 39.44,
+      "text": "Trente-deux ans, pas vrai ?"
+    },
+    {
+      "role": 0,
+      "start": 39.44,
+      "end": 41.15,
+      "text": "Si j’ai bonne mémoire."
+    },
+    {
+      "role": 1,
+      "start": 41.15,
+      "end": 43.93,
+      "text": "N’ai-je pas entendu qu’il manque de cheveux ?"
+    },
+    {
+      "role": 0,
+      "start": 43.93,
+      "end": 47.21,
+      "text": "Si je l’ai bien compris, c’est un de tes aveux."
+    },
+    {
+      "role": 1,
+      "start": 47.21,
+      "end": 50.22,
+      "text": "Cet ornement est bon pour les cerveaux infirmes."
+    },
+    {
+      "role": 0,
+      "start": 50.22,
+      "end": 52.99,
+      "text": "C’est mon opinion, car c’est toi qui l’affirmes."
+    },
+    {
+      "role": 1,
+      "start": 52.99,
+      "end": 55.72,
+      "text": "Pas grand et pas petit ? Médiocre."
+    },
+    {
+      "role": 0,
+      "start": 55.72,
+      "end": 56.84,
+      "text": "Moyen."
+    },
+    {
+      "role": 1,
+      "start": 56.84,
+      "end": 60.24,
+      "text": "Bref, un homme qui passe et dont on ne dit rien."
+    },
+    {
+      "role": 0,
+      "start": 60.24,
+      "end": 62.33,
+      "text": "Soit, n’en parlons plus."
+    }
+  ]
+}

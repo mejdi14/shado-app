@@ -1,0 +1,917 @@
+{
+  "id": "fraveu-1-1",
+  "title": "Deux confidences",
+  "play": "Un double aveu",
+  "author": "Gustave Nadaud",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Jeanne",
+    "Marie"
+  ],
+  "readers": [
+    "Sonia",
+    "Stéphanie",
+    "Christiane Jehanne"
+  ],
+  "sourceURL": "https://archive.org/download/contes_recits_et_scenes_en_vers_2010_librivox/contesrecits_50_nadaud_128kb.mp3",
+  "sourceRange": "00:00:33.90–00:07:25.95",
+  "textURL": "https://archive.org/details/contesrcitsetsc00nadagoog/page/n289/mode/2up",
+  "duration": 412.05,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.19,
+      "text": "Marie, dix-neuf ans. Jeanne, dix-huit ans."
+    },
+    {
+      "role": 1,
+      "start": 4.19,
+      "end": 11.78,
+      "text": "Si tu m’en priais bien, je te ferais, Marie, un aveu ; mais il faut, il faut que…"
+    },
+    {
+      "role": 2,
+      "start": 11.78,
+      "end": 13.36,
+      "text": "Je t’en prie."
+    },
+    {
+      "role": 0,
+      "start": 13.36,
+      "end": 14.98,
+      "text": "Elles s’assoient."
+    },
+    {
+      "role": 1,
+      "start": 14.98,
+      "end": 18.4,
+      "text": "Eh bien, j’aime… quelqu’un."
+    },
+    {
+      "role": 2,
+      "start": 18.4,
+      "end": 19.87,
+      "text": "Depuis ?"
+    },
+    {
+      "role": 1,
+      "start": 19.87,
+      "end": 21.66,
+      "text": "Depuis un mois."
+    },
+    {
+      "role": 2,
+      "start": 21.66,
+      "end": 24.68,
+      "text": "Et tu m’en fais l’aveu pour la première fois ?"
+    },
+    {
+      "role": 1,
+      "start": 24.68,
+      "end": 25.88,
+      "text": "C’est vrai."
+    },
+    {
+      "role": 2,
+      "start": 25.88,
+      "end": 33.83,
+      "text": "Va, ne crains pas que je te catéchise ; et, puisque la franchise appelle la franchise, j’aime aussi… quelqu’un."
+    },
+    {
+      "role": 1,
+      "start": 33.83,
+      "end": 35.92,
+      "text": "Ah ! Depuis ?"
+    },
+    {
+      "role": 2,
+      "start": 35.92,
+      "end": 37.6,
+      "text": "Depuis trois mois."
+    },
+    {
+      "role": 1,
+      "start": 37.6,
+      "end": 39.48,
+      "text": "Et tu m’en fais l’aveu…"
+    },
+    {
+      "role": 0,
+      "start": 39.48,
+      "end": 41.62,
+      "text": "Marie, l’arrêtant."
+    },
+    {
+      "role": 2,
+      "start": 41.62,
+      "end": 48.4,
+      "text": "Pour la première fois. C’est que, vois-tu, mon cœur n’est pas un cœur vulgaire ; il est si grand, si pur !…"
+    },
+    {
+      "role": 1,
+      "start": 48.4,
+      "end": 54.88,
+      "text": "Le mien ne l’est donc guère ? Tu crois être la seule à l’avoir pur et grand ? Tout le monde est ainsi."
+    },
+    {
+      "role": 2,
+      "start": 54.88,
+      "end": 57.16,
+      "text": "Mais moi, c’est différent."
+    },
+    {
+      "role": 1,
+      "start": 57.16,
+      "end": 63.02,
+      "text": "Très bien ! et comme c’est toi qui fais le partage, la différence doit être à ton avantage !"
+    },
+    {
+      "role": 2,
+      "start": 63.02,
+      "end": 68.72,
+      "text": "C’est possible ; en tout cas, j’ai la prétention qu’a chacune de nous, d’être une exception."
+    },
+    {
+      "role": 1,
+      "start": 68.72,
+      "end": 71.73,
+      "text": "À ce compte, ta flamme est exceptionnelle ?"
+    },
+    {
+      "role": 2,
+      "start": 71.73,
+      "end": 73.05,
+      "text": "Et la tienne ?"
+    },
+    {
+      "role": 1,
+      "start": 73.05,
+      "end": 76.19,
+      "text": "La mienne est simple et naturelle."
+    },
+    {
+      "role": 2,
+      "start": 76.19,
+      "end": 78.3,
+      "text": "Est-elle partagée au moins ?"
+    },
+    {
+      "role": 0,
+      "start": 78.3,
+      "end": 80.65,
+      "text": "Jeanne, sèchement."
+    },
+    {
+      "role": 1,
+      "start": 80.65,
+      "end": 82.2,
+      "text": "C’est mon secret."
+    },
+    {
+      "role": 0,
+      "start": 82.2,
+      "end": 84.7,
+      "text": "Marie, finement."
+    },
+    {
+      "role": 2,
+      "start": 84.7,
+      "end": 88.24,
+      "text": "Tu me fais un aveu, mais un aveu discret."
+    },
+    {
+      "role": 0,
+      "start": 88.24,
+      "end": 90.2,
+      "text": "Changeant de ton."
+    },
+    {
+      "role": 2,
+      "start": 90.2,
+      "end": 96.16,
+      "text": "Je n’ai le droit de rien exiger, mais, en somme, tu peux bien me parler de ton joli jeune homme."
+    },
+    {
+      "role": 1,
+      "start": 96.16,
+      "end": 100.24,
+      "text": "Pardon : d’abord, il n’est ni jeune ni joli."
+    },
+    {
+      "role": 2,
+      "start": 100.24,
+      "end": 102.18,
+      "text": "Ah ! c’est comme le mien."
+    },
+    {
+      "role": 1,
+      "start": 102.18,
+      "end": 103.85,
+      "text": "Il est donc accompli."
+    },
+    {
+      "role": 2,
+      "start": 103.85,
+      "end": 104.92,
+      "text": "Pas beau ?"
+    },
+    {
+      "role": 1,
+      "start": 104.92,
+      "end": 110.64,
+      "text": "Tu ne crois pas, certes, que je désire un gandin, un gommeux, une tête de cire ?"
+    },
+    {
+      "role": 2,
+      "start": 110.64,
+      "end": 112.0,
+      "text": "Il est vieux ?"
+    },
+    {
+      "role": 1,
+      "start": 112.0,
+      "end": 115.48,
+      "text": "Il n’est pas antédiluvien : il a trente-deux ans."
+    },
+    {
+      "role": 0,
+      "start": 115.48,
+      "end": 117.58,
+      "text": "Marie, vivement."
+    },
+    {
+      "role": 2,
+      "start": 117.58,
+      "end": 119.72,
+      "text": "Juste l’âge du mien."
+    },
+    {
+      "role": 0,
+      "start": 119.72,
+      "end": 121.64,
+      "text": "Après un repos."
+    },
+    {
+      "role": 2,
+      "start": 121.64,
+      "end": 122.76,
+      "text": "Blond ?"
+    },
+    {
+      "role": 1,
+      "start": 122.76,
+      "end": 124.7,
+      "text": "Non. Blond ?"
+    },
+    {
+      "role": 2,
+      "start": 124.7,
+      "end": 126.71,
+      "text": "Non. Brun ?"
+    },
+    {
+      "role": 1,
+      "start": 126.71,
+      "end": 128.56,
+      "text": "Non. Brun ?"
+    },
+    {
+      "role": 2,
+      "start": 128.56,
+      "end": 130.46,
+      "text": "Non. Roux ?"
+    },
+    {
+      "role": 1,
+      "start": 130.46,
+      "end": 131.76,
+      "text": "Pas encore."
+    },
+    {
+      "role": 2,
+      "start": 131.76,
+      "end": 135.9,
+      "text": "Ni blond, ni brun, ni roux… Il est donc incolore ?"
+    },
+    {
+      "role": 1,
+      "start": 135.9,
+      "end": 137.56,
+      "text": "C’est châtain si l’on veut."
+    },
+    {
+      "role": 2,
+      "start": 137.56,
+      "end": 139.22,
+      "text": "Châtain clair ?"
+    },
+    {
+      "role": 1,
+      "start": 139.22,
+      "end": 141.08,
+      "text": "Oh ! très clair."
+    },
+    {
+      "role": 0,
+      "start": 141.08,
+      "end": 143.68,
+      "text": "Marie, avec intention."
+    },
+    {
+      "role": 2,
+      "start": 143.68,
+      "end": 148.92,
+      "text": "Les feuilles quelquefois tombent avant l’hiver. Bref, il est chauve ?"
+    },
+    {
+      "role": 1,
+      "start": 148.92,
+      "end": 154.15,
+      "text": "Un peu. L’on dit que le génie évite le front bas et la tempe garnie."
+    },
+    {
+      "role": 0,
+      "start": 154.15,
+      "end": 156.46,
+      "text": "Marie, inquiète."
+    },
+    {
+      "role": 2,
+      "start": 156.46,
+      "end": 157.81,
+      "text": "Il est grand ?"
+    },
+    {
+      "role": 1,
+      "start": 157.81,
+      "end": 158.84,
+      "text": "Non."
+    },
+    {
+      "role": 2,
+      "start": 158.84,
+      "end": 159.96,
+      "text": "Petit ?"
+    },
+    {
+      "role": 1,
+      "start": 159.96,
+      "end": 160.86,
+      "text": "Non."
+    },
+    {
+      "role": 2,
+      "start": 160.86,
+      "end": 162.65,
+      "text": "Il est donc moyen ?"
+    },
+    {
+      "role": 1,
+      "start": 162.65,
+      "end": 165.1,
+      "text": "Oui, ni grand ni petit."
+    },
+    {
+      "role": 2,
+      "start": 165.1,
+      "end": 168.26,
+      "text": "Toujours comme le mien ! Jeanne !"
+    },
+    {
+      "role": 1,
+      "start": 168.26,
+      "end": 169.4,
+      "text": "Marie !"
+    },
+    {
+      "role": 0,
+      "start": 169.4,
+      "end": 171.1,
+      "text": "Elles se lèvent."
+    },
+    {
+      "role": 0,
+      "start": 171.1,
+      "end": 172.96,
+      "text": "Marie, à part."
+    },
+    {
+      "role": 2,
+      "start": 172.96,
+      "end": 175.2,
+      "text": "Alors, je frémis."
+    },
+    {
+      "role": 0,
+      "start": 175.2,
+      "end": 177.4,
+      "text": "Jeanne, même jeu."
+    },
+    {
+      "role": 1,
+      "start": 177.4,
+      "end": 179.64,
+      "text": "Plus de doute, c’est lui !"
+    },
+    {
+      "role": 2,
+      "start": 179.64,
+      "end": 181.58,
+      "text": "Ce ne peut être un autre."
+    },
+    {
+      "role": 0,
+      "start": 181.58,
+      "end": 184.02,
+      "text": "Allant rapidement vers Jeanne."
+    },
+    {
+      "role": 2,
+      "start": 184.02,
+      "end": 185.18,
+      "text": "Écoute !"
+    },
+    {
+      "role": 1,
+      "start": 185.18,
+      "end": 186.3,
+      "text": "Écoute."
+    },
+    {
+      "role": 0,
+      "start": 186.3,
+      "end": 188.08,
+      "text": "Très rapidement."
+    },
+    {
+      "role": 1,
+      "start": 188.08,
+      "end": 191.47,
+      "text": "Est-il négociant ? rentier ? agriculteur ?"
+    },
+    {
+      "role": 0,
+      "start": 191.47,
+      "end": 193.56,
+      "text": "Marie, même jeu."
+    },
+    {
+      "role": 2,
+      "start": 193.56,
+      "end": 196.97,
+      "text": "Avocat ? médecin ? magistrat ? armateur ?"
+    },
+    {
+      "role": 2,
+      "start": 196.97,
+      "end": 200.54,
+      "text": "Avoué ? professeur ? journaliste ? notaire ?"
+    },
+    {
+      "role": 1,
+      "start": 200.54,
+      "end": 204.12,
+      "text": "Ingénieur ? soldat ? marchand ? propriétaire ?"
+    },
+    {
+      "role": 1,
+      "start": 204.12,
+      "end": 210.04,
+      "text": "Nous marcherions une heure ainsi sans faire un pas. Arrêtons-nous : il est artiste, n’est-ce pas ?"
+    },
+    {
+      "role": 2,
+      "start": 210.04,
+      "end": 215.36,
+      "text": "Nous chercherions en vain à nous tromper nous-mêmes. Son nom, tu le connais."
+    },
+    {
+      "role": 0,
+      "start": 215.36,
+      "end": 218.0,
+      "text": "Jeanne, avec sensibilité."
+    },
+    {
+      "role": 1,
+      "start": 218.0,
+      "end": 221.35,
+      "text": "Et je sais que tu l’aimes. De quel droit l’aimes-tu ?"
+    },
+    {
+      "role": 2,
+      "start": 221.35,
+      "end": 226.18,
+      "text": "Quoi ! tu parles de droits ? Tu ne peux alléguer qu’un mois, et j’en ai trois."
+    },
+    {
+      "role": 1,
+      "start": 226.18,
+      "end": 231.62,
+      "text": "C’est la première fois qu’une femme se flatte d’être l’aînée en âge et la première en date."
+    },
+    {
+      "role": 2,
+      "start": 231.62,
+      "end": 237.12,
+      "text": "En revanche, je vois que les jeunes souvent ont plus d’instruction qu’on n’en puise au couvent."
+    },
+    {
+      "role": 1,
+      "start": 237.12,
+      "end": 238.34,
+      "text": "Peut-être."
+    },
+    {
+      "role": 2,
+      "start": 238.34,
+      "end": 243.77,
+      "text": "Aux qualités que ton esprit lui donne, je cherche ce qui peut te plaire en sa personne."
+    },
+    {
+      "role": 1,
+      "start": 243.77,
+      "end": 246.82,
+      "text": "Ta seule expérience est mon unique loi."
+    },
+    {
+      "role": 2,
+      "start": 246.82,
+      "end": 251.72,
+      "text": "Je n’ai fait que parler après toi, d’après toi. Il n’est pas beau."
+    },
+    {
+      "role": 1,
+      "start": 251.72,
+      "end": 252.86,
+      "text": "Mais non."
+    },
+    {
+      "role": 2,
+      "start": 252.86,
+      "end": 254.16,
+      "text": "Pas jeune."
+    },
+    {
+      "role": 1,
+      "start": 254.16,
+      "end": 255.62,
+      "text": "Il faut t’en croire."
+    },
+    {
+      "role": 2,
+      "start": 255.62,
+      "end": 257.44,
+      "text": "Trente-deux ans, pas vrai ?"
+    },
+    {
+      "role": 1,
+      "start": 257.44,
+      "end": 259.15,
+      "text": "Si j’ai bonne mémoire."
+    },
+    {
+      "role": 2,
+      "start": 259.15,
+      "end": 261.93,
+      "text": "N’ai-je pas entendu qu’il manque de cheveux ?"
+    },
+    {
+      "role": 1,
+      "start": 261.93,
+      "end": 265.21,
+      "text": "Si je l’ai bien compris, c’est un de tes aveux."
+    },
+    {
+      "role": 2,
+      "start": 265.21,
+      "end": 268.22,
+      "text": "Cet ornement est bon pour les cerveaux infirmes."
+    },
+    {
+      "role": 1,
+      "start": 268.22,
+      "end": 270.99,
+      "text": "C’est mon opinion, car c’est toi qui l’affirmes."
+    },
+    {
+      "role": 2,
+      "start": 270.99,
+      "end": 273.72,
+      "text": "Pas grand et pas petit ? Médiocre."
+    },
+    {
+      "role": 1,
+      "start": 273.72,
+      "end": 274.84,
+      "text": "Moyen."
+    },
+    {
+      "role": 2,
+      "start": 274.84,
+      "end": 278.24,
+      "text": "Bref, un homme qui passe et dont on ne dit rien."
+    },
+    {
+      "role": 1,
+      "start": 278.24,
+      "end": 280.33,
+      "text": "Soit, n’en parlons plus."
+    },
+    {
+      "role": 2,
+      "start": 280.33,
+      "end": 285.2,
+      "text": "Mais alors, Mademoiselle, comment expliquerai-je un tel excès de zèle ?"
+    },
+    {
+      "role": 1,
+      "start": 285.2,
+      "end": 290.82,
+      "text": "Mon zèle trouvera son explication, Madame, dans l’excès de votre passion."
+    },
+    {
+      "role": 2,
+      "start": 290.82,
+      "end": 295.18,
+      "text": "Pour vous livrer ainsi, vous avez l’assurance qu’on ne pense qu’à vous ?"
+    },
+    {
+      "role": 1,
+      "start": 295.18,
+      "end": 300.16,
+      "text": "J’en ai quelque espérance. Madame, je suppose, est dans le même cas ?"
+    },
+    {
+      "role": 2,
+      "start": 300.16,
+      "end": 304.89,
+      "text": "Je ne saurais aimer qui ne m’aimerait pas. Mais quand ainsi deux cœurs…"
+    },
+    {
+      "role": 1,
+      "start": 304.89,
+      "end": 306.08,
+      "text": "Deux ou trois !"
+    },
+    {
+      "role": 2,
+      "start": 306.08,
+      "end": 309.1,
+      "text": "Correspondent, quelle preuve en a-t-on ?"
+    },
+    {
+      "role": 1,
+      "start": 309.1,
+      "end": 311.88,
+      "text": "Oh ! les preuves abondent."
+    },
+    {
+      "role": 0,
+      "start": 311.88,
+      "end": 314.38,
+      "text": "Marie, ironiquement."
+    },
+    {
+      "role": 2,
+      "start": 314.38,
+      "end": 318.16,
+      "text": "C’est un signe, un regard, un serrement de main ?"
+    },
+    {
+      "role": 1,
+      "start": 318.16,
+      "end": 319.44,
+      "text": "Peut-être."
+    },
+    {
+      "role": 2,
+      "start": 319.44,
+      "end": 323.17,
+      "text": "Une façon de se dire : « À demain » ? Voilà tout ?"
+    },
+    {
+      "role": 1,
+      "start": 323.17,
+      "end": 324.42,
+      "text": "C’est assez."
+    },
+    {
+      "role": 2,
+      "start": 324.42,
+      "end": 325.62,
+      "text": "Et puis…"
+    },
+    {
+      "role": 1,
+      "start": 325.62,
+      "end": 327.38,
+      "text": "Je suis muette."
+    },
+    {
+      "role": 0,
+      "start": 327.38,
+      "end": 329.96,
+      "text": "Marie, après un repos."
+    },
+    {
+      "role": 2,
+      "start": 329.96,
+      "end": 331.86,
+      "text": "Il vous a fait des vers ?"
+    },
+    {
+      "role": 1,
+      "start": 331.86,
+      "end": 334.12,
+      "text": "Non, il n’est pas poète."
+    },
+    {
+      "role": 2,
+      "start": 334.12,
+      "end": 335.43,
+      "text": "Je le sais."
+    },
+    {
+      "role": 0,
+      "start": 335.43,
+      "end": 337.26,
+      "text": "Avec intention."
+    },
+    {
+      "role": 2,
+      "start": 337.26,
+      "end": 339.24,
+      "text": "Il a fait votre portrait ?"
+    },
+    {
+      "role": 1,
+      "start": 339.24,
+      "end": 341.91,
+      "text": "Comment ? Il n’est pas peintre."
+    },
+    {
+      "role": 0,
+      "start": 341.91,
+      "end": 343.74,
+      "text": "Marie, vivement."
+    },
+    {
+      "role": 2,
+      "start": 343.74,
+      "end": 345.28,
+      "text": "Il n’est pas peintre ?"
+    },
+    {
+      "role": 1,
+      "start": 345.28,
+      "end": 348.3,
+      "text": "Non vraiment, puisqu’il est architecte !"
+    },
+    {
+      "role": 2,
+      "start": 348.3,
+      "end": 353.14,
+      "text": "Alors c’est… c’est un autre ! Toi le tien, moi le mien !"
+    },
+    {
+      "role": 1,
+      "start": 353.14,
+      "end": 355.23,
+      "text": "Bref, chacune le nôtre !"
+    },
+    {
+      "role": 0,
+      "start": 355.23,
+      "end": 357.78,
+      "text": "Marie, embrassant Jeanne."
+    },
+    {
+      "role": 2,
+      "start": 357.78,
+      "end": 359.32,
+      "text": "Jeanne !"
+    },
+    {
+      "role": 0,
+      "start": 359.32,
+      "end": 361.78,
+      "text": "Jeanne, embrassant Marie."
+    },
+    {
+      "role": 1,
+      "start": 361.78,
+      "end": 366.25,
+      "text": "Marie ! Hélas ! dans quel pénible émoi tu m’as mise !"
+    },
+    {
+      "role": 2,
+      "start": 366.25,
+      "end": 368.44,
+      "text": "Et toi donc ! Enfant !"
+    },
+    {
+      "role": 1,
+      "start": 368.44,
+      "end": 369.92,
+      "text": "Pardonne-moi."
+    },
+    {
+      "role": 0,
+      "start": 369.92,
+      "end": 371.96,
+      "text": "Après un silence."
+    },
+    {
+      "role": 1,
+      "start": 371.96,
+      "end": 376.35,
+      "text": "Dis donc, Marie, es-tu bien sûre, mais bien sûre, qu’il est peintre ?"
+    },
+    {
+      "role": 2,
+      "start": 376.35,
+      "end": 378.31,
+      "text": "Et le tien architecte ?"
+    },
+    {
+      "role": 1,
+      "start": 378.31,
+      "end": 383.19,
+      "text": "Je jure que… que je n’ai jamais aimé monsieur…"
+    },
+    {
+      "role": 2,
+      "start": 383.19,
+      "end": 385.56,
+      "text": "Plus bas ! Ni moi monsieur…"
+    },
+    {
+      "role": 0,
+      "start": 385.56,
+      "end": 388.6,
+      "text": "Jeanne, lui mettant la main sur la bouche."
+    },
+    {
+      "role": 1,
+      "start": 388.6,
+      "end": 389.8,
+      "text": "Tais-toi !"
+    },
+    {
+      "role": 2,
+      "start": 389.8,
+      "end": 391.57,
+      "text": "Que je ne nomme pas."
+    },
+    {
+      "role": 1,
+      "start": 391.57,
+      "end": 392.75,
+      "text": "Peintre !"
+    },
+    {
+      "role": 2,
+      "start": 392.75,
+      "end": 394.02,
+      "text": "Architecte !"
+    },
+    {
+      "role": 1,
+      "start": 394.02,
+      "end": 397.88,
+      "text": "Dieu ! que c’est beau, la peinture ! Le premier des beaux-arts !"
+    },
+    {
+      "role": 2,
+      "start": 397.88,
+      "end": 399.88,
+      "text": "Après l’architecture."
+    },
+    {
+      "role": 0,
+      "start": 399.88,
+      "end": 402.56,
+      "text": "Jeanne, lui tendant la main."
+    },
+    {
+      "role": 1,
+      "start": 402.56,
+      "end": 405.91,
+      "text": "Oh ! que c’est bien à toi d’aimer ainsi le tien !"
+    },
+    {
+      "role": 0,
+      "start": 405.91,
+      "end": 408.28,
+      "text": "Marie, même jeu."
+    },
+    {
+      "role": 2,
+      "start": 408.28,
+      "end": 412.05,
+      "text": "Et que c’est mieux à toi de n’aimer pas le mien !"
+    }
+  ]
+}
