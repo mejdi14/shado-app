@@ -1,0 +1,401 @@
+{
+  "id": "frcomtesse-1-1",
+  "title": "Le rendez-vous",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene I",
+  "roles": [
+    "Narrator",
+    "Le Vicomte",
+    "Julie"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Jean Lambert",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:01:38.42–00:01:41.03, 00:01:44.03–00:09:47.31",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 485.89,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.61,
+      "text": "La scène est à Angoulême."
+    },
+    {
+      "role": 0,
+      "start": 2.61,
+      "end": 5.15,
+      "text": "Julie, Le Vicomte."
+    },
+    {
+      "role": 1,
+      "start": 5.15,
+      "end": 9.37,
+      "text": "Hé quoi ! madame, vous êtes déjà ici ?"
+    },
+    {
+      "role": 2,
+      "start": 9.37,
+      "end": 17.19,
+      "text": "Oui, vous en devriez rougir, Cléante ; et il n’est guère honnête à un amant de venir le dernier au rendez-vous."
+    },
+    {
+      "role": 1,
+      "start": 17.19,
+      "end": 31.63,
+      "text": "Je serois ici il y a une heure, s’il n’y avoit point de fâcheux au monde ; et j’ai été arrêté en chemin par un vieux importun de qualité, qui m’a demandé tout exprès des nouvelles de la cour,"
+    },
+    {
+      "role": 1,
+      "start": 31.63,
+      "end": 46.77,
+      "text": "pour trouver moyen de m’en dire des plus extravagantes qu’on puisse débiter ; et c’est là, comme vous savez, le fléau des petites villes, que ces grands nouvellistes qui cherchent partout où répandre les contes qu’ils ramassent."
+    },
+    {
+      "role": 1,
+      "start": 46.77,
+      "end": 59.26,
+      "text": "Celui-ci m’a montré d’abord deux feuilles de papier, pleines jusques aux bords d’un grand fatras de balivernes, qui viennent, m’a-t-il dit, de l’endroit le plus sûr du monde."
+    },
+    {
+      "role": 1,
+      "start": 59.26,
+      "end": 70.46,
+      "text": "Ensuite, comme d’une chose fort curieuse, il m’a fait avec grand mystère une fatigante lecture de toutes les méchantes plaisanteries de la gazette de Hollande,"
+    },
+    {
+      "role": 1,
+      "start": 70.46,
+      "end": 70.46,
+      "text": "« dont il épouse les intérêts »."
+    },
+    {
+      "role": 1,
+      "start": 70.46,
+      "end": 70.46,
+      "text": "Il tient que la France est battue en ruine par la plume de cet écrivain, et qu’il ne faut que ce bel esprit pour défaire nos troupes ;"
+    },
+    {
+      "role": 1,
+      "start": 70.46,
+      "end": 78.67,
+      "text": "et de là s’est jeté à corps perdu dans le raisonnement du ministère, d’où j’ai cru qu’il ne sortiroit point."
+    },
+    {
+      "role": 1,
+      "start": 78.67,
+      "end": 93.56,
+      "text": "À l’entendre parler, il sait les secrets du cabinet mieux que ceux qui les font. La politique de l’État lui laisse voir tous ses desseins ; et elle ne fait pas un pas dont il ne pénètre les intentions."
+    },
+    {
+      "role": 1,
+      "start": 93.56,
+      "end": 105.17,
+      "text": "Il nous apprend les ressorts cachés de tout ce qui se fait, nous découvre les vues de la prudence de nos voisins, et remue, à sa fantaisie, toutes les affaires de l’Europe."
+    },
+    {
+      "role": 1,
+      "start": 105.17,
+      "end": 117.67,
+      "text": "Ses intelligences même s’étendent jusques en Afrique, et en Asie ; et il est informé de tout ce qui s’agite dans le Conseil d’en haut du Prête-Jean et du Grand Mogol."
+    },
+    {
+      "role": 2,
+      "start": 117.67,
+      "end": 125.94,
+      "text": "Vous parez votre excuse du mieux que vous pouvez, afin de la rendre agréable, et faire qu’elle soit plus aisément reçue."
+    },
+    {
+      "role": 1,
+      "start": 125.94,
+      "end": 142.17,
+      "text": "C’est là, belle Julie, la véritable cause de mon retardement ; et, si je voulais y donner une excuse galante, je n’aurais qu’à vous dire que le rendez-vous que vous voulez prendre peut autoriser la paresse dont vous me querellez ;"
+    },
+    {
+      "role": 1,
+      "start": 142.17,
+      "end": 150.55,
+      "text": "que m’engager à faire l’amant de la maîtresse du logis, c’est me mettre en état de craindre de me trouver ici le premier ;"
+    },
+    {
+      "role": 1,
+      "start": 150.55,
+      "end": 166.02,
+      "text": "que cette feinte où je me force n’étant que pour vous plaire, j’ai lieu de ne vouloir en souffrir la contrainte que devant les yeux qui s’en divertissent ; que j’évite le tête-à-tête avec cette comtesse ridicule dont vous m’embarrassez ;"
+    },
+    {
+      "role": 1,
+      "start": 166.02,
+      "end": 174.07,
+      "text": "et, en un mot, que ne venant ici que pour vous, j’ai toutes les raisons du monde d’attendre que vous y soyez."
+    },
+    {
+      "role": 2,
+      "start": 174.07,
+      "end": 181.18,
+      "text": "Nous savons bien que vous ne manquerez jamais d’esprit pour donner de belles couleurs aux fautes que vous pourrez faire."
+    },
+    {
+      "role": 2,
+      "start": 181.18,
+      "end": 187.5,
+      "text": "Cependant, si vous étiez venu une demi-heure plus tôt, nous aurions profité de tous ces moments ;"
+    },
+    {
+      "role": 2,
+      "start": 187.5,
+      "end": 198.89,
+      "text": "car j’ai trouvé en arrivant que la comtesse étoit sortie, et je ne doute point qu’elle ne soit allée par la ville se faire honneur de la comédie que vous me donnez sous son nom."
+    },
+    {
+      "role": 1,
+      "start": 198.89,
+      "end": 207.89,
+      "text": "Mais tout de bon, madame, quand voulez-vous mettre fin à cette contrainte, et me faire moins acheter le bonheur de vous voir ?"
+    },
+    {
+      "role": 2,
+      "start": 207.89,
+      "end": 221.35,
+      "text": "Quand nos parents pourront être d’accord ; ce que je n’ose espérer. Vous savez, comme moi, que les démêlés de nos deux familles ne nous permettent point de nous voir autre part, et que mes frères, non plus que votre père,"
+    },
+    {
+      "role": 2,
+      "start": 221.35,
+      "end": 225.1,
+      "text": "ne sont pas assez raisonnables pour souffrir notre attachement."
+    },
+    {
+      "role": 1,
+      "start": 225.1,
+      "end": 235.94,
+      "text": "Mais pourquoi ne pas mieux jouir du rendez-vous que leur inimitié nous laisse, et me contraindre à perdre en une sotte feinte les moments que j’ai près de vous ?"
+    },
+    {
+      "role": 2,
+      "start": 235.94,
+      "end": 249.74,
+      "text": "Pour mieux cacher notre amour ; et puis, à vous dire la vérité, cette feinte dont vous parlez m’est une comédie fort agréable ; et je ne sais si celle que vous nous donnez aujourd’hui me divertira davantage."
+    },
+    {
+      "role": 2,
+      "start": 249.74,
+      "end": 265.17,
+      "text": "Notre comtesse d’Escarbagnas, avec son perpétuel entêtement de qualité, est un aussi bon personnage qu’on en puisse mettre sur le théâtre. Le petit voyage qu’elle a fait à Paris l’a ramenée dans Angoulême plus achevée qu’elle n’étoit."
+    },
+    {
+      "role": 2,
+      "start": 265.17,
+      "end": 275.85,
+      "text": "L’approche de l’air de la cour a donné à son ridicule de nouveaux agréments, et sa sottise tous les jours ne fait que croître et embellir."
+    },
+    {
+      "role": 1,
+      "start": 275.85,
+      "end": 292.54,
+      "text": "Oui ; mais vous ne considérez pas que le jeu qui vous divertit tient mon cœur au supplice, et qu’on n’est point capable de se jouer longtemps, lorsqu’on a dans l’esprit une passion aussi sérieuse que celle que je sens pour vous."
+    },
+    {
+      "role": 1,
+      "start": 292.54,
+      "end": 302.06,
+      "text": "Il est cruel, belle Julie, que cet amusement dérobe à mon amour un temps qu’il voudroit employer à vous expliquer son ardeur ;"
+    },
+    {
+      "role": 1,
+      "start": 302.06,
+      "end": 318.64,
+      "text": "et, cette nuit, j’ai fait là-dessus quelques vers, que je ne puis m’empêcher de vous réciter, sans que vous me le demandiez, tant la démangeaison de dire ses ouvrages est un vice attaché à la qualité de poëte !"
+    },
+    {
+      "role": 1,
+      "start": 318.64,
+      "end": 324.18,
+      "text": "C’est trop longtemps, Iris, me mettre à la torture ;"
+    },
+    {
+      "role": 1,
+      "start": 324.18,
+      "end": 328.72,
+      "text": "Iris, comme vous le voyez, est mis là pour Julie."
+    },
+    {
+      "role": 1,
+      "start": 328.72,
+      "end": 332.98,
+      "text": "C’est trop longtemps, Iris, me mettre à la torture,"
+    },
+    {
+      "role": 1,
+      "start": 332.98,
+      "end": 336.9,
+      "text": "Et, si je suis vos lois, je les blâme tout bas"
+    },
+    {
+      "role": 1,
+      "start": 336.9,
+      "end": 340.22,
+      "text": "De me forcer à taire un tourment que j’endure,"
+    },
+    {
+      "role": 1,
+      "start": 340.22,
+      "end": 343.7,
+      "text": "Pour déclarer un mal que je ne ressens pas."
+    },
+    {
+      "role": 1,
+      "start": 343.7,
+      "end": 348.12,
+      "text": "Faut-il que vos beaux yeux, à qui je rends les armes,"
+    },
+    {
+      "role": 1,
+      "start": 348.12,
+      "end": 352.69,
+      "text": "Veuillent se divertir de mes tristes soupirs ?"
+    },
+    {
+      "role": 1,
+      "start": 352.69,
+      "end": 356.97,
+      "text": "Et n’est-ce pas assez de souffrir pour vos charmes,"
+    },
+    {
+      "role": 1,
+      "start": 356.97,
+      "end": 360.67,
+      "text": "Sans me faire souffrir encor pour vos plaisirs ?"
+    },
+    {
+      "role": 1,
+      "start": 360.67,
+      "end": 364.51,
+      "text": "C’en est trop à la fois que ce double martyre ;"
+    },
+    {
+      "role": 1,
+      "start": 364.51,
+      "end": 369.02,
+      "text": "Et ce qu’il me faut taire, et ce qu’il me faut dire"
+    },
+    {
+      "role": 1,
+      "start": 369.02,
+      "end": 372.6,
+      "text": "Exerce sur mon cœur pareille cruauté."
+    },
+    {
+      "role": 1,
+      "start": 372.6,
+      "end": 377.44,
+      "text": "L’amour le met en feu, la contrainte le tue ;"
+    },
+    {
+      "role": 1,
+      "start": 377.44,
+      "end": 380.6,
+      "text": "Et, si par la pitié vous n’êtes combattue,"
+    },
+    {
+      "role": 1,
+      "start": 380.6,
+      "end": 384.76,
+      "text": "Je meurs et de la feinte, et de la vérité."
+    },
+    {
+      "role": 2,
+      "start": 384.76,
+      "end": 394.63,
+      "text": "Je vois que vous vous faites là bien plus maltraité que vous n’êtes ; mais c’est une licence que prennent messieurs les poëtes de mentir de gaieté de cœur,"
+    },
+    {
+      "role": 2,
+      "start": 394.63,
+      "end": 402.11,
+      "text": "et de donner à leurs maîtresses des cruautés qu’elles n’ont pas, pour s’accommoder aux pensées qui leur peuvent venir."
+    },
+    {
+      "role": 2,
+      "start": 402.11,
+      "end": 408.26,
+      "text": "Cependant je serai bien aise que vous me donniez ces vers par écrit."
+    },
+    {
+      "role": 1,
+      "start": 408.26,
+      "end": 413.34,
+      "text": "C’est assez de vous les avoir dits, et je dois en demeurer là."
+    },
+    {
+      "role": 1,
+      "start": 413.34,
+      "end": 420.22,
+      "text": "Il est permis d’être parfois assez fou pour faire des vers, mais non pour vouloir qu’ils soient vus."
+    },
+    {
+      "role": 2,
+      "start": 420.22,
+      "end": 424.14,
+      "text": "C’est en vain que vous vous retranchez sur une fausse modestie ;"
+    },
+    {
+      "role": 2,
+      "start": 424.14,
+      "end": 431.72,
+      "text": "on sait dans le monde que vous avez de l’esprit ; et je ne vois pas la raison qui vous oblige à cacher les vôtres."
+    },
+    {
+      "role": 1,
+      "start": 431.72,
+      "end": 437.88,
+      "text": "Mon Dieu ! madame, marchons là-dessus, s’il vous plaît, avec beaucoup de retenue ;"
+    },
+    {
+      "role": 1,
+      "start": 437.88,
+      "end": 442.29,
+      "text": "il est dangereux dans le monde de se mêler d’avoir de l’esprit."
+    },
+    {
+      "role": 1,
+      "start": 442.29,
+      "end": 451.14,
+      "text": "Il y a là dedans un certain ridicule qu’il est facile d’attraper, et nous avons de nos amis qui me font craindre leur exemple."
+    },
+    {
+      "role": 2,
+      "start": 451.14,
+      "end": 458.79,
+      "text": "Mon Dieu ! Cléante, vous avez beau dire, je vois avec tout cela que vous mourez d’envie de me les donner ;"
+    },
+    {
+      "role": 2,
+      "start": 458.79,
+      "end": 463.74,
+      "text": "et je vous embarrasserois si je faisois semblant de ne m’en pas soucier."
+    },
+    {
+      "role": 1,
+      "start": 463.74,
+      "end": 472.45,
+      "text": "Moi, Madame ? vous vous moquez, et je ne suis pas si poëte que vous pourriez bien croire, pour…"
+    },
+    {
+      "role": 1,
+      "start": 472.45,
+      "end": 477.05,
+      "text": "Mais voici votre madame la comtesse d’Escarbagnas."
+    },
+    {
+      "role": 1,
+      "start": 477.05,
+      "end": 485.89,
+      "text": "Je sors par l’autre porte pour ne la point trouver, et vais disposer tout mon monde au divertissement que je vous ai promis."
+    }
+  ]
+}

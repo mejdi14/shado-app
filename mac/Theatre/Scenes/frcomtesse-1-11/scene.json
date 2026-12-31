@@ -1,0 +1,143 @@
+{
+  "id": "frcomtesse-1-11",
+  "title": "Les conquêtes de Paris",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XI",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Julie"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:15:45.72–00:18:28.59",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 162.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 11.98,
+      "text": "En vérité, madame, c’est une chose étrange que les petites villes ! On n’y sait point du tout son monde ; et je viens de faire deux ou trois visites, où ils ont pensé me désespérer par le peu de respect qu’ils rendent à ma qualité."
+    },
+    {
+      "role": 2,
+      "start": 11.98,
+      "end": 16.9,
+      "text": "Où auroient-ils appris à vivre ? Ils n’ont point fait de voyage à Paris."
+    },
+    {
+      "role": 1,
+      "start": 16.9,
+      "end": 26.62,
+      "text": "Ils ne laisseroient pas de l’apprendre, s’ils vouloient écouter les personnes ; mais le mal que j’y trouve, c’est qu’ils veulent en savoir autant que moi, qui ai été deux mois à Paris, et ai vu toute la cour."
+    },
+    {
+      "role": 2,
+      "start": 26.62,
+      "end": 29.15,
+      "text": "Les sottes gens que voilà !"
+    },
+    {
+      "role": 1,
+      "start": 29.15,
+      "end": 34.23,
+      "text": "Ils sont insupportables, avec les impertinentes égalités dont ils traitent les gens."
+    },
+    {
+      "role": 1,
+      "start": 34.23,
+      "end": 46.14,
+      "text": "Car, enfin, il faut qu’il y ait de la subordination dans les choses ; et ce qui me met hors de moi, c’est qu’un gentilhomme de ville de deux jours, ou de deux cents ans, aura l’effronterie de dire qu’il est aussi bien gentilhomme que feu monsieur mon mari,"
+    },
+    {
+      "role": 1,
+      "start": 46.14,
+      "end": 52.51,
+      "text": "qui demeuroit à la campagne, qui avoit meute de chiens courants, et qui prenoit la qualité de comte dans tous les contrats qu’il passoit."
+    },
+    {
+      "role": 2,
+      "start": 52.51,
+      "end": 65.89,
+      "text": "On sait bien mieux vivre à Paris, dans ces hôtels dont la mémoire doit être si chère. Cet hôtel de Mouhy, madame, cet hôtel de Lyon, cet hôtel de Hollande, les agréables demeures que voilà !"
+    },
+    {
+      "role": 1,
+      "start": 65.89,
+      "end": 74.28,
+      "text": "Il est vrai qu’il y a bien de la différence de ces lieux-là à tout ceci. On y voit venir du beau monde, qui ne marchande point à vous rendre tous les respects qu’on sauroit souhaiter."
+    },
+    {
+      "role": 1,
+      "start": 74.28,
+      "end": 82.5,
+      "text": "On ne s’en lève pas, si l’on veut, de dessus son siége ; et, lorsque l’on veut voir la revue, ou le grand ballet de Psyché, on est servie à point nommé."
+    },
+    {
+      "role": 2,
+      "start": 82.5,
+      "end": 89.07,
+      "text": "Je pense, madame, que, durant votre séjour à Paris, vous avez fait bien des conquêtes de qualité."
+    },
+    {
+      "role": 1,
+      "start": 89.07,
+      "end": 101.04,
+      "text": "Vous pouvez bien croire, madame, que tout ce qui s’appelle les galants de la cour n’a pas manqué de venir à ma porte, et de m’en conter ; et je garde dans ma cassette de leurs billets, qui peuvent faire voir quelles propositions j’ai refusées ;"
+    },
+    {
+      "role": 1,
+      "start": 101.04,
+      "end": 106.05,
+      "text": "il n’est pas nécessaire de vous dire leurs noms : on sait ce qu’on veut dire par les galants de la cour."
+    },
+    {
+      "role": 2,
+      "start": 106.05,
+      "end": 117.4,
+      "text": "Je m’étonne, madame, que de tous ces grands noms que je devine, vous ayez pu redescendre à un monsieur Tibaudier, le conseiller, et à un monsieur Harpin, le receveur des tailles."
+    },
+    {
+      "role": 2,
+      "start": 117.4,
+      "end": 128.49,
+      "text": "La chute est grande, je vous l’avoue ; car pour monsieur votre vicomte, quoique vicomte de province, c’est toujours un vicomte, et il peut faire un voyage à Paris, s’il n’en a point fait ;"
+    },
+    {
+      "role": 2,
+      "start": 128.49,
+      "end": 135.14,
+      "text": "mais un conseiller, et un receveur, sont des amants un peu bien minces, pour une grande comtesse comme vous."
+    },
+    {
+      "role": 1,
+      "start": 135.14,
+      "end": 142.96,
+      "text": "Ce sont gens qu’on ménage dans les provinces pour le besoin qu’on en peut avoir ; ils servent au moins à remplir les vides de la galanterie, à faire nombre de soupirants ;"
+    },
+    {
+      "role": 1,
+      "start": 142.96,
+      "end": 151.36,
+      "text": "et il est bon, madame, de ne pas laisser un amant seul maître du terrain, de peur que, faute de rivaux, son amour ne s’endorme sur trop de confiance."
+    },
+    {
+      "role": 2,
+      "start": 151.36,
+      "end": 162.87,
+      "text": "Je vous avoue, madame, qu’il y a merveilleusement à profiter de tout ce que vous dites ; c’est une école que votre conversation, et j’y viens tous les jours attraper quelque chose."
+    }
+  ]
+}

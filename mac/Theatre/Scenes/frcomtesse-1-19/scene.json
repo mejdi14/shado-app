@@ -1,0 +1,163 @@
+{
+  "id": "frcomtesse-1-19",
+  "title": "La leçon de latin",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XIX",
+  "roles": [
+    "Narrator",
+    "Monsieur Bobinet",
+    "La Comtesse",
+    "Monsieur Tibaudier",
+    "Julie",
+    "Le Vicomte",
+    "Le Comte"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Christian",
+    "Ezwa",
+    "Ezwa",
+    "Jc Guan",
+    "Jean Lambert",
+    "Aldor"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:27:08.73–00:27:16.01, 00:27:19.51–00:29:07.79",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 115.56,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.28,
+      "text": "La Comtesse, le Vicomte, Julie, le Comte, monsieur Bobinet, monsieur Tibaudier."
+    },
+    {
+      "role": 1,
+      "start": 7.28,
+      "end": 16.6,
+      "text": "Allons, monsieur le comte, faites voir que vous profitez des bons documents qu’on vous donne. La révérence à toute l’honnête assemblée."
+    },
+    {
+      "role": 0,
+      "start": 16.6,
+      "end": 16.6,
+      "text": "La Comtesse, montrant Julie."
+    },
+    {
+      "role": 2,
+      "start": 16.6,
+      "end": 22.83,
+      "text": "Comte, saluez madame ; faites la révérence à monsieur le vicomte ; saluez monsieur le conseiller."
+    },
+    {
+      "role": 3,
+      "start": 22.83,
+      "end": 30.84,
+      "text": "Je suis ravi, Madame, que vous me concédiez la grace d’embrasser monsieur le comte votre fils. On ne peut pas aimer le tronc, qu’on n’aime aussi les branches."
+    },
+    {
+      "role": 2,
+      "start": 30.84,
+      "end": 35.33,
+      "text": "Mon Dieu ! monsieur Tibaudier, de quelle comparaison vous servez-vous là ?"
+    },
+    {
+      "role": 4,
+      "start": 35.33,
+      "end": 39.85,
+      "text": "En vérité, madame, monsieur le comte a tout à fait bon air."
+    },
+    {
+      "role": 5,
+      "start": 39.85,
+      "end": 44.32,
+      "text": "Voilà un jeune gentilhomme qui vient bien dans le monde."
+    },
+    {
+      "role": 4,
+      "start": 44.32,
+      "end": 47.91,
+      "text": "Qui diroit que madame eût un si grand enfant ?"
+    },
+    {
+      "role": 2,
+      "start": 47.91,
+      "end": 52.89,
+      "text": "Hélas ! quand je le fis, j’étois si jeune, que je me jouois encore avec une poupée."
+    },
+    {
+      "role": 4,
+      "start": 52.89,
+      "end": 56.84,
+      "text": "C’est monsieur votre frère, et non pas monsieur votre fils."
+    },
+    {
+      "role": 2,
+      "start": 56.84,
+      "end": 61.07,
+      "text": "Monsieur Bobinet, ayez bien soin au moins de son éducation."
+    },
+    {
+      "role": 1,
+      "start": 61.07,
+      "end": 76.86,
+      "text": "Madame, je n’oublierai aucune chose pour cultiver cette jeune plante, dont vos bontés m’ont fait l’honneur de me confier la conduite ; et je tâcherai de lui inculquer les semences de la vertu."
+    },
+    {
+      "role": 2,
+      "start": 76.86,
+      "end": 82.28,
+      "text": "Monsieur Bobinet, faites-lui un peu dire quelque petite galanterie de ce que vous lui apprenez."
+    },
+    {
+      "role": 1,
+      "start": 82.28,
+      "end": 87.4,
+      "text": "Allons, monsieur le comte, récitez votre leçon d’hier au matin."
+    },
+    {
+      "role": 6,
+      "start": 87.4,
+      "end": 91.55,
+      "text": "Omne viro soli quod convenit esto virile,"
+    },
+    {
+      "role": 6,
+      "start": 91.55,
+      "end": 91.55,
+      "text": "Omne viri…"
+    },
+    {
+      "role": 2,
+      "start": 91.55,
+      "end": 95.97,
+      "text": "Fi ! monsieur Bobinet ; quelles sottises est-ce que vous lui apprenez là ?"
+    },
+    {
+      "role": 1,
+      "start": 95.97,
+      "end": 100.6,
+      "text": "C’est du latin, Madame, et la première règle de Jean Despautère."
+    },
+    {
+      "role": 2,
+      "start": 100.6,
+      "end": 107.29,
+      "text": "Mon Dieu ! ce Jean Despautère-là est un insolent, et je vous prie de lui enseigner du latin plus honnête que celui-là."
+    },
+    {
+      "role": 1,
+      "start": 107.29,
+      "end": 113.14,
+      "text": "Si vous voulez, madame, qu’il achève, la glose expliquera ce que cela veut dire."
+    },
+    {
+      "role": 2,
+      "start": 113.14,
+      "end": 115.56,
+      "text": "Non, non, cela s’explique assez."
+    }
+  ]
+}

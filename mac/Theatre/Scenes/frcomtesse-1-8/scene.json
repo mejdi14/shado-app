@@ -1,0 +1,91 @@
+{
+  "id": "frcomtesse-1-8",
+  "title": "Une soucoupe",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene VIII",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Andrée",
+    "Criquet"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan",
+    "Karen Savage"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:14:50.99–00:15:13.62",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 22.63,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie ; Andrée, apportant un verre d’eau ; Criquet."
+    },
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, à Andrée."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 6.42,
+      "text": "Allez, impertinente : je bois avec une soucoupe. Je vous dis que vous m’alliez quérir une soucoupe pour boire."
+    },
+    {
+      "role": 2,
+      "start": 6.42,
+      "end": 9.25,
+      "text": "Criquet, qu’est-ce que c’est qu’une soucoupe ?"
+    },
+    {
+      "role": 3,
+      "start": 9.25,
+      "end": 11.07,
+      "text": "Une soucoupe ?"
+    },
+    {
+      "role": 2,
+      "start": 11.07,
+      "end": 12.3,
+      "text": "Oui."
+    },
+    {
+      "role": 3,
+      "start": 12.3,
+      "end": 13.51,
+      "text": "Je ne sais."
+    },
+    {
+      "role": 0,
+      "start": 13.51,
+      "end": 13.51,
+      "text": "La Comtesse, à Andrée."
+    },
+    {
+      "role": 1,
+      "start": 13.51,
+      "end": 15.04,
+      "text": "Vous ne vous grouillez pas ?"
+    },
+    {
+      "role": 2,
+      "start": 15.04,
+      "end": 19.03,
+      "text": "Nous ne savons tous deux, madame, ce que c’est qu’une soucoupe."
+    },
+    {
+      "role": 1,
+      "start": 19.03,
+      "end": 22.63,
+      "text": "Apprenez que c’est une assiette sur laquelle on met le verre."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "frcomtesse-1-20",
+  "title": "L’ouverture",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XX",
+  "roles": [
+    "Narrator",
+    "Criquet",
+    "La Comtesse",
+    "Le Vicomte"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Karen Savage",
+    "Ezwa",
+    "Jean Lambert"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:29:07.79–00:29:46.55",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 38.76,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, le Vicomte, monsieur Tibaudier, le Comte, monsieur Bobinet, Criquet."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 4.1,
+      "text": "Les comédiens envoient dire qu’ils sont tout prêts."
+    },
+    {
+      "role": 2,
+      "start": 4.1,
+      "end": 5.94,
+      "text": "Allons nous placer."
+    },
+    {
+      "role": 0,
+      "start": 5.94,
+      "end": 5.94,
+      "text": "Montrant Julie."
+    },
+    {
+      "role": 2,
+      "start": 5.94,
+      "end": 8.42,
+      "text": "Monsieur Tibaudier, prenez Madame."
+    },
+    {
+      "role": 0,
+      "start": 8.42,
+      "end": 8.42,
+      "text": "Criquet range tous les siéges sur un des côtés du théâtre ; la comtesse, Julie et le vicomte s’asseyent ; monsieur Tibaudier s’assied aux pieds de la comtesse."
+    },
+    {
+      "role": 3,
+      "start": 8.42,
+      "end": 19.83,
+      "text": "Il est nécessaire de dire que cette comédie n’a été faite que pour lier ensemble les différents morceaux de musique et de danse dont on a voulu composer ce divertissement, et que…"
+    },
+    {
+      "role": 2,
+      "start": 19.83,
+      "end": 24.29,
+      "text": "Mon Dieu ! voyons l’affaire. On a assez d’esprit pour comprendre les choses."
+    },
+    {
+      "role": 3,
+      "start": 24.29,
+      "end": 33.22,
+      "text": "Qu’on commence le plus tôt qu’on pourra, et qu’on empêche, s’il se peut, qu’aucun fâcheux ne vienne troubler notre divertissement."
+    },
+    {
+      "role": 0,
+      "start": 33.22,
+      "end": 33.22,
+      "text": "Les violons commencent une ouverture."
+    },
+    {
+      "role": 0,
+      "start": 33.22,
+      "end": 38.76,
+      "text": "Après que les violons ont quelque peu joué et que toute la compagnie est assise."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "frcomtesse-1-4",
+  "title": "Des sièges",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene IV",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Julie"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:12:09.50–00:12:42.55",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 33.05,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 3.44,
+      "text": "Quelle peine il faut prendre pour instruire ces animaux-là !"
+    },
+    {
+      "role": 2,
+      "start": 3.44,
+      "end": 7.46,
+      "text": "Je les trouve bien heureux, madame, d’être sous votre discipline."
+    },
+    {
+      "role": 1,
+      "start": 7.46,
+      "end": 11.82,
+      "text": "C’est une fille de ma mère-nourrice que j’ai mise à la chambre, et elle est toute neuve encore."
+    },
+    {
+      "role": 2,
+      "start": 11.82,
+      "end": 16.79,
+      "text": "Cela est d’une belle âme, madame ; et il est glorieux de faire ainsi des créatures."
+    },
+    {
+      "role": 1,
+      "start": 16.79,
+      "end": 28.72,
+      "text": "Allons, des siéges. Holà ! laquais, laquais, laquais ! En vérité, voilà qui est violent, de ne pouvoir pas avoir un laquais pour donner des siéges ! Filles, laquais, laquais, filles, quelqu’un !"
+    },
+    {
+      "role": 1,
+      "start": 28.72,
+      "end": 33.05,
+      "text": "Je pense que tous mes gens sont morts, et que nous serons contraintes de nous donner des siéges nous-mêmes."
+    }
+  ]
+}

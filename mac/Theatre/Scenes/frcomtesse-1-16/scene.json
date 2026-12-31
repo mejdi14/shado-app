@@ -1,0 +1,267 @@
+{
+  "id": "frcomtesse-1-16",
+  "title": "Deux strophes",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XVI",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Monsieur Tibaudier",
+    "Julie",
+    "Le Vicomte"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Ezwa",
+    "Jc Guan",
+    "Jean Lambert"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:22:39.05–00:22:43.82, 00:22:44.81–00:25:52.00",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 191.96,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 6.37,
+      "text": "Monsieur Tibaudier, Le Vicomte, La Comtesse, Julie, Criquet."
+    },
+    {
+      "role": 1,
+      "start": 6.37,
+      "end": 15.8,
+      "text": "Approchez, Monsieur Tibaudier ; ne craignez point d’entrer. Votre billet a été bien reçu, aussi bien que vos poires ; et voilà madame qui parle pour vous contre votre rival."
+    },
+    {
+      "role": 2,
+      "start": 15.8,
+      "end": 27.55,
+      "text": "Je lui suis bien obligé, madame ; et si elle a jamais quelque procès en notre siége, elle verra que je n’oublierai pas l’honneur qu’elle me fait, de se rendre auprès de vos beautés l’avocat de ma flamme."
+    },
+    {
+      "role": 3,
+      "start": 27.55,
+      "end": 31.96,
+      "text": "Vous n’avez pas besoin d’avocat, monsieur, et votre cause est juste."
+    },
+    {
+      "role": 2,
+      "start": 31.96,
+      "end": 42.74,
+      "text": "Ce néanmoins, madame, bon droit a besoin d’aide : et j’ai sujet d’appréhender de me voir supplanté par un tel rival, et que madame ne soit circonvenue par la qualité de vicomte."
+    },
+    {
+      "role": 4,
+      "start": 42.74,
+      "end": 52.32,
+      "text": "J’espérois quelque chose, Monsieur Tibaudier, avant votre billet ; mais il me fait craindre pour mon amour."
+    },
+    {
+      "role": 2,
+      "start": 52.32,
+      "end": 58.9,
+      "text": "Voici encore, madame, deux petits versets ou couplets que j’ai composés à votre honneur et gloire."
+    },
+    {
+      "role": 4,
+      "start": 58.9,
+      "end": 67.51,
+      "text": "Ah ! je ne pensais pas que monsieur Tibaudier fût poëte ; et voilà pour m’achever, que ces deux petits versets-là !"
+    },
+    {
+      "role": 1,
+      "start": 67.51,
+      "end": 69.24,
+      "text": "Il veut dire deux strophes."
+    },
+    {
+      "role": 0,
+      "start": 69.24,
+      "end": 69.24,
+      "text": "À Criquet."
+    },
+    {
+      "role": 1,
+      "start": 69.24,
+      "end": 72.04,
+      "text": "Laquais, donnez un siége à monsieur Tibaudier."
+    },
+    {
+      "role": 0,
+      "start": 72.04,
+      "end": 72.04,
+      "text": "Bas, à Criquet, qui apporte une chaise."
+    },
+    {
+      "role": 1,
+      "start": 72.04,
+      "end": 77.5,
+      "text": "Un pliant, petit animal. Monsieur Tibaudier, mettez-vous là, et nous lisez vos strophes."
+    },
+    {
+      "role": 2,
+      "start": 77.5,
+      "end": 79.15,
+      "text": "Une personne de qualité"
+    },
+    {
+      "role": 2,
+      "start": 79.15,
+      "end": 80.61,
+      "text": "Ravit mon ame"
+    },
+    {
+      "role": 2,
+      "start": 80.61,
+      "end": 82.07,
+      "text": "Elle a de la beauté,"
+    },
+    {
+      "role": 2,
+      "start": 82.07,
+      "end": 83.4,
+      "text": "J’ai de la flamme ;"
+    },
+    {
+      "role": 2,
+      "start": 83.4,
+      "end": 85.82,
+      "text": "Mais je la blâme d’avoir de la fierté."
+    },
+    {
+      "role": 4,
+      "start": 85.82,
+      "end": 89.04,
+      "text": "Je suis perdu après cela."
+    },
+    {
+      "role": 1,
+      "start": 89.04,
+      "end": 93.45,
+      "text": "Le premier vers est beau. Une personne de qualité."
+    },
+    {
+      "role": 3,
+      "start": 93.45,
+      "end": 100.08,
+      "text": "Je crois qu’il est un peu trop long ; mais on peut prendre une licence pour dire une belle pensée."
+    },
+    {
+      "role": 0,
+      "start": 100.08,
+      "end": 100.08,
+      "text": "La Comtesse, à monsieur Tibaudier."
+    },
+    {
+      "role": 1,
+      "start": 100.08,
+      "end": 101.89,
+      "text": "Voyons l’autre strophe."
+    },
+    {
+      "role": 2,
+      "start": 101.89,
+      "end": 104.94,
+      "text": "Je ne sais pas si vous doutez de mon parfait amour,"
+    },
+    {
+      "role": 2,
+      "start": 104.94,
+      "end": 107.64,
+      "text": "Mais je sais bien que mon cœur, à toute heure,"
+    },
+    {
+      "role": 2,
+      "start": 107.64,
+      "end": 109.37,
+      "text": "Veut quitter sa chagrine demeure,"
+    },
+    {
+      "role": 2,
+      "start": 109.37,
+      "end": 112.77,
+      "text": "Pour aller, par respect, faire au vôtre sa cour."
+    },
+    {
+      "role": 2,
+      "start": 112.77,
+      "end": 116.01,
+      "text": "Après cela pourtant, sûre de ma tendresse,"
+    },
+    {
+      "role": 2,
+      "start": 116.01,
+      "end": 118.49,
+      "text": "Et de ma foi, dont unique est l’espèce,"
+    },
+    {
+      "role": 2,
+      "start": 118.49,
+      "end": 120.39,
+      "text": "Vous devriez à votre tour,"
+    },
+    {
+      "role": 2,
+      "start": 120.39,
+      "end": 122.7,
+      "text": "Vous contentant d’être comtesse,"
+    },
+    {
+      "role": 2,
+      "start": 122.7,
+      "end": 126.3,
+      "text": "Vous dépouiller en ma faveur d’une peau de tigresse,"
+    },
+    {
+      "role": 2,
+      "start": 126.3,
+      "end": 129.34,
+      "text": "Qui couvre vos appas la nuit comme le jour."
+    },
+    {
+      "role": 4,
+      "start": 129.34,
+      "end": 135.01,
+      "text": "Me voilà supplanté, moi, par Monsieur Tibaudier."
+    },
+    {
+      "role": 1,
+      "start": 135.01,
+      "end": 140.22,
+      "text": "Ne pensez pas vous moquer ; pour des vers faits dans la province, ces vers-là sont fort beaux."
+    },
+    {
+      "role": 4,
+      "start": 140.22,
+      "end": 157.95,
+      "text": "Comment, madame, me moquer ? Quoique son rival, je trouve ces vers admirables, et ne les appelle pas seulement deux strophes, comme vous, mais deux épigrammes, aussi bonnes que toutes celles de Martial."
+    },
+    {
+      "role": 1,
+      "start": 157.95,
+      "end": 162.84,
+      "text": "Quoi ! Martial fait-il des vers ? Je pensais qu’il ne fît que des gants."
+    },
+    {
+      "role": 2,
+      "start": 162.84,
+      "end": 167.72,
+      "text": "Ce n’est pas ce Martial-là, madame ; c’est un auteur qui vivoit il y a trente ou quarante ans."
+    },
+    {
+      "role": 4,
+      "start": 167.72,
+      "end": 185.26,
+      "text": "Monsieur Tibaudier a lu les auteurs, comme vous le voyez. Mais allons voir, madame, si ma musique et ma comédie, avec mes entrées de ballet, pourront combattre dans votre esprit les progrès des deux strophes et du billet que nous venons de voir."
+    },
+    {
+      "role": 1,
+      "start": 185.26,
+      "end": 191.96,
+      "text": "Il faut que mon fils le comte soit de la partie ; car il est arrivé ce matin de mon château, avec son précepteur, que je vois là-dedans."
+    }
+  ]
+}

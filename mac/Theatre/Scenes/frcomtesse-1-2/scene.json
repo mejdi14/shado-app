@@ -1,0 +1,119 @@
+{
+  "id": "frcomtesse-1-2",
+  "title": "Toute seule",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene II",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Julie"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:09:51.52–00:11:11.99",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 80.47,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 2.88,
+      "text": "La Comtesse, Julie."
+    },
+    {
+      "role": 0,
+      "start": 2.88,
+      "end": 2.88,
+      "text": "Andrée ; et Criquet, dans le fond du théâtre."
+    },
+    {
+      "role": 1,
+      "start": 2.88,
+      "end": 11.99,
+      "text": "Ah, mon Dieu ! madame, vous voilà toute seule ? Quelle pitié est-ce là ? Toute seule ! Il me semble que mes gens m’avoient dit que le vicomte étoit ici."
+    },
+    {
+      "role": 2,
+      "start": 11.99,
+      "end": 19.08,
+      "text": "Il est vrai qu’il y est venu ; mais c’est assez pour lui de savoir que vous n’y étiez pas pour l’obliger à sortir."
+    },
+    {
+      "role": 1,
+      "start": 19.08,
+      "end": 20.87,
+      "text": "Comment ! il vous a vue ?"
+    },
+    {
+      "role": 2,
+      "start": 20.87,
+      "end": 21.72,
+      "text": "Oui, madame."
+    },
+    {
+      "role": 1,
+      "start": 21.72,
+      "end": 23.32,
+      "text": "Et il ne vous a rien dit ?"
+    },
+    {
+      "role": 2,
+      "start": 23.32,
+      "end": 28.47,
+      "text": "Non, Madame ; et il a voulu témoigner par là qu’il est tout entier à vos charmes."
+    },
+    {
+      "role": 1,
+      "start": 28.47,
+      "end": 35.46,
+      "text": "Vraiment, je le veux quereller de cette action. Quelque amour que l’on ait pour moi, j’aime que ceux qui m’aiment rendent ce qu’ils doivent au sexe ;"
+    },
+    {
+      "role": 1,
+      "start": 35.46,
+      "end": 40.89,
+      "text": "et je ne suis point de l’humeur de ces femmes injustes qui s’applaudissent des incivilités que leurs amants font aux autres belles."
+    },
+    {
+      "role": 2,
+      "start": 40.89,
+      "end": 51.61,
+      "text": "Il ne faut point, madame, que vous soyez surprise de son procédé. L’amour que vous lui donnez éclate dans toutes ses actions, et l’empêche d’avoir des yeux que pour vous."
+    },
+    {
+      "role": 1,
+      "start": 51.61,
+      "end": 59.35,
+      "text": "Je crois être en état de pouvoir faire naître une passion assez forte, et je me trouve pour cela assez de beauté, de jeunesse, et de qualité, Dieu merci ;"
+    },
+    {
+      "role": 1,
+      "start": 59.35,
+      "end": 65.39,
+      "text": "mais cela n’empêche pas qu’avec ce que j’inspire, on ne puisse garder de l’honnêteté et de la complaisance pour les autres."
+    },
+    {
+      "role": 0,
+      "start": 65.39,
+      "end": 65.39,
+      "text": "Apercevant Criquet."
+    },
+    {
+      "role": 1,
+      "start": 65.39,
+      "end": 77.77,
+      "text": "Que faites-vous donc là, laquais ? Est-ce qu’il n’y a pas une antichambre où se tenir, pour venir quand on vous appelle ? Cela est étrange, qu’on ne puisse avoir en province un laquais qui sache son monde ! À qui est-ce donc que je parle ?"
+    },
+    {
+      "role": 1,
+      "start": 77.77,
+      "end": 80.47,
+      "text": "Voulez-vous vous en aller là dehors, petit fripon ?"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "frcomtesse-1-18",
+  "title": "Un homme d’esprit",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XVIII",
+  "roles": [
+    "Narrator",
+    "Le Vicomte"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Jean Lambert"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:26:56.68–00:27:04.15",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 7.47,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, le Vicomte, monsieur Tibaudier."
+    },
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "Le Vicomte, à la comtesse."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 7.47,
+      "text": "Ce monsieur Bobinet, madame, a la mine fort sage ; et je crois qu’il a de l’esprit."
+    }
+  ]
+}

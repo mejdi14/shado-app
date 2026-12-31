@@ -1,0 +1,33 @@
+{
+  "id": "frcomtesse-1-9",
+  "title": "Vive Paris !",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene IX",
+  "roles": [
+    "Narrator",
+    "La Comtesse"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:15:13.62–00:15:17.93",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 4.31,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 4.31,
+      "text": "Vive Paris pour être bien servie ! On vous entend là au moindre coup d’œil."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "frcomtesse-1-14",
+  "title": "Pour boire",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XIV",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Jeannot",
+    "Criquet"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Christian",
+    "Karen Savage"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:19:24.76–00:20:01.65",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 36.89,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, Criquet, Jeannot."
+    },
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, donnant de l’argent à Jeannot."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 2.27,
+      "text": "Tiens, mon enfant, voilà pour boire."
+    },
+    {
+      "role": 2,
+      "start": 2.27,
+      "end": 4.79,
+      "text": "Oh ! non, madame."
+    },
+    {
+      "role": 1,
+      "start": 4.79,
+      "end": 6.68,
+      "text": "Tiens, te dis-je."
+    },
+    {
+      "role": 2,
+      "start": 6.68,
+      "end": 11.15,
+      "text": "Mon maître m’a défendu, madame, de rien prendre de vous."
+    },
+    {
+      "role": 1,
+      "start": 11.15,
+      "end": 12.63,
+      "text": "Cela ne fait rien."
+    },
+    {
+      "role": 2,
+      "start": 12.63,
+      "end": 14.77,
+      "text": "Pardonnez-moi, madame."
+    },
+    {
+      "role": 3,
+      "start": 14.77,
+      "end": 19.23,
+      "text": "Hé ! prenez, Jeannot. Si vous n’en voulez pas, vous me le baillerez."
+    },
+    {
+      "role": 1,
+      "start": 19.23,
+      "end": 22.14,
+      "text": "Dis à ton maître que je le remercie."
+    },
+    {
+      "role": 0,
+      "start": 22.14,
+      "end": 22.14,
+      "text": "Criquet, à Jeannot qui s’en va."
+    },
+    {
+      "role": 3,
+      "start": 22.14,
+      "end": 23.95,
+      "text": "Donne-moi donc cela."
+    },
+    {
+      "role": 2,
+      "start": 23.95,
+      "end": 25.69,
+      "text": "Oui. Quelque sot !"
+    },
+    {
+      "role": 3,
+      "start": 25.69,
+      "end": 27.52,
+      "text": "C’est moi qui te l’ai fait prendre."
+    },
+    {
+      "role": 2,
+      "start": 27.52,
+      "end": 29.78,
+      "text": "Je l’aurois bien pris sans toi."
+    },
+    {
+      "role": 1,
+      "start": 29.78,
+      "end": 36.89,
+      "text": "Ce qui me plaît de ce monsieur Tibaudier, c’est qu’il sait vivre avec les personnes de ma qualité, et qu’il est fort respectueux."
+    }
+  ]
+}

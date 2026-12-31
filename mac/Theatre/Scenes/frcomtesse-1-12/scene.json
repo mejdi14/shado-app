@@ -1,0 +1,53 @@
+{
+  "id": "frcomtesse-1-12",
+  "title": "Une leçon de savoir-vivre",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XII",
+  "roles": [
+    "Narrator",
+    "Criquet",
+    "La Comtesse"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Karen Savage",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:18:31.77–00:18:36.22, 00:18:38.95–00:19:00.95",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 26.45,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.45,
+      "text": "Criquet, La Comtesse, Julie, Andrée."
+    },
+    {
+      "role": 0,
+      "start": 4.45,
+      "end": 4.45,
+      "text": "Criquet, à la comtesse."
+    },
+    {
+      "role": 1,
+      "start": 4.45,
+      "end": 8.66,
+      "text": "Voilà Jeannot, de monsieur le conseiller qui vous demande, madame."
+    },
+    {
+      "role": 2,
+      "start": 8.66,
+      "end": 19.03,
+      "text": "Hé bien ! petit coquin, voilà encore de vos âneries. Un laquais qui sauroit vivre, auroit été parler tout bas à la demoiselle suivante, qui seroit venue dire doucement à l’oreille de sa maîtresse :"
+    },
+    {
+      "role": 2,
+      "start": 19.03,
+      "end": 26.45,
+      "text": "Madame, voilà le laquais de monsieur un tel qui demande à vous dire un mot ; à quoi la maîtresse auroit répondu : Faites-le entrer."
+    }
+  ]
+}

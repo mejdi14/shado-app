@@ -1,0 +1,67 @@
+{
+  "id": "frcomtesse-1-13",
+  "title": "Les poires du conseiller",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XIII",
+  "roles": [
+    "Narrator",
+    "Criquet",
+    "La Comtesse",
+    "Jeannot"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Karen Savage",
+    "Ezwa",
+    "Christian"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:19:00.95–00:19:24.76",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 23.81,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, Andrée, Criquet, Jeannot."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 1.5,
+      "text": "Entrez, Jeannot."
+    },
+    {
+      "role": 2,
+      "start": 1.5,
+      "end": 3.21,
+      "text": "Autre lourderie."
+    },
+    {
+      "role": 0,
+      "start": 3.21,
+      "end": 3.21,
+      "text": "À Jeannot."
+    },
+    {
+      "role": 2,
+      "start": 3.21,
+      "end": 5.99,
+      "text": "Qu’y a-t-il, laquais ? Que portes-tu là ?"
+    },
+    {
+      "role": 3,
+      "start": 5.99,
+      "end": 18.31,
+      "text": "C’est monsieur le conseiller, madame, qui vous souhaite le bonjour, et, auparavant que de venir, vous envoie des poires de son jardin, avec ce petit mot d’écrit."
+    },
+    {
+      "role": 2,
+      "start": 18.31,
+      "end": 23.81,
+      "text": "C’est du bon-chrétien, qui est fort beau. Andrée, faites porter cela à l’office."
+    }
+  ]
+}

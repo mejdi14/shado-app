@@ -1,0 +1,125 @@
+{
+  "id": "frcomtesse-1-22",
+  "title": "Un double mariage",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XXII",
+  "roles": [
+    "Narrator",
+    "Jeannot",
+    "Le Vicomte",
+    "Julie",
+    "La Comtesse",
+    "Monsieur Tibaudier"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Christian",
+    "Jean Lambert",
+    "Jc Guan",
+    "Ezwa",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:34:49.03–00:34:51.35, 00:34:52.36–00:34:54.67, 00:34:57.14–00:34:58.16, 00:35:00.77–00:36:23.50",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 88.38,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 5.65,
+      "text": "La Comtesse, le Vicomte, Julie, monsieur Tibaudier, Jeannot."
+    },
+    {
+      "role": 0,
+      "start": 5.65,
+      "end": 5.65,
+      "text": "Jeannot, au vicomte."
+    },
+    {
+      "role": 1,
+      "start": 5.65,
+      "end": 9.95,
+      "text": "Voilà un billet, monsieur, qu’on nous a dit de vous donner vite."
+    },
+    {
+      "role": 0,
+      "start": 9.95,
+      "end": 12.44,
+      "text": "Le Vicomte, lisant."
+    },
+    {
+      "role": 2,
+      "start": 12.44,
+      "end": 30.81,
+      "text": "« En cas que vous ayez quelque mesure à prendre, je vous envoie promptement un avis. La querelle de vos parents et de ceux de Julie vient d’être accommodée ; et les conditions de cet accord, c’est le mariage de vous et d’elle. Bonsoir. »"
+    },
+    {
+      "role": 0,
+      "start": 30.81,
+      "end": 30.81,
+      "text": "À Julie."
+    },
+    {
+      "role": 2,
+      "start": 30.81,
+      "end": 36.39,
+      "text": "Ma foi, madame, voilà notre comédie achevée aussi."
+    },
+    {
+      "role": 3,
+      "start": 36.39,
+      "end": 43.27,
+      "text": "Ah ! Cléante, quel bonheur ! Notre amour eût-il osé espérer un si heureux succès ?"
+    },
+    {
+      "role": 4,
+      "start": 43.27,
+      "end": 45.94,
+      "text": "Comment donc ? qu’est-ce que cela veut dire ?"
+    },
+    {
+      "role": 2,
+      "start": 45.94,
+      "end": 62.91,
+      "text": "Cela veut dire, madame, que j’épouse Julie ; et, si vous me croyez, pour rendre la comédie complète de tout point, vous épouserez monsieur Tibaudier, et donnerez mademoiselle Andrée à son laquais, dont il fera son valet de chambre."
+    },
+    {
+      "role": 4,
+      "start": 62.91,
+      "end": 66.52,
+      "text": "Quoi ! jouer de la sorte une personne de ma qualité ?"
+    },
+    {
+      "role": 2,
+      "start": 66.52,
+      "end": 73.19,
+      "text": "C’est sans vous offenser, madame ; et les comédies veulent de ces sortes de choses."
+    },
+    {
+      "role": 4,
+      "start": 73.19,
+      "end": 78.07,
+      "text": "Oui, monsieur Tibaudier, je vous épouse pour faire enrager tout le monde."
+    },
+    {
+      "role": 5,
+      "start": 78.07,
+      "end": 80.77,
+      "text": "Ce m’est bien de l’honneur, madame."
+    },
+    {
+      "role": 0,
+      "start": 80.77,
+      "end": 80.77,
+      "text": "Le Vicomte, à la comtesse."
+    },
+    {
+      "role": 2,
+      "start": 80.77,
+      "end": 88.38,
+      "text": "Souffrez, madame, qu’en enrageant, nous puissions voir ici le reste du spectacle."
+    }
+  ]
+}

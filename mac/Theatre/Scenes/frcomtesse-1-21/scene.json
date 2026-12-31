@@ -1,0 +1,261 @@
+{
+  "id": "frcomtesse-1-21",
+  "title": "La jalousie de Monsieur Harpin",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XXI",
+  "roles": [
+    "Narrator",
+    "Monsieur Harpin",
+    "La Comtesse",
+    "Le Vicomte",
+    "Monsieur Tibaudier"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Aldor",
+    "Ezwa",
+    "Jean Lambert",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:29:51.96–00:30:01.86, 00:30:03.72–00:34:42.07",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 288.25,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 9.9,
+      "text": "La Comtesse, le Comte, le Vicomte, Julie, monsieur Harpin, monsieur Tibaudier, aux pieds de la comtesse, monsieur Bobinet."
+    },
+    {
+      "role": 0,
+      "start": 9.9,
+      "end": 9.9,
+      "text": "Criquet."
+    },
+    {
+      "role": 1,
+      "start": 9.9,
+      "end": 15.65,
+      "text": "Parbleu ! la chose est belle, et je me réjouis de voir ce que je vois !"
+    },
+    {
+      "role": 2,
+      "start": 15.65,
+      "end": 23.07,
+      "text": "Holà ! monsieur le receveur, que voulez-vous donc dire avec l’action que vous faites ? Vient-on interrompre comme cela une comédie ?"
+    },
+    {
+      "role": 1,
+      "start": 23.07,
+      "end": 37.02,
+      "text": "Morbleu ! madame, je suis ravi de cette aventure ; et ceci me fait voir ce que je dois croire de vous, et l’assurance qu’il y a au don de votre cœur, et aux serments que vous m’avez faits de sa fidélité."
+    },
+    {
+      "role": 2,
+      "start": 37.02,
+      "end": 42.86,
+      "text": "Mais, vraiment, on ne vient point ainsi se jeter au travers d’une comédie, et troubler un acteur qui parle."
+    },
+    {
+      "role": 1,
+      "start": 42.86,
+      "end": 55.11,
+      "text": "Eh têtebleu ! la véritable comédie qui se fait ici, c’est celle que vous jouez ; et, si je vous trouble, c’est de quoi je me soucie peu."
+    },
+    {
+      "role": 2,
+      "start": 55.11,
+      "end": 58.3,
+      "text": "En vérité, vous ne savez ce que vous dites."
+    },
+    {
+      "role": 1,
+      "start": 58.3,
+      "end": 62.63,
+      "text": "Si fait morbleu ! je le sais bien ; je le sais bien, morbleu ! et…"
+    },
+    {
+      "role": 0,
+      "start": 62.63,
+      "end": 62.63,
+      "text": "Monsieur Bobinet, épouvanté, emporte le comte, et s’enfuit ; il est suivi par Criquet."
+    },
+    {
+      "role": 2,
+      "start": 62.63,
+      "end": 65.73,
+      "text": "Hé ! fi, monsieur ! que cela est vilain, de jurer de la sorte !"
+    },
+    {
+      "role": 1,
+      "start": 65.73,
+      "end": 84.5,
+      "text": "Hé ! ventrebleu ! s’il y a ici quelque chose de vilain, ce ne sont point mes jurements ; ce sont vos actions ; et il vaudroit bien mieux que vous jurassiez, vous, la tête, la mort et le sang, que de faire ce que vous faites avec monsieur le vicomte."
+    },
+    {
+      "role": 3,
+      "start": 84.5,
+      "end": 91.57,
+      "text": "Je ne sais pas, monsieur le receveur, de quoi vous vous plaignez ; et si…"
+    },
+    {
+      "role": 0,
+      "start": 91.57,
+      "end": 91.57,
+      "text": "Monsieur Harpin, au vicomte."
+    },
+    {
+      "role": 1,
+      "start": 91.57,
+      "end": 103.34,
+      "text": "Pour vous, monsieur, je n’ai rien à vous dire : vous faites bien de pousser votre pointe, cela est naturel, je ne le trouve point étrange, et je vous demande pardon si j’interromps votre comédie ;"
+    },
+    {
+      "role": 1,
+      "start": 103.34,
+      "end": 112.12,
+      "text": "mais vous ne devez point trouver étrange aussi que je me plaigne de son procédé ; et nous avons raison tous deux de faire ce que nous faisons."
+    },
+    {
+      "role": 3,
+      "start": 112.12,
+      "end": 121.83,
+      "text": "Je n’ai rien à dire à cela, et ne sais point les sujets de plaintes que vous pouvez avoir contre madame la comtesse d’Escarbagnas."
+    },
+    {
+      "role": 2,
+      "start": 121.83,
+      "end": 127.57,
+      "text": "Quand on a des chagrins jaloux, on n’en use point de la sorte ; et l’on vient doucement se plaindre à la personne que l’on aime."
+    },
+    {
+      "role": 1,
+      "start": 127.57,
+      "end": 131.76,
+      "text": "Moi, me plaindre doucement !"
+    },
+    {
+      "role": 2,
+      "start": 131.76,
+      "end": 136.36,
+      "text": "Oui. L’on ne vient point crier de dessus un théâtre ce qui se doit dire en particulier."
+    },
+    {
+      "role": 1,
+      "start": 136.36,
+      "end": 147.78,
+      "text": "J’y viens moi, morbleu ! tout exprès ; c’est le lieu qu’il me faut ; et je souhaiterois que ce fût un théâtre public, pour vous dire avec plus d’éclat toutes vos vérités."
+    },
+    {
+      "role": 2,
+      "start": 147.78,
+      "end": 156.04,
+      "text": "Faut-il faire un si grand vacarme pour une comédie que monsieur le vicomte me donne ? Vous voyez que Monsieur Tibaudier, qui m’aime, en use plus respectueusement que vous."
+    },
+    {
+      "role": 1,
+      "start": 156.04,
+      "end": 172.23,
+      "text": "Monsieur Tibaudier en use comme il lui plaît ; je ne sais pas de quelle façon monsieur Tibaudier a été avec vous ; mais monsieur Tibaudier n’est pas un exemple pour moi, et je ne suis point d’humeur à payer les violons pour faire danser les autres."
+    },
+    {
+      "role": 2,
+      "start": 172.23,
+      "end": 182.57,
+      "text": "Mais vraiment, monsieur le receveur, vous ne songez pas à ce que vous dites. On ne traite point de la sorte les femmes de qualité ; et ceux qui vous entendent croiroient qu’il y a quelque chose d’étrange entre vous et moi."
+    },
+    {
+      "role": 1,
+      "start": 182.57,
+      "end": 185.71,
+      "text": "Hé ! ventrebleu ! madame, quittons la faribole."
+    },
+    {
+      "role": 2,
+      "start": 185.71,
+      "end": 189.7,
+      "text": "Que voulez-vous donc dire, avec votre Quittons la faribole ?"
+    },
+    {
+      "role": 1,
+      "start": 189.7,
+      "end": 196.52,
+      "text": "Je veux dire que je ne trouve point étrange que vous vous rendiez au mérite de monsieur le vicomte ;"
+    },
+    {
+      "role": 1,
+      "start": 196.52,
+      "end": 212.3,
+      "text": "vous n’êtes pas la première femme qui joue dans le monde de ces sortes de caractères, et qui ait auprès d’elle un monsieur le receveur, dont on lui voit trahir et la passion et la bourse pour le premier venu qui lui donnera dans la vue."
+    },
+    {
+      "role": 1,
+      "start": 212.3,
+      "end": 225.08,
+      "text": "Mais ne trouvez point étrange aussi que je ne sois point la dupe d’une infidélité si ordinaire aux coquettes du temps, et que je vienne vous assurer, devant bonne compagnie, que je romps commerce avec vous,"
+    },
+    {
+      "role": 1,
+      "start": 225.08,
+      "end": 229.19,
+      "text": "et que monsieur le receveur ne sera plus pour vous monsieur le donneur."
+    },
+    {
+      "role": 2,
+      "start": 229.19,
+      "end": 241.7,
+      "text": "Cela est merveilleux, comme les amants emportés deviennent à la mode ! On ne voit autre chose de tous côtés. Là, là, monsieur le receveur, quittez votre colère, et venez prendre place pour voir la comédie."
+    },
+    {
+      "role": 1,
+      "start": 241.7,
+      "end": 246.56,
+      "text": "Moi, morbleu ! prendre place ?"
+    },
+    {
+      "role": 0,
+      "start": 246.56,
+      "end": 246.56,
+      "text": "Montrant monsieur Tibaudier."
+    },
+    {
+      "role": 1,
+      "start": 246.56,
+      "end": 263.27,
+      "text": "Cherchez vos benêts à vos pieds. Je vous laisse, madame la comtesse, à monsieur le vicomte ; et ce sera à lui que j’envoierai tantôt vos lettres. Voilà ma scène faite, voilà mon rôle joué. Serviteur à la compagnie."
+    },
+    {
+      "role": 4,
+      "start": 263.27,
+      "end": 270.27,
+      "text": "Monsieur le receveur, nous nous verrons autre part qu’ici ; et je vous ferai voir que je suis au poil et à la plume."
+    },
+    {
+      "role": 0,
+      "start": 270.27,
+      "end": 270.27,
+      "text": "Monsieur Harpin, en sortant."
+    },
+    {
+      "role": 1,
+      "start": 270.27,
+      "end": 272.89,
+      "text": "Tu as raison, Monsieur Tibaudier."
+    },
+    {
+      "role": 2,
+      "start": 272.89,
+      "end": 276.62,
+      "text": "Pour moi, je suis confuse de cette insolence."
+    },
+    {
+      "role": 3,
+      "start": 276.62,
+      "end": 288.25,
+      "text": "Les jaloux, madame, sont comme ceux qui perdent leur procès, ils ont permission de tout dire. Prêtons silence à la comédie."
+    }
+  ]
+}

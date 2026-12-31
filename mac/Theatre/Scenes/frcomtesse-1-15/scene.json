@@ -1,0 +1,157 @@
+{
+  "id": "frcomtesse-1-15",
+  "title": "Le billet de Monsieur Tibaudier",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XV",
+  "roles": [
+    "Narrator",
+    "Le Vicomte",
+    "La Comtesse",
+    "Julie"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Jean Lambert",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:20:06.51–00:20:10.75, 00:20:12.89–00:22:33.63",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 144.98,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 4.24,
+      "text": "Le Vicomte, La Comtesse, Julie, Criquet."
+    },
+    {
+      "role": 1,
+      "start": 4.24,
+      "end": 13.25,
+      "text": "Madame, je viens vous avertir que la comédie sera bientôt prête, et que, dans un quart d’heure, nous pouvons passer dans la salle."
+    },
+    {
+      "role": 2,
+      "start": 13.25,
+      "end": 15.26,
+      "text": "Je ne veux point de cohue, au moins."
+    },
+    {
+      "role": 0,
+      "start": 15.26,
+      "end": 15.26,
+      "text": "À Criquet."
+    },
+    {
+      "role": 2,
+      "start": 15.26,
+      "end": 17.93,
+      "text": "Que l’on dise à mon suisse qu’il ne laisse entrer personne."
+    },
+    {
+      "role": 1,
+      "start": 17.93,
+      "end": 34.66,
+      "text": "En ce cas, madame, je vous déclare que je renonce à la comédie ; et je n’y saurois prendre de plaisir, lorsque la compagnie n’est pas nombreuse. Croyez-moi, si vous voulez vous bien divertir, qu’on dise à vos gens de laisser entrer toute la ville."
+    },
+    {
+      "role": 2,
+      "start": 34.66,
+      "end": 36.43,
+      "text": "Laquais, un siége."
+    },
+    {
+      "role": 0,
+      "start": 36.43,
+      "end": 36.43,
+      "text": "Au vicomte, après qu’il s’est assis."
+    },
+    {
+      "role": 2,
+      "start": 36.43,
+      "end": 47.82,
+      "text": "Vous voilà venu à propos pour recevoir un petit sacrifice que je veux bien vous faire. Tenez, c’est un billet de monsieur Tibaudier qui m’envoie des poires. Je vous donne la liberté de le lire tout haut ; je ne l’ai point encore vu."
+    },
+    {
+      "role": 0,
+      "start": 47.82,
+      "end": 47.82,
+      "text": "Le Vicomte, après avoir lu tout bas le billet."
+    },
+    {
+      "role": 1,
+      "start": 47.82,
+      "end": 54.09,
+      "text": "Voici un billet du beau style, madame, et qui mérite d’être bien écouté."
+    },
+    {
+      "role": 0,
+      "start": 54.09,
+      "end": 57.48,
+      "text": "Il lit."
+    },
+    {
+      "role": 1,
+      "start": 57.48,
+      "end": 69.62,
+      "text": "« Madame, je n’aurois pas pu vous faire le présent que je vous envoie, si je ne recueillois pas plus de fruit de mon jardin que j’en recueille de mon amour. »"
+    },
+    {
+      "role": 2,
+      "start": 69.62,
+      "end": 72.94,
+      "text": "Cela vous marque clairement qu’il ne se passe rien entre nous."
+    },
+    {
+      "role": 0,
+      "start": 72.94,
+      "end": 75.36,
+      "text": "Le Vicomte continue."
+    },
+    {
+      "role": 1,
+      "start": 75.36,
+      "end": 88.11,
+      "text": "« Les poires ne sont pas encore bien mûres ; mais elles en cadrent mieux avec la dureté de votre ame, qui, par ses continuels dédains, ne me promet pas poires molles."
+    },
+    {
+      "role": 1,
+      "start": 88.11,
+      "end": 106.38,
+      "text": "Trouvez bon, madame, que sans m’engager dans une énumération de vos perfections et charmes, qui me jetteroit dans un progrès à l’infini, je conclue ce mot, en vous faisant considérer que je suis d’un aussi franc chrétien que les poires que je vous envoie,"
+    },
+    {
+      "role": 1,
+      "start": 106.38,
+      "end": 123.21,
+      "text": "puisque je rends le bien pour le mal ; c’est-à-dire, madame, pour m’expliquer plus intelligiblement, puisque je vous présente des poires de bon-chrétien pour des poires d’angoisse, que vos cruautés me font avaler tous les jours."
+    },
+    {
+      "role": 1,
+      "start": 123.21,
+      "end": 126.95,
+      "text": "Tibaudier, votre esclave indigne. »"
+    },
+    {
+      "role": 1,
+      "start": 126.95,
+      "end": 130.99,
+      "text": "Voilà, madame, un billet à garder."
+    },
+    {
+      "role": 2,
+      "start": 130.99,
+      "end": 137.17,
+      "text": "Il y a peut-être quelque mot qui n’est pas de l’Académie mais j’y remarque un certain respect qui me plaît beaucoup."
+    },
+    {
+      "role": 3,
+      "start": 137.17,
+      "end": 144.98,
+      "text": "Vous avez raison, madame ; et, monsieur le vicomte dût-il s’en offenser, j’aimerois un homme qui m’écriroit comme cela."
+    }
+  ]
+}

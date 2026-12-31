@@ -1,0 +1,89 @@
+{
+  "id": "frcomtesse-1-10",
+  "title": "Le verre cassé",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene X",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Andrée"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:15:17.93–00:15:45.72",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 27.79,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie ; Andrée, apportant un verre d’eau avec une assiette dessus ; Criquet."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 5.49,
+      "text": "Hé bien ! vous ai-je dit comme cela, tête de bœuf ? C’est dessous qu’il faut mettre l’assiette."
+    },
+    {
+      "role": 2,
+      "start": 5.49,
+      "end": 7.58,
+      "text": "Cela est bien aisé."
+    },
+    {
+      "role": 0,
+      "start": 7.58,
+      "end": 9.69,
+      "text": "Andrée casse le verre"
+    },
+    {
+      "role": 0,
+      "start": 9.69,
+      "end": 9.69,
+      "text": "en le posant sur l’assiette."
+    },
+    {
+      "role": 1,
+      "start": 9.69,
+      "end": 14.3,
+      "text": "Hé bien ! ne voilà pas l’étourdie ? En vérité, vous me paierez mon verre."
+    },
+    {
+      "role": 2,
+      "start": 14.3,
+      "end": 17.2,
+      "text": "Hé bien ! oui, madame, je le paierai."
+    },
+    {
+      "role": 1,
+      "start": 17.2,
+      "end": 21.27,
+      "text": "Mais voyez cette maladroite, cette bouvière, cette butorde, cette…"
+    },
+    {
+      "role": 0,
+      "start": 21.27,
+      "end": 21.27,
+      "text": "Andrée, s’en allant."
+    },
+    {
+      "role": 2,
+      "start": 21.27,
+      "end": 25.01,
+      "text": "Dame ! madame, si je le paie, je ne veux point être querellée."
+    },
+    {
+      "role": 1,
+      "start": 25.01,
+      "end": 27.79,
+      "text": "Ôtez-vous de devant mes yeux."
+    }
+  ]
+}

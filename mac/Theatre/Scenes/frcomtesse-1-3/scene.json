@@ -1,0 +1,125 @@
+{
+  "id": "frcomtesse-1-3",
+  "title": "La garde-robe",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene III",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Andrée"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:11:11.99–00:12:09.50",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 57.51,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, Andrée."
+    },
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, à Andrée."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 2.01,
+      "text": "Fille, approchez."
+    },
+    {
+      "role": 2,
+      "start": 2.01,
+      "end": 4.17,
+      "text": "Que vous plaît-il, Madame ?"
+    },
+    {
+      "role": 1,
+      "start": 4.17,
+      "end": 10.58,
+      "text": "Ôtez-moi mes coiffes. Doucement donc, maladroite : comme vous me saboulez la tête avec vos mains pesantes !"
+    },
+    {
+      "role": 2,
+      "start": 10.58,
+      "end": 13.94,
+      "text": "Je fais, madame, le plus doucement que je puis."
+    },
+    {
+      "role": 1,
+      "start": 13.94,
+      "end": 24.34,
+      "text": "Oui, mais le plus doucement que vous pouvez est fort rudement pour ma tête, et vous me l’avez déboîtée. Tenez encore ce manchon ; ne laissez point traîner tout cela, et portez-le dans ma garde-robe."
+    },
+    {
+      "role": 1,
+      "start": 24.34,
+      "end": 28.79,
+      "text": "Eh bien ! où va-t-elle ? où va-t-elle ? Que veut-elle faire, cet oison bridé ?"
+    },
+    {
+      "role": 2,
+      "start": 28.79,
+      "end": 33.56,
+      "text": "Je veux, madame, comme vous m’avez dit, porter cela aux garde-robes."
+    },
+    {
+      "role": 1,
+      "start": 33.56,
+      "end": 36.63,
+      "text": "Ah ! mon Dieu, l’impertinente !"
+    },
+    {
+      "role": 0,
+      "start": 36.63,
+      "end": 36.63,
+      "text": "À Julie."
+    },
+    {
+      "role": 1,
+      "start": 36.63,
+      "end": 38.08,
+      "text": "Je vous demande pardon, madame."
+    },
+    {
+      "role": 0,
+      "start": 38.08,
+      "end": 38.08,
+      "text": "À Andrée."
+    },
+    {
+      "role": 1,
+      "start": 38.08,
+      "end": 42.66,
+      "text": "Je vous ai dit ma garde-robe, grosse bête, c’est-à-dire où sont mes habits."
+    },
+    {
+      "role": 2,
+      "start": 42.66,
+      "end": 47.21,
+      "text": "Est-ce, madame, qu’à la cour une armoire s’appelle une garde-robe ?"
+    },
+    {
+      "role": 1,
+      "start": 47.21,
+      "end": 50.73,
+      "text": "Oui, butorde ; on appelle ainsi le lieu où l’on met les habits."
+    },
+    {
+      "role": 2,
+      "start": 50.73,
+      "end": 57.51,
+      "text": "Je m’en ressouviendrai, madame, aussi bien que de votre grenier qu’il faut appeler garde-meuble."
+    }
+  ]
+}

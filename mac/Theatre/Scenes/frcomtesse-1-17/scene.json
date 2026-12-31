@@ -1,0 +1,101 @@
+{
+  "id": "frcomtesse-1-17",
+  "title": "Le précepteur",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene XVII",
+  "roles": [
+    "Narrator",
+    "La Comtesse",
+    "Monsieur Bobinet"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Ezwa",
+    "Christian"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:25:56.85–00:26:02.60, 00:26:03.57–00:26:56.68",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 58.86,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 7.28,
+      "text": "Monsieur Bobinet, monsieur Tibaudier, La Comtesse, le Vicomte, Julie, Criquet."
+    },
+    {
+      "role": 1,
+      "start": 7.28,
+      "end": 11.7,
+      "text": "Holà ! Monsieur Bobinet, monsieur Bobinet, approchez-vous du monde."
+    },
+    {
+      "role": 2,
+      "start": 11.7,
+      "end": 23.08,
+      "text": "Je donne le bon vespre à toute l’honorable compagnie. Que désire Madame la comtesse d’Escarbagnas de son très humble serviteur Bobinet ?"
+    },
+    {
+      "role": 1,
+      "start": 23.08,
+      "end": 27.36,
+      "text": "À quelle heure, monsieur Bobinet, êtes-vous parti d’Escarbagnas, avec mon fils le comte ?"
+    },
+    {
+      "role": 2,
+      "start": 27.36,
+      "end": 32.56,
+      "text": "À huit heures trois quarts, madame, comme votre commandement me l’avoit ordonné."
+    },
+    {
+      "role": 1,
+      "start": 32.56,
+      "end": 35.8,
+      "text": "Comment se portent mes deux autres fils, le marquis et le commandeur ?"
+    },
+    {
+      "role": 2,
+      "start": 35.8,
+      "end": 39.63,
+      "text": "Ils sont, Dieu grace, madame, en parfaite santé."
+    },
+    {
+      "role": 1,
+      "start": 39.63,
+      "end": 41.02,
+      "text": "Où est le comte ?"
+    },
+    {
+      "role": 2,
+      "start": 41.02,
+      "end": 45.27,
+      "text": "Dans votre belle chambre à alcôve, madame."
+    },
+    {
+      "role": 1,
+      "start": 45.27,
+      "end": 47.2,
+      "text": "Que fait-il, monsieur Bobinet ?"
+    },
+    {
+      "role": 2,
+      "start": 47.2,
+      "end": 53.3,
+      "text": "Il compose un thème, madame, que je viens de lui dicter, sur une épître de Cicéron."
+    },
+    {
+      "role": 1,
+      "start": 53.3,
+      "end": 55.21,
+      "text": "Faites-le venir, monsieur Bobinet."
+    },
+    {
+      "role": 2,
+      "start": 55.21,
+      "end": 58.86,
+      "text": "Soit fait, madame, ainsi que vous le commandez."
+    }
+  ]
+}

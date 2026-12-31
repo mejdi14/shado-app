@@ -1,0 +1,163 @@
+{
+  "id": "frcomtesse-1-6",
+  "title": "Les bougies de suif",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene VI",
+  "roles": [
+    "Narrator",
+    "Criquet",
+    "La Comtesse",
+    "Andrée"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Karen Savage",
+    "Ezwa",
+    "Jc Guan"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:13:10.19–00:14:21.06",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 70.87,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, Andrée, Criquet."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 1.1,
+      "text": "Plaît-il ?"
+    },
+    {
+      "role": 2,
+      "start": 1.1,
+      "end": 3.03,
+      "text": "Où étiez-vous donc, petit coquin ?"
+    },
+    {
+      "role": 1,
+      "start": 3.03,
+      "end": 4.31,
+      "text": "Dans la rue, madame."
+    },
+    {
+      "role": 2,
+      "start": 4.31,
+      "end": 5.62,
+      "text": "Et pourquoi dans la rue ?"
+    },
+    {
+      "role": 1,
+      "start": 5.62,
+      "end": 7.97,
+      "text": "Vous m’avez dit d’aller là-dehors."
+    },
+    {
+      "role": 2,
+      "start": 7.97,
+      "end": 22.17,
+      "text": "Vous êtes un petit impertinent, mon ami ; et vous devez savoir que là dehors, en termes de personnes de qualité, veut dire l’antichambre. Andrée, ayez soin tantôt de faire donner le fouet à ce petit fripon-là, par mon écuyer ; c’est un petit incorrigible."
+    },
+    {
+      "role": 3,
+      "start": 22.17,
+      "end": 27.43,
+      "text": "Qu’est-ce que c’est, madame, que votre écuyer ? Est-ce maître Charles que vous appelez comme cela ?"
+    },
+    {
+      "role": 2,
+      "start": 27.43,
+      "end": 32.84,
+      "text": "Taisez-vous, sotte que vous êtes : vous ne sauriez ouvrir la bouche que vous ne disiez une impertinence."
+    },
+    {
+      "role": 0,
+      "start": 32.84,
+      "end": 32.84,
+      "text": "À Criquet."
+    },
+    {
+      "role": 2,
+      "start": 32.84,
+      "end": 34.03,
+      "text": "Des siéges."
+    },
+    {
+      "role": 0,
+      "start": 34.03,
+      "end": 34.03,
+      "text": "À Andrée."
+    },
+    {
+      "role": 2,
+      "start": 34.03,
+      "end": 41.65,
+      "text": "Et vous, allumez deux bougies dans mes flambeaux d’argent : il se fait déjà tard. Qu’est-ce que c’est donc que vous me regardez toute effarée ?"
+    },
+    {
+      "role": 3,
+      "start": 41.65,
+      "end": 43.35,
+      "text": "Madame."
+    },
+    {
+      "role": 2,
+      "start": 43.35,
+      "end": 46.0,
+      "text": "Eh bien ! madame. Qu’y a-t-il ?"
+    },
+    {
+      "role": 3,
+      "start": 46.0,
+      "end": 48.55,
+      "text": "C’est que…"
+    },
+    {
+      "role": 2,
+      "start": 48.55,
+      "end": 49.51,
+      "text": "Quoi ?"
+    },
+    {
+      "role": 3,
+      "start": 49.51,
+      "end": 52.33,
+      "text": "C’est que je n’ai point de bougie."
+    },
+    {
+      "role": 2,
+      "start": 52.33,
+      "end": 54.34,
+      "text": "Comment, vous n’en avez point ?"
+    },
+    {
+      "role": 3,
+      "start": 54.34,
+      "end": 57.93,
+      "text": "Non, Madame, si ce n’est des bougies de suif."
+    },
+    {
+      "role": 2,
+      "start": 57.93,
+      "end": 62.95,
+      "text": "La bouvière ! Et où est donc la cire que je fis acheter ces jours passés ?"
+    },
+    {
+      "role": 3,
+      "start": 62.95,
+      "end": 65.75,
+      "text": "Je n’en ai point vu depuis que je suis céans."
+    },
+    {
+      "role": 2,
+      "start": 65.75,
+      "end": 70.87,
+      "text": "Ôtez-vous de là, insolente ; je vous renvoierai chez vos parents. Apportez-moi un verre d’eau."
+    }
+  ]
+}

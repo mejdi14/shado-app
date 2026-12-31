@@ -1,0 +1,71 @@
+{
+  "id": "frcomtesse-1-5",
+  "title": "Le nom du laquais",
+  "play": "La Comtesse d’Escarbagnas",
+  "author": "Molière",
+  "act": "Act I, Scene V",
+  "roles": [
+    "Narrator",
+    "Andrée",
+    "La Comtesse"
+  ],
+  "readers": [
+    "Jc Guan",
+    "Jc Guan",
+    "Ezwa"
+  ],
+  "sourceURL": "https://archive.org/download/comtesse_escarbagnas_0809_librivox/comtesse_escarbagnas_moliere.mp3",
+  "sourceRange": "00:12:42.55–00:13:10.19",
+  "textURL": "https://fr.wikisource.org/wiki/La_Comtesse_d%E2%80%99Escarbagnas",
+  "duration": 27.64,
+  "lines": [
+    {
+      "role": 0,
+      "start": 0.0,
+      "end": 0.0,
+      "text": "La Comtesse, Julie, Andrée."
+    },
+    {
+      "role": 1,
+      "start": 0.0,
+      "end": 1.83,
+      "text": "Que voulez-vous, madame ?"
+    },
+    {
+      "role": 2,
+      "start": 1.83,
+      "end": 4.48,
+      "text": "Il se faut bien égosiller avec vous autres !"
+    },
+    {
+      "role": 1,
+      "start": 4.48,
+      "end": 11.23,
+      "text": "J’enfermois votre manchon et vos coiffes dans votre armoir… dis-je, dans votre garde-robe."
+    },
+    {
+      "role": 2,
+      "start": 11.23,
+      "end": 13.78,
+      "text": "Appelez-moi ce petit fripon de laquais."
+    },
+    {
+      "role": 1,
+      "start": 13.78,
+      "end": 15.84,
+      "text": "Holà ! Criquet !"
+    },
+    {
+      "role": 2,
+      "start": 15.84,
+      "end": 19.4,
+      "text": "Laissez là votre Criquet ; bouvière, et appelez, laquais."
+    },
+    {
+      "role": 1,
+      "start": 19.4,
+      "end": 27.64,
+      "text": "Laquais donc, et non pas Criquet, venez parler à madame. Je pense qu’il est sourd. Criq… Laquais, laquais !"
+    }
+  ]
+}
