@@ -29,13 +29,21 @@ Choose **Try the guided sample** to practise with a built-in Mac voice. Listen t
 
 On Mac and in the browser, open **Take history** from the practice card to replay recordings for the session and review their saved feedback. Each take shows its date, recording speed and original phrase text and timing. Compare attempts from the same phrase version and speed. Older feedback still linked to a phrase appears as a **Legacy take**. Audio files without a saved phrase link remain on disk. Mobile shows the latest feedback for the current phrase version.
 
-On Mac, Shadow Studio reopens the last session at its selected phrase and remembers the selected phrase for each session. From Home, Voice Training or Theatre, choose **Continue** in the sidebar to return to the displayed session and phrase. If the saved phrase changed and can no longer be matched, the session opens at phrase one. **Re-split phrases** also starts the session at phrase one.
+On Mac, Shadow Studio reopens the last session at its selected phrase and remembers the selected phrase for each session. From Home, Voice Training, Breathing or Theatre, choose **Continue** in the sidebar to return to the displayed session and phrase. If the saved phrase changed and can no longer be matched, the session opens at phrase one. **Re-split phrases** also starts the session at phrase one.
 
 In the browser, Shadow Studio reopens the last session and remembers the selected phrase for each lesson in that browser. Use **Continue** in Your library to return to the displayed lesson and phrase. If a saved phrase cannot be matched, the session starts at phrase one. Re-splitting also starts at phrase one. If the last session has been deleted, choose a different session from Your library.
 
 On Mac and mobile Home and in the browser library, search session titles and filter by language or phrase progress. Sort by newest added, recently practised, title, or the share of phrases practised. **Recently practised** uses the date of the latest linked take and puts sessions with no dated take last. **Reset** clears your search and filters and restores newest-first sorting.
 
 On Mac Home and in the browser library, **Practice progress** shows how many current phrases have a successful take and lists up to five recently practised sessions. Recorded practice time adds the audio duration of saved takes with duration metadata, including repeat takes and takes for earlier phrase versions. It covers takes saved with this version, and the summary shows how many linked takes have a duration. Older linked takes can still contribute to recency if they have a date. Unlinked older recordings and Voice Training drills are outside the summary.
+
+## Breathing (Mac app)
+
+Choose **Breathing** in the sidebar. In **breathwork**, click a dot or chevron, press **←** or **→**, drag the illustration, or swipe horizontally with two fingers over it. The five guides are resonance breathing, box breathing, physiological sigh, alternate nostril and belly breathing. Choose **meditation** for a timer without a set breathing rhythm.
+
+Open **ⓘ** for instructions. Before starting, use the sliders button to change the timing, rounds or starting side where available. You can skip both holds in box breathing. The speaker toggles optional sound cues, initially off. Timing, technique settings and sound preferences stay on this Mac. Breathing uses no microphone and saves no session history.
+
+Press **Space** to start, pause or resume. A three-second countdown precedes the displayed duration. Opening instructions or switching apps pauses the timer. Press **Esc** or click stop to end a session. Leaving the tab ends it too. At completion, choose **replay** or click the checkmark to return. Reduce Motion keeps the illustration still while the written cues continue.
 
 ## Theatre (Mac app)
 

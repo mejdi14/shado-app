@@ -307,6 +307,11 @@ struct StudioHost: View {
                     case .practice: StudioView()
                     case .library: ScrollView { LibraryView() }
                     case .training: VoiceTrainingView()
+                    case .breathing:
+                        BreathingView()
+                            .disabled(store.locked || training.locked || training.saving
+                                      || store.showImport || store.showEdit || store.showDelete || store.showResplit
+                                      || store.showUndoPhraseEdit || store.showRestorePhraseSplit)
                     case .theatre: TheatreView().disabled(store.locked || store.showImport || store.showEdit)
                     }
                 }

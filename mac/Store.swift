@@ -44,7 +44,7 @@ enum PracticeDefaults {
 
 @MainActor final class Store: NSObject, ObservableObject, AVAudioPlayerDelegate, AVAudioRecorderDelegate {
     let api: API
-    enum Page { case practice, library, training, theatre }
+    enum Page { case practice, library, training, breathing, theatre }
     @Published var page = Page.practice
     @Published var library: [LibraryItem] = []
     @Published var lesson: Lesson?

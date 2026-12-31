@@ -203,6 +203,11 @@ struct Sidebar: View {
                 nav("Practice", "waveform", active: s.page == .practice) { s.page = .practice }
             }
             nav("Voice Training", "waveform.path", active: s.page == .training) { s.stopPlayback(); s.page = .training }
+            nav("Breathing", "lungs", active: s.page == .breathing) {
+                s.stopPlayback()
+                training.stopPlayback()
+                s.page = .breathing
+            }
             nav("Theatre", "theatermasks", active: s.page == .theatre) {
                 s.stopPlayback()
                 training.stopPlayback()
