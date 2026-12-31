@@ -16,7 +16,7 @@ struct TheatreStageBlocking {
         excerpt = scene.id == playID
         cue = scene.roles[scene.lines[index].role]
         if let recording = scene.recording,
-           let narrator = recording.roles.firstIndex(of: "Narrator"),
+           let narrator = recording.roles.firstIndex(where: TheatreCast.isNarrator),
            recording.readers.indices.contains(narrator) {
             narratorReader = recording.readers[narrator].trimmingCharacters(in: .whitespacesAndNewlines)
         } else {
@@ -26,8 +26,16 @@ struct TheatreStageBlocking {
         if let merchant {
             company = merchant.players
         } else if excerpt {
-            // The café and every recorded excerpt are two-person conversations.
+            // Keep the entire excerpt cast on stage together.
             company = scene.roles
+        } else if scene.language == .french {
+            // French scripts have no hand-authored entrances. Give the first
+            // eight characters stable places and let other speakers use the wing.
+            var seen = Set<String>()
+            let actors = scene.roles.flatMap(TheatreCast.namedSpeakers).filter {
+                !TheatreCast.isNarrator($0) && !["Tous", "Toutes"].contains($0) && seen.insert($0).inserted
+            }
+            company = Array(actors.prefix(8))
         } else {
             company = TheatreStageMarks(sceneID: scene.id, index: index).roles
         }
@@ -61,7 +69,7 @@ struct TheatreStageBlocking {
         case ("cyrano-2-9", "All"), ("cyrano-4-2", "All"), ("cyrano-4-6", "All"),
              (_, "Cadets"), (_, "Several Gascons"):
             group = cast.filter { $0.hasSuffix("Cadet") }
-        case (_, "All"), (_, "Cries from All"):
+        case (_, "All"), (_, "Cries from All"), (_, "Tous"), (_, "Toutes"):
             group = cast
         case (_, "All the Women"):
             group = cast.filter { $0.hasSuffix("Actress") }

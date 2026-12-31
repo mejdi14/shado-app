@@ -53,9 +53,11 @@ struct TheatrePlayPage: View {
                     TheatreCover(play: play.excerpt).frame(width: 192)
                     VStack(alignment: .leading, spacing: 5) {
                         Text(play.title).font(.system(size: 28, weight: .semibold)).accessibilityAddTraits(.isHeader)
-                        if let author = play.excerpt.scene?.author { Text(author).foregroundStyle(.secondary) }
+                        if let author = play.excerpt.author { Text(author).foregroundStyle(.secondary) }
                         if play.available {
-                            Text("\(play.acts.count) acts · \(play.scenes.count) scenes · \(play.acts.reduce(0) { $0 + $1.cueCount }) cues")
+                            let acts = play.acts.count == 1 ? "1 act" : "\(play.acts.count) acts"
+                            let scenes = play.scenes.count == 1 ? "1 scene" : "\(play.scenes.count) scenes"
+                            Text("\(acts) · \(scenes) · \(play.acts.reduce(0) { $0 + $1.cueCount }) cues")
                                 .monospacedDigit().foregroundStyle(.secondary)
                         }
                     }

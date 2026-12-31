@@ -508,7 +508,10 @@ struct TheatreRolePicker: View {
     }
 
     var body: some View {
-        let matches = parts.filter { search.isEmpty || $0.localizedCaseInsensitiveContains(search) }
+        let query = search.replacingOccurrences(of: "’", with: "'")
+        let matches = parts.filter {
+            query.isEmpty || $0.replacingOccurrences(of: "’", with: "'").localizedStandardContains(query)
+        }
         VStack(alignment: .leading, spacing: 10) {
             Text("Choose roles").font(.system(size: 20, weight: .semibold)).accessibilityAddTraits(.isHeader)
             if onStage {
@@ -609,9 +612,10 @@ private struct TheatreCredits: View {
                     if scene.isCafe {
                         Text("Synthetic voices · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
                     } else {
-                        Text("LibriVox recording · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
-                        Text(verbatim: recording.sourceRange)
-                        Text(verbatim: recording.sourceURL).foregroundStyle(.secondary)
+                        let label = scene.language == .french ? "Recording" : "LibriVox recording"
+                        Text("\(label) · \(TheatreScene.time(recording.duration))").fontWeight(.semibold)
+                        if !recording.sourceRange.isEmpty { Text(verbatim: recording.sourceRange) }
+                        if !recording.sourceURL.isEmpty { Text(verbatim: recording.sourceURL).foregroundStyle(.secondary) }
                         let skipped = recording.lines.filter { !$0.spoken }.count
                         if skipped > 0 {
                             Text(skipped == 1 ? "One cue is unspoken." : "\(skipped) cues are unspoken.")

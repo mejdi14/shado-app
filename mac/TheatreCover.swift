@@ -47,7 +47,7 @@ struct TheatreCover: View {
         // Shared lines already count for each performer. Don't also draw the
         // group label, which can resolve to the same image as its first member.
         let ranked = cast.parts.filter { part in
-            !["Narrator", "All", "Chorus", "Cadets"].contains(part) &&
+            !TheatreCast.isNarrator(part) && !["All", "Chorus", "Cadets", "Tous", "Toutes"].contains(part) &&
                 TheatreCast.namedSpeakers(for: part) == [part]
         }.sorted { cast.counts[$0, default: 0] > cast.counts[$1, default: 0] }
         guard ranked.count >= 3 else { return ranked }

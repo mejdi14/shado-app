@@ -124,7 +124,7 @@ struct TheatrePlay {
     let acts: [Act]
     let scenes: [Scene]
     var id: String { excerpt.id }
-    var title: String { excerpt.scene?.play ?? excerpt.fallback }
+    var title: String { excerpt.title }
     var available: Bool { source != nil && acts.allSatisfy(\.available) }
     var canListen: Bool { available && acts.allSatisfy(\.canListen) }
 
@@ -202,8 +202,8 @@ struct TheatrePlay {
                 let recording = TheatreScene.transcript(id).flatMap {
                     $0.matches(roles: roles, lines: lines) && $0.playable ? $0 : nil
                 }
-                let content = TheatreScene(id: id, title: title, play: entry.scene?.play ?? entry.fallback,
-                                           author: entry.scene?.author ?? "", act: Scene.label(section.act, section.scene),
+                let content = TheatreScene(id: id, title: title, play: entry.title,
+                                           author: entry.author ?? "", act: Scene.label(section.act, section.scene),
                                            roles: roles, lines: lines, recording: recording, artworkID: entry.id)
                 scenes.append(Scene(id: id, act: section.act, number: section.scene, content: content))
             }

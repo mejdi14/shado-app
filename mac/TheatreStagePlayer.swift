@@ -31,9 +31,10 @@ struct TheatreStagePlayer: Identifiable {
     init(_ role: String, blocking: TheatreStageBlocking) {
         id = role
         // The narrator belongs to the recording, even when Merchant supplies its own costumes.
-        if role == "Narrator" {
+        if TheatreCast.isNarrator(role) {
             let stem = blocking.narratorReader.flatMap { Self.casting["narrators"]?[$0] }
-            image = stem.flatMap(Self.load) ?? Self.load("company/NarratorBook")
+            image = stem.flatMap(Self.load) ?? Self.casting[blocking.playID]?[role].flatMap(Self.load)
+                ?? Self.load("company/NarratorBook")
         } else if let merchant = blocking.merchant {
             image = merchant.costume(for: role).flatMap { Self.load("merchant/\($0)") }
                 ?? Self.load("merchant/\(role)")

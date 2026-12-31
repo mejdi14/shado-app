@@ -33,6 +33,10 @@ struct TheatreCast {
         }
     }
 
+    static func isNarrator(_ role: String) -> Bool {
+        ["Narrator", "Narrateur", "Narratrice"].contains(role)
+    }
+
     // Rehearsal and staging must agree even if a speaker only has a shared line.
     static func namedSpeakers(for cue: String) -> [String] {
         switch cue {
@@ -52,17 +56,21 @@ struct TheatreCast {
 
 struct TheatreGallery: View {
     struct Entry: Identifiable {
-        let id, fallback: String
+        let id, title: String
+        let author: String?
         let scene: TheatreScene?
 
         init(_ id: String, _ fallback: String) {
             self.id = id
-            self.fallback = fallback
             scene = TheatreScene.load(id)
+            // A missing excerpt must not prevent opening the full script.
+            let first = scene == nil && id.hasPrefix("fr") ? TheatreScene.transcript("\(id)-1-1") : nil
+            title = scene?.play ?? first?.play ?? fallback
+            author = scene?.author ?? first?.author
         }
     }
 
-    private static let plays = [
+    private static let english = [
         Entry("asyoulike", "As You Like It"),
         Entry("cherry", "The Cherry Orchard"),
         Entry("cyrano", "Cyrano de Bergerac"),
@@ -86,10 +94,31 @@ struct TheatreGallery: View {
         Entry("twelfth", "Twelfth Night")
     ]
 
+    private static let french: [Entry] = {
+        guard let root = Bundle.main.resourceURL?.appendingPathComponent("Theatre") else { return [] }
+        func files(_ folder: String) -> [String] {
+            (try? FileManager.default.contentsOfDirectory(atPath: root.appendingPathComponent(folder).path)) ?? []
+        }
+
+        // Include surviving excerpts from incomplete bundles. Numbered scene
+        // directories (fr…-1-1) must never appear as additional plays.
+        let scripts = files("Plays").filter { $0.hasSuffix(".json") }.map { String($0.dropLast(5)) }
+        let ids = Set(scripts + files("Scenes")).filter { $0.wholeMatch(of: #/fr[a-z]+/#) != nil }
+        let entries = ids.map { Entry($0, String($0.dropFirst(2)).capitalized) }
+        let locale = Locale(identifier: "fr")
+        func sortTitle(_ entry: Entry) -> String {
+            entry.title.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: locale)
+                .replacing(#/^(?:(?:la|le|les|un|une|des) |l['’])/#, with: "")
+        }
+        return entries.sorted { (sortTitle($0), $0.id) < (sortTitle($1), $1.id) }
+    }()
+
+    @AppStorage("shadow-theatre-language") private var language: TheatreLanguage = .english
     let openPlay: (TheatrePlay) -> Void
     let open: (TheatreScene) -> Void
 
     var body: some View {
+        let plays = language == .english ? Self.english : Self.french
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 VStack(alignment: .leading, spacing: 6) {
@@ -97,9 +126,21 @@ struct TheatreGallery: View {
                     Text("Listen to the full cast or choose one or more roles to rehearse. Your mic records your lines during playback.")
                         .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
-                LazyVGrid(columns: [GridItem(.adaptive(minimum: 232), spacing: 16)], spacing: 16) {
-                    ForEach(Self.plays) { entry in
-                        card(entry)
+                Picker("Play language", selection: $language) {
+                    ForEach(TheatreLanguage.allCases, id: \.self) { option in
+                        Text(option.rawValue).tag(option)
+                    }
+                }
+                .labelsHidden().pickerStyle(.segmented).fixedSize()
+                if plays.isEmpty {
+                    Label("No French plays are available. Rebuild Shadow Studio with the French Theatre files.",
+                          systemImage: "theatermasks")
+                        .foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                } else {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 232), spacing: 16)], spacing: 16) {
+                        ForEach(plays) { entry in
+                            card(entry)
+                        }
                     }
                 }
             }
@@ -107,6 +148,7 @@ struct TheatreGallery: View {
             .frame(maxWidth: 1400, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
+        .id(language)
     }
 
     private func card(_ entry: Entry) -> some View {
@@ -126,7 +168,7 @@ struct TheatreGallery: View {
                 TheatreCover(play: entry).padding(.bottom, 6)
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text(scene?.play ?? entry.fallback).font(.system(size: 16, weight: .semibold))
+                        Text(entry.title).font(.system(size: 16, weight: .semibold))
                         if cafe, let scene {
                             Text(scene.title)
                         } else if scripted {
@@ -144,7 +186,7 @@ struct TheatreGallery: View {
                 }
                 if ready {
                     HStack {
-                        Text(scene?.author ?? "Theatre")
+                        Text(entry.author ?? "Theatre")
                         Spacer(minLength: 4)
                         if cafe {
                             if let duration = scene?.recording?.duration {
