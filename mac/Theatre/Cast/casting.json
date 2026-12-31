@@ -618,5 +618,18 @@
     "Mrs. Erlynne": "company/Erlynne",
     "Parker": "company/Butler",
     "Rosalie": "company/Housemaid"
+  },
+  "frcomtesse": {
+    "Andrée": "company/Housemaid",
+    "Criquet": "company/Page",
+    "Jeannot": "company/Footman",
+    "Julie": "company/Roxane",
+    "La Comtesse": "company/Countess",
+    "Le Comte": "company/Lad",
+    "Le Vicomte": "company/Christian",
+    "Monsieur Bobinet": "merchant/Clerk",
+    "Monsieur Harpin": "company/Guiche",
+    "Monsieur Tibaudier": "company/Poet",
+    "Narrator": "merchant/Narrator"
   }
 }
