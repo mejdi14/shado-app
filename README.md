@@ -39,17 +39,20 @@ On Mac Home and in the browser library, **Practice progress** shows how many cur
 
 ## Theatre (Mac app)
 
-Choose **Theatre** in the sidebar for 20 full plays, each with a separate recorded two-person excerpt, and one original café scene. The gallery lists titles alphabetically, ignoring “A”, “An” and “The”. Each cover shows the play’s paper cast. Open a play to see the excerpt pair and the leading speakers in each scene.
+Choose **Theatre** in the sidebar, then select **English** or **French**. The gallery remembers your choice. The library includes 23 full plays, a recorded two-person excerpt for each play and one original café scene. Open a cover to see the excerpt pair and the leading speakers in each scene.
 
 - **Shakespeare** — *As You Like It*, *Hamlet*, *Julius Caesar*, *Macbeth*, *The Merchant of Venice*, *A Midsummer Night’s Dream*, *Much Ado About Nothing*, *Romeo and Juliet*, *The Tempest* and *Twelfth Night*.
-- **Other playwrights** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
+- **Other plays in English** — *The Cherry Orchard*, *Cyrano de Bergerac*, *A Doll’s House*, *An Ideal Husband*, *The Importance of Being Earnest*, *Lady Windermere’s Fan*, *Pygmalion*, *The School for Scandal*, *The Seagull* and *She Stoops to Conquer*.
+- **French** — *Le Proverbe manqué* and *Un double aveu* by Gustave Nadaud, and all 22 scenes of Molière’s *La Comtesse d’Escarbagnas*.
 - **Original comedy** — *Scenes of Café Life*. In **The Regular**, Sam and Jo talk about Jo’s dog and a café regular who does the crossword. Choose **View poster** in the scene to see Sam and Jo in full.
 
 ### Listening and resuming
 
 With no roles selected, choose **Listen to whole play** to start at the beginning with the microphone off. Use **Go to act** to find an act, then listen through it or open one scene. An act without scene divisions appears as one scene. **Recorded excerpt** opens a shorter rehearsal.
 
-The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Playback skips 1,314 unspoken cues, including 82 cast lines. You can read them with the arrow keys. Unspoken cues do not open the microphone or count toward your turns in recorded scenes.
+The library has 328 recordings. The plays and excerpts use bundled LibriVox recordings. The original café scene uses prerecorded synthetic voices. You don’t need to install voices on your Mac. Playback skips 1,364 unspoken cues, including 85 cast lines. You can read them with the arrow keys. Unspoken cues do not open the microphone or count toward your turns in recorded scenes.
+
+In scenes XX and XXI of *La Comtesse d’Escarbagnas*, some voices overlap. Cue boundaries there are approximate.
 
 Paper figures enter and leave on a clear stage. The current speakers move with the recording. Turn on Reduce Motion in macOS to keep the figures still.
 
@@ -69,7 +72,7 @@ Your line starts grey. As you speak, matching words turn white. Skipped words st
 
 For live highlighting, choose **Allow speech** on your line if shown, then allow **Speech Recognition** when macOS asks. If access was denied, enable Shadow Studio in **System Settings → Privacy & Security → Speech Recognition**. If the prompt pauses rehearsal, return to your line and press **Play** for an automatic turn or **R** for a manual take.
 
-Theatre looks for on-device English even if your Mac uses French or another language. On supported Macs with macOS 26 or later, **Install English** lets you download Apple’s English speech model when needed. The download starts only when you choose it. If it fails, check your connection and free space, then choose **Retry install**. On older Macs, check for English in **System Settings → Keyboard → Dictation**. Try a new take after setup.
+Theatre uses on-device recognition in the language of the script, regardless of your Mac’s display language. On supported Macs with macOS 26 or later, choose **Install English** or **Install French** if the speech model is missing. The download starts only when you choose it. If it fails, check your connection and free space, then choose **Retry install**. On older Macs, check for the script language in **System Settings → Keyboard → Dictation**. Try a new take after setup.
 
 Your voice stays on this Mac and Theatre never saves the live transcript. You can still record, listen back and rehearse hands-free using sound levels alone. Highlighting guidance stays on your line even if the microphone times out.
 
