@@ -27,7 +27,7 @@ import Combine
     private var playbackID: UUID?
     private var player: AVAudioPlayer?
     private var recorder: TheatreRecorder?
-    let speech = TheatreSpeech()
+    let speech: TheatreSpeech
     private var meter: SpeechMeter?
     private var takes: [Int: Data] = [:]
     private var timer: Task<Void, Never>?
@@ -37,6 +37,7 @@ import Combine
 
     init(_ selection: TheatreSelection) {
         scene = selection.scene
+        speech = TheatreSpeech(language: selection.scene.language)
         cast = TheatreCast(selection.scene)
         play = selection.play
         index = selection.line

@@ -2,7 +2,24 @@ import AVFoundation
 import os
 import Speech
 
-@MainActor final class TheatreEnglish {
+extension TheatreLanguage {
+    var code: Locale.LanguageCode { self == .french ? .french : .english }
+
+    func ranked(_ locales: [Locale]) -> [Locale] {
+        let preferred = Locale.preferredLanguages.map { Locale(identifier: $0) } + [.current]
+        let defaults = self == .french ? ["FR", "CA"] : ["US", "GB"]
+        let regions = preferred.filter { $0.language.languageCode == code }
+            .compactMap { $0.region?.identifier } + defaults
+        func rank(_ locale: Locale) -> Int {
+            regions.firstIndex(of: locale.region?.identifier ?? "") ?? regions.count
+        }
+        return locales.filter { $0.language.languageCode == code }.sorted {
+            (rank($0), $0.identifier) < (rank($1), $1.identifier)
+        }
+    }
+}
+
+@MainActor final class TheatreTranscription {
     enum Availability { case ready, needsDownload, unsupported }
 
     private var submit: ((AVAudioPCMBuffer) -> Void)?
@@ -11,18 +28,18 @@ import Speech
     private let update: (String, TimeInterval?) -> Void
     private let failed: () -> Void
 
-    static func availability() async -> Availability {
+    static func availability(for language: TheatreLanguage) async -> Availability {
         #if compiler(>=6.2)
         if #available(macOS 26, *) {
-            return await EnglishModel.select()?.availability ?? .unsupported
+            return await TranscriptionModel.select(language)?.availability ?? .unsupported
         }
         #endif
         return .unsupported
     }
 
-    static func install() async throws {
+    static func install(for language: TheatreLanguage) async throws {
         #if compiler(>=6.2)
-        if #available(macOS 26, *), let model = await EnglishModel.select() {
+        if #available(macOS 26, *), let model = await TranscriptionModel.select(language) {
             if model.availability == .ready { return }
             try Task.checkCancellation()
             let modules = [model.transcriber]
@@ -35,7 +52,7 @@ import Speech
         throw CocoaError(.featureUnsupported)
     }
 
-    init(update: @escaping (String, TimeInterval?) -> Void, failed: @escaping () -> Void) {
+    init(language: TheatreLanguage, update: @escaping (String, TimeInterval?) -> Void, failed: @escaping () -> Void) {
         self.update = update
         self.failed = failed
         #if compiler(>=6.2)
@@ -51,7 +68,7 @@ import Speech
                 }
             }
             task = Task { [weak self] in
-                try? await EnglishModel.listen(to: blocks) { [weak self] text, end in
+                try? await TranscriptionModel.listen(to: blocks, language: language) { [weak self] text, end in
                     guard let self, self.task != nil else { return }
                     self.update(text, end)
                 }
@@ -90,48 +107,36 @@ import Speech
 
 #if compiler(>=6.2)
 @available(macOS 26, *)
-private struct EnglishModel {
+private struct TranscriptionModel {
     let transcriber: SpeechTranscriber
-    let availability: TheatreEnglish.Availability
+    let availability: TheatreTranscription.Availability
 
-    private static func ranked(_ locales: [Locale]) -> [Locale] {
-        let preferred = Locale.preferredLanguages.map { Locale(identifier: $0) } + [.current]
-        let regions = preferred.filter { $0.language.languageCode == .english }
-            .compactMap { $0.region?.identifier } + ["US", "GB"]
-        func rank(_ locale: Locale) -> Int {
-            regions.firstIndex(of: locale.region?.identifier ?? "") ?? regions.count
-        }
-        return locales.filter { $0.language.languageCode == .english }.sorted {
-            (rank($0), $0.identifier) < (rank($1), $1.identifier)
-        }
-    }
-
-    static func select() async -> EnglishModel? {
+    static func select(_ language: TheatreLanguage) async -> TranscriptionModel? {
         guard !Task.isCancelled, SpeechTranscriber.isAvailable else { return nil }
-        // Prefer any installed English variant over downloading a closer regional match.
-        for locale in ranked(await SpeechTranscriber.installedLocales) {
+        // Prefer an installed variant of the script language over downloading a closer regional match.
+        for locale in language.ranked(await SpeechTranscriber.installedLocales) {
             guard !Task.isCancelled else { return nil }
             let module = SpeechTranscriber(locale: locale, preset: .timeIndexedProgressiveTranscription)
             if await AssetInventory.status(forModules: [module]) == .installed {
-                return EnglishModel(transcriber: module, availability: .ready)
+                return TranscriptionModel(transcriber: module, availability: .ready)
             }
         }
         guard !Task.isCancelled else { return nil }
-        for locale in ranked(await SpeechTranscriber.supportedLocales) {
+        for locale in language.ranked(await SpeechTranscriber.supportedLocales) {
             guard !Task.isCancelled else { return nil }
             let module = SpeechTranscriber(locale: locale, preset: .timeIndexedProgressiveTranscription)
             switch await AssetInventory.status(forModules: [module]) {
-            case .installed: return EnglishModel(transcriber: module, availability: .ready)
-            case .supported, .downloading: return EnglishModel(transcriber: module, availability: .needsDownload)
+            case .installed: return TranscriptionModel(transcriber: module, availability: .ready)
+            case .supported, .downloading: return TranscriptionModel(transcriber: module, availability: .needsDownload)
             default: continue
             }
         }
         return nil
     }
 
-    static func listen(to blocks: AsyncStream<AnalyzerInput>,
+    static func listen(to blocks: AsyncStream<AnalyzerInput>, language: TheatreLanguage,
                        update: @MainActor @Sendable (String, TimeInterval?) -> Void) async throws {
-        guard let model = await select(), model.availability == .ready else { return }
+        guard let model = await select(language), model.availability == .ready else { return }
         let module = model.transcriber
         let source = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: 16_000,
                                    channels: 1, interleaved: true)

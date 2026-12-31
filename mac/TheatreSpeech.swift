@@ -10,16 +10,21 @@ import Speech
         case needsDownload, installing, installed, installFailed, unsupported, unavailable, failed, failedWithDownload
     }
 
+    let language: TheatreLanguage
     @Published private(set) var status: Status = .checking
     private var setup: Task<Void, Never>?
     private var take: Take?
+
+    init(language: TheatreLanguage) {
+        self.language = language
+    }
 
     // Keep the original time base across startup and a switch to the legacy
     // recognizer. These are the recorder's immutable blocks, at most 34 seconds.
     @MainActor private final class Take {
         let update: (String, TimeInterval?) -> Void
         var blocks: [AVAudioPCMBuffer] = []
-        var analyzer: TheatreEnglish?
+        var analyzer: TheatreTranscription?
         var recognizer: SFSpeechRecognizer?
         var request: SFSpeechAudioBufferRecognitionRequest?
         var task: SFSpeechRecognitionTask?
@@ -57,12 +62,12 @@ import Speech
         } else if status == .needsDownload || status == .failedWithDownload || status == .installFailed {
             if let issue = Self.accessIssue { status = issue; return }
             status = .installing
-            setup = Task { [weak self] in
+            setup = Task { [weak self, language] in
                 do {
-                    if await TheatreEnglish.availability() == .needsDownload {
-                        try await TheatreEnglish.install()
+                    if await TheatreTranscription.availability(for: language) == .needsDownload {
+                        try await TheatreTranscription.install(for: language)
                     }
-                    guard await TheatreEnglish.availability() == .ready else {
+                    guard await TheatreTranscription.availability(for: language) == .ready else {
                         self?.finishSetup(.installFailed)
                         return
                     }
@@ -88,8 +93,8 @@ import Speech
             }
         }
         status = .checking
-        setup = Task { [weak self] in
-            let availability = await TheatreEnglish.availability()
+        setup = Task { [weak self, language] in
+            let availability = await TheatreTranscription.availability(for: language)
             guard let self else { return }
             if availability == .ready {
                 self.finishSetup(.ready)
@@ -105,7 +110,7 @@ import Speech
         guard let take else { return }
         guard status == .ready || status == .installed else { cancel(); return }
         status = .ready
-        let analyzer = TheatreEnglish { [weak self, weak take] text, wordEnd in
+        let analyzer = TheatreTranscription(language: language) { [weak self, weak take] text, wordEnd in
             guard let take, self?.take === take, take.analyzer != nil else { return }
             take.update(text, wordEnd)
         } failed: { [weak self, weak take] in
@@ -118,18 +123,14 @@ import Speech
         for block in take.blocks { analyzer.append(block) }
     }
 
-    private func useLegacy(_ availability: TheatreEnglish.Availability) {
+    private func useLegacy(_ availability: TheatreTranscription.Availability) {
         setup = nil
         if let issue = Self.accessIssue { status = issue; cancel(); return }
-        let preferred = Locale.preferredLanguages.map { Locale(identifier: $0) }
-        let regions = SFSpeechRecognizer.supportedLocales().sorted { $0.identifier < $1.identifier }
-        var seen = Set<String>()
+        let locales = language.ranked(Array(SFSpeechRecognizer.supportedLocales()))
         var unavailable = false
-        for locale in preferred + [Locale(identifier: "en-US"), Locale(identifier: "en-GB")] + regions {
-            guard locale.language.languageCode == .english,
-                  seen.insert(locale.identifier.replacingOccurrences(of: "_", with: "-")).inserted,
-                  let recognizer = SFSpeechRecognizer(locale: locale),
-                  recognizer.locale.language.languageCode == .english,
+        for locale in locales {
+            guard let recognizer = SFSpeechRecognizer(locale: locale),
+                  recognizer.locale.language.languageCode == language.code,
                   recognizer.supportsOnDeviceRecognition else { continue }
             guard recognizer.isAvailable else { unavailable = true; continue }
             status = .ready

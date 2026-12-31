@@ -1,6 +1,11 @@
 import Foundation
 import AVFoundation
 
+enum TheatreLanguage: String, CaseIterable {
+    case english = "English"
+    case french = "French"
+}
+
 struct TheatreScene: Identifiable {
     struct Line {
         let role: Int
@@ -61,6 +66,7 @@ struct TheatreScene: Identifiable {
     }
 
     var audioURL: URL? { Self.resource("audio", "mp3", in: id) }
+    var language: TheatreLanguage { artworkID.hasPrefix("fr") ? .french : .english }
     var isCafe: Bool { id == "cafe" }
     var cueCount: String { lines.count == 1 ? "1 cue" : "\(lines.count) cues" }
 

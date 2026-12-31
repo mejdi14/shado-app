@@ -3,19 +3,45 @@ import SwiftUI
 enum TheatreWordProgress {
     private static let word = #/[\p{L}\p{N}]+(?:['’‘][\p{L}\p{N}]+)*/#
 
-    private static func key(_ token: Substring) -> String {
-        token.lowercased().replacingOccurrences(of: "’", with: "'").replacingOccurrences(of: "‘", with: "'")
+    private static func key(_ token: Substring, language: TheatreLanguage) -> String {
+        let text = token.lowercased().replacingOccurrences(of: "’", with: "'").replacingOccurrences(of: "‘", with: "'")
+        guard language == .french else { return text }
+        return text.folding(options: .diacriticInsensitive, locale: Locale(identifier: "fr"))
+            .replacingOccurrences(of: "œ", with: "oe").replacingOccurrences(of: "æ", with: "ae")
+            .replacingOccurrences(of: "ʼ", with: "'")
+    }
+
+    // Speech can return “l’amour” as “l amour” or “lamour”. Join split
+    // elisions only when the script actually contains that contraction.
+    private static func joinElisions(_ heard: [String], contractions: Set<String>) -> [String] {
+        guard !contractions.isEmpty else { return heard }
+        var result: [String] = []
+        for token in heard {
+            if let previous = result.last, contractions.contains(previous + "'" + token) {
+                result[result.count - 1] = previous + "'" + token
+            } else {
+                result.append(token)
+            }
+        }
+        return result
     }
 
     // Each partial replaces the last one. Only the script supplies display characters.
-    static func caption(_ script: String, transcript: String?) -> AttributedString {
+    static func caption(_ script: String, transcript: String?, language: TheatreLanguage) -> AttributedString {
         var result = AttributedString(script)
         result.foregroundColor = Color(white: 0.65)
         guard let transcript, !transcript.isEmpty else { return result }
 
         let words = script.matches(of: word)
-        let heard = transcript.matches(of: word).map { key($0.output) }
-        for index in matches(words.map { key($0.output) }, heard: heard) {
+        var keys = words.map { key($0.output, language: language) }
+        var heard = transcript.matches(of: word).map { key($0.output, language: language) }
+        if language == .french {
+            let contractions = Set(keys.filter { $0.contains("'") })
+            heard = joinElisions(heard, contractions: contractions)
+            keys = keys.map { $0.replacingOccurrences(of: "'", with: "") }
+            heard = heard.map { $0.replacingOccurrences(of: "'", with: "") }
+        }
+        for index in matches(keys, heard: heard) {
             if let range = Range(words[index].range, in: result) {
                 result[range].foregroundColor = .white
             }

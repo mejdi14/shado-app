@@ -211,7 +211,7 @@ private struct TheatreStage: View {
             let line = rehearsal.line.text
             let myTurn = rehearsal.myTurn
             let transcript = rehearsal.phase == .recording ? rehearsal.liveTranscript : nil
-            let cue = myTurn ? Text(TheatreWordProgress.caption(line, transcript: transcript)) : Text(line)
+            let cue = myTurn ? Text(TheatreWordProgress.caption(line, transcript: transcript, language: scene.language)) : Text(line)
             let text = cue
                 .font(.system(size: line.count > 150 ? 20 : compact ? 24 : 28, weight: .semibold))
                 .multilineTextAlignment(.center)
@@ -437,10 +437,11 @@ private struct TheatreHighlightSetup: View {
     @ObservedObject var speech: TheatreSpeech
 
     var body: some View {
+        let language = speech.language.rawValue
         VStack(spacing: 0) {
             switch speech.status {
             case .ready: EmptyView()
-            case .checking: Text("Checking English highlighting…")
+            case .checking: Text("Checking \(language) highlighting…")
             case .needsAccess:
                 action("Allow speech recognition for highlights on your next take.", "Allow speech")
             case .requesting:
@@ -452,21 +453,21 @@ private struct TheatreHighlightSetup: View {
             case .missingPurpose:
                 Text("Speech permission is missing from this build. Rebuild Shadow Studio to enable highlights.")
             case .needsDownload:
-                action("Download on-device English for live highlighting.", "Install English")
+                action("Download on-device \(language) for live highlighting.", "Install \(language)")
             case .installing:
-                Text("Installing English for live highlighting… You can keep rehearsing.")
+                Text("Installing \(language) for live highlighting… You can keep rehearsing.")
             case .installed:
-                Text("English is ready. Highlights start on your next take.")
+                Text("\(language) is ready. Highlights start on your next take.")
             case .installFailed:
-                action("English installation failed. Check your connection and free space.", "Retry install")
+                action("\(language) installation failed. Check your connection and free space.", "Retry install")
             case .unsupported:
-                Text("No on-device English found. Check English under System Settings → Keyboard → Dictation, then retry.")
+                Text("No on-device \(language) found. Check \(language) under System Settings → Keyboard → Dictation, then retry.")
             case .unavailable:
-                Text("English recognition is temporarily unavailable. Try recording again later.")
+                Text("\(language) recognition is temporarily unavailable. Try recording again later.")
             case .failed:
-                Text("English recognition stopped. Record again to retry highlighting.")
+                Text("\(language) recognition stopped. Record again to retry highlighting.")
             case .failedWithDownload:
-                action("English recognition stopped. Retry the take or download on-device English.", "Install English")
+                action("\(language) recognition stopped. Retry the take or download on-device \(language).", "Install \(language)")
             }
         }
         .font(.system(size: 12))
